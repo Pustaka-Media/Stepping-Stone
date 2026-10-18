@@ -189,3 +189,191 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 3: Penjumlahan dan pengurangan polinomial</strong></summary>
+
+**Catatan:** Operasi pertama pada polinomial terlihat sederhana — hanya mengumpulkan suku sejenis — tetapi di sinilah dua disiplin penulisan dipatenkan: tanda suku ikut berpindah utuh saat pengurangan, dan hasil akhir wajib kembali ke kanonik; keduanya menjadi kebiasaan yang terbawa sampai operasi perkalian dan pembagian.
+
+<details>
+<summary><strong>A. Menjumlahkan: kumpulkan yang sejenis</strong></summary>
+
+**Catatan:** Penjumlahan polinomial tidak menyentuh pangkat sama sekali — hanya suku berpangkat sama yang boleh dikumpulkan, dan pangkatnya tidak pernah berubah; subbab memasang kaidah tunggal ini untuk mencegah keinginan keliru "menambahkan" pangkat yang justru urusan perkalian.
+
+**Brief:**
+- **Tujuan:** Pembaca menjumlahkan dua polinomial dengan mengumpulkan suku sejenis secara tepat.
+- **Poin bahasan:** hanya xᵏ dengan xᵏ yang dikumpulkan; koefisiennya dijumlahkan, pangkat tetap; x² + x³ TIDAK boleh disederhanakan (bukan sejenis); menulis ulang hasil ke kanonik (Bab 1D); kasus suku hilang di kanonik (hasil pengurangan 0); hasil penjumlahan dua polinomial derajat n m → derajat maks(n, m) atau bisa lebih kecil bila pimpinan saling menghapus.
+- **Definisi & notasi:** suku sejenis — sama variabel dan pangkat; penjumlahan polinomial — perkoefisien pada pangkat yang sama.
+- **Rumus & prosedur:** rumus: (Σaₖxᵏ) + (Σbₖxᵏ) = Σ(aₖ + bₖ)xᵏ; prosedur: sejajarkan kanonik → jumlahkan tiap pangkat → rapikan.
+- **Contoh & latihan:** hitung: (3x² − x + 5) + (x² + 4x − 2); (2x³ + 7) + (−x³ + x); (x² + x) + (x³ − x² + 3).
+- **Batas & asumsi:** hanya operasi dengan tanda + antar polinomial; pengurangan → subbab B.
+- **Keterkaitan:** memakai kanonik Bab 1D.
+
+</details>
+
+<details>
+<summary><strong>B. Mengurangkan: tanda menyebar utuh</strong></summary>
+
+**Catatan:** Pengurangan polinomial adalah penjumlahan dengan tandanya terbalik — dan yang terbalik haruslah SELURUH suku polinomial di belakang tanda minus, bukan suku pertamanya saja; subbab menjadikan pembukaan tanda negatif sebagai langkah tersendiri yang ditulis terpisah sebelum pengumpulan dimulai.
+
+**Brief:**
+- **Tujuan:** Pembaca mengurangkan polinomial dengan menyebar tanda negatif ke semua suku.
+- **Poin bahasan:** P − Q = P + (−Q); −(aₖxᵏ) = −aₖxᵏ (tanda tiap suku terbalik); kesalahan klasik: hanya suku pertama yang ditandai minus; langkah dua tahap: buka tanda dulu → kumpulkan sejenis; kasus tanda rangkap −(−(…)) pada ekspresi bersusun; pemeriksaan: hitung jumlah suku sebelum dan sesudah (jumlah suku berubah sesuai operasi).
+- **Definisi & notasi:** pembalikan tanda polinomial — −P; pengurangan sebagai penjumlahan bertanda.
+- **Rumus & prosedur:** rumus: (Σaₖxᵏ) − (Σbₖxᵏ) = Σ(aₖ − bₖ)xᵏ; prosedur: ubah ke penjumlahan −Q → buka tanda tiap suku → kumpulkan → kanonik.
+- **Contoh & latihan:** kerjakan: (5x² + 2x − 1) − (3x² − 4x + 6); (x³ + x) − (x³ + x − 9); −(2x − x²) − (x² + 3) + 4.
+- **Batas & asumsi:** tanda − hanya pada satu polinomial di sini; tanda negatif di depan hasil kali → Bab 4D.
+- **Keterkaitan:** aturan sebar tanda Buku 04 Bab 1A berlaku penuh.
+
+</details>
+
+<details>
+<summary><strong>C. Rangkaian bertanda panjang</strong></summary>
+
+**Catatan:** Ketika tiga polinomial atau lebih disambung tanda campuran, bahaya terbesar adalah langkah buka-tanda yang tertukar di tengah — subbab menetapkan urutan kerja dua jalur: buka SEMUA tanda lebih dulu lalu kumpulkan, atau kelompokkan per sisi; keduanya menghasilkan kanonik yang sama bila ditulis rapi.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian penjumlahan-pengurangan tiga polinomial dengan catatan tertib.
+- **Poin bahasan:** jalur 1: buka semua tanda → satu penjumlahan besar; jalur 2: kelompokkan positif-negatif dulu; kesalahan menumpuk buka-tanda tanpa urutan (rawan salah satu suku); menulis tiap baris terbuka pada catatan kerja; pemeriksaan derajat & pimpinan hasil; kasus tanda ganda di tengah rangkaian.
+- **Definisi & notasi:** rangkaian bertanda — operasi campuran + dan − antar polinomial.
+- **Rumus & prosedur:** prosedur: tulis ulang semua tanda di depan tiap polinomial → buka (sebar) → kelompokkan sejenis → jumlahkan → kanonik.
+- **Contoh & latihan:** hitung: (x³ − 2x) − (x² + x) + (2x³ + 5); (a − b) − (a + b) + (b − a) dengan a, b polinomial x (pilih bebas); 4 − (x² − 1) − (2 − x²).
+- **Batas & asumsi:** seluruh unsur satu variabel; tanpa perkalian di tengah.
+- **Keterkaitan:** pendalaman Bab 3A–B.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat dasar operasi tambah-kurang</strong></summary>
+
+**Catatan:** Penjumlahan polinomial mematuhi aturan yang tidak berubah dari bilangan: boleh dibalik, boleh dikelompokkan, nol sebagai penambahan identik — dan pengurangan didefinisikan melalui penjumlahan kebalikan, sehingga P − P = 0 berlaku untuk polinomial sekalipun; sifat-sifat ini disinggung bukan sebagai formalisme melainkan sebagai alat pemeriksaan.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai sifat komutatif, asosiatif, dan identitas untuk memeriksa hasil operasi tambah-kurang.
+- **Poin bahasan:** komutatif: P + Q = Q + P (hasil sama); asosiatif: pengelompokan bebas; identitas: P + 0 = P; kebalikan: P + (−P) = 0 → dasar pengurangan; konsekuensi: urutan mengerjakan rangkaian tidak mengubah hasil — bila beda, ada kesalahan langkah; memakai sifat sebagai skors cepat saat hasil dua jalur beda.
+- **Definisi & notasi:** identitas penjumlahan polinomial (nol polinomial); polinomial kebalikan.
+- **Rumus & prosedur:** aturan: P + Q = Q + P; (P + Q) + R = P + (Q + R); P + 0 = P; P − P = 0; prosedur pemeriksaan: uji jalur kedua dengan pengelompokan berbeda → cocokkan hasil.
+- **Contoh & latihan:** buktikan dengan langkah (bukan hanya menyebut): (x + 1) + 0 = x + 1; (x + 2) − (x + 2) = 0; hitung dua jalur berbeda untuk (P − Q) + R lalu cocokkan hasilnya.
+- **Batas & asumsi:** sifat ditinjau pada operasi + dan − saja; sifat perkalian → Bab 4.
+- **Keterkaitan:** bekal struktural untuk sifat perkalian Bab 4E.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan rangkap tambah-kurang</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir campuran — penjumlahan polos, pengurangan bertanda, rangkaian campuran, dan satu butir berparameter — seluruhnya diakhiri dua kebiasaan yang sama: hasil disusun kanonik, lalu derajat dan koefisien pimpinannya dibaca kembali sebagai pemeriksaan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian tambah-kurang dengan kanonik akhir dan pemeriksaan derajat.
+- **Poin bahasan:** urutan tetap: buka tanda → kumpulkan sejenis → kanonik → baca derajat/pimpinan; kasus rangkaian tiga polinomial; kasus hasil identitas nol; kasus parameter (kembalikan ke pencocokan Bab 2B); membandingkan hasil dua jalur pengelompokan; penulisan lengkap tiap baris.
+- **Definisi & notasi:** seluruh perangkat Bab 3; kriteria selesai: kanonik + derajat + pimpinan terbaca.
+- **Rumus & prosedur:** prosedur per butir: tulis bertahap → buka → kumpulkan → kanonik → pemeriksaan derajat.
+- **Contoh & latihan:** lima butir: (2x⁴ − x) + (x⁴ + 3x − 4); (7 − x) − (7 + x); (x² + 1) − 2(x² − 1) (distribusikan 2 ke dalam kurung dulu); (P + Q) − (P − Q) untuk P = x², Q = x; tentukan a agar (ax + 3) + (5 − x) = 4x + 8.
+- **Batas & asumsi:** perkalian di dalam kurung dipakai sejauh distributif biasa (Bab 4 memperdalam); parameter real.
+- **Keterkaitan:** menutup operasi dasar; Bab 4 membuka perkalian.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 4: Perkalian dan pangkat polinomial</strong></summary>
+
+**Catatan:** Perkalian polinomial adalah operasi yang bekerja pada SETIAP pasang suku — karena itu ukurannya bisa diprediksi (derajat dan pimpinan diketahui sebelum menghitung) dan hasilnya wajib disaring kembali ke kanonik; seluruh bab berputar pada tiga hal: distributif yang disiplin, pembacaan pemeriksaan sebelum-hitung, dan pangkat polinomial sebagai perkalian berulang.
+
+<details>
+<summary><strong>A. Distributif satu suku ke banyak suku</strong></summary>
+
+**Catatan:** Bata paling dasar: satu suku dikalikan ke seluruh isi kurung — yang dikalikan adalah satuannya, sedangkan pangkat VARIABEL dijumlahkan sesuai aturan eksponen Buku 02; dari bata ini seluruh perkalian besar dibangun tanpa langkah baru.
+
+**Brief:**
+- **Tujuan:** Pembaca mengalikan monomial ke polinomial dan ke polinomial bertanda dengan tepat.
+- **Poin bahasan:** c·(isi) → tiap suku dikalikan c (termasuk tandanya); variabel: xᵃ·xᵇ = xᵃ⁺ᵇ (rujuk aturan pangkat); −3x·(2x² − x) menyebar ke dua suku; perhatikan koefisien bilangan biasa ikut terkalikan; hasil kembali kanonik; pemeriksaan: derajat hasil = derajat faktor 1 + derajat faktor 2.
+- **Definisi & notasi:** distributif c(F + G) = cF + cG; monomial — polinomial satu suku.
+- **Rumus & prosedur:** rumus: (c xᵏ)(a xᵐ) = ca·xᵏ⁺ᵐ; prosedur: kalikan koefisien → jumlah pangkat → sebar ke tiap suku → kanonik.
+- **Contoh & latihan:** kalikan: 3x(2x² − 4x + 1); −x²(x³ + x − 5); 2a·(a − b) untuk a = x², b = 3.
+- **Batas & asumsi:** aturan pangkat bulat ≥ 0 berlaku; pecahan pangkat tidak masuk.
+- **Keterkaitan:** langsung memakai Buku 02 dan pendahuluan Bab 2D.
+
+</details>
+
+<details>
+<summary><strong>B. Dua polinomial: tiap pasang suku</strong></summary>
+
+**Catatan:** Ketika dua polinomial berisi banyak suku bertemu, strateginya tetap satu: kalikan tiap suku kiri dengan SELURUH kanan, kumpulkan hasilnya — dan karena barisannya bisa panjang, subbab memperkenalkan penyusunan kolom sebagai alternatif yang mengurangi suku terlewat.
+
+**Brief:**
+- **Tujuan:** Pembaca mengalikan dua polinomial multi-suku lengkap dengan penyusunan rapi.
+- **Poin bahasan:** jalur baris: tiap suku kiri × kanan (hasil per suku ditulis berurutan lalu digabung); jalur kolom: sejajarkan menurut derajat lalu jumlahkan; mengapa suku terlewat jarang terjadi pada jalur kolom; pemeriksaan pre-hitung: derajat hasil dan pimpinan = perkalian masing-masing; kemungkinan beberapa pangkat nol di kanonik hasil.
+- **Definisi & notasi:** perkalian dua polinomial — dua jalur penulisan; pemeriksaan awal derajat-pimpinan.
+- **Rumus & prosedur:** rumus: (Σaᵢxⁱ)(Σbⱼxʲ) = Σₖ (Σᵢ₊ⱼ₌ₖ aᵢbⱼ)xᵏ; prosedur: sebar → tulis per derajat → jumlahkan koefisien per pangkat → kanonik.
+- **Contoh & latihan:** kalikan: (x² + 2x + 3)(x − 1); (2x − 3)(x² + x + 4); (x² − x)(x³ + 2) — verifikasi tiap hasil dengan pemeriksaan derajat & pimpinan.
+- **Batas & asumsi:** koefisien real; hasil dibiarkan panjang sebentar sebelum dirapikan (jangan buru-buru menghitung silang).
+- **Keterkaitan:** pendalaman Bab 2D dua arah.
+
+</details>
+
+<details>
+<summary><strong>C. Pangkat polinomial</strong></summary>
+
+**Catatan:** P(x)ⁿ bukan koefisien yang dipangkatkan melainkan seluruh isi polinomial — p(N) bekerja seperti perkalian berulang, dan pada binomial kecil pola binomial muncul kembali sebagai pemercepat; subbab juga memasang kebiasaan menentukan derajat dulu: deg(Pⁿ) = n·deg P, pemeriksaan yang menangkap banyak salah hitung.
+
+**Brief:**
+- **Tujuan:** Pembaca mengeksponen polinomial (n ≥ 2) dengan perkalian bertahap dan pola yang tepat.
+- **Poin bahasan:** P² = P·P (bukan mengkuadratkan tiap suku! — kesalahan klasik); jalur bertahap: hitung P² dulu lalu kalikan P lagi untuk P³; derajat hasil = n × derajat P (pemeriksaan awal); pola (x + a)² dan (x + a)³ sebagai pemercepat bila tersedia; koefisien pimpinan hasil = (pimpinan P)ⁿ.
+- **Definisi & notasi:** pangkat polinomial — perkalian berulang; pemeriksaan derajat-luar.
+- **Rumus & prosedur:** rumus: deg(Pⁿ) = n·deg P; (aₙxⁿ)ⁿ … pimpinan: (aₙ)ⁿ; prosedur: tentukan derajat & pimpinan hasil → hitung bertahap → kanonik → cocokkan pemeriksaan.
+- **Contoh & latihan:** hitung: (x + 1)²; (x + 1)³ (kalikan hasil kuadrat dengan (x + 1)); (2x − 1)²; (x² + x)² — sebutkan derajat hasil SEBELUM menghitung tiap butir.
+- **Batas & asumsi:** pangkat bulat ≥ 2; ekspansi binomial besar (n tinggi) tidak diwajibkan.
+- **Keterkaitan:** pola (x + a)ⁿ dirujuk ke identitas Buku 02.
+
+</details>
+
+<details>
+<summary><strong>D. Perkalian dengan tanda dan rantai tanda</strong></summary>
+
+**Catatan:** Ketika tanda negatif hadir di antara perkalian — (−P)·Q, −(P·Q), atau tiga faktor bertanda — yang berperilaku adalah aturan tanda bilangan biasa pada TINGKAT hasil kali: satu negatif = negatif, dua = positif; subbab memisahkan mana yang menyebar (di dalam faktor) dan mana yang membalik satu-satunya tanda di depan.
+
+**Brief:**
+- **Tujuan:** Pembaca menjaga tanda pada perkalian polinomial bertanda dan rantai faktor negatif.
+- **Poin bahasan:** −(P·Q) = (−P)·Q — tanda di depan menyebar ke seluruh hasil; jumlah negatif ganjil → hasil bertanda minus; tetap sebar tanda ke suku SEBELUM mengalihkan sebagai langkah aman; kasus (−P)·(−Q) = P·Q; kasus tiga faktor: hitung jumlah tanda negatifnya; pemeriksaan: pimpinan hasil tandanya = produk pimpinan faktor.
+- **Definisi & notasi:** rantai tanda faktor; pemeriksaan pimpinan-bertanda.
+- **Rumus & prosedur:** rumus: (−1)ᵏ pada k faktor bernegatif; prosedur: tandai tanda tiap faktor → kerjakan perkalian nilai/polinomial → pasang tanda akhir → verifikasi dari pimpinan.
+- **Contoh & latihan:** hitung dengan tanda benar: −x(2x − 3)(x + 1); (−2x²)(3x)(−x); −(x − 2)(x + 2) (dua cara: buka dulu atau tanda di depan — cocokkan).
+- **Batas & asumsi:** tanda konstan bebas di mana pun; tanda variabel tidak dipindah-pindah.
+- **Keterkaitan:** aturan tanda Buku 04 Bab 17B dipakai ulang.
+
+</details>
+
+<details>
+<summary><strong>E. Sifat perkalian dan pemeriksaan hasil</strong></summary>
+
+**Catatan:** Perkalian polinomial juga berkelakuan tertib: komutatif, asosiatif, dan distributif atas penjumlahan — dan sifat distributif justru paling berguna sebagai alat PEMERIKSAAN: kembangkan hasil perkalian dua cara, lalu bandingkan; bila beda, suatu baris pasti ada yang terlewat.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai sifat perkalian (terutama distributif) untuk memverifikasi hasil kalinya sendiri.
+- **Poin bahasan:** komutatif: P·Q = Q·P (kecepatan menentukan jalur terpendek); asosiatif: kelompokkan faktor bebas; distributif: P·(Q + R) = P·Q + P·R sebagai pemeriksaan dua-jalur; konsekuensi P·0 = 0 dan P·1 = P; memakai distributif balik: faktor bersama ditarik keluar (persiapan Bab 10); verifikasi silang: salah satu jalur dikembangkan terpisah.
+- **Definisi & notasi:** sifat perkalian polinomial; pemeriksaan dua-jalur.
+- **Rumus & prosedur:** aturan: PQ = QP; P(Q + R) = PQ + PR; prosedur pemeriksaan: hitung jalur A → hitung jalur B (pengelompokan berbeda) → cocokkan kanonik keduanya.
+- **Contoh & latihan:** hitung dua jalur lalu cocokkan: (x + 1)(x + 2)(x + 3) (dua cara pengelompokan); periksa hasil (2x + 1)(x − 3) dengan distributif terbalik; tarik faktor bersama: x³ + x² → bentuk hasil kali.
+- **Batas & asumsi:** sifat berlaku untuk seluruh polinomial satu variabel; pembagian polinomial baru Bab 5.
+- **Keterkaitan:** menutup operasi perkalian; Bab 5 membuka pembagian.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan rangkap perkalian dan pangkat</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir yang mewajibkan seluruh disiplin perkalian berjalan sekaligus — distributif menyeluruh, rantai tanda, pangkat polinomial, dan pemeriksaan derajat-pimpinan — karena pada perkalian, kesalahan paling sering lahir dari langkah yang terburu-buru, bukan dari ketidaktahuan aturan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian perkalian-pangkat kompleks dengan pemeriksaan terpasang.
+- **Poin bahasan:** urutan kerja per butir: prediksi derajat+pimpinan → jalankan distributif (baris/kolom) → tangani tanda → kanonik → cocokkan prediksi; kasus rangkaian tiga faktor bertanda; kasus pangkat kuadrat biner dan trinomial; kasus jawaban berupa identitas nol; pemeriksaan dua-jalur untuk butir tersulit.
+- **Definisi & notasi:** seluruh perangkat Bab 4; kriteria selesai: kanonik + prediksi derajat-pimpinan cocok.
+- **Rumus & prosedur:** prosedur per butir: prediksi → sebar → tanda → rapikan → verifikasi.
+- **Contoh & latihan:** enam butir: (x² − 1)(x² + 1); (3x + 2)(2x − 5); −(x − 1)(x + 1)x; (x − 2)³; (x² + 2x)(x − 1) + x³; tentukan s agar (x + s)(2x − 3) hasilnya berkoefisien x sebesar 1 (cocokkan koefisien).
+- **Batas & asumsi:** derajat ≤ 4 pada latihan; pembagian → Bab 5.
+- **Keterkaitan:** menutup operasi; mempersiapkan pembagian (operasi balikan perkalian) di Bab 5.
+
+</details>
+</details>
