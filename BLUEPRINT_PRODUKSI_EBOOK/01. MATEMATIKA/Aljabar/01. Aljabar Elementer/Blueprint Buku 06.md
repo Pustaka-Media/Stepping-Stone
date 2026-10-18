@@ -1541,3 +1541,175 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 17: Tanda fungsi dan pertidaksamaan melalui grafik</strong></summary>
+
+**Catatan:** Tanda sebuah fungsi langsung terlihat dari letak grafiknya terhadap sumbu-x: di atas berarti positif, di bawah berarti negatif, dan titik sumbu adalah nol. Dengan menggabungkan nol, titik domain terlarang, dan uji satu nilai di tiap selang, pembaca dapat menyelesaikan pertidaksamaan fungsi tanpa mencampur akar dengan kutub.
+
+<details>
+<summary><strong>A. Tanda fungsi dan daerah grafik</strong></summary>
+
+**Catatan:** Pernyataan f(x)>0 tidak meminta satu nilai tertentu, melainkan seluruh masukan yang membuat keluaran positif; pada grafik, itulah bagian kurva di atas sumbu-x. Kesetaraan f(x)=0 menandai batas-batas daerah tanda, kecuali titik itu tidak termasuk domain.
+
+**Brief:**
+- **Tujuan:** Pembaca menghubungkan tanda keluaran fungsi dengan posisi grafik dan menuliskan himpunan masukan yang diminta.
+- **Poin bahasan:** f(x)>0 ↔ grafik di atas sumbu-x; f(x)<0 ↔ grafik di bawah sumbu-x; f(x)=0 ↔ titik potong-x yang termasuk domain; tanda berubah hanya pada selang yang dipisahkan oleh nol atau titik domain terlarang; satu nilai uji menentukan tanda di seluruh selang bila faktor tidak nol di dalam selang; untuk ≥ atau ≤, masukkan akar yang sah tetapi jangan masukkan titik domain terlarang.
+- **Definisi & notasi:** daerah positif; daerah negatif; himpunan nol fungsi.
+- **Rumus & prosedur:** cari akar f dan titik domain terlarang → urutkan di garis bilangan → uji satu masukan per selang → pilih selang sesuai tanda → periksa ujung.
+- **Contoh & latihan:** dari grafik y=x²−4, tulis daerah f>0, f<0, dan f=0; dari grafik y=1/(x−2), tentukan tanda di kiri dan kanan x=2; untuk f(x)=x²+1, jelaskan dari aturan mengapa grafik tidak berada di bawah sumbu-x.
+- **Batas & asumsi:** grafik perkiraan dipakai untuk membaca daerah, sedangkan batas eksak ditentukan dari aturan.
+- **Keterkaitan:** menerapkan potong sumbu Bab 3D dan domain Bab 2.
+
+</details>
+
+<details>
+<summary><strong>B. Tanda polinomial dari faktor dan pengulangan akar</strong></summary>
+
+**Catatan:** Pada polinomial yang telah difaktorkan, tanda dapat diikuti melintasi akar satu per satu: faktor berpangkat ganjil membalik tanda ketika melewati akarnya, sedangkan faktor berpangkat genap mempertahankan tanda. Koefisien utama menentukan tanda awal pada satu selang; tabel tanda kemudian memberi seluruh daerah positif dan negatif.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun tabel tanda polinomial dari faktor, akar, dan pangkatnya.
+- **Poin bahasan:** tulis faktor linear dan urutkan akar berbeda; akar berpangkat ganjil menyebabkan perubahan tanda; akar berpangkat genap tidak menyebabkan perubahan tanda; tentukan tanda awal memakai koefisien utama dan satu nilai di selang ujung; isi selang lain dengan membalik atau mempertahankan tanda sesuai paritas pangkat; untuk pertidaksamaan ketat, keluarkan akar; untuk tidak ketat, masukkan akar ke domain.
+- **Definisi & notasi:** multiplicitas/pangkat akar; tabel tanda polinomial.
+- **Rumus & prosedur:** bagi faktor (x−r)^m: saat melewati r, tanda berubah bila m ganjil dan tetap bila m genap; prosedur: akar berurutan → tanda awal → propagasikan tanda → pilih selang.
+- **Contoh & latihan:** buat tabel tanda f(x)=(x−1)²(x+2); buat tabel tanda g(x)=−(x−1)²(x+2); tentukan daerah f(x)≤0 dan g(x)>0; jelaskan tanda di kedua sisi akar ganda x=1.
+- **Batas & asumsi:** bentuk faktor nyata diberikan atau dapat diperoleh dengan pemfaktoran yang sudah dipelajari; tidak diperlukan pendekatan turunan.
+- **Keterkaitan:** membaca akar dan faktorisasi polinomial Buku 05 sebagai perilaku tanda fungsi.
+
+</details>
+
+<details>
+<summary><strong>C. Tabel tanda fungsi rasional</strong></summary>
+
+**Catatan:** Untuk fungsi rasional, tabel tanda memuat dua jenis batas: nol pembilang dapat menjadi nol fungsi, sedangkan nol penyebut selalu dikeluarkan dari domain. Menandai keduanya dengan simbol berbeda sebelum menguji selang mencegah titik terlarang salah dimasukkan ke penyelesaian.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan tanda fungsi rasional dan menyelesaikan pertidaksamaan dasarnya dengan domain yang benar.
+- **Poin bahasan:** faktor pembilang menentukan calon nol; faktor penyebut menentukan titik terlarang; urutkan semua akar pembilang dan penyebut; pilih satu masukan uji pada setiap selang; akar pembilang masuk bila pertidaksamaan tidak ketat dan penyebut tidak nol di sana; akar penyebut tidak pernah dimasukkan; faktor yang tercoret tetap meninggalkan lubang pada domain asal; tulis gabungan interval dengan titik terbuka/tertutup secara tepat.
+- **Definisi & notasi:** titik nol; titik terlarang; tabel tanda rasional.
+- **Rumus & prosedur:** untuk P/Q, D={x:Q(x)≠0}; tanda tiap selang dari tanda P dan Q; prosedur: faktorkan → tandai nol dan larangan → uji selang → pilih tanda → cek ujung.
+- **Contoh & latihan:** selesaikan (x−2)/((x+1)(x−3))>0; selesaikan (x²−1)/(x−1)≥0 sambil mempertahankan larangan x=1; tentukan daerah positif 1/(x²−4) dan bedakan nol penyebut dari nol fungsi.
+- **Batas & asumsi:** seluruh akar dan titik terlarang real; nilai fungsi di titik domain terlarang tidak diuji.
+- **Keterkaitan:** memakai klasifikasi domain dan penyederhanaan Bab 6 serta operasi hasil bagi Bab 15.
+
+</details>
+
+<details>
+<summary><strong>D. Pertidaksamaan dua fungsi</strong></summary>
+
+**Catatan:** Untuk mengetahui di mana f berada di atas g, bentuk selisih h=f−g dan cari daerah h>0; prosedur ini menggunakan domain bersama, sama seperti pencarian titik potong Bab 16, tetapi sekarang setiap selang di antara titik potong diperiksa tandanya.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan f(x)>g(x) atau f(x)≥g(x) dengan fungsi selisih dan domain bersama.
+- **Poin bahasan:** ubah f>g menjadi f−g>0 dan f≥g menjadi f−g≥0; tentukan domain D_f∩D_g sebelum membentuk selisih; akar selisih adalah batas kandidat; titik larangan dari salah satu fungsi tetap terbuka; titik potong dimasukkan hanya pada pertidaksamaan tidak ketat dan bila kedua fungsi terdefinisi; tanda tiap selang diperiksa dengan substitusi; gambarnya: kurva f berada lebih tinggi daripada g tepat pada daerah h positif.
+- **Definisi & notasi:** daerah f lebih besar dari g; fungsi selisih h=f−g.
+- **Rumus & prosedur:** f(x)>g(x) ⇔ h(x)=f(x)−g(x)>0 pada D_f∩D_g; prosedur: domain bersama → h → batas → tabel tanda → interval solusi.
+- **Contoh & latihan:** selesaikan x²−1>x−1; tentukan x saat x²≤2x; selesaikan √(x+2)≥x−1 dengan memeriksa domain dan tanda sebelum menguadratkan; dari dua grafik yang berpotongan di x=0 dan x=2, tentukan selang tempat grafik pertama berada di atas grafik kedua dengan uji titik.
+- **Batas & asumsi:** pertidaksamaan berlaku pada domain bersama saja; sketsa tanpa skala tidak menentukan batas eksak.
+- **Keterkaitan:** memakai titik potong Bab 16 dan aturan pertidaksamaan Buku 04.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan daerah tanda dan pertidaksamaan</strong></summary>
+
+**Catatan:** Lima butir rangkuman berpindah dari polinomial ke rasional dan perbandingan dua fungsi. Jawaban akhir harus menunjukkan titik batas, status domain tiap batas, uji tanda per selang, dan interval yang memenuhi tanda yang diminta.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan fungsi dengan tabel tanda yang lengkap.
+- **Poin bahasan:** identifikasi nol dan titik domain terlarang; urutkan semua batas; uji satu nilai pada setiap selang; pilih tanda ketat/tidak ketat; verifikasi akar yang dimasukkan dan larangan yang dikeluarkan; gunakan grafik untuk memeriksa posisi relatif, bukan untuk mengarang nilai eksak.
+- **Definisi & notasi:** seluruh perangkat Bab 17; kriteria selesai: himpunan solusi berinterval dan alasan ujungnya jelas.
+- **Rumus & prosedur:** domain → faktor → titik batas → uji tanda → gabungkan selang → cek ujung.
+- **Contoh & latihan:** lima butir: (1) selesaikan x²−5x+6≤0; (2) tentukan tanda −(x−1)²(x+2); (3) selesaikan x/(x−2)>0; (4) selesaikan √(x+3)≥1; (5) tentukan daerah x tempat x²−4x<0, lalu nyatakan di bagian grafik mana kurvanya berada.
+- **Batas & asumsi:** bilangan real; domain alami kecuali soal menyebut pembatasan tambahan.
+- **Keterkaitan:** menutup penggunaan tanda; Bab 18 memakai akar polinomial untuk menyusun sketsa grafik.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 18: Grafik fungsi polinomial dari akar dan derajat</strong></summary>
+
+**Catatan:** Polinomial berderajat lebih tinggi tetap dapat dibuat sketsa yang beralasan tanpa turunan: suku pangkat tertinggi menentukan arah kedua ujung, akar dan pangkatnya menentukan potong atau sentuh sumbu-x, sementara satu nilai tambahan mengunci tinggi kurva pada titik yang diketahui. Sketsa ini merangkum sifat fungsi, bukan mengklaim lokasi semua puncak.
+
+<details>
+<summary><strong>A. Arah ujung dari derajat dan koefisien utama</strong></summary>
+
+**Catatan:** Untuk nilai |x| besar, suku berderajat tertinggi menguasai bentuk polinomial; paritas derajat dan tanda koefisien utamanya menentukan arah ujung kiri dan kanan. Aturan ini memberi bingkai sketsa sebelum akar dan titik tambahan ditempatkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan arah kedua ujung grafik polinomial dari derajat dan koefisien utama.
+- **Poin bahasan:** derajat genap dan koefisien utama positif: kedua ujung mengarah naik; genap dan negatif: kedua ujung turun; derajat ganjil dan positif: kiri turun, kanan naik; ganjil dan negatif: kiri naik, kanan turun; aturan berlaku pada polinomial tak-konstan; konstanta digambar sebagai garis datar; alasan aljabar: suku utama tumbuh lebih dominan daripada suku berderajat lebih rendah saat |x| membesar, tanpa memakai definisi limit.
+- **Definisi & notasi:** derajat polinomial; koefisien utama; perilaku ujung grafik.
+- **Rumus & prosedur:** baca n dan tanda a pada axⁿ → tentukan paritas n → pasangkan arah kiri/kanan sesuai tanda a.
+- **Contoh & latihan:** prediksi ujung y=2x³−x; prediksi ujung y=−x⁴+3x²; bandingkan y=−3x⁵+x dan y=4x⁶−x²; jelaskan mengapa suku berderajat rendah tidak membalik arah ujung pada nilai |x| yang cukup besar.
+- **Batas & asumsi:** sketsa ujung bersifat kualitatif; tidak menentukan koordinat puncak atau nilai ekstrem.
+- **Keterkaitan:** memakai derajat dan koefisien utama Buku 05.
+
+</details>
+
+<details>
+<summary><strong>B. Akar berulang: memotong atau menyentuh</strong></summary>
+
+**Catatan:** Di sekitar akar real r, faktor (x−r)^m menentukan perilaku tanda: jika m ganjil, tanda fungsi berubah dan grafik melintasi sumbu-x; jika m genap, tanda tidak berubah dan grafik menyentuh lalu kembali ke sisi semula. Perkalian faktor lain yang tidak nol di r dapat mengubah sisi atas/bawah, tetapi tidak mengubah aturan potong-versus-sentuh.
+
+**Brief:**
+- **Tujuan:** Pembaca memprediksi perilaku grafik pada akar polinomial berdasarkan multiplicitasnya.
+- **Poin bahasan:** tulis polinomial dalam faktor di sekitar r; m ganjil → tanda berbeda di kedua sisi, grafik memotong sumbu-x; m genap → tanda sama di kedua sisi, grafik menyentuh atau menyinggung lalu berbalik; besar pangkat memengaruhi kerataan lokal tetapi tidak memberi koordinat puncak tepat; faktor lain bernilai tak nol di sekitar r sehingga tanda lokalnya tetap; akar berulang dihitung satu titik potong, bukan beberapa titik.
+- **Definisi & notasi:** akar real; multiplicitas; perilaku potong dan sentuh.
+- **Rumus & prosedur:** f(x)=(x−r)^m q(x), q(r)≠0; paritas m menentukan perubahan tanda di r; prosedur: baca m → uji tanda di kiri/kanan → tandai potong atau sentuh.
+- **Contoh & latihan:** klasifikasikan akar untuk f(x)=(x−1)²(x+2); klasifikasikan g(x)=−(x+1)³(x−2)²; dari f(x)=(x−3)^4(x+1), tentukan akar yang grafiknya memotong dan yang menyentuh sumbu-x.
+- **Batas & asumsi:** akar dibahas pada faktor linear real; bentuk kurva dekat akar digambar kualitatif tanpa turunan.
+- **Keterkaitan:** menyambung multiplicitas akar Buku 05 dengan tabel tanda Bab 17B.
+
+</details>
+
+<details>
+<summary><strong>C. Menyusun tabel tanda polinomial</strong></summary>
+
+**Catatan:** Seluruh sumbu-x dibagi oleh akar real menjadi selang-selang; pada tiap selang tanda polinomial tetap, dan dapat ditentukan dari tanda koefisien utama serta perubahan pada akar ber-multiplicitas ganjil. Tabel tanda yang sama sekaligus memberi lokasi grafik di atas atau di bawah sumbu-x.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan tanda polinomial di setiap selang dan menghubungkannya dengan sketsa.
+- **Poin bahasan:** urutkan akar real berbeda pada garis bilangan; mulai dari selang paling kanan dengan tanda koefisien utama; bergerak ke kiri dan balik tanda hanya pada akar bermultiplicitas ganjil; akar genap mempertahankan tanda; nilai di akar sendiri nol; daerah tanda memeriksa bentuk sketsa; akar nonreal tidak membagi garis bilangan real.
+- **Definisi & notasi:** tabel tanda; selang antarakar; koefisien utama.
+- **Rumus & prosedur:** tanda selang → perbarui di setiap akar sesuai paritas multiplicitas; prosedur: akar terurut → tanda ujung → propagasikan → tandai nol.
+- **Contoh & latihan:** buat tabel tanda f(x)=−(x+1)³(x−2)²; buat tabel tanda p(x)=(x−1)²(x+2) dengan tanda awal positif; tentukan selang grafik tiap fungsi yang berada di bawah sumbu-x.
+- **Batas & asumsi:** semua akar real polinomial yang diperlukan telah diketahui atau diberikan melalui faktorisasi.
+- **Keterkaitan:** memakai Bab 17B dan akar polinomial Buku 05.
+
+</details>
+
+<details>
+<summary><strong>D. Sketsa polinomial tanpa turunan</strong></summary>
+
+**Catatan:** Bingkai ujung, akar, perilaku potong-sentuh, dan satu-dua nilai fungsi memberi cukup informasi untuk sketsa kualitatif yang konsisten. Data itu tidak selalu menentukan seluruh bentuk secara unik, sehingga lokasi puncak yang tidak diketahui tidak boleh dikarang dari beberapa titik contoh.
+
+**Brief:**
+- **Tujuan:** Pembaca membuat sketsa polinomial yang memenuhi arah ujung, akar, tanda, dan titik nilai yang diketahui.
+- **Poin bahasan:** urutan sketsa: arah ujung → akar dan multiplicitas → tanda tiap selang → titik potong-y atau titik data → sambungkan tanpa melanggar tanda; akar ganjil dilintasi, akar genap disentuh; nilai tambahan membatasi posisi kurva tetapi belum tentu menentukan semua lengkungan; tidak menyimpulkan jumlah puncak atau koordinat ekstrem dari informasi yang kurang; cocokkan kembali sketsa dengan tabel tanda.
+- **Definisi & notasi:** sketsa kualitatif; titik data; konsistensi tanda.
+- **Rumus & prosedur:** gabungkan arah ujung, akar, tanda selang, dan nilai f(a) → gambar kurva yang memenuhi semuanya → tandai bagian yang masih tidak diketahui.
+- **Contoh & latihan:** sketsa f(x)=−(x+2)(x−1)² dengan arah ujung, akar, dan f(0); sketsa g(x)=(x−1)²(x+2) dari faktor dan tanda; untuk h(x)=x⁴−4x², nyatakan informasi mana yang cukup untuk sketsa dan mana yang belum menentukan puncak secara eksak.
+- **Batas & asumsi:** tidak memakai turunan, limit, atau klaim ekstrem yang tidak didukung data.
+- **Keterkaitan:** mengintegrasikan grafik dasar Bab 3, akar Bab 4, dan polinomial Buku 05.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan grafik polinomial</strong></summary>
+
+**Catatan:** Lima butir terakhir meminta sketsa dari data yang berbeda: faktorisasi, derajat, tanda, atau titik nilai. Pembaca harus memisahkan hal yang dapat dipastikan dari hal yang hanya dapat diperkirakan agar sketsa tidak memberi kesan ketepatan yang tidak dimiliki.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun dan mengaudit sketsa polinomial dari informasi aljabar yang tersedia.
+- **Poin bahasan:** tentukan derajat dan tanda koefisien utama; tandai akar berbeda serta multiplicitas; susun tanda pada selang; gunakan titik nilai untuk posisi relatif; tandai dengan jelas bila letak puncak belum ditentukan; audit bahwa kurva tidak melanggar tanda pada selang mana pun.
+- **Definisi & notasi:** seluruh perangkat Bab 18; kriteria selesai: arah ujung, akar, tanda, dan batas informasi tertulis.
+- **Rumus & prosedur:** derajat/koefisien → akar/pangkat → tanda → titik diketahui → sketsa → audit.
+- **Contoh & latihan:** lima butir: (1) sketsa y=(x−1)²(x+2); (2) sketsa y=−(x+1)³(x−2)²; (3) tentukan tanda y=2x⁴−8x² pada selang yang dipisahkan akar; (4) gunakan f(0)=−2 untuk melengkapi sketsa f(x)=−(x+2)(x−1)²; (5) dari derajat dan akar saja, tulis dua informasi grafik yang pasti dan satu hal yang belum dapat dipastikan.
+- **Batas & asumsi:** seluruh fungsi polinomial real; tidak diminta lokasi ekstrem eksak.
+- **Keterkaitan:** menutup grafik polinomial; Bab 19 menggabungkan domain dan grafik akar-rasional.
+
+</details>
+</details>
