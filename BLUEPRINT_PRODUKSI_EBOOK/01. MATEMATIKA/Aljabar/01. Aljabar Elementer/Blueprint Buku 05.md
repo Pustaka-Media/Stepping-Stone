@@ -1383,3 +1383,191 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 15: Konjugat, modulus, dan pembagian bilangan kompleks</strong></summary>
+
+**Catatan:** Pembagian adalah satu-satunya operasi aritmetika yang belum dimiliki bilangan kompleks — dan pintasannya adalah benda simetris bernama konjugat: mengalikan pembilang dan penyebut dengan konjugat penyebut mengubah penyebut yang tadinya kompleks menjadi real murni (a² + b²), sehingga pembagian selalu berakhir sebagai bentuk a + bi biasa; modulus pun ikut terbangun dari keluarga yang sama.
+
+<details>
+<summary><strong>A. Konjugat dan identitas z·z̄</strong></summary>
+
+**Catatan:** Konjugat z = a + bi didefinisikan dengan membalik tanda bagian imaginer saja menjadi a − bi — dan seluruh kekuatannya terkumpul pada satu identitas: hasil kali sebuah bilangan dengan konjugatnya selalu real dan tidak negatif (a² + b²), inilah "penyihir" yang akan menetralkan bagian imaginer di setiap penyebut.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan konjugat dan memakai identitas hasil-kali-konjugat.
+- **Poin bahasan:** definisi: z = a + bi → z̄ = a − bi; sifat simetris: konjugat konjugat kembali z; (z̄)‾ = z; hasil kali: z·z̄ = a² + b² (bagian imaginer saling meniadakan, i² → −1); hasil selalu real dan ≥ 0; konjugat penjumlahan dan perkalian (ringan): (z₁ + z₂)‾ = z₁‾ + z₂‾; konjugat bilangan real = dirinya sendiri; kasus bilangan murni: (bi)‾ = −bi → hasil kali = b².
+- **Definisi & notasi:** konjugat bilangan kompleks (z̄); identitas norma-z.
+- **Rumus & prosedur:** rumus: z·z̄ = (a + bi)(a − bi) = a² + b²; prosedur tulis konjugat: ganti tanda bi (bukan a!).
+- **Contoh & latihan:** tulis konjugat: 4 − 7i; −2i; 3; hitung z·z̄ untuk z = 1 + i; buktikan langkah demi langkah: (2 + 3i)(2 − 3i) = 13; tunjukkan lebih dulu konjugat dari −5 + i, baru kalikan.
+- **Batas & asumsi:** a dan b real; konjugat hanya membalik tanda bagian imaginer.
+- **Keterkaitan:** memakai perkalian Bab 14E; berlanjut ke pembagian Bab 15C.
+
+</details>
+
+<details>
+<summary><strong>B. Modulus sebagai jarak</strong></summary>
+
+**Catatan:** Modulus |z| = √(a² + b²) adalah bentuk real dari sebuah bilangan kompleks — jika z dipandang sebagai titik (a, b) di bidang, modulusnya adalah jaraknya ke titik asal; dari definisi itu memancar sifat-sifat pembanding yang menggantikan perbandingan urutan yang tidak dimiliki bilangan kompleks.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung modulus dan memakainya sebagai pembanding alih-alih urutan.
+- **Poin bahasan:** definisi: |z| = √(a² + b²); sifat: |z| ≥ 0; |z| = 0 ⇔ z = 0; |z̄| = |z|; modulus real = nilai mutlak biasa (konsistensi!); sifat hasil kali: |z₁·z₂| = |z₁|·|z₂| (dibuktikan via (z₁z₂)(z₁z₂)‾ = z₁z₁‾·z₂z₂‾ — cukup dipakai); membandingkan dua kompleks lewat modulus (bukan lewat "lebih besar"); akar: |2 + 3i| = √13 (bukan 2 + 3).
+- **Definisi & notasi:** modulus bilangan kompleks; jarak ke asal.
+- **Rumus & prosedur:** rumus: |a + bi| = √(a² + b²); |z₁z₂| = |z₁||z₂|; prosedur: kotak bagian real + kotak bagian imaginer → jumlah → akar → sederhanakan.
+- **Contoh & latihan:** hitung: |3 − 4i|; |−5i|; |1 − i|; tentukan pasangan dengan modulus sama: 3 + 4i dan manakah −3 − 4i (bandingkan); selesaikan |z| = 5 dengan z = x + 3i (cari x real, awas tanda).
+- **Batas & asumsi:** perbandingan hanya pada nilai modulus; akar kuadrat real non-negatif.
+- **Keterkaitan:** menjawab kebutuhan pembanding Bab 14C; dasar rumus divisi (Bab 15C).
+
+</details>
+
+<details>
+<summary><strong>C. Pembagian lewat konjugat penyebut</strong></summary>
+
+**Catatan:** Seluruh teknik pembagian kompleks berdiri di atas satu kalimat: kalikan pembilang DAN penyebut dengan konjugat penyebut — penyebutnya berubah menjadi a² + b² yang real, lalu pecahan tinggal dibagi per bagian; tidak ada aturan lain, hanya ketelitian membagi dua suku bagian real dan bagian imaginer.
+
+**Brief:**
+- **Tujuan:** Pembaca membagi dua bilangan kompleks sampai bentuk a + bi yang rapi.
+- **Poin bahasan:** prosedur: (a + bi)/(c + di) → × (c − di)/(c − di) → penyebut jadi c² + d²; membagi SELURUH pembilang oleh penyebut real (dua-duanya!); kasus penyebut real murni → langsung tanpa konjugat; kasus hasil bagi berupa bilangan real (bagian imaginer bernilai nol) — sering muncul pada soal tertentu; pemeriksaan: hasil × penyebut asli = pembilang asli.
+- **Definisi & notasi:** pembagian kompleks; normalisasi penyebut.
+- **Rumus & prosedur:** rumus: (a + bi)/(c + di) = [(a + bi)(c − di)]/(c² + d²); prosedur: kali konjugat → ekspansi → bagikan per bagian → a + bi.
+- **Contoh & latihan:** hitung: (3 + 2i)/(1 − i); (5 − i)/(2i) (penyebut murni — konjugatnya); buktikan hasil bagi (4 + 2i)/(2 − 2i) berupa bilangan real; pemeriksaan balik: hasil kali ulang dengan penyebut awal.
+- **Batas & asumsi:** penyebut ≠ 0 (bila 0 → pecahan tak terdefinisi); seluruh hasil akhir a + bi.
+- **Keterkaitan:** memakai Bab 15A dan operasi Bab 14.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat terpadu konjugat dan modulus</strong></summary>
+
+**Catatan:** Sebelum bab ditutup, sifat-sifat dikumpulkan dalam satu tempat — konjugat menyebar ke jumlah dan hasil kali, modulus berpindah lewat hasil kali, dan z dengan |z| = 1 memenuhi z̄ = 1/z — semuanya dipakai bersama pada latihan akhir yang mencampur definisi, identitas, dan pembagian.
+
+**Brief:**
+- **Tujuan:** Pembaca memadukan konjugat, modulus, dan pembagian pada soal campuran.
+- **Poin bahasan:** ringkasan sifat: (z₁ + z₂)‾ = z₁‾ + z₂‾; (z₁z₂)‾ = z₁‾z₂‾; |z₁z₂| = |z₁||z₂|; kasus |z| = 1 → z·z̄ = 1 → z̄ = 1/z (dipakai, bukan dihafal); menebak sifat hasil sebelum dihitung penuh (real atau imaginer); verifikasi selalu: hasil × penyebut; menutup butir dengan bentuk a + bi atau simpulan real.
+- **Definisi & notasi:** kumpulan sifat konjugat-modulus; kasus satu-modulus.
+- **Rumus & prosedur:** rumus: (z₁ + z₂)‾ = z₁‾ + z₂‾; (z₁z₂)‾ = z₁‾z₂‾; |z| = 1 ⇔ z·z̄ = 1; prosedur soal campuran: kenali sifat → pilih jalan terpendek → eksekusi → verifikasi.
+- **Contoh & latihan:** tanpa hitung penuh: tebak bagian real/imaginer dari (1 + i)²/(2i)² — lalu buktikan; buktikan: (z₁/z₂)‾ = z₁‾/z₂‾ untuk satu contoh bilangan; hitung penuh: (1 + 2i)/(3 − i) + (2 − i)‾; selesaikan: z·z̄ = 13 dengan Im z = −2 (ada dua solusi — catat keduanya).
+- **Batas & asumsi:** seluruh sifat berlaku untuk bilangan kompleks mana pun; pembagian butir divalidasi ulang.
+- **Keterkaitan:** menutup alat; Bab 16 memakai seluruh ini pada teorema dasar.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan konjugat, modulus, pembagian</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir latihan yang menuntut seluruh alat sekaligus — menulis konjugat, menghitung modulus, membagi lewat konjugat, dan menyimpulkan sifat hasil — dengan satu kebiasaan yang tidak boleh dilepas pada tiap butir: menata bentuk akhir sebagai a + bi atau real, lalu memeriksa kembali lewat hasil-kali-balik.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir campuran konjugat-modulus-pembagian dengan verifikasi.
+- **Poin bahasan:** urutan per butir: kenali apa yang ditanya (konjugat, modulus, bagi, atau sifat) → jalankan alatnya → tulis bentuk akhir → verifikasi bila ada pembagian; titik rawan: membagi hanya satu suku pembilang; lupa bahwa penyebut hasil bagi harus real; membandingkan kompleks langsung tanpa modulus; menyiapkan jawaban: a + bi, real, atau nilai √ — sesuai butir.
+- **Definisi & notasi:** seluruh perangkat Bab 15; kriteria selesai: bentuk akhir tepat + verifikasi lulus.
+- **Rumus & prosedur:** prosedur: pilih alat → eksekusi → bentuk akhir → verifikasi hasil × penyebut.
+- **Contoh & latihan:** enam butir: (1) tulis konjugat dan modulus dari −7 + 24i (modulusnya bernilai bulat — buktikan lewat hitungan); (2) hitung (8 + 6i)/(3 − i) sampai a + bi; (3) buktikan (1 + i)/(1 − i) bernilai imajiner murni; (4) bila z = 2 − i, hitung z̄ + 1/z; (5) bandingkan mana yang lebih besar: |3 − 4i| atau |1 + 7i| (tentukan lewat nilai modulusnya); (6) cari bilangan z yang memenuhi z‾ = 3 − 2i, lalu hitung konjugat dari hasilnya.
+- **Batas & asumsi:** penyebut ≠ 0; perbandingan besar-kecil hanya lewat modulus.
+- **Keterkaitan:** menutup alat kompleks; Bab 16 memakai konsep ini pada teorema dasar.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 16: Teorema dasar polinomial</strong></summary>
+
+**Catatan:** Inilah janji yang sudah lama disiapkan: setiap persamaan polinomial derajat minimal 1 SELALU memiliki penyelesaian di bilangan kompleks — teorema dasar polinomial mengubah "mencari akar" dari perburuan yang bisa gagal menjadi kepastian jumlah: derajat n berarti tepat n akar di kompleks, dihitung dengan pengulangan; seluruh buku kini berdiri di atas pernyataan ini.
+
+<details>
+<summary><strong>A. Pernyataan teorema dan maknanya</strong></summary>
+
+**Catatan:** Teorema dasar dinyatakan apa adanya — P(x) berkoefisien kompleks, derajat minimal 1, maka minimal ada satu akar kompleks — beserta tiga pembacaan yang sering tertukar: yang dijamin adalah keberadaan (bukan kelengkapan daftar), akarnya kompleks (bukan tentu nyata), dan berlaku tanpa syarat tambahan apa pun pada koefisiennya.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatakan teorema dasar polinomial dan menafsirkannya tanpa menambah-nambah.
+- **Poin bahasan:** pernyataan: setiap polinomial derajat ≥ 1 atas kompleks memiliki setidaknya satu akar kompleks; "minimal satu" → kelengkapan lewat pengulangan (Bab 16B); domain: koefisien boleh apa pun (real maupun kompleks) — sepanjang derajat ≥ 1; contoh penutup: x² + 1 = 0 kini punya penyelesaian; contoh di luar syarat teorema: konstanta non-nol (derajat 0) tidak punya akar, dan konstanta nol — keduanya di luar klausul derajat ≥ 1; teorema tidak menyediakan rumus mencari — hanya menjamin (Bab 17–18 mengisi jalannya).
+- **Definisi & notasi:** teorema dasar polinomial; jaminan keberadaan vs prosedur pencarian.
+- **Rumus & prosedur:** rumus: deg P ≥ 1 (atas ℂ) ⇒ ∃ r ∈ ℂ : P(r) = 0; prosedur pemakaian: identifikasi derajat → pastikan ≥ 1 → simpulkan keberadaan minimal satu akar.
+- **Contoh & latihan:** nyatakan keberadaan akar untuk: x⁵ − 3x² + 7x − 1; x² + 16; (x² + 4)³; sebutkan contoh polinomial yang di luar syarat teorema (deg 0) dan alasan pengecualiannya.
+- **Batas & asumsi:** teorema memberi KEBERADAAN, bukan lokasi; penyelesaian yang dimaksud di bilangan kompleks.
+- **Keterkaitan:** memenuhi tuntutan FTA yang dibangkitkan Bab 14A.
+
+</details>
+
+<details>
+<summary><strong>B. Bentuk hasil kali penuh di atas C</strong></summary>
+
+**Catatan:** Dari "minimal satu akar", keseluruhan bentuk polinomial terungkap dengan memutar ulang: keluarkan faktor linear (x − r₁), sisanya derajat lebih rendah yang juga berakar, ulangi — dan setelah n kali, terbit bentuk kanonik P(x) = a(x − r₁)…(x − rₙ): satu identitas tunggal yang menyimpan seluruh informasi tentang P, dari koefisien sampai akar.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan bentuk hasil-kali-penuh dan membaca kembali data P dari bentuk itu.
+- **Poin bahasan:** penurunan berputar: akar → bagi → sisanya juga berakar → sampai konstanta; bentuk akhir: P(x) = a(x − r₁)(x − r₂)…(x − rₙ), n = derajat, a = koefisien pimpinan; membaca ulang: Σ akar = −koefisien xⁿ⁻¹/a (Vieta Bab 7 kini untuk SEMUA polinomial); pengulangan diijinkan: r boleh sama (faktor berpangkat); pemeriksaan: n faktor linear × derajat n, konstanta a·(−r₁)… cocok.
+- **Definisi & notasi:** bentuk kanonik kompleks; akar berpengulangan.
+- **Rumus & prosedur:** rumus: P(x) = a·∏(x − rᵢ), i = 1…n; rumus Vieta: Σrᵢ = −aₙ₋₁/aₙ; prosedur: tulis bentuk → samakan pimpinan → (opsional) tarik koefisien via Vieta.
+- **Contoh & latihan:** tulis P berderajat 3 dengan pimpinan 2 dan akar 1, −3, −3; dari P = −(x − 1)(x − 2)² tulis koefisien x-nya tanpa mengembangkan penuh; selesaikan: akar-akar x³ − 6x² + 11x − 6 (kini dijamin lengkap — cocokkan daftar kandidat Bab 12).
+- **Batas & asumsi:** seluruh akar dihitung di atas ℂ; real adalah bagian khususnya.
+- **Keterkaitan:** memakai pembagian Bab 6 dan Vieta Bab 7 pada domain luas.
+
+</details>
+
+<details>
+<summary><strong>C. Jumlah akar sama dengan derajat (dengan pengulangan)</strong></summary>
+
+**Catatan:** Konsekuensi yang paling sering dipakai: derajat n menghitung akar di atas kompleks TEPAT n kali — pengulangan ikut terhitung — sehingga "sisa akar" selalu bisa dihitung bahkan ketika sebagian akarnya belum terlihat bentuknya; bab ini melatih aritmetika sisa-akar itu.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung sisa jumlah-akar dengan memakai derajat sebagai anggaran.
+- **Poin bahasan:** anggaran: total akar ℂ = derajat (dengan multiplicitas); dikurangi: yang sudah ditemukan (dihitung sesuai pangkatnya) → sisanya jumlah akar belum diketahui; mengapa "belum ditemukan" ≠ "tidak ada" (kebalikan bacaan keliru); kasus kubik: satu akar nyata ditemukan → dua sisanya masih terjamin di ℂ; menghitung berpasangan untuk non-real (BAB 17 memberi buktinya — di sini hanya anggaran); menutup: penulisan jumlah akar selalu dengan kalimat "di atas kompleks, berpengulangan".
+- **Definisi & notasi:** anggaran akar; sisa akar; multiplicitas ikut terhitung.
+- **Rumus & prosedur:** rumus: n = Σ pangkat seluruh akar; sisa = n − Σ yang sudah diketahui; prosedur: derajat → daftar yang diketahui + pangkatnya → hitung sisa.
+- **Contoh & latihan:** derajat 5 dengan akar 2 dan −1 (masing-masing pangkat 1) diketahui → berapa akar tersisa di ℂ; kubik dengan satu pangkat ganda (x − 3)² → bagaimana anggaran tiga slot terpakai; dari bentuk kanonik P = 4(x − i)(x + i)(x − 1)(x + 2) → sebutkan derajat dan jumlah seluruh akarnya.
+- **Batas & asumsi:** hitungan di atas ℂ; klaim "berapa yang NYATA" → Bab 17 (pasangan).
+- **Keterkaitan:** menutup aritmetika derajat-akar Bab 7D ke domain kompleks.
+- **Kesalahan umum:** membaca anggaran derajat sebagai jumlah akar nyata — derajat 5 menghitung 5 akar di atas kompleks berpengulangan, dan kuadrat dengan D < 0 ikut mengisi dua slot-nya; "sisa 3 akar" berarti tiga slot di ℂ, bukan tiga akar nyata yang tersembunyi.
+
+</details>
+
+<details>
+<summary><strong>D. "Tanpa akar nyata" bukan "tanpa akar"</strong></summary>
+
+**Catatan:** Selama tujuh bab terakhir, simpulan "x² + 1 = 0 tidak punya penyelesaian" selalu dipahami dalam lingkup nyata — teorema dasar memaksa simpulan itu ditulis ulang: penyelesaiannya ADA, hanya tidak real; subbab membedakan dua kalimat simpulan yang sering tertukar itu beserta konsekuensinya pada bentuk faktorisasi.
+
+**Brief:**
+- **Tujuan:** Pembaca menulis simpulan akar dengan lingkup yang tepat: nyata vs kompleks.
+- **Poin bahasan:** dua kalimat: "tanpa akar nyata" (saat D < 0 atau kuadrat real tidak bernilai 0) vs "tanpa akar" (satu-satunya yang mustahil bagi deg ≥ 1 di ℂ); konsekuensi faktor: kuadrat D < 0 tetap terfaktor di ℂ menjadi dua faktor linear (Bab 17 memberi wujudnya); membandingkan: x² + 1 = 0 (ℂ: dua akar) vs 0 = 0 derajat di luar syarat; menyesuaikan kesimpulan buku: kriteria berhenti faktorisasi REAL Bab 11D tidak berubah — hanya makna "akhir" yang kini diketahui punya lanjutan; menjaga kalimat: "faktor tak terfaktor" selalu dilanjutkan "di real".
+- **Definisi & notasi:** simpulan lingkup-nyata; simpulan lingkup-kompleks.
+- **Rumus & prosedur:** rumus: D < 0 (kuadrat real) ⇒ 0 akar real, 2 akar kompleks (pengulangan menurut pangkat); prosedur: tentukan domain dulu → pilih simpulan → tulis lingkupnya.
+- **Contoh & latihan:** tulis simpulan yang benar untuk: x² + 9 = 0 (dua versi); (x² + 4)² = 0 (berapa akar kompleks berpengulangan — berapa real); x⁴ + 5x² + 6 = 0 (faktorkan kuadratik lebih dulu — berapa total akar, berapa yang real).
+- **Batas & asumsi:** pernyataan "tanpa akar" saja tidak pernah ditulis untuk deg ≥ 1 di ℂ.
+- **Keterkaitan:** menyambung Bab 11D dengan Bab 17.
+
+</details>
+
+<details>
+<summary><strong>E. Penggunaan langsung: membaca soal teorema</strong></summary>
+
+**Catatan:** Latihan teorema dasar rata-rata tidak meminta bukti, melainkan pembacaan: dari data derajat dan sebagian akar yang tersurat, berapa slot masih kosong, kapan keberadaan akar dapat langsung dinyatakan, dan kapan soal menuntut fakta pasangan (non-real) yang baru dibuktikan berikutnya — kemampuan membedakan tiga hal itulah isi subbab ini.
+
+**Brief:**
+- **Tujuan:** Pembaca menjawab soal-soal pembacaan teorema dengan pernyataan yang lingkupnya tepat.
+- **Poin bahasan:** soal "buktikan akar ada" → derajat ≥ 1 → selesai dengan pernyataan teorema; soal "jumlah akar tersisa" → anggaran Bab 16C; soal "berapa real" → menahan diri sampai Bab 17 (atau gunakan keterangan eksplisit); soal bentuk kanonik → Bab 16B; perangkap: menjawab "nol akar" untuk D < 0 (bacaan lingkup nyata-keliru); mengecek tiga komponen jawaban: lingkup, jumlah, pengulangan.
+- **Definisi & notasi:** soal pembacaan teorema; komponen jawaban: lingkup + jumlah + pengulangan.
+- **Rumus & prosedur:** rumus: jawaban = (lingkup) + (jumlah akar) + (pengulangan bila ada); prosedur: identifikasi yang ditanyakan → cocokkan ke A/B/C/D → tulis dengan lingkup eksplisit.
+- **Contoh & latihan:** jawablah: (1) x⁷ − 4x³ + x − 9 = 0 — berapa penyelesaian di ℂ; (2) berapa yang pasti nyata (dari data: tidak ada) — tulis jawaban amannya; (3) dengan (x − 2)³ membagi P derajat 6 → berapa akar tersisa; (4) nyatakan bahwa (x² + 1)¹⁰ tetap punya akar meski tiap faktor D-nya negatif.
+- **Batas & asumsi:** jawaban soal (2) memakai bahasa "dijamin ada di ℂ, jumlah nyata menunggu Bab 17".
+- **Keterkaitan:** gerbang menuju kaitan pasangan konjugat.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan teorema dasar</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir latihan — menyatakan keberadaan, menurunkan bentuk kanonik, menghitung anggaran akar, dan menulis simpulan lingkup yang tepat — semuanya dengan disiplin yang sama: setiap jawaban menyebut lingkupnya (real atau kompleks) dan setiap pengulangan dihitung.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai teorema dasar pada enam situasi campuran tanpa tertukar lingkup.
+- **Poin bahasan:** rangkaian per butir: pastikan deg ≥ 1 → nyatakan keberadaan → (bila perlu) bentuk kanonik → anggaran derajat → lingkup simpulan; konsistensi derajat vs jumlah akar pada tiap butir; verifikasi bentuk kanonik lewat konstanta dan pimpinan; simpulan "tanpa akar nyata" selalu dengan tanda kutip lingkup; menahan klaim pasangan non-real sampai buktinya (Bab 17).
+- **Definisi & notasi:** seluruh perangkat Bab 16; kriteria selesai: lingkup jelas + anggaran cocok + bentuk konsisten.
+- **Rumus & prosedur:** prosedur per butir: syarat teorema → eksekusi (bentuk/anggaran) → tulis simpulan → verifikasi.
+- **Contoh & latihan:** enam butir: (1) nyatakan keberadaan akar untuk x⁴⁰ + 2x + 1; (2) tulis bentuk kanonik berderajat 4 dengan pimpinan −2 dan akar 0, 1, i, −i (cocokkan Vieta singkat); (3) derajat 6, tiga akar nyata diketahui berpangkat 1 → jumlah tersisa di ℂ; (4) benar atau salah: "persamaan derajat 2 selalu punya akar nyata" — koreksi lingkupnya; (5) hitung anggaran dari (x − 1)⁴ membagi P derajat 7; (6) untuk P = 3(x + 2)(x² + 9): sebutkan seluruh akar di ℂ beserta pangkatnya lalu tutup dengan jumlah = derajat.
+- **Batas & asumsi:** seluruh jawaban atas ℂ kecuali dinyatakan lain; belum memakai kaitan pasangan (Bab 17).
+- **Keterkaitan:** menutup teorema; Bab 17 memberi struktur akar non-real.
+
+</details>
+</details>
