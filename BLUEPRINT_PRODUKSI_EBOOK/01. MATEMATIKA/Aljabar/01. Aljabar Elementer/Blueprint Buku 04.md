@@ -14,7 +14,8 @@
 - **Tujuan:** Pembaca mengenali pertidaksamaan dari tanda-tandanya, menyebut bagian-bagiannya, dan merumuskan pertanyaannya.
 - **Poin bahasan:** empat tanda: <, >, ≤, ≥; sisi kiri dan kanan seperti persamaan; membedakan persamaan (=) dari pertidaksamaan; yang dicari: rentang/daftar nilai, bukan akar tunggal; membaca pertidaksamaan dengan bahasa lisan ("x lebih kecil dari…", "tidak lebih dari…" → ≥).
 - **Definisi & notasi:** pertidaksamaan — kalimat bersisi dengan tanda ketidaksetaraan; tanda ketidaksetaraan — <, >, ≤, ≥; rentang penyelesaian — kumpulan seluruh nilai yang memenuhi.
-- **Rumus & prosedur:** prosedur membaca: sebutkan sisi kiri → tanda → sisi kanan → rumuskan pertanyaan (rentang apa yang dicari); latihan: tulis ulang "bilangan kurang dari 7" dan "hasil bagi tidak kurang dari 2" sebagai notasi.
+- **Rumus & prosedur:** prosedur membaca: sebutkan sisi kiri → tanda → sisi kanan → rumuskan pertanyaan (rentang apa yang dicari).
+- **Contoh & latihan:** tulis ulang sebagai notasi pertidaksamaan: "bilangan kurang dari 7"; "hasil bagi tidak kurang dari 2"; "x lebih kecil dari −3" — satu tanda tepat untuk tiap kalimat.
 - **Batas & asumsi:** seluruh buku bekerja pada bilangan real; pertidaksamaan dua variabel tidak diangkat (Bab 18).
 - **Keterkaitan:** gerbang langsung dari persamaan buku sebelumnya.
 
