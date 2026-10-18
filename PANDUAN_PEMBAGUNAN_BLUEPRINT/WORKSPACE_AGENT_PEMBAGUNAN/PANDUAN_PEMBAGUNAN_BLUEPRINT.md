@@ -11,6 +11,7 @@ Catatan penamaan 2026-10-16: folder `PANDUAN_MENULIS_BLUEPRINT/` beserta berkas 
 Catatan aturan jumlah 2026-10-18: atas Perintah Operator, aturan lama jumlah bab dan subbab DIHAPUS dan diganti: Pasal 6 mensyaratkan 18–24 bab per buku dengan jumlah yang wajib bervariasi antar buku (tidak boleh seragam); Pasal 7 mensyaratkan 5–7 subbab per bab dengan jumlah yang wajib bervariasi antar bab (tidak boleh seragam); setiap subbab wajib mempunyai tepat 1 Brief.
 
 Catatan label Brief 2026-10-18: daftar sepuluh komponen Brief lama DIHAPUS dan diganti delapan label Pasal 8 dengan urutan tetap — tujuh label inti (Tujuan, Poin bahasan, Definisi & notasi, Rumus & prosedur, Contoh & latihan, Batas & asumsi, Keterkaitan) selalu tampil, dan label Kesalahan umum diisi hanya bila ada miskonsepsi khas topik.
+Catatan struktur 2026-10-19: setiap buku memakai satu H2 `## Daftar Bab Buku NN` tepat setelah H1; seluruh Bab berada di bagian H2 sebagai toggle di Logseq. Blueprints Aljabar Buku 01–06 diselaraskan dengan aturan ini.
 
 <details>
 <summary><strong>1. IDENTITAS PERAN DAN TANGGUNG JAWAB</strong></summary>
@@ -102,29 +103,30 @@ Jika file tidak dapat diakses, nyatakan keterbatasannya. Jangan menyamarkan asum
 <details>
 <summary><strong>A. Ketentuan Layout Global Blueprint (WAJIB)</strong></summary>
 
-Seluruh file Blueprint dalam repository wajib memakai pola layout yang ditetapkan Operator pada 2026-10-16. Pola ini menggantikan pola lama yang memakai bagian teratas `DAFTAR JUDUL EBOOK` dan pembungkus toggle per buku.
+Seluruh file Blueprint dalam repository wajib memakai pola layout yang ditetapkan Operator pada 2026-10-16, dengan koreksi struktur H2 pada 2026-10-19. Pola ini menggantikan bagian teratas `DAFTAR JUDUL EBOOK` serta susunan lama yang langsung menempatkan Bab setelah judul buku.
 
 Pola wajib, berurutan dari atas ke bawah:
 
 1. Judul buku sebagai heading tingkat-1, yaitu baris pertama berkas, ditulis `# <judul buku>`.
-2. Langsung Bab 1. Tidak boleh ada apa pun di antara judul buku dan Bab pertama: tidak ada bagian `DAFTAR JUDUL EBOOK`, tidak ada pembungkus `Buku NN:`, dan tidak ada metadata buku.
-3. Setiap Bab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `Bab N: judul bab`.
-4. Di bawah judul Bab ada tepat satu paragraf `**Catatan:**`.
-5. Langsung Subbab. Setiap Subbab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `X. judul subbab`, dengan X huruf A sampai Z.
-6. Di bawah judul Subbab ada tepat satu paragraf `**Catatan:**`, lalu `**Brief:**` dengan delapan label Pasal 8 dalam urutan yang tetap: tujuh label inti selalu tampil, dan label kedelapan (Kesalahan umum) hanya ditulis bila ada miskonsepsi khas topik.
-7. Sesudah Subbab terakhir toggle Bab ditutup, dan sesudah Bab terakhir tidak ada penutup buku maupun pemisah.
+2. Tepat setelah judul buku, tulis satu heading tingkat-2 (H2) dengan sintaks Markdown/Logseq persis `## Daftar Bab Buku NN`. `NN` adalah nomor buku dua digit yang sama dengan nomor pada nama berkas. Tidak ada metadata atau teks lain di antara judul buku dan H2.
+3. H2 tersebut menjadi bagian induk/toggle tingkat buku di Logseq. Semua Bab, dari Bab 1 sampai Bab terakhir, berada di dalam bagian H2 tersebut; tidak boleh ada Bab di luar bagian itu atau pembungkus toggle buku tambahan.
+4. Setiap Bab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `Bab N: judul bab`.
+5. Di bawah judul Bab ada tepat satu paragraf `**Catatan:**`.
+6. Langsung Subbab. Setiap Subbab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `X. judul subbab`, dengan X huruf A sampai Z.
+7. Di bawah judul Subbab ada tepat satu paragraf `**Catatan:**`, lalu `**Brief:**` dengan delapan label Pasal 8 dalam urutan yang tetap: tujuh label inti selalu tampil, dan label kedelapan (Kesalahan umum) hanya ditulis bila ada miskonsepsi khas topik.
+8. Sesudah Subbab terakhir, toggle Bab ditutup. Semua Bab tetap menjadi isi bagian H2; sesudah Bab terakhir tidak ada penutup buku maupun pemisah.
 
 Ketentuan turunan:
 
-8. Satu berkas memuat satu buku. Nomor buku tidak ditulis di dalam berkas; nomor itu dibaca dari nama berkas `Blueprint Buku NN.md`.
-9. Berkas warisan yang masih memuat lebih dari satu buku memakai heading tingkat-2 `## <judul buku>` untuk tiap buku dan memisahkan buku dengan `---`. Berkas semacam itu wajib dipecah menjadi berkas per-buku begitu isinya disentuh.
-10. `Catatan` bab dibangun oleh Executor dan diaudit Auditor. Ia bukan salinan mekanis dari field lain, dan bukan tempelan tiga field lama.
-11. Pada saat aturan ini ditetapkan `Catatan` subbab boleh kosong sementara, karena isinya memang belum pernah ada di pola lama. Jumlah yang masih kosong wajib dilaporkan setiap ronde sampai terisi seluruhnya. Kekosongan sementara ini dicatat sebagai WARN, bukan ERROR, dan tidak boleh dipakai sebagai alasan menunda pengisian.
-12. Metadata buku yang lama, yaitu Fokus, Level, Posisi dalam seri, Prasyarat, Jalur inti dan pengayaan, Tujuan buku, Cakupan, Batas cakupan, Hasil belajar, dan Pola evaluasi, tidak dirender lagi tetapi tidak dibuang: ia tetap disimpan di spec JSON supaya tidak ada isi yang hilang.
-13. Field bab yang lama, yaitu Fokus bab, Capaian bab, dan Batas bab, juga tidak dirender lagi dan tetap tersimpan di spec sebagai bahan membangun `Catatan`.
-14. Aturan lama Bagian 3A, yaitu keharusan satu bagian teratas bernama persis `DAFTAR JUDUL EBOOK` beserta larangan bagian teratas lain, DICABUT dan diganti dengan ketentuan ini atas Perintah Operator 2026-10-16.
-15. Pasal 5 tentang minimum 12 buku per file DICABUT pada tanggal yang sama karena bertentangan dengan butir 8. Ketentuan jumlah bab dan subbab diatur ulang atas Perintah Operator 2026-10-18: Pasal 6 mensyaratkan 18–24 bab per buku yang bervariasi antar buku, dan Pasal 7 mensyaratkan 5–7 subbab per bab yang bervariasi antar bab beserta tepat 1 Brief per subbab. Ketentuan lama kedua Pasal itu, yaitu minimum 15 bab per buku dan minimum 5 subbab tanpa batas atas, sudah dihapus.
-16. Penulisan ke berkas target tetap wajib lewat `python3 -m blueprint_tools run`. Menulis Markdown tangan ke berkas target tetap terlarang, dan melonggarkan kode validator tetap terlarang.
+9. Satu berkas memuat satu buku. Nomor pada H2 `Daftar Bab Buku NN` wajib sama dengan nomor pada nama berkas `Blueprint Buku NN.md`.
+10. Berkas warisan yang masih memuat lebih dari satu buku memakai heading tingkat-2 `## <judul buku>` untuk tiap buku dan memisahkan buku dengan `---`. Berkas semacam itu wajib dipecah menjadi berkas per-buku begitu isinya disentuh.
+11. `Catatan` bab dibangun oleh Executor dan diaudit Auditor. Ia bukan salinan mekanis dari field lain, dan bukan tempelan tiga field lama.
+12. Pada saat aturan ini ditetapkan `Catatan` subbab boleh kosong sementara, karena isinya memang belum pernah ada di pola lama. Jumlah yang masih kosong wajib dilaporkan setiap ronde sampai terisi seluruhnya. Kekosongan sementara ini dicatat sebagai WARN, bukan ERROR, dan tidak boleh dipakai sebagai alasan menunda pengisian.
+13. Metadata buku yang lama, yaitu Fokus, Level, Posisi dalam seri, Prasyarat, Jalur inti dan pengayaan, Tujuan buku, Cakupan, Batas cakupan, Hasil belajar, dan Pola evaluasi, tidak dirender lagi tetapi tidak dibuang: ia tetap disimpan di spec JSON supaya tidak ada isi yang hilang.
+14. Field bab yang lama, yaitu Fokus bab, Capaian bab, dan Batas bab, juga tidak dirender lagi dan tetap tersimpan di spec sebagai bahan membangun `Catatan`.
+15. Aturan lama Bagian 3A yang mewajibkan bagian teratas `DAFTAR JUDUL EBOOK` dan susunan yang langsung menempatkan Bab setelah H1 DICABUT; aturan tersebut diganti dengan satu H2 `Daftar Bab Buku NN` yang menaungi seluruh Bab, atas koreksi Operator 2026-10-19.
+16. Pasal 5 tentang minimum 12 buku per file DICABUT pada 2026-10-16 karena bertentangan dengan butir 9. Ketentuan jumlah bab dan subbab diatur ulang atas Perintah Operator 2026-10-18: Pasal 6 mensyaratkan 18–24 bab per buku yang bervariasi antar buku, dan Pasal 7 mensyaratkan 5–7 subbab per bab yang bervariasi antar bab beserta tepat 1 Brief per subbab. Ketentuan lama kedua Pasal itu, yaitu minimum 15 bab per buku dan minimum 5 subbab tanpa batas atas, sudah dihapus.
+17. Penulisan ke berkas target tetap wajib lewat `python3 -m blueprint_tools run`. Menulis Markdown tangan ke berkas target tetap terlarang, dan melonggarkan kode validator tetap terlarang.
 
 </details>
 
@@ -132,7 +134,7 @@ Ketentuan turunan:
 <details>
 <summary><strong>B. Jumlah Buku per File (Pasal 5) - DICABUT</strong></summary>
 
-PASAL INI DICABUT atas Perintah Operator 2026-10-16, dan pencabutannya ditegaskan sebagai satu teks normatif oleh putusan Operator atas perkara P-2 laporan audit enam lensa ronde 12 tanggal 2026-10-17. Pasal ini tidak berlaku lagi. Satu berkas kini memuat satu buku, sebagaimana ditetapkan Bagian 3A butir 8. Teks di bawah ini disimpan apa adanya sebagai catatan sejarah, bukan sebagai ketentuan. Pemeriksaannya juga sudah dikeluarkan dari `validate.py`, sehingga berkas satu buku tidak lagi membawa peringatan jumlah buku di bawah minimum.
+PASAL INI DICABUT atas Perintah Operator 2026-10-16, dan pencabutannya ditegaskan sebagai satu teks normatif oleh putusan Operator atas perkara P-2 laporan audit enam lensa ronde 12 tanggal 2026-10-17. Pasal ini tidak berlaku lagi. Satu berkas kini memuat satu buku, sebagaimana ditetapkan Bagian 3A butir 9. Teks di bawah ini disimpan apa adanya sebagai catatan sejarah, bukan sebagai ketentuan. Pemeriksaannya juga sudah dikeluarkan dari `validate.py`, sehingga berkas satu buku tidak lagi membawa peringatan jumlah buku di bawah minimum.
 
 Ketentuan lama yang sudah tidak berlaku: setiap file blueprint wajib mempunyai minimal 12 buku.
 
@@ -256,28 +258,28 @@ Jangan menebak sintaks toggle berdasarkan ingatan, format dari platform lain, at
 
 Secara konseptual, struktur wajib terdiri atas:
 
-- Toggle tingkat buku.
-  - Metadata dan ruang lingkup buku.
-  - Toggle tingkat bab.
-    - Metadata bab.
-    - Toggle tingkat subbab.
-      - Brief subbab.
-      - Materi instruksional yang relevan, jika memang menjadi bagian file blueprint.
+- Heading tingkat-1: judul buku.
+  - Heading tingkat-2 `## Daftar Bab Buku NN`: bagian induk/toggle buku di Logseq, dengan NN cocok dengan nama berkas.
+    - Toggle tingkat bab.
+      - Catatan bab.
+      - Toggle tingkat subbab.
+        - Catatan dan Brief subbab.
+        - Materi instruksional yang relevan, jika memang menjadi bagian file blueprint.
 
-Struktur aktual, tag pembuka dan penutup, penempatan metadata, serta indentasi harus mengikuti file referensi yang telah disetujui.
+Heading H2 menampung semua Bab dalam satu buku. Setiap Bab tetap berupa toggle mandiri; jangan menambahkan toggle HTML pembungkus buku di sekeliling bagian H2. Struktur aktual, tag pembuka dan penutup Bab/Subbab, penempatan Catatan dan Brief, serta indentasi harus mengikuti file referensi yang telah disetujui.
 
 Ketentuan:
 
-1. Setiap buku harus mempunyai toggle tersendiri.
-2. Setiap bab harus menjadi anak dari buku yang benar.
-3. Setiap subbab harus menjadi anak dari bab yang benar.
-4. Brief harus ditempatkan langsung pada subbab yang sesuai.
-5. Tidak boleh ada bab yang berada di luar toggle buku.
-6. Tidak boleh ada subbab yang berada di luar toggle bab.
-7. Tidak boleh ada toggle yang tidak memiliki penutup yang sesuai.
-8. Tidak boleh ada toggle yang menelan konten dari buku atau bab lain.
+1. Setiap berkas buku harus mempunyai tepat satu H2 `## Daftar Bab Buku NN` yang nomor NN-nya cocok dengan nama berkas.
+2. Semua Bab harus berada di dalam bagian H2 buku yang benar dan berurutan; tidak boleh ada Bab di luar H2.
+3. Setiap Bab harus menjadi toggle mandiri di bawah H2 buku yang benar.
+4. Setiap Subbab harus menjadi anak dari Bab yang benar.
+5. Catatan dan Brief harus ditempatkan langsung pada unit yang sesuai.
+6. Tidak boleh ada Subbab yang berada di luar toggle Bab.
+7. Tidak boleh ada toggle Bab atau Subbab yang tidak memiliki penutup yang sesuai.
+8. Tidak boleh ada toggle yang menelan konten dari Bab lain.
 9. Tidak boleh ada penggunaan struktur berbeda tanpa alasan dan persetujuan.
-10. Semua toggle harus konsisten dari awal sampai akhir file.
+10. Semua heading dan toggle harus konsisten dari awal sampai akhir file.
 
 </details>
 
@@ -757,13 +759,13 @@ Bedakan dengan jelas antara pekerjaan yang selesai, pekerjaan yang direncanakan,
 <details>
 <summary><strong>A. Pemeriksaan Struktural (Pasal 30)</strong></summary>
 
-- [ ] Satu berkas memuat satu buku dan nomor bukunya dibaca dari nama berkas `Blueprint Buku NN.md` (Bagian 3A butir 8); Pasal 5 tentang minimal 12 buku per file sudah dicabut sehingga tidak ada ambang jumlah buku per file.
+- [ ] Satu berkas memuat satu buku dan nomor bukunya dibaca dari nama berkas `Blueprint Buku NN.md` (Bagian 3A butir 9); Pasal 5 tentang minimal 12 buku per file sudah dicabut sehingga tidak ada ambang jumlah buku per file.
 - [ ] Setiap buku mempunyai 18–24 bab, dengan jumlah bab berbeda antar buku (tidak seragam).
 - [ ] Setiap bab mempunyai 5–7 subbab, dengan jumlah subbab bervariasi antar bab (tidak seragam).
 - [ ] Setiap subbab mempunyai tepat 1 Brief tersendiri.
-- [ ] Setiap buku menggunakan toggle yang benar.
-- [ ] Setiap bab berada dalam toggle buku yang tepat.
-- [ ] Setiap subbab berada dalam toggle bab yang tepat.
+- [ ] Setiap buku memiliki tepat satu H2 `## Daftar Bab Buku NN` yang cocok dengan nomor pada nama berkas.
+- [ ] Semua Bab berada di dalam bagian H2 tersebut dan masing-masing berupa toggle mandiri.
+- [ ] Setiap subbab berada dalam toggle Bab yang tepat.
 - [ ] Semua toggle memiliki pembuka dan penutup yang benar.
 - [ ] Penomoran buku, bab, dan subbab konsisten.
 - [ ] Tidak ada konten yang keluar dari hierarki yang semestinya.

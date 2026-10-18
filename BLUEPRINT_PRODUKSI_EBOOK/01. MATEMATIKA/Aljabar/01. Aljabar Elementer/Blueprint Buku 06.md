@@ -1,5 +1,7 @@
 # Fungsi Aljabar: Domain, Grafik, Komposisi, dan Invers
 
+## Daftar Bab Buku 06
+
 <details>
 <summary><strong>Bab 1: Fungsi dan bahasa pemetaan</strong></summary>
 

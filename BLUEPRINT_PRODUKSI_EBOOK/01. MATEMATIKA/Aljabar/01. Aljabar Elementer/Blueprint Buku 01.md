@@ -1,5 +1,7 @@
 # Bahasa Aljabar: Bilangan, Notasi, dan Manipulasi Ekspresi Simbolik
 
+## Daftar Bab Buku 01
+
 <details>
 <summary><strong>Bab 1: Dari kalimat ke simbol — peran bahasa aljabar</strong></summary>
 

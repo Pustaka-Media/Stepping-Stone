@@ -1,5 +1,7 @@
 # Pangkat dan Eksponen: Aturan Pangkat, Bentuk Akar, dan Identitas Khas
 
+## Daftar Bab Buku 02
+
 <details>
 <summary><strong>Bab 1: Dari perkalian berulang ke notasi aⁿ</strong></summary>
 

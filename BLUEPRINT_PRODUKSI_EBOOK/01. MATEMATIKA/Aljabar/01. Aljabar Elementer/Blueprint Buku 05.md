@@ -1,5 +1,7 @@
 # Polinomial: Akar, Faktorisasi, dan Teorema Dasar Polinomial
 
+## Daftar Bab Buku 05
+
 <details>
 <summary><strong>Bab 1: Polinomial sebagai objek: istilah dan kategori</strong></summary>
 
