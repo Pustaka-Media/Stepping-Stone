@@ -1371,3 +1371,208 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 15: Persamaan pangkat-n: pengantar dan akar sederhana</strong></summary>
+
+**Catatan:** Bab ini memperluas kuadrat ke pangkat berapa pun: persamaan berderajat tiga, empat, atau lebih — bentuk kanoniknya sama seperti kuadrat, hanya n-nya naik. Yang berubah hanya harapan: persamaan derajat n bisa punya sampai n akar, dan mesin penyelesaiannya bergerak dari rumus (yang hanya milik kuadrat) ke pemfaktoran, pengujian kandidat, dan bentuk khusus yang bisa diturunkan.
+
+<details>
+<summary><strong>A. Bentuk kanonik pangkat-n dan derajatnya</strong></summary>
+
+**Catatan:** Persamaan pangkat-n didefinisikan seperti kuadrat dengan tambahan: pangkat tertingginya n ≥ 3, dan derajat persamaan adalah pangkat terbesarnya setelah bentuk kanonik terbentuk — derajat inilah yang memberi batas atas jumlah akar sekaligus pengganti "kuadrat" dalam menentukan strategi.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali persamaan pangkat-n, menyusun ke kanonik, dan menyebut derajatnya.
+- **Poin bahasan:** bentuk kanonik: aₙxⁿ + … + a₁x + a₀ = 0 dengan aₙ ≠ 0; derajat = pangkat tertinggi setelah tersusun rapi; perbedaan dengan kuadrat: tidak ada rumus umum; menyusun: buka → kumpulkan → urutkan pangkat menurun; memastikan derajat benar setelah penyederhanaan (pangkat tertinggi bisa terhapus).
+- **Definisi & notasi:** persamaan pangkat-n — persamaan polinomial derajat n ≥ 3; derajat — pangkat variabel tertinggi pada bentuk kanonik; koefisien pimpinan — koefisien derajat tertinggi (≠ 0).
+- **Rumus & prosedur:** prosedur: pindahkan semua ke satu sisi → buka → gabungkan → urutkan → baca derajatnya.
+- **Contoh & latihan:** tentukan derajat: 2x⁴ − x + 7 = 0; (x − 1)(x² + 4) = 0 setelah dibuka; x⁵ − x⁵ + 3x² = 1 (perhatikan pangkat tertinggi yang bertahan); susun ke kanonik: x²(x − 3) = 8.
+- **Batas & asumsi:** real saja; jumlah akar nyata bisa kurang dari derajat (konsekuensi Bab 5B yang lama berlaku).
+- **Keterkaitan:** generalisasi bentuk Bab 5A.
+
+</details>
+
+<details>
+<summary><strong>B. Prinsip hasil kali nol untuk banyak faktor</strong></summary>
+
+**Catatan:** Prinsip dari Bab 6A ternyata tidak punya batas jumlah faktor: perkalian tiga, empat, atau sepuluh faktor yang sama dengan nol tetap mengharuskan setidaknya satu faktor nol — dan inilah alat utama persamaan pangkat-n yang sudah berbentuk faktor, termasuk yang faktornya masing-masing linear biasa.
+
+**Brief:**
+- **Tujuan:** Pembaca memecah persamaan multi-faktor menjadi sekumpulan persamaan linear sederhana.
+- **Poin bahasan:** A·B·C = 0 → A = 0 atau B = 0 atau C = 0; setiap faktor linear diselesaikan terpisah (hati-hati faktor non-monomial: px + q = 0 → −q/p); menggabungkan semua akar dalam satu himpunan; faktor berpangkat: (x − 2)³ = 0 → akar kembar (x − 2 = 0 saja); jumlah akar sesuai derajat bila dihitung berganda.
+- **Definisi & notasi:** prinsip multi-faktor — penerapan Bab 6A pada banyak faktor; akar berganda — akar dari faktor berpangkat.
+- **Rumus & prosedur:** rumus: A₁·A₂·…·A_k = 0 ⇔ setidaknya satu Aᵢ = 0; prosedur: pastikan seluruh sisi kanan nol → identifikasi faktor → pecah tiap faktor = 0 → selesaikan linear → gabungkan.
+- **Contoh & latihan:** selesaikan (2x − 1)(x + 4)(x − 5) = 0; x²(x − 3)² = 0; (x − 1)³(x + 2) = 0 — tulis semua akar termasuk yang berganda.
+- **Batas & asumsi:** hanya untuk bentuk yang SUDAH berupa perkalian = 0; bentuk tersusun → faktorkan lebih dulu (Bab 17).
+- **Keterkaitan:** perluasan langsung Bab 6A.
+
+</details>
+
+<details>
+<summary><strong>C. Uji kandidat akar sederhana</strong></summary>
+
+**Catatan:** Ketika persamaan belum berbentuk faktor, kandidat dicari dengan menguji angka — terutama pembagian konstanta terakhir, secara sederhana: angka kecil yang membuat tiap suku saling meniadakan; pengujian ini tidak menjamin menemukan semua akar, tetapi setiap akar yang ditemukan langsung mengurangi derajat persamaan lewat pembagian yang sah — pintu ke teknik yang lebih lengkap di Buku 05.
+
+**Brief:**
+- **Tujuan:** Pembaca menemukan akar sederhana persamaan pangkat-n dengan uji substitusi dan menurunkan derajatnya setelah akar ketemu.
+- **Poin bahasan:** kandidat dari pembagian suku terakhir (positif dan negatif); substitusi cepat: satu-satu suku dihitung; setelah satu akar r ketemu → keluarkan (x − r) sebagai faktor (pembagian singkat/panjang sebagai alat bantu) → derajat turun → lanjutkan; kapan berhenti (derajat 2 → mesin kuadrat); mengapa akar bulat paling mungkin pada koefisien bulat rapi.
+- **Definisi & notasi:** uji kandidat — substitusi angka untuk memeriksa keakraban akar; faktor linear setelah akar ketemu — mengurangi derajat.
+- **Rumus & prosedur:** prosedur: tulis kanonik → pilih kandidat (pembagian suku terakhir) → substitusi → bila nol → akar → pecah faktor (x − r) → sisa berderajat turun → ulangi atau pakai kuadrat.
+- **Contoh & latihan:** cari akar bulat lalu turunkan derajat: x³ − 6x² + 11x − 6 = 0 (kandidat 1 dulu, lanjutkan sampai habis); x³ + 2x² − 5x − 6 = 0 (kandidat negatif juga layak dicoba).
+- **Batas & asumsi:** kandidat tidak selalu ketemu → jangan menyimpulkan tanpa akar; rumus uji akar lengkap dan teorema terkait menjadi milik Buku 05.
+- **Keterkaitan:** memakai Bab 15B untuk pecah sisa; kelanjutan sistematis → Buku 05.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk xⁿ = k: ganjil dan genap</strong></summary>
+
+**Catatan:** Bentuk paling bersih dari persamaan pangkat-n diselesaikan dengan aturan yang kini sudah melebar: pangkat ganjil menembus tanda (satu akar real untuk k berapa pun), pangkat genap mengikuti aturan x² = k (dua akar untuk k positif, satu untuk nol, tidak ada untuk negatif) — dua jalur yang tegas, tanpa memeriksa kandidat satu per satu.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan bentuk xⁿ = k dengan aturan ganjil-genap dan menuliskan seluruh akar realnya.
+- **Poin bahasan:** n ganjil: x = akar ke-n k (berlaku untuk k positif, nol, negatif — satu akar real); n genap: k ≥ 0 → ± akar ke-n; k < 0 → tidak real; hubungan dengan akar kuadrat Buku 02 (pangkat pecahan) untuk menuliskan hasil; bentuk (ax + m)ⁿ = k → pecah dulu ke dalam.
+- **Definisi & notasi:** akar ke-n bilangan — kebalikan pangkat n (Buku 02); aturan ganjil-genap sebagai ringkasan status tanda.
+- **Rumus & prosedur:** rumus: n ganjil → x = √[n]{k} tunggal; n genap → x = ±√[n]{k} bila k ≥ 0; prosedur: isolasi bentuk (…)ⁿ = k → tentukan ganjil/genap → jalankan aturan → bila ada faktor dalam (ax + m) → selesaikan linear sisanya.
+- **Contoh & latihan:** selesaikan x³ = 27; x³ = −8; x⁴ = 81; 2x⁶ = 16 (isolasi dulu); (x − 1)⁵ = 32.
+- **Batas & asumsi:** hanya pangkat bulat n ≥ 3; bentuk dengan variabel di pangkat (misalnya 2ˣ = 8) BUKAN persamaan ini — di luar cakupan (prasyarat fungsi → kalkulus, Bab 19).
+- **Keterkaitan:** penebalan aturan xⁿ = k dari Bab 5B.
+
+</details>
+
+<details>
+<summary><strong>E. Bentuk faktor langsung dan akar dari tiap faktor</strong></summary>
+
+**Catatan:** Persamaan pangkat-n sering datang dalam bentuk hasil perkalian yang belum dibuka — justru bentuk paling ramah: cukup baca akar dari setiap faktor linear tanpa membuka apa pun; subbab melatih membaca cepat akar dari (px + q) berpangkat dan memastikan seluruh faktor telah tercakup sepenuhnya sebelum menyatakan derajat terpenuhi.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca akar langsung dari bentuk faktor persamaan pangkat-n tanpa membukanya.
+- **Poin bahasan:** faktor px + q → akar −q/p; faktor berpangkat → akar berganda; faktor kuadrat tak terfaktor lanjut → cek diskriminan (D < 0 → tanpa tambahan akar real); mengapa membuka bentuk justru mempersulit; mengecek jumlah akar vs derajat (termasuk yang berganda).
+- **Definisi & notasi:** bentuk faktor — persamaan sudah berupa perkalian; akar dari px + q bernilai −q/p (bukan −q).
+- **Rumus & prosedur:** prosedur: pastikan salah satu sisi nol → baca akar tiap faktor linear → pecah faktor non-linear (D) → gabungkan akar real → cocokkan dengan derajat.
+- **Contoh & latihan:** baca akar: (3x + 6)(2x − 5)² = 0; (x² + 1)(x − 4)(x + 9) = 0 (aman apa adanya — faktor kuadratnya perlu diperiksa); (2x − 1)(4x² + 4x + 1) = 0 (perhatikan bentuk terakhir).
+- **Batas & asumsi:** akar real hanya dari faktor yang menghasilkannya; jumlah akar nyata boleh kurang dari derajat.
+- **Keterkaitan:** memakai Bab 15B dan diskriminan Bab 8C.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan rangkap pangkat-n sederhana</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian yang memaksa keputusan di setiap butir: bentuk faktor (baca langsung), bentuk xⁿ = k (aturan ganjil-genap), bentuk kanonik (uji kandidat), atau bentuk yang harus disusun ulang dulu — ditutup pemeriksaan substitusi seperti seluruh buku ini.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih teknik untuk tiap persamaan pangkat-n sederhana dan menyelesaikannya sampai himpunan lengkap.
+- **Poin bahasan:** peta keputusan: sudah faktor? → baca; bentuk xⁿ = k? → aturan ganjil-genap; kanonik rapi? → uji kandidat; berantakan? → susun kanonik dulu; pemeriksaan substitusi; catat akar berganda dengan benar.
+- **Definisi & notasi:** seluruh perangkat Bab 15; peta keputusan sebagai ringkasan.
+- **Rumus & prosedur:** prosedur: kenali bentuk → pilih pintu → selesaikan → periksa tiap akar → tulis himpunan.
+- **Contoh & latihan:** enam butir: x⁴ − 16 = 0 (faktor bentuk mana?); (x + 2)²(x − 7) = 0; x³ − 9x = 0; x⁴ − 5x² + 4 = 0 (tunda ke Bab 16 bila belum); x³ = −27; 2x⁴ − 18 = 0.
+- **Batas & asumsi:** seluruh butir bisa dikerjakan tanpa teknik Bab 16; yang gagal ditandai untuk bab berikutnya.
+- **Keterkaitan:** menutup Bab 15; Bab 16 menangani bentuk yang tampak mustahil itu.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 16: Persamaan pangkat-n yang turun ke kuadrat</strong></summary>
+
+**Catatan:** Bab ini membongkar rahasia persamaan pangkat-n yang kelihatan berderajat tinggi: sering kali ia hanya "kuadrat yang menyamar" — begitu satu bentuk di dalam diganti nama baru, seluruh mesin Bab 5–8 kembali bekerja. Substitusi bentuk inilah senjata utama buku ini untuk derajat di atas dua tanpa rumus.
+
+<details>
+<summary><strong>A. Bi-kuadrat: substitusi u = x²</strong></summary>
+
+**Catatan:** Bentuk bi-kuadrat — hanya memuat pangkat genap x⁴, x², dan konstanta — diselesaikan dengan mengganti x² memakai satu huruf baru; persamaan langsung berderajat dua, dan setelah akar u ditemukan, pintu balik ke x dibuka dengan aturan x² = u yang sudah sangat akrab.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan bi-kuadrat melalui substitusi u = x² dan kembali ke variabel asli.
+- **Poin bahasan:** mengenali bentuk: hanya pangkat genap 4 dan 2; substitusi u = x² mengubah derajat 4 menjadi 2; menyelesaikan kuadrat atas u; membuka kembali: x = ±√u; syarat: u ≥ 0 untuk menghasilkan x nyata; menyusun semua pasangan akar.
+- **Definisi & notasi:** bi-kuadrat — bentuk ax⁴ + bx² + c = 0; substitusi u = x² — pergantian nama bentuk dalam.
+- **Rumus & prosedur:** prosedur: (1) susun bentuk bi-kuadrat kanonik → (2) u = x² → (3) selesaikan kuadrat atas u → (4) saring u < 0 → (5) x = ±√u untuk tiap u lolos.
+- **Contoh & latihan:** selesaikan x⁴ − 5x² + 4 = 0; x⁴ − 13x² + 36 = 0; 2x⁴ − 32 = 0 (isolasi bentuk dulu) — tulis semua akar.
+- **Batas & asumsi:** hanya pangkat genap (x⁵ bukan bi-kuadrat); u negatif ditolak (Bab 16B).
+- **Keterkaitan:** memakai seluruh mesin kuadrat Bab 5–8.
+
+</details>
+
+<details>
+<summary><strong>B. Syarat balikan u = x² dan kandidat u negatif</strong></summary>
+
+**Catatan:** Substitusi mempunyai kewajiban tersembunyi: ketika u didefinisikan sebagai x², u tidak boleh negatif — dan setiap kandidat u yang negatif wajib ditolak sebelum dibuka akarnya; lalai di sini melahirkan "akar" yang tidak mungkin berasal dari x asli, kesalahan paling khas pada teknik substitusi bentuk.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak kandidat substitusi yang melanggar definisinya dan menjelaskan mengapa ia gugur.
+- **Poin bahasan:** u = x² → u ≥ 0 mutlak; kandidat u negatif: ditolak SEBELUM menghitung √u (bukan ditulis sebagai akar imajiner); konsekuensi: beberapa akar x hilang dari hitungan — dan itu benar (memang tidak ada); mengecek kembali: tiap x akhir memang memenuhi persamaan awal; kapan kuadrat atas u memberi dua kandidat — dua-duanya harus disaring.
+- **Definisi & notasi:** syarat balikan — larangan yang melekat pada definisi substitusi; kandidat u ditolak — status sebelum langkah akar diambil.
+- **Rumus & prosedur:** prosedur: selesaikan kuadrat atas u → daftar kandidat → coret u < 0 (catat alasannya: melanggar u = x²) → buka u ≥ 0 ke x = ±√u → uji akhir.
+- **Contoh & latihan:** pada x⁴ − 5x² − 6 = 0 substitusi memberi kandidat u = 6 dan u = −1 — tentukan mana yang sah dan berapa akar x real yang dihasilkan; lalu kerjakan penuh x⁴ − 10x² + 9 = 0 dengan catatan penyaringan tiap kandidat u.
+- **Batas & asumsi:** definisi substitusi yang melanggar tidak pernah menghasilkan akar nyata; jangan "memaksa" akar dari u negatif.
+- **Keterkaitan:** pagar generalisasi dari x² = k (Bab 5E).
+- **Kesalahan umum:** menerima kandidat u negatif hasil kuadrat atas u lalu membukanya dengan akar kuadrat — padahal u didefinisikan sebagai x² dan wajib nonnegatif.
+
+</details>
+
+<details>
+<summary><strong>C. Kuadrat dari bentuk lain: u = f(x)</strong></summary>
+
+**Catatan:** Pola bi-kuadrat diperluas: yang disubstitusikan tidak harus x² melainkan bentuk linear mana pun — bila persamaan tersusun dari "kuadrat suatu bentuk" + "bentuk itu sendiri" + konstanta, maka u = f(x) menyusutkan seluruhnya menjadi satu persamaan kuadrat atas u, lalu tiap nilai u dibuka kembali ke persamaan satu variabel biasa.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali pola kuadrat-dari-bentuk dan menjalankan substitusi u = f(x) sampai kembali ke variabel asli.
+- **Poin bahasan:** mengenali bentuk berulang: [f(x)]² dan f(x) muncul bersama; memilih u = f(x); menjadi kuadrat atas u → selesaikan → kembalikan: f(x) = u → selesaikan persamaan turunannya (bisa linear/kuadrat lagi); jumlah total kandidat bisa lebih dari dua (derajat asli lebih tinggi); menyaring di tiap lapis.
+- **Definisi & notasi:** substitusi bentuk — u merepresentasikan fungsi bentuk, bukan hanya pangkat; lapis pembukaan — tahap kembali dari u ke x.
+- **Rumus & prosedur:** prosedur: kenali f(x) yang berulang → u = f(x) → kuadrat atas u → uji u → pecah f(x) = u_i → selesaikan tiap persamaan → gabungkan → uji akhir.
+- **Contoh & latihan:** selesaikan dengan u = x + 1: (x + 1)² − 4(x + 1) + 3 = 0; dengan u = 2x − 3: (2x − 3)² = 9(2x − 3); dengan u = x² − x: u² − 2u = 0 — selesaikan sampai akar x.
+- **Batas & asumsi:** hanya bentuk yang benar-benar terbentuk dari satu f(x) berulang; seluruh kembali-ke-x wajib diuji.
+- **Keterkaitan:** generalisasi Bab 16A dengan Bab 10C pada tahap pembukaan.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk pangkat kuadrat yang langsung dibuka</strong></summary>
+
+**Catatan:** Ada bentuk yang tidak perlu substitusi huruf baru: (…)² = k sudah berdiri sebagai bentuk terkuadratkan — cukup akar kuadrat dua sisi, hasilnya persamaan berderajat lebih rendah yang dikerjakan mesin lama; subbab menegaskan membaca dulu strukturnya sebelum menulis substitusi, karena terkadang jalan tercepat memang tidak memakai jalan tengah.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali bentuk pangkat kuadrat (f(x))² = k dan menyelesaikannya tanpa substitisi huruf baru.
+- **Poin bahasan:** membaca bahwa persamaan sudah "terkuadratkan"; akar kuadrat dua sisi → f(x) = ±√k → dua persamaan lebih rendah; k < 0 → tanpa penyelesaian nyata; membandingkan dengan substitusi u = f(x) (hasil sama); kapan bentuk perlu disusun ulang dulu agar berbentuk ini.
+- **Definisi & notasi:** bentuk pangkat kuadrat — (f(x))² = k; membaca struktur sebagai langkah nol.
+- **Rumus & prosedur:** rumus: (f(x))² = k → f(x) = ±√k (k ≥ 0); prosedur: kenali bentuk → akar kuadrat dua sisi → pecah dua persamaan → selesaikan → gabungkan.
+- **Contoh & latihan:** selesaikan (x² − 5)² = 16; (2x + 1)² = 18; (x² − 3x)² = 0 (perhatikan keduanya nol); susun dulu lalu buka: x⁴ − 10x² + 25 = 0 sebagai bentuk persegi penuh.
+- **Batas & asumsi:** k ≥ 0 untuk lanjut; hasil turunannya bisa berderajat 4 penuh → lanjutkan ke teknik lain bila perlu.
+- **Keterkaitan:** menghubungkan Bab 7B dan Bab 16A.
+
+</details>
+
+<details>
+<summary><strong>E. Menyusun ulang: langkah nol sebelum memilih teknik</strong></summary>
+
+**Catatan:** Persamaan pangkat-n yang berantakan sering menyembunyikan salah satu pola di atas — karenanya urutan kerjanya tetap sama seperti di kuadrat: susun kanonik dulu, amati strukturnya (bi-kuadrat? bentuk berulang? pangkat kuadrat?), baru teknik dipilih; menyelipkan teknik sebelum bentuk rapi adalah cara pasti salah membaca pola.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun persamaan pangkat-n berantakan ke kanonik lalu memilih teknik yang tepat dari strukturnya.
+- **Poin bahasan:** urutan: buka → kumpulkan → urutkan → amati; tanda-tanda pola: hanya pangkat genap (bi-kuadrat), bentuk berulang (u = f(x)), terkuadratkan (langkah D); bentuk tanpa pola → uji kandidat Bab 15C; menjaga tidak ada suku tercecat setelah penyusunan; pemeriksaan akhir tetap wajib.
+- **Definisi & notasi:** langkah nol — penyusunan kanonik sebelum pilihan teknik (paralel Bab 5C); peta keputusan dari Bab 15F diperkaya.
+- **Rumus & prosedur:** prosedur: kanonik → pindai struktur → cocokkan ke peta (bi-kuadrat / bentuk berulang / pangkat kuadrat / faktor / uji kandidat) → jalankan teknik → uji semua akar.
+- **Contoh & latihan:** susun dulu, baru tentukan tekniknya (tanpa menyelesaikan penuh): x⁴ − 8x² = 0; (x² + 2x)² − 9 = 0; 3x⁴ = 48; x³ − 2x² − x + 2 = 0 (pindai bentuk — mungkin faktor per kelompok?); lalu selesaikan penuh satu butir pilihanmu.
+- **Batas & asumsi:** tanpa langkah nol, teknik yang dipilih rawan salah sasaran; pola tanpa jalan → tandai ke Bab 17 atau Buku 05.
+- **Keterkaitan:** menyatukan Bab 15 dan 16 di bawah satu urutan kerja.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif reduksi ke kuadrat</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian campuran: bi-kuadrat, bentuk berulang, pangkat kuadrat, dan bentuk yang harus disaring — semua berderajat di atas dua tetapi berakhir di mesin kuadrat, satu rangkaian yang membuktikan bahwa derajat tinggi bukan berarti mustahil, selama strukturnya dibaca lebih dulu.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian persamaan pangkat-n dengan substitusi bentuk dan penyaringan lengkap.
+- **Poin bahasan:** alur tetap: kanonik → baca struktur → substitusi/buka → selesaikan kuadrat → saring (u ≥ 0, syarat lain) → kembali ke x → uji akhir; kasus kandidat ditolak semua; kasus akar berganda muncul; semua akar tercatat.
+- **Definisi & notasi:** seluruh perangkat Bab 16; kriteria selesai: seluruh akar real teruji.
+- **Rumus & prosedur:** prosedur per butir: susun → peta teknik → kerjakan → saring → uji → himpunan.
+- **Contoh & latihan:** lima butir: x⁴ − 9x² + 20 = 0; (x² − x)² − 2(x² − x) = 0; (x + 3)²(x − 1) = 4; x⁴ − 7x² + 1 = 0 (akar tidak bulat — tulis apa adanya); (1 − x²)² = 16 (perhatikan urutan pembukaannya).
+- **Batas & asumsi:** real saja; seluruh akar wajib lolos uji ke persamaan awal.
+- **Keterkaitan:** menutup Bab 16; Bab 17 memakai identitas buku sebelumnya sebagai pintu faktorisasi.
+
+</details>
+</details>
