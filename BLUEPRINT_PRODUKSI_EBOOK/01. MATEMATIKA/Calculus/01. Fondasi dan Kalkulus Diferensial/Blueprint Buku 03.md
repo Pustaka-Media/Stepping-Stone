@@ -1,11 +1,15 @@
-# Limit dan Kekontinuan
+# Buku 03 — Limit dan Kekontinuan
+
+**Catatan:** Batas: konsep limit dan kekontinuan tingkat kalkulus lewat grafik, tabel, dan teorema dasar, tanpa bukti epsilon-delta; bukti formal menjadi milik Buku 39, turunan dan integral menjadi milik Buku 04 dan 09.
+
+# DAFTAR BAB BUKU 03
 
 <details>
 <summary><strong>Bab 1: Pengertian limit sebagai pendekatan terukur</strong></summary>
 
 **Batas bab:** Tanpa definisi epsilon-delta dan urutan kuantor; ketelitian gagasan ini didefinisikan pada Bab 2 buku ini, dan domain alami bentuk aljabar milik Buku 01 Bab 11.
 
-**Catatan:** Gagasan limit dimasuki lewat angka dan gambar lebih dulu, yaitu kemiringan sekan, tabel nilai dari dua arah, dan pembacaan kecenderungan nilai fungsi di sekitar sebuah titik, sebelum notasi epsilon-delta dipakai. Pembaca dapat menuliskan dugaan limit sebuah fungsi di satu titik beserta alasan numeriknya, memisahkan nilai fungsi di titik dari nilai yang didekati di sekitarnya, dan memperkirakan nilai itu pada titik yang tidak termasuk domain. Definisi epsilon-delta dan urutan kuantor belum dipakai di bab ini.
+**Catatan:** Gagasan limit dimasuki lewat angka dan gambar lebih dulu, yaitu kemiringan sekan, tabel nilai dari dua arah, dan pembacaan kecenderungan nilai fungsi di sekitar sebuah titik, sebelum notasi epsilon-delta dipakai, dan pembaca dapat menuliskan dugaan limit sebuah fungsi di satu titik beserta alasan numeriknya, memisahkan nilai fungsi di titik dari nilai yang didekati di sekitarnya, dan memperkirakan nilai itu pada titik yang tidak termasuk domain, dan Definisi epsilon-delta dan urutan kuantor belum dipakai di bab ini.
 
 <details>
 <summary><strong>A. Kemiringan sekan sebagai sumber angka gagasan limit</strong></summary>
@@ -107,9 +111,9 @@
 <details>
 <summary><strong>Bab 2: Definisi epsilon-delta dan urutan kuantornya</strong></summary>
 
-**Batas bab:** Konstruksi bilangan real dan sifat kelengkapannya tidak diulang karena tuntas di: Buku 35 Bab 1; penolakan limit melalui dua wilayah didefinisikan pada Bab 4 buku ini.
+**Batas bab:** Konstruksi bilangan real dan sifat kelengkapannya tidak diulang karena tuntas di: Buku 39 Bab 1; penolakan limit melalui dua wilayah didefinisikan pada Bab 4 buku ini.
 
-**Catatan:** Kalimat limit formal dibaca sebagai urutan pilihan, yaitu epsilon diajukan lebih dulu, delta menjadi jawabannya, dan delta tidak boleh bergantung pada peubah masukan. Pembaca mampu menerjemahkan pertidaksamaan bernilai mutlak menjadi selang buka dan pita nilai, menemukan rumus delta untuk fungsi linear dan kuadratik, serta menulis bukti yang berlaku untuk setiap epsilon sekaligus. Konstruksi bilangan real dan sifat kelengkapannya tidak diulang di sini.
+**Catatan:** Kalimat limit formal dibaca sebagai urutan pilihan, yaitu epsilon diajukan lebih dulu, delta menjadi jawabannya, dan delta tidak boleh bergantung pada peubah masukan, dan pembaca mampu menerjemahkan pertidaksamaan bernilai mutlak menjadi selang buka dan pita nilai, menemukan rumus delta untuk fungsi linear dan kuadratik, serta menulis bukti yang berlaku untuk setiap epsilon sekaligus, dan konstruksi bilangan real dan sifat kelengkapannya tidak diulang di sini.
 
 <details>
 <summary><strong>A. Urutan kuantor dan larangan delta bergantung pada x</strong></summary>
@@ -123,7 +127,7 @@
 - **Istilah dan definisi:** Epsilon adalah bilangan positif sebarang yang menantang ketelitian, delta adalah bilangan positif jawaban yang menjamin tantangan itu terpenuhi, dan ketaktergantungan berarti satu delta bekerja untuk semua x di lingkungannya
 - **Notasi:** ε > 0 dan δ > 0, kalimatnya dibaca untuk setiap ε > 0 terdapat δ > 0 sehingga 0 < |x − a| < δ berakibat |f(x) − L| < ε
 - **Persamaan atau metode:** pertama tulis tantangan ε > 0, lalu nyatakan jawaban δ > 0 sebagai fungsi epsilon, kemudian uji implikasi 0 < |x − a| < δ maka |f(x) − L| < ε untuk f(x) = 2x + 3, selanjutnya periksa bahwa δ = ε/2 tidak memuat x, dan simpulkan urutan kuantornya sah
-- **Asumsi dan batas:** Fungsi yang diuji bernilai real dengan domain memuat lingkungan a kecuali mungkin a sendiri, sedangkan aksioma kelengkapan dan konstruksi bilangan real tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
+- **Asumsi dan batas:** Fungsi yang diuji bernilai real dengan domain memuat lingkungan a kecuali mungkin a sendiri, sedangkan aksioma kelengkapan dan konstruksi bilangan real tidak dibahas di sini karena tuntas di: Buku 39 Bab 1
 - **Contoh penerapan:** Contoh pertama memakai f(x) = 2x + 3 di a = 1 dengan L = 5 yang berlaku untuk semua x real sehingga tantangan ε = 0,1 dijawab δ = 0,05; contoh kedua memakai g(x) = x² di a = 2 dengan L = 4 yang berlaku untuk x pada selang [1; 3] sehingga ε = 0,1 dijawab δ = 0,02
 - **Kesalahan umum:** memilih δ yang masih memuat x sehingga tidak lagi menjadi satu bilangan tetap; menukar urutan kuantor dengan menetapkan δ lebih dulu sebelum ε datang; menuliskan |x − a| < δ tanpa syarat 0 < |x − a| sehingga titik a sendiri ikut teruji
 - **Keterkaitan:** Bab 1 buku ini menyiapkan intuisi pendekatannya, sedangkan tafsir |x − a| sebagai jarak dua titik pada garis bilangan dijelaskan di Buku 01 Bab 2
@@ -180,7 +184,7 @@
 - **Istilah dan definisi:** Kerja mundur adalah memulai dari target |f(x) − L| < ε lalu mencari syarat pada |x − a| yang menjaminnya, dan bukti umum adalah argumen yang berlaku untuk setiap ε > 0 tanpa pengecualian
 - **Notasi:** Target ditulis |f(x) − L| < ε, syaratnya ditulis 0 < |x − a| < δ, dan pernyataan akhirnya ditulis δ = φ(ε) untuk menegaskan delta sebagai fungsi epsilon
 - **Persamaan atau metode:** pertama tulis target |2x + 3 − 5| < ε, lalu sederhanakan menjadi 2|x − 1| < ε, kemudian bagilah kedua ruas dengan 2 sehingga |x − 1| < ε/2, selanjutnya nyatakan δ = ε/2 = 0,05 saat ε = 0,1, dan simpulkan pilihan itu menjamin target untuk setiap ε > 0 karena pertidaksamaan ketat pada |x − 1| yang menahan ketatnya kesimpulan
-- **Asumsi dan batas:** Fungsi yang dibuktikan memiliki taksiran aljabar yang dapat dinyatakan tanpa sifat kelengkapan, sedangkan pemakaian supremum dan barisan Cauchy tidak dibahas di sini karena tuntas di: Buku 35 Bab 1 sampai Bab 3
+- **Asumsi dan batas:** Fungsi yang dibuktikan memiliki taksiran aljabar yang dapat dinyatakan tanpa sifat kelengkapan, sedangkan pemakaian supremum dan barisan Cauchy tidak dibahas di sini karena tuntas di: Buku 39 Bab 1 dan Bab 4
 - **Contoh penerapan:** Contoh pertama adalah bukti limit f(x) = 2x + 3 menuju 5 di a = 1 yang berlaku untuk setiap ε > 0 dengan δ = ε/2 sehingga ε = 0,1 memberi δ = 0,05; contoh kedua adalah bukti limit g(x) = 1/x menuju 1 di a = 1 yang berlaku untuk x pada selang (0,5; 1,5) dengan δ = min(0,5; ε/2) sehingga ε = 0,2 memberi δ = 0,1 dan x = 1,09 menghasilkan 0,917431
 - **Kesalahan umum:** menguji tiga nilai epsilon lalu menyebutnya bukti padahal epsilon bersifat sebarang; menuliskan delta sebelum menuliskan target sehingga alur pembuktiannya terbalik; meninggalkan syarat 0 < |x − a| pada kalimat akhir pembuktian
 - **Keterkaitan:** Subbab C di bab ini menyediakan rumus delta untuk dua keluarga fungsi, sedangkan hasil bagi beda hingga sebagai objek yang kelak dibuktikan limitnya muncul di Buku 01 Bab 23
@@ -213,7 +217,7 @@
 
 **Batas bab:** Titik ujung domain diperlakukan sebagai batas wilayah; penggolongan kecacatan kurva didefinisikan pada Bab 9 buku ini, dan fungsi bertingkat milik Buku 01 Bab 18.
 
-**Catatan:** Pendekatan ke sebuah titik dibelah menjadi wilayah kiri dan wilayah kanan pada selang buka yang tidak memuat titik itu sendiri, lalu syarat bahwa kedua sisi harus tersedia dan bernilai sama ditetapkan sebagai penentu keberadaan limit. Pembaca dapat menuliskan limit kiri dan limit kanan dengan notasinya, memutuskan keberadaan limit dua sisi dari keduanya, dan menangani titik ujung domain yang hanya dapat didekati dari satu arah. Titik ujung diperlakukan sebagai batas wilayah dan bukan sebagai kasus khusus limit.
+**Catatan:** Pendekatan ke sebuah titik dibelah menjadi wilayah kiri dan wilayah kanan pada selang buka yang tidak memuat titik itu sendiri, lalu syarat bahwa kedua sisi harus tersedia dan bernilai sama ditetapkan sebagai penentu keberadaan limit, dan pembaca dapat menuliskan limit kiri dan limit kanan dengan notasinya, memutuskan keberadaan limit dua sisi dari keduanya, dan menangani titik ujung domain yang hanya dapat didekati dari satu arah, dan titik ujung diperlakukan sebagai batas wilayah dan bukan sebagai kasus khusus limit.
 
 <details>
 <summary><strong>A. Lingkungan titik yang berlubang dan pembelahannya menjadi dua wilayah</strong></summary>
@@ -315,9 +319,9 @@
 <details>
 <summary><strong>Bab 4: Teknik pembuktian limit dan penolakannya</strong></summary>
 
-**Batas bab:** Fungsi dua peubah dan perambatan galat pembulatan tuntas di: Buku 15 dan Buku 29; perilaku tak hingga didefinisikan pada Bab 12 buku ini.
+**Batas bab:** Fungsi dua peubah dan perambatan galat pembulatan tuntas di: Buku 15 dan Buku 33; perilaku tak hingga didefinisikan pada Bab 12 buku ini.
 
-**Catatan:** Satu klaim limit dikerjakan dari dua arah, yaitu menyusun bukti epsilon-delta dengan penaksiran berjenjang, dan menolak klaim dengan menunjukkan dua himpunan pendekatan yang menghasilkan nilai berbeda. Pembaca mampu membatasi delta lebih dulu agar faktor pengali terkendali, memilih angka pembulatan yang tidak merusak ketaksamaan akhir, serta merumuskan penolakan limit tanpa bergantung pada tabel yang terlalu jarang. Fungsi dua peubah dan perambatan galat pembulatan tidak dibahas di bab ini.
+**Catatan:** Satu klaim limit dikerjakan dari dua arah, yaitu menyusun bukti epsilon-delta dengan penaksiran berjenjang, dan menolak klaim dengan menunjukkan dua himpunan pendekatan yang menghasilkan nilai berbeda, dan pembaca mampu membatasi delta lebih dulu agar faktor pengali terkendali, memilih angka pembulatan yang tidak merusak ketaksamaan akhir, serta merumuskan penolakan limit tanpa bergantung pada tabel yang terlalu jarang, dan fungsi dua peubah dan perambatan galat pembulatan tidak dibahas di bab ini.
 
 <details>
 <summary><strong>A. Klaim yang didukung tabel dan kewajiban pembuktian dua arah</strong></summary>
@@ -331,7 +335,7 @@
 - **Istilah dan definisi:** Bukti dari definisi adalah argumen yang memulai dari epsilon sebarang lalu menghasilkan delta yang menjamin implikasi jarak, sedangkan dukungan numerik hanyalah pemeriksa yang tidak menggantikan argumen itu
 - **Notasi:** klaimnya ditulis lim x → a f(x) = L; buktinya dimulai dengan ambil ε > 0 lalu diakhiri dengan δ = φ(ε) sehingga 0 < |x − a| < δ berakibat |f(x) − L| < ε
 - **Persamaan atau metode:** pertama ambil ε > 0, lalu untuk f(x) = 2x + 3 di a = 1 tulis |f(x) − 5| = 2|x − 1| dan pilih δ = ε/2, kemudian untuk g(x) = x² di a = 2 batasi δ ≤ 1 sehingga |x + 2| ≤ 5 dan pilih δ = min(1; ε/5), selanjutnya uji keduanya pada ε = 0,1 dan simpulkan buktinya selesai
-- **Asumsi dan batas:** Fungsi yang dibuktikan elementer dengan koefisien konstanta, sedangkan keabsahan logis definisi epsilon-delta tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
+- **Asumsi dan batas:** Fungsi yang dibuktikan elementer dengan koefisien konstanta, sedangkan keabsahan logis definisi epsilon-delta tidak dibahas di sini karena tuntas di: Buku 39 Bab 3
 - **Contoh penerapan:** Contoh pertama membuktikan limit f(x) = 2x + 3 menuju 5 di a = 1 yang berlaku untuk semua x real dengan δ = ε/2 sehingga ε = 0,1 memberi δ = 0,05 dan x = 1,04 menghasilkan selisih 0,08; contoh kedua membuktikan limit g(x) = x² menuju 4 di a = 2 yang berlaku untuk x pada selang [1; 3] dengan δ = 0,02 sehingga x = 2,019 menghasilkan selisih 0,076361
 - **Kesalahan umum:** menyebut tabel numerik sebagai bukti padahal tabel hanya memeriksa beberapa epsilon; menuliskan delta sebelum mengambil epsilon sehingga urutan kuantornya terbalik; mengklaim sebuah limit tanpa pernah menyatakan delta secara eksplisit
 - **Keterkaitan:** Bab 2 buku ini menyediakan rumus delta untuk kedua fungsi itu, sedangkan tafsir pertidaksamaan segitiga sebagai alat penaksir jarak dijelaskan di Buku 01 Bab 2
@@ -350,7 +354,7 @@
 - **Istilah dan definisi:** Urutan pengendalian adalah susunan langkah yang menetapkan batas tetap bagi faktor yang berubah-ubah sebelum delta disesuaikan pada epsilon, sehingga tidak ada langkah yang memakai kesimpulan yang belum diperoleh
 - **Notasi:** pembatasan awalnya ditulis δ ≤ 1; faktor terkendalinya ditulis |x + 2| ≤ 5; penyesuaian akhirnya ditulis δ = min(1; ε/5)
 - **Persamaan atau metode:** pertama tetapkan δ ≤ 1 sehingga 1 < x < 3, lalu dari 1 < x < 3 peroleh 1 < x² < 9 sehingga −4 < x² − 4 < 5 dan karenanya |x² − 4| < 5, kemudian tulis |x² − 4| = |x + 2||x − 2| dengan |x + 2| < 5 sehingga |x² − 4| < 5|x − 2|, selanjutnya paksa 5|x − 2| < ε dengan δ = ε/5, dan simpulkan δ = min(1; ε/5) yang pada ε = 0,1 memberi 0,02 lalu pada ε = 4 memberi 0,8 dan pada ε = 10 memberi 1
-- **Asumsi dan batas:** Fungsi yang ditaksir berupa polinomial berderajat dua pada selang terbatas, sedangkan perambatan galat pembulatan tidak dibahas di sini karena tuntas di: Buku 29
+- **Asumsi dan batas:** Fungsi yang ditaksir berupa polinomial berderajat dua pada selang terbatas, sedangkan perambatan galat pembulatan tidak dibahas di sini karena tuntas di: Buku 33
 - **Contoh penerapan:** Contoh pertama memakai δ = min(1; ε/5) dengan ε = 0,1 yang berlaku untuk x pada selang [1; 3] sehingga δ = 0,02 dan x = 2,019 menghasilkan selisih 0,076361; contoh kedua memakai ε = 10 pada selang yang sama sehingga δ = 1 dan pembatasannya yang bekerja, bukan ε/5 = 2
 - **Kesalahan umum:** memakai δ = ε/5 tanpa pembatasan δ ≤ 1 sehingga taksiran |x + 2| ≤ 5 kehilangan dasarnya; membulatkan delta ke atas sehingga ketaksamaan akhirnya justru terlampaui; menyusun penaksiran yang melingkar karena memakai kesimpulan yang belum diperoleh
 - **Keterkaitan:** Subbab A di bab ini menuntut bukti yang sah, sedangkan penentuan wilayah tempat sebuah faktor bernilai positif dikerjakan di Buku 01 Bab 3
@@ -365,7 +369,7 @@
 **Brief:**
 - **Tujuan:** Memakai dua himpunan pendekatan argumen yang sama-sama menuju satu titik tetapi memberi nilai fungsi berbeda sebagai alat penolak klaim limit yang paling langsung
 - **Cakupan:** Pemilihan dua himpunan pendekatan argumen, perhitungan nilai fungsi pada tiap himpunan pendekatan, dan kesimpulan bahwa limitnya tidak ada karena nilainya tidak tunggal
-- **Kedalaman:** Penolakan dikerjakan pada fungsi sinus dari kebalikan x, sedangkan penolakan limit fungsi dua peubah lewat pendekatan berupa kurva tidak dikerjakan di subbab ini, dan kriteria barisan untuk menolak limit tidak dibuktikan di buku ini karena menjadi milik Buku 26 serta Buku 35
+- **Kedalaman:** Penolakan dikerjakan pada fungsi sinus dari kebalikan x, sedangkan penolakan limit fungsi dua peubah lewat pendekatan berupa kurva tidak dikerjakan di subbab ini, dan kriteria barisan untuk menolak limit tidak dibuktikan di buku ini karena menjadi milik Buku 29 serta Buku 39
 - **Istilah dan definisi:** Himpunan pendekatan adalah kumpulan nilai x yang menuju titik a, dan penolakan dua himpunan pendekatan sah karena sebuah limit menuntut nilai yang sama pada setiap himpunan pendekatan yang menuju a
 - **Notasi:** himpunan pendekatan pertama x = 1/(2πk) dengan k bilangan bulat positif; himpunan pendekatan kedua x = 1/(π/2 + 2πk); fungsi yang diuji adalah sin(1/x)
 - **Persamaan atau metode:** pertama ambil himpunan pendekatan x = 1/(2πk) sehingga 1/x = 2πk dan sin(1/x) = 0 untuk k = 1 lalu 2 lalu 3 dengan x = 0,159155 lalu 0,079577 lalu 0,053052, kemudian ambil himpunan pendekatan x = 1/(π/2 + 2πk) sehingga sin(1/x) = 1 untuk k = 1 lalu 2 lalu 3 dengan x = 0,127324 lalu 0,070736 lalu 0,048971, selanjutnya simpulkan 0 ≠ 1 sehingga limitnya tidak ada
@@ -407,7 +411,7 @@
 - **Istilah dan definisi:** Fungsi pemisah rasional–irasional adalah fungsi yang bernilai x bila masukannya rasional dan bernilai −x bila masukannya irasional, sehingga kedua aturannya bertemu hanya di titik asal
 - **Notasi:** f(x) = x untuk x ∈ ℚ dan f(x) = −x untuk x ∉ ℚ; titik yang diuji adalah a = 0 dan a = 1
 - **Persamaan atau metode:** pertama uji di a = 0 dengan himpunan pendekatan rasional x = 0,1 lalu 0,01 yang memberi f = 0,1 lalu 0,01, kemudian uji himpunan pendekatan irasional x = 0,141421 lalu 0,014142 yang memberi f = −0,141421 lalu −0,014142, selanjutnya simpulkan keduanya menuju 0 sehingga limitnya ada di a = 0, lalu ulangi di a = 1 dengan x = 1,1 dan x = 1,01 yang memberi 1,1 dan 1,01 sedangkan x = 1,141421 dan x = 1,014142 memberi −1,141421 dan −1,014142 sehingga limitnya tidak ada
-- **Asumsi dan batas:** Kerapatan bilangan rasional dan irasional dipakai sebagai fakta yang diterima, sedangkan pembuktiannya tidak dibahas di sini karena tuntas di: Buku 01 Bab 1 pada korespondensi bilangan dan titik serta kerapatan ℚ pada ℝ
+- **Asumsi dan batas:** Kerapatan bilangan rasional dan irasional dipakai sebagai fakta yang diterima, sedangkan pembuktiannya tidak dibahas di sini karena tuntas di: Buku 39 Bab 2 pada pembuktian kerapatan ℚ pada ℝ
 - **Contoh penerapan:** Contoh pertama memakai a = 0 yang berlaku untuk semua x real dengan x = 0,1 rasional memberi f = 0,1 dan x = 0,141421 irasional memberi f = −0,141421; contoh kedua memakai a = 1 yang berlaku untuk semua x real dengan x = 1,01 memberi f = 1,01 dan x = 1,014142 memberi f = −1,014142
 - **Kesalahan umum:** menganggap fungsi dua aturan tidak mungkin memiliki limit di titik manapun; menguji satu himpunan pendekatan rasional saja lalu menyimpulkan limitnya ada; lupa memeriksa bahwa kedua aturannya hanya bertemu di titik asal
 - **Keterkaitan:** Subbab C di bab ini menyediakan alat penolakannya, sedangkan uji aljabar fungsi ganjil yang memenuhi f(−x) = −f(x) dijelaskan di Buku 01 Bab 14
@@ -421,7 +425,7 @@
 
 **Batas bab:** Aturan turunan sebagai alat hitung tuntas di: Buku 04; aljabar pembatalan faktor serta pola selisih dan jumlah pangkat tuntas di Buku 01 Bab 7 dan Buku 01 Bab 6.
 
-**Catatan:** Limit pada pecahan yang pembilang dan penyebutnya sama-sama lenyap di titik tujuan dihitung lewat pembatalan faktor sekutu, rasionalisasi konjugat, dan identitas jumlah pangkat. Pembaca dapat memilih teknik penyederhanaan yang tepat untuk bentuk 0/0 yang memuat akar atau fungsi trigonometri, serta menuliskan syarat domain pada setiap hasil pembatalan. Aturan turunan tidak dipakai sebagai alat hitung di bab ini.
+**Catatan:** Limit pada pecahan yang pembilang dan penyebutnya sama-sama lenyap di titik tujuan dihitung lewat pembatalan faktor sekutu, rasionalisasi konjugat, dan identitas jumlah pangkat, dan pembaca dapat memilih teknik penyederhanaan yang tepat untuk bentuk 0/0 yang memuat akar atau fungsi trigonometri, serta menuliskan syarat domain pada setiap hasil pembatalan, dan aturan turunan tidak dipakai sebagai alat hitung di bab ini.
 
 <details>
 <summary><strong>A. Pembatalan faktor sekutu dan syarat yang wajib menyertainya</strong></summary>
@@ -523,9 +527,9 @@
 <details>
 <summary><strong>Bab 6: Teorema apit dan batas geometris</strong></summary>
 
-**Batas bab:** Teorema apit tidak dibuktikan dari kelengkapan di sini dan pembuktiannya tuntas di: Buku 35 Bab 1; limit trigonometri yang memakainya didefinisikan pada Bab 7 buku ini.
+**Batas bab:** Teorema apit tidak dibuktikan dari kelengkapan di sini dan pembuktiannya tuntas di: Buku 39 Bab 1; limit trigonometri yang memakainya didefinisikan pada Bab 7 buku ini.
 
-**Catatan:** Sebuah fungsi dijepit di antara dua fungsi yang limitnya sudah diketahui, dan rantai ketaksamaan dari perbandingan luas pada lingkaran satuan ditelusuri sebagai sumber penjepitnya. Pembaca mampu menyusun dua penjepit yang layak, menolak usulan penjepit yang ketaksamaannya berbalik pada sebagian selang, serta memakai teorema apit pada fungsi yang berosilasi dengan amplitudo meredam. Teorema apit diterima sebagai pernyataan jadi dan penurunannya dari sifat dasar bilangan real tidak dikerjakan di sini.
+**Catatan:** Sebuah fungsi dijepit di antara dua fungsi yang limitnya sudah diketahui, dan rantai ketaksamaan dari perbandingan luas pada lingkaran satuan ditelusuri sebagai sumber penjepitnya, dan pembaca mampu menyusun dua penjepit yang layak, menolak usulan penjepit yang ketaksamaannya berbalik pada sebagian selang, serta memakai teorema apit pada fungsi yang berosilasi dengan amplitudo meredam, dan Teorema apit diterima sebagai pernyataan jadi dan penurunannya dari sifat dasar bilangan real tidak dikerjakan di sini.
 
 <details>
 <summary><strong>A. Bunyi teorema apit dan kelonggaran syaratnya pada selang berlubang</strong></summary>
@@ -539,7 +543,7 @@
 - **Istilah dan definisi:** Teorema apit menyatakan bahwa bila g(x) ≤ f(x) ≤ h(x) pada suatu selang sekitar a kecuali mungkin di a, dan lim g = lim h = L, maka lim f = L juga
 - **Notasi:** penjepit bawah g(x) = −x²; penjepit atas h(x) = x²; fungsi tengah f(x) = x² sin(1/x) dengan x ≠ 0
 - **Persamaan atau metode:** pertama tulis −x² ≤ x² sin(1/x) ≤ x² untuk x ≠ 0, lalu hitung limit kedua penjepitnya yaitu −0² = 0 dan 0² = 0, kemudian terapkan teoremanya dan simpulkan limit fungsi tengahnya 0, selanjutnya uji pada x = 0,1 yang memberi −0,01 ≤ −0,00544021 ≤ 0,01
-- **Asumsi dan batas:** Ketaksamaan penjepit hanya dituntut pada selang sekitar titik, sedangkan pembuktian teorema apit dari sifat kelengkapan tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
+- **Asumsi dan batas:** Ketaksamaan penjepit hanya dituntut pada selang sekitar titik, sedangkan pembuktian teorema apit dari sifat kelengkapan tidak dibahas di sini karena tuntas di: Buku 39 Bab 1
 - **Contoh penerapan:** Contoh pertama memakai x² sin(1/x) yang berlaku untuk x ≠ 0 dengan x = 0,1 memberi −0,00544021 dan x = 0,01 memberi −0,00005064; contoh kedua memakai kedua penjepitnya yang berlaku pada selang (−0,1; 0,1) tanpa titik nol dengan −x² = −0,01 dan x² = 0,01 di ujung selang
 - **Kesalahan umum:** menuntut ketaksamaan penjepit berlaku untuk semua x real padahal cukup pada selang sekitar titik; memakai dua penjepit yang limitnya berbeda lalu tetap menyimpulkan limit fungsi tengah; melupakan syarat x ≠ 0 pada fungsi yang memuat 1/x
 - **Keterkaitan:** Bab 4 buku ini menyediakan kerangka argumentasi sahnya, sedangkan pertidaksamaan segitiga sebagai alat penaksir jarak dijelaskan di Buku 01 Bab 2
@@ -615,7 +619,7 @@
 - **Istilah dan definisi:** Osilasi teredam adalah keadaan ketika faktor pembatasnya menuju nol sedangkan faktor berosilasinya tetap terbatas, sehingga hasil kalinya tersapu menuju nol
 - **Notasi:** f(x) = x sin(1/x) dengan x ≠ 0; penjepitnya −|x| ≤ x sin(1/x) ≤ |x| yang diperoleh dari |sin(1/x)| ≤ 1
 - **Persamaan atau metode:** pertama tulis |sin(1/x)| ≤ 1 untuk x ≠ 0, lalu kalikan dengan |x| yang tidak negatif sehingga −|x| ≤ x sin(1/x) ≤ |x|, kemudian hitung limit kedua penjepitnya yaitu 0 dan 0, selanjutnya uji pada x = 0,1 yang memberi −0,1 ≤ −0,05440211 ≤ 0,1 dan simpulkan limitnya 0
-- **Asumsi dan batas:** Faktor peredamnya berupa pangkat satu dari x, sedangkan osilasi tanpa peredaman yang membuat limitnya tidak ada tidak dibahas di sini karena tuntas di: Buku 02 Bab 17
+- **Asumsi dan batas:** Faktor peredamnya berupa pangkat satu dari x, sedangkan osilasi tanpa peredaman yang membuat limitnya tidak ada tidak dibahas di sini karena tuntas di: Buku 03 Bab 12
 - **Contoh penerapan:** Contoh pertama memakai x sin(1/x) yang berlaku untuk x ≠ 0 dengan x = 0,01 memberi −0,00506366 dan x = 0,001 memberi 0,00082688; contoh kedua memakai kedua penjepitnya yang berlaku pada selang (−0,01; 0,01) tanpa titik nol dengan −|x| = −0,01 dan |x| = 0,01 di ujung selang
 - **Kesalahan umum:** menyimpulkan limit sin(1/x) ada hanya karena hasil kalinya menuju nol; memakai penjepit −1 ≤ x sin(1/x) ≤ 1 yang kedua ujungnya tidak menuju nol; mengabaikan tanda negatif pada nilai fungsi ketika memeriksa ketaksamaannya
 - **Keterkaitan:** Subbab A di bab ini menyatakan teorema yang memayunginya, sedangkan lingkaran satuan sebagai sumber keterbatasan sinus dijelaskan di Buku 01 Bab 15
@@ -629,7 +633,7 @@
 
 **Batas bab:** Identitas trigonometri tidak diturunkan di sini karena penurunannya tuntas di: Buku 01 Bab 15 sampai Bab 16; penjepit geometrisnya disediakan oleh Bab 6 buku ini.
 
-**Catatan:** Tiga limit baku pada fungsi trigonometri di titik nol diturunkan, yaitu bentuk sinus per x, kosinus, dan tangen, lengkap dengan penyesuaian argumen dan koefisiennya, serta keharusan mengukur sudut dalam radian agar ketaksamaan penjepit tetap sah. Pembaca dapat memperoleh nilai ketiganya pada argumen yang sudah disetel dan menjelaskan mengapa bentuk baku itu gagal ketika derajat yang dipakai. Identitas trigonometri tidak diturunkan di bab ini.
+**Catatan:** Tiga limit baku pada fungsi trigonometri di titik nol diturunkan, yaitu bentuk sinus per x, kosinus, dan tangen, lengkap dengan penyesuaian argumen dan koefisiennya, serta keharusan mengukur sudut dalam radian agar ketaksamaan penjepit tetap sah, dan pembaca dapat memperoleh nilai ketiganya pada argumen yang sudah disetel dan menjelaskan mengapa bentuk baku itu gagal ketika derajat yang dipakai, dan identitas trigonometri tidak diturunkan di bab ini.
 
 <details>
 <summary><strong>A. Limit sinus x per x dari rantai luas dan teorema apit</strong></summary>
@@ -731,9 +735,9 @@
 <details>
 <summary><strong>Bab 8: Teorema nilai antara dan keberadaan akar</strong></summary>
 
-**Batas bab:** Kekontinuan diterima sebagai syarat teorema; syarat itu didefinisikan pada Bab 9 buku ini, dan kepastian selang bersarang dituntaskan di Buku 35 Bab 1 sampai Bab 3.
+**Batas bab:** Kekontinuan diterima sebagai syarat teorema; syarat itu didefinisikan pada Bab 9 buku ini, dan kepastian selang bersarang dituntaskan di Buku 39 Bab 1, Bab 4, dan Bab 5.
 
-**Catatan:** Sifat nilai antara pada fungsi yang kontinu di selang tertutup dipakai untuk memastikan keberadaan akar, mempersempit letaknya lewat tabel tanda, dan membuktikan adanya akar real bagi polinomial berderajat ganjil. Pembaca dapat memutuskan bahwa sebuah akar real ada di dalam selang yang ditentukan, memperkecil selang itu, dan menjelaskan mengapa teorema tidak berbicara apa pun di luar syaratnya. Kekontinuan diterima lebih dulu sebagai syarat, dan teorema tidak berlaku ketika syarat itu terputus di tengah selang.
+**Catatan:** Sifat nilai antara pada fungsi yang kontinu di selang tertutup dipakai untuk memastikan keberadaan akar, mempersempit letaknya lewat tabel tanda, dan membuktikan adanya akar real bagi polinomial berderajat ganjil, dan pembaca dapat memutuskan bahwa sebuah akar real ada di dalam selang yang ditentukan, memperkecil selang itu, dan menjelaskan mengapa teorema tidak berbicara apa pun di luar syaratnya, dan kekontinuan diterima lebih dulu sebagai syarat, dan teorema tidak berlaku ketika syarat itu terputus di tengah selang.
 
 <details>
 <summary><strong>A. Bunyi teorema nilai antara dan syarat selang tertutup</strong></summary>
@@ -747,10 +751,10 @@
 - **Istilah dan definisi:** Akar adalah nilai c yang membuat f(c) = 0; selang tertutup memuat kedua ujungnya; pergantian tanda berarti nilai fungsi di kedua ujung berlainan tanda sehingga hasil kalinya negatif
 - **Notasi:** selang tertutup ditulis [a; b] dengan a < b; pergantian tanda ditulis f(a) × f(b) < 0; kesimpulan keberadaannya ditulis ada c di dalam (a; b) sehingga f(c) = 0
 - **Persamaan atau metode:** pertama periksa bahwa fungsinya kontinu pada [a; b], lalu hitung f(a) dan f(b), kemudian uji tanda hasil kalinya yaitu f(a) × f(b) < 0, selanjutnya simpulkan ada satu c di dalam (a; b) dengan f(c) = 0, dan terakhir catat bahwa teorema tidak memberi nilai c melainkan hanya keberadaannya
-- **Asumsi dan batas:** Kekontinuan pada seluruh selang diterima sebagai syarat yang sudah dipenuhi lebih dulu, dan penurunan teorema ini dari sifat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: Buku 35 Bab 2
+- **Asumsi dan batas:** Kekontinuan pada seluruh selang diterima sebagai syarat yang sudah dipenuhi lebih dulu, dan penurunan teorema ini dari sifat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: Buku 39 Bab 4
 - **Contoh penerapan:** Contoh pertama memakai f(x) = x² − 2 pada selang tutup [1; 2] dengan f(1) = −1 dan f(2) = 2 sehingga hasil kalinya −2 dan teorema menjamin satu akar di antara keduanya, yaitu 1,41421356; contoh kedua memakai g(x) = 1/x pada selang yang sama dan menunjukkan syaratnya gagal karena g tidak terdefinisi di x = 0
 - **Kesalahan umum:** menerapkan teorema pada selang buka sehingga jaminan keberadaannya hilang; menganggap pergantian tanda sebagai jaminan bahwa akarnya tunggal padahal teorema tidak mengatakan itu; memeriksa kekontinuan hanya pada kedua ujung selang lalu melewatkan seluruh bagian dalamnya
-- **Keterkaitan:** Lingkungan berlubang dan selang buka yang menjadi tempat pendekatan nilainya didefinisikan pada Bab 3 buku ini, sedangkan sifat kelengkapan yang menjamin kebenaran teorema ini dituntaskan di Buku 35 Bab 1
+- **Keterkaitan:** Lingkungan berlubang dan selang buka yang menjadi tempat pendekatan nilainya didefinisikan pada Bab 3 buku ini, sedangkan sifat kelengkapan yang menjamin kebenaran teorema ini dituntaskan di Buku 39 Bab 1
 
 </details>
 
@@ -804,7 +808,7 @@
 - **Istilah dan definisi:** Penyangkal adalah contoh yang memenuhi sebagian syarat tetapi tidak menghasilkan kesimpulan teorema; terputus di tengah selang berarti ada titik di dalam (a; b) tempat fungsi tidak kontinu atau tidak terdefinisi
 - **Notasi:** selang yang dipakai tetap [a; b] dengan a < b; kegagalannya ditandai oleh tidak adanya c di dalam (a; b) dengan f(c) = 0 walaupun f(a) × f(b) < 0 tetap terpenuhi
 - **Persamaan atau metode:** pertama tulis fungsi penyangkalnya beserta selangnya, lalu hitung f(a) dan f(b) dan pastikan hasil kalinya negatif, kemudian cari titik di dalam selang tempat fungsi itu tidak terdefinisi atau meloncat, selanjutnya uji apakah ada c dengan f(c) = 0, dan simpulkan syarat mana yang tidak dipenuhi
-- **Asumsi dan batas:** Kedua contoh penyangkalnya memakai fungsi yang sudah dikenal pembaca, dan kepastian selang bersarang yang menjadi landasan teorema ini tidak dibahas di sini karena tuntas di: Buku 35 Bab 3
+- **Asumsi dan batas:** Kedua contoh penyangkalnya memakai fungsi yang sudah dikenal pembaca, dan kepastian selang bersarang yang menjadi landasan teorema ini tidak dibahas di sini karena tuntas di: Buku 39 Bab 5
 - **Contoh penerapan:** Contoh pertama memakai g(x) = 1/x pada selang tutup [−1; 1] dengan g(−1) = −1 dan g(1) = 1 sehingga hasil kalinya −1, tetapi g tidak terdefinisi di x = 0 dan karenanya tidak punya akar; contoh kedua memakai fungsi yang bernilai −1 untuk x < 0 dan bernilai 1 untuk x ≥ 0 pada selang yang sama
 - **Kesalahan umum:** memakai pergantian tanda sebagai satu-satunya pemeriksaan lalu menyimpulkan akarnya pasti ada; memilih contoh penyangkal yang ternyata kontinu sehingga kegagalannya tidak tampak; lupa memeriksa apakah fungsinya terdefinisi di setiap titik dalam selang yang diuji
 - **Keterkaitan:** Pola menolak sebuah klaim dengan menunjukkan syarat yang gagal dipenuhi mengikuti cara kerja Bab 4 buku ini, sedangkan notasi kurung kurawal untuk fungsi yang aturannya berganti dijelaskan di Buku 01 Bab 18
@@ -837,7 +841,7 @@
 
 **Batas bab:** Kekontinuan per operasi fungsi dan kekontinuan fungsi elementer didefinisikan pada Bab 13 buku ini; kasus fungsi yang aturannya berganti diserahkan ke bab berikutnya.
 
-**Catatan:** Kekontinuan di sebuah titik ditegaskan sebagai kesamaan antara limit dan nilai fungsi, lalu kecacatan digolongkan menurut syarat mana dari tiga syarat itu yang gagal dipenuhi. Pembaca mampu menguji tiga syarat kekontinuan pada titik yang diberikan, memisahkan kecacatan yang dapat dihapus dari yang tidak dapat dihapus, serta membaca keduanya pada kurva maupun pada rumus. Kekontinuan per operasi fungsi dan kekontinuan keluarga fungsi elementer belum dikerjakan di bab ini.
+**Catatan:** Kekontinuan di sebuah titik ditegaskan sebagai kesamaan antara limit dan nilai fungsi, lalu kecacatan digolongkan menurut syarat mana dari tiga syarat itu yang gagal dipenuhi, dan pembaca mampu menguji tiga syarat kekontinuan pada titik yang diberikan, memisahkan kecacatan yang dapat dihapus dari yang tidak dapat dihapus, serta membaca keduanya pada kurva maupun pada rumus, dan kekontinuan per operasi fungsi dan kekontinuan keluarga fungsi elementer belum dikerjakan di bab ini.
 
 <details>
 <summary><strong>A. Tiga syarat kekontinuan di satu titik dan cara mengujinya</strong></summary>
@@ -930,7 +934,7 @@
 - **Asumsi dan batas:** Penyederhanaan pecahan ke bentuk paling sederhana dianggap sudah dapat dilakukan, dan teknik penyederhanaannya tidak dibahas di sini karena tuntas di: Buku 01 Bab 7
 - **Contoh penerapan:** Contoh pertama menghitung f(3/4) = 0,25 dan f(7/12) = 0,08333333 untuk masukan rasional, lalu f(2/4) = 0,5 karena pecahan itu wajib disederhanakan lebih dulu menjadi 1/2; contoh kedua membandingkan f(9/3) = 1 karena penyebutnya tinggal satu dengan nilai 0 yang berlaku untuk masukan irasional misalnya pada 1 dibagi √2 yang hampiran desimalnya 0,70710678
 - **Kesalahan umum:** menghitung nilai fungsi Thomae dari pecahan yang belum disederhanakan sehingga penyebutnya keliru; mengira fungsi yang terputus di banyak titik tidak mungkin kontinu di titik mana pun; menyamakan nilai 0 di titik irasional dengan ketiadaan nilai fungsi di titik itu
-- **Keterkaitan:** Bahasa lingkungan dan epsilon yang dipakai untuk menjelaskan perilaku fungsi ini adalah bahasa yang ditetapkan pada Bab 2 buku ini, sedangkan kerapatan bilangan rasional di antara bilangan real dijelaskan di Buku 35 Bab 1
+- **Keterkaitan:** Bahasa lingkungan dan epsilon yang dipakai untuk menjelaskan perilaku fungsi ini adalah bahasa yang ditetapkan pada Bab 2 buku ini, sedangkan kerapatan bilangan rasional di antara bilangan real dijelaskan di Buku 39 Bab 2
 
 </details>
 
@@ -941,7 +945,7 @@
 
 **Batas bab:** Notasi kurung kurawal serta grafik fungsi lantai dan aturan diterima sebagai bahan baca dari Buku 01 Bab 18; pengujian di titik ujung mengikuti Bab 9 buku ini.
 
-**Catatan:** Kecacatan yang lahir ketika aturan fungsi berganti di sebuah titik diperiksa satu per satu, yaitu besarnya loncatan antara dua sisi, fungsi sepotong bersyarat, dan sudut pada grafik nilai mutlak. Pembaca dapat menghitung besar loncatan dari dua limit satu sisi, menuliskan aturan tiap wilayah dengan syarat yang tepat, serta memutuskan apakah sebuah titik sudut masih kontinu meskipun limit kemiringannya tidak ada. Notasi kurung kurawal dan grafik fungsi lantai maupun fungsi atap diterima sebagai bahan baca yang sudah tersedia.
+**Catatan:** Kecacatan yang lahir ketika aturan fungsi berganti di sebuah titik diperiksa satu per satu, yaitu besarnya loncatan antara dua sisi, fungsi sepotong bersyarat, dan sudut pada grafik nilai mutlak, dan pembaca dapat menghitung besar loncatan dari dua limit satu sisi, menuliskan aturan tiap wilayah dengan syarat yang tepat, serta memutuskan apakah sebuah titik sudut masih kontinu meskipun limit kemiringannya tidak ada, dan Notasi kurung kurawal dan grafik fungsi lantai maupun fungsi atap diterima sebagai bahan baca yang sudah tersedia.
 
 <details>
 <summary><strong>A. Besar loncatan dan cara menghitungnya dari dua limit satu sisi</strong></summary>
@@ -1045,7 +1049,7 @@
 
 **Batas bab:** Bukti tiap hukum tidak diulang di sini dan alat buktinya didefinisikan pada Bab 4 buku ini; syarat kekontinuan fungsi luar didefinisikan pada Bab 13 buku ini.
 
-**Catatan:** Limit dihitung melalui operasi jumlah, selisih, hasil kali, dan hasil bagi atas limit yang sudah ada, dengan syarat keberlakuan tiap hukum ditegaskan dan batasnya pada fungsi komposisi diperiksa. Pembaca mampu memecah bentuk rumit menjadi bagian-bagian yang limitnya diketahui, membatalkan penerapan hukum ketika salah satu bagiannya tidak memiliki limit, serta menguji syarat fungsi luar sebelum substitusi pada komposisi. Bukti tiap hukum tidak diulang di bab ini.
+**Catatan:** Limit dihitung melalui operasi jumlah, selisih, hasil kali, dan hasil bagi atas limit yang sudah ada, dengan syarat keberlakuan tiap hukum ditegaskan dan batasnya pada fungsi komposisi diperiksa, dan pembaca mampu memecah bentuk rumit menjadi bagian-bagian yang limitnya diketahui, membatalkan penerapan hukum ketika salah satu bagiannya tidak memiliki limit, serta menguji syarat fungsi luar sebelum substitusi pada komposisi, dan bukti tiap hukum tidak diulang di bab ini.
 
 <details>
 <summary><strong>A. Hukum jumlah dan hasil kali beserta syarat keberadaannya</strong></summary>
@@ -1059,7 +1063,7 @@
 - **Istilah dan definisi:** Limit bagian adalah limit tiap suku yang dioperasikan; hukum jumlah menyatakan limit jumlah sama dengan jumlah limitnya; syarat keberadaan menuntut setiap limit bagian berupa bilangan hingga
 - **Notasi:** hukum jumlah ditulis lim (f + g) = lim f + lim g; hukum hasil kali ditulis lim (f × g) = lim f × lim g; keduanya hanya sah bila setiap limit di ruas kanan ada
 - **Persamaan atau metode:** pertama pecah bentuknya menjadi bagian-bagian yang lebih sederhana, lalu hitung limit tiap bagian secara terpisah, kemudian pastikan setiap hasilnya berupa bilangan hingga, selanjutnya jumlahkan atau kalikan hasil-hasil itu sesuai hukumnya, dan simpulkan nilai bentuk semula yaitu lim (f + g) = lim f + lim g = 4 + 6 = 10
-- **Asumsi dan batas:** Sifat aljabar bilangan real yang menjamin operasi pada ruas kanan sah dipakai begitu saja, dan landasan sifat itu tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
+- **Asumsi dan batas:** Sifat aljabar bilangan real yang menjamin operasi pada ruas kanan sah dipakai begitu saja, dan landasan sifat itu tidak dibahas di sini karena tuntas di: Buku 39 Bab 1
 - **Contoh penerapan:** Contoh pertama menghitung lim (x² + 3x) untuk x menuju 2 dengan memecahnya menjadi lim x² = 4 dan lim 3x = 6 sehingga jumlahnya 10; contoh kedua menghitung lim x²(x + 1) untuk x menuju 2 dengan hasil kali 4 × 3 = 12 dan menunjukkan syarat keberadaannya terpenuhi pada kedua bagiannya
 - **Kesalahan umum:** memakai hukum jumlah pada bentuk yang salah satu bagiannya tidak memiliki limit; menjumlahkan limit bagian tanpa memeriksa apakah keduanya berupa bilangan hingga; memecah bentuk menjadi bagian yang justru lebih rumit sehingga hukumnya tidak menyederhanakan apa pun
 - **Keterkaitan:** Alat bukti yang menjamin kebenaran tiap hukum ini dibangun pada Bab 2 buku ini, sedangkan operasi jumlah, selisih, hasil kali, dan hasil bagi atas dua fungsi beserta domain irisannya dijelaskan di Buku 01 Bab 13
@@ -1116,7 +1120,7 @@
 - **Istilah dan definisi:** Pemecahan bentuk adalah penulisan ulang sebuah ekspresi menjadi bagian-bagian yang limitnya diketahui; teknik yang tersedia meliputi faktorisasi, perkalian sekawan, dan penataan pecahan bersusun
 - **Notasi:** bentuk asal ditulis sebagai pecahan yang memberi nol dibagi nol; bentuk sederhananya ditulis sesudah pembatalan dengan syarat x ≠ a; nilainya diperoleh dari substitusi pada bentuk sederhana itu
 - **Persamaan atau metode:** pertama substitusikan titik tujuannya lalu catat bentuk yang muncul, kemudian pilih teknik penyederhanaan yang sesuai dengan bentuk itu, selanjutnya faktorkan atau kalikan dengan sekawan, lalu batalkan faktor sekutu beserta syaratnya x ≠ a, dan uji ulang apakah limit penyebutnya sudah tidak nol sebelum menyimpulkan hasilnya
-- **Asumsi dan batas:** Teknik faktorisasi dan rasionalisasi yang menjadi bahan bakunya dianggap sudah tersedia, dan keduanya tidak dibahas di sini karena tuntas di: Buku 01 Bab 6
+- **Asumsi dan batas:** Teknik faktorisasi dan rasionalisasi yang menjadi bahan bakunya dianggap sudah tersedia, dan keduanya tidak dibahas di sini karena tuntas di: Buku 01 Bab 6 untuk faktorisasi dan Buku 01 Bab 4 untuk rasionalisasi
 - **Contoh penerapan:** Contoh pertama menyelesaikan lim (x³ − 8)/(x − 2) untuk x menuju 2 dengan memfaktorkan pembilangnya menjadi (x − 2)(x² + 2x + 4) sehingga hasilnya 4 + 4 + 4 = 12; contoh kedua menyelesaikan lim (1/x − 1/2)/(x − 2) untuk x menuju 2 dengan menyatukan pecahannya, yang nilainya mendekati −0,25 dari dua sisi yaitu −0,23809524 pada x = 2,1 dan −0,26315789 pada x = 1,9
 - **Kesalahan umum:** memilih teknik penyederhanaan sebelum mengenali bentuk yang muncul sehingga pekerjaannya berputar; membatalkan faktor sekutu tanpa menuliskan syarat pengecualiannya; berhenti pada bentuk sederhana tanpa mengulang pemeriksaan syarat limit penyebutnya
 - **Keterkaitan:** Bentuk tak tentu nol dibagi nol yang menjadi pemicu seluruh alur ini dikerjakan tekniknya pada Bab 5 buku ini, sedangkan penataan pecahan bersusun menjadi satu pecahan tunggal dijelaskan di Buku 01 Bab 7
@@ -1149,7 +1153,7 @@
 
 **Batas bab:** Penamaan asimtot dituntaskan di Buku 06 Bab 6 sampai Bab 8; osilasi tanpa redaman yang di Bab 6 buku ini hanya sebagai pembanding, bentuk penolakannya lengkap di sini.
 
-**Catatan:** Dua keadaan tanpa batas disatukan dalam satu bahasa, yaitu nilai fungsi yang membesar tanpa batas ketika x mendekati sebuah titik, dan nilai fungsi yang mendekati sebuah bilangan ketika x membesar tanpa batas. Pembaca dapat menyatakan limit tak hingga dengan notasi yang benar beserta tanda pada tiap sisi titik, menghitung limit di tak hingga melalui pembagian suku dominan, serta menolak klaim konvergen pada fungsi yang berosilasi tanpa redaman. Penamaan asimtot sebagai objek penggambaran kurva bukan milik buku ini.
+**Catatan:** Dua keadaan tanpa batas disatukan dalam satu bahasa, yaitu nilai fungsi yang membesar tanpa batas ketika x mendekati sebuah titik, dan nilai fungsi yang mendekati sebuah bilangan ketika x membesar tanpa batas, dan pembaca dapat menyatakan limit tak hingga dengan notasi yang benar beserta tanda pada tiap sisi titik, menghitung limit di tak hingga melalui pembagian suku dominan, serta menolak klaim konvergen pada fungsi yang berosilasi tanpa redaman, dan penamaan asimtot sebagai objek penggambaran kurva bukan milik buku ini.
 
 <details>
 <summary><strong>A. Limit tak hingga sebagai pola penyebut yang menuju nol</strong></summary>
@@ -1163,7 +1167,7 @@
 - **Istilah dan definisi:** Membesar tanpa batas berarti nilainya melewati bilangan sebesar apa pun bila masukannya cukup dekat ke titik tujuan; tak hingga bukan sebuah bilangan melainkan pernyataan tentang perilaku
 - **Notasi:** pernyataannya ditulis lim f(x) = ∞ ketika x menuju a; bila pembilangnya negatif ditulis lim f(x) = −∞; penyebut yang lenyap ditandai oleh lim g(x) = 0 dengan g(x) ≠ 0 di sekitarnya
 - **Persamaan atau metode:** pertama tulis fungsinya sebagai sebuah pecahan, lalu hitung limit penyebutnya dan pastikan hasilnya nol, kemudian periksa tanda pembilang di sekitar titik itu, selanjutnya susun daftar nilai untuk masukan yang makin dekat, dan simpulkan pernyataannya yaitu lim f(x) = ∞ atau lim f(x) = −∞ sesuai tandanya
-- **Asumsi dan batas:** Penamaan garis yang didekati sebuah kurva ketika nilainya membesar tanpa batas bukan milik buku ini dan tidak dibahas di sini karena tuntas di: Buku 06 Bab 6
+- **Asumsi dan batas:** Penamaan garis yang didekati sebuah kurva ketika nilainya membesar tanpa batas bukan milik buku ini dan tidak dibahas di sini karena tuntas di: Buku 06 Bab 8
 - **Contoh penerapan:** Contoh pertama memakai f(x) = 1/x² untuk x menuju 0 dengan f(0,1) = 100, f(0,01) = 10000, dan f(0,001) = 1000000 sehingga nilainya membesar tanpa batas dari kedua sisi; contoh kedua memakai −1/x² untuk masukan yang sama guna menunjukkan tandanya berbalik menjadi negatif tanpa batas
 - **Kesalahan umum:** menulis tak hingga sebagai sebuah bilangan lalu mengoperasikannya seperti bilangan biasa; menyimpulkan limitnya tanpa batas hanya karena penyebutnya nol tanpa memeriksa pembilangnya; lupa memeriksa tanda sehingga arah membesarnya keliru
 - **Keterkaitan:** Penyebut yang lenyap ketika pembilangnya tidak lenyap adalah kebalikan dari bentuk yang dikerjakan pada Bab 5 buku ini, sedangkan penyebut bernilai nol dan pengecualiannya dari domain dijelaskan di Buku 01 Bab 7
@@ -1201,7 +1205,7 @@
 - **Istilah dan definisi:** Suku dominan adalah suku berderajat tertinggi pada sebuah polinomial; limit di tak hingga adalah nilai yang didekati sebuah fungsi ketika masukannya membesar tanpa batas
 - **Notasi:** pernyataannya ditulis lim f(x) = L ketika x membesar tanpa batas; pembagiannya ditulis tiap suku dibagi pangkat tertinggi penyebutnya; hasilnya L berupa sebuah bilangan hingga
 - **Persamaan atau metode:** pertama tentukan suku dominan pada penyebutnya, lalu bagilah setiap suku pembilang dan penyebut dengan suku dominan itu, kemudian hitung limit tiap suku yang masih mengandung pembagi tersebut sehingga nilainya nol, selanjutnya sederhanakan pecahan yang tersisa, dan simpulkan nilai L = hasil bagi kedua koefisien dominannya
-- **Asumsi dan batas:** Penamaan garis yang didekati sebuah kurva pada arah ini bukan milik buku ini dan tidak dibahas di sini karena tuntas di: Buku 06 Bab 8
+- **Asumsi dan batas:** Penamaan garis yang didekati sebuah kurva pada arah ini bukan milik buku ini dan tidak dibahas di sini karena tuntas di: Buku 06 Bab 6
 - **Contoh penerapan:** Contoh pertama menghitung f(x) = (3x² + 2x)/(x² − 5) untuk x yang membesar dengan membagi tiap suku oleh x² sehingga hasilnya 3, cocok dengan f(10) = 3,36842105, f(100) = 3,02151076, dan f(1000) = 3,00201501; contoh kedua menyatakan derajat pembilang yang lebih tinggi menghasilkan perilaku tanpa batas dan bukan sebuah bilangan hingga
 - **Kesalahan umum:** membagi hanya penyebutnya oleh suku dominan lalu membiarkan pembilangnya utuh; menyimpulkan hasilnya nol setiap kali pembaginya membesar tanpa memeriksa suku yang tersisa; keliru menentukan derajat tertinggi karena terpaku pada koefisien yang paling besar
 - **Keterkaitan:** Pola penyebut yang lenyap sebagai sumber perilaku tanpa batas adalah pola yang sama dengan Subbab A di bab ini, sedangkan pembacaan perilaku ujung kurva dari suku berderajat tertinggi dijelaskan di Buku 01 Bab 20
@@ -1220,7 +1224,7 @@
 - **Istilah dan definisi:** Selisih akar adalah bentuk pengurangan dua ekspresi yang masing-masing membesar tanpa batas; sekawannya adalah bentuk yang sama dengan tanda tengahnya dibalik; hasil keduanya menghilangkan akarnya
 - **Notasi:** bentuknya ditulis √(x² + x) − x; sekawannya ditulis √(x² + x) + x; hasil kalinya (x² + x) − x² = x sehingga bentuk asalnya menjadi x dibagi sekawannya
 - **Persamaan atau metode:** pertama tuliskan bentuk selisih akarnya, lalu kalikan pembilang dan penyebut dengan sekawannya, kemudian sederhanakan hasil kalinya sehingga akarnya hilang, selanjutnya bagi tiap suku dengan suku dominan pada penyebut yang baru, dan simpulkan nilai akhirnya yaitu lim = 1/2
-- **Asumsi dan batas:** Perkalian sekawan dan pola selisih pangkat yang menjadi alat utamanya diterima sebagai bahan yang sudah tersedia, dan tidak dibahas di sini karena tuntas di: Buku 01 Bab 6
+- **Asumsi dan batas:** Perkalian sekawan dan pola selisih pangkat yang menjadi alat utamanya diterima sebagai bahan yang sudah tersedia, dan tidak dibahas di sini karena tuntas di: Buku 01 Bab 6 untuk faktorisasi dan Buku 01 Bab 4 untuk rasionalisasi
 - **Contoh penerapan:** Contoh pertama menghitung √(x² + x) − x untuk x yang membesar dan memperoleh 0,48808848 pada x = 10, 0,49875621 pada x = 100, serta 0,49987506 pada x = 1000 sehingga mendekati 1/2; contoh kedua menunjukkan pengurangan langsung tanpa sekawan memberi bentuk yang tidak dapat disimpulkan sehingga jalannya buntu
 - **Kesalahan umum:** mengurangkan dua keadaan tanpa batas lalu menyimpulkan hasilnya nol; mengalikan dengan sekawan hanya pada salah satu ruas sehingga kesamaannya rusak; berhenti pada bentuk pecahan tanpa melanjutkan pembagian oleh suku dominannya
 - **Keterkaitan:** Rasionalisasi dengan sekawan yang menjadi kunci bentuk ini adalah teknik yang sama dengan Bab 5 buku ini, sedangkan sekawan kuadrat dan pola selisih kuadrat untuk merasionalkan dijelaskan di Buku 01 Bab 4
@@ -1253,7 +1257,7 @@
 
 **Batas bab:** Dasar satu titik dan penggolongan kecacatannya sudah tuntas di Bab 8, Bab 9, dan Bab 10 buku ini; kekontinuan seragam didefinisikan pada Bab 16 buku ini.
 
-**Catatan:** Sifat kontinu ditularkan melalui jumlah, hasil kali, hasil bagi, dan komposisi, sehingga kekontinuan seluruh fungsi elementer dapat dinyatakan dari sejumlah kecil fungsi dasar. Pembaca mampu menurunkan kekontinuan sebuah fungsi baru dari fungsi-fungsi penyusunnya, menentukan selang tempat hasil bagi itu sah, serta menyatakan domain kekontinuan sebuah fungsi elementer majemuk. Kekontinuan seragam yang menguatkan klaim pada seluruh selang belum dikerjakan di bab ini.
+**Catatan:** Sifat kontinu ditularkan melalui jumlah, hasil kali, hasil bagi, dan komposisi, sehingga kekontinuan seluruh fungsi elementer dapat dinyatakan dari sejumlah kecil fungsi dasar, dan pembaca mampu menurunkan kekontinuan sebuah fungsi baru dari fungsi-fungsi penyusunnya, menentukan selang tempat hasil bagi itu sah, serta menyatakan domain kekontinuan sebuah fungsi elementer majemuk, dan kekontinuan seragam yang menguatkan klaim pada seluruh selang belum dikerjakan di bab ini.
 
 <details>
 <summary><strong>A. Kekontinuan jumlah dan hasil kali dari fungsi-fungsi kontinu</strong></summary>
@@ -1267,7 +1271,7 @@
 - **Istilah dan definisi:** Penularan sifat adalah penurunan kekontinuan sebuah fungsi baru dari kekontinuan penyusunnya; polinomial adalah jumlah hasil kali fungsi identitas dan fungsi konstan
 - **Notasi:** bila f dan g kontinu di a maka (f + g) dan (f × g) ikut kontinu di a; jumlah keduanya ditulis (f + g)(x) = f(x) + g(x) dan hasil kalinya (f × g)(x) = f(x) × g(x)
 - **Persamaan atau metode:** pertama daftar seluruh fungsi penyusunnya, lalu uji kekontinuan tiap penyusun di titik yang diperiksa, kemudian nyatakan bahwa jumlah dan hasil kalinya ikut kontinu yaitu (f + g)(a) = f(a) + g(a), selanjutnya susun fungsi barunya dari operasi yang tersedia, dan simpulkan kekontinuannya tanpa menghitung limit dari definisi
-- **Asumsi dan batas:** Sifat aljabar bilangan real yang menjadi landasan penularan ini diterima begitu saja, dan landasan itu tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
+- **Asumsi dan batas:** Sifat aljabar bilangan real yang menjadi landasan penularan ini diterima begitu saja, dan landasan itu tidak dibahas di sini karena tuntas di: Buku 39 Bab 1
 - **Contoh penerapan:** Contoh pertama memakai f(x) = x² dan g(x) = 3x + 1 yang keduanya kontinu di mana pun, sehingga pada x = 2 diperoleh (f + g)(2) = 4 + 7 = 11 dan (f × g)(2) = 4 × 7 = 28 tanpa perlu menguji limitnya; contoh kedua menyimpulkan setiap polinomial kontinu untuk semua x karena tersusun dari fungsi identitas dan fungsi konstan
 - **Kesalahan umum:** menerapkan penularan sifat pada penyusun yang kekontinuannya belum diuji; menganggap hasil kali dua fungsi yang tidak kontinu pasti tidak kontinu pula; lupa bahwa penularan ini berlaku titik demi titik dan bukan otomatis untuk seluruh selang
 - **Keterkaitan:** Hukum aljabar limit yang menjadi dasar penularan sifat ini ditetapkan pada Bab 11 buku ini, sedangkan jumlah, selisih, dan hasil kali dua fungsi beserta domain irisannya dijelaskan di Buku 01 Bab 13
@@ -1355,9 +1359,9 @@
 <details>
 <summary><strong>Bab 14: Kriteria keberadaan limit melalui kemonotonan</strong></summary>
 
-**Batas bab:** Teori kekonvergenan barisan dan seluruh uji deret dituntaskan di Buku 26 dan Buku 27; yang digarap di sini kemonotonan sebagai kriteria keberadaan limit satu sisi.
+**Batas bab:** Teori kekonvergenan barisan dan seluruh uji deret dituntaskan di Buku 29 dan Buku 30; yang digarap di sini kemonotonan sebagai kriteria keberadaan limit satu sisi.
 
-**Catatan:** Keteraturan nilai dipakai sebagai pengganti perhitungan angka, karena pada fungsi monoton yang terbatas limit satu sisi ada di setiap titik meskipun nilainya tidak dapat dituliskan. Pembaca dapat memutuskan kemonotonan sebuah fungsi pada selang, memakai keterbatasan sebagai jaminan keberadaan limit satu sisi, dan mengenali fungsi monoton yang limitnya tetap tidak berhingga. Teori kekonvergenan dan seluruh uji deret tidak digarap di sini, sebab yang diambil hanyalah kemonotonan sebagai kriteria keberadaan limit satu sisi.
+**Catatan:** Keteraturan nilai dipakai sebagai pengganti perhitungan angka, karena pada fungsi monoton yang terbatas limit satu sisi ada di setiap titik meskipun nilainya tidak dapat dituliskan, dan pembaca dapat memutuskan kemonotonan sebuah fungsi pada selang, memakai keterbatasan sebagai jaminan keberadaan limit satu sisi, dan mengenali fungsi monoton yang limitnya tetap tidak berhingga, dan teori kekonvergenan dan seluruh uji deret tidak digarap di sini, sebab yang diambil hanyalah kemonotonan sebagai kriteria keberadaan limit satu sisi.
 
 <details>
 <summary><strong>A. Fungsi naik dan turun pada selang sebagai keteraturan nilai</strong></summary>
@@ -1371,7 +1375,7 @@
 - **Istilah dan definisi:** Fungsi naik pada selang berarti setiap pasangan a dan b di selang itu dengan a < b memenuhi f(a) ≤ f(b); fungsi turun berarti f(a) ≥ f(b); monoton berarti salah satu dari kedua syarat itu berlaku untuk seluruh pasangan titik di selang tersebut
 - **Notasi:** syarat naik ditulis a < b berakibat f(a) ≤ f(b), syarat turun ditulis a < b berakibat f(a) ≥ f(b), dan selang tempat syarat diuji ditulis [p; q] bila kedua ujungnya diikutkan atau (p; q) bila keduanya tidak diikutkan
 - **Persamaan atau metode:** pertama ambil dua titik sembarang a dan b di selang yang diuji dengan syarat a < b, lalu bentuk selisih f(b) − f(a), kemudian faktorkan atau sederhanakan selisih itu sampai tandanya terbaca, selanjutnya nyatakan kesimpulannya sebagai f(b) − f(a) ≥ 0 untuk fungsi naik atau f(b) − f(a) ≤ 0 untuk fungsi turun, dan uji ulang apakah tanda itu berlaku untuk setiap pasangan titik sebelum menyimpulkan kemonotonannya
-- **Asumsi dan batas:** Keteraturan ini hanya menyatakan arah perubahan nilai dan sama sekali tidak memberi angka limitnya, sedangkan pengujian tanda selisih memakai turunan tidak dibahas di sini karena tuntas di: Buku 04 Bab 3
+- **Asumsi dan batas:** Keteraturan ini hanya menyatakan arah perubahan nilai dan sama sekali tidak memberi angka limitnya, sedangkan pengujian tanda selisih memakai turunan tidak dibahas di sini karena tuntas di: Buku 06 Bab 3
 - **Contoh penerapan:** Contoh pertama menguji f(x) = x³ pada selang [−2; 2] dengan pasangan a = −1 dan b = 2 sehingga f(a) = −1 dan f(b) = 8 yang memenuhi −1 ≤ 8, artinya fungsi itu naik; contoh kedua menguji g(x) = 1/x untuk x > 0 dengan pasangan a = 1 dan b = 4 sehingga g(a) = 1 dan g(b) = 0,25 yang memenuhi 1 ≥ 0,25, artinya fungsi itu turun pada selang (0; ∞)
 - **Kesalahan umum:** menyimpulkan kemonotonan dari bentuk grafik tanpa menguji dua titik sembarang; memeriksa hanya satu pasangan titik lalu menyatakan syaratnya berlaku untuk seluruh selang; melupakan bahwa syarat naik membolehkan f(a) = f(b) sehingga fungsi konstan juga tergolong naik; menguji kemonotonan pada selang yang memuat titik di luar domain fungsinya
 - **Keterkaitan:** Limit satu sisi yang keberadaannya dijamin oleh kemonotonan ini sudah diperkenalkan pada Bab 3 buku ini, sedangkan penafsiran arah perubahan nilai dari sebuah grafik dikerjakan di Buku 06 Bab 3
@@ -1390,10 +1394,10 @@
 - **Istilah dan definisi:** Terbatas berarti ada bilangan M sehingga |f(x)| ≤ M untuk setiap x di selang itu; limit kiri di c adalah nilai yang didekati f(x) ketika x menuju c dari bawah; limit kanan di c adalah nilai yang didekati f(x) ketika x menuju c dari atas
 - **Notasi:** keterbatasan ditulis |f(x)| ≤ M, limit kiri ditulis lim f(x) untuk x menuju c dari bawah, limit kanan ditulis lim f(x) untuk x menuju c dari atas, dan keberadaan keduanya dinyatakan sebagai satu kalimat tanpa menuliskan angkanya
 - **Persamaan atau metode:** pertama pastikan fungsinya monoton pada selang yang memuat titik c, lalu pastikan pula nilainya terbatas sehingga ada M dengan |f(x)| ≤ M, kemudian nyatakan himpunan nilai di sebelah kiri c dan himpunan nilai di sebelah kanan c, selanjutnya ambil batas atas terkecil atau batas bawah terbesar dari himpunan yang bersangkutan sebagai nilai limit satu sisinya, dan uji ulang apakah kedua syarat tadi benar-benar terpenuhi sebelum menyimpulkan bahwa limit kiri dan limit kanan itu ada
-- **Asumsi dan batas:** Kriteria ini menjamin keberadaan limit satu sisi tanpa memberi nilainya, dan landasan keberadaannya berupa sifat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: Buku 35 Bab 1
+- **Asumsi dan batas:** Kriteria ini menjamin keberadaan limit satu sisi tanpa memberi nilainya, dan landasan keberadaannya berupa sifat kelengkapan bilangan real tidak dibahas di sini karena tuntas di: Buku 39 Bab 1
 - **Contoh penerapan:** Contoh pertama menelaah f(x) = floor(x)/2 pada selang [0; 4] yang monoton naik dan terbatas oleh M = 2 sehingga di c = 2 limit kirinya 0,5 dan limit kanannya 1, keduanya ada walaupun tidak sama; contoh kedua menelaah g(x) = x/(1 + x) untuk x ≥ 0 pada selang [0; 9] yang monoton naik dengan nilai 0,5 di x = 1, 0,75 di x = 3, dan 0,9 di x = 9 sehingga limit satu sisinya ada di setiap titik selang itu
 - **Kesalahan umum:** menganggap keberadaan limit satu sisi sekaligus menjamin keduanya sama sehingga limit dua sisinya ikut ada; memakai kriteria ini pada fungsi yang monoton namun tidak terbatas nilainya; menyimpulkan sebuah angka dari kriteria ini padahal yang dijaminnya hanyalah keberadaan
-- **Keterkaitan:** Selisih antara limit kiri dan limit kanan sebagai satu-satunya jenis keterputusan yang dapat muncul pada fungsi monoton sudah digolongkan pada Bab 10 buku ini, sedangkan jaminan adanya batas atas terkecil bagi himpunan nilai yang terbatas dijelaskan di Buku 35 Bab 2
+- **Keterkaitan:** Selisih antara limit kiri dan limit kanan sebagai satu-satunya jenis keterputusan yang dapat muncul pada fungsi monoton sudah digolongkan pada Bab 10 buku ini, sedangkan jaminan adanya batas atas terkecil bagi himpunan nilai yang terbatas dijelaskan di Buku 39 Bab 4
 
 </details>
 
@@ -1409,7 +1413,7 @@
 - **Istilah dan definisi:** Batas atas sebuah himpunan nilai adalah bilangan M sehingga f(x) ≤ M untuk setiap x di selang itu; batas bawah adalah bilangan m sehingga m ≤ f(x) untuk setiap x di selang itu; terbatas berarti kedua bilangan semacam itu ada sekaligus
 - **Notasi:** batas atas ditulis f(x) ≤ M, batas bawah ditulis m ≤ f(x), keterbatasan keduanya diringkas sebagai m ≤ f(x) ≤ M, dan ketiadaan batas atas dinyatakan dengan menunjukkan bahwa untuk setiap M ada x sehingga f(x) > M
 - **Persamaan atau metode:** pertama tebak satu bilangan M sebagai calon batas atas, lalu uji apakah f(x) ≤ M berlaku untuk setiap x di selang yang ditinjau, kemudian bila ada satu saja x dengan f(x) > M nyatakan calon itu gugur dan naikkan tebakannya, selanjutnya ulangi pengujian yang sama untuk calon batas bawah m dengan syarat m ≤ f(x), dan simpulkan fungsi itu terbatas hanya bila kedua pengujian tersebut berhasil
-- **Asumsi dan batas:** Selang yang ditinjau wajib disebutkan lebih dulu karena keterbatasan bergantung pada selangnya, dan pembahasan batas atas terkecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: Buku 35 Bab 2
+- **Asumsi dan batas:** Selang yang ditinjau wajib disebutkan lebih dulu karena keterbatasan bergantung pada selangnya, dan pembahasan batas atas terkecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: Buku 39 Bab 4
 - **Contoh penerapan:** Contoh pertama memeriksa g(x) = 1/x pada selang (0; 1] yang monoton turun namun tidak memiliki batas atas hingga karena g(0,1) = 10 dan g(0,01) = 100 menunjukkan nilainya dapat sebesar apa pun; contoh kedua memeriksa h(x) = x/(1 + x) untuk x ≥ 0 yang memenuhi 0 ≤ h(x) < 1 dengan nilai 0,5 di x = 1 dan 0,9 di x = 9 sehingga batas atas 1 dan batas bawah 0 keduanya ada
 - **Kesalahan umum:** menganggap setiap fungsi monoton otomatis terbatas tanpa memeriksa ujung selangnya; menyebut sebuah bilangan sebagai batas atas tanpa mengujinya untuk setiap x di selang itu; memeriksa keterbatasan pada selang yang lebih luas daripada selang yang dipakai dalam kriteria keberadaan
 - **Keterkaitan:** Perilaku fungsi yang nilainya membesar melewati setiap bilangan sudah diuraikan pada Bab 12 buku ini, sedangkan sifat hasil bagi yang menjadi sumber contoh tak terbatas di sini disediakan di Buku 01 Bab 13
@@ -1459,9 +1463,9 @@
 <details>
 <summary><strong>Bab 15: Bentuk berulang, bersarang, dan rekursif</strong></summary>
 
-**Batas bab:** Bukti umum kekonvergenan relasi berulang milik Buku 26, dan kriteria kemonotonan disediakan oleh Bab 14 buku ini; yang digarap adalah cara menemukan nilainya.
+**Batas bab:** Bukti umum kekonvergenan relasi berulang milik Buku 29, dan kriteria kemonotonan disediakan oleh Bab 14 buku ini; yang digarap adalah cara menemukan nilainya.
 
-**Catatan:** Nilai limit didekati melalui pengulangan sebuah aturan, yaitu akar bersarang, pecahan bersusun, dan relasi berulang ordo pertama yang calon nilainya diuji melalui titik tetap. Pembaca mampu menyusun relasi berulang dari sebuah bentuk bersarang, memperkirakan nilainya lewat persamaan titik tetap, serta menjaga perkiraan itu dengan selang yang mengecil dan kemonotonan yang diperiksa lebih dulu. Bukti umum kekonvergenan relasi berulang tidak dikerjakan di bab ini.
+**Catatan:** Nilai limit didekati melalui pengulangan sebuah aturan, yaitu akar bersarang, pecahan bersusun, dan relasi berulang ordo pertama yang calon nilainya diuji melalui titik tetap, dan pembaca mampu menyusun relasi berulang dari sebuah bentuk bersarang, memperkirakan nilainya lewat persamaan titik tetap, serta menjaga perkiraan itu dengan selang yang mengecil dan kemonotonan yang diperiksa lebih dulu, dan bukti umum kekonvergenan relasi berulang tidak dikerjakan di bab ini.
 
 <details>
 <summary><strong>A. Mengenal bentuk yang mendefinisikan dirinya sendiri</strong></summary>
@@ -1494,10 +1498,10 @@
 - **Istilah dan definisi:** Titik tetap sebuah aturan f adalah bilangan x yang memenuhi f(x) = x; calon nilai adalah sebuah akar persamaan titik tetap yang belum disaring; akar yang sah adalah akar yang terletak di selang tempat bentuk semula mengambil nilainya
 - **Notasi:** persamaan titik tetap ditulis x = f(x), bentuk akar bersarang ditulis x = √(2 + x) sehingga kuadratnya menjadi x² = 2 + x, dan penyaringan akarnya ditulis dengan syarat x ≥ 0 karena akar kuadrat tidak bernilai negatif
 - **Persamaan atau metode:** pertama ganti bentuk berulang itu dengan x sehingga diperoleh persamaan x = f(x), lalu pindahkan seluruh suku ke satu ruas agar persamaannya menjadi sebuah polinom, kemudian faktorkan polinom itu dan sebut semua akarnya, selanjutnya saring akarnya dengan syarat tanda dan dengan selang tempat bentuk semula berada, dan uji ulang akar yang tersisa dengan mensubstitusikannya balik ke aturan semula sebelum menyimpulkan nilainya
-- **Asumsi dan batas:** Persamaan titik tetap hanya menghasilkan calon nilai dan tidak menjamin pengulangannya menuju calon itu, sedangkan jaminan ketunggalan titik tetap bagi sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: Buku 35 Bab 4
+- **Asumsi dan batas:** Persamaan titik tetap hanya menghasilkan calon nilai dan tidak menjamin pengulangannya menuju calon itu, sedangkan jaminan ketunggalan titik tetap bagi sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: Buku 39 Bab 6
 - **Contoh penerapan:** Contoh pertama menyelesaikan x = √(2 + x) untuk akar bersarang yang mengulang dirinya sehingga diperoleh x² − x − 2 = 0 dengan akar 2 dan −1, lalu syarat x ≥ 0 menyisakan x = 2 yang diuji balik sebagai √(2 + 2) = 2; contoh kedua menyelesaikan x = 1 + 1/x untuk pecahan bersusun sehingga diperoleh x² − x − 1 = 0 dengan akar positif (1 + √5)/2 = 1,61803399 yang diuji balik sebagai 1 + 1/1,61803399 = 1,61803399
 - **Kesalahan umum:** menerima seluruh akar persamaan titik tetap tanpa menyaringnya dengan syarat tanda; menguji calon nilai hanya dengan menghitung akarnya tanpa mensubstitusikannya balik ke aturan semula; menganggap titik tetap yang tunggal otomatis membuat pengulangannya konvergen dari setiap nilai awal
-- **Keterkaitan:** Kriteria kemonotonan yang menjamin pengulangan ini bergerak searah disediakan oleh Bab 14 buku ini, sedangkan ketunggalan titik tetap bagi sebuah aturan yang mengerut dibuktikan di Buku 35 Bab 4
+- **Keterkaitan:** Kriteria kemonotonan yang menjamin pengulangan ini bergerak searah disediakan oleh Bab 14 buku ini, sedangkan ketunggalan titik tetap bagi sebuah aturan yang mengerut dibuktikan di Buku 39 Bab 6
 
 </details>
 
@@ -1513,10 +1517,10 @@
 - **Istilah dan definisi:** Selang penjagaan adalah selang yang memuat nilai sebenarnya dan kedua ujungnya berupa dua perkiraan berurutan; panjang selang adalah selisih kedua ujungnya; galat sebuah perkiraan adalah selisih antara perkiraan itu dan nilai sebenarnya yang besarnya tidak melebihi panjang selang
 - **Notasi:** selang penjagaan ditulis [a; b] dengan a ≤ nilai sebenarnya ≤ b, panjangnya ditulis b − a, dan syarat penghentiannya ditulis b − a ≤ 0,0001 bila ketelitian empat angka di belakang koma yang diminta
 - **Persamaan atau metode:** pertama hitung dua perkiraan berurutan dari aturan pengulangannya, lalu tentukan mana yang lebih kecil dan mana yang lebih besar dengan memeriksa kemonotonan pengulangannya, kemudian bentuk selang yang kedua ujungnya adalah kedua perkiraan itu dan hitung panjangnya sebagai b − a = selisih keduanya, selanjutnya bandingkan panjang selang tersebut dengan ketelitian yang diminta, dan nyatakan pengulangannya boleh dihentikan bila panjang selangnya sudah tidak melebihi ketelitian itu
-- **Asumsi dan batas:** Penjagaan ini mengandaikan nilai sebenarnya terletak di dalam selang yang dibentuk, dan jaminan adanya satu titik persekutuan bagi selang bersarang yang mengecil tidak dibahas di sini karena tuntas di: Buku 35 Bab 2
+- **Asumsi dan batas:** Penjagaan ini mengandaikan nilai sebenarnya terletak di dalam selang yang dibentuk, dan jaminan adanya satu titik persekutuan bagi selang bersarang yang mengecil tidak dibahas di sini karena tuntas di: Buku 39 Bab 4
 - **Contoh penerapan:** Contoh pertama menjaga nilai pengulangan √(2 + x) untuk x awal = 0 dengan perkiraan berurutan 1,41421356 lalu 1,84775907 lalu 1,96157056 lalu 1,99036945 sehingga selang [1,99036945; 2] panjangnya 0,00963055; contoh kedua melanjutkan pengulangan itu satu langkah lagi yang memberi 1,99759091 sehingga selangnya menjadi [1,99759091; 2] dengan panjang 0,00240909 dan ketelitiannya membaik
 - **Kesalahan umum:** menyebut panjang selang sebagai nilai sebenarnya padahal ia hanyalah batas atas galatnya; menghentikan pengulangan sebelum panjang selangnya memenuhi ketelitian yang diminta; membentuk selang dari dua perkiraan yang tidak berurutan sehingga nilai sebenarnya dapat terletak di luarnya
-- **Keterkaitan:** Kemonotonan yang menjamin selang ini mengecil searah adalah kriteria yang dibangun pada Bab 14 buku ini, sedangkan pengertian baris nilai yang menuju satu bilangan dituntaskan di Buku 26 Bab 10
+- **Keterkaitan:** Kemonotonan yang menjamin selang ini mengecil searah adalah kriteria yang dibangun pada Bab 14 buku ini, sedangkan pengertian baris nilai yang menuju satu bilangan dituntaskan di Buku 29 Bab 3
 
 </details>
 
@@ -1532,10 +1536,10 @@
 - **Istilah dan definisi:** Siklus adalah keadaan ketika sebuah pengulangan kembali ke nilai yang sudah pernah muncul sehingga baris nilainya berulang dengan periode tertentu; pelarian nilai adalah keadaan ketika besar nilainya melewati setiap bilangan yang ditetapkan lebih dulu; periode adalah banyaknya langkah sebelum pengulangan kembali ke nilai semula
 - **Notasi:** sebuah siklus berperiode dua ditulis sebagai baris nilai 2 lalu 0,5 lalu 2, pelarian ditulis |x| > M untuk setiap M yang diberikan, dan kegagalan kekonvergenan dinyatakan dengan menyebut bahwa baris nilainya tidak menuju satu bilangan
 - **Persamaan atau metode:** pertama hitung beberapa suku pengulangan dari nilai awal yang ditetapkan, lalu bandingkan suku-suku itu untuk melihat apakah ada nilai yang muncul kembali, kemudian bila ada nilai yang berulang nyatakan pengulangannya bersiklus dan sebut periodenya sebagai p = banyaknya langkah sebelum nilainya kembali, selanjutnya bila nilainya membesar terus uji apakah ia melewati setiap bilangan M yang ditetapkan untuk menyatakan pelarian, dan simpulkan jenis kegagalannya sebelum memilih tindakan perbaikan
-- **Asumsi dan batas:** Pengenalan kegagalan ini bersandar pada sejumlah suku yang terhingga sehingga tidak dapat menggantikan sebuah syarat umum, dan syarat umum kekonvergenan sebuah relasi berulang tidak dibahas di sini karena tuntas di: Buku 26 Bab 10
+- **Asumsi dan batas:** Pengenalan kegagalan ini bersandar pada sejumlah suku yang terhingga sehingga tidak dapat menggantikan sebuah syarat umum, dan syarat umum kekonvergenan sebuah relasi berulang tidak dibahas di sini karena tuntas di: Buku 29 Bab 3
 - **Contoh penerapan:** Contoh pertama mengulang aturan x berikutnya = 1/x untuk x awal = 2 sehingga memperoleh 0,5 lalu kembali ke 2 yang berarti pengulangannya bersiklus dengan periode dua dan tidak memiliki satu nilai tujuan; contoh kedua mengulang aturan x berikutnya = x² untuk x awal = 2 sehingga memperoleh 4, 16, dan 256 yang berarti nilainya melarikan diri karena melewati setiap bilangan yang ditetapkan
 - **Kesalahan umum:** menyebut sebuah siklus sebagai kekonvergenan karena nilainya tetap berada di sekitar bilangan yang sama; menghentikan pengulangan pada suku pertama yang tampak besar lalu menyimpulkan pelarian tanpa memeriksa suku berikutnya; mengganti nilai awalnya tanpa mencatat bahwa jenis kegagalannya dapat berubah
-- **Keterkaitan:** Pelarian nilai yang membuat sebuah limit tidak berupa bilangan hingga sudah diuraikan pada Bab 12 buku ini, sedangkan syarat umum kekonvergenan sebuah relasi berulang dituntaskan di Buku 26 Bab 10
+- **Keterkaitan:** Pelarian nilai yang membuat sebuah limit tidak berupa bilangan hingga sudah diuraikan pada Bab 12 buku ini, sedangkan syarat umum kekonvergenan sebuah relasi berulang dituntaskan di Buku 29 Bab 3
 
 </details>
 
@@ -1551,7 +1555,7 @@
 - **Istilah dan definisi:** Akar bersarang bernilai bulat adalah bentuk berulang yang titik tetapnya berupa sebuah bilangan bulat; substitusi balik adalah pemeriksaan dengan memasukkan titik tetap itu ke aturan semula; suku pengulangan adalah nilai yang diperoleh pada tiap langkah pengulangan
 - **Notasi:** bentuknya ditulis x = √(6 + x), persamaan titik tetapnya menjadi x² − x − 6 = 0 dengan akar 3 dan −2, dan syarat x ≥ 0 menyisakan x = 3 sebagai satu-satunya calon nilai yang sah
 - **Persamaan atau metode:** pertama tulis persamaan titik tetapnya sebagai x = √(6 + x), lalu kuadratkan kedua ruasnya sehingga diperoleh x² = 6 + x dan pindahkan seluruh suku agar menjadi x² − x − 6 = 0, kemudian faktorkan menjadi (x − 3)(x + 2) = 0 dan sebut kedua akarnya, selanjutnya saring dengan syarat x ≥ 0 sehingga tersisa x = 3, dan uji ulang dengan mensubstitusikan balik √(6 + 3) = 3 sebelum menyimpulkan nilainya tepat 3
-- **Asumsi dan batas:** Bentuk akar bersarang di sini diartikan sebagai pengulangan yang jumlahnya tak terhingga dan nilainya ada, sedangkan jaminan keberadaan nilai itu bagi sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: Buku 35 Bab 4
+- **Asumsi dan batas:** Bentuk akar bersarang di sini diartikan sebagai pengulangan yang jumlahnya tak terhingga dan nilainya ada, sedangkan jaminan keberadaan nilai itu bagi sebuah aturan yang mengerut tidak dibahas di sini karena tuntas di: Buku 39 Bab 6
 - **Contoh penerapan:** Contoh pertama mengulang x berikutnya = √(6 + x) untuk x awal = 0 sehingga memperoleh 2,44948974 lalu 2,9068006 lalu 2,98442634 lalu 2,99740327 yang jelas menuju 3; contoh kedua memeriksa selang penjagaan pada langkah keempatnya yaitu [2,99740327; 3] dengan panjang 0,00259673 sehingga ketelitiannya sudah mencapai tiga angka di belakang koma
 - **Kesalahan umum:** menganggap nilai bulat yang diperoleh berarti pengulangannya tidak perlu diperiksa lagi; menerima akar −2 sebagai nilai bentuk semula padahal syarat x ≥ 0 menolaknya; menghitung suku pengulangan dari dalam ke luar sehingga urutan nilainya terbalik
 - **Keterkaitan:** Kemonotonan pengulangan ini yang membuat selang penjagaannya mengecil searah dijamin oleh kriteria pada Bab 14 buku ini, sedangkan operasi akar dan pangkat yang dipakai untuk menyaring akarnya disediakan di Buku 01 Bab 4
@@ -1563,9 +1567,9 @@
 <details>
 <summary><strong>Bab 16: Teorema nilai ekstrem dan kekontinuan seragam</strong></summary>
 
-**Batas bab:** Pembuktian kedua teorema tidak diulang di sini dan tuntas di: Buku 35 Bab 1 sampai Bab 3; kekontinuan yang dipakai sudah didefinisikan pada Bab 9 dan Bab 13 buku ini.
+**Batas bab:** Pembuktian kedua teorema tidak diulang di sini dan tuntas di: Buku 39 Bab 1, Bab 4, dan Bab 5; kekontinuan yang dipakai sudah didefinisikan pada Bab 9 dan Bab 13 buku ini.
 
-**Catatan:** Dua sifat yang menuntut selang tertutup dibahas bersamaan, yaitu tercapainya nilai terbesar dan terkecil, serta kekontinuan seragam yang menyediakan satu delta untuk seluruh titik sekaligus. Pembaca dapat memutuskan kapan teorema nilai ekstrem berlaku, menjelaskan kegagalannya pada selang buka atau pada fungsi yang terputus, dan membedakan kekontinuan titik demi titik dari kekontinuan seragam. Kedua teorema diterima sebagai pernyataan jadi dan tidak dibuktikan dari kelengkapan bilangan real.
+**Catatan:** Dua sifat yang menuntut sifat kompak selang tertutup [a, b] dibahas bersamaan, yaitu tercapainya nilai terbesar dan terkecil sebagai jaminan kontinu pada selang kompak — bukan sekadar syarat perlu domain tertutup — serta kekontinuan seragam yang menyediakan satu delta untuk seluruh titik dengan urutan tetap epsilon lebih dulu lalu delta yang hanya bergantung epsilon dan titik dipilih sesudah delta, sehingga pembaca dapat memutuskan kapan teorema nilai ekstrem berlaku, menjelaskan kegagalannya pada selang buka atau fungsi terputus, membedakan kekontinuan titik demi titik dari kekontinuan seragam, serta menilai bahwa kegagalan satu calon delta bukan bukti ketidakteraturan melainkan tanda delta itu kurang ketat, sedangkan kedua teorema diterima sebagai pernyataan jadi dan tidak dibuktikan dari kelengkapan bilangan real.
 
 <details>
 <summary><strong>A. Beda batas atas dan nilai yang benar-benar dicapai</strong></summary>
@@ -1579,10 +1583,10 @@
 - **Istilah dan definisi:** Batas atas adalah bilangan M dengan f(x) ≤ M untuk setiap x di selang itu; nilai terbesar yang dicapai adalah bilangan M dengan f(x) ≤ M untuk setiap x dan ada sebuah titik c di selang itu sehingga f(c) = M; selang buka tidak mengikutkan kedua ujungnya sedangkan selang tutup mengikutkannya
 - **Notasi:** batas atas ditulis f(x) ≤ M, pencapaiannya ditulis f(c) = M dengan c berada di dalam selang, dan ketiadaan pencapaian dinyatakan dengan menunjukkan bahwa f(x) < M untuk setiap x di selang itu
 - **Persamaan atau metode:** pertama tentukan satu calon batas atas M dari perilaku fungsinya, lalu uji apakah f(x) ≤ M berlaku untuk setiap x di selang yang ditinjau, kemudian cari sebuah titik c di selang itu yang memenuhi f(c) = M, selanjutnya bila titik semacam itu tidak ada tunjukkan bahwa f(x) < M untuk setiap x sehingga batasnya tidak pernah dicapai, dan simpulkan bedanya dengan menyebut selang mana yang mengizinkan pencapaian
-- **Asumsi dan batas:** Perbedaan ini bergantung pada selang yang dipilih sehingga selangnya wajib disebut lebih dulu, dan pembahasan batas atas terkecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: Buku 35 Bab 2
+- **Asumsi dan batas:** Perbedaan ini bergantung pada selang yang dipilih sehingga selangnya wajib disebut lebih dulu, dan pembahasan batas atas terkecil sebagai sebuah bilangan tidak dibahas di sini karena tuntas di: Buku 39 Bab 4
 - **Contoh penerapan:** Contoh pertama menelaah f(x) = x pada selang (0; 1) yang terbatas oleh 1 dengan f(0,9) = 0,9 dan f(0,99) = 0,99 namun tidak pernah mencapai 1 karena setiap titik di selang itu kurang dari 1; contoh kedua menelaah fungsi yang sama untuk x pada selang [0; 1] yang mencapai batasnya di c = 1 sebab f(1) = 1 walaupun kedua selang itu berisi titik yang hampir sama
 - **Kesalahan umum:** menyebut sebuah batas atas sebagai nilai terbesar yang dicapai tanpa mencari titik pencapaiannya; memeriksa pencapaian pada selang buka yang kedua ujungnya tidak diikutkan; menganggap fungsi yang terbatas pasti memiliki nilai terbesar pada selang mana pun
-- **Keterkaitan:** Keterbatasan sebagai syarat yang berdiri sendiri sudah diperiksa pada Bab 14 buku ini, sedangkan pengertian batas atas terkecil bagi sebuah himpunan nilai dijelaskan di Buku 35 Bab 2
+- **Keterkaitan:** Keterbatasan sebagai syarat yang berdiri sendiri sudah diperiksa pada Bab 14 buku ini, sedangkan pengertian batas atas terkecil bagi sebuah himpunan nilai dijelaskan di Buku 39 Bab 4
 
 </details>
 
@@ -1598,10 +1602,10 @@
 - **Istilah dan definisi:** Teorema nilai ekstrem menyatakan sebuah fungsi yang kontinu pada selang tertutup dan terbatas mencapai nilai terbesar dan nilai terkecilnya di selang itu; kontinu pada sebuah selang berarti kontinu di setiap titik dalam selang termasuk kedua ujungnya dengan limit satu sisi yang sesuai
 - **Notasi:** selang tertutup dan terbatas ditulis [a; b] dengan a dan b berupa bilangan hingga, dan kesimpulan teoremanya ditulis ada c dan d di [a; b] sehingga f(c) ≤ f(x) ≤ f(d) untuk setiap x di selang itu
 - **Persamaan atau metode:** pertama periksa apakah selangnya tertutup dan terbatas dengan menyebut kedua ujungnya sebagai bilangan hingga, lalu periksa kekontinuan fungsinya di setiap titik selang itu termasuk kedua ujungnya, kemudian bila kedua syarat itu terpenuhi nyatakan nilai terbesar dan nilai terkecilnya pasti dicapai, selanjutnya cari titik c dan d tempat keduanya dicapai sehingga f(c) ≤ f(x) ≤ f(d) dengan menghitung nilai fungsi pada titik-titik yang dicurigai, dan uji ulang bahwa tidak ada titik lain di selang itu yang memberi nilai lebih besar atau lebih kecil
-- **Asumsi dan batas:** Teorema ini diterima tanpa pembuktian dari sifat kelengkapan bilangan real, dan pembuktian itu tidak dibahas di sini karena tuntas di: Buku 35 Bab 3
+- **Asumsi dan batas:** Teorema ini diterima tanpa pembuktian dari sifat kelengkapan bilangan real, dan pembuktian itu tidak dibahas di sini karena tuntas di: Buku 39 Bab 5
 - **Contoh penerapan:** Contoh pertama memakai teorema ini untuk f(x) = x² − 2x pada selang [0; 3] yang kontinu dan selangnya tertutup sehingga nilai terkecilnya −1 dicapai di x = 1 dan nilai terbesarnya 3 dicapai di x = 3 dengan f(0) = 0 serta f(2) = 0 sebagai pembanding; contoh kedua menolak pemakaiannya untuk g(x) = x pada selang (0; 1) karena selangnya tidak tertutup sehingga batas atas 1 tidak pernah dicapai walaupun fungsinya kontinu
 - **Kesalahan umum:** memakai teorema ini pada sebuah selang buka lalu menyimpulkan nilai terbesarnya ada; memeriksa kekontinuan hanya di titik dalam dan melupakan kedua ujung selangnya; menyebut nilai terbesar sebagai sebuah batas atas tanpa menunjukkan titik pencapaiannya
-- **Keterkaitan:** Kekontinuan di sebuah titik yang menjadi syarat pertama teorema ini sudah ditetapkan pada Bab 9 buku ini, sedangkan pencarian nilai ekstrem sebuah fungsi dengan alat turunan dikerjakan di Buku 06 Bab 6
+- **Keterkaitan:** Kekontinuan di sebuah titik yang menjadi syarat pertama teorema ini sudah ditetapkan pada Bab 9 buku ini, sedangkan pencarian nilai ekstrem sebuah fungsi dengan alat turunan dikerjakan di Buku 06 Bab 16
 
 </details>
 
@@ -1616,11 +1620,11 @@
 - **Kedalaman:** Perbedaan ini dijelaskan lewat urutan penetapan delta terhadap titiknya dan lewat satu contoh berangka, tanpa membuktikan teorema yang menyatakan selang tertutup menjamin kekontinuan seragam
 - **Istilah dan definisi:** Kekontinuan titik demi titik berarti untuk setiap titik dan setiap epsilon ada delta yang bergantung pada titik itu; kekontinuan seragam berarti untuk setiap epsilon ada satu delta yang berlaku untuk setiap pasangan titik di selang itu; delta seragam adalah delta yang tidak bergantung pada titiknya
 - **Notasi:** kekontinuan seragam ditulis untuk setiap epsilon > 0 ada delta > 0 sehingga |x − y| < delta berakibat |f(x) − f(y)| < epsilon bagi setiap x dan y di selang itu, dan ketergantungan delta pada titiknya ditandai dengan menulis delta sebagai fungsi dari titik tersebut
-- **Persamaan atau metode:** pertama tetapkan epsilon lebih dulu tanpa menyebut titiknya, lalu cari delta yang hanya bergantung pada epsilon, kemudian uji delta itu pada dua titik sembarang di selang dengan memeriksa apakah |x − y| < delta berakibat |f(x) − f(y)| < epsilon, selanjutnya bila pengujian itu gagal untuk satu pasangan titik nyatakan deltanya bergantung pada titik sehingga kekontinuannya tidak seragam, dan simpulkan jenis kekontinuan yang dimiliki fungsi itu pada selang tersebut
-- **Asumsi dan batas:** Selang tempat kekontinuan seragam diuji wajib disebut karena sifat ini dapat hilang ketika selangnya diperluas, dan buktinya dari sifat kelengkapan tidak dibahas di sini karena tuntas di: Buku 35 Bab 3
+- **Persamaan atau metode:** pertama tetapkan epsilon lebih dulu tanpa menyebut titiknya, lalu cari delta yang hanya bergantung pada epsilon, kemudian uji delta itu pada dua titik sembarang di selang dengan memeriksa apakah |x − y| < delta berakibat |f(x) − f(y)| < epsilon, selanjutnya bila satu calon delta gagal pada satu pasangan titik nyatakan bahwa calon delta itu kurang ketat dan cari delta baru yang tetap hanya bergantung epsilon, karena kegagalan satu calon delta bukan bukti ketidaksamaan sifat, dan simpulkan jenis kekontinuan yang dimiliki fungsi itu pada selang tersebut
+- **Asumsi dan batas:** Selang tempat kekontinuan seragam diuji wajib disebut karena sifat ini dapat hilang ketika selangnya diperluas, dan buktinya dari sifat kelengkapan tidak dibahas di sini karena tuntas di: Buku 39 Bab 5
 - **Contoh penerapan:** Contoh pertama memeriksa f(x) = 2x pada seluruh garis real dengan epsilon = 0,1 sehingga delta = 0,05 berlaku untuk setiap pasangan titik karena |f(x) − f(y)| = 2|x − y| = 2 × 0,05 = 0,1; contoh kedua memeriksa g(x) = 1/x pada selang (0; 1) yang kontinu di setiap titiknya namun tidak seragam sebab untuk epsilon = 0,1 pasangan x = 0,01 dan y = 0,011 memberi |x − y| = 0,001 dengan selisih nilai 100 − 90,90909091 = 9,09090909
 - **Kesalahan umum:** menyebut kekontinuan di setiap titik sebagai kekontinuan seragam tanpa memeriksa apakah satu delta berlaku untuk semuanya; mencari delta sesudah titiknya ditetapkan lalu mengklaim delta itu seragam; memperluas sebuah selang tanpa memeriksa ulang apakah delta seragamnya masih berlaku
-- **Keterkaitan:** Urutan penetapan epsilon lalu delta yang dibalik pada sifat ini berasal dari definisi yang dibangun pada Bab 2 buku ini, sedangkan pernyataan bahwa selang tertutup menjamin kekontinuan seragam dibuktikan di Buku 35 Bab 3
+- **Keterkaitan:** Urutan penetapan epsilon lalu delta yang dibalik pada sifat ini berasal dari definisi yang dibangun pada Bab 2 buku ini, sedangkan pernyataan bahwa selang tertutup menjamin kekontinuan seragam dibuktikan di Buku 39 Bab 5
 
 </details>
 
@@ -1669,7 +1673,7 @@
 
 **Batas bab:** Bab ini tidak menambah konsep baru dan tidak mengulang pembuktian; bahan latihannya disusun dari Bab 1 sampai Bab 16 buku ini, dengan rujukan keluar ke Buku 02 Bab 17.
 
-**Catatan:** Seluruh alat buku ini disatukan dalam satu alur kerja, yaitu mengenali bentuk soal, memilih teknik, memutuskan ada atau tidaknya limit, lalu menulis kesimpulan beserta syarat keberlakuannya. Pembaca dituntut menangani seorang diri sebuah klaim limit yang belum pernah dilihat, mulai dari dugaan numerik sampai bukti epsilon-delta atau penolakannya, tanpa perlu bertanya teknik mana yang seharusnya dipakai. Bab ini tidak menambah konsep baru dan tidak mengulang pembuktian yang sudah ada.
+**Catatan:** Seluruh alat buku ini disatukan dalam satu alur kerja, yaitu mengenali bentuk soal, memilih teknik, memutuskan ada atau tidaknya limit, lalu menulis kesimpulan beserta syarat keberlakuannya, dan pembaca dituntut menangani seorang diri sebuah klaim limit yang belum pernah dilihat, mulai dari dugaan numerik sampai bukti epsilon-delta atau penolakannya, tanpa perlu bertanya teknik mana yang seharusnya dipakai, dan bab ini tidak menambah konsep baru dan tidak mengulang pembuktian yang sudah ada.
 
 <details>
 <summary><strong>A. Peta keputusan memilih alat dari bentuk yang tampak pada soal</strong></summary>
@@ -1767,4 +1771,3 @@
 </details>
 
 </details>
-
