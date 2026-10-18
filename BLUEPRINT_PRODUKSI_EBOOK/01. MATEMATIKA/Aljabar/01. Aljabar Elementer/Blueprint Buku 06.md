@@ -1368,3 +1368,176 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 15: Operasi aljabar pada fungsi</strong></summary>
+
+**Catatan:** Fungsi dapat dijumlahkan, dikurangkan, dikalikan, dan dibagi titik demi titik, tetapi setiap operasi mewarisi syarat dari kedua fungsi penyusunnya; pembagian menambah larangan baru ketika penyebut bernilai nol. Bab ini menata aturan domain tersebut dan menegaskan bahwa penyederhanaan ekspresi tidak menghapus batas domain yang sudah ditetapkan.
+
+<details>
+<summary><strong>A. Jumlah dan selisih fungsi</strong></summary>
+
+**Catatan:** Untuk menjumlahkan atau mengurangkan f dan g, kedua nilai harus tersedia pada masukan yang sama; domain hasilnya adalah irisan domain f dan domain g. Rumus dapat disederhanakan setelah irisan dinyatakan, bukan sebagai cara untuk memperluas domain.
+
+**Brief:**
+- **Tujuan:** Pembaca membentuk f+g dan f−g serta menentukan domain hasilnya.
+- **Poin bahasan:** definisi titik demi titik: (f+g)(x)=f(x)+g(x), (f−g)(x)=f(x)−g(x); domain keduanya D_f∩D_g; urutan kerja: tentukan irisan domain → operasikan aturan → sederhanakan hasil; selisih tidak komutatif secara umum; bila salah satu fungsi tidak terdefinisi, hasil operasi juga tidak terdefinisi; rentang hasil tidak otomatis menjadi jumlah atau selisih rentang—pasangan nilai pada x yang sama harus diperhitungkan.
+- **Definisi & notasi:** jumlah fungsi; selisih fungsi; irisan domain.
+- **Rumus & prosedur:** D_{f±g}=D_f∩D_g; prosedur: tulis kedua domain → iris → hitung f(x)±g(x) pada irisan.
+- **Contoh & latihan:** f(x)=√x dan g(x)=x−2: bentuk f+g dan sebutkan domainnya; p(x)=1/(x−1) dan q(x)=√(x+2): tentukan domain (p+q)(x) sebelum menyederhanakan; tunjukkan pada f(x)=x dan g(x)=2x bahwa f−g tidak sama dengan g−f.
+- **Batas & asumsi:** fungsi real; domain asal dianggap sudah dinyatakan atau ditentukan menurut Bab 2.
+- **Keterkaitan:** memakai irisan domain Bab 2 dan notasi pemetaan Bab 1.
+
+</details>
+
+<details>
+<summary><strong>B. Hasil kali fungsi</strong></summary>
+
+**Catatan:** Perkalian fungsi juga dilakukan pada masukan yang sama, (fg)(x)=f(x)g(x), sehingga domainnya tetap irisan kedua domain. Nilai nol hasil kali dapat berasal dari salah satu faktor yang nol, tetapi hanya akar yang berada di irisan domain yang sah.
+
+**Brief:**
+- **Tujuan:** Pembaca membentuk hasil kali fungsi dan mengidentifikasi domain serta nol hasilnya.
+- **Poin bahasan:** definisi (fg)(x)=f(x)g(x); D_{fg}=D_f∩D_g—tidak ada larangan tambahan khusus dari perkalian; jika f(x)=0 atau g(x)=0 di irisan, hasil kali bernilai nol; akar faktor di luar domain irisan tidak menjadi akar fungsi hasil; perkalian komutatif untuk nilai pada domain bersama; distribusi terhadap jumlah berlaku titik demi titik pada domain yang sama; jangan menyamakan rentang hasil kali dengan hasil kali rentang tanpa memeriksa pasangan masukan.
+- **Definisi & notasi:** hasil kali fungsi; akar fungsi hasil.
+- **Rumus & prosedur:** (fg)(x)=f(x)g(x), D_{fg}=D_f∩D_g; prosedur: iris domain → kalikan aturan → cari nol faktor → saring terhadap irisan.
+- **Contoh & latihan:** f(x)=√x dan g(x)=x−1: tentukan domain dan akar (fg)(x); p(x)=1/(x−2) dan q(x)=x²−4: tentukan domain hasil kali dan jelaskan status x=2; kembangkan (x+1)(x−3) sebagai hasil kali dua fungsi dan tentukan nolnya.
+- **Batas & asumsi:** kedua fungsi harus terdefinisi pada masukan yang dipakai.
+- **Keterkaitan:** menghubungkan faktorisasi polinomial Buku 05 dengan nilai nol fungsi.
+
+</details>
+
+<details>
+<summary><strong>C. Hasil bagi dan domain baru</strong></summary>
+
+**Catatan:** Hasil bagi f/g memerlukan kedua fungsi terdefinisi dan g(x)≠0; domainnya adalah irisan D_f∩D_g setelah semua nol g di irisan dikeluarkan. Syarat terakhir ini merupakan pembatas tambahan yang tidak muncul pada jumlah, selisih, atau hasil kali.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain hasil bagi dengan memasukkan larangan penyebut nol.
+- **Poin bahasan:** definisi (f/g)(x)=f(x)/g(x); domain: x∈D_f∩D_g dan g(x)≠0; nol g di luar D_g tidak perlu dihitung sebagai larangan baru karena sejak awal bukan masukan; jika f dan g mempunyai faktor sama, pencoretan tidak mengembalikan masukan yang sudah dilarang; prosedur: cari irisan → selesaikan g(x)=0 di irisan → keluarkan akar tersebut → tulis domain final; hasil bagi dapat memiliki domain kosong bila seluruh irisan dilarang.
+- **Definisi & notasi:** hasil bagi fungsi; nol penyebut; domain hasil bagi.
+- **Rumus & prosedur:** D_{f/g}={x∈D_f∩D_g:g(x)≠0}; prosedur sesuai urutan irisan-lalu-saring.
+- **Contoh & latihan:** f(x)=x−1 dan g(x)=√x−1: tentukan domain (f/g)(x), termasuk akar penyebutnya; f(x)=1/x dan g(x)=x−2: tentukan irisan domain dan larangan tambahan; bandingkan domain (x²−1)/(x−1) dengan domain hasil setelah bentuknya disederhanakan.
+- **Batas & asumsi:** penyebut fungsi tidak boleh nol; seluruh larangan domain asal tetap berlaku.
+- **Keterkaitan:** menerapkan aturan penyebut Bab 2B pada operasi dua fungsi.
+- **Kesalahan umum:** mencoret faktor yang sama lalu memasukkan kembali titik yang membuat penyebut asal nol; untuk (x²−1)/(x−1), rumus sederhananya x+1 hanya mewakili fungsi asal pada x≠1, sehingga x=1 tetap dikeluarkan dari domain hasil bagi.
+
+</details>
+
+<details>
+<summary><strong>D. Menyederhanakan operasi tanpa memperluas domain</strong></summary>
+
+**Catatan:** Ekspresi operasi sering dapat ditulis lebih ringkas setelah pemfaktoran atau penyamaan penyebut, tetapi domain fungsi tetap diturunkan dari bentuk operasi asal. Subbab membedakan kesamaan nilai pada daerah yang sah dari kesamaan fungsi yang menuntut domain identik.
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan operasi fungsi sambil mempertahankan domain asalnya.
+- **Poin bahasan:** langkah wajib: tulis domain operasi sebelum aljabar → sederhanakan aturan → lampirkan domain lama; penyebut bersama dapat menyatukan dua pecahan, tetapi akar penyebut kedua bentuk tetap dipertimbangkan; pencoretan faktor berlaku hanya pada titik tempat faktor tidak nol; bentuk hasil yang dapat dievaluasi di titik tambahan tidak berarti fungsi asal juga terdefinisi di sana; kesetaraan fungsi memerlukan domain sama sesuai Bab 1E; cek akhir: uji titik yang dikeluarkan terhadap bentuk operasi asal.
+- **Definisi & notasi:** penyederhanaan pada domain; kesamaan aturan dan kesamaan fungsi.
+- **Rumus & prosedur:** jika H(x) disederhanakan menjadi R(x), nyatakan H(x)=R(x) hanya untuk x∈D_H; prosedur: D_H → sederhanakan → tulis R dengan D_H → uji titik terlarang.
+- **Contoh & latihan:** sederhanakan (x²−1)/(x−1) sambil mencantumkan domainnya; gabungkan 1/x + 1/(x+1) dan tentukan domain sebelum serta sesudah penyamaan penyebut; jelaskan mengapa hasil ringkas yang terdefinisi di x=0 tidak mengubah larangan pada bentuk asal 1/x.
+- **Batas & asumsi:** semua operasi dilakukan pada domain tempat ekspresi asal terdefinisi.
+- **Keterkaitan:** menggabungkan domain pecahan Bab 6A dengan kriteria kesamaan fungsi Bab 1E.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan operasi fungsi dan domain</strong></summary>
+
+**Catatan:** Lima soal rangkuman meminta pembaca memilih operasi, menyatakan domain hasil, lalu melakukan hitungan. Penekanan berada pada penyaringan domain dan pelaporan titik terlarang—bukan sekadar menemukan bentuk ekspresi akhir.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan jumlah, selisih, hasil kali, dan hasil bagi dengan domain yang konsisten.
+- **Poin bahasan:** identifikasi operasi → gabungkan domain sesuai jenisnya → tambahkan syarat penyebut bila pembagian → sederhanakan → pertahankan domain; akar hasil kali berasal dari faktor yang nol dan lolos domain; hasil bagi ditolak pada semua nol penyebut; verifikasi dengan substitusi satu masukan sah dan satu masukan terlarang; simpulan memisahkan rumus hasil dari domainnya.
+- **Definisi & notasi:** seluruh perangkat Bab 15; kriteria selesai: rumus operasi dan domain final ditulis bersama.
+- **Rumus & prosedur:** jumlah/selisih/hasil kali memakai irisan; hasil bagi memakai irisan dikurangi nol penyebut.
+- **Contoh & latihan:** lima butir: (1) domain dan bentuk f+g untuk f(x)=√(x+2), g(x)=1/(x−1); (2) domain dan nol hasil kali (x−3)√(x+1); (3) domain (x²−4)/(√(x+2)−2) tanpa memperluasnya setelah penyederhanaan; (4) sederhanakan 1/x−1/(x+1) beserta domain; (5) tentukan apakah fungsi hasil (x²−1)/(x−1) sama dengan x+1 pada domain real penuh, lalu jelaskan peran domain.
+- **Batas & asumsi:** seluruh fungsi real; domain alami dipakai kecuali dinyatakan berbeda.
+- **Keterkaitan:** menutup operasi fungsi; Bab 16 membandingkan dua fungsi pada masukan yang sama.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 16: Persamaan fungsi dan titik potong grafik</strong></summary>
+
+**Catatan:** Dua grafik berpotongan tepat ketika kedua fungsi memberi keluaran sama pada masukan yang sama; persamaan f(x)=g(x) karena itu dapat dibaca sebagai titik nol fungsi selisih f−g. Bab ini menjembatani penyelesaian aljabar dan pembacaan grafik, dengan domain sebagai penyaring wajib pada setiap tahap.
+
+<details>
+<summary><strong>A. Kesamaan fungsi dan persamaan nilai</strong></summary>
+
+**Catatan:** Pernyataan f=g sebagai fungsi menuntut domain sama dan nilai sama untuk setiap masukan domain, sedangkan f(a)=g(a) hanya menuntut satu kesamaan nilai pada masukan a. Membedakan dua arti ini mencegah sebuah titik potong disalahartikan sebagai dua fungsi yang identik.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan identitas dua fungsi dari persamaan nilai pada masukan tertentu.
+- **Poin bahasan:** f=g sebagai fungsi: domain identik dan f(x)=g(x) untuk semua x domain; f(a)=g(a): satu masukan menghasilkan nilai sama dan titik (a,f(a)) berada pada kedua grafik; dua grafik dapat berpotongan tanpa menjadi fungsi identik; bentuk aljabar yang sama dengan domain berbeda tetap bukan fungsi yang sama (Bab 1E); menguji ketaksamaan fungsi dengan mencari satu titik tandingan cukup untuk menolak identitas; bila semua titik hendak dibuktikan, substitusi sampel saja tidak membuktikan kesamaan universal.
+- **Definisi & notasi:** identitas fungsi; persamaan nilai; titik potong.
+- **Rumus & prosedur:** f=g ⇔ D_f=D_g dan f(x)=g(x) untuk setiap x∈D_f; f(a)=g(a) hanya menguji masukan a.
+- **Contoh & latihan:** bandingkan f(x)=x² dan g(x)=x pada seluruh real: cari masukan yang memberi nilai sama dan simpulkan apakah f=g; bandingkan x dan x²/x dengan domain alaminya; berikan satu masukan tandingan untuk menolak klaim x²+1=x²−1 sebagai identitas.
+- **Batas & asumsi:** identitas diperiksa pada domain bersama yang dinyatakan.
+- **Keterkaitan:** memakai kriteria kesamaan Bab 1E dan menjadi awal penyelesaian f(x)=g(x).
+
+</details>
+
+<details>
+<summary><strong>B. Menyelesaikan f(x)=g(x) lewat selisih</strong></summary>
+
+**Catatan:** Persamaan dua fungsi dapat dipindahkan menjadi (f−g)(x)=0; akar fungsi selisih adalah masukan titik potong. Transformasi ini memberi satu prosedur yang sama untuk fungsi polinomial, pecahan, akar, dan mutlak, asalkan setiap kandidat diperiksa terhadap domain kedua sisi.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan f(x)=g(x) dengan membangun fungsi selisih dan menyaring kandidat.
+- **Poin bahasan:** bentuk setara: f(x)=g(x) ⇔ (f−g)(x)=0 pada irisan domain; prosedur: tentukan D_f∩D_g → bentuk selisih → selesaikan nol → saring kandidat → substitusi balik; untuk pecahan, kalikan penyebut hanya setelah nol penyebut dikeluarkan; untuk akar, penguadratan dapat menambah kandidat sehingga cek ke persamaan awal; jumlah solusi adalah banyaknya masukan sah, bukan banyak titik yang tampak berdekatan pada gambar.
+- **Definisi & notasi:** fungsi selisih; akar selisih; kandidat solusi.
+- **Rumus & prosedur:** S={x∈D_f∩D_g:f(x)−g(x)=0}; prosedur lima tahap seperti pada Poin bahasan.
+- **Contoh & latihan:** selesaikan x²=2x lalu nyatakan koordinat kedua titik potong; selesaikan √(x+2)=x dengan syarat domain dan periksa kandidat hasil kuadrat; tunjukkan bahwa 1/(x−1)=0 tidak memiliki solusi pada domain yang sah.
+- **Batas & asumsi:** semua penyelesaian di bilangan real; domain asal tidak boleh dipulihkan melalui pencoretan.
+- **Keterkaitan:** menggabungkan domain Bab 2, persamaan Buku 03, dan grafik Bab 3.
+
+</details>
+
+<details>
+<summary><strong>C. Koordinat titik potong dari aturan dan gambar</strong></summary>
+
+**Catatan:** Penyelesaian x dari f(x)=g(x) memberi koordinat mendatar titik potong; koordinat tegaknya diperoleh dengan memasukkan x tersebut ke salah satu fungsi. Bila kedua fungsi terdefinisi, keduanya harus menghasilkan nilai y yang sama—itulah pemeriksaan akhir pasangan koordinat.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan titik potong lengkap (x,y), bukan hanya masukan penyelesaiannya.
+- **Poin bahasan:** tahap 1: cari x dari f(x)=g(x); tahap 2: hitung y=f(x) atau g(x); uji silang: kedua nilai y harus sama; pasangan yang gagal domain salah satu fungsi bukan titik potong; grafik memberi perkiraan lokasi, sedangkan hitungan aljabar menentukan koordinat tepat; jika akar persamaan berulang, satu nilai x tetap menghasilkan satu titik geometris.
+- **Definisi & notasi:** koordinat titik potong; masukan solusi; keluaran bersama.
+- **Rumus & prosedur:** bila x=a memenuhi f(a)=g(a), titik potongnya (a,f(a)); prosedur: selesaikan → substitusi → cocokkan kedua keluaran.
+- **Contoh & latihan:** cari titik potong y=x² dan y=2x (tulis seluruh pasangan); cari titik potong y=|x| dan y=2; untuk f(x)=1/(x−1) dan g(x)=0, nyatakan apakah ada titik potong dan gunakan domain sebagai alasan.
+- **Batas & asumsi:** gambar dibaca dengan skala yang dinyatakan; koordinat eksak diperoleh dari aturan.
+- **Keterkaitan:** melanjutkan titik potong sumbu Bab 3D menjadi perpotongan dua grafik.
+
+</details>
+
+<details>
+<summary><strong>D. Banyak titik potong dan pemeriksaan aljabar</strong></summary>
+
+**Catatan:** Bentuk persamaan selisih dapat menunjukkan bahwa dua grafik berpotongan nol, satu, atau beberapa kali, tetapi bentuk gambar kasar bukan bukti jumlah solusi. Pemfaktoran, diskriminan kuadrat, dan penyaringan domain menjadi pemeriksaan yang dapat dipertanggungjawabkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan jumlah titik potong dari penyelesaian aljabar dan membandingkannya dengan sketsa.
+- **Poin bahasan:** tidak ada solusi sah → grafik tidak berpotongan pada domain bersama; satu atau lebih solusi berbeda → satu titik potong per masukan; akar berulang dihitung sekali sebagai koordinat x; diskriminan memberi jumlah akar nyata hanya pada persamaan kuadrat selisih; domain terlarang dapat mengurangi jumlah kandidat; sketsa dipakai memperkirakan lokasi dan memeriksa kewajaran, bukan menggantikan pembuktian aljabar.
+- **Definisi & notasi:** jumlah solusi; akar berbeda; domain bersama.
+- **Rumus & prosedur:** selesaikan f−g=0 pada D_f∩D_g → hitung akar berbeda yang lolos → jumlah titik potong sama dengan jumlah masukan sah tersebut.
+- **Contoh & latihan:** bandingkan jumlah titik potong y=x² dan y=4; y=x²+1 dan y=0; serta y=(x²−1)/(x−1) dan y=x+1 dengan domain bentuk pertama tetap; jelaskan peran akar ganda pada y=(x−1)² dan y=0.
+- **Batas & asumsi:** diskriminan hanya digunakan ketika selisihnya benar-benar kuadrat; grafik tidak dipakai untuk menyimpulkan nilai eksak.
+- **Keterkaitan:** memakai diskriminan Bab 4E dan menjaga domain pecahan Bab 6.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan persamaan dan titik potong</strong></summary>
+
+**Catatan:** Lima butir penutup meminta pembaca beralih antara aturan, persamaan, dan grafik. Setiap jawaban memuat domain bersama, masukan solusi yang lolos, dan koordinat titik potong; jika tidak ada, alasan domain atau aljabarnya harus disebut.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan dua fungsi dan melaporkan semua titik potong yang sah.
+- **Poin bahasan:** tentukan irisan domain sebelum mengalikan atau menguadratkan; bentuk selisih f−g; selesaikan dan saring; hitung y pada setiap masukan; cocokkan hasil dengan sketsa tanpa mengandalkan perkiraan skala; bedakan titik potong berulang dari titik geometris berbeda.
+- **Definisi & notasi:** seluruh perangkat Bab 16; kriteria selesai: domain + daftar solusi + koordinat atau alasan tidak berpotongan.
+- **Rumus & prosedur:** domain bersama → f−g=0 → solusi sah → y → titik potong → cek grafik.
+- **Contoh & latihan:** lima butir: (1) titik potong y=3x−1 dan y=x+5; (2) titik potong y=x²−1 dan y=2x+2; (3) solusi √(x+3)=x dengan pemeriksaan domain; (4) titik potong y=|x−1| dan y=3; (5) tentukan apakah y=(x²−1)/(x−1) dan y=x+1 berimpit pada seluruh domain real atau hanya pada domain fungsi pecahan, lalu nyatakan titik yang dikecualikan.
+- **Batas & asumsi:** seluruh soal bernilai real; domain alami dipakai kecuali disebutkan lain.
+- **Keterkaitan:** menutup perbandingan fungsi; Bab 17 menafsirkan tanda dan pertidaksamaan melalui grafik.
+
+</details>
+</details>
