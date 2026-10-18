@@ -1748,3 +1748,175 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 19: Peta batas buku dan tujuan lanjutan</strong></summary>
+
+**Catatan:** Bab penutup materi memetakan cakupan buku ini dengan batas yang tegas: penyelesaian persamaan linear tunggal, kuadrat, dan pangkat-n beserta sistem persamaan non-linear sekelasnya. Di luar pagar itu ada tiga tujuan lanjutan yang sudah disiapkan namanya — pertidaksamaan, polinomial sebagai objek, dan sistem linear banyak variabel — plus satu rujukan jangka panjang ke prasyarat kalkulus; mengetahui batas ini sama pentingnya dengan menguasai isinya.
+
+<details>
+<summary><strong>A. Cakupan buku: apa yang sudah bisa diselesaikan</strong></summary>
+
+**Catatan:** Ringkasan cakupan disusun dari jenis persamaan yang benar-benar dibahas: linear tunggal, kuadrat, pangkat-n, sistem non-linear sekelasnya (linier–kuadrat, simetris, bentuk substitusi), ditambah dua bentuk turunan yang berpangkat pada variabel — persamaan pecahan dan berakar — yang keduanya diturunkan ke bentuk inti tadi sebelum diselesaikan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut seluruh jenis persamaan yang dikuasai setelah buku ini dan asal penyelesaiannya.
+- **Poin bahasan:** linear tunggal (Bab 1–4); kuadrat (Bab 5–9); sistem non-linear sekelas (Bab 10–12); pecahan dan berakar sebagai turunan bentuk inti (Bab 13–14); pangkat-n (Bab 15–17); daftar kemampuan sebagai bahan evaluasi diri.
+- **Definisi & notasi:** bentuk inti — linear, kuadrat, pangkat-n; bentuk turunan — bentuk yang diturunkan ke inti sebelum diselesaikan.
+- **Rumus & prosedur:** prosedur evaluasi: baca daftar jenis → coba satu soal per jenis → tandai lulus/ulang → arahkan ke bab sumber yang lemah.
+- **Contoh & latihan:** uji diri satu soal per jenis: linear berpecahan; kuadrat dengan parameter ringan; sistem simetris; pangkat-n berfaktor.
+- **Batas & asumsi:** daftar hanya mencakup isi buku ini; kegagalan butir = tanda kembali ke bab, bukan tanda buku ini gagal.
+- **Keterkaitan:** merangkum Bab 1–18.
+
+</details>
+
+<details>
+<summary><strong>B. Pagar pertama: pertidaksamaan dan nilai mutlak di Buku 04</strong></summary>
+
+**Catatan:** Paling dekat dengan buku ini adalah pertidaksamaan — bentuknya mirip (linear, kuadrat, pangkat) tetapi pertanyaannya berbeda: bukan "apa akarnya" melainkan "di rentang mana benarnya"; begitu tanda <, >, ≤, ≥ atau nilai mutlak muncul, bab ini menyerahkannya ke Buku 04, tempat sifat orden dan penyaringan rentang dibangun penuh.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan persamaan dan pertidaksamaan serta menyebut kapan harus berpindah ke Buku 04.
+- **Poin bahasan:** persamaan: cari akar tunggal/pasangan; pertidaksamaan: cari rentang; tanda <, >, ≤, ≥ sebagai pemicu pindah buku; nilai mutlak |x| — baik pada persamaan maupun pertidaksamaan — milik Buku 04; membedakan "akar" dari "titik batas rentang"; penyelesaian linear/kuadrat tetap dasar yang sama di sana.
+- **Definisi & notasi:** pertidaksamaan — kalimat bersisi dengan tanda ketidaksetaraan; rentang penyelesaian — kumpulan nilai, bukan daftar akar; rujukan nama Buku 04 tanpa materinya.
+- **Rumus & prosedur:** prosedur pengenalan: baca tanda → bila = → buku ini; bila <, >, ≤, ≥ atau ada |x| → Buku 04 → siapkan bekal: teknik linear, kuadrat, faktorisasi.
+- **Contoh & latihan:** tentukan milik buku mana: 2x − 5 = 11; 2x − 5 > 11; |x − 3| = 4; |x − 3| ≤ 4; x² − 5x + 6 = 0 vs x² − 5x + 6 > 0.
+- **Batas & asumsi:** tanpa penyelesaian pertidaksamaan penuh di buku ini; persamaan nilai mutlak sederhana pun dirujuk agar tidak terpecah dua arah antar buku.
+- **Keterkaitan:** tetangga terdekat: Buku 04 rumpun yang sama.
+
+</details>
+
+<details>
+<summary><strong>C. Pagar kedua: polinomial sebagai objek di Buku 05</strong></summary>
+
+**Catatan:** Buku ini memakai pemfaktoran dan pengujian akar sebagai ALAT menyelesaikan persamaan; ketika polinomial sendiri yang jadi objek kajiannya — pembagian lengkap, teorema sisa dan dasar polinomial, faktorisasi menyeluruh, serta sifat akar sebagai struktur — seluruh itu menjadi milik Buku 05, dan batas inilah yang menjaga buku ini tetap berfokus pada penyelesaian.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan pemfaktoran sebagai alat (buku ini) dari teori polinomial (Buku 05) dan menyebut bekal yang dibawa ke sana.
+- **Poin bahasan:** di buku ini: faktor bersama, identitas, kelompok, uji kandidat — untuk MENYELESAIKAN; di Buku 05: pembagian polinomial panjang/singkat, teorema sisa, teorema dasar polinomial, jumlah akar berganda, faktorisasi penuh di atas bilangan; bekal: keterampilan Bab 6, 15–17; kapan penyelesaian macet → rujuk ke sana.
+- **Definisi & notasi:** polinomial sebagai objek — bentuk yang dikaji sifatnya, bukan hanya diminta akarnya; istilah teorema sisa/dasar hanya disebut sebagai nama tujuan.
+- **Rumus & prosedur:** prosedur: bila persamaan pangkat-n tidak terbongkar dengan seluruh alat buku ini → tandai dan catat bentuknya → lanjutkan ke Buku 05 dengan bekal faktorisasi yang sudah dikuasai.
+- **Contoh & latihan:** tentukan bekal mana yang dipakai: memecah x³ − 8 (buku ini), membagi (x⁴ + 1) ÷ (x² + 1) lengkap dengan sisa (ke mana?), mencari seluruh akar dari polinomial derajat 5 yang tidak terfaktor (ke mana?).
+- **Batas & asumsi:** teorema sisa/dasar tidak dibuktikan maupun diterapkan penuh di buku ini; pembagian panjang hanya sebagai langkah bantu sesekali pada Bab 15C.
+- **Keterkaitan:** pasangan dekat: Buku 05 rumpun yang sama.
+
+</details>
+
+<details>
+<summary><strong>D. Pagar ketiga: sistem linear banyak variabel di Buku 07</strong></summary>
+
+**Catatan:** Sistem yang dibahas buku ini sengaja dibatasi pada yang non-linear sekelasnya — linier–kuadrat, simetris, substitusi bentuk — karena sistem linear murni dengan banyak variabel, lengkap dengan metode eliminasi sistematisnya, adalah pembuka rumpun Aljabar Linier di Buku 07; pagar ini membuat teknik eliminasi yang hanya disinggung sebagai pilihan tidak berkembang jadi metode utama di tempat yang salah.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut batas sistem di buku ini dan mengenali tanda-tanda sistem yang harus diteruskan ke Buku 07.
+- **Poin bahasan:** batas buku ini: sistem dua persamaan dua variabel dengan penekanan pada yang non-linear sekelas (linier–kuadrat, simetris, bentuk substitusi) — sistem linear dua variabel hanya sebagai latihan teknik; ciri sistem milik Buku 07: tiga variabel atau lebih semua linear dengan eliminasi sistematis — teknik eliminasi tidak dibangun di buku ini; bekal ke Buku 07: ketelitian substitusi dan uji pasangan.
+- **Definisi & notasi:** sistem linear banyak variabel — ≥ 3 persamaan linear dengan ≥ 3 variabel; rujukan Buku 07 sebagai nama, materinya tidak dijabarkan.
+- **Rumus & prosedur:** prosedur pengenalan: hitung variabel dan derajat tiap persamaan → semua linear dan variabel ≥ 3 → Buku 07 → bekal: operasi ekuivalen dan uji pasangan.
+- **Contoh & latihan:** tentukan status: { x + 2y = 5, 3x − y = 4 } (cukup dua variabel — tekniknya sudah ada di Bab 10, boleh dikerjakan di sini sebagai latihan); { y = x², x + y = 6 } (non-linear sekelas — buku ini); { x + y + z = 6, x − z = 1, 2y + z = 7 } (tiga variabel linear — ke mana?).
+- **Batas & asumsi:** sistem linear dua variabel hanya dipakai sebagai bahan latihan teknik substitusi; sistem linear banyak variabel dengan eliminasi sistematis menjadi milik Buku 07.
+- **Keterkaitan:** pagar sesuai batas riset seri: sistem linear = Buku 07.
+
+</details>
+
+<details>
+<summary><strong>E. Rujukan jangka panjang: prasyarat kalkulus</strong></summary>
+
+**Catatan:** Pagar terjauh menutup bab: persamaan dengan variabel di PANGKAT (bentuk 2ˣ = 8) dan cabang fungsi eksponen–logaritma tidak masuk cakupan, karena keduanya termasuk prasyarat kalkulus yang dibangun terpisah — buku ini berhenti pada persamaan yang pangkatnya bulat dan tetap; penegasan ini konsisten dengan batas riset cabang yang menyerahkan fungsi eksponen–logaritma ke arah kalkulus.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan persamaan pangkat-n (masuk buku ini) dari persamaan berpangkat variabel (di luar) dan menyebut ke mana rujukannya.
+- **Poin bahasan:** pangkat BULAT pada variabel → persamaan pangkat-n (buku ini); variabel pada PANGKAT (2ˣ = 8, 3ˣ = 27) → di luar cakupan; fungsi eksponen dan logaritma → prasyarat kalkulus, dibangun terpisah; alasan: tekniknya memerlukan definisi fungsi logaritma yang belum ada di sini; posisi buku ini dalam rantai: aljabar simbolik murni.
+- **Definisi & notasi:** persamaan berpangkat variabel — bentuk dengan variabel di posisi eksponen; tidak ada definisi logaritma di buku ini.
+- **Rumus & prosedur:** prosedur pengenalan: lihat posisi variabel → di pangkat dasar → buku ini; di pangkat atas → di luar → tandai sebagai rujukan prasyarat kalkulus.
+- **Contoh & latihan:** kelompokkan: x³ = 27; 3ˣ = 27; 2ˣ + 8 = 12; x⁴ − 16 = 0 — sebutkan mana yang bisa diselesaikan dengan seluruh alat buku ini dan mana yang tidak.
+- **Batas & asumsi:** persamaan berpangkat variabel sengaja tidak diberi teknik parsial di buku ini; seluruh materi kalkulus dinyatakan tidak ada di sini, hanya dirujuk sebagai tujuan berikutnya.
+- **Keterkaitan:** konsisten dengan batas data riset cabang; gerbang ke perhitungan lanjutan setelah buku 04–06.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 20: Daftar periksa akhir dan penutup</strong></summary>
+
+**Catatan:** Buku ditutup dengan tiga lapis: daftar periksa per jenis persamaan sebagai alat pakai, satu latihan rangkap yang memaksa seluruh jenis berjalan bergantian, lalu renungan singkat tentang apa yang sebetulnya dilatih selama dua puluh bab — bukan menghafal teknik, melainkan sikap: menyusun bentuk, memilih pintu, memeriksa hasil, dan tahu kapan berhenti.
+
+<details>
+<summary><strong>A. Daftar periksa per jenis persamaan</strong></summary>
+
+**Catatan:** Daftar periksa disusun per jenis — linear, kuadrat, sistem, pecahan, berakar, pangkat-n — dengan butir khusus tiap jenis; bentuknya pertanyaan ya/tidak yang bisa dijalankan saat mengerjakan soal ujian maupun PR, sehingga halaman ini layak ditandai sebagai rujukan terakhir sebelum batang pensil diangkat.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan daftar periksa per jenis persamaan pada hasil kerjanya sendiri.
+- **Poin bahasan:** butir linear: kanonik? tanda pindah benar? pemeriksaan?; butir kuadrat: ± tercatat? D dibaca? hasil rumus struktur utuh?; butir sistem: pasangan lengkap? uji ke semua baris?; butir pecahan: syarat penyebut? kandidat gugur ditandai?; butir berakar: syarat radikan + ruas kanan? uji ke awal?; butir pangkat-n: faktor tergarap semua? akar nol/berganda tercatat?
+- **Definisi & notasi:** daftar periksa gabungan — enam blok butir; jawaban "tidak" → kembali ke bab rujukan.
+- **Rumus & prosedur:** prosedur: kenali jenis soal → jalankan bloknya → perbaiki butir "tidak" → ulangi sampai semua ya.
+- **Contoh & latihan:** praktikkan pada tiga soal campuran (satu kuadrat, satu berakar, satu sistem) dan catat butir yang tertinggal.
+- **Batas & asumsi:** daftar hanya mencakup kebiasaan buku ini; pengecekan konteks soal (Bab 4D) tetap terpisah.
+- **Keterkaitan:** sintesis langsung Bab 18E untuk seluruh jenis.
+
+</details>
+
+<details>
+<summary><strong>B. Rutinitas pemeriksaan tiga lapis</strong></summary>
+
+**Catatan:** Sebagai pegangan tunggal, seluruh buku diringkas menjadi satu rutinitas tiga lapis: (1) pemeriksaan bentuk — apakah persamaan sudah kanonik dan terbaca benar; (2) pemeriksaan aljabar — substitusi kandidat; (3) pemeriksaan syarat — penyebut, radikan, definisi substitusi, dan konteks — tiga lapis yang dikerjakan berurutan setiap kali jawaban hendak ditulis.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan rutinitas tiga lapis sebagai langkah standar penutup setiap soal.
+- **Poin bahasan:** lapis 1 bentuk: kanonik, tanda, pembacaan koefisien; lapis 2 kandidat: substitusi ke persamaan awal; lapis 3 syarat: daftar syarat yang relevan + kelengkapan (±, pasangan, akar nol) + konteks bila ada; mengapa berurutan (lapis 1 mencegah kesalahan baca, lapis 2 menangkap hitungan, lapis 3 menangkap langkah); menuliskan kesimpulan hanya setelah tiga lapis lulus.
+- **Definisi & notasi:** rutinitas tiga lapis — ringkasan tunggal pemeriksaan buku ini; tidak ada istilah baru lain.
+- **Rumus & prosedur:** prosedur: selesai hitung → lapis 1 → lapis 2 → lapis 3 → tulis himpunan final.
+- **Contoh & latihan:** jalankan tiga lapis pada: hasil x = (5 ± √21)/2 untuk 2x² − 5x − 1 = 0; hasil { (2, 4), (4, 2) } untuk sistem simetris; hasil x = 4 dari 2/(x − 4) = 1 + 2/(x − 4) — tentukan lapis mana yang menjatuhkan.
+- **Batas & asumsi:** ketiga lapis wajib, tidak boleh ditukar atau dilewati; lapis 1 bukan pengganti lapis 2.
+- **Keterkaitan:** penajaman Bab 18E menjadi urutan baku.
+
+</details>
+
+<details>
+<summary><strong>C. Latihan rangkap penutup</strong></summary>
+
+**Catatan:** Rangkaian terakhir mencampur seluruh jenis dalam urutan acak — linear berlapis, kuadrat rumus, sistem, pecahan, berakar, pangkat-n — sebuah ujian mini buku yang tidak memberi tahu jenis soalnya; pembaca harus mengenalinya sendiri, memilih pintu, menyelesaikan, lalu menjalankan rutinitas tiga lapis sebelum jawaban dinyatakan selesai.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali jenis tiap butir ujian mini, memilih teknik, dan menutupnya dengan rutinitas tiga lapis.
+- **Poin bahasan:** mengenali jenis tanpa tanda pengenal; peta keputusan menyeluruh dari Bab 15F dan 16E diperkaya semua jenis; waktu kerja: pilih pintu dulu baru menulis; menjalankan tiga lapis pada tiap jawaban; mencatat butir yang gagal sebagai daftar baca ulang.
+- **Definisi & notasi:** seluruh perangkat buku; ujian mini — rangkaian campuran tanpa label jenis.
+- **Rumus & prosedur:** prosedur: baca → kenali jenis → pilih pintu → selesaikan → tiga lapis → tulis.
+- **Contoh & latihan:** enam butir campuran berantai: (1) 2(x − 3)/5 = x/2 − 1; (2) 3x² − 7x − 6 = 0; (3) { y = x² − 4, y = x + 2 }; (4) 3/(x + 1) = 6/(x² − 1); (5) √(5x + 4) = x − 4; (6) x⁴ − 5x³ + 4x² = 0 — kerjakan semua tanpa melihat label bab.
+- **Batas & asumsi:** seluruh butir dalam cakupan bab 1–17; bila ada yang macet → catat bab sumbernya.
+- **Keterkaitan:** menguji seluruh buku sekaligus.
+
+</details>
+
+<details>
+<summary><strong>D. Dari penyelesaian ke konstruksi</strong></summary>
+
+**Catatan:** Renungan penutup menyoroti pergeseran yang terjadi selama buku: dari sekadar mencari x, pembaca kini mampu menyusun persamaan dari syarat (Bab 4 dan 9C), membuat sistem dari situasi (Bab 10), bahkan membongkar bentuk tinggi menjadi dasar (Bab 16) — kemampuan membangun yang sama dipakai lagi dalam pertidaksamaan, teori polinomial, dan seterusnya, hanya dengan objek yang lebih besar.
+
+**Brief:**
+- **Tujuan:** Pembaca merumuskan kemampuan konstruksi yang diperoleh dan menghubungkannya dengan penggunaan di buku berikutnya.
+- **Poin bahasan:** membuat persamaan dari kalimat (Bab 4); menyusun persamaan dari akar (Bab 9C); membuat sistem dari situasi berpasangan (Bab 10); menurunkan bentuk tinggi ke dasar (Bab 16); pergeseran sikap: dari "cari x" ke "susun model, selesaikan, periksa"; tiga kebiasaan inti: membaca bentuk, memilih pintu, memeriksa hasil.
+- **Definisi & notasi:** konstruksi — membuat persamaan/sistem dari syarat yang diberikan; tidak ada istilah baru lain.
+- **Rumus & prosedur:** prosedur refleksi: tulis satu situasi ke persamaan → selesaikan dengan pintu terpilih → jalankan tiga lapis → bandingkan jawaban dengan situasi awal.
+- **Contoh & latihan:** rangkap konstruksi: "jumlah dua bilangan 11 dan hasil kalinya 24" → tulis sistem → selesaikan dua cara (Langsung sum–prod; buat persamaan dulu); lalu tulis SENDIRI satu soal yang penyelesaiannya memerlukan dua kandidat dengan satu ditolak konteks.
+- **Batas & asumsi:** konstruksi tetap dalam cakupan bentuk buku ini; pertidaksamaan konteks (misal "minimal") → Buku 04.
+- **Keterkaitan:** mempersiapkan Buku 04–05 dengan bekal konstruksi.
+
+</details>
+
+<details>
+<summary><strong>E. Penutup: dua puluh bab, satu sikap</strong></summary>
+
+**Catatan:** Buku ditutup dengan menegaskan bahwa materi ini bukan tumpukan teknik melainkan satu sikap kerja yang diulang dua puluh bab lamanya: baca bentuk dengan jujur, susun sebelum menghitung, pilih pintu yang tepat, dan tidak pernah percaya hasil sebelum diperiksa — sikap yang akan kembali persis sama ketika buku berikutnya membuka tanda pertidaksamaan pertama.
+
+**Brief:**
+- **Tujuan:** Pembaca merumuskan sendiri sikap kerja inti buku ini dalam kalimatnya sendiri sebagai penutup belajar.
+- **Poin bahasan:** empat langkah sikap: baca → susun → pilih pintu → periksa; contoh sikap pada tiap jenis sebagai pengingat; mengapa hafalan rumus tanpa sikap tetap rapuh; menjaga tiga lapis pemeriksaan sebagai kebiasaan jangka panjang; membaca ulang daftar periksa Bab 20A sebagai penutup kursus.
+- **Definisi & notasi:** tidak ada istilah baru; seluruh buku dianggap tuntas bila daftar periksa Bab 20A lulus.
+- **Rumus & prosedur:** prosedur refleksi akhir: baca empat langkah sikap → cocokkan dengan pengalaman mengerjakan ujian mini Bab 20C → tulis daftar pribadi "yang masih sering salah" → tentukan bab rujukan untuk tiap butir.
+- **Contoh & latihan:** tulis paragraf 4–5 kalimat: sikap apa yang paling membantu saat mengerjakan (nama tekniknya bukan poin utama — yang ditanya kebiasaannya); tutup dengan satu penyelesaian penuh yang memakai semua empat langkah.
+- **Batas & asumsi:** penutup tidak menambah materi baru; kelanjutan belajar melalui Buku 04 (pertidaksamaan) dan Buku 05 (polinomial) sesuai peta Bab 19.
+- **Keterkaitan:** menutup Buku 03; rangkaian rumpun berlanjut ke Buku 04.
+
+</details>
+</details>
