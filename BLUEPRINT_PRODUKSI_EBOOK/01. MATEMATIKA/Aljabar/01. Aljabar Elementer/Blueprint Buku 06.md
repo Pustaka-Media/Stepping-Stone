@@ -270,6 +270,7 @@
 - **Contoh & latihan:** dari grafik f: baca f(1); cari semua x dengan f(x) = 0; tentukan titik yang dijamin ada bila diketahui f(−2) = 4; dari titik (0, 7) pada grafik g: sebutkan nilai g(0) tanpa perhitungan lain.
 - **Batas & asumsi:** grafik akurat dibaca dari yang tersurat (tanpa menebak nilai di antara titik bila bukan kurva menyambung).
 - **Keterkaitan:** korespondensi ini dipakai komposisi Bab 9 dan invers Bab 11.
+- **Kesalahan umum:** menukar urutan pasangan — dari f(2) = 5 menulis titik (5, 2), atau dari titik (5, 2) menyebut f(5) = 2; yang selalu di dalam kurung pada f(a) adalah sumbu datar (x), sehingga f(2) = 5 membentuk titik (2, 5) dan bukan sebaliknya.
 
 </details>
 
@@ -405,6 +406,211 @@
 - **Contoh & latihan:** enam butir: (1) gambar f(x) = 0,5x − 3 dan tentukan nilai x saat f(x) = 6; (2) dari puncak (−1, 4) dan potong-y 3: tulis kuadratnya; (3) f(x) = 2x² + 8x + 5: kanonik, puncak, status D; (4) dari gambar garis yang melewati (1, 4) dan (−1, 0): tulis aturannya; (5) dua kuadrat dengan a berlawanan tanda dan puncak sama-sama di (2, 5): bedakan grafiknya; (6) tentukan c agar f(x) = x² − 4x + c menyentuh sumbu-x (D-nya harus berapa).
 - **Batas & asumsi:** tanpa turunan; puncak hanya lewat kanonik.
 - **Keterkaitan:** menutup bentuk dasar; Bab 5 memindahkan seluruh ini lewat transformasi.
+
+</details>
+</details>
+<details>
+<summary><strong>Bab 5: Transformasi grafik</strong></summary>
+
+**Catatan:** Satu fungsi induk bisa memunculkan puluhan gambar hanya dengan menyunting aturannya: menambah di luar menggeser tegak, menambah di dalam menggeser datar, mengalami memperbesar atau membalik — dan bab ini menata seluruh aturan geser-skala-pantul dalam satu urutan kerja, lengkap dengan peringatan tentang kesalahan arah yang paling sering terjadi.
+
+<details>
+<summary><strong>A. Geser tegak: f(x) + k</strong></summary>
+
+**Catatan:** Menambah konstanta di LUAR fungsi memindahkan seluruh gambar ke atas (k positif) atau ke bawah (k negatif) tanpa mengubah bentuknya — yang berubah hanya koordinat tegak setiap titik, dan aturan ini justru paling mudah dibuktikan dengan menghitung dua titik sebelum dan sesudah.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan geser tegak dan memprediksi gambar hasil tanpa menggambar ulang penuh.
+- **Poin bahasan:** aturan: y = f(x) + k → titik (a, b) menjadi (a, b + k); k > 0 naik, k < 0 turun; bentuk tidak berubah (lebar, kemiringan relatif tetap); membaca langsung dari aturan: potong-y berpindah k satuan; kasus f(x) − k = f(x) + (−k) — satu aturan saja; verifikasi dua titik (puncak parabola dan satu titik lain); hubungan dengan fungsi konstanta: f(x) + 0 = f(x) (tanpa perpindahan).
+- **Definisi & notasi:** translasi tegak; ketinggian baru.
+- **Rumus & prosedur:** rumus: (a, b) → (a, b + k); prosedur: tulis aturan baru → pilih dua titik induk → geser tegaknya → gambar.
+- **Contoh & latihan:** gambar f(x) = x² lalu f(x) = x² + 3 (puncaknya pindah ke mana); dari f(x) = 2x − 1 ke g(x) = 2x − 1 − 4: arah dan besaran geser; bila potong-y f berada di −2 dan g = f + 7: potong-y g.
+- **Batas & asumsi:** k konstanta real; hanya geser tegak (datar → subbab B).
+- **Keterkaitan:** memakai puncak Bab 4C sebagai penanda perpindahan.
+
+</details>
+
+<details>
+<summary><strong>B. Geser datar: f(x + h)</strong></summary>
+
+**Catatan:** Menambah konstanta di DALAM fungsi memindahkan gambar ke kiri (positif) atau kanan (negatif) — arahnya berkebalikan dari angka yang tertulis, dan karena inilah kesalahan arah paling sering pada seluruh bab, setiap prediksi wajib diuji dengan satu titik konkret.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan geser datar dengan arah yang tepat dan membuktikannya lewat substitusi.
+- **Poin bahasan:** aturan: y = f(x + h) → titik (a, b) menjadi (a − h, b); h > 0 → kiri; h < 0 → kanan (berkebalikan dari tanda yang terbaca); bukti titik: f(2) = 5 → fungsi baru di x = 0 memakai f(2) → titik baru (0, 5) = geser 2 ke kiri; puncak parabola pindah sejauh h ke kiri (untuk f(x + h) dengan h positif); membaca bentuk (x − 3)² sebagai f(x) dengan f diganti x → geser 3 kanan; verifikasi wajib: satu titik diuji setelah menerapkan arah; membedakan dari geser tegak: nilai f-nya yang berubah vs nilai hasilnya.
+- **Definisi & notasi:** translasi datar; arah geser.
+- **Rumus & prosedur:** rumus: (a, b) → (a − h, b) untuk f(x + h); prosedur: tulis aturan baru → uji satu titik induk → pastikan arah → gambar.
+- **Contoh & latihan:** tentukan arah dan besaran: f(x − 2), f(x + 5), f(x + (−3)); dari f(x) = x² ke g(x) = (x − 4)²: puncak pindah ke mana; ubah f(x) = |x| menjadi fungsi yang grafiknya menyentuh sumbu-x di x = −2; uji dua aturan (x + 1)² dan (x − 1)² pada x = 0 untuk memastikan arah tertulis benar.
+- **Batas & asumsi:** h konstanta real; geser datar tidak mengubah nilai tegak titik manapun.
+- **Keterkaitan:** kaitan langsung ke komposisi f(x + h) sebagai fungsi dalam fungsi (Bab 9).
+- **Kesalahan umum:** membaca f(x + h) sebagai geser ke arah tanda yang terlihat — f(x + 3) justru menggeser 3 satuan ke KIRI dan f(x − 3) ke KANAN; patokannya selalu substitusi: nilai f yang lama muncul pada x yang lebih kecil ketika h positif.
+
+</details>
+
+<details>
+<summary><strong>C. Skala tegak dan pantulan</strong></summary>
+
+**Catatan:** Mengalikan SELURUH aturan dengan konstanta memperbesar atau memperkecil nilai tegak (skala tegak), dan tanda negatif membalikkan gambar terhadap sumbu datar — dua operasi yang paling cepat terbaca pada parabola dan garis karena hanya mengubah "tinggi" dan "arah", bukan posisi mendatar.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan grafik f(x) → a·f(x) (skala tegak) dan → −f(x) (pantulan).
+- **Poin bahasan:** aturan: (a, b) → (a, a·k) untuk y = k·f(x) dengan k > 0; |k| > 1 menjulang, 0 < |k| < 1 mendatar; pantulan: y = −f(x) → (a, −b) — seluruh gambar terlipat di atas/bawah sumbu datar; kasus k < 0 digabung: balik + skala sekaligus (baca sebagai −|k|·f(x) bila perlu); titik pada sumbu-x TIDAK berpindah (ter pantul di tempatnya); potong-y ikut dikalikan; verifikasi: ambil titik puncak lalu cocokkan prediksi.
+- **Definisi & notasi:** skala tegak; pantulan terhadap sumbu datar.
+- **Rumus & prosedur:** rumus: (a, b) → (a, kb); prosedur: pilih dua titik induk → terapkan k pada koordinat tegak → gambar → cek titik diam (potong-x).
+- **Contoh & latihan:** gambar x², 2x², 0,5x² dalam satu bidang (bandingkan); ubah f(x) = x² − 4 menjadi g(x) = −(x² − 4) (titik mana yang tidak berpindah); dari f(x) = 2x + 6: tulis aturan bila grafiknya dipantulkan dulu lalu dinaikkan 1 (dua langkah — urutkan).
+- **Batas & asumsi:** k konstanta ≠ 0; skala tegak TIDAK menggeser mendatar.
+- **Keterkaitan:** langkah pertama transformasi berurutan (subbab E).
+
+</details>
+
+<details>
+<summary><strong>D. Skala datar</strong></summary>
+
+**Catatan:** Mengalikan masukan (f(bx)) mempercepat atau memperlambat langkah horizontal — b > 1 memadatkan (geser menyempit), 0 < b < 1 meregangkan — dan arahnya kembali berkebalikan dari angka; subbab hanya menanam pembacaan kualitatif beserta satu bukti titik, tanpa menuntut analisis lanjutan.
+
+**Brief:**
+- **Tujuan:** Pembaca memprediksi efek f(bx) terhadap lebar grafik dan memverifikasinya dengan titik.
+- **Poin bahasan:** aturan: (a, b) → (a/k, b) untuk f(kx), k > 0; k > 1 → padat (titik lebih cepat tercapai); 0 < k < 1 → lebar; titik tegak tidak berpindah — hanya datar; bukti: f(2) = 5 → f(2x) = 5 terjadi saat 2x = 2 → x = 1 (padat 2×); kasus k negatif: digabung dengan pantulan datar (cukup disebut); bandingan dengan geser datar: f(x + h) menggeser, f(bx) mengubah lebar; verifikasi: satu titik uji pada aturan baru.
+- **Definisi & notasi:** skala datar; faktor padat/lebar.
+- **Rumus & prosedur:** rumus: (a, b) → (a/k, b) untuk f(kx); prosedur: pilih titik induk → bagi koordinat datarnya dengan k → gambar → cek titik tegak.
+- **Contoh & latihan:** tentukan efek: f(2x), f(x/2), f(−x) (satuan atau dua langkah); dari f(x) = x² dengan titik (4, 16): di mana titik hasil pada f(2x) = x² pada x = 2 bandingkan; ubah |x| menjadi |2x| — apa yang terjadi pada lebar "V"-nya.
+- **Batas & asumsi:** k > 0 untuk skala murni (negatif → pantulan datar); kualitatif + satu titik, tanpa analisis lanjutan.
+- **Keterkaitan:** pelengkap C untuk empat operasi dasar.
+
+</details>
+
+<details>
+<summary><strong>E. Urutan operasi transformasi</strong></summary>
+
+**Catatan:** Ketika beberapa penyuntingan berjalan bersama, urutannya menentukan hasil: penyuntingan yang menempel pada x (dalam kurung) dijalankan menurut aljabar, sementara penambahan/pengalian luar dijalankan setelahnya — dan subbab memasang satu urutan baku plus pemeriksaan akhir yang menangkap urutan terbalik.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan transformasi majemuk dengan urutan yang benar dan memverifikasi hasilnya.
+- **Poin bahasan:** urutan baku: (1) skala/pantul datar pada x (inner); (2) geser datar; (3) skala/pantul tegak (outer); (4) geser tegak; alasan: membaca dari bentuk akhir a·f(b(x − h)) + k; alternatif verifikasi tanpa hafal urutan: uji dua titik induk; kesalahan urutan menghasilkan gambar berbeda meski semua operasi "terpakai"; menerka operasi dari bentuk akhir (kebalikan: baca h, k, a dari aturan); menulis ulang bentuk supaya operasi terbaca (contoh: 2x² + 6 = 2(x²) + 3).
+- **Definisi & notasi:** transformasi majemuk; bentuk baku a·f(b(x − h)) + k.
+- **Rumus & prosedur:** rumus: pindahkan dari bentuk akhir: a (tegak), h (datar), k (tegak); prosedur: identifikasi tiap angka → jalankan urutan → uji 2 titik → gambar.
+- **Contoh & latihan:** gambar dari x²: (x − 1)² + 2; 2(x + 3)² − 4; −(x − 2)² + 5 (tiga operasi — tulis urutan langkah dulu); baca operasi dari y = 3f(x − 2) + 1 tanpa menghitung; dari gambar hasil: tulis ulang aturan induknya (operasi apa saja yang nampak).
+- **Batas & asumsi:** gabungan operasi tetap linear pada aturan (tanpa operasi non-aljabar).
+- **Keterkaitan:** menautkan Bab 5A–D dengan komposisi Bab 9.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan transformasi</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir: menerapkan, membalik (dari gambar ke aturan), dan mencampur dua operasi sekaligus — semuanya dengan format yang sama: sebutkan dulu daftar operasi beserta urutannya, baru gambar, dan tutup dengan verifikasi dua titik.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir transformasi dua arah dengan urutan dan verifikasi.
+- **Poin bahasan:** arah maju: aturan → gambar; arah balik: gambar → operasi yang terlihat → aturan; kasus dua operasi (wajib menulis urutan dulu); titik penanda: puncak parabola / potong-y / titik tertentu; verifikasi: dua titik wajib cocok; kesalahan sasaran: menggeser tegak padahal yang diminta datar — baca ulang letak konstanta; menutup dengan kalimat: gambar memuat titik-titik hasil yang telah dihitung.
+- **Definisi & notasi:** seluruh perangkat Bab 5; kriteria selesai: urutan tertulis + gambar + 2 titik lolos.
+- **Rumus & prosedur:** prosedur: baca bentuk akhir → daftar operasi → urutkan → gambar → verifikasi.
+- **Contoh & latihan:** enam butir: (1) dari f(x) = x²: gambar f(x) − 4 dan f(x − 4) dalam satu bidang (bandingkan arah); (2) gambar −x² + 1 (dua operasi — urutkan); (3) dari gambar "V" yang puncaknya ada di (−3, 2): tulis aturan |x| hasil transformasinya; (4) gambar |x − 1| + 2 lalu tandai titik minimum; (5) ubah f(x) = x menjadi f(2x − 2) (tulis dua langkah jelas); (6) fungsi dengan dua operasi diberikan dalam bentuk selesai: 3·f(x + 1) − 5 dengan f(x) = x² — sebutkan h, k, a lalu puncak barunya.
+- **Batas & asumsi:** seluruh operasi memakai konstanta real; tanpa turunan.
+- **Keterkaitan:** menutup transformasi; Bab 6 menggambar bentuk yang tidak polos (rasional).
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 6: Fungsi rasional</strong></summary>
+
+**Catatan:** Fungsi rasional — hasil bagi dua polinomial — adalah tempat domain (penyebut), grafik (asimptot), dan sifat aljabar bertemu sekaligus: bab ini membangun tiga alat membacanya, yakni titik lepas, asimptot tegak, dan asimptot mendatar/miring, semuanya ditentukan dari koefisien dan derajat tanpa memakai limit.
+
+<details>
+<summary><strong>A. Definisi, domain, dan penyederhanaan hati-hati</strong></summary>
+
+**Catatan:** Fungsi rasional f(x) = P(x)/Q(x) didefinisikan pada semua real yang membuat Q(x) ≠ 0 — dan aturan pertama yang dipasang di sini: menyederhanakan pecahan dengan membagi faktor bersama BOLEH untuk mempercepat hitungan nilai, tetapi TIDAK menghapus titik domain yang gugur; dua kegunaan berbeda ini harus dijaga terpisah sepanjang bab.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain fungsi rasional dan memakai penyederhanaan tanpa merusak domain.
+- **Poin bahasan:** definisi: f = P/Q, P dan Q polinomial, Q ≠ nol; domain = real − akar Q (Bab 2B); penyederhanaan: membagi faktor bersama menghasilkan fungsi EKUIVALEN pada domain baru yang lebih luas — dua fungsi berbeda (Bab 1E); aturan aman: TULIS DOMAIN DULU, baru sederhanakan untuk hitungan; kasus Q tanpa akar nyata → domain seluruh real; kasus faktor bersama memunculkan titik lepas (subbab B); kebiasaan: menyebut titik-titik gugur saat menyajikan penyederhanaan.
+- **Definisi & notasi:** fungsi rasional; faktor bersama; fungsi ekuivalen pada domain.
+- **Rumus & prosedur:** rumus: D = ℝ \ {akar Q}; prosedur: daftar akar Q → D → (opsional) sederhanakan untuk perhitungan → tetap laporkan titik gugur.
+- **Contoh & latihan:** tulis domain lalu sederhanakan (dengan tetap menyebut titik gugurnya): (x² − 9)/(x − 3); (x² + 4x + 4)/(x + 2); tunjukkan f(x) = x (setelah penyederhanaan) dan aturan awalnya tidak sama pada x = 3; sebutkan penyebutan domain pada jawaban akhir butir kedua.
+- **Batas & asumsi:** real; penyederhanaan tidak pernah mengubah daftar domain awal.
+- **Keterkaitan:** memakai Bab 1E dan Bab 2B.
+
+</details>
+
+<details>
+<summary><strong>B. Titik lepas dan asimptot tegak</strong></summary>
+
+**Catatan:** Ketika penyebut nol di suatu titik, ada dua kemungkinan yang harus dibedakan: membagi bersih (hasil bagi tetap terdefinisi di sana — gambar punya LUBANG/ titik lepas) atau tidak membagi (nilai menuju tanpa batas — gambar menjauh: asimptot tegak); pembedanya cukup satu uji sederhana: nilai penyebut dan pembilang di titik tersebut.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan titik lepas dari asimptot tegak dan menuliskan masing-masing dengan tepat.
+- **Poin bahasan:** uji di x = c (akar penyebut): P(c) ≠ 0 → asimptot tegak x = c; P(c) = 0 → faktor bersama → titik lepas di x = c (sudah dibahas subbab A); menulis titik lepas: koordinat lengkapnya = hasil bagi dua polinomial yang sudah dibagi (nilai limit "aljabar" — hitung lewat penyederhanaan, bukan limit); menulis asimptot tegak sebagai garis x = c (sebuah garis, bukan nilai); menggambar: lingkaran kosong di titik lepas; jumlah maksimum asimptot tegak = derajat akar penyebut (terhitung berpengulangan); verifikasi: substitusi sekitar titik (nilai besar kecil) hanya sebagai pengecekan kualitatif.
+- **Definisi & notasi:** titik lepas (hole); asimptot tegak.
+- **Rumus & prosedur:** rumus: bila c akar Q dan P(c) = 0 maka titik lepas, bila P(c) ≠ 0 maka asimptot tegak; prosedur: daftar akar Q → uji tiap akar pada P → klasifikasi → tulis.
+- **Contoh & latihan:** klasifikasi tiap titik: (x − 1)/(x − 4); (x² − 4)/(x − 2) (titik lepas di 2 — koordinat lengkapnya); (x + 3)/(x² − 9) (dua akar penyebut — klasifikasi masing-masing); gambar kasar f(x) = 1/(x + 2) dengan asimptotnya.
+- **Batas & asumsi:** tanpa limit analitis — klasifikasi memakai uji substitusi aljabar; asimptot tegak hanya pada akar penyebut.
+- **Keterkaitan:** domain (Bab 2) kini terbaca juga di gambar; lanjut ke asimptot mendatar.
+
+</details>
+
+<details>
+<summary><strong>C. Asimptot mendatar: tiga kasus derajat</strong></summary>
+
+**Catatan:** Nilai fungsi rasional pada x yang jauh (besar) ditentukan perbandingan derajat pembilang dan penyebut: derajat penyebut lebih tinggi → mendekati nol, derajat sama → mendekati perbandingan koefisien pimpinan, derajat pembilang lebih tinggi → tidak punya asimptot mendatar (menjauh terus); tiga kasus inilah yang sering tertukar menjadi anggapan "selalu nol".
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan asimptot mendatar fungsi rasional dari derajat dan koefisien pimpinan.
+- **Poin bahasan:** tiga kasus (deg P = n, deg Q = m): n < m → y = 0; n = m → y = aₙ/bₘ (perbandingan pimpinan); n > m → tidak ada asimptot mendatar (mungkin ada miring — subbab D); alasan informal yang sah: pada x besar, suku pangkat tertinggi mendominasi (tanpa pernyataan limit formal); menulis asimptot sebagai garis y = c; pemeriksaan cepat: derajat dulu, baru koefisien; jangan tertukar dengan asimptot tegak (vertikal vs mendatar); kasus f(x) = 1/x²: mendatar y = 0 dari sisi mana pun.
+- **Definisi & notasi:** asimptot mendatar; derajat dominan.
+- **Rumus & prosedur:** rumus: n < m → y = 0; n = m → y = a/b; n > m → tidak ada; prosedur: tulis derajat → pilih kasus → tulis garisnya.
+- **Contoh & latihan:** sebutkan asimptot mendatar (atau tidak ada): (2x + 1)/(x² − 5); (3x² + 2)/(x² − x − 6); (x³ + 1)/(x + 1); bandingkan (2x + 1)/(x² − 5) dengan (2x² + 1)/(x² − 5) (kasusnya berbeda apa).
+- **Batas & asumsi:** tanpa limit formal — penentuan dari koefisien dan derajat; P dan Q polinomial nyata.
+- **Keterkaitan:** dibaca bersama tegak saat menggambar (Bab 6E).
+- **Kesalahan umum:** menjawab y = 0 untuk semua fungsi rasional — asimptot mendatar ditentukan perbandingan derajat; bila derajat pembilang sama dengan penyebut, garisnya y = perbandingan koefisien pimpinan (contoh (3x² + 2)/(x² − x − 6) → y = 3), dan bila derajat pembilang lebih tinggi, sama sekali tidak ada asimptot mendatar.
+
+</details>
+
+<details>
+<summary><strong>D. Asimptot miring (kasus satu langkah)</strong></summary>
+
+**Catatan:** Bila derajat pembilang tepat satu lebih tinggi dari penyebut, gambar menjauh mengikuti garis serong — asimptot miring — yang diperoleh tanpa teknik khusus: pembagian polinomial kasar (atau pembacaan dua koefisien pertama) menghasilkan bentuk y = mx + c; subbab hanya memuat kasus satu langkah ini, cukup untuk membaca grafik buku.
+
+**Brief:**
+- **Tujuan:** Pembaca menemukan asimptot miring pada kasus derajat pembilang = penyebut + 1.
+- **Poin bahasan:** syarat: n = m + 1; cara 1: bagi P dengan Q → hasil bagi = mx + c (garisnya); cara 2: ekspansi dua suku pertama bila bentuk sederhana; mengapa bisa: sisa pembagian berderajat lebih rendah dari Q, perannya menuju nol di ujung (penjelasan informal, bukan limit); menulis garis y = mx + c; dikombinasikan: satu fungsi boleh punya tegak + mendatar, atau tegak + miring; tidak ada asimptot miring untuk n ≤ m (kembali ke subbab C); verifikasi: uji titik jauh (mis. x = 100) — nilai mendekati garis.
+- **Definisi & notasi:** asimptot miring; pembagian polinomial.
+- **Rumus & prosedur:** rumus: hasil bagi P ÷ Q = mx + c → asimptot y = mx + c; prosedur: cocokkan syarat derajat → bagi → tulis garis.
+- **Contoh & latihan:** cari asimptot miring: (x² + 1)/(x − 1); (2x² − 3x + 1)/(x − 2); tentukan lebih dulu kasus derajatnya lalu sebutkan hasil baginya; sebutkan mengapa (x² + 1)/(x − 1) tidak punya asimptot mendatar.
+- **Batas & asumsi:** hanya kasus n = m + 1; kasus selanjutnya tidak dipakai pada gambar buku ini.
+- **Keterkaitan:** melengkapi Bab 6C untuk penggambaran.
+
+</details>
+
+<details>
+<summary><strong>E. Menggambar kasar fungsi rasional</strong></summary>
+
+**Catatan:** Seluruh alat kini dirangkai menjadi satu resep lima langkah: domain dan titik gugur, potong kedua sumbu, klasifikasi asimptot tegak, asimptot mendatar/miring, lalu satu titik uji pada tiap daerah — gambar kasar yang benar lebih dihargai daripada gambar cantik yang membantah aturannya.
+
+**Brief:**
+- **Tujuan:** Pembaca menggambar fungsi rasional kasar yang konsisten dengan seluruh temuannya.
+- **Poin bahasan:** resep: (1) domain + titik gugur; (2) potong-y (f(0)) dan potong-x (pembilang = 0); (3) asimptot tegak dari penyebut; (4) mendatar/miring dari derajat; (5) satu titik uji per daerah (sisi kiri-kanan tiap tegak) untuk menentukan di mana kurva berada; konsistensi: kurva tidak boleh menyeberangi asimptot tegak; titik lepas = lingkaran kosong; mengapa titik uji diperlukan: sisi kiri dan kanan tegak bisa berbeda tanda; verifikasi akhir: tiga temuan dicek terhadap gambar.
+- **Definisi & notasi:** resep lima langkah; daerah antar-asimptot.
+- **Rumus & prosedur:** prosedur: lima langkah berurutan → gambar → cocokkan dengan 2 titik hitung.
+- **Contoh & latihan:** gambar kasar: f(x) = (x − 1)/(x − 3) (dua daerah — titik uji mana); f(x) = x/(x² − 4) (dua tegak — berapa daerah); f(x) = (x² + 1)/(x − 1) (miring — uji satu titik); periksa gambar yang sudah ada: temukan satu benturan antara temuan dan kurva (titik lepas yang dijadikan tegak, atau sebaliknya).
+- **Batas & asumsi:** gambar kasar tanpa analisis turunan; titik uji cukup satu per daerah.
+- **Keterkaitan:** memakai Bab 6A–D penuh; siap untuk komposisi (Bab 9–10).
+
+</details>
+
+<details>
+<summary><strong>F. Latihan fungsi rasional</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir yang mengganti-ganti yang ditanya — domain, klasifikasi titik, asimptot mendatar, asimptot miring, sampai gambar kasar — agar pembaca berlatih memilih alat, bukan menghafal urutan resep.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir rasional campuran dengan alat yang tepat per butir.
+- **Poin bahasan:** peta alat: domain → Bab 2; titik gugur vs tegak → uji P(c); mendatar → perbandingan derajat; miring → syarat n = m + 1 + bagi; gambar → resep lima langkah; kebiasaan: tulis dulu derajat P dan Q sebelum memilih jawaban; konsistensi silang: asimptot tegak tidak dilewati kurva; verifikasi: satu titik dihitung vs dibaca dari gambar; setiap jawaban menyebut jenis garis (tegak/mendatar/miring) dengan persamaannya.
+- **Definisi & notasi:** seluruh perangkat Bab 6; kriteria selesai: klasifikasi tepat + persamaan garis ditulis + gambar konsisten.
+- **Rumus & prosedur:** prosedur per butir: tulis derajat + akar → pilih alat → hitung → verifikasi.
+- **Contoh & latihan:** enam butir: (1) domain f(x) = (2x)/(x² − 1) + titik mana yang gugur; (2) klasifikasi tiap akar penyebut: (x² − 4)/(x² − 4x + 4); (3) asimptot mendatar: (x² + 7)/(3x² − 2); (4) asimptot miring: (x² − x)/(x − 3) (cocokkan syarat derajatnya dulu); (5) gambar kasar (x + 1)/(x − 2) lengkap dengan satu titik uji tiap daerah; (6) f(x) = 5/(x − 1) + 2: tulis sebagai satu pecahan lalu sebutkan tegak dan mendatarnya (apakah hasilnya konsisten dengan bentuk aslinya).
+- **Batas & asumsi:** seluruh P, Q polinomial nyata; tanpa limit formal; miring hanya kasus satu langkah.
+- **Keterkaitan:** menutup rasional; Bab 7 memindahkan pemeriksaan nilai ke fungsi nilai mutlak.
 
 </details>
 </details>
