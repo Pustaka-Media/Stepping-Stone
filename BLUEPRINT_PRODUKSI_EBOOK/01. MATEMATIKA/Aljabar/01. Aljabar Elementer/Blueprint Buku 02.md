@@ -1732,3 +1732,278 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 19: Pemfaktoran balikan — menulis ulang sebagai perkalian</strong></summary>
+
+**Catatan:** Bab ini membalik arah kebiasaan seluruh buku: dari mengalih ekspresi menjadi perkalian bentuk sederhana. Tiga pola utama disajikan — perbedaan perseksi, persegi lengkap, dan pemecahan kubik — digabungkan dalam satu alur keputusan: keluarkan faktor bersama dulu, lalu cocokkan pola yang tersisa.
+
+<details>
+<summary><strong>A. Perbedaan perseksi: a² − b² = (a − b)(a + b)</strong></summary>
+
+**Catatan:** Pemfaktoran paling sering dipakai di seluruh aljabar dibangun dari perkalian dua faktor yang berjarak sama — menghasilkan beda dua perseksi — dan segera dibalik sebagai alat memecah bentuk yang cocok dengan polanya, lengkap dengan uji nilai yang membuktikan kebenarannya sekali jalan.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai rumus perbedaan perseksi pada dua arah dan mengenali posisi a dan b dari bentuk soal.
+- **Poin bahasan:** pembuktian dengan mengalikan balik dua faktor; a = bilangan/pangkat di tiap suku, bukan semua suku; dua arah rumus (memecah dan memekatkan); uji nilai: bila bentuk cocok → substitusi → hasil nol berarti faktor benar.
+- **Definisi & notasi:** perbedaan perseksi — bentuk a² − b²; pemfaktoran — menulis ulang sebagai perkalian faktor.
+- **Rumus & prosedur:** rumus: a² − b² = (a − b)(a + b); prosedur: kenali dua suku beda tanda → cocokkan masing-masing dengan pangkat dua → tulis dua faktor → verifikasi kalikan balik.
+- **Contoh & latihan:** pecah 9x² − 25 dan 81 − t², lalu kalikan balik salah satu hasilnya untuk memastikan.
+- **Batas & asumsi:** hanya beda dua perseksi murni; tanda pada kedua suku wajib berlawanan.
+- **Keterkaitan:** kebalikan dari identitas Bab 17A–B.
+
+</details>
+
+<details>
+<summary><strong>B. Mengenali perseksi tersembunyi pada tiap suku</strong></summary>
+
+**Catatan:** Bentuk nyata jarang tertulis rapi seperti a² − b²; tiap suku sering datang sebagai pangkat, faktor, atau kekuatan variabel — subbab melatih menuliskan ulang kedua suku sebagai perseksi dulu, langkah yang menentukan benar-salahnya seluruh pemfaktoran.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan ulang tiap suku sebagai perseksi lalu menjalankan pemfaktoran perbedaan perseksi.
+- **Poin bahasan:** 64 = 8², 9x² = (3x)², t⁶ = (t³)²; berhati-hati pada eksponen genap yang harus dibagi dua; menuliskan faktor kuadrat keluar lebih dulu bila ada; memeriksa ulang dengan kalikan-balik.
+- **Definisi & notasi:** suku dalam bentuk perseksi — penulisan ulang tanpa perubahan nilai; pangkat variabel genap → setengahnya menjadi pangkat faktor di luar.
+- **Rumus & prosedur:** prosedur: keluarkan faktor perseksi bila ada → tulis tiap suku sebagai (…)² → jalankan rumus beda perseksi → periksa kalikan-balik.
+- **Contoh & latihan:** pecah 4x² − 49, 16a⁴ − 81, dan 3x² − 12 (faktor bersama dulu, baru pola tersisa).
+- **Batas & asumsi:** pola harus benar-benar beda dua perseksi setelah langkah awal; bila tidak → lanjutkan ke subbab berikutnya.
+- **Keterkaitan:** memakai teknik Bab 19A dan penyusunan Bab 18.
+
+</details>
+
+<details>
+<summary><strong>C. Faktor bersama dulu, baru pola</strong></summary>
+
+**Catatan:** Urutan emas pemfaktoran ditegaskan: keluarkan faktor bersama terbesar lebih dulu — baru pola perseksi lengkap/kubik/beda perseksi dicari pada sisa. Tanpa urutan ini, banyak bentuk tampak "tidak terpecahkan" padahal kuncinya cuma sekali membagi.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan bentuk bertingkat dengan urutan: faktor bersama → pola tersisa → verifikasi.
+- **Poin bahasan:** faktor bersama terbesar; memeriksa sisa setelah dikeluarkan; sisa yang berupa beda perseksi atau persegi lengkap; menggabungkan pemfaktoran bertingkat; verifikasi akhir dengan perkalian balik seluruh faktor.
+- **Definisi & notasi:** faktor bersama — pembagi yang dimiliki setiap suku; pemfaktoran bertingkat — dua tahap atau lebih.
+- **Rumus & prosedur:** prosedur: (1) faktor bersama → (2) periksa pola sisa (beda perseksi / persegi lengkap / kubik) → (3) pecah bila cocok → (4) verifikasi kalikan balik.
+- **Contoh & latihan:** pecah 2x³ − 50x dan 3a³ − 12a² + 12a (faktor bersama tiga suku), lalu lihat apakah sisa masih dapat dipecah.
+- **Batas & asumsi:** berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real.
+- **Keterkaitan:** memakai persegi lengkap Bab 17E dan kubik Bab 18C–D.
+
+</details>
+
+<details>
+<summary><strong>D. Aplikasi: menyederhanakan pecahan dan uji habis bilangan</strong></summary>
+
+**Catatan:** Dua kegunaan praktis dipasang berdampingan: memperpendek pecahan dengan membatalkan faktor identik, dan menguji habis tidaknya suatu bilangan melalui bentuk beda perseksi — memperlihatkan pemfaktoran sebagai alat kerja nyata, bukan latihan hafalan semata.
+
+**Brief:**
+- **Tujuan:** Pembaca memperpendek pecahan dan menjawab soal sisa pembagian memakai pemfaktoran beda perseksi.
+- **Poin bahasan:** membatalkan faktor identik pembilang-penyebut; menjaga faktor yang tidak identik; soal uji habis: n² − 81 dengan bentuk (n−9)(n+9); membaca sisa dari bentuk faktor; jebakan membatalkan suku penjumlahan (tidak boleh).
+- **Definisi & notasi:** pembatalan faktor — membagi dua sisi dengan faktor sama; suku penjumlahan tidak bisa dibatalkan sebagian.
+- **Rumus & prosedur:** prosedur per pecahan: faktorkan dua sisi → batalkan faktor persis yang sama → tulis hasil; prosedur uji habis: tulis bentuk → faktorkan → evaluasi.
+- **Contoh & latihan:** sederhanakan (x² − 16)/(x² + 8x + 16), dan hitung 75² − 74² dengan rumus beda perseksi lalu cocokkan dengan hasil kalikan biasa.
+- **Batas & asumsi:** pembatalan hanya pada faktor perkalian; penyebut tidak nol.
+- **Keterkaitan:** teknik pecahan dari Bab 14 dan identitas Bab 17.
+
+</details>
+
+<details>
+<summary><strong>E. Alur keputusan memilih pemfaktoran</strong></summary>
+
+**Catatan:** Subbab merangkai seluruh pola dalam satu alur: faktor bersama → beda perseksi → persegi lengkap → jumlah/selisih kubik → tidak terpecah. Keputusan diambil dari jumlah dan tanda suku, sehingga pembaca tidak lagi menebak-nebak rumus mana yang harus dicoba.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih pemfaktoran yang tepat berdasarkan bentuk suku dengan mengikuti satu alur keputusan.
+- **Poin bahasan:** peta keputusan: jumlah suku → tanda → cek pola; dua suku: beda perseksi; tiga suku: persegi lengkap atau tidak; tiga suku beda perseksi: kubik bila pangkatnya tiga; langkah nol tetap: faktor bersama; tanda gagal: pola tidak cocok → biarkan.
+- **Definisi & notasi:** alur keputusan — urutan pemeriksaan bentuk; seluruh pola dari Bab 17–19.
+- **Rumus & prosedur:** prosedur: (1) faktor bersama → (2) hitung suku → (3) cocokkan tanda dan pangkat ke peta pola → (4) pecah → (5) verifikasi; bila tidak cocok → nyatakan tak terpecah.
+- **Contoh & latihan:** tentukan pemfaktoran terbaik untuk: 2x + 6 (faktor bersama saja); x² − 25; x² + 10x + 25; x³ − 27; x² + 4 (bukti tak terpecah dengan menguji semua pasangan perseksi).
+- **Batas & asumsi:** peta hanya mencakup pola dalam buku ini; pemfaktoran polinomial tingkat tinggi menjadi milik Buku 05.
+- **Keterkaitan:** menutup trilogi identitas Bab 17–19.
+
+</details>
+
+<details>
+<summary><strong>F. Kesalahan umum pada pemfaktoran</strong></summary>
+
+**Catatan:** Bab ditutup dengan tiga kesalahan paling merusak: memperlakukan selisih perseksi seperti kuadrat selisih, membatalkan suku di dalam penjumlahan, dan mengaku bentuk sudah "paling terpecah" padahal faktor bersama belum dikeluarkan — ketiganya tertangkap oleh verifikasi perkalian balik yang kini jadi kebiasaan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga kesalahan pemfaktoran dan memverifikasi hasil akhir dengan kalikan-balik.
+- **Poin bahasan:** a² − b² ≠ (a − b)² (beda: ada dua faktor, tanpa 2ab); membatalkan suku (x + 4)/(x + 4) sah, tetapi (x² + 4)/(x + 4) tidak bisa dibatalkan sebagian; lupa faktor bersama; kalikan-balik sebagai penutup setiap pemfaktoran.
+- **Definisi & notasi:** kalikan-balik — perkalian seluruh faktor hasil untuk memastikan mengembalikan bentuk asal; pemeriksaan wajib, bukan opsional.
+- **Rumus & prosedur:** prosedur: faktorkan → kalikan balik → bandingkan dengan bentuk asli → bila beda → telusuri langkah yang salah.
+- **Contoh & latihan:** nilai benar/salah: x² − 9 = (x − 3)²; (x² − 9)/(x − 3) = x − 3; 2x + 4 = 2(x + 2) — kerjakan dan perbaiki yang salah.
+- **Batas & asumsi:** verifikasi berlaku untuk semua bentuk; hasil pemfaktoran tidak pernah mengubah nilai ekspresi.
+- **Keterkaitan:** pasangan Bab 17F dan 18F, kini pada arah memecah.
+- **Kesalahan umum:** mencampur rumus beda perseksi dengan kuadrat selisih — dua rumus yang terlihat mirip tetapi hasilnya berbeda jauh.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 20: Kesalahan umum menyeluruh</strong></summary>
+
+**Catatan:** Bab ini menyusun ulang kesalahan-kesalahan yang tersebar di seluruh buku ke dalam empat kubu besar — tanda, pangkat, akar, dan pemfaktoran — lalu menutupnya dengan satu pertahanan universal: pemeriksaan balik. Tujuannya bukan menakuti, melainkan memberi daftar peringatan terstruktur yang bisa dipakai saat mengerjakan soal akhir.
+
+<details>
+<summary><strong>A. Kubu tanda: di mana tanda paling sering hilang</strong></summary>
+
+**Catatan:** Tanda adalah pencuri paling produktif di seluruh buku ini: tanda negatif pada pangkat genap-ganjil, tanda di kuadrat selisih, tanda saat menarik suku dari dalam kurung. Subbab memetakan lokasi rawan tanda ini sebagai satu daerah periksa tunggal.
+
+**Brief:**
+- **Tujuan:** Pembaca menelusuri tiga lokasi rawan tanda dan memeriksanya sebagai satu rutinitas.
+- **Poin bahasan:** pangkat negatif bergantian (Bab 3); (a − b)² = a² − 2ab + b² dengan 2ab negatif; membuka −(a − b) menjadi −a + b; −a² ≠ (−a)²; lokasi rawan tanda pada seluruh tahap menghitung.
+- **Definisi & notasi:** cek tanda — pemeriksaan rutin pada tiap suku hasil; seluruh rujukan bab berlaku penuh.
+- **Rumus & prosedur:** prosedur cek tanda: tandai suku negatif → kerjakan nilai mutlak dulu → balikkan tanda sesuai aturan → baca ulang hasil dari perspektif tanda.
+- **Contoh & latihan:** telusuri tanda pada: (3 − 8)²; −2³ vs (−2)³; 5 − (3 − x); dan −(−4)² + 3 · (−4).
+- **Batas & asumsi:** tanda ≠ nilai mutlak; keduanya dirujuk ke Bab 10D.
+- **Keterkaitan:** merangkum Bab 3, 10D, 17B, 18B.
+
+</details>
+
+<details>
+<summary><strong>B. Kubu pangkat: aturan yang diserap ke penjumlahan</strong></summary>
+
+**Catatan:** Keluarga kesalahan pangkat berpusat pada satu dosa asal: menyerap operasi pangkat ke dalam penjumlahan. Dari (a + b)ⁿ sampai akar penjumlahan, semuanya satu kesalahan yang sama dengan wajah berbeda — subbab menyatukannya di sini sebagai satu aturan tunggal yang tidak boleh dilanggar.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali satu aturan dasar yang melarang penyerapan pangkat ke penjumlahan dan semua wujudnya.
+- **Poin bahasan:** (a + b)ⁿ ≠ aⁿ + bⁿ (Bab 7F); √(a + b) ≠ √a + √b (Bab 11E); (a + b)² ≠ a² + b² (Bab 17F); (a + b)³ ≠ a³ + b³ (Bab 18F); hal yang SAH: (ab)ⁿ = aⁿbⁿ, dan bila seluruh ekspresi ada di bawah satu tanda pangkat → pangkatnya berlaku pada seluruhnya; pemeriksaan dengan angka.
+- **Definisi & notasi:** aturan larangan sebar — ringkasan satu prinsip untuk seluruh wujudnya; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: tulis ulang → hitung dua sisi dengan angka → bandingkan → bila beda → kembalikan ke bentuk asli yang sah (pakai identitas/pemfaktoran bila perlu).
+- **Contoh & latihan:** nilai benar/salah: (2 + 3)² = 2² + 3²; √(9 + 16) = √9 + √16; (2 · 3)⁴ = 2⁴ · 3⁴ — hitung tiap butir.
+- **Batas & asumsi:** pengecualian hanya bentuk yang seluruh komponennya memang di bawah satu tanda operasi.
+- **Keterkaitan:** sintesis Bab 7F, 11E, 17F, 18F.
+
+</details>
+
+<details>
+<summary><strong>C. Kubu akar: syarat, indeks, dan pencabutan faktor</strong></summary>
+
+**Catatan:** Tiga dosa akar dirangkum: melupakan syarat nonnegatif, membaca √(a²) sebagai a bulat, serta mencabut faktor yang bukan perseksi penuh. Bersama mereka, kekeliruan membaca pangkat pecahan (penyebut = pembagi) ikut ditarik ke sini karena sumbernya sama: membaca notasi dengan mata yang salah.
+
+**Brief:**
+- **Tujuan:** Pembaca memeriksa tiga dosa akar dan satu kekeliruan baca pangkat pecahan dalam satu daftar periksa.
+- **Poin bahasan:** syarat radikan ≥ 0; √(a²) = |a| bukan a (Bab 10D); mengeluarkan faktor bukan perseksi (Bab 12F); a^(m/n): penyebut = indeks akar, bukan pembagi (Bab 15E); akar tidak sebar ke penjumlahan (Bab 11E).
+- **Definisi & notasi:** daftar periksa akar — empat butir pemeriksaan sebelum menyetujui hasil; rujukan bab masing-masing.
+- **Rumus & prosedur:** prosedur: periksa syarat → periksa tanda hasil → periksa faktor yang dicabut → cocokkan notasi pangkat-akar → baru setujui hasil.
+- **Contoh & latihan:** nilai benar/salah: √((−6)²) = −6; √(4 · 5) = 2 · 5; 16^(1/4) = 4 — tulis jawaban benar untuk tiap butir dan sebutkan butir mana yang melanggar syarat.
+- **Batas & asumsi:** daftar dipakai sebelum menulis jawaban akhir, bukan setelah dinilai.
+- **Keterkaitan:** merangkum Bab 10–15.
+
+</details>
+
+<details>
+<summary><strong>D. Kubu pemfaktoran dan penyusunan bentuk</strong></summary>
+
+**Catatan:** Kesalahan terakhir berkumpul di sekitar struktur bentuk: mencampur beda perseksi dengan kuadrat selisih, membatalkan suku, menggabungkan bentuk tidak sejenis, serta memecah pecahan di penyebut penjumlahan — semuanya kesalahan struktur yang tidak akan tertangkap tanpa membaca bentuk secara utuh.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali empat kesalahan struktur bentuk dan mengoreksinya dengan membaca ulang bentuk.
+- **Poin bahasan:** a² − b² vs (a − b)²; membatalkan suku dalam penjumlahan; menjumlahkan √a + √b yang beda radikan; memecah a/(b + c); urutan yang benar: sederhanakan → cocokkan → jumlahkan/pecahkan.
+- **Definisi & notasi:** kesalahan struktur — salah membaca susunan bentuk (bukan salah angka); seluruh rujukan Bab 13–19.
+- **Rumus & prosedur:** prosedur koreksi: baca bentuk sebagai utuh → identifikasi operasi di tiap tingkat → kerjakan satu tingkat per langkah → verifikasi dengan substitusi angka.
+- **Contoh & latihan:** nilai benar/salah empat klaim: 10/(2 + 3) = 10/2 + 10/3; √8 + √2 = √10; (x² − 4)/(x − 2) = x² − 4; dan 5/(√4) = 5/2 — kerjakan tiap butir dengan aturannya masing-masing.
+- **Batas & asumsi:** verifikasi angka hanya detektor; koreksi tetap harus berbasis aturan.
+- **Keterkaitan:** menutup seluruh kubu kesalahan buku ini.
+
+</details>
+
+<details>
+<summary><strong>E. Pertahanan universal: pemeriksaan balik</strong></summary>
+
+**Catatan:** Bab ditutup dengan pertahanan yang berlaku di mana pun: mengulang hasil dengan cara berbeda — kuadrat balik, substitusi angka, kalikan-balik, atau menghitung dua jalan — dan membandingkannya. Kebiasaan inilah yang menangkap hampir semua kesalahan di empat kubu sebelumnya jauh sebelum jawaban dikumpulkan.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih metode pemeriksaan balik yang sesuai untuk tiap jenis soal dan menjadikannya rutinitas akhir.
+- **Poin bahasan:** empat metode: kuadrat/akar balik (bentuk akar), substitusi angka (identitas dan tanda), kalikan-balik (pemfaktoran), dua jalan berbeda (pangkat dan pecahan); kapan tiap metode dipakai; membaca selisih hasil sebagai petunjuk lokasi kesalahan.
+- **Definisi & notasi:** pemeriksaan balik — menghitung ulang hasil dengan metode lain; selisih → indikasi langkah pertama yang keliru.
+- **Rumus & prosedur:** prosedur: selesaikan → pilih metode cek → kerjakan → cocokkan → bila beda → telusuri langkah mencurigakan pertama → perbaiki.
+- **Contoh & latihan:** periksa tiga hasil: √72 = 6√2 (kuadrat balik); (x + 4)² = x² + 16 (substitusi x = 1); 8^(2/3) = 4 (dua jalan: akar dulu vs pangkat dulu) — tentukan mana yang lolos dan mana yang tertangkap.
+- **Batas & asumsi:** pemeriksaan menguatkan, tidak menggantikan pemahaman aturan; hasil tetap wajib berbasis langkah.
+- **Keterkaitan:** menutup Bab 20; daftar periksa kesiapan menutup buku di Bab 21.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 21: Peta batas buku dan daftar periksa akhir</strong></summary>
+
+**Catatan:** Bab penutup memetakan apa yang sudah dikuasai pembaca dan — sama pentingnya — apa yang berada di luar cakupan buku ini. Batas antar buku dirancang agar pembaca tahu persis ke mana harus pergi untuk persoalan berikutnya, dan daftar periksa menutup buku dengan tolok ukur yang bisa diperiksa sendiri.
+
+<details>
+<summary><strong>A. Peta kemampuan akhir: apa yang kini bisa dikerjakan</strong></summary>
+
+**Catatan:** Subbab menyusun ringkasan tujuan seluruh bab dalam bentuk kemampuan nyata: mengoperasi pangkat, menilai akar, memfaktorkan, menghitung kuadrat binomial — daftar yang berfungsi sebagai peta belajar dan bahan evaluasi diri pertama sebelum masuk ke batas cakupan.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai diri terhadap daftar kemampuan inti buku dan menandai bagian yang masih lemah.
+- **Poin bahasan:** operasi pangkat (alih, bagi, pangkat pangkat, eksponen nol/negatif/pecahan); akar dan bentuk akar (sejenis, pecahan berakar); identitas pangkat 2 dan 3; pemfaktoran empat pola; estimasi dan perbandingan; kaitan dengan batas tiap kemampuan (bila bagian lemah → ke bab yang mana).
+- **Definisi & notasi:** peta kemampuan — daftar periksa kompetensi; penunjuk bab untuk tiap butir.
+- **Rumus & prosedur:** prosedur: baca tiap butir → coba satu soal per butir → tandai lulus/ulang → arahkan ulang ke bab sumbernya.
+- **Contoh & latihan:** uji diri tiga butir campuran mewakili tiga bagian: hitung 2⁻³ · 4^(1/2); sederhanakan √75 + 2√3; pecah 4x² − 25 setelah faktor bersama.
+- **Batas & asumsi:** peta hanya mencakup isi buku ini; kemampuan di luar daftar bukan kegagalan tetapi urutan berikutnya.
+- **Keterkaitan:** merangkum Bab 1–20.
+
+</details>
+
+<details>
+<summary><strong>B. Batas dalam rumpun: tiga buku berikutnya</strong></summary>
+
+**Catatan:** Peta batas antar buku rumpun dipasang: persamaan, pertidaksamaan, dan polinomial adalah tujuan berikutnya, dengan persyaratan masuk yang jelas — persis kemampuan dari buku ini yang dibutuhkan tiap buku, sehingga pembaca melanjutkan dengan bekal yang tepat, bukan mulai dari nol.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut tiga buku lanjutan rumpun beserta bekal spesifik dari buku ini untuk masing-masing.
+- **Poin bahasan:** Buku 03 Persamaan — butuh pemfaktoran, eksponen, dan ketelitian tanda; Buku 04 Pertidaksamaan — butuh sifat nonnegatif, pangkat negatif, dan pemfaktoran; Buku 05 Polinomial — butuh identitas, pembagian polinomial, dan pemfaktoran bertingkat; alasan tiap bekal disebut.
+- **Definisi & notasi:** prasyarat per buku — kemampuan wajib dari buku ini sebelum masuk buku berikutnya; istilah buku lanjutan hanya nama rujukan.
+- **Rumus & prosedur:** prosedur: baca kebutuhan tiap buku → cocokkan dengan peta Bab 21A → tandai prasyarat yang belum tuntas → tutup celahnya sebelum lanjut.
+- **Contoh & latihan:** tentukan bekal mana dari Bab 21A yang paling dipakai saat memecah 3x³ − 12x untuk persamaan (Buku 03), dan menilai tanda (x − 4)(2 − x) > 0 (Buku 04).
+- **Batas & asumsi:** isi buku-buku tersebut tidak dirinci di sini; hanya prasyaratnya yang dipetakan.
+- **Keterkaitan:** menghubungkan buku ini dengan Buku 03–05 rumpun.
+
+</details>
+
+<details>
+<summary><strong>C. Batas ke fungsi dan rujukan Calculus</strong></summary>
+
+**Catatan:** Subbab memasang batas terjauh buku: materi pangkat-akar menjadi fondasi fungsi eksponensial dan polinomial, sedangkan kalkulus — limit, turunan, integral — sama sekali di luar cakupan dan harus dibangun dari dasar terpisah; rujukan disusun sebagai daftar "kemampuan apa yang dibutuhkan di sana", persis sebagaimana diwajibkan oleh batas riset cabang.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut kemampuan buku ini yang menjadi prasyarat kalkulus dan memahami mengapa kalkulus tidak dibahas di sini.
+- **Poin bahasan:** fungsi pangkat dan akar sebagai objek kalkulus pertama; limit membutuhkan penanganan tak hingga — di luar buku; turunan butuh aljabar identitas dan faktorisasi yang kini dikuasai; logaritma tidak dibahas — dirujuk; letak batas: buku ini berhenti pada manipulasi simbolik.
+- **Definisi & notasi:** prasyarat kalkulus — daftar kemampuan aljabar yang dibutuhkan; istilah limit/turunan/integral hanya sebagai nama tujuan, tidak didefinisikan.
+- **Rumus & prosedur:** prosedur: baca daftar prasyarat → cocokkan dengan Bab 21A → bila semua tuntas → buku ini selesai dengan bekal lengkap.
+- **Contoh & latihan:** cocokkan kemampuan berikut dengan bab sumbernya: menyederhanakan (x² − 9)/(x − 3) di dekat x = 3 (arahkan ke identitas dan pembatalan); mengevaluasi 2^(10) dengan cepat (arahkan ke sifat pangkat).
+- **Batas & asumsi:** seluruh materi kalkulus dinyatakan tidak ada dalam buku ini; rujukan hanya berupa prasyarat, bukan isi ajar.
+- **Keterkaitan:** konsisten dengan batas riset cabang: kalkulus dibangun terpisah dari dasar.
+
+</details>
+
+<details>
+<summary><strong>D. Daftar periksa akhir sebelum buku ditutup</strong></summary>
+
+**Catatan:** Daftar periksa konkret disusun dari kesalahan umum Bab 20: tiap butir adalah pertanyaan ya/tidak yang bisa dijawab sendiri saat mengerjakan soal — pertahanan terakhir yang ringkas, berurutan, dan sepenuhnya berakar pada isi buku ini.
+
+**Brief:**
+- **Tujuan:** Pembaca menjawab daftar periksa ya/tidak untuk hasil kerjanya sendiri sebelum menganggap buku selesai.
+- **Poin bahasan:** butir tanda (sudah dicek tiap tanda negatif?); butir pangkat (sudah dicek syarat eksponen nol/negatif?); butir akar (radikan ≥ 0? hasil nonnegatif?); butir sebar (tidak ada pangkat/akar sebar ke penjumlahan?); butir bentuk akar (tidak sejenis digabung?); butir pemfaktoran (sudah kalikan-balik?); butir jawaban (disederhanakan sesuai kriteria?).
+- **Definisi & notasi:** daftar periksa — tujuh pertanyaan ya/tidak; jawaban "tidak" → kembali ke bab rujukan.
+- **Rumus & prosedur:** prosedur: baca butir → periksa hasil kerja sendiri → jawab ya/tidak → bila ada tidak → buka bab rujukan → ulangi.
+- **Contoh & latihan:** praktikkan daftar pada satu soal campuran: kerjakan 3(x − 2)² − 12 sampai bentuk paling ringkas, lalu jalankan seluruh tujuh butir periksa pada hasilnya.
+- **Batas & asumsi:** daftar mencakup kebiasaan buku ini; kebiasaan pemeriksaan tingkat lanjut menyusul pada buku berikutnya.
+- **Keterkaitan:** turunan langsung Bab 20E; penutup buku.
+
+</details>
+
+<details>
+<summary><strong>E. Penutup: dari simbol ke kebiasaan berpikir</strong></summary>
+
+**Catatan:** Buku ditutup dengan menegaskan bahwa aljabar elementer yang telah dilalui bukan kumpulan rumus, melainkan kebiasaan: menulis masalah dalam simbol, mengoperasikannya dengan aturan yang jujur, lalu memeriksa hasilnya — kebiasaan yang sama akan dipakai lagi di persamaan, pertidaksamaan, dan seterusnya, hanya dengan konteks yang lebih luas.
+
+**Brief:**
+- **Tujuan:** Pembaca merumuskan tiga kebiasaan inti buku ini dalam bahasanya sendiri sebagai penutup belajar.
+- **Poin bahasan:** kebiasaan menulis simbol dari situasi; kebiasaan menjalankan aturan tanpa melanggar syarat; kebiasaan memeriksa hasil; pengulangan konteks pada buku berikutnya; menutup dengan satu soal rangkap yang menyentuh tiga kebiasaan.
+- **Definisi & notasi:** tidak ada istilah baru; seluruh perangkat buku dianggap telah dikuasai pada tingkat daftar periksa Bab 21D.
+- **Rumus & prosedur:** prosedur refleksi: tulis situasi ke simbol → kerjakan dengan aturan → periksa dengan metode balik → bandingkan jawaban dengan situasi awal.
+- **Contoh & latihan:** rangkap penutup: luas persegi sisi (x + 5) dikurangi persegi sisi (x + 2) — tulis simbol, sederhanakan dengan identitas, lalu nilai untuk x = 3 dengan dua cara berbeda.
+- **Batas & asumsi:** refleksi tidak menggantikan latihan; kelanjutan belajar tetap lewat buku berikutnya.
+- **Keterkaitan:** menutup Buku 02; prasyarat menuju Buku 03–05.
+
+</details>
+</details>
