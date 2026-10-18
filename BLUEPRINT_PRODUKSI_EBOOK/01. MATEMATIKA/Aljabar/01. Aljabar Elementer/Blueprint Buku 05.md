@@ -975,3 +975,191 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 11: Faktorisasi total: temukan, bagi, ulangi</strong></summary>
+
+**Catatan:** Bab ini merangkai teorema faktor dan pembagian menjadi satu alur tunggal untuk memecah polinomial derajat tinggi sampai tuntas: temukan satu akar, buktikan faktornya, turunkan derajatnya, lalu ulangi — sampai tersisa faktor yang benar-benar tak terpecah lagi, dengan aturan berhenti yang jelas supaya "selesai" bukan sekadar dugaan.
+
+<details>
+<summary><strong>A. Alur lengkap temu-faktor-ulangi</strong></summary>
+
+**Catatan:** Satu putaran alur hanya tiga langkah: uji kandidat → bagi (hasil bagi lebih kecil) → tulis ulang sebagai hasil kali — dan karena tiap putaran menurunkan derajat, putaran pasti berhenti; subbab melatih menjaga catatan berupa rantai hasil kali, bukan tumpukan pembagian yang terpisah-pisah.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan faktorisasi rekursif penuh dengan rantai hasil kali yang tertib.
+- **Poin bahasan:** urutan putaran: uji c (teorema faktor) → P(c)=0 → sintetis/panjang → P = (x − c)·Q → lanjut pada Q; mencatat rantai: P = (x − c₁)·…·(x − cₖ)·H; berhenti saat deg H ≤ 2 (pakai rumus/diskriminan) atau H tak terfaktor nyata; memilih kandidat berikutnya dari H (bukan dari P lama); verifikasi: derajat total + kembangkan sebagian.
+- **Definisi & notasi:** faktorisasi rekursif; rantai hasil kali; sisa akhir H.
+- **Rumus & prosedur:** prosedur: (1) cari satu akar nyata; (2) bagi; (3) tulis rantai; (4) ulangi pada hasil bagi; (5) tutup sisa kuadrat/linier.
+- **Contoh & latihan:** faktorkan penuh dengan alur ini: x³ − 6x² + 11x − 6 (mulai dari kandidat kecil); x³ + 3x² − 4x − 12 (pola kelompoknya memperlihatkan satu akar nyata).
+- **Batas & asumsi:** selalu ada satu kandidat yang ketemu pada latihan buku; kandidat sistematis → Bab 12.
+- **Keterkaitan:** merangkai Bab 6D dan Bab 9–10.
+
+</details>
+
+<details>
+<summary><strong>B. Akar berulang dan pembagian ganda</strong></summary>
+
+**Catatan:** Akar yang sama bisa muncul berkali-kali — dan cara menangkapnya adalah memeriksa hasil bagi di titik yang sama SETELAH pembagian pertama: bila masih nol, bagi lagi; pangkat berapa kali pembagian dilakukan itulah multiplicitas yang harus ditulis pada faktornya.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan pangkat faktor lewat pembagian berulang dan menuliskannya tepat.
+- **Poin bahasan:** alur ganda: bagi sekali → uji c pada hasil bagi → masih 0 → bagi lagi → ulangi; hasil akhir: (x − c)ᵏ·H dengan deg H lebih rendah; mengapa uji cukup pada hasil bagi (teorema faktor berlaku pada polinomial mana pun); menjaga konsistensi: jumlah pangkat faktor + deg H = derajat awal; kasus kubik dengan tiga akar sama (bentuk a(x − c)³).
+- **Definisi & notasi:** pembagian ganda (berulang); faktor berpangkat dari hasil ulangan.
+- **Rumus & prosedur:** prosedur: bagi P dengan (x − c) → uji hasil bagi di c → bagi lagi bila nol → tulis pangkat dari jumlah pembagian berhasil.
+- **Contoh & latihan:** faktorkan dengan pembagian ganda: x³ + 3x² + 3x + 1 (coba c = −1); x⁴ − 4x³ + 6x² − 4x + 1 (uji c = 1, lalu uji hasil bagi di titik yang sama sebelum melanjutkan); sebutkan pangkat (x − 2) pada x⁴ − 8x³ + 24x² − 32x + 16 (hitung berapa kali pembagian ganda dibutuhkan).
+- **Batas & asumsi:** hanya akar nyata; multiplicitas akar non-real → Bab 18.
+- **Keterkaitan:** pendalaman multiplicitas Bab 7C.
+
+</details>
+
+<details>
+<summary><strong>C. Menyusun ulang dari akar: faktor lengkap nyata</strong></summary>
+
+**Catatan:** Bila seluruh akar nyata sudah dikenal, faktorisasi tinggal disusun dari daftar — termasuk akar berulang — dan faktor tersisa berupa kuadrat tanpa akar nyata yang ditulis apa adanya; subbab menetapkan wujud final faktorisasi REAL: seluruh faktor linear nyata terkumpul, sisanya kuadrat dengan D < 0, tanpa menyisakan bentuk belum dicek.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan faktorisasi real lengkap dari daftar akar dan sisa faktor non-linear.
+- **Poin bahasan:** dari daftar akar berpengulangan → faktor linear berpangkat; faktor sisa: periksa D — ≥ 0 → pecah lagi; < 0 → biarkan (sudah final real); pemeriksaan: derajat + pimpinan; kasus pimpinan ≠ 1 → sisipkan koefisien pimpinan; menahan diri dari menulis akar non-real sebagai "tidak ada" — faktor tetap ada sebagai kuadrat (Bab 16–17 memberi namanya).
+- **Definisi & notasi:** faktorisasi real lengkap; sisa kuadrat final.
+- **Rumus & prosedur:** prosedur: daftar akar + multiplicitas → tulis linear berpangkat → sisa kuadrat → cek D → kalikan pimpinan → verifikasi.
+- **Contoh & latihan:** tulis faktorisasi real penuh: P berderajat 4 dengan akar 1, 1, −3, −3 dan pimpinan 2; x³ − x² − x + 1 (akar 1 muncul dua kali — buktikan lewat pembagian ganda); P(x) = (x − 4)(x² + 9) — lanjutkan sampai kriteria berhenti terpenuhi.
+- **Batas & asumsi:** real; notasi akar non-real ditunda ke Bab 15–17.
+- **Keterkaitan:** menutup jalur daftar-akar; Bab 12 menyediakan kandidat bila daftar tak tersedia.
+
+</details>
+
+<details>
+<summary><strong>D. Kriteria berhenti yang tegas</strong></summary>
+
+**Catatan:** "Faktorkan sampai selesai" punya makna teknis yang tegas, dan subbab ini menetapkannya: berhenti ketika seluruh faktor berderajat 1, atau ketika faktor sisa berderajat 2 dengan diskriminan negatif — dua syarat yang menjawab keraguan klasik tentang kapan sebuah faktorisasi boleh dinyatakan tuntas.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan kapan faktorisasi dinyatakan tuntas dan menuliskan alasan berhenti.
+- **Poin bahasan:** kriteria real: semua faktor linear, atau sisa kuadrat D < 0 (plus konstanta); mengapa faktor kuadrat D < 0 tidak bisa dipecah lagi di real (kait diskriminan Buku 03); berhenti prematur (lupa cek D sisa) vs berlebihan (mencari akar non-real di luar real); menuliskan simpulan berhenti eksplisit pada catatan kerja; kaitan teorema dasar: pecahan terakhir akan bisa dipecah setelah Bab 14 — tetapi real, cukup sampai sini.
+- **Definisi & notasi:** kriteria faktorisasi-real selesai; simpulan berhenti.
+- **Rumus & prosedur:** prosedur: periksa derajat tiap faktor → untuk tiap sisa kuadrat: hitung D → D ≥ 0: lanjut; D < 0: berhenti + catat.
+- **Contoh & latihan:** putuskan sudah tuntas atau belum: (x − 2)²(x² + 5); (x − 2)²(x² − 5); (x + 1)(x² + x + 1) (hitung D-nya dulu, baru simpulkan); perbaiki faktorisasi setengah jadi: (x³ − x) ditulis (x − 1)(x² + x + 1) — cek apakah hasil kalinya kembali persis.
+- **Batas & asumsi:** kriteria berlaku untuk faktorisasi di atas bilangan real.
+- **Keterkaitan:** memakai diskriminan Buku 03 sebagai penanda.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif faktorisasi total</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir faktorisasi penuh berderajat 3–4 yang masing-masing membutuhkan keputusan nyata: kandidat awal mana yang diuji, perlu pembagian ganda atau tidak, dan kapan berhenti dengan sisa kuadrat negatif — rangkaian yang menutup seluruh jalur faktorisasi buku sebelum kandidat sistematis dibuka.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan lima faktorisasi total dengan alur, keputusan, dan kriteria berhenti yang tepat.
+- **Poin bahasan:** alur penuh tiap butir: (opsional grouping/cari kandidat kecil) → sintetis → cek ganda → sisa kuadrat → D → kriteria berhenti; membandingkan dua jalur pada butir yang memungkinkan; konsistensi akhir: derajat faktor × = derajat asli, pimpinan cocok; menuliskan alasan berhenti bila menyisakan kuadrat.
+- **Definisi & notasi:** seluruh perangkat Bab 11; kriteria selesai ganda: tuntas + terverifikasi.
+- **Rumus & prosedur:** prosedur per butir: pilih pintu masuk → putaran temu-bagi → tutup D → verifikasi.
+- **Contoh & latihan:** lima butir: x³ − 2x² − x + 2 (grouping kecil dulu boleh); x³ − 3x² − 4x + 12 (±1 keduanya gagal — lanjut ke kandidat berikutnya); x⁴ − 5x² + 4 (empat akar nyata — faktorkan total); x³ + 2x² + 2x + 1 (tentukan titik berhentinya); x³ − 9x² + 27x − 27 (kenali bentuknya sekali lihat).
+- **Batas & asumsi:** kandidat kecil (±1, ±2, pembilang-penyebut) cukup; kandidat sistematis penuh → Bab 12.
+- **Keterkaitan:** menutup alur; Bab 12 memberi daftar kandidat yang dijamin.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 12: Teorema akar rasional</strong></summary>
+
+**Catatan:** Uji coba kandidat memang bisa dilakukan, tetapi asal-usul kandidat selalu menjadi titik lemahnya — teorema akar rasional menjawabnya dengan pembatas keras: bila polinomial berkoefisien bilangan bulat memiliki akar rasional, akar itu HARUS berbentuk pecahan yang pembilangnya membagi konstanta dan penyebutnya membagi pimpinan; dari aturan itu daftar kandidat terbit, dan pencarian berhenti menjadi keberuntungan.
+
+<details>
+<summary><strong>A. Masalah kandidat: dari mana harus mulai</strong></summary>
+
+**Catatan:** Sebelum teorema dinyatakan, masalahnya dipertajam: P(x) = 6x³ − 19x² + 8x − 3 tidak memberi petunjuk akar sama sekali, dan menguji semua rasional adalah mustahil — yang dibutuhkan adalah himpunan kandidat terhingga yang dijamin memuat semua kemungkinan; teorema berikutnya hanyalah jawaban atas kekurangan ini.
+
+**Brief:**
+- **Tujuan:** Pembaca merumuskan kebutuhan daftar kandidat dan mengenali mengapa tanpa itu faktorisasi derajat tinggi macet.
+- **Poin bahasan:** kebutuhan: daftar terhingga dari koefisien saja; pengamatan kasar dulu (uji ±1 cepat) tidak menjamin cukup; mengapa akar rasional tidak bebas: disangkutkan pada pembagian koefisien bulat; menyiapkan bentuk baku: koefisien bilangan bulat bulat (kalikan penyebut bila ada pecahan); prasyarat: pimpinan ≠ 0 dan konstanta ≠ 0 (bila 0 → 0 langsung faktor — Bab 11).
+- **Definisi & notasi:** daftar kandidat; bentuk baku berkoefisien bulat.
+- **Rumus & prosedur:** prosedur persiapan: pindahkan semua suku ke satu sisi → kalikan KPK penyebut (bila perlu) → pastikan pimpinan & konstanta non-nol → lanjut ke teorema.
+- **Contoh & latihan:** susun bentuk baku: ½x² − ⅓x + ¼ = 0 (kalikan berapa); mengapa x³ − 2x² + ½x − 1 belum layak masuk teorema; sebutkan dua alasan cepat bila konstanta = 0 (langsung saja apa).
+- **Batas & asumsi:** koefisien bulat setelah normalisasi; akar rasional nyata (real).
+- **Keterkaitan:** memakai kandidat kecil Bab 11 sebagai kasus khusus.
+
+</details>
+
+<details>
+<summary><strong>B. Teorema akar rasional</strong></summary>
+
+**Catatan:** Teorema dinyatakan lengkap: akar rasional p/q (terpotong) harus berpembilang faktor konstanta dan berpenyebut faktor pimpinan — dan kata "harus" itulah seluruh gunanya: gagal di daftar ini berarti bukan rasional, sehingga daftar kandidat boleh dideklarasikan lengkap.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatakan teorema akar rasional dan menyusun daftar kandidat lengkap dari koefisien.
+- **Poin bahasan:** pernyataan: bila p/q (terpotong) akar dari polinomial berkoefisien bulat, maka p | konstanta dan q | pimpinan; daftar kandidat = ± semua p/q dari pasangan pembagi; prasyarat saling terpotong (agar tak ada kandidat ganda); pernyataan sebagian: kandidat TERLEWAT tidak ada — tetapi kandidat yang ada belum tentu akar (tetap diuji); bentuk dengan pimpinan 1 → q = 1 → kandidat hanya pembilang faktor konstanta.
+- **Definisi & notasi:** teorema akar rasional; himpunan kandidat; p/q terpotong.
+- **Rumus & prosedur:** rumus: akar rasional ⇒ p ∈ faktor(a₀), q ∈ faktor(aₙ); prosedur: daftar faktor a₀ → daftar faktor aₙ → bentuk ± p/q terpotong → uji satu per satu (Bab 12C).
+- **Contoh & latihan:** tulis daftar kandidat untuk: x³ − 6x² + 11x − 6; 2x³ + 3x² − 11x − 6; 6x² − 5x − 6 (daftar lengkapnya, lalu faktorkan penuh); mengapa 3/2 bukan kandidat untuk x³ − 4x² + 5x − 6 (penyebut 2 tidak membagi pimpinan 1).
+- **Batas & asumsi:** koefisien bulat; teorema tidak menjamin keberadaan akar rasional (bisa nol kandidatnya).
+- **Keterkaitan:** menjawab Bab 12A.
+- **Kesalahan umum:** mengambil kandidat hanya dari pembilang faktor konstanta (lupa penyebut faktor pimpinan) — untuk 2x³ + 3x² − 11x − 6 setengah kandidatnya justru berpenyebut 2, dan melewatkannya membuat faktorisasi terlihat mustahil.
+
+</details>
+
+<details>
+<summary><strong>C. Menggunakan daftar: uji sintetis berantai</strong></summary>
+
+**Catatan:** Daftar kandidat dijadwalkan pengujian secara sistematis: paling mudah dulu (±1), lalu bertambah besar, tiap kegagalan tercatat — dan setiap keberhasilan langsung memangkas derajat lewat sintetis, sehingga daftar yang tersisa untuk putaran berikutnya ikut menyusut.
+
+**Brief:**
+- **Tujuan:** Pembaca menguji kandidat secara terjadwal dan melanjutkan faktorisasi setelah keberhasilan pertama.
+- **Poin bahasan:** urutan uji yang hemat: ±1 → faktor kecil → kombinasi pecahan; sintetis: suku bawah pertama = hasil uji (0 berarti akar); sekali ketemu → pakai hasil bagi → daftar ulangi pada hasil bagi (lebih kecil!); kegagalan dicatat agar tidak diulang; batas pengujian: sisa kuadrat → rumus langsung (lebih cepat daripada terus menguji).
+- **Definisi & notasi:** uji sintetis berantai; pemangkasan daftar.
+- **Rumus & prosedur:** prosedur: buat daftar → uji dari yang mudah → sintetis → 0: lanjut faktorkan hasil bagi; ≠0: catat gagal → kandidat berikutnya → saat sisa kuadrat: pakai rumus.
+- **Contoh & latihan:** faktorkan dengan daftar: 2x³ + 3x² − 11x − 6 sepenuhnya (mulai dari ±1 — keduanya gagal, catat lalu lanjutkan); x³ − 2x² − 5x + 6 (tiga akar nyata — habiskan daftar).
+- **Batas & asumsi:** daftar dibuat ulang untuk hasil bagi tiap putaran; menguji tidak perlu berurutan mutlak, hanya tercatat.
+- **Keterkaitan:** mengoperasikan Bab 12B.
+
+</details>
+
+<details>
+<summary><strong>D. Kasus istimewa: pimpinan 1 dan akar bilangan bulat</strong></summary>
+
+**Catatan:** Dua penyederhanaan terjadi pada kasus paling sering: koefisien pimpinan 1 menghapus penyebut dari kandidat (semua kandidatnya bilangan bulat), sementara bila seluruh koefisien berjumlah nol, x = 1 pasti akar — dan pola-pola kecil seperti ini memotong separuh pekerjaan uji.
+
+**Brief:**
+- **Tujuan:** Pembaca memanfaatkan kasus pimpinan 1 dan pola jumlah-koefisien untuk mempersingkat pencarian.
+- **Poin bahasan:** pimpinan 1 → kandidat = ± faktor konstanta saja (mengapa q selalu 1); pola koefisien berjumlah nol → x = 1 akar (sub x = 1: seluruh koefisien dijumlahkan); pola tanda berselang-seling → tidak ada akar positif (ringan, sebagai pengamatan pemandu — bukan teorema yang harus dibuktikan); memakai pengamatan untuk MENENTUKAN urutan uji (bukan untuk melewatkan kandidat); tetap mencatat hasil uji agar daftar tetap lengkap.
+- **Definisi & notasi:** kasus pimpinan-1; pola jumlah-koefisien; kandidat bulat.
+- **Rumus & prosedur:** prosedur: cek jumlah koefisien → cek pimpinan → susun daftar sesuai kasus → uji.
+- **Contoh & latihan:** manfaatkan pola: x³ + 2x² − 5x + 2 (jumlahkan koefisiennya — bila nol, x = 1 langsung teruji); 2x³ − x² + 6x − 3 (coba kelompokkan dulu, bandingkan kecepatannya dengan daftar penuh); kubik pimpinan 1 dengan konstanta 6 → tulis daftar kandidatnya saja, lalu uji dua yang paling mungkin.
+- **Batas & asumsi:** pengamatan pola hanya mempercepat, tidak menggantikan teorema; kandidat tetap diuji nyata.
+- **Keterkaitan:** pemangkasan atas Bab 12B–C.
+
+</details>
+
+<details>
+<summary><strong>E. Bila tidak ada kandidat yang bekerja</strong></summary>
+
+**Catatan:** Daftar habis tanpa satu pun keberhasilan — dan itu bukan kegagalan teorema melainkan informasi: polinomial itu tidak berakar rasional, sementara teorema dasar tetap menjamin akarnya ada (nyata maupun tidak); subbab mengajarkan menutup butir dengan simpulan yang benar, bukan memaksakan sisa kuadrat dari pembagian tanpa dasar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyimpulkan ketiadaan akar rasional dengan benar dan menutup faktorisasi sesuai kriteria.
+- **Poin bahasan:** arti "daftar habis tanpa hasil": tanpa akar rasional (bukan tanpa akar!); konsekuensi faktorisasi real: bisa jadi sisa kuadrat D < 0 (atau akar nyata irasional yang lolos daftar — hati-hati: uji sintetis tidak bisa memastikan irasional; yang pasti hanya "tidak rasional"); kesimpulan aman: setelah semua kandidat gagal, tulis "tidak ada akar rasional" dan faktorkan sampai kriteria berhenti yang bisa dipenuhi; jangan mengarang akar dari hasil bagi parsial; meneruskan ke non-real → Bab 17.
+- **Definisi & notasi:** simpulan tanpa-akar-rasional; batas informasi teorema.
+- **Rumus & prosedur:** prosedur: uji seluruh kandidat → catat hasilnya → simpulkan → faktorkan apa yang sah → tulis alasan.
+- **Contoh & latihan:** untuk x³ − 3x + 1 (kandidat: ±1 — keduanya gagal): tulis simpulan yang benar; bandingkan dengan x³ − x + 1; tentukan langkah terakhir sah: x⁴ + 1 (semua kandidat ±1 gagal — apa yang bisa ditulis, apa yang tidak).
+- **Batas & asumsi:** hanya klaim "tidak rasional" yang dijamin; keberadaan akar nyata/irisal → diskriminan tidak berlaku derajat ≥ 3 (Buku 03 batas) → serahkan pada teorema dasar Bab 17.
+- **Keterkaitan:** menutup teorema kandidat; menyambung ke Bab 16–17.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan rangkap daftar kandidat</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir — menyusun daftar, menerapkan pola, memfaktorkan penuh, dan menutup kasus tanpa kandidat — seluruhnya dengan tata tulis yang sama: daftar ditulis lengkap dulu, pengujian berantai tercatat, dan simpulan ditulis setelah daftar benar-benar habis.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun dan memakai daftar kandidat pada enam situasi, termasuk kasus tanpa hasil.
+- **Poin bahasan:** rangkaian kriteria: daftar lengkap → uji tercatat → faktorkan bila ada yang bekerja → simpulan tanpa-rasional bila habis; kasus pimpinan 1; kasus pecahan awal (normalisasi dulu); kasus derajat 4 dengan dua kandidat awal (lanjutkan ke hasil bagi); menutup dengan kriteria berhenti Bab 11D; verifikasi derajat total.
+- **Definisi & notasi:** seluruh perangkat Bab 12; kriteria selesai: daftar + uji + simpulan.
+- **Rumus & prosedur:** prosedur per butir: bentuk baku → daftar → uji → lanjut → verifikasi.
+- **Contoh & latihan:** enam butir: (1) daftar kandidat 4x³ − 8x² − x + 2; (2) faktorkan penuh 2x³ − x² − 13x − 6 (kandidat 3 pernah bekerja di Bab 6F — ulangi jalurnya); (3) 3x² − 4x + 1 tanpa metode rumus — daftar lalu uji; (4) x³ + x + 1 — tulis daftarnya lalu simpulkan setelah habis; (5) normalisasi ½x³ − x + ½ lalu daftar; (6) tulis langkah lengkap memfaktorkan x³ − x² − 4x + 4 lewat daftar (cocokkan dengan grouping Bab 10).
+- **Batas & asumsi:** seluruh koefisien setelah normalisasi bilangan bulat; akar irasional tidak dicari eksplisit.
+- **Keterkaitan:** menutup kandidat; Bab 13 menggabungkan seluruh strategi mencari akar.
+
+</details>
+</details>
