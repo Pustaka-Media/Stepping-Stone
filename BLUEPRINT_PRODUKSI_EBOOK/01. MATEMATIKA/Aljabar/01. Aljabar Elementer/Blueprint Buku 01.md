@@ -987,3 +987,223 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 11: Anatomi ekspresi aljabar — suku, koefisien, variabel</strong></summary>
+
+**Catatan:** Bab ini membedah ekspresi menjadi komponen bernama — variabel, konstanta, koefisien, suku, eksponen — agar instruksi penyederhanaan nanti dapat merujuk bagian yang tepat. Pembedaan antara ekspresi dan persamaan ikut ditegaskan di sini sebagai pagar tata bahasa yang menentukan jenis persoalan.
+
+<details>
+<summary><strong>A. Variabel dan konstanta sebagai dua jenis bagian</strong></summary>
+
+**Catatan:** Subbab memisahkan dua unsur dasar ekspresi: yang nilainya tetap dan yang nilainya dapat berganti; penamaan ini menjadi dasar membaca instruksi seperti "tentukan nilai ekspresi untuk x = …" yang muncul di seluruh seri.
+
+**Brief:**
+- **Tujuan:** Pembaca menunjuk variabel dan konstanta di dalam sebuah ekspresi serta menjelaskan perbedaan perannya.
+- **Poin bahasan:** konstanta: nilai sudah menetap; variabel: nilai mengganti sesuai situasi; satu ekspresi boleh memuat lebih dari satu variabel berbeda artinya.
+- **Definisi & notasi:** variabel — huruf penyata nilai yang dapat berganti; konstanta — bilangan yang tertulis apa adanya; istilah tetap dipakai konsisten sepanjang seri.
+- **Rumus & prosedur:** prosedur: baca ekspresi per bagian → tandai huruf (variabel) dan angka (konstanta) → cocokkan dengan arti yang diberikan situasi.
+- **Contoh & latihan:** tunjuk bagian variabel dan konstanta pada 5 + 3n dan pada −2y + 7 − y, lalu sebutkan arti huruf yang dipakai.
+- **Batas & asumsi:** arti variabel ditentukan konteks soal; tidak ada kesepakatan arti huruf global di luar situasi yang menyebutnya.
+- **Keterkaitan:** mengulang dan memperinci peran variabel dari Bab 1C.
+
+</details>
+
+<details>
+<summary><strong>B. Koefisien: bilangan di depan variabel</strong></summary>
+
+**Catatan:** Koefisien diperkenalkan sebagai faktor bilangan yang menempel pada variabel, termasuk cara membaca koefisien tersirat dan koefisien bertanda; ketepatan membaca koefisien negatif mencegah kesalahan pada langkah gabung suku nanti.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut koefisien tiap suku dengan tandanya yang benar, termasuk pada penulisan tersirat.
+- **Poin bahasan:** koefisien = faktor bilangan di depan variabel; x berarti 1x; −x berarti −1x; koefisien ikut berubah saat suku disusun ulang.
+- **Definisi & notasi:** koefisien — bilangan pengali variabel pada suku itu; tanda koefisien termasuk bagian koefisien.
+- **Rumus & prosedur:** prosedur: identifikasi suku → pisahkan faktor bilangan dari variabel → baca beserta tandanya.
+- **Contoh & latihan:** sebutkan koefisien pada 7a, −4b + b, dan 2x − 9 + 5x; tulis ulang −y dengan koefisien eksplisit.
+- **Batas & asumsi:** koefisien hanya dibaca pada suku perkalian bilangan × variabel; pecahan koefisien diperbolehkan dan dibaca apa adanya.
+- **Keterkaitan:** dipakai langsung pada Bab 15E saat menghitung koefisien hasil gabung suku.
+
+</details>
+
+<details>
+<summary><strong>C. Suku dan penyusunan ekspresi majemuk</strong></summary>
+
+**Catatan:** Pengertian suku — bagian yang dipisahkan tanda + atau − di depannya — diperkenalkan lengkap dengan tanda yang melekat padanya; dengan bekal ini, pembaca dapat memecah ekspresi panjang menjadi bagian-bagian yang bisa ditangani satu per satu.
+
+**Brief:**
+- **Tujuan:** Pembaca memecah sebuah ekspresi menjadi suku-sukunya beserta tanda tiap suku dan menyusun kembali dari suku.
+- **Poin bahasan:** pemisah suku: tanda + atau − di antaranya; tanda di depan suku ikut menyertai suku itu; ekspresi satu suku dan banyak suku; menyusun ulang suku dengan urutan berbeda.
+- **Definisi & notasi:** suku — bagian ekspresi yang berdiri sendiri di antara tanda penambah; ekspresi majemuk — ekspresi dengan lebih dari satu suku.
+- **Rumus & prosedur:** prosedur memecah: tandai setiap tanda +/− di luar → potong di sana → bawa tandanya ke suku di kanannya.
+- **Contoh & latihan:** pecah 4x − 7 + 2x² menjadi tiga sukunya beserta tandanya, lalu susun ulang menjadi 2x² + 4x − 7.
+- **Batas & asumsi:** pemecahan berdasarkan tanda di tingkat luar; tanda di dalam kurung belum dihitung sebagai pemisah sebelum kurung dibuka (Bab 14).
+- **Keterkaitan:** bekal utama Bab 15 (gabung suku).
+
+</details>
+
+<details>
+<summary><strong>D. Eksponen sebagai notasi singkat (aturan → Buku 02)</strong></summary>
+
+**Catatan:** Eksponen hanya diperkenalkan sebagai cara menulis perkalian berulang dan sebagai penanda identitas suku; seluruh aturan manipulasi pangkat sengaja tidak dibahas di sini dan dirujuk ke Buku 02 sesuai pembagian cakupan seri.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca notasi eksponen sebagai perkalian berulang dan memakainya sebagai penanda suku, tanpa menjalankan aturan pangkat.
+- **Poin bahasan:** aⁿ = a dikalikan n kali; pangkat 1 dan pangkat 0 sebagai konvensi tulisan; eksponen sebagai penanda bahwa dua suku berbeda jenis; pemisahan notasi dari aturan operasinya.
+- **Definisi & notasi:** aⁿ — a pangkat n (a basis, n eksponen); huruf kecil sebagai pangkat ditulis di kanan atas.
+- **Rumus & prosedur:** rumus baca: aⁿ = a·a·…·a (n faktor) untuk n bilangan bulat positif; prosedur: baca basis dan eksponen → tulis sebagai perkalian berulang bila diminta.
+- **Contoh & latihan:** tulis 2⁴ sebagai perkalian berulang dan hitung nilainya; sebutkan mengapa 3x dan 3x² bukan suku sejenis.
+- **Batas & asumsi:** aturan pangkat (mengalikan/membagi pangkat, pangkat pangkat, pangkat negatif, pecahan) seluruhnya menjadi milik Buku 02 — di sini hanya membaca tulisan.
+- **Keterkaitan:** dipakai ulang sebagai penanda pada Bab 15A; aturannya dibuka di Buku 02.
+
+</details>
+
+<details>
+<summary><strong>E. Persamaan ≠ ekspresi: penanda pernyataan</strong></summary>
+
+**Catatan:** Subbab menegaskan perbedaan bentuk: ekspresi adalah tulisan bernilai, persamaan adalah pernyataan yang bisa benar atau salah tergantung isi variabelnya; perbedaan ini menentukan apakah yang diminta menyederhanakan atau menyelesaikan — kunci memilih prosedur yang tepat.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan ekspresi dan persamaan dari penampilan dan tujuannya, lalu menentukan jenis yang diminta sebuah soal.
+- **Poin bahasan:** tanda = sebagai penanda persamaan; persamaan benar/salah tergantung substitusi; menyederhanakan ekspresi vs menyelesaikan persamaan; tanda urutan sebagai jenis pernyataan lain yang tetap di Buku 04.
+- **Definisi & notasi:** persamaan — pernyataan kesamaan nilai dengan variabel; sisi kiri dan sisi kanan persamaan.
+- **Rumus & prosedur:** prosedur memilih: ada tanda = atau tanda urutan dengan variabel → penyelesaian; tidak ada → penyederhanaan atau evaluasi.
+- **Contoh & latihan:** kelompokkan: 3x + 2, 3x + 2 = 11, 3x + 2 > 11, dan 3(2 + 4); tentukan permintaan tiap butir (sederhanakan, selesaikan, atau nilai).
+- **Batas & asumsi:** penyelesaian persamaan sendiri tidak dikerjakan — seluruh materinya di Buku 03; pertidaksamaan di Buku 04.
+- **Keterkaitan:** pagar ini berlaku sampai akhir seri; diulang dalam peta batas Bab 19E.
+
+</details>
+
+<details>
+<summary><strong>F. Membaca ekspresi majemuk dengan urutan yang benar</strong></summary>
+
+**Catatan:** Bab ditutup dengan melatih membaca ekspresi majemuk panjang per bagian sesuai prioritas, bukan dari kiri ke kanan buta; keterampilan menyimak tulisan ini menjadi pemeriksaan siap sebelum ekspresi mulai disusun ulang pada bab-bab berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca dan menyebutkan urutan bagian sebuah ekspresi majemuk dengan prioritas yang benar.
+- **Poin bahasan:** membaca kurung lebih dulu; mengenali suku dan koefisiennya saat membaca; menyebutkan hasil baca sebagai kalimat; memeriksa tanda yang terlewat.
+- **Definisi & notasi:** prioritas baca — mengikuti aturan urutan operasi Bab 13; seluruh istilah memakai penamaan dari subbab sebelumnya.
+- **Rumus & prosedur:** prosedur: tandai kurung → tandai tanda antar suku → baca per suku → gabungkan sebagai kalimat utuh.
+- **Contoh & latihan:** baca 3 + 2(x − 5) sebagai kalimat berurutan, lalu sebutkan bagian mana yang dibaca lebih dulu dan mengapa.
+- **Batas & asumsi:** membaca dan menyebut urutan; mengevaluasi nilai ekspresi baru dikerjakan setelah substitusi di Bab 18.
+- **Keterkaitan:** menggabungkan Bab 11C dengan aturan Bab 13.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 12: Menerjemahkan bahasa sehari-hari menjadi ekspresi</strong></summary>
+
+**Catatan:** Bab ini menerjemahkan kalimat situasi menjadi ekspresi aljabar dua arah tanpa melangkah ke penyelesaian, sehingga keterampilan memodelkan berdiri sendiri dan tidak tercampur dengan teknik menyelesaikan persamaan yang menjadi milik Buku 03.
+
+<details>
+<summary><strong>A. Kata jumlah, selisih, hasil kali, hasil bagi → simbol</strong></summary>
+
+**Catatan:** Subbab memetakan kata kerja dan kata benda hitung ke tanda operasi yang tepat, termasuk perbedaan penulisan yang mengubah arti seperti "selisih a dan b" versus "selisih b dan a"; peta kata ini menjadi kosakata dasar seluruh bab.
+
+**Brief:**
+- **Tujuan:** Pembaca menerjemahkan kata kunci operasi ke simbol dan menyebutkan kasus yang urutannya berpengaruh.
+- **Poin bahasan:** jumlah/lebih/ditambah → +; selisih/kurang/dikurangi → −; hasil kali/kali/dikali → ·; hasil bagi/dibagi → :; "dibandingkan" sebagai penanda pengurangan bila diikuti "lebih/kurang".
+- **Definisi & notasi:** peta kata — kesepakatan penulisan antara kalimat dan simbol; kata "dari" dalam konteks hitung biasanya menandai perkalian.
+- **Rumus & prosedur:** prosedur: garisbawahi kata operasi → tentukan urutannya dalam kalimat → tulis simbol berurutan.
+- **Contoh & latihan:** ubah "hasil bagi 12 dengan bilangan itu" dan "selisih bilangan itu dengan 4" menjadi ekspresi dengan variabel n.
+- **Batas & asumsi:** situasi dibiarkan berupa ekspresi; persamaan ditulis hanya bila situasinya memang menyatakan kesetaraan.
+- **Keterkaitan:** kosakata ini dipakai pada seluruh subbab berikutnya.
+
+</details>
+
+<details>
+<summary><strong>B. Frasa "dua kali tiga ditambah empat" dan pentingnya kurung</strong></summary>
+
+**Catatan:** Melalui frasa yang bisa dibaca dua cara, subbab memperlihatkan bahwa kurung bukan ornamen melainkan penentu arti; pembaca dilatih menempatkan kurung sesuai yang dimaksud kalimat, bukan sesuai kebiasaan membacanya.
+
+**Brief:**
+- **Tujuan:** Pembaca menempatkan kurung yang tepat pada frasa ambigu dan menjelaskan perbedaan hasil dua penulisan.
+- **Poin bahasan:** membaca frasa tanpa kurung mengikuti prioritas operasi; menambahkan kurung mengubah siapa yang dihitung lebih dulu; frasa yang eksplisit meminta pengelompokan.
+- **Definisi & notasi:** frasa ambigu — kalimat yang menerima dua pembacaan valid; kurung sebagai penanda pembacaan yang dimaksud.
+- **Rumus & prosedur:** prosedur: baca frasa → identifikasi bagian yang dimaksud satu kesatuan → kelompokkan dengan kurung → uji dengan angka.
+- **Contoh & latihan:** tulis dua versi untuk "dua kali tiga ditambah empat", hitung keduanya dengan angka berbeda, lalu tentukan versi untuk kalimat "dua kali (tiga ditambah empat)".
+- **Batas & asumsi:** penentuan makna mengikuti kalimat yang diberikan; kalimat tanpa keterangan tambahan dibaca menurut konvensi urutan operasi Bab 13.
+- **Keterkaitan:** berpasangan dengan Bab 13C.
+
+</details>
+
+<details>
+<summary><strong>C. "Masing-masing" dan "bersama-sama" sebagai faktor</strong></summary>
+
+**Catatan:** Subbab menangani dua penanda pengali paling sering: "masing-masing" yang menyebar ke tiap anggota dan "bersama-sama/digabungkan" yang mengelompokkan; keduanya dilatih langsung sebagai keputusan menaruh faktor di luar atau di dalam kurung.
+
+**Brief:**
+- **Tujuan:** Pembaca menulis ekspresi untuk situasi "masing-masing" dan "bersama-sama" dengan penempatan faktor yang tepat.
+- **Poin bahasan:** "masing-masing n dari dua kelompok" → dua suku; mengeluarkan faktor bersama sebagai kebalikan "digabungkan"; memeriksa dengan angka nyata.
+- **Definisi & notasi:** faktor bersama — bilangan yang dikalikan ke seluruh bagian; penanda bahasa "tiap/masing-masing" ≈ perkalian, "digabungkan" ≈ penjumlahan.
+- **Rumus & prosedur:** prosedur: tandai penanda → tulis tiap bagian sebagai suku → kelompokkan atau keluarkan faktor sesuai artinya.
+- **Contoh & latihan:** tulis ekspresi untuk "dua kantong berisi masing-masing n apel dan satu kantong berisi 3 apel", lalu tulis bentuk setelah faktor 2 dikeluarkan.
+- **Batas & asumsi:** model berhenti pada penyusunan ekspresi; menentukan nilai n membutuhkan persamaan → Buku 03.
+- **Keterkaitan:** memakai distributif Bab 5C sebagai alat memeriksa.
+
+</details>
+
+<details>
+<summary><strong>D. Situasi satu langkah: menulis ekspresinya</strong></summary>
+
+**Catatan:** Situasi paling sederhana — satu kegiatan dengan satu operasi — dikerjakan sampai tuntas sebagai ekspresi, membangun keberanian sebelum situasi berlapis; penekanan tetap pada menulis, bukan menghitung jawaban.
+
+**Brief:**
+- **Tujuan:** Pembaca menulis ekspresi aljabar untuk situasi hitung satu langkah yang diberikan.
+- **Poin bahasan:** memilih variabel untuk besaran yang belum diketahui; satu operasi untuk satu kegiatan; menulis tanpa menyelesaikan; hasil tetap berupa ekspresi.
+- **Definisi & notasi:** variabel peniru — huruf yang menggantikan besaran yang dicari; situasi satu langkah — hanya satu operasi hitung.
+- **Rumus & prosedur:** prosedur: tentukan yang dicari → pilih huruf → tulis operasinya → biarkan dalam bentuk ekspresi.
+- **Contoh & latihan:** tulis ekspresi untuk "tiga kali berat paket itu ditambah 2 kilogram" dan untuk "setengah dari tabungan itu".
+- **Batas & asumsi:** situasi tidak diminta nilainya; bila nilai diminta, itu pekerjaan mengevaluasi (Bab 18) atau persamaan (Buku 03).
+- **Keterkaitan:** melanjutkan peta kata Bab 12A.
+
+</details>
+
+<details>
+<summary><strong>E. Situasi berlapis: dua kegiatan dalam satu ekspresi</strong></summary>
+
+**Catatan:** Situasi dengan dua kegiatan berurutan dilatih dengan kesadaran arah: kegiatan pertama membentuk suku pertama, kegiatan kedua menempel pada hasilnya — persis titik di mana kurung menentukan apakah hasilnya benar atau meleset.
+
+**Brief:**
+- **Tujuan:** Pembaca menulis ekspresi dua langkah dari situasi berurutan dan memeriksa urutannya dengan substitusi angka.
+- **Poin bahasan:** dua operasi berurutan memerlukan keputusan pengelompokan; memasukkan angka nyata untuk menguji apakah ekspresi mewakili situasinya; menulis langkah kegiatan satu per satu.
+- **Definisi & notasi:** situasi berlapis — dua kegiatan yang hasil pertama menjadi bahan kedua; penanda urutan: "lalu", "kemudian", "setelah itu".
+- **Rumus & prosedur:** prosedur: tulis kegiatan pertama → tandai hasilnya → rangkai kegiatan kedua pada hasil itu → uji dengan angka.
+- **Contoh & latihan:** tulis ekspresi untuk "ambil uang n rupiah lalu belanja 15 ribu", lalu uji untuk n = 50 ribu apakah hasilnya masuk akal.
+- **Batas & asumsi:** situasi memakai operasi yang sudah dibahas (jumlah, kurang, kali, bagi, pangkat sebagai notasi); model persis satu persamaan tidak dituju.
+- **Keterkaitan:** menjadi bahan diskusi keliru pada Bab 12F.
+
+</details>
+
+<details>
+<summary><strong>F. Dari ekspresi ke kalimat yang jelas</strong></summary>
+
+**Catatan:** Arah dibalik: dari sebuah ekspresi, pembaca menuliskan situasi kalimat yang mewakilinya — latihan ini mendeteksi apakah ia benar-benar memahami makna simbol, bukan hanya bisa mengubah kalimat menjadi simbol.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun situasi berbahasa sehari-hari yang direpresentasikan oleh ekspresi yang diberikan.
+- **Poin bahasan:** membuat situasi dengan arti yang sama; menjaga tanda dan operasi tetap terbaca dalam cerita; menuliskan dua situasi berbeda untuk ekspresi yang sama sebagai bukti kebebasan tafsir.
+- **Definisi & notasi:** tidak ada simbol baru; kegiatan membalik peta Bab 12A.
+- **Rumus & prosedur:** prosedur: identifikasi tiap suku dan operasinya → bayangkan kegiatan yang cocok → tulis ceritanya → baca ulang dan cocokkan simbolnya.
+- **Contoh & latihan:** tulis dua situasi berbeda yang keduanya ditulis 5x + 20, misalnya dengan konteks uang dan konteks jarak.
+- **Batas & asumsi:** situasi cukup representatif, bukan satu-satunya tafsir; angka pada situasi harus persis tertulis dalam ekspresi.
+- **Keterkaitan:** melengkapi dua arah terjemahan sebelum latihan padu.
+
+</details>
+
+<details>
+<summary><strong>G. Latihan: menerjemahkan situasi tanpa langsung menyelesaikan</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan gabungan yang sengaja berhenti di tahap ekspresi: kebiasaan berhenti ini menjaga pemisahan peran antara buku ini dengan Buku 03, sekaligus memberi bahan siap pakai ketika penyelesaian persamaan dipelajari kemudian.
+
+**Brief:**
+- **Tujuan:** Pembaca menerjemahkan empat situasi menjadi ekspresi dan menahan diri dari menyelesaikannya, sambil menyebutkan ke mana penyelesaiannya harus dirujuk.
+- **Poin bahasan:** empat situasi campuran (satu langkah, berlapis, masing-masing, pembanding); menulis ekspresi + catatan buku tujuan; memeriksa dengan substitusi.
+- **Definisi & notasi:** seluruh kosakata dan simbol Bab 11–12 dipakai ulang tanpa simbol baru.
+- **Rumus & prosedur:** prosedur: baca → tentukan variabel → tulis ekspresi → uji angka → tulis rujukan buku bila perlu penyelesaian.
+- **Contoh & latihan:** empat situasi: belanja berpaket, diskon bertingkat sederhana, pembagian rata dua orang, dan pembanding dua kantong — tulis masing-masing sebagai ekspresi.
+- **Batas & asumsi:** situasi tidak mengandung data yang memerlukan penyelesaian persamaan atau pertidaksamaan; bila ada, ekspresi dan penunjuk buku cukup.
+- **Keterkaitan:** menutup Bab 12; Bab 13 menetapkan aturan membaca urutan operasi.
+
+</details>
+</details>
