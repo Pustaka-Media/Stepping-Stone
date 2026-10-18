@@ -564,3 +564,207 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 7: Pertidaksamaan pangkat-n dan analisis interval</strong></summary>
+
+**Catatan:** Metode tabel tanda kini dinaikkan ke derajat berapa pun: prinsipnya tidak berubah — tanda hanya bisa berubah di akar — tetapi jumlah rentang bertambah, faktor bisa berpangkat lebih dari satu, dan yang paling menentukan: pangkat genap dan ganjil berperilaku berbeda saat melewati titik akarnya. Bab ini merapikan seluruh perbedaan itu di bawah satu urutan kerja.
+
+<details>
+<summary><strong>A. Prinsip yang sama, rentang yang lebih banyak</strong></summary>
+
+**Catatan:** Seluruh Bab 5 diperumus ulang menjadi satu hukum: hasil kali berhanya berubah di titik nol faktornya, berapa pun pangkat dan jumlah faktornya — sehingga pada pertidaksamaan derajat n cukup memotong garis di semua akar, dan di antara potongan mana pun tanda dijamin konstan. Hukum inilah yang membuat analisis interval bekerja untuk pangkat 10 sekalipun.
+
+**Brief:**
+- **Tujuan:** Pembaca memindahkan prinsip titik batas ke pertidaksamaan derajat berapa pun.
+- **Poin bahasan:** titik nol tiap faktor = titik potong (generalisasi Bab 5A); makin banyak akar → makin banyak rentang (maksimal n rentang untuk derajat n berakar penuh); di antara potongan tanda tidak berubah; akar tak nyata tidak memotong (hanya kompleks → di luar cakupan); antara dua akar berurutan selalu ada titik uji.
+- **Definisi & notasi:** analisis interval — membaca tanda pada tiap interval hasil pemotongan akar-akar.
+- **Rumus & prosedur:** rumus: P(x) ⋛ 0 → titik potong = akar real P → uji satu titik tiap interval → kumpulkan interval sesuai tanda.
+- **Contoh & latihan:** sebutkan titik potong dan jumlah interval dari (x − 1)(x + 2)(x − 5); dari (x − 1)(x² + 4): mengapa hanya satu titik potong.
+- **Batas & asumsi:** hanya akar real; akar kompleks tidak menjadi batas interval.
+- **Keterkaitan:** generalisasi langsung Bab 5A; akar kompleks = pagar buku (tanpa penyelesaian real).
+
+</details>
+
+<details>
+<summary><strong>B. Urutan kerja pangkat-n</strong></summary>
+
+**Catatan:** Urutan baku Bab 5B diperluas tanpa penambahan baru: kanonik tetap di sisi nol, faktorisasi kini boleh menghasilkan pangkat lebih dari satu, daftar akar ditulis berurutan lengkap dengan status pangkatnya — pangkat itulah informasi yang akan menentukan perilaku tanda di subbab D.
+
+**Brief:**
+- **Tujuan:** Pembaca menyiapkan pertidaksamaan pangkat-n sampai siap tabel, lengkap dengan catatan pangkat faktor.
+- **Poin bahasan:** kanonik tetap wajib; faktorisasi derajat 3–4 (Buku 03 Bab 6–8) sebagai alat; menulis daftar akar berurut dengan multiplicities (x − p)ᵏ; mengabaikan sementara faktor tanpa akar real; status ketat dicatat dari tanda awal; mengapa akar kembar tetap masuk daftar (tapi perilakunya khusus — Bab 7D).
+- **Definisi & notasi:** pangkat faktor (multiplicitas) — eksponen pada faktor (x − p)ᵏ; daftar akar berurut berpangkat.
+- **Rumus & prosedur:** prosedur: kanonik → faktorkan lengkap → tulis akar + pangkat → siapkan tabel rentang.
+- **Contoh & latihan:** siapkan: x⁴ − 5x² + 4 < 0 (faktorkan sebagai bentuk kuadratik); x³ − 4x² + 4x ≤ 0 (keluarkan x dulu); (x + 1)²(x − 3) > 0 tanpa menyusun ulang (sudah kanonik).
+- **Batas & asumsi:** hanya bentuk yang dapat difaktorkan real; sisanya → subbab E.
+- **Keterkaitan:** memakai faktorisasi Buku 03 Bab 6–8.
+
+</details>
+
+<details>
+<summary><strong>C. Mengisi tabel pada banyak rentang</strong></summary>
+
+**Catatan:** Prosedur uji titik tetap sama meski rentang bertambah: satu titik uji per interval, substitusi ke bentuk faktor, kalikan tandanya — tetapi karena interval bisa mencapai tujuh untuk derajat enam, subbab menambah kebiasaan memilih titik uji yang mudah (0 bila ada di rentang, lalu titik bulat terdekat) supaya perhitungan tetap ringkas.
+
+**Brief:**
+- **Tujuan:** Pembaca mengisi tabel tanda berbanyak-rentang secara sistematis dan efisien.
+- **Poin bahasan:** memilih titik uji termudah per interval (0, lalu bulatan sederhana); substitusi ke faktor terfaktor, bukan bentuk asli; mengalikan tanda tiap faktor → tanda interval; menjaga urutan akar agar tidak ada interval terlewat; mengapa tabel lebih hemat daripada menguji satu-satu nilai penyelesaian.
+- **Definisi & notasi:** tabel tanda berbanyak-rentang; titik uji terpilih per baris interval.
+- **Rumus & prosedur:** prosedur: daftar akar urut → sisipkan pemisah → pilih titik uji → hitung tanda tiap faktor → perkalian tanda → catat.
+- **Contoh & latihan:** isi tabel untuk (x − 1)(x − 2)(x − 4) > 0 (tiga akar, empat interval); dan untuk x²(x − 3)(x + 1) ≤ 0 (perhatikan x² berpangkat genap).
+- **Batas & asumsi:** akar wajib ditulis berurutan; titik uji wajib benar-benar di intervalnya.
+- **Keterkaitan:** lanjutan Bab 5C dengan lebih banyak baris.
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat genap dan ganjil: perilaku berbeda</strong></summary>
+
+**Catatan:** Satu perbedaan menentukan pada bab ini: faktor berpangkat genap, (x − p)²ᵏ, TIDAK mengubah tanda saat melewati p — hasil kalinya tetap positif di kedua sisi dan hanya nol tepat di p; faktor berpangkat ganjil, (x − p)²ᵏ⁺¹, membalik tanda persis seperti pangkat satu — kontras kecil yang membuat separuh tabel bisa salah bila tertukar.
+
+**Brief:**
+- **Tujuan:** Pembaca memprediksi perilaku tanda di sekitar akar berdasarkan pangkat faktornya.
+- **Poin bahasan:** pangkat genap: tanda faktor sama di kiri-kanan p (positif), nol hanya di p → titik sentuh; pangkat ganjil: tanda berbalik di p → titik potong; konsekuensi pada tabel: baris tanda melewati p; mengapa akar kembar derajat 2 tetap muncul di daftar tetapi tidak memotong; memeriksa cepat dengan substitusi nilai di kiri-kanan p.
+- **Definisi & notasi:** titik sentuh (genap) vs titik potong (ganjil); pangkat faktor sebagai penentu.
+- **Rumus & prosedur:** aturan: (x − p)^genap → tanda tidak berubah; (x − p)^ganjil → tanda berubah; prosedur: catat pangkat tiap akar → tandai baris tabel (ubah/tetap) → lanjutkan uji.
+- **Contoh & latihan:** perhatikan (x − 2)³(x + 1)² ≥ 0: prediksi dulu perilaku tanda di x = 2 dan x = −1, lalu buktikan dengan tabel; bandingkan dengan (x − 2)²(x + 1) ≥ 0.
+- **Batas & asumsi:** pangkat bulat ≥ 1; pecahan pangkat tidak dijangkau.
+- **Keterkaitan:** merapikan kasus D = 0 Bab 5E ke dalam kerangka umum.
+
+</details>
+
+<details>
+<summary><strong>E. Bentuk sulit terfaktor: akar nyata sebagai simpulan</strong></summary>
+
+**Catatan:** Tidak semua derajat tinggi rapi difaktorkan — dan itu bukan penghalang: tetap menyusun kanonik, menghitung keberadaan akar, lalu menuliskan akar-akarnya dengan notasi simpulan (r₁ < r₂ < r₃, dilanjutkan faktorisasi berbantuan), persis cara Buku 03 menutup persamaan — kini untuk pertidaksamaan, tabel tetap terisi meski nilai numerik akarnya tidak ditulis.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan pangkat-n yang tidak terfaktor rapi dengan notasi akar simpulan.
+- **Poin bahasan:** langkah kanonik tetap dijalankan penuh; menuliskan r₁ < r₂ < … sebagai penanda urutan akar nyata (Buku 03 Bab 8D); memakai keterangan tanda akar-akar yang diketahui (mis. dua akar positif) bila ada; urutan tabel tidak berubah dengan notasi r; menandai nilai numerik tidak diwajibkan.
+- **Definisi & notasi:** simpulan akar — notasi r₁ < r₂ < … sebagai penanda urutan nyata tanpa nilai eksplisit.
+- **Rumus & prosedur:** prosedur: kanonik → tentukan jumlah akar nyata (pagar buku / informasi soal) → tulis r urut → tabel dengan r sebagai pemisah → baca solusi dalam notasi r.
+- **Contoh & latihan:** x³ − 2x − 5 > 0 diberi keterangan memiliki tepat satu akar nyata r₁ → tulis solusi dengan r₁; (x² + 1)(x − 4) < 0 — mana akar yang dipakai sebagai pemisah.
+- **Batas & asumsi:** nilai numerik akar tidak dipaksa; hanya akar real yang masuk tabel.
+- **Keterkaitan:** meniru pendekatan Buku 03 Bab 8D pada konteks ketidaksetaraan.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif pangkat-n</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir campuran derajat 2–4 yang seluruhnya melewati jalur penuh — termasuk butir berpangkat genap dan butir simpulan — dan satu penekanan berulang: tanda dibaca dari tabel yang sudah terisi, bukan dari bentuk kuadrat yang kebetulan berdiri paling depan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian pangkat-n dengan urutan penuh dan perilaku pangkat yang tepat.
+- **Poin bahasan:** peta keputusan: kanonik → faktor (catat pangkat) → akar urut → tabel → baca; kasus pangkat genap di tengah rangkaian; kasus hampa/all; dua rentang terpisah; uji titik per interval; status ketat per titik akar.
+- **Definisi & notasi:** seluruh perangkat Bab 7; kriteria selesai: tabel + perilaku pangkat benar + solusi + uji.
+- **Rumus & prosedur:** prosedur per butir: kanonik → faktor → daftar pangkat → tabel → baca → uji.
+- **Contoh & latihan:** lima butir: x³ − x² − 6x < 0 (faktorkan x dulu); x⁴ ≥ 16 (susun ulang dan faktorkan bentuk beda kuadrat dua kali); (x − 1)²(x + 3)(x − 4) ≤ 0; (x + 2)³ > 0; 2x³ > 8x² (bagi 2 dulu, jangan asal buang).
+- **Batas & asumsi:** derajat ≤ 4 difaktorkan real; lebih tinggi → notasi simpulan (Bab 7E).
+- **Keterkaitan:** menutup derajat; Bab 8 menambah rintangan penyebut variabel.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 8: Pertidaksamaan pecahan</strong></summary>
+
+**Catatan:** Penyebut berisi variabel mengubah segalanya: pengali konstanta yang aman pada Bab 3 tidak tersedia di sini, karena penyebut bisa bernilai negatif — atau bahkan nol dan membuat seluruh ungkapan tidak terdefinisi. Karena itu pertidaksamaan pecahan diselesaikan dengan mengubahnya menjadi tanda hasil kali, lengkap dengan satu titik yang tidak boleh pernah dimasukkan: titik penyebut.
+
+<details>
+<summary><strong>A. Syarat domain: penyebut tidak boleh nol</strong></summary>
+
+**Catatan:** Sebelum tanda dibicarakan, satu syarat absolut dipasang: setiap nilai yang membuat penyebut nol harus dikeluarkan dari semua kemungkinan jawaban — persis seperti syarat akar pada Buku 03 — dan pada pertidaksamaan syarat ini bukan sekadar catatan kaki, melainkan pemotong resmi di garis bilangan yang tidak pernah ikut tertulis dalam solusi.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan titik terlarang dari penyebut dan memakainya sebagai pemotong garis bilangan.
+- **Poin bahasan:** penyebut = 0 → ungkapan tidak terdefinisi (bukan nol, bukan positif — tidak ada); menuliskan syarat domain seperti pada persamaan; titik terlarang tetap ditandai di garis (potong interval) meski tidak pernah menjadi solusi; mengecek ulang solusi terakhir terhadap syarat ini; kasus solusi yang seluruhnya tersaring domain → hampa.
+- **Definisi & notasi:** syarat domain — daftar nilai yang dilarang; titik terlarang — pemotong interval tanpa nilai solusi.
+- **Rumus & prosedur:** prosedur: tentukan penyebut → syarat ≠ 0 → tandai nilainya di garis → lanjutkan analisis tanda.
+- **Contoh & latihan:** tentukan syarat domain dari 3/(2x − 6) > 1 dan dari (x + 1)/(x² + 1) ≤ 0 (mengapa yang kedua tidak punya titik terlarang real).
+- **Batas & asumsi:** hanya penyebut yang menentukan domain; pembilang bebas bernilai 0 (aturan tanda yang menanganinya).
+- **Keterkaitan:** meniru syarat akar Buku 03 Bab 5A pada konteks definisi pecahan.
+
+</details>
+
+<details>
+<summary><strong>B. Aturan tanda: ganti ke hasil kali</strong></summary>
+
+**Catatan:** Inti metode pecahan adalah satu aturan setara: pecahan ber-tanda non-negatif bernilai ≥ 0 tepat bila hasil kali pembilang dan penyebutnya ≥ 0 — yang seketika melempar seluruh masalah kembali ke tabel tanda yang sudah dikuasai, asalkan titik terlarang tetap dijaga terpisah dari titik pembilang.
+
+**Brief:**
+- **Tujuan:** Pembaca mengubah pertidaksamaan pecahan menjadi pertidaksamaan hasil kali yang setara.
+- **Poin bahasan:** aturan setara: A/B > 0 ⇔ A·B > 0 dengan syarat domain; A/B ≥ 0 ⇔ (A·B ≥ 0 dan B ≠ 0) — dua bagian ini harus ditulis bersama; mengapa mengalih dengan penyebut (metode Bab 3) TIDAK aman di sini (penyebut bisa negatif); kapan hasil kali positif: pembilang dan penyebut se-tanda; setelah aturan ini, jalur seluruhnya adalah Bab 5–7.
+- **Definisi & notasi:** aturan tanda pecahan — penerjemahan ke hasil kali; setara bersyarat — keduanya wajib disertai syarat domain.
+- **Rumus & prosedur:** rumus: A/B ⋛ 0 ⇔ (A·B ⋛ 0) dengan B ≠ 0; prosedur: tulis ulang ke bentuk satu pecahan vs nol → aturan tanda → periksa domain → tabel hasil kali → tulis solusi tanpa titik terlarang.
+- **Contoh & latihan:** terjemahkan: (x − 1)/(x + 4) > 0; (2x)/(x − 3) ≤ 0; (x² + 1)/(x − 1) ≥ 0 — tentukan syarat domain tiap butir sebelum lanjut.
+- **Batas & asumsi:** bentuk sudah satu pecahan vs nol; bentuk dua pecahan → subbab E.
+- **Keterkaitan:** menyambungkan Bab 8A dengan mesin Bab 5–7.
+
+</details>
+
+<details>
+<summary><strong>C. Titik pembilang dan titik penyebut berbeda peran</strong></summary>
+
+**Catatan:** Di garis bilangan kini ada dua jenis titik: akar pembilang, yang boleh bernilai nol dan karena itu ikut masuk solusi pada tanda ≥/≤; dan akar penyebut, yang selalu dibuang walau pertidaksamaan bertanda tidak ketat — keputusan akhir pada titik penyebut tidak pernah bergantung tanda yang ditanya.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan perlakuan titik pembilang dan titik penyebut saat menulis solusi.
+- **Poin bahasan:** titik pembilang: bernilai 0 → ikut solusi pada ≥/≤, keluar pada >/<; titik penyebut: tidak terdefinisi → tidak pernah ikut, apa pun tandanya; keduanya tetap menjadi pemisah interval di tabel; penulisan solusi terakhir: buang titik penyebut walau rentangnya menyentuh; uji akhir ke seluruh titik.
+- **Definisi & notasi:** titik pembilang (boleh nol) vs titik penyebut (terlarang); pemisah interval untuk keduanya.
+- **Rumus & prosedur:** prosedur: akar A = 0 → daftar titik pembilang; akar B = 0 → daftar titik terlarang; gabungkan keduanya terurut → tabel → baca → saring titik terlarang.
+- **Contoh & latihan:** buat tabel dan tulis solusi: x(x − 2)/(x + 1) ≥ 0 — tentukan status x = 2, x = 0, dan x = −1 satu per satu.
+- **Batas & asumsi:** aturan ini berlaku setelah bentuk satu pecahan vs nol (Bab 8B).
+- **Keterkaitan:** merapikan Bab 8A–B menjadi satu prosedur tulis-solusi.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk pecahan versus konstanta</strong></summary>
+
+**Catatan:** Ketika pecahan berhadapan dengan bilangan biasa, langkah pertama bukan mengalih melainkan menyamakan: seluruh suku dipindahkan ke satu sisi lalu digabungkan menjadi satu pecahan tunggal — karena hanya bentuk "satu pecahan vs nol" yang boleh masuk aturan tanda; subbab menjadikan penggabungan ini satu-satunya jalan baku, jauh lebih aman daripada melompati langsung ke hasil kali.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan pecahan dengan konstanta melalui penggabungan ke satu pecahan.
+- **Poin bahasan:** mengapa langsung ke hasil kali berbahaya pada bentuk ini (penyebut tercampur); langkah: pindahkan konstanta ke sisi pecahan → samakan penyebut → gabung jadi satu pecahan → nol di sisi lain → aturan tanda; kasus pembilang hasil gabungan bernilai konstan (tanda konstan → baca dari penyebut saja); syarat domain tetap diperiksa sejak awal.
+- **Definisi & notasi:** bentuk satu pecahan vs nol — syarat masuk aturan tanda; bentuk campuran — pecahan vs konstanta.
+- **Rumus & prosedur:** prosedur: pindahkan → samakan penyebut → gabung → bentuk A/B ⋛ 0 → aturan tanda → saring domain → solusi.
+- **Contoh & latihan:** selesaikan: 1 + 1/x > 0; 2 − 3/(x − 1) < 1; 1/(x + 2) ≥ 2.
+- **Batas & asumsi:** seluruh langkah di atas nol bentuk; dua pecahan berlawanan → subbab E.
+- **Keterkaitan:** pendalaman aturan Bab 8B.
+
+</details>
+
+<details>
+<summary><strong>E. Dua pecahan dan batas warna pada pertidaksamaan pecahan</strong></summary>
+
+**Catatan:** Dengan dua pecahan, jawaban jujurnya ditegaskan: aturan tanda hanya untuk hasil kali pembilang-penyebut SEBAGAI SATU BENTUK — dan menuliskan pertidaksamaan dalam bentuk inilah batasnya; namun dua pecahan dapat ditangani dengan menggabungkannya ke satu pecahan (Bab 8D) lebih dulu, sehingga seluruh teknik tetap berlaku tanpa perlu metode baru.
+
+**Brief:**
+- **Tujuan:** Pembaca menangani pertidaksamaan dua pecahan dengan menyatukannya terlebih dahulu, bukan melompati aturan.
+- **Poin bahasan:** mengapa A/B ⋛ C/D tidak langsung menjadi AD ⋛ BC (penyebut bisa negatif dan tandanya tidak diketahui); jalan baku: pindahkan semua ke satu sisi → gabung jadi satu pecahan → aturan tanda; kumpulkan titik: akar pembilang hasil gabungan + semua titik terlarang; tabel tanda dari hasil kali seluruh faktor di pembilang dan penyebut; menandai bahwa pengalian silang hanya aman bila keempat penyebut sudah pasti positif (kasus khusus: semua penyebut konstanta → Bab 3).
+- **Definisi & notasi:** satu-pecahan-versus-nol sebagai bentuk baku; titik terlarang terkumpul dari semua penyebut.
+- **Rumus & prosedur:** prosedur: gabung ke kiri → satu pecahan vs 0 → kumpulkan semua titik → tabel → baca → saring titik terlarang.
+- **Contoh & latihan:** selesaikan: 1/(x − 1) > 2/(x + 3); x/(x + 2) ≤ 1/(x − 2); 2/x ≥ 3/(2x − 6).
+- **Batas & asumsi:** hanya jalur gabung yang diikuti; persamaan pecahan lurus-ke-hasil-kali khusus penyebut konstanta (Bab 3C).
+- **Keterkaitan:** menyatukan seluruh Bab 8 pada bentuk baku Bab 8D.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif pertidaksamaan pecahan</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian enam butir yang melewati seluruh rintangan — domain, aturan tanda, titik terlarang, bentuk campuran, dan dua pecahan — dengan satu kebiasaan yang tidak boleh dilepas: menyebutkan syarat domain di baris pertama catatan kerja, sebelum pertidaksamaan diturunkan sama sekali.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian pecahan dengan urutan lengkap dan hasil yang bebas titik terlarang.
+- **Poin bahasan:** urutan penuh: domain → bentuk satu pecahan vs nol → aturan tanda → kumpulkan titik (pembilang + terlarang) → tabel → baca → saring → uji; kasus hampa setelah penyaringan; kasus solusi menyentuh titik pembilang; dua pecahan di tengah rangkaian; status ketat dibaca dari tanda awal.
+- **Definisi & notasi:** seluruh perangkat Bab 8; kriteria selesai: domain tercatat + solusi tanpa titik terlarang + uji titik.
+- **Rumus & prosedur:** prosedur per butir: tulis domain → samakan bentuk → aturan tanda → tabel → saring → tulis.
+- **Contoh & latihan:** enam butir: (x − 5)/(x + 2) ≤ 0; 3/(x − 1) ≥ 2; (x + 1)/(2x) < 0; x/(x − 3) > x; 1/(x − 1) > 1/(x + 2); 2 + 5/(x − 2) ≤ 0 — tiap butir diakhiri pemeriksaan domain.
+- **Batas & asumsi:** seluruh bentuk nyata real; titik terlarang tidak pernah ditulis dalam solusi akhir.
+- **Keterkaitan:** menutup seluruh bagian akar–interval; Bab 9 membuka nilai mutlak.
+
+</details>
+</details>
