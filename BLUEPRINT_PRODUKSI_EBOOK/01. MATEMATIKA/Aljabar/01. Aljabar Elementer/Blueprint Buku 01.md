@@ -1685,3 +1685,223 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 18: Substitusi nilai dan evaluasi ekspresi</strong></summary>
+
+**Catatan:** Bab ini menggabungkan dua keterampilan terdahulu — membaca ekspresi dan menghargai urutan operasi — dengan memasukkan nilai ke variabelnya. Seluruh perhatian diarahkan pada urutan langkah dan penanganan tanda, sementara pertanyaan "nilai-nilai apa yang sah dimasukkan" secara sengaja diserahkan kepada teori fungsi di Buku 06.
+
+<details>
+<summary><strong>A. Substitusi: memasukkan nilai ke tempat variabel</strong></summary>
+
+**Catatan:** Substitusi diperkenalkan sebagai penukaran tertulis — setiap kemunculan variabel diganti dengan nilai yang sama — bukan menghapus variabelnya; kebiasaan mengganti memakai kurung menjaga tanda dan urutan tetap utuh sebelum langkah perhitungan dijalankan.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan ulang sebuah ekspresi setelah substitusi dengan penggantian yang konsisten di seluruh kemunculan variabelnya.
+- **Poin bahasan:** mengganti SEMUA kemunculan variabel yang sama; memakai kurung saat mengganti; hasil substitusi masih berupa ekspresi bilangan sebelum dihitung; satu variabel satu nilai pada satu waktu.
+- **Definisi & notasi:** substitusi — mengganti variabel dengan bilangan tertulis; ekspresi bernilai — ekspresi setelah seluruh variabel terganti.
+- **Rumus & prosedur:** prosedur: tulis ulang ekspresi → tempatkan kurung di setiap nilai yang disisipkan → pastikan tak ada variabel tersisa → lanjut ke evaluasi.
+- **Contoh & latihan:** substitusikan x = 4 ke 3x + 2 dan y = −2 ke 5 − y², tulis dulu bentuknya sebelum dihitung.
+- **Batas & asumsi:** nilai yang dimasukkan bebas dipilih soal; menentukan himpunan nilai yang sah (domain) adalah materi Buku 06.
+- **Keterkaitan:** memakai variabel Bab 11A dan urutan Bab 13.
+
+</details>
+
+<details>
+<summary><strong>B. Evaluasi bertahap setelah substitusi</strong></summary>
+
+**Catatan:** Setelah substitusi, pekerjaan kembali ke konvensi urutan operasi: langkah demi langkah dengan hasil antara yang dicatat; subbab mempertegas bahwa substitusi tidak membatalkan aturan prioritas yang sudah dipakai sejak Bab 13.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi ekspresi hasil substitusi dengan langkah berurutan dan hasil antara yang tercatat.
+- **Poin bahasan:** prioritas operasi tetap berlaku setelah substitusi; mencatat hasil tiap langkah; mengerjakan pangkat sebelum perkalian bila muncul (sebagai langkah bawaan, bukan latihan aturan pangkat); pemeriksaan dengan estimasi.
+- **Definisi & notasi:** nilai ekspresi — hasil akhir evaluasi; hasil antara — nilai sementara antar langkah.
+- **Rumus & prosedur:** prosedur: substitusi → tandai kurung → kerjakan prioritas tertinggi → turun bertahap → satu angka akhir.
+- **Contoh & latihan:** hitung nilai 2x² − 3x + 1 untuk x = 5 dan nilai (6 + 2a) : (a + 2) untuk a = −4, dengan catatan langkah.
+- **Batas & asumsi:** seluruh pembagian pada soal dijamin penyebutnya tidak nol oleh nilai yang diberikan.
+- **Keterkaitan:** memakai disiplin langkah Bab 13D dan pemeriksaan Bab 13E.
+
+</details>
+
+<details>
+<summary><strong>C. Substitusi nilai negatif: tanda kurung wajib</strong></summary>
+
+**Catatan:** Kasus nilai negatif ditangani sendiri karena paling banyak menelan kesalahan: tanpa kurung, tanda negatif menempel sebagian dan hasilnya meleset; latihan membandingkan penulisan dengan dan tanpa kurung memperlihatkan bedanya secara nyata.
+
+**Brief:**
+- **Tujuan:** Pembaca mensubstitusikan nilai negatif dengan penulisan kurung yang benar dan menjelaskan akibat tanpa kurung.
+- **Poin bahasan:** −x untuk x = −3 menjadi −(−3) = 3; tanpa kurung menjadi −3 − 3; keharusan kurung pada eksponen dan operasi majemuk; memeriksa dengan membaca ulang langkah.
+- **Definisi & notasi:** kurung substitusi — tanda kurung penampung nilai negatif; bukan operasi perkalian dua.
+- **Rumus & prosedur:** prosedur: ganti x dengan (nilai) → buka mengikuti aturan kurung → evaluasi. Contoh pola: f(x) = x − 7 dengan x = −2 ditulis (−2) − 7.
+- **Contoh & latihan:** hitung 4 − x untuk x = −6 dan untuk x = 6; hitung x² + x untuk x = −3, lalu bandingkan bila kurung ditulis tanpa tanda.
+- **Batas & asumsi:** fokus pada penulisan; pemahaman fungsi tetap ditunda ke Buku 06.
+- **Keterkaitan:** mengingatkan kembali Bab 6A dan Bab 14C.
+
+</details>
+
+<details>
+<summary><strong>D. Substitusi ke dalam pecahan dan nilai mutlak</strong></summary>
+
+**Catatan:** Substitusi dibawa ke dua bentuk khusus: fraksi aljabar dan nilai mutlak; di pecahan, syarat penyebut tidak nol diperiksa lebih dulu, sedangkan di nilai mutlak, kasus tanda baru ditentukan setelah isi dinilai — dua kebiasaan pencegah yang sudah dipersiapkan bab masing-masing.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi fraksi aljabar dan nilai mutlak hasil substitusi dengan memeriksa syarat dan kasus yang tepat.
+- **Poin bahasan:** memeriksa penyebut ≠ 0 sebelum menghitung pecahan; menilai isi mutlak dulu baru mengambil mutlaknya; langkah bertahap pada ekspresi campuran dua bentuk ini.
+- **Definisi & notasi:** syarat keberlakuan pecahan dari Bab 16A; kasus mutlak dari Bab 10D.
+- **Rumus & prosedur:** prosedur: substitusi → periksa penyebut (bila pecahan) → evaluasi isi → terapkan definisi mutlak (bila ada) → simpulkan.
+- **Contoh & latihan:** hitung (2x + 1)/(x − 4) untuk x = 1 dan tentukan nilai yang dilarang; hitung |3x − 7| untuk x = 5 dan x = 1.
+- **Batas & asumsi:** nilai terlarang cukup disebut, bukan diselesaikan menjadi pertidaksamaan (Buku 04 dan Buku 06).
+- **Keterkaitan:** menggabungkan Bab 10, 16, dan 18A.
+
+</details>
+
+<details>
+<summary><strong>E. Satu ekspresi, beberapa nilai percobaan</strong></summary>
+
+**Catatan:** Subbab memperlihatkan kekuatan aljabar yang sesungguhnya: satu tulisan melayani banyak perhitungan, dan membandingkan hasil beberapa nilai percobaan sering membentuk pola yang membantu menebak perilaku ekspresi sebelum ilmu fungsi dipelajari.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi satu ekspresi untuk beberapa nilai berbeda dan menyusun hasilnya dalam tabel singkat.
+- **Poin bahasan:** satu ekspresi melayani banyak nilai; menyusun tabel nilai; mengenali pola naik/turun kasar dari tabel; menguji nilai khusus seperti 0 dan 1.
+- **Definisi & notasi:** tabel nilai — daftar pasangan nilai ekspresi dan hasil evaluasinya; memakai notasi ekspresi apa adanya.
+- **Rumus & prosedur:** prosedur: pilih tiga nilai → substitusi dan evaluasi satu per satu → susun tabel → bandingkan hasil.
+- **Contoh & latihan:** buat tabel nilai untuk 2x − 5 pada x = −2, 0, 3, lalu tentukan pada nilai mana hasilnya menjadi nol (penanda arah ke persamaan Buku 03).
+- **Batas & asumsi:** pengamatan pola hanya deskriptif; sifat fungsi (naik, turun, titik potong) baru dibahas tuntas di Buku 06.
+- **Keterkaitan:** menjadi jembatan natural ke Buku 06.
+
+</details>
+
+<details>
+<summary><strong>F. Batas: domain dan sifat fungsi formal di Buku 06</strong></summary>
+
+**Catatan:** Bab ditutup dengan pagar pertanyaan yang paling sering muncul setelah belajar substitusi — "nilai apa saja yang boleh dimasukkan?" — yang jawabannya dirujuk ke Buku 06, tempat domain, grafik, dan sifat fungsi dibangun sebagai satu kesatuan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebutkan pertanyaan domain dan sifat fungsi yang sengaja tidak dijawab di buku ini beserta rujukannya.
+- **Poin bahasan:** substansi Buku 06: domain, grafik, komposisi, dan invers fungsi aljabar; alasan pemisahan: substitusi adalah teknik, teori fungsi adalah struktur; batas lain tetap berlaku (persamaan 03, pertidaksamaan 04).
+- **Definisi & notasi:** domain — himpunan nilai yang sah untuk variabel; hanya disebut sebagai istilah rujukan.
+- **Rumus & prosedur:** prosedur pilih buku: pertanyaan "nilai mana yang sah / bagaimana grafiknya" → Buku 06; "berapa hasilnya untuk nilai tertentu" → cukup bab ini.
+- **Contoh & latihan:** tentukan buku tujuan: menentukan nilai 3x + 1 pada x = 2, menentukan semua x yang membuat 1/(x − 2) sah, dan menggambar grafik y = x² − 1.
+- **Batas & asumsi:** penunjuk arah, bukan materi Buku 06; definisi domain tidak dibangun di sini.
+- **Keterkaitan:** menutup Bab 18; Bab 19 menyeluruhkan seluruh buku.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 19: Disiplin notasi, kesalahan umum, dan jembatan ke buku berikutnya</strong></summary>
+
+**Catatan:** Bab penutup mengambil jarak dari hitungan dan menimbang kualitas tulisan: kerapian menyimak, konsistensi istilah, serta peta batas seluruh buku dalam seri Aljabar. Selain itu, satu latihan integratif menguji apakah seluruh bahasa aljabar dari Bab 1–18 sudah dapat dipakai bersama dalam satu situasi utuh.
+
+<details>
+<summary><strong>A. Menulis simbol rapi: tanda, kurung, dan garis miring</strong></summary>
+
+**Catatan:** Subbab menetapkan standar tulisan minimum agar hasil kerja terbaca orang lain: tanda yang tidak tertukar, kurung yang berpasangan, dan garis miring yang memisahkan pembilang dengan jelas; kerapian diperlakukan sebagai bagian ketepatan, bukan estetika semata.
+
+**Brief:**
+- **Tujuan:** Pembaca memeriksa tulisannya sendiri terhadap tiga standar kerapian dan memperbaiki ketidakrapian yang ditemukan.
+- **Poin bahasan:** membedakan tanda − dan kurung; memastikan semua kurung berpasangan; menulis garis fraksi pada tempatnya; menulis langkah satu baris satu langkah; simbol ≠ vs =.
+- **Definisi & notasi:** tiga standar: tanda, kurung, pemisah; kesesuaian dengan konvensi tulisan yang dipakai sepanjang buku.
+- **Rumus & prosedur:** prosedur periksa: baca ulang tulisan → tandai pasangan kurung → cek tiap tanda → pastikan fraksi terbaca dua sisi → perbaiki sebelum menyerahkan hasil.
+- **Contoh & latihan:** perbaiki tulisan rawan: "x-3/2" yang bisa dua tafsir, "((a+b)" yang kehilangan satu pasangan, dan "a/b+c" yang belum jelas sisi bagiannya.
+- **Batas & asumsi:** standar menulis tidak menggantikan kebenaran hitungan; tulisan rapi tetap perlu diperiksa langkahnya.
+- **Keterkaitan:** memakai seluruh konvensi Bab 1–18.
+
+</details>
+
+<details>
+<summary><strong>B. Membaca ulang tulisan orang lain tanpa salah tafsir</strong></summary>
+
+**Catatan:** Arah baca dilatih: dari tulisan ekspresi orang lain, menyusun kembali apa yang dimaksudkan, termasuk saat tulisannya kurang rapi; bila dua tafsir masih mungkin, subbab menetapkan kewajiban menanyakan maksud, bukan menebak sendiri.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca ulang ekspresi tulisan orang lain menjadi kalimat maksudnya dan mengenali kapan tulisan itu perlu dikonfirmasi.
+- **Poin bahasan:** membaca per bagian sesuai konvensi; mengajukan pertanyaan klarifikasi pada tulisan ambigu; menulis ulang tulisan orang ke bentuk yang tidak ambigu sebelum dihitung.
+- **Definisi & notasi:** konfirmasi maksud — menanyakan pembacaan sebelum menindak; penulisan ulang eksplisit memakai kurung.
+- **Rumus & prosedur:** prosedur: baca dengan konvensi → tulis ulang secara eksplisit → bandingkan dua tafsir mungkin → bila masih dua, konfirmasi.
+- **Contoh & latihan:** dari tulisan "1/2x", tulis dua tafsir yang mungkin, tentukan mana yang butuh klarifikasi, lalu tulis ulang versi eksplisitnya.
+- **Batas & asumsi:** membaca mengikuti konvensi yang diajarkan di buku ini; konvensi bidang lain tidak dicampur.
+- **Keterkaitan:** melanjutkan Bab 13C ke situasi komunikasi nyata.
+
+</details>
+
+<details>
+<summary><strong>C. Kesalahan penulisan paling umum dan cara menghindarinya</strong></summary>
+
+**Catatan:** Katalog kesalahan sepanjang buku — tanda, kurung, urutan operasi, gabung suku, dan substitusi — dikumpulkan menjadi satu daftar periksa mundur; tiap butir disertai satu kalimat cara mencegah, sehingga daftar ini bisa dipakai meninjau hasil kerja sendiri.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai daftar lima kategori kesalahan buku ini untuk meninjau dan memperbaiki hasil kerjanya sendiri.
+- **Poin bahasan:** lima kategori: salah tanda, salah buka kurung, salah urutan operasi, salah gabung suku, salah substitusi; tiap kategori satu pencegahan utama; meninjau dari atas ke bawah.
+- **Definisi & notasi:** daftar periksa mundur — peninjauan hasil dari langkah terakhir ke awal; seluruh istilah memakai penamaan bab masing-masing.
+- **Rumus & prosedur:** prosedur: kerjakan → tinjau lima kategori satu per satu → perbaiki yang terdeteksi → ulangi pemeriksaan substitusi akhir.
+- **Contoh & latihan:** berikan hasil kerja yang sengaja memuat satu kesalahan tiap kategori; temukan dan perbaiki semuanya.
+- **Batas & asumsi:** kesalahan yang diperiksa hanya dalam lingkup buku ini; kesalahan substansi konsep dilaporkan dan dirujuk sesuai babnya.
+- **Keterkaitan:** menggabungkan Bab 6E, 14F, 15D, 18C ke dalam satu alat.
+
+</details>
+
+<details>
+<summary><strong>D. Konsistensi istilah baku sepanjang seri</strong></summary>
+
+**Catatan:** Subbab menegaskan bahwa seri memakai satu pilihan istilah — bukan sinonim bergantian — dan menunjukkan cara mengeceknya: memakai istilah yang sama dengan bab sebelumnya dan buku sebelumnya; konsistensi ini yang menjaga naskah lintas buku terasa satu suara.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih istilah baku untuk pasangan sinonim yang beredar dan menjaga pemakaiannya konsisten dalam tulisannya.
+- **Poin bahasan:** satu istilah dipakai utuh sepanjang seri; sinonim bidang (misalnya ragam sekolah vs ragumati) tidak dicampur dalam satu tulisan; memeriksa istilah terhadap bab sebelumnya; istilah teknis tetap bahasa Inggris bila padanannya tidak ada.
+- **Definisi & notasi:** istilah baku — pilihan kata resmi seri untuk suatu konsep; contoh konsisten: bilangan rasional, nilai mutlak, fraksi aljabar.
+- **Rumus & prosedur:** prosedur: temukan sinonim → pilih yang dipakai di bab/buku sebelumnya → pakai tetap → tandai pilihan agar tidak berubah di tengah tulisan.
+- **Contoh & latihan:** tentukan satu pilihan untuk tiga pasang: "pecahan/fraksi", "mutlak/absolut", "ekspresi/tulisan aljabar", lalu tulis satu paragraf yang memakai pilihan itu secara konsisten.
+- **Batas & asumsi:** pilihan istilah mengikuti keputusan seri dan kosakata yang sudah muncul di buku ini; revisi istilah resmi dikerjakan di tingkat seri.
+- **Keterkaitan:** memakai daftar terminologi riset cabang sebagai rujukan diam (tidak disalin ke sini).
+
+</details>
+
+<details>
+<summary><strong>E. Peta batas: apa yang diambil Buku 02 sampai 06</strong></summary>
+
+**Catatan:** Peta batas dari Bab 1F diperinci per buku berdasarkan substansinya: mana yang benar-benar sudah tuntas di buku ini dan persis materi apa yang menanti di tiap buku lanjutan rumpun Aljabar Elementer, termasuk rujukan lintas cabang untuk geometri sekolah dan trigonometri.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan cakupan tiap buku 02–06 dalam satu kalimat masing-masing dan menempatkan materi yang baru dipelajarinya.
+- **Poin bahasan:** Buku 02 pangkat, akar, identitas khas; Buku 03 persamaan linear-kuadrat-pangkat-n; Buku 04 pertidaksamaan; Buku 05 polinomial sebagai objek; Buku 06 fungsi aljabar; geometri sekolah → cabang Geometri; trigonometri → cabang Trigonometri.
+- **Definisi & notasi:** rumpun — kelompok buku dengan wilayah materi saling bersambung; batas antar buku dibaca dari label Batas & asumsi brief terkait.
+- **Rumus & prosedur:** prosedur memilih buku: kenali jenis persoalan → cocokkan peta → konfirmasi dengan judul bab target.
+- **Contoh & latihan:** petakan enam persoalan campuran ke buku tujuannya, termasuk dua yang harus dirujuk ke cabang lain.
+- **Batas & asumsi:** peta bersifat penunjuk; detail materi buku lain tidak dibahas — baca di bukunya.
+- **Keterkaitan:** memperluas Bab 1F dengan penunjuk per buku.
+
+</details>
+
+<details>
+<summary><strong>F. Daftar periksa kecil sebelum lanjut ke Buku 02</strong></summary>
+
+**Catatan:** Subbab memberi empat posisi periksa ringkas yang mencakup seluruh buku: membaca dan menulis notasi, operasi bilangan, manipulasi ekspresi, dan menahan diri di luar cakupan; siapa pun yang lolos empat posisi ini dinilai siap memakai buku ini sebagai bekal Buku 02.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai kesiapannya sendiri pada empat posisi periksa dan menandai butir yang masih perlu diulang.
+- **Poin bahasan:** posisi 1: baca-tulis simbol dan himpunan; posisi 2: operasi bertanda dan pecahan; posisi 3: buka kurung dan gabung suku; posisi 4: menghafal batas cakupan dan berhenti pada rujukan yang tepat.
+- **Definisi & notasi:** daftar periksa — empat posisi penilaian mandiri; tiap posisi diuji dengan satu latihan singkat.
+- **Rumus & prosedur:** prosedur: kerjakan satu latihan per posisi → nilai benar/salah → ulangi bab terkait bila ada yang gagal → lanjut bila seluruh posisi lulus.
+- **Contoh & latihan:** empat latihan singkat: tulis himpunan bilangan bulat negatif, hitung −5 − (−8), sederhanakan 3(2x − 1) − 4x, dan sebutkan dua persoalan yang harus dirujuk ke Buku 03.
+- **Batas & asumsi:** penilaian mandiri bukan pengganti audit; bila dua butir berturut-turut gagal, ulangi bab yang bersangkutan.
+- **Keterkaitan:** merangkum Bab 2–18 menjadi pemeriksaan tunggal.
+
+</details>
+
+<details>
+<summary><strong>G. Latihan akhir: satu situasi, banyak simbol</strong></summary>
+
+**Catatan:** Buku ditutup dengan satu situasi nyata yang meminta seluruh rangkaian: menulis beberapa ekspresi dari ketentuan yang sama, menyederhanakan, mensubstitusikan beberapa nilai, memeriksa dengan estimasi, lalu menyebutkan bagian yang harus menunggu buku lain — kompetensi puncak bahasa aljabar sebelum pembaca berpangkat ke Buku 02.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan satu situasi gabungan dari penulisan sampai pengecekan, termasuk membatasi diri pada cakupan buku ini.
+- **Poin bahasan:** menulis beberapa ekspresi dari satu ketentuan; membuka kurung dan menggabungkan suku; substitusi dua nilai berbeda termasuk nilai negatif; pemeriksaan estimasi; menyebutkan langkah yang dirujuk ke buku lain.
+- **Definisi & notasi:** seluruh simbol dan istilah buku dipakai ulang; tidak ada istilah baru pada latihan penutup.
+- **Rumus & prosedur:** prosedur situasi: petakan ketentuan → tulis ekspresi → sederhanakan → substitusi & evaluasi → cek estimasi → catat rujukan bila ada bagian di luar cakupan.
+- **Contoh & latihan:** satu situasi kas (penerimaan, pengeluaran, dan sisa dengan ketentuan majemuk): tulis ekspresi sisa uang, sederhanakan, evaluasi untuk dua saldo awal berbeda (satu positif, satu negatif), lalu daftarkan bagian yang butuh Buku 03 bila diminta menemukan saldo yang membuat sisa nol.
+- **Batas & asumsi:** situasi diselesaikan sampai batas yang bisa ditulis dan dievaluasi; penemuan nilai khusus dirujuk ke persamaan Buku 03.
+- **Keterkaitan:** menutup buku; bekal langsung ke Buku 02 (pangkat dan eksponen) dan Buku 03 (persamaan).
+
+</details>
+</details>
