@@ -1350,3 +1350,175 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 15: Menyusun sistem dari situasi</strong></summary>
+
+**Catatan:** Bab ini membalik Bab 4 ke bentuk sistem: satu situasi kini membawa dua syarat sekaligus — atau dua situasi yang berjalan bersama — dan karena penghubungnya sudah diresmikan Bab 14, penyusunannya menjadi urutan yang tertutup rapat: terjemahkan tiap syarat sendiri-sendiri, kenali penghubungnya, baru mesin irisan/gabungan dijalankan.
+
+<details>
+<summary><strong>A. Dua syarat "dan": dari kalimat ke sistem</strong></summary>
+
+**Catatan:** Situasi dengan dua batas berjalan — misal syarat kelayakan dan syarat kuota — diterjemahkan persis seperti Bab 4, hanya sekarang tiap syarat diberi barisnya sendiri dalam sistem, lalu keduanya diiris; tidak ada langkah baru, yang bertambah adalah disiplin memecah kalimat panjang menjadi dua baris terpisah sebelum menyelesaikan apa pun.
+
+**Brief:**
+- **Tujuan:** Pembaca memecah situasi dua-syarat menjadi sistem lalu menyelesaikannya sampai rentang akhir.
+- **Poin bahasan:** memecah kalimat menjadi dua proposisi (tiap proposisi satu pertidaksamaan); menamakan variabel dipakai bersama untuk kedua baris; penghubung "dan" → irisan (Bab 14A); menyelesaikan per baris lalu mengiris (Bab 13B); mengembalikan rentang ke bahasa situasi; pemeriksaan: satu titik yang lolos kedua syarat dan satu titik yang gugur salah satunya.
+- **Definisi & notasi:** situasi dua-syarat — dua batas dalam satu cerita; baris sistem per proposisi.
+- **Rumus & prosedur:** prosedur: baca → pecah jadi 2 baris → namakan variabel bersama → selesaikan per baris → iriskan → jawab kalimat.
+- **Contoh & latihan:** terjemahkan lalu selesaikan: "sebuah bilangan lebih dari 10 dan bila dikalikan 3 hasilnya tidak lebih dari 45"; "sebuah bilangan kurang dari 20 dan bila ditambah 7 hasilnya paling sedikit 15" — dua baris sistem, satu irisan.
+- **Batas & asumsi:** kedua syarat pada variabel yang sama; dua variabel berbeda → Buku 07.
+- **Keterkaitan:** menyatukan Bab 4 (penerjemahan) dengan Bab 13 (irisan).
+
+</details>
+
+<details>
+<summary><strong>B. Dua alternatif "atau": dari kalimat ke gabungan</strong></summary>
+
+**Catatan:** Situasi berpilihan — "boleh jalur ini atau jalur itu" — berakhir pada gabungan, bukan irisan: tiap alternatif diselesaikan mandiri lalu hasilnya disatukan; yang perlu dijaga hanyalah jangan sampai irisan terpakai gara-gara kedua alternatif ditulis berdampingan di satu kalimat.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun dan menyelesaikan situasi dua-alternatif dengan gabungan yang tepat.
+- **Poin bahasan:** mengenali alternatif: "atau", "salah satu caranya", "setidaknya salah satu"; tiap alternatif diselesaikan seperti pertidaksamaan tunggal; hasil disatukan dengan ∪ (Bab 14B); merapikan gabungan (Bab 16C dirujuk bila perlu); mengapa irisan di sini selalu salah; uji titik dari tiap alternatif.
+- **Definisi & notasi:** situasi berpilihan — dua alternatif nilai; gabungan alternatif.
+- **Rumus & prosedur:** prosedur: baca → pecah jadi 2 alternatif → selesaikan masing-masing → gabungkan → rapikan → jawab.
+- **Contoh & latihan:** terjemahkan lalu selesaikan: "tarif khusus berlaku bila jumlah belanja kurang dari 20 ribu atau lebih dari 50 ribu" → tulis dua alternatifnya lalu satukan; kasus dua alternatif yang gabungannya menutup seluruh garis.
+- **Batas & asumsi:** penghubung pasti "atau"; penghubung samar → Bab 14C menentukan dulu.
+- **Keterkaitan:** penerapan langsung Bab 14B.
+
+</details>
+
+<details>
+<summary><strong>C. Situasi campuran: mutlak dengan syarat konteks</strong></summary>
+
+**Catatan:** Situasi paling realistis justru yang paling berlapis: satu syarat berbentuk toleransi (mutlak), ditambah syarat konteks seperti bilangan bulat atau rentang produksi — bab ini melatih menumpuk keduanya: mesin mutlak lebih dulu, baru saringan konteks, lalu penulisan daftar bila hasil akhirnya diskrit.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan situasi berlapis: syarat mutlak + syarat konteks, sampai jawaban akhir yang tepat wujudnya.
+- **Poin bahasan:** mengenali frasa toleransi → mutlak (Bab 11C); syarat konteks kedua (bulat/positif/kuota) sebagai baris tambahan sistem; urutan: mutlak → rentang → iriskan konteks → tulis (rentang real / daftar bulat / hampa); kasus konteks menghabiskan seluruh rentang; memeriksa titik batas terhadap bahasa situasi; penulisan daftar {…} bila diskrit.
+- **Definisi & notasi:** situasi berlapis — mutlak + konteks; jawaban akhir sesuai tipe data.
+- **Rumus & prosedur:** prosedur: terjemahkan toleransi → selesaikan mutlak → daftar syarat konteks → iriskan → tulis sesuai wujud → jawab kalimat.
+- **Contoh & latihan:** selesaikan: bobot kemasan 500 g ± 2 g lalu hanya kemasan bilangan gram bulat yang boleh dikirim → daftar penerimaan; jarak suku cadang tidak lebih dari 3 km dari titik A lalu stok hanya tersedia untuk jarak kelipatan 0,5 km → daftar; kasus hasil irisan hampa.
+- **Batas & asumsi:** konteks dibaca dari soal; daftar hanya bila diskrit.
+- **Keterkaitan:** menumpuk Bab 9–11 di atas Bab 4D.
+
+</details>
+
+<details>
+<summary><strong>D. Memilih wujud jawaban akhir</strong></summary>
+
+**Catatan:** Setelah sistem dan saringan selesai, satu keputusan penulisan terakhir tetap harus dibuat: rentang real dirapikan menjadi rantai, daftar diskrit ditulis dengan kurung kurawal, kasus menutup seluruh bilangan ditulis "semua nilai", dan kasus hampa ditulis ∅ — subbab menetapkan korespondensi satu-satu antara jenis hasil dan wujud tulisannya supaya jawaban tidak pernah "benar tapi aneh".
+
+**Brief:**
+- **Tujuan:** Pembaca memilih wujud penulisan yang sesuai untuk tiap jenis hasil akhir.
+- **Poin bahasan:** hasil rentang nyambung → satu rantai; dua segmen → "atau" dua rentang; rentang penuh (-∞, ∞) → "semua bilangan real"; kosong → ∅ / "tanpa penyelesaian"; diskrit → daftar {…}; alasan ketidakkonsistenan menimbulkan kebingungan pemeriksa; translasi antar wujud (rantai ↔ interval ↔ daftar) bolak-balik.
+- **Definisi & notasi:** korespondensi hasil–wujud; empat wujud penyelesaian utama.
+- **Rumus & prosedur:** prosedur: tentukan jenis hasil (rentang/ganda/penuh/kosong/diskrit) → pilih wujudnya → tulis → translasi cepat ke wujud lain untuk pemeriksaan.
+- **Contoh & latihan:** tulis ulang dalam dua wujud lain: −3 < x ≤ 9; {−2, 0, 2, 4}; "semua bilangan real"; tentukan wujud yang tepat untuk irisan (2, 5) ∪ (5, 8): apakah boleh disambung jadi (2, 8).
+- **Batas & asumsi:** penulisan ilmiah memakai notasi standar; pembaca umum boleh memakai bahasa sehari-hari asal setara.
+- **Keterkaitan:** menyempurnakan seluruh penulisan solusi Bab 1–14.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan rangkap penyusunan</strong></summary>
+
+**Catatan:** Bab ditutup dengan empat soal rangkap penuh — dua-syarat, berpilihan, berlapis mutlak, sampai kasus hampa — yang seluruhnya dimulai dari kalimat mentah: selesai di sini berarti seluruh rantai buku (penerjemahan → mesin → irisan/gabungan → saringan → wujud) sudah berjalan utuh sekali jalan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian situasi penuh dari kalimat sampai wujud jawaban akhir.
+- **Poin bahasan:** rantai penuh: baca → pecah syarat → kenali penghubung → terjemahkan → selesaikan per baris → satukan (irisan/gabungan) → saring konteks → pilih wujud → uji titik ganda; kasus hampa di tengah; kasus diskrit; kasus gabungan menutup seluruh garis; pengecekan batas ekstrem terhadap bahasa soal.
+- **Definisi & notasi:** seluruh rantai buku sebagai satu prosedur; kriteria selesai 5 lapis (terjemahan, mesin, penghubung, konteks, wujud).
+- **Rumus & prosedur:** prosedur: lima lapis dijalankan berurutan; setiap lapis diperiksa sebelum lapis berikutnya.
+- **Contoh & latihan:** empat soal: (1) "bilangan bulat yang lebih dari 2 dan kurang dari 9" → daftar; (2) "nilai yang tidak lebih dari 60 atau tidak kurang dari 40" → rapikan gabungannya; (3) "jarak dari 100 tidak lebih dari 5 lalu hasilnya harus bulat" → daftar; (4) "bilangan positif lebih besar dari 8 dan kurang dari 3" (putuskan tanpa memaksa).
+- **Batas & asumsi:** seluruh soal satu variabel; situasi multi-variabel → cabang terapan.
+- **Keterkaitan:** menutup bagian konstruksi; Bab 16 merapikan cara menulis rentang hasil.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 16: Konstruksi dan perapian rentang penyelesaian</strong></summary>
+
+**Catatan:** Jawaban yang benar bisa tetap salah bila ditulis tidak rapi — rentang tumpang tindih yang belum disatukan, titik yang belum dikecualikan, segmen yang seharusnya terpisah justru disambung. Bab ini menjadikan penulisan akhir sebagai keterampilan tersendiri: empat wujud yang saling terjemah, titik bolong, penyatuan, dan pemecahan rentang.
+
+<details>
+<summary><strong>A. Empat wujud yang saling terjemah</strong></summary>
+
+**Catatan:** Satu solusi yang sama selalu bisa ditulis dengan empat wujud — rantai pertidaksamaan, notasi interval, notasi himpunan, dan lukisan garis bilangan — dan keterampilan bolak-balik antar wujud inilah yang menjamin pemeriksaan cepat: kesalahan satu wujud langsung ketahuan ketika wujud lain tidak cocok dengannya.
+
+**Brief:**
+- **Tujuan:** Pembaca mentranslasikan satu penyelesaian ke seluruh empat wujud secara konsisten.
+- **Poin bahasan:** rantai: −2 < x ≤ 5; interval: (−2, 5]; himpunan: {x | −2 < x ≤ 5}; garis: bulat/bolong + arah; korespondensi tanda ↔ kurung (≤ → [], < → (, ujung terbuka); translasi dua arah termasuk dari interval ke rantai; memakai translasi sebagai pemeriksaan silang; mengapa titik ∞ tidak pernah pakai kurung.
+- **Definisi & notasi:** notasi interval — (a, b], [a, b), dst.; translasi empat wujud.
+- **Rumus & prosedur:** prosedur: tulis satu wujud paling alami → translasi ke tiga lainnya → cocokkan satu sama lain sebagai pemeriksaan.
+- **Contoh & latihan:** tulis dalam tiga wujud lain: [−1, 4); {x | x > 0}; dan lukis garis untuk 3 ≤ x < 7; tentukan rantai yang cocok dengan (−∞, 2] ∪ (4, ∞).
+- **Batas & asumsi:** hanya rentang satu variabel; himpunan tak terhingga tetap memakai notasi rentang/himpunan, bukan daftar.
+- **Keterkaitan:** menyistemkan Bab 2E dan Bab 14B.
+
+</details>
+
+<details>
+<summary><strong>B. Titik yang dikecualikan</strong></summary>
+
+**Catatan:** Beberapa solusi nyaris berupa rentang penuh tetapi dengan satu titik yang dilarang — hasil irisan rentang dengan syarat "x ≠ c" — dan penulisannya harus tetap jujur: rantai dengan "dan x ≠ c", notasi interval dengan simbol penyisipan, atau dua segmen yang dipisah tepat di titik itu; menyembunyikannya berarti mengembalikan titik terlarang ke dalam jawaban.
+
+**Brief:**
+- **Tujuan:** Pembaca menulis rentang dengan titik dikecualikan dalam wujud yang konsisten.
+- **Poin bahasan:** asal titik dikecualikan (domain pecahan, syarat mutlak ketat, saringan); tiga wujud tulisan: rantai + "x ≠ c", interval dengan simbol sisipan, dan pemecahan dua segmen; mengapa menyambung melewati c salah; pemeriksaan: substitusikan c → harus gugur; hubungan dengan status ketat (Bab 2C) — berbeda kasus, tetapi sama-sama menjaga titik keluar.
+- **Definisi & notasi:** rentang bersisipan — titik yang dipotong dari dalam rentang; simbol sisipan pada notasi interval.
+- **Rumus & prosedur:** prosedur: tulis rentang penuh → tentukan titik larang → tulis ulang dengan pengecualian eksplisit → uji titik larang dan titik di sekitarnya.
+- **Contoh & latihan:** tulis solusi (−∞, 3) ∪ (3, ∞) dalam rantai + himpunan; ubah {x | x < 5, x ≠ 1} ke interval bersisipan; dari solusi 2 < x < 8 dengan syarat x ≠ 5, tulis dua segmennya.
+- **Batas & asumsi:** pengecualian hanya titik nyata; pengecualian seluruh rentang → hampa.
+- **Keterkaitan:** memakai syarat domain Bab 8A dan status titik Bab 5E.
+
+</details>
+
+<details>
+<summary><strong>C. Merapikan gabungan</strong></summary>
+
+**Catatan:** Hasil gabungan sering datang dalam keadaan belum rapi: dua rentang tumpang tindih, tiga segmen yang dua di antaranya bersentuhan, atau ray yang sebenarnya menyambung — pekerjaannya adalah menyatukan semua yang saling bersinggungan sampai tersisa rentang-rentang yang benar-benar terpisah, karena penulisan akhir dengan tumpang tindih masih salah wujud meski isinya benar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatukan gabungan rentang yang tumpang tindih atau bersentuhan menjadi bentuk paling ringkas.
+- **Poin bahasan:** kapan boleh disambung: bersentuhan (ujung satu = ujung lain) atau tumpang tindih; kapan TIDAK: berjauhan atau hanya bersentuh di titik yang dikecualikan; menentukan ujung gabungan dari ujung ekstrem; status titik bersentuhan: bila satu sisi ikut maka hasil ikut (pembacaan hati-hati); memeriksa titik di antara kedua rentang (harus lolos gabungan); tiga rentang diselesaikan bergiliran dua-dua.
+- **Definisi & notasi:** gabungan terpadatkan — bentuk akhir tanpa tumpang tindih; rentang bersinggungan.
+- **Rumus & prosedur:** prosedur: tulis semua rentang terurut → periksa tumpang/bersentuh → sambung yang boleh → ulangi sampai tidak ada lagi → tulis akhir.
+- **Contoh & latihan:** padatkan: (1, 4) ∪ (3, 8); [0, 2] ∪ [2, 5]; (−∞, −1) ∪ (−1, 0) ∪ (0, ∞); [1, 3) ∪ (4, 6] (yang ini mengapa tidak disambung).
+- **Batas & asumsi:** pemadatan hanya untuk gabungan; irisan justru menyempit (Bab 13A) — jangan tertukar.
+- **Keterkaitan:** pendalaman perapian yang disinggung Bab 14B.
+
+</details>
+
+<details>
+<summary><strong>D. Memecah rentang</strong></summary>
+
+**Catatan:** Arah sebaliknya juga dibutuhkan: satu rentang yang harus ditulis menjadi dua segmen — ketika titik dikecualikan berada di tengahnya, ketika kasus definisi memecah perilaku di suatu titik, atau ketika pertanyaan meminta bagian tertentu saja; memecah dan menyatukan adalah dua gerak yang sama, hanya arahnya dibalik.
+
+**Brief:**
+- **Tujuan:** Pembaca memecah satu rentang menjadi dua segmen yang tepat di titik tuju dan menyatukannya kembali untuk verifikasi.
+- **Poin bahasan:** kapan memecah: titik dikecualikan di tengah; batas kasus definisi (mutlak dua-kasus); pertanyaan yang hanya meminta salah satu sisi; menulis hasil pecahan dengan "atau" (Bab 14B); verifikasi: gabungkan kembali → harus persis semula (kecuali titik yang memang dibuang); menjaga status titik di tiap sisi hasil pecahan.
+- **Definisi & notasi:** pemecahan rentang — satu segmen menjadi dua di titik tertentu; verifikasi bolak-balik.
+- **Rumus & prosedur:** prosedur: identifikasi titik pemecah → tulis dua segmen → tentukan status tiap ujung → uji satu titik per segmen → (opsional) gabungkan kembali untuk memeriksa.
+- **Contoh & latihan:** pecahkan: (0, 10) dengan titik dikecualikan 4 → dua wujud; [−6, 6] menjadi kasus x < 0 dan x ≥ 0; tulis ulang solusi Bab 9E (semua nilai) sebagai gabungan dua rentang yang menyentuh — apa yang terjadi pada titik pertemuannya.
+- **Batas & asumsi:** pemecahan tidak mengubah isi, hanya wujud; titik yang dibuang harus tetap dibuang.
+- **Keterkaitan:** pasangan Bab 16C; teknik dua-kasus Bab 10C memakai pemecahan internal.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan konstruksi rentang</strong></summary>
+
+**Catatan:** Bab ditutup dengan empat butir konstruksi penuh: dari rentang mentah menuju bentuk paling ringkas, dari deskripsi lengkap menuju empat wujud tulisan, serta dua butir bolak-balik — menyatukan yang terpecah dan memecah yang tersatukan — sebagai pemeriksaan bahwa seluruh alat penulisan telah dikuasai dua arah.
+
+**Brief:**
+- **Tujuan:** Pembaca merapikan, memecah, dan mentranslasikan rentang dalam segala arah tanpa mengubah isinya.
+- **Poin bahasan:** urutan pemeriksaan akhir: (1) isi benar? (2) titik larang terbuang? (3) tumpang tindih tersatukan? (4) segmen terpisah tidak disambung? (5) keempat wujud konsisten; kasus gabungan menutup seluruh real; kasus hampa tetap ∅; menolak jawaban "benar tapi belum rapi".
+- **Definisi & notasi:** seluruh perangkat Bab 16; lima kriteria jawaban final.
+- **Rumus & prosedur:** prosedur per butir: kerjakan isinya → periksa lima kriteria → tulis wujud final → translasi silang.
+- **Contoh & latihan:** empat butir: padatkan (2, 5) ∪ [4, 9) ∪ {12}; tulis (−3, 3) dengan titik 0 dikecualikan dalam tiga wujud; dari deskripsi "x bilangan real antara −5 dan 5, kecuali 1, memenuhi x > −4" → tulis empat wujud; periksa dan perbaiki tulisan jawaban "−2 < x < 6 atau 4 < x < 10" (apakah sudah rapi).
+- **Batas & asumsi:** seluruh rentang satu variabel; isi diperoleh dari penyelesaian Bab 1–15.
+- **Keterkaitan:** menutup teknik penulisan; Bab 17 memeriksa keseluruhan buku.
+
+</details>
+</details>
