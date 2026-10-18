@@ -307,3 +307,277 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 4: Mengalikan pangkat dengan basis sama</strong></summary>
+
+**Catatan:** Bab ini membuka rangkaian operasi: perkalian dua atau lebih pangkat yang basisnya sama dijumlahkan eksponennya, dan aturan itu diturunkan dari membuka perkalian berulang — bukan dihafal. Sejak bab ini, setiap aturan selalu diuji ulang dengan jalan pembukaan yang sudah dikuasai, sehingga hafalan tidak pernah lepas dari pengertian.
+
+<details>
+<summary><strong>A. Pola aᵐ · aⁿ: dibuka, digabung, disingkat kembali</strong></summary>
+
+**Catatan:** Aturan perkalian dibangun tiga langkah: pangkat dibuka menjadi perkalian berulang, faktor-faktor disatukan karena urutan tak mengubah hasil, lalu disingkat kembali menjadi pangkat dengan eksponen hasil penjumlahan — seluruh proses memperlihatkan dari mana angka penjumlahan itu berasal.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan aturan aᵐ · aⁿ = aᵐ⁺ⁿ melalui pembukaan perkalian berulang dan memakainya pada kasus dasar.
+- **Poin bahasan:** membuka kedua pangkat; menghitung total faktor basis yang sama; penjumlahan eksponen sebagai akibat menyatunya faktor; kasus eksponen 1 yang tidak ditulis.
+- **Definisi & notasi:** perkalian pangkat dengan basis sama — operasi yang aturannya dibangun subbab ini; m dan n bilangan bulat.
+- **Rumus & prosedur:** rumus: aᵐ · aⁿ = aᵐ⁺ⁿ; prosedur bukti: buka → gabung faktor → hitung jumlahnya → tulis ulang.
+- **Contoh & latihan:** turunkan aturan untuk 2² · 2³ dengan membuka, lalu gunakan untuk menghitung 5⁴ · 5².
+- **Batas & asumsi:** basis kedua pangkat sama; aturan beda basis tidak menghasilkan bentuk tunggal.
+- **Keterkaitan:** berakar pada definisi Bab 1A dan sifat komutatif buku sebelumnya.
+
+</details>
+
+<details>
+<summary><strong>B. Aturan aᵐ · aⁿ = aᵐ⁺ⁿ pada berbagai pasangan eksponen</strong></summary>
+
+**Catatan:** Aturan dipraktikkan pada variasi pasangan — eksponen besar dan kecil, satu di antaranya 1, dan urutan ditukar — supaya pola "basis tetap, eksponen dijumlahkan" menjadi kebiasaan yang tidak bergantung pada bentuk soal.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan aturan perkalian pangkat pada pasangan eksponen apa pun dengan urutan langkah yang benar.
+- **Poin bahasan:** menjaga basis, menjumlahkan eksponen; 1 sebagai eksponen tersirat; pengalian lebih dari dua pangkat; urutan faktor boleh ditukar sebelum dihitung.
+- **Definisi & notasi:** rumus berlaku untuk basis yang sama dan eksponen bulat sembarang (termasuk negatif — konsekuen dengan Bab 3).
+- **Rumus & prosedur:** rumus: aᵐ · aⁿ · aᵖ = aᵐ⁺ⁿ⁺ᵖ; prosedur: pastikan basis identik → jumlahkan seluruh eksponen → satu pangkat akhir.
+- **Contoh & latihan:** hitung 3⁵ · 3², 7 · 7⁴ · 7⁻², dan x³ · x (tanpa tanda kurung pada basis variabel).
+- **Batas & asumsi:** penulisan tanpa kurung pada basis negatif mengikuti konvensi: −2³ tetap −(2³) selama tanda di luar.
+- **Keterkaitan:** memakai konvensi eksponen negatif Bab 3 langsung tanpa batas tambahan.
+
+</details>
+
+<details>
+<summary><strong>C. Basis berbeda tidak boleh digabung begitu saja</strong></summary>
+
+**Catatan:** Subbab memasang pagar paling penting operasi ini: 2³ · 3² tidak menjadi 6⁵ atau bentuk pangkat tunggal lain — penyebabnya adalah ketiadaan dasar penggabungan yang sama dengan kasus basis sama; pagar ini dicek dengan membuka perkalian yang membuktikan hasil yang diklaim salah.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak penggabungan eksponen pada pangkat beda basis dan menjelaskan alasan dengan membuka perkalian.
+- **Poin bahasan:** mengapa aᵐ · bⁿ tetap dua faktor berbeda; membuktikan 2³ · 3² ≠ 6⁵ dengan menghitung dua sisi; satu-satunya jalan: hitung masing-masing lalu kalikan hasilnya.
+- **Definisi & notasi:** operasi beda basis — tetap dikerjakan sebagai perkalian biasa; tidak ada rumus penggabungan untuk kasus ini.
+- **Rumus & prosedur:** prosedur: periksa basis → beda basis → hitung tiap pangkat terpisah → kalikan hasil akhirnya.
+- **Contoh & latihan:** hitung 2³ · 3² sebagaimana adanya, lalu nilai klaim "4² · 2³ = 8⁵" dengan membuka kedua sisi.
+- **Batas & asumsi:** pengecualian muncul bila basis bisa disamakan lebih dulu (misalnya 2³ · 4² = 2³ · (2²)²) — kasus ini baru bisa dikerjakan setelah aturan pangkat pangkat di Bab 6.
+- **Keterkaitan:** ditutup kembali sebagai pemeriksaan setelah aturan Bab 6 tersedia.
+
+</details>
+
+<details>
+<summary><strong>D. Perkalian banyak pangkat dan penulisan tanpa eksponen 1</strong></summary>
+
+**Catatan:** Aturan diperluas ke deret panjang: perkalian banyak pangkat dengan basis sama menuntut penjumlahan seluruh eksponennya sekaligus, termasuk faktor yang tertulis tanpa eksponen berarti berpangkat 1 — detail yang sering membuat hasil meleset satu angka.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung perkalian tiga pangkat atau lebih dengan basis sama, termasuk faktor tanpa eksponen tertulis.
+- **Poin bahasan:** menjumlahkan tiga eksponen atau lebih; membaca faktor polos sebagai berpangkat 1; menata urutan sebelum menjumlahkan; menyederhanakan jumlah eksponen negatif.
+- **Definisi & notasi:** a = a¹ mengikuti konvensi Bab 2A; penjumlahan eksponen mengikuti Bab 4A.
+- **Rumus & prosedur:** rumus: aᵏ · a · aᵖ = aᵏ⁺¹⁺ᵖ; prosedur: tandai eksponen tersirat → jumlahkan seluruhnya → tulis hasil tunggal.
+- **Contoh & latihan:** hitung 2⁵ · 2 · 2³, dan 10⁻² · 10 · 10⁴.
+- **Batas & asumsi:** seluruh faktor memang basis identik; bila satu faktor beda basis, terapkan pagar Bab 4C.
+- **Keterkaitan:** memakai konvensi eksponen 1 dari Bab 2A.
+
+</details>
+
+<details>
+<summary><strong>E. Perkalian pangkat bertanda negatif</strong></summary>
+
+**Catatan:** Kasus basis negatif digabungkan dengan aturan: tanda dan eksponen ditangani dua langkah terpisah — tanda mengikuti pola ganjil-genap, eksponen menjumlah — sehingga dua kesalahan potensial tidak saling menutupi dalam satu langkah.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung perkalian pangkat yang basisnya negatif dengan memisahkan penanganan tanda dan eksponen.
+- **Poin bahasan:** memeriksa tanda tiap faktor lebih dulu; menentukan tanda hasil dari banyaknya faktor negatif; menjumlahkan eksponen setelah tanda aman; basis sama negatif dengan eksponen berbeda.
+- **Definisi & notasi:** pola tanda dari Bab 1E dipakai sebagai pemeriksa; eksponen mengikuti Bab 4A.
+- **Rumus & prosedur:** prosedur: tulis tanda tiap faktor → putuskan tanda hasil → jumlahkan eksponen basis sama → tulis pangkat akhir bertanda.
+- **Contoh & latihan:** hitung (−2)³ · (−2)² dan (−5)⁴ · (−5)⁻², lengkap dengan penentuan tanda di awal.
+- **Batas & asumsi:** tanda negatif hanya pada bilangan dasar; tanda hasil mengikuti aturan ganjil-genap, bukan jumlah eksponen.
+- **Keterkaitan:** menggabungkan Bab 1E dengan Bab 4A.
+
+</details>
+
+<details>
+<summary><strong>F. Kesalahan umum operasi perkalian pangkat</strong></summary>
+
+**Catatan:** Bab ditutup dengan tiga kesalahan produksi paling sering: menjumlah eksponen beda basis, mengalih eksponen saat mengalikan, dan menuliskan hasil sebagai penjumlahan dua pangkat; tiap butir diperbaiki dengan membuka perkalian, menunjukkan betapa cepatnya kesalahan terdeteksi bila metode pembukaan dipakai sebagai pemeriksa.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga kesalahan umum operasi perkalian pangkat dan memperbaikinya dengan pembukaan perkalian.
+- **Poin bahasan:** 2³ · 3² ≠ 6⁵ (beda basis); a² · a³ ≠ a⁶ (eksponen dijumlah, bukan dikalikan); aᵐ · aⁿ ≠ aᵐ + aⁿ (hasil tetap satu pangkat); perbaikan tiap butir.
+- **Definisi & notasi:** tidak ada simbol baru; alat pemeriksa: buka perkalian berulang.
+- **Rumus & prosedur:** prosedur perbaikan: tulis klaim → buka dua sisi → bandingkan angka → tulis bentuk benar.
+- **Contoh & latihan:** perbaiki tiga klaim: 4² · 4³ = 4⁶ benar atau salah?, 2⁴ · 2² = 2⁸, dan 5² · 5³ = 5² + 5³ — dengan alasan pembukaan.
+- **Batas & asumsi:** kesalahan dinilai dari bentuk hasil; perhitungan nilai tetap dilakukan bila diminta.
+- **Keterkaitan:** memakai uji pembukaan Bab 1D sebagai senjata pemeriksa.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 5: Membagi pangkat dengan basis sama</strong></summary>
+
+**Catatan:** Bab ini membangun aturan pembagian pangkat dari pola yang sama dengan Bab 2–3: membagi deret pangkat satu langkah berarti menurunkan eksponen satu, sehingga hasil umumnya aᵐ⁻ⁿ. Kasus hasil negatif dan hasil 1 kembali terjelaskan sendiri, memperlihatkan kesatuan sistem yang selama ini dibangun.
+
+<details>
+<summary><strong>A. Pola pembagian: satu langkah membagi = satu eksponen turun</strong></summary>
+
+**Catatan:** Aturan pembagian diturunkan dengan membuka pembilang dan penyebut: faktor-faktor identik saling membatalkan, tersisa selisih jumlahnya — menunjukkan bahwa pengurangan eksponen bukan aturan terpisah melainkan sisa pembatalan faktor.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan aᵐ : aⁿ = aᵐ⁻ⁿ melalui pembatalan faktor dan memakainya pada kasus m lebih besar dari n.
+- **Poin bahasan:** membuka pembilang dan penyebut; membatalkan faktor identik; menyisa selisih eksponen; kasus n = 1 tersirat.
+- **Definisi & notasi:** pembagian pangkat basis sama — operasi hasil sisa pembatalan faktor; syarat basis ≠ 0.
+- **Rumus & prosedur:** rumus: aᵐ : aⁿ = aᵐ⁻ⁿ, a ≠ 0; prosedur bukti: buka dua sisi → batalkan faktor sama → hitung sisa.
+- **Contoh & latihan:** kerjakan 7⁵ : 7² dengan pembatalan faktor, lalu gunakan aturannya untuk menghitung langsung.
+- **Batas & asumsi:** basis sama dan tidak nol; pembagian beda basis mengikuti pagar seperti Bab 4C.
+- **Keterkaitan:** deret pola dari Bab 2C menjadi akar aturan ini.
+
+</details>
+
+<details>
+<summary><strong>B. Kasus eksponen sama dan pembilang lebih kecil</strong></summary>
+
+**Catatan:** Dua cabang hasil dibedah: eksponen sama menghasilkan 1 (konsisten dengan Bab 2B), sedangkan pembilang lebih kecil menghasilkan pecahan atau eksponen negatif (konsisten dengan Bab 3) — keduanya menunjukkan aturan tetap utuh tanpa aturan khusus tambahan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pembagian pangkat pada kasus m = n dan m < n dengan hasil yang benar serta menafsirkannya.
+- **Poin bahasan:** aᵐ : aᵐ = 1 sebagai konsekuensi selisih nol; m < n menghasilkan eksponen negatif → pecahan; menuliskan hasil sebagai pecahan berpangkat positif; konsistensi dengan konvensi Bab 2–3.
+- **Definisi & notasi:** hasil negatif dikonversi memakai Bab 3C; pecahan disederhanakan memakai aturan pecahan biasa.
+- **Rumus & prosedur:** rumus: aᵐ : aⁿ = aᵐ⁻ⁿ untuk semua bulat m, n (a ≠ 0); prosedur: hitung selisih → bila negatif → tulis kebalikan dengan eksponen positif.
+- **Contoh & latihan:** hitung 5³ : 5⁷, 10⁴ : 10⁴, dan 3⁻² : 3⁻⁵, masing-masing dalam bentuk eksponen positif akhir.
+- **Batas & asumsi:** penyebut (pangkat pembagi) tidak boleh nol; seluruh bentuk akhir disusun eksponen positif bila diminta.
+- **Keterkaitan:** membuktikan keutuhan sistem konvensi Bab 1–3.
+
+</details>
+
+<details>
+<summary><strong>C. Pengurangan eksponen pada deret panjang dan eksponen negatif</strong></summary>
+
+**Catatan:** Aturan diperluas ke pembagian deret panjang serta eksponen yang sudah negatif: selisih dikerjakan apa adanya termasuk saat melibatkan minus — latihan aritmetika eksponen negatif di sini adalah tempat paling aman berlatih sebelum aturan dipakai dalam ekspresi campuran.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pembagian banyak pangkat dan pembagian yang eksponennya negatif dengan selisih yang benar.
+- **Poin bahasan:** pembagian tiga pangkat: satu pembilang, dua penyebut atau sebaliknya; mengurangkan eksponen negatif (−2 − (−5)); merapikan selisih; menyusun ulang hasil akhir.
+- **Definisi & notasi:** aritmetika eksponen memakai aturan jumlah-kurang biasa; konversi negatif ke pecahan memakai Bab 3C.
+- **Rumus & prosedur:** rumus: aᵐ : aⁿ : aᵖ = aᵐ⁻ⁿ⁻ᵖ; prosedur: tandai pembilang +1 dan penyebut −1 pada tiap eksponen → jumlahkan dengan tandanya → tulis hasil.
+- **Contoh & latihan:** hitung 10⁶ : 10² : 10⁴, dan 4⁻³ : 4⁻⁵.
+- **Batas & asumsi:** seluruh faktor basis identik; hasil boleh dibiarkan berpangkat negatif bila tidak diminta bentuk lain.
+- **Keterkaitan:** teknik tanda +/- per faktor dipakai lagi pada ekspresi campuran nanti.
+
+</details>
+
+<details>
+<summary><strong>D. Pembagian pangkat beda basis dan larangan menyatukannya</strong></summary>
+
+**Catatan:** Pagar dari Bab 4C ditegaskan kembali di pembagian: aᵐ : bⁿ tidak memiliki bentuk tunggal; yang bisa dikerjakan adalah menghitung dua bagian lalu membaginya — dan bila basisnya ternyata bisa disamakan lebih dulu, itu baru bisa disusun setelah aturan pangkat pangkat tersedia.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak penyatuan eksponen pada pembagian beda basis dan memilih prosedur penghitungan yang benar.
+- **Poin bahasan:** aᵐ : bⁿ tetap bentuk bagi biasa; menghitung pembilang dan penyebut terpisah; peluang penyamaan basis menunggu aturan berikutnya; membandingkan hasil klaim yang keliru dengan hitungan nyata.
+- **Definisi & notasi:** bagi beda basis dikerjakan sebagai operasi bilangan biasa; tidak ada rumus penyatuan.
+- **Rumus & prosedur:** prosedur: periksa basis → beda → hitung dua sisi → tulis hasil bagi atau pecahan akhir.
+- **Contoh & latihan:** hitung 12³ : 4³ dengan menghitung dua pangkatnya terpisah pada tahap ini, lalu nilai klaim 6⁵ : 3² = 2³ dengan membuka kedua sisi.
+- **Batas & asumsi:** teknik penyamaan basis (bila sah) baru dikerjakan setelah aturan (a/b)ⁿ pada Bab 7.
+- **Keterkaitan:** pasangan pagar dengan Bab 4C.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan umum operasi pembagian pangkat</strong></summary>
+
+**Catatan:** Bab ditutup dengan katalog kesalahan pembagian: mengurangkan dengan urutan terbalik, menuliskan hasil sebagai pembagian eksponen, dan mengabaikan tanda negatif pada eksponen — semuanya diperbaiki dengan membuka pembilang dan penyebut, yang sekaligus mengingatkan bahwa semua aturan tetap bersandar pada pembatalan faktor.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga kesalahan umum pembagian pangkat dan memperbaikinya lewat pembatalan faktor.
+- **Poin bahasan:** mengurangkan eksponen dengan urutan yang salah (m dikurangi n, bukan sebaliknya); menuliskan hasil sebagai pembagian eksponen, bukan selisihnya; tanda negatif pada eksponen yang terlepas; perbaikan tiap butir dengan membuka pembilang dan penyebut.
+- **Definisi & notasi:** pemeriksa memakai buka-pembatalan; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur perbaikan: tulis klaim → buka pembilang/penyebut → batalkan faktor → simpulkan bentuk benar.
+- **Contoh & latihan:** nilai tiga klaim: 2⁶ : 2³ = 2² (periksa dengan pembukaan), 5⁴ : 5² = 5², dan 8³ : 8⁵ = 8⁻² — tentukan mana yang benar dan perbaiki yang salah beserta alasannya.
+- **Batas & asumsi:** perbaikan berbasis bentuk; nilai angka dihitung bila diminta.
+- **Keterkaitan:** menutup Bab 5; Bab 6 menangani pangkat dari pangkat.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 6: Pangkat dari pangkat — (aᵐ)ⁿ = aᵐⁿ</strong></summary>
+
+**Catatan:** Bab ini menangani dua lapis eksponen: memangkatkan sebuah pangkat berarti mengalikan kedua eksponennya, dan aturan ini diturunkan dari pembukaan dua lapis perkalian berulang. Setelah tiga aturan (perkalian, pembagian, pangkat pangkat) berdiri, pembaca memperoleh cara menyelesaikan ekspresi bertingkat tanpa membuka semuanya — tetapi kebiasaan membuka tetap dipertahankan sebagai pemeriksa.
+
+<details>
+<summary><strong>A. Dari (aᵐ)ⁿ: dibuka dua lapis, dihitung total faktornya</strong></summary>
+
+**Catatan:** Aturan diturunkan dengan membuka: isi kurung menjadi m faktor, dan m faktor itu sendiri diulang n kali — total m × n faktor basis, yang langsung menunjukkan mengapa eksponennya dikalikan, bukan dijumlahkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan (aᵐ)ⁿ = aᵐⁿ melalui pembukaan dua lapis dan memakainya pada kasus dasar.
+- **Poin bahasan:** membuka isi kurung (m faktor) → mengulang n kali → menghitung total; membedakan dengan perkalian dua pangkat (Bab 4) yang menambah; kasus n negatif menyusul dari konvensi.
+- **Definisi & notasi:** pangkat pangkat — memangkatkan sebuah bentuk pangkat; kurung menentukan cakupan eksponen luar.
+- **Rumus & prosedur:** rumus: (aᵐ)ⁿ = aᵐⁿ; prosedur bukti: buka dua lapis → hitung total faktor → tulis ulang.
+- **Contoh & latihan:** turunkan aturan untuk (2²)³ dengan pembukaan, lalu hitung (5³)².
+- **Batas & asumsi:** aturan berlaku untuk eksponen bulat sembarang termasuk negatif (bukti lanjutannya mengikuti pada subbab kasus tanda).
+- **Keterkaitan:** memakai definisi Bab 1A dua tingkat.
+
+</details>
+
+<details>
+<summary><strong>B. Mengalih eksponen: kasus positif, nol, dan negatif</strong></summary>
+
+**Catatan:** Aturan dipraktikkan pada seluruh jenis eksponen luar: positif, nol (yang melahirkan hasil 1 konsisten dengan Bab 2), dan negatif (hasil kebalikan berpangkat positif) — memastikan satu aturan melayani semua kasus tanpa tambahan kaidah.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan (aᵐ)ⁿ pada eksponen luar positif, nol, dan negatif dengan hasil akhir yang benar.
+- **Poin bahasan:** (aᵐ)⁰ = 1 (bila a ≠ 0); (aᵐ)⁻ⁿ menjadi kebalikan; merapikan hasil menjadi eksponen positif; konsistensi tiga kasus dengan satu aturan.
+- **Definisi & notasi:** konversi negatif memakai Bab 3C; konvensi nol memakai Bab 2B.
+- **Rumus & prosedur:** rumus: (aᵐ)ⁿ = aᵐⁿ semua bulat m, n (a ≠ 0 saat hasil pembagian tersirat); prosedur: kalikan dua eksponen → sederhanakan tanda → bila negatif → tulis kebalikan.
+- **Contoh & latihan:** hitung (3⁴)⁰, (2⁻³)², dan (5²)⁻¹ dalam bentuk pecahan sederhana.
+- **Batas & asumsi:** syarat basis tidak nol berlaku bila eksponen luar negatif atau nol menyentuh pembagian.
+- **Keterkaitan:** menggabungkan Bab 2B dan Bab 3A dengan aturan baru.
+
+</details>
+
+<details>
+<summary><strong>C. Pangkat negatif di dalam kurung: (−aᵐ)ⁿ</strong></summary>
+
+**Catatan:** Posisi tanda diuji kembali dalam struktur berlapis: tanda di dalam kurung ikut dipangkat mengikuti pola ganjil-genap, sementara eksponen luar mengalir ke seluruh isinya; pemisahan dua langkah tanda dan eksponen kembali ditegaskan.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung pangkat berlapis yang memuat tanda negatif di dalam maupun di luar dengan urutan yang benar.
+- **Poin bahasan:** tanda di dalam kurung: pola ganjil-genap; tanda di luar kurung hanya mempengaruhi hasil setelah isi dipangkat; memisahkan langkah tanda dan langkah eksponen; menulis tanpa kurung hanya setelah semua langkah selesai.
+- **Definisi & notasi:** urutan baca: isi → tanda → eksponen luar; pola tanda dari Bab 1E.
+- **Rumus & prosedur:** prosedur: tentukan tanda isi (ganjil/genap) → kalikan eksponen dalam-luar → gabungkan tanda hasil di akhir.
+- **Contoh & latihan:** hitung ((−2)³)², (−2³)², dan −((−2)²)³ — bandingkan ketiganya.
+- **Batas & asumsi:** setiap kasus dibaca dari penulisan aslinya tanpa menyamakan bentuk yang berbeda.
+- **Keterkaitan:** pengulangan struktural Bab 1E pada lapisan baru.
+
+</details>
+
+<details>
+<summary><strong>D. Salah bedakan: mengalih vs menambah eksponen</strong></summary>
+
+**Catatan:** Batas antara Bab 4 dan bab ini diperjelas lewat pasangan kasus: (aᵐ)ⁿ mengalikan, sedangkan aᵐ · aⁿ menambahkan — dua struktur yang sering tertukar; keduanya diuji dengan membuka perkalian yang memperlihatkan perbedaan jumlah faktor secara langsung.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan situasi mengalih dan menambah eksponen dari struktur tulisannya dan memeriksanya dengan pembukaan.
+- **Poin bahasan:** (aᵐ)ⁿ = aᵐⁿ vs aᵐ · aⁿ = aᵐ⁺ⁿ; petunjuk visual: kurung berlapis vs dua pangkat bersanding; menghitung dua kasus serupa untuk melihat selisih hasil; menyusun soal jebakan sendiri.
+- **Definisi & notasi:** struktur menentukan aturan; tidak ada aturan baru — hanya pemetaan pilihan.
+- **Rumus & prosedur:** prosedur: kenali struktur (kurung atau bersanding) → pilih aturan Bab 4 atau Bab 6 → kerjakan → buka kembali bila perlu memastikan.
+- **Contoh & latihan:** hitung (3²)³ dan 3² · 3³, lalu jelaskan di titik mana pembukaan keduanya berbeda.
+- **Batas & asumsi:** keputusan berdasarkan struktur tulisan, bukan kebiasaan membaca cepat.
+- **Keterkaitan:** memetakan Bab 4A dan Bab 6A sebagai dua aturan berpasangan.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan tiga aturan pada ekspresi majemuk</strong></summary>
+
+**Catatan:** Bab ditutup dengan ekspresi yang memuat ketiga aturan sekaligus — perkalian, pembagian, dan pangkat pangkat dalam satu tulisan — dikerjakan bertahap dengan satu aturan per langkah; latihan ini menjadi pemeriksaan kesiapan menuju aturan sebar faktor pada Bab 7.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan ekspresi majemuk yang memuat tiga aturan pangkat dengan urutan langkah yang rapi.
+- **Poin bahasan:** mengerjakan pangkat pangkat lebih dulu (dari dalam ke luar), lalu perkalian/pembagian; satu aturan per baris; merapikan akhir ke eksponen positif; pemeriksaan dengan perkiraan kasar nilai.
+- **Definisi & notasi:** urutan operasi ekspresi memakai konvensi buku sebelumnya; seluruh aturan Bab 4–6.
+- **Rumus & prosedur:** prosedur: (1) selesaikan pangkat berlapis → (2) kumpulkan perkalian basis sama → (3) kerjakan pembagian basis sama → (4) rapikan tanda dan eksponen.
+- **Contoh & latihan:** kerjakan 2⁴ · 2⁻² · 2³ : 2⁵ dan (3² · 3⁻¹)³, lengkap dengan satu langkah per baris.
+- **Batas & asumsi:** seluruh faktor satu basis pada tiap langkah; campuran beda basis baru bisa setelah Bab 7.
+- **Keterkaitan:** menutup Bab 6; Bab 7 membuka sebaran faktor ke dalam kurung.
+
+</details>
+</details>
