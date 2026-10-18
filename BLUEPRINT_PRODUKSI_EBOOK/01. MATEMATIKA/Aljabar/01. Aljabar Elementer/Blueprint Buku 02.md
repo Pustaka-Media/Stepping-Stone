@@ -581,3 +581,278 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 7: Pangkat hasil perkalian dan pembagian — (ab)ⁿ dan (a/b)ⁿ</strong></summary>
+
+**Catatan:** Bab ini menyebar pangkat ke dalam perkalian dan pembagian: (ab)ⁿ = aⁿbⁿ, (a/b)ⁿ = aⁿ/bⁿ, dua aturan yang lahir dari pembukaan yang sama. Penutup bab ini justru pagar terpentingnya — pangkat TIDAK sebar ke penjumlahan — yang dipisahkan tegas agar tidak tertukar dengan sifat distributif.
+
+<details>
+<summary><strong>A. (ab)ⁿ = aⁿbⁿ: sebar pangkat ke tiap faktor</strong></summary>
+
+**Catatan:** Aturan sebar dibangun dengan membuka: perkalian dua faktor yang masing-masing diulang n kali dapat disusun ulang menjadi dua pangkat terpisah — dari sanalah tiap faktor menerima pangkatnya sendiri, tanpa ada faktor yang terlewat.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan (ab)ⁿ = aⁿbⁿ dan memakainya pada faktor bilangan maupun variabel.
+- **Poin bahasan:** membuka kedua faktor n kali → menyusun ulang → tiap faktor berpangkat n; berlaku untuk dua faktor atau lebih; berlaku pada pecahan mengikuti Bab 7B; tanda negatif menjadi faktor terpisah.
+- **Definisi & notasi:** sebar pangkat — menerapkan eksponen luar ke seluruh faktor perkalian di dalamnya.
+- **Rumus & prosedur:** rumus: (ab)ⁿ = aⁿbⁿ; prosedur bukti: buka dua faktor → susun ulang → tulis dua pangkat.
+- **Contoh & latihan:** tulis (ab)³ dengan membuka dua faktornya tiga kali, lalu hitung (2 · 5)⁴ = 2⁴ · 5⁴.
+- **Batas & asumsi:** syarat berlaku pada pembagian di dalam faktor: penyebut tidak nol; penjumlahan di dalam kurung TIDAK masuk aturan ini (lihat Bab 7F).
+- **Keterkaitan:** struktur pembuktian sama dengan Bab 6A.
+
+</details>
+
+<details>
+<summary><strong>B. (a/b)ⁿ = aⁿ/bⁿ: pangkat pada pembilang dan penyebut</strong></summary>
+
+**Catatan:** Aturan sebar untuk pecahan diturunkan dari definisi yang sama: pecahan diulang n kali berarti n faktor pembilang dan n faktor penyebut yang masing-masing menyusun pangkat sendiri; aturan ini menutup perdebatan yang sengaja ditunda pada Bab 1F.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan (a/b)ⁿ = aⁿ/bⁿ dan memakainya menghitung pecahan berpangkat.
+- **Poin bahasan:** membuka pecahan n kali → memisahkan pembilang dan penyebut; syarat b ≠ 0; berlaku untuk eksponen negatif dengan hasil kebalikan; menyederhanakan sebelum memangkatkan sebagai strategi.
+- **Definisi & notasi:** aturan berlaku dua arah: aⁿ/bⁿ = (a/b)ⁿ untuk menyederhanakan tulisan.
+- **Rumus & prosedur:** rumus: (a/b)ⁿ = aⁿ/bⁿ; prosedur: pangkati dua sisi terpisah → sederhanakan → bila eksponen negatif, balik dulu bentuknya.
+- **Contoh & latihan:** hitung (2/3)³ dengan dua jalan (buka langsung; pangkati pembilang dan penyebut terpisah), lalu tulis ulang 6²/3² sebagai satu pangkat pecahan.
+- **Batas & asumsi:** penyebut tidak nol; penyederhanaan memakai aturan pecahan biasa.
+- **Keterkaitan:** menjawab pertanyaan yang ditunda pada Bab 1F dan Bab 5D.
+
+</details>
+
+<details>
+<summary><strong>C. Sebar pangkat dengan tanda negatif dan eksponen luar negatif</strong></summary>
+
+**Catatan:** Kasus campuran ditangani dua lapis: tanda negatif adalah faktor sendiri yang menerima pangkatnya (pola ganjil-genap tetap berlaku), lalu eksponen luar negatif membalikan hasilnya; pemisahan langkah ini menjaga tanda tetap utuh sampai langkah akhir.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan sebar pangkat pada faktor bertanda negatif maupun dengan eksponen luar negatif.
+- **Poin bahasan:** (−ab)ⁿ: tanda sebagai faktor terpisah; eksponen luar negatif → kebalikan setelah sebar; menggabungkan dua langkah tanda; merapikan ke eksponen positif.
+- **Definisi & notasi:** urutan: sebar eksponen dulu → tentukan tanda → bila perlu, balik untuk eksponen negatif.
+- **Rumus & prosedur:** rumus: (−ab)ⁿ = (−1)ⁿ · aⁿ · bⁿ; prosedur: pisahkan −1 sebagai faktor → sebar → tentukan tanda akhir.
+- **Contoh & latihan:** hitung (−2 · 3)⁴, (−2 · 3)³, dan (2 × 10⁻²)⁻¹ dalam bentuk eksponen positif.
+- **Batas & asumsi:** seluruh faktor dikalikan; tidak ada penjumlahan di dalam kurung pada subbab ini.
+- **Keterkaitan:** menggabungkan Bab 1E dan Bab 3C dengan aturan sebar.
+
+</details>
+
+<details>
+<summary><strong>D. Arah balik: mengeluarkan pangkat dari faktor bersama</strong></summary>
+
+**Catatan:** Aturan dipakai mundur untuk menyederhanakan: dua pangkat bersama basis dan eksponen disatukan menjadi satu pangkat hasil perkalian — keterampilan yang memperpendek ekspresi sebelum dihitung dan menyiapkan cara menjawab pertanyaan besaran pada Bab 8.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatukan perkalian dua pangkat menjadi satu pangkat bentuk (ab)ⁿ dan (a/b)ⁿ bila memungkinkan.
+- **Poin bahasan:** syarat: eksponen sama pada seluruh faktor; menyatukan pembilang-penyebut ke dalam satu kurung; memeriksa dengan membuka; memakai trik membagi eksponen sama (misalnya 2³ · 5³ = 10³).
+- **Definisi & notasi:** pemekatan — arah balik aturan sebar; syarat eksponen identik di seluruh faktor.
+- **Rumus & prosedur:** rumus: aⁿ · bⁿ = (ab)ⁿ dan aⁿ/bⁿ = (a/b)ⁿ; prosedur: pastikan seluruh eksponen sama → satukan basis dalam kurung → hitung.
+- **Contoh & latihan:** satukan 2³ · 5³ menjadi satu pangkat lalu hitung nilainya, dan tulis 3⁴/7⁴ sebagai satu pangkat pecahan.
+- **Batas & asumsi:** eksponen wajib sama di semua faktor; selisih eksponen mengembalikan ke aturan Bab 4.
+- **Keterkaitan:** menjadi alat pembanding besaran pada Bab 8B.
+
+</details>
+
+<details>
+<summary><strong>E. Pangkat pada ekspresi dua faktor bertanda dan berpecahan</strong></summary>
+
+**Catatan:** Latihan integratif subbab: ekspresi yang memuat tanda, pecahan, dan dua faktor sekaligus dipangkati dengan urutan langkah yang rapi — sebar dulu, tanda menyusul, hasil dirapikan — sebelum subbab penutup memasang pagar keluaran.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pangkat atas ekspresi campuran dua faktor (bertanda dan berpecahan) hingga bentuk akhir yang benar.
+- **Poin bahasan:** sebar eksponen ke pembilang dan penyebut sekaligus; memperlakukan tanda sebagai faktor; menyederhanakan hasil per pangkat; mengecek dengan perkiraan kasar.
+- **Definisi & notasi:** seluruh aturan Bab 7A–C dipakai bersama; langkah ditulis per baris.
+- **Rumus & prosedur:** prosedur: (1) sebar eksponen ke semua faktor termasuk tanda → (2) hitung tiap pangkat → (3) sederhanakan pecahan hasil → (4) tentukan tanda akhir.
+- **Contoh & latihan:** kerjakan (−3/4)³ dan (−2x)² dengan langkah bertahap, lalu (10⁻¹)².
+- **Batas & asumsi:** x tetap sebagai simbol (hasil dibiarkan bervariabel); penjumlahan di dalam kurung tetap keluar cakupan aturan sebar.
+- **Keterkaitan:** menggabungkan Bab 7A–C dengan konvensi eksponen Bab 3.
+
+</details>
+
+<details>
+<summary><strong>F. Pagar penting: pangkat tidak sebar ke penjumlahan</strong></summary>
+
+**Catatan:** Bab ditutup dengan pagar terpenting seluruh topik pangkat: (a + b)ⁿ bukan aⁿ + bⁿ. Struktur penjumlahan di dalam pangkat tidak bisa dibuka dengan sebar sederhana, dan subbab ini memperlihatkan kegagalan itu dengan angka sekaligus menunjuk ke mana penyelesaiannya — identitas khas pada bagian akhir buku.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak sebar pangkat ke penjumlahan, membuktikan kegagalannya dengan angka, dan menyebut cara menanganinya.
+- **Poin bahasan:** (a + b)² ≠ a² + b² dengan bukti angka; mengapa sebar pangkat hanya untuk perkalian; jumlah kuadrat vs kuadrat jumlah (istilah dipakai hati-hati); penunjuk ke identitas khas di Bab 17.
+- **Definisi & notasi:** (a + b)ⁿ — penjumlahan dipangkatkan sebagai satu kesatuan; tidak ada rumus sebar untuk kasus ini.
+- **Rumus & prosedur:** prosedur penolakan: substitusikan a = 1, b = 1 → (1+1)² = 4 sedangkan 1² + 1² = 2 → klaim gugur.
+- **Contoh & latihan:** uji (2 + 3)² terhadap 2² + 3², lalu uji (1 + 2)³ terhadap 1³ + 2³; catat selisihnya.
+- **Batas & asumsi:** penghitungan (a + b)ⁿ lengkap menjadi milik identitas khas (Bab 17–18) dan pembangkit binomial di luar cakupan seri ini.
+- **Keterkaitan:** pagar ini menutup Bab 7 dan membuka pintu ke Bab 17.
+- **Kesalahan umum:** menyebar pangkat ke penjumlahan — (x + 4)² = x² + 16 adalah kesalahan paling produktif pada seluruh topik ini.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 8: Besaran pangkat — membandingkan dan mengestimasi</strong></summary>
+
+**Catatan:** Bab ini memindahkan perhatian dari menghitung ke menimbang: seberapa besar atau kecil sebuah pangkat, bagaimana membandingkan dua pangkat yang berbeda bentuk, dan kapan estimasi kasar sudah cukup. Keterampilan ini berguna untuk menolak hasil yang tidak masuk akal sekaligus menjadi bekal membaca notasi ilmiah pada bab berikutnya.
+
+<details>
+<summary><strong>A. Pertumbuhan pangkat: basis di atas nol</strong></summary>
+
+**Catatan:** Pola pertumbuhan diperkenalkan secara intuitif: basis lebih besar dari satu membuat pangkat membesar cepat, di antara nol dan satu justru mengecil, dan tanda negatif bergoyang-genap-ganjil — tiga perilaku yang membantu memperkirakan hasil sebelum menghitung.
+
+**Brief:**
+- **Tujuan:** Pembaca memperkirakan arah besaran pangkat dari basis dan eksponennya tanpa menghitung penuh.
+- **Poin bahasan:** basis > 1: makin besar eksponen makin besar hasil; 0 < basis < 1: makin besar eksponen makin kecil hasil; pangkat nol = 1 sebagai titik persimpangan; tanda hasil pada basis negatif (ganjil/genap).
+- **Definisi & notasi:** perilaku pangkat — sifat besaran hasil berdasarkan besaran basis; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur penimbang: periksa basis terhadap 1 → lihat arah eksponen → periksa tanda → perkirakan hasil.
+- **Contoh & latihan:** perkirakan tanpa menghitung penuh mana yang lebih besar: 0,5¹⁰ atau 0,5³; 2¹⁰ atau 3⁵; (−3)⁴ atau (−3)⁵.
+- **Batas & asumsi:** penimbangan bersifat kualitatif; perbandingan ketat dilakukan pada subbab berikutnya.
+- **Keterkaitan:** memakai pengalaman menghitung Bab 1D.
+
+</details>
+
+<details>
+<summary><strong>B. Membandingkan dua pangkat dengan strategi bentuk seragam</strong></summary>
+
+**Catatan:** Perbandingan dikerjakan dengan menyamakan dulu bentuk: eksponen disamakan atau basis disamakan bila memungkinkan, baru keputusan diambil — strategi seragam-ini juga berlaku pada bentuk akar nanti dan menjadi pola pikir baku membandingkan bentuk eksponensial.
+
+**Brief:**
+- **Tujuan:** Pembaca membandingkan dua pangkat dengan menyamakan salah satu komponennya lebih dulu.
+- **Poin bahasan:** menyamakan eksponen dengan memakai pangkat pangkat (menulis 4 = 2² dan 8 = 2³ lalu mengalih); menyamakan basis; memakai pangkat perantara; menggunakan perkalian faktor bersama (Bab 7D).
+- **Definisi & notasi:** bentuk seragam — kedua pangkat memiliki basis sama dan eksponen sama agar bisa dibandingkan langsung.
+- **Rumus & prosedur:** prosedur: pilih sasaran penyamaan (basis atau eksponen) → ubah dengan aturan Bab 4–7 → bandingkan → simpulkan.
+- **Contoh & latihan:** bandingkan 4⁶ dengan 8⁴ (setelah diseragamkan), dan bandingkan 2⁸ dengan 4⁵.
+- **Batas & asumsi:** penyamaan hanya memakai aturan pangkat yang sudah dibuktikan; bilangan acuan boleh dipakai bila penyamaan tidak praktis.
+- **Keterkaitan:** memakai seluruh aturan Bab 4–7 sebagai alat.
+
+</details>
+
+<details>
+<summary><strong>C. Estimasi kasar pangkat besar</strong></summary>
+
+**Catatan:** Untuk pangkat yang terlalu besar dihitung manual, subbab menyiapkan pintasan estimasi: mengganti faktor dengan bilangan dekat yang mudah, memakai pengali mendekati untuk memperkirakan — tanpa mengklaim ketepatan angka, hanya cukup untuk menimbang besaran.
+
+**Brief:**
+- **Tujuan:** Pembaca membuat perkiraan kasar nilai pangkat besar dengan faktor-faktor yang mudah dihitung.
+- **Poin bahasan:** mengganti 9⁵ ≈ 10⁵ sebagai pagar atas; memakai pengali kasar berulang; membandingkan dua estimasi untuk memutuskan mana lebih besar; kapan estimasi sudah cukup menjawab.
+- **Definisi & notasi:** pagar estimasi — batas atas dan bawah kasar hasil; tetap memakai istilah estimasi buku sebelumnya.
+- **Rumus & prosedur:** prosedur: dekatkan tiap faktor ke bilangan bulat mudah → hitung bentuk sederhana → catat sebagai perkiraan berpagar.
+- **Contoh & latihan:** perkirakan besaran 9⁴ dan 1,1¹⁰, lalu putuskan mana yang lebih besar di antara 9⁴ dan 1,1²⁰ berdasarkan estimasi tiap sisi.
+- **Batas & asumsi:** estimasi untuk penimbangan, bukan pengganti nilai tepat; nilai tepat baru dihitung bila diminta.
+- **Keterkaitan:** melanjutkan estimasi dari Bab 9 buku sebelumnya ke konteks pangkat.
+
+</details>
+
+<details>
+<summary><strong>D. Pangkat 0 ≤ a ≤ 1 dan a &gt; 1: dua arah berbeda</strong></summary>
+
+**Catatan:** Perilaku dua kelompok basis diperdalam dengan perbandingan berantai: membesar, tetap, atau mengecil bisa diputuskan hanya dari posisi basis terhadap nol, satu, dan tanda — tanpa menghitung, dan kasus tanda negatif ditambahkan sebagai lapisan terakhir.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun urutan beberapa pangkat berbasis sama dan memutuskan arah perubahan dari posisi basis.
+- **Poin bahasan:** a > 1 → kenaikan eksponen membesarkan hasil; 0 < a < 1 → kenaikan eksponen mengecilkan hasil; a = 1 → selalu 1; a negatif → lihat pola tanda dan mutlaknya.
+- **Definisi & notasi:** rantai urutan pangkat memakai simbol < dan >; tidak ada istilah fungsi (itu Buku 06).
+- **Rumus & prosedur:** prosedur: kelompokkan basis → tentukan arah berdasarkan posisi terhadap 1 → tambahkan penimbang tanda bila basis negatif → susun rantai.
+- **Contoh & latihan:** susun urutan 0,7², 0,7⁵, 0,7⁰, dan bandingkan (−0,5)³ dengan (−0,5)⁴ dari sisi besaran mutlak dan tandanya.
+- **Batas & asumsi:** urutan berbasis sama atau yang bisa diseragamkan; analisis sifat naik-turun formal menjadi materi fungsi di Buku 06.
+- **Keterkaitan:** dirumuskan dari Bab 8A menjadi keputusan terstruktur.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan penimbangan: menolak hasil yang tidak masuk akal</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan pemeriksaan: beberapa hasil hitung disajikan — sebagian benar, sebagian jebakan — dan pembaca harus menimbang mana yang mungkin terjadi berdasarkan perilaku pangkat; keterampilan ini menutup buku kebiasaan memverifikasi sebelum menerima angka.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai kemungkinan beberapa hasil pangkat dengan penimbangan besaran dan tandanya, lalu menandai yang tidak masuk akal.
+- **Poin bahasan:** menimbang dari tanda (ganjil/genap); menimbang dari besaran terhadap pangkat tetangga; menolak hasil yang terlalu jauh dari pagar estimasi; memperbaiki hasil ditolak dengan menghitung ulang bagian yang bermasalah.
+- **Definisi & notasi:** kemungkinan hasil — penilaian masuk-akal tidaknya angka; memakai seluruh alat Bab 8A–D.
+- **Rumus & prosedur:** prosedur: periksa tanda → periksa besaran kasar → bila lolos dua pemeriksaan → hasil layak diterima → bila gagal → hitung ulang.
+- **Contoh & latihan:** nilai kemungkinan hasil: (−2)⁵ = −32; 1,1²⁰ = 7,4…; 3⁴ = 81; 0,5¹⁰ = 1024 — tandai yang tidak masuk akal dan perbaiki dengan perkiraan yang tepat.
+- **Batas & asumsi:** penilaian kemungkinan bukan pembuktian kebenaran angka tepat.
+- **Keterkaitan:** menutup Bab 8; Bab 9 memakai penimbangan ini pada notasi ilmiah.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 9: Notasi ilmiah dan aturan pangkat yang bekerja di dalamnya</strong></summary>
+
+**Catatan:** Bab ini menautkan buku dengan notasi ilmiah dari buku sebelumnya: aturan pangkat yang sudah dibuktikan kini dipakai mengalih-membagi perkalian bilangan berpangkat sepuluh. Seluruh langkah dijalankan transparan — faktor kecil dan faktor sepuluh diurungkan berurutan — sampai kebiasaan itu menjadi cepat tanpa kehilangan jejak alasan.
+
+<details>
+<summary><strong>A. Mengalih pangkat sepuluh: aturan Bab 4 langsung terpakai</strong></summary>
+
+**Catatan:** Perkalian dua notasi ilmiah dikerjakan dengan memisahkan faktor 1–10 dari pangkat sepuluhnya: aturan aᵐ · aⁿ mengurus sepuluhnya, sementara dua bilangan pendek dikalikan sebagai bilangan biasa — pemisahan yang membuat langkah panjang terasa pendek.
+
+**Brief:**
+- **Tujuan:** Pembaca mengalikan dua bilangan dalam notasi ilmiah dengan memisahkan faktor pendek dan pangkat sepuluh.
+- **Poin bahasan:** memisahkan a × 10ᵐ dan b × 10ⁿ; mengalikan a dan b; menjumlahkan eksponen sepuluh; menormalisasi bila hasil a × b di luar rentang 1–10.
+- **Definisi & notasi:** normalisasi — menulis ulang hasil agar faktor depan kembali ke rentang 1 ≤ |a| < 10.
+- **Rumus & prosedur:** rumus: (a × 10ᵐ)(b × 10ⁿ) = (a·b) × 10ᵐ⁺ⁿ; prosedur: kalikan bagian pendek → jumlahkan eksponen → normalisasi bila perlu.
+- **Contoh & latihan:** hitung (2 × 10³)(3 × 10⁴), lalu (6 × 10²)(5 × 10³) sampai bentuk normalisasi akhir.
+- **Batas & asumsi:** seluruh angka pada rentang normal notasi ilmiah; pembulatan digit tidak dilakukan di sini.
+- **Keterkaitan:** langsung memakai Bab 4A dan konvensi dari buku sebelumnya.
+
+</details>
+
+<details>
+<summary><strong>B. Membagi notasi ilmiah: eksponen dikurangi</strong></summary>
+
+**Catatan:** Pembagian dikerjakan dengan pola yang sama terbalik: faktor pendek dibagi, eksponen sepuluh dikurangi, lalu hasil dinormalisasi — termasuk kasus hasil yang perlu digeser agar faktor depan sah.
+
+**Brief:**
+- **Tujuan:** Pembaca membagi dua bilangan notasi ilmiah dengan langkah terpisah dan menormalisasi hasilnya.
+- **Poin bahasan:** membagi bagian pendek; mengurangkan eksponen sepuluh; hasil bagi bagian pendek di luar 1–10 (misalnya 0,5 → 5 × 10⁻¹); menggeser faktor depan sambil menyesuaikan eksponen.
+- **Definisi & notasi:** normalisasi hasil bagi memakai aturan geser koma dari buku sebelumnya.
+- **Rumus & prosedur:** rumus: (a × 10ᵐ)/(b × 10ⁿ) = (a/b) × 10ᵐ⁻ⁿ; prosedur: bagi bagian pendek → kurangkan eksponen → normalisasi.
+- **Contoh & latihan:** hitung (6 × 10⁵)/(3 × 10²), dan (4 × 10³)/(8 × 10⁴) sampai bentuk normal.
+- **Batas & asumsi:** pembagi tidak nol; hasil akhir selalu ditulis dalam notasi ilmiah normal.
+- **Keterkaitan:** memakai Bab 5A dan 5B.
+
+</details>
+
+<details>
+<summary><strong>C. Pangkat sebuah notasi ilmiah</strong></summary>
+
+**Catatan:** Pangkat di atas seluruh notasi ilmiah dikerjakan memakai aturan sebar: kedua komponen menerima pangkatnya sendiri, dan sepuluhnya mengalih eksponen — memperlihatkan bagaimana tiga aturan utama buku ini bekerja dalam satu langkah.
+
+**Brief:**
+- **Tujuan:** Pembaca memangkatkan sebuah bilangan notasi ilmiah dengan menyebar pangkat ke dua komponennya.
+- **Poin bahasan:** sebar pangkat ke faktor pendek dan ke 10ᵐ; mengalih eksponen pada (10ᵐ)ⁿ; hasil disusun ulang ke bentuk normal; kasus eksponen luar negatif.
+- **Definisi & notasi:** (a × 10ᵐ)ⁿ dengan aturan Bab 6 dan Bab 7 sekaligus.
+- **Rumus & prosedur:** rumus: (a × 10ᵐ)ⁿ = aⁿ × 10ᵐⁿ; prosedur: sebar → hitung dua pangkat → normalisasi.
+- **Contoh & latihan:** hitung (2 × 10³)⁴ dan (5 × 10⁻²)² dalam bentuk normal.
+- **Batas & asumsi:** pangkat bulat saja; pangkat pecahan baru dibahas setelah akar diperkenalkan nanti.
+- **Keterkaitan:** menggabungkan Bab 6A dan Bab 7A.
+
+</details>
+
+<details>
+<summary><strong>D. Menyusun langkah rapi operasi notasi ilmiah</strong></summary>
+
+**Catatan:** Latihan integratif menggabungkan kalikan, bagi, dan pangkat dalam satu ekspresi; langkah ditulis berurutan dengan dua kolom pemisah — bagian pendek dan bagian sepuluh — supaya kesalahan bisa ditelusuri per bagian ketika hasilnya tidak sesuai perkiraan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan operasi campuran notasi ilmiah dengan pencatatan langkah yang terpisah antara bagian pendek dan bagian sepuluh.
+- **Poin bahasan:** menyelesaikan pangkat dulu (dari dalam), lalu kalikan/bagi; memisahkan pencatatan dua bagian; normalisasi hanya di langkah akhir; pemeriksaan dengan penimbangan besaran.
+- **Definisi & notasi:** dua bagian — faktor pendek (1–10) dan faktor 10ⁿ; konvensi urutan operasi buku sebelumnya tetap berlaku.
+- **Rumus & prosedur:** prosedur: (1) kerjakan pangkat berlapis → (2) kalikan/bagi bagian pendek → (3) jumlah/kurang eksponen 10 → (4) normalisasi akhir → (5) cek besaran.
+- **Contoh & latihan:** kerjakan (2 × 10³)(4 × 10²) : (8 × 10⁴) dengan catatan langkah dua bagian.
+- **Batas & asumsi:** seluruh bentuk masuk akal dikerjakan dalam notasi ilmiah; hasil akhir wajib normal.
+- **Keterkaitan:** memakai Bab 9A–C sebagai komponennya.
+
+</details>
+
+<details>
+<summary><strong>E. Batas: eksponen lanjut, fungsi eksponen, dan logaritma</strong></summary>
+
+**Catatan:** Bab dan rangkaian eksponen praktis ditutup dengan pagar: aturan pangkat kini lengkap untuk keperluan manipulasi, tetapi pertanyaan tentang fungsi y = aˣ dan logaritma sebagai objek pembelajaran tidak dibahas di sini — keduanya menjadi prasyarat cabang Calculus sesuai pembagian seri, sementara persamaan dan pertidaksamaan bergantung pangkat tetap di Buku 03–04.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut cakupan eksponen yang sudah dikuasai dan tiga rujukan keluar yang tidak dijawab di buku ini.
+- **Poin bahasan:** sudah dikuasai: seluruh aturan pangkat bulat + notasi ilmiah; ditunda: persamaan bergantung pangkat (Buku 03), pertidaksamaan pangkat (Buku 04), fungsi eksponen-logaritma (prasyarat Calculus); alasan pemisahan: satu fokus per buku.
+- **Definisi & notasi:** fungsi eksponen dan logaritma — hanya disebut sebagai nama rujukan, tanpa materi.
+- **Rumus & prosedur:** prosedur pilih bahan: aturan manipulasi → buku ini; objek fungsi/logaritma → rujukan Calculus; penyelesaian persamaan/pertidaksamaan → Buku 03–04.
+- **Contoh & latihan:** petakan enam persoalan: sederhanakan 2³·2⁻⁵; selesaikan 2ˣ = 8; gambar y = 2ˣ; cari x dari log₂ 8; bandingkan 3⁵⁰ dan 5³⁰; tulis (4×10³)².
+- **Batas & asumsi:** penunjuk arah, bukan materi rujukan; batas serupa tetap berlaku pada akar-akar lanjutan di luar cakupan buku.
+- **Keterkaitan:** menutup rangkaian eksponen; dua bagian berikut masuk ke dunia akar.
+
+</details>
+</details>
