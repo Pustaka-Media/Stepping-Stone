@@ -1435,7 +1435,7 @@
 - **Asumsi dan batas:** Fungsi nol adalah satu-satunya fungsi yang genap sekaligus ganjil; di luar itu kedua sifat paritas saling meniadakan sehingga tidak perlu diuji keduanya bila salah satu sudah gagal.
 - **Contoh penerapan:** Untuk f(x) = cos(2x) diperoleh f(−x) = cos(−2x) = cos(2x) sehingga genap, dan periodenya 2π/2 = π, jadi grafik cukup dilukis pada [0, π/2] lalu dicerminkan dan diulang.
 - **Kesalahan umum:** Menganggap fungsi genap tidak mungkin periodik; menyebut fungsi konstan sebagai fungsi ganjil; melukis satu periode penuh padahal simetri memotong pekerjaan menjadi separuh.
-- **Keterkaitan:** Bab 16 buku ini memakai sifat paritas untuk menyederhanakan identitas trigonometri, sifat periodik menyederhanakan perhitungan integral pada satu periode di Buku 10 Bab 8, dan deret fungsi periodik dibahas di cabang Trigonometri.
+- **Keterkaitan:** Bab 16 buku ini memakai sifat paritas untuk menyederhanakan identitas trigonometri, sifat periodik menyederhanakan perhitungan integral pada satu periode di Buku 10 Bab 8, dan deret fungsi periodik dibahas di Buku 34.
 
 </details>
 
