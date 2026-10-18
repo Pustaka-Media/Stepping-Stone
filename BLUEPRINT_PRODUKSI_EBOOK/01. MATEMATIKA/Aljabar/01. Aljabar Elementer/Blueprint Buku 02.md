@@ -856,3 +856,210 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 10: Pengenalan akar kuadrat</strong></summary>
+
+**Catatan:** Bab ini membuka bagian akar: operasi kebalikan pemangkatan yang mencari bilangan jika kuadratnya diketahui. Definisi dibangun dari bilangan perseksi sempurna lebih dulu, lalu diperluas ke bilangan lain dengan penempatan antara dua bilangan — tanpa klaim berlebihan, karena pembuktian tuntas sifat irasionalnya menjadi milik rumpun Teori Bilangan.
+
+<details>
+<summary><strong>A. Akar sebagai operasi kebalikan kuadrat</strong></summary>
+
+**Catatan:** Akar kuadrat diperkenalkan sebagai pertanyaan balik dari pemangkatan: bila a² diketahui, bilangan apakah yang menyusunnya? Hubungan kebalikan ini dipasang sejak awal agar akar tidak diperlakukan sebagai tombol calculator yang maknanya disembunyikan.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan akar kuadrat sebagai operasi kebalikan kuadrat dan menuliskan pertanyaannya dalam bentuk akar.
+- **Poin bahasan:** dari a² = n mencari a; tanda √ sebagai operasi akar kuadrat; akar bilangan positif hasil kuadrat bilangan bulat; membaca "akar kuadrat dari …".
+- **Definisi & notasi:** √n — akar kuadrat utama (nonnegatif) dari n; n di bawah garis akar disebut radikan; hasil akar disebut akar.
+- **Rumus & prosedur:** prosedur: kenali radikan → tanyakan bilangan bulat nonnegatif apa yang jika dikuadratkan menghasilkannya → bila tidak ada, tandai untuk bab lanjut.
+- **Contoh & latihan:** tulis pertanyaan akar untuk 49, 64, dan 0,01; sebutkan bilangan apa yang berkuadratkan 121.
+- **Batas & asumsi:** radikan pada tahap ini bilangan nonnegatif; akar dari bilangan negatif tidak didefinisikan di sini.
+- **Keterkaitan:** kebalikan langsung dari operasi pangkat Bab 1.
+
+</details>
+
+<details>
+<summary><strong>B. Bilangan perseksi sempurna dan tabel akarnya</strong></summary>
+
+**Catatan:** Kumpulan bilangan perseksi sempurna — 1, 4, 9, 16, … — diperkenalkan sebagai satu-satunya radikan yang akar bulatnya langsung tersedia; hafalan seperlunya atas kuadrat sampai 15² dibangun melalui pola, bukan daftar kaku.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali bilangan perseksi sempurna, menuliskan akar kuadratnya, dan menemukan kuadrat bilangan bulat berurutan lewat penambahan ganjil.
+- **Poin bahasan:** perseksi sempurna = kuadrat bilangan bulat nonnegatif; daftar kuadrat 1–15; pola selisih ganjil (4, 9, 16 = 1+3, 4+5, 9+7); bilangan di antara perseksi sempurna tidak berakar bulat.
+- **Definisi & notasi:** perseksi sempurna — bilangan yang merupakan kuadrat bilangan bulat nonnegatif; √(k²) = k untuk k ≥ 0.
+- **Rumus & prosedur:** pola: k² = Σ bilangan ganjil pertama k (sebagai alat bantu mengingat, bukan rumus wajib); prosedur: cari dua perseksi sempurna yang mengapit → tentukan apakah radikan persis salah satunya.
+- **Contoh & latihan:** hitung √144, √225, tentukan apakah 50 perseksi sempurna, dan lanjutkan deret kuadrat: 12², 13², 14².
+- **Batas & asumsi:** akar bulat hanya untuk perseksi sempurna; radikan lain ditangani pada Bab 10C.
+- **Keterkaitan:** bekal menghitung cepat untuk seluruh bagian akar.
+
+</details>
+
+<details>
+<summary><strong>C. Akar bilangan bukan perseksi: ditempatkan, bukan ditebak</strong></summary>
+
+**Catatan:** Ketika radikan bukan perseksi sempurna, subbab mengajarkan menempatkan hasilnya di antara dua bilangan bulat berturut-turut — jawaban yang jujur dan cukup untuk sebagian besar kebutuhan, tanpa memalsukan nilai yang sebenarnya tidak bulat.
+
+**Brief:**
+- **Tujuan:** Pembaca menempatkan akar kuadrat bilangan bukan perseksi di antara dua bilangan bulat yang benar.
+- **Poin bahasan:** mencari perseksi sempurna pengapit; akar bertanda kurung; nilai akar tidak perlu ditulis bulat bila tidak bulat; memakai perkiraan pecahan bila perlu.
+- **Definisi & notasi:** apit — dua perseksi sempurna yang mengapit radikan; penulisan √50 untuk hasil yang tidak bulat.
+- **Rumus & prosedur:** prosedur: cari k² terbesar yang masih ≤ radikan dan (k+1)² yang sudah > radikan → tulis apitan k < √n < k+1 → simpulkan bilangan bulat pengapitnya.
+- **Contoh & latihan:** tentukan bilangan bulat pengapit √50 dan √80, lalu perkirakan nilai √70 lebih dekat ke 8 atau ke 9.
+- **Batas & asumsi:** apitan cukup untuk keperluan menimbang; pendekatan desimal ketat tidak diminta kecuali dengan alat hitung yang diizinkan soal.
+- **Keterkaitan:** memakai teknik apit dari buku sebelumnya.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat √(a²) = |a|, bukan sembarang a</strong></summary>
+
+**Catatan:** Sifat paling penting akar ditegaskan: akar dari kuadrat menghasilkan nilai mutlak, karena hasil akar nonnegatif sementara bilangan aslinya bisa negatif; pemisahan ini menutup salah hitung klasik yang muncul lagi dan lagi saat bentuk akar disederhanakan.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan √(a²) = |a| dan menentukan hasil akhirnya sesuai tanda bilangan aslinya.
+- **Poin bahasan:** hasil akar utama nonnegatif; kasus a ≥ 0: hasil = a; kasus a < 0: hasil = −a; menautkan ke nilai mutlak buku sebelumnya; akar dari kuadrat pecahan.
+- **Definisi & notasi:** akar utama — nilai nonnegatif yang ditulis √; sifat: √(a²) = |a|.
+- **Rumus & prosedur:** rumus: √(a²) = |a|; prosedur: kuadratkan-ubah → tentukan tanda a → keluarkan nilai mutlak → simpulkan per kasus.
+- **Contoh & latihan:** hitung √(5²), √((−5)²), dan √((−0,4)²); tulis hasil √((3 − 7)²) tanpa salah tanda.
+- **Batas & asumsi:** sifat berlaku untuk seluruh bilangan real; membuka lebih jauh bentuk √(…)² mengikuti aturan tanda Bab 14.
+- **Keterkaitan:** menyambungkan akar dengan nilai mutlak dari buku sebelumnya.
+- **Kesalahan umum:** menulis √((−5)²) = −5 hanya karena melihat tanda negatif di dalam, padahal hasil akar tidak mungkin negatif.
+
+</details>
+
+<details>
+<summary><strong>E. (a)² = (√a)² dan syarat nonnegatif</strong></summary>
+
+**Catatan:** Dua arah kebalikan dipasangkan: memangkatkan akar mengembalikan radikannya, sedangkan mengakarkan kuadrat menghasilkan nilai mutlak — dua fakta serupa yang berbeda syaratnya; subbab menegaskan syarat radikan nonnegatif sebagai pintu masuk seluruh materi akar.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan (√a)² = a (syarat a ≥ 0) dari √(a²) = |a| (semua a) dan menyebut syarat keberlakuan akar.
+- **Poin bahasan:** (√a)² = a untuk a ≥ 0; √(a²) = |a| tanpa syarat tanda; syarat radikan ≥ 0 sebagai dasar; akar 0 dan akar 1.
+- **Definisi & notasi:** radikan nonnegatif — syarat wajib agar akar didefinisikan di bilangan real; perbandingan dua sifat berpasangan.
+- **Rumus & prosedur:** rumus: (√a)² = a, a ≥ 0; √(a²) = |a|; prosedur: tentukan urutan operasinya (akar dulu atau kuadrat dulu) → pilih sifat yang sesuai.
+- **Contoh & latihan:** hitung (√7)², √(7²), dan tentukan nilai x yang membuat √x terdefinisi.
+- **Batas & asumsi:** bila radikan negatif → tidak terdefinisi dalam bilangan real; penyelesaian ke bidang lain dirujuk ke Buku 10 (bilangan kompleks).
+- **Keterkaitan:** melengkapi Bab 10A dan 10D.
+
+</details>
+
+<details>
+<summary><strong>F. Batas akar negatif: keluar cakupan real</strong></summary>
+
+**Catatan:** Subbab menutup definisi dengan pagar: akar kuadrat bilangan negatif tidak didefinisikan dalam bilangan real, dan itu bukan berarti matematika kehabisan jawaban — hanya berarti jawabannya ada di buku lain. Pemahaman batas ini mencegah penulisan nilai palsu seperti √(−9) = −3.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak hasil akar kuadrat bilangan negatif dalam konteks real dan menyebut tempat materinya.
+- **Poin bahasan:** kuadrat bilangan real selalu ≥ 0 sehingga akar negatif tak punya jawaban real; √(−9) bukan −3 (periksa: (−3)² = 9 ≠ −9); penunjuk ke Buku 10 untuk bilangan kompleks; larangan memisahkan √(−a) menjadi −√a.
+- **Definisi & notasi:** tidak terdefinisi dalam real — status hasil di luar himpunan jawaban; istilah bilangan kompleks hanya sebagai rujukan nama.
+- **Rumus & prosedur:** prosedur: periksa tanda radikan → nonnegatif → lanjutkan; negatif → hentikan dan catat sebagai di luar cakupan.
+- **Contoh & latihan:** nilai benar/salah: √(−16) = −4; √(−16) = 4; −√16 = −4 — mana yang sah dan mengapa.
+- **Batas & asumsi:** seluruh buku ini bekerja di dalam bilangan real; materi bilangan kompleks dirujuk ke Buku 10.
+- **Keterkaitan:** pagar ini berlaku pada seluruh sisa bagian akar.
+- **Kesalahan umum:** membiarkan tanda negatif lolos dengan "mengeluarkan" −1 dari akar, menghasilkan jawaban negatif yang tidak sah.
+
+</details>
+
+<details>
+<summary><strong>G. Latihan dasar akar kuadrat</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan padu: akar perseksi sempurna, penempatan akar nonsempurna, sifat √(a²), dan penolakan akar negatif — empat kompetensi inti yang menjadi gerbang ke operasi akar pada bab-bab berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan latihan empat bentuk sekaligus dan menandai status hasil tiap butir dengan benar.
+- **Poin bahasan:** akar perseksi sempurna; apitan akar nonsempurna; √(a²) untuk a negatif; status √ negatif; mengecek hasil dengan mengkuadratkan balikan.
+- **Definisi & notasi:** seluruh istilah Bab 10; pemeriksa balik: kuadratkan hasil untuk memastikan.
+- **Rumus & prosedur:** prosedur: kenali jenis butir → jalankan aturan masing-masing → cek balik dengan kuadrat → catat status.
+- **Contoh & latihan:** delapan butir: √81; √100; pengapit √45; √((−9)²); (√11)²; status √(−25); sebutkan syarat √(2x); nilai √0,36.
+- **Batas & asumsi:** seluruh butir dalam bilangan real; hasil negatif dari akar hanya muncul lewat tanda di luar, bukan dari √ negatif.
+- **Keterkaitan:** menutup Bab 10; Bab 11 mulai mengoperasikan dua akar bersamaan.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 11: Sifat akar pada perkalian dan pembagian</strong></summary>
+
+**Catatan:** Bab ini memasang dua sifat utama: akar perkalian sama dengan perkalian akarnya, dan berlaku pula untuk pembagian — dengan syarat nonnegatif yang ketat. Bersamaan dengan itu, pagar terpenting bagian akar dipasang: akar TIDAK sebar ke penjumlahan.
+
+<details>
+<summary><strong>A. √(ab) = √a · √b dengan syarat a, b ≥ 0</strong></summary>
+
+**Catatan:** Sifat perkalian dibangun dari arti akar: mencari bilangan yang jika dikuadratkan menghasilkan ab sama dengan mengalikan akar-akarnya, selama keduanya nonnegatif — syarat ini tidak dilepas, karena tanpanya sifat menghasilkan kekacauan pada radikan negatif.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai sifat √(ab) = √a·√b pada dua arah dengan syaratnya.
+- **Poin bahasan:** memekatkan dua akar menjadi satu; memecah satu akar menjadi dua; syarat a dan b nonnegatif; uji dengan mengkuadratkan balikan hasil.
+- **Definisi & notasi:** sifat akar perkalian; syarat ditulis bersama rumus setiap kali.
+- **Rumus & prosedur:** rumus: √(ab) = √a · √b, a ≥ 0, b ≥ 0; prosedur: pastikan radikan tak negatif → pecah atau satukan sesuai kebutuhan → sederhanakan.
+- **Contoh & latihan:** kerjakan √(4 · 9), √(100 · 4), dan tulis √48 sebagai perkalian dua akar (penunjuk ke pemfaktoran Bab 12).
+- **Batas & asumsi:** syarat nonnegatif wajib diperiksa; radikan negatif mengikuti pagar Bab 10F.
+- **Keterkaitan:** dibangun dari definisi Bab 10A.
+
+</details>
+
+<details>
+<summary><strong>B. √(a/b) = √a / √b untuk pembagian</strong></summary>
+
+**Catatan:** Sifat pembagian diturunkan dari sifat perkalian dan aturan pecahan: akar hasil bagi sama dengan hasil bagi akarnya, dengan penyebut tidak nol dan kedua radikan nonnegatif — lengkap dengan cara memeriksanya lewat pembalikan kuadrat.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai sifat akar pembagian pada dua arah beserta syaratnya.
+- **Poin bahasan:** memecah akar pecahan; menyatukan pecahan di bawah satu akar; syarat pembilang ≥ 0 dan penyebut > 0; pemeriksaan dengan mengkuadratkan.
+- **Definisi & notasi:** sifat akar pembagian; penyebut akar tidak boleh nol.
+- **Rumus & prosedur:** rumus: √(a/b) = √a/√b, a ≥ 0, b > 0; prosedur: pastikan syarat → pecah atau satukan → sederhanakan pecahan hasilnya.
+- **Contoh & latihan:** kerjakan √(36/49), tulis √(7/8) sebagai satu pecahan berakar, dan hitung √(0,04).
+- **Batas & asumsi:** seluruh bentuk real nonnegatif; pecahan di bawah akar tidak memiliki penyebut variabel negatif pada konteks soal.
+- **Keterkaitan:** mengikuti sifat Bab 11A.
+
+</details>
+
+<details>
+<summary><strong>C. Arah balik: memekatkan akar menjadi satu</strong></summary>
+
+**Catatan:** Sifat dipakai mundur sebagai alat menyederhanakan: dua akar terpisah disatukan agar isinya difaktorkan bersama — langkah yang membuka jalan menemukan perseksi sempurna tersembunyi pada radikan besar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatukan dua akar perkalian/pembagian menjadi satu akar tunggal untuk langkah penyederhanaan berikutnya.
+- **Poin bahasan:** syarat eksponen akar sama (setara pangkat 1/2 nanti); memekatkan untuk menggabungkan faktor; memekatkan pecahan berakar; pemeriksaan balik.
+- **Definisi & notasi:** pemekatan akar — arah balik sifat Bab 11A–B.
+- **Rumus & prosedur:** rumus: √a · √b = √(ab); √a / √b = √(a/b); prosedur: pastikan syarat → satukan isinya → cari faktor perseksi di dalam (Bab 12).
+- **Contoh & latihan:** satukan √3 · √12, dan √10 / √2, lalu tentukan apakah hasilnya bilangan bulat.
+- **Batas & asumsi:** hanya akar kuadrat yang disatukan; akar berindeks lain tidak ada di buku ini.
+- **Keterkaitan:** menjadi persiapan langsung Bab 12.
+
+</details>
+
+<details>
+<summary><strong>D. Mengapa syarat nonnegatif tidak boleh dilepas</strong></summary>
+
+**Catatan:** Konsekuensi melanggar syarat diperlihatkan dengan kasus radikan negatif: tanpa syarat, sifat akan mengklaim hal yang mustahil — membiarkannya begitu saja membuat ekspresi tidak terdefinisi justru berubah menjadi kelihatannya sah; subbab ini menempa kebiasaan mengecek syarat sebelum memakai rumus.
+
+**Brief:**
+- **Tujuan:** Pembaca mendemonstrasikan kegagalan sifat akar pada radikan negatif dan menegaskan kebiasaan mengecek syarat.
+- **Poin bahasan:** kasus √(−4 · −9): hasil nyata √36 = 6 sedangkan √(−4)·√(−9) tidak terdefinisi real; alasan syarat; membiasakan cek dua radikan sebelum memecah.
+- **Definisi & notasi:** syarat keberlakuan — bagian sah dari rumus; bukan catatan tambahan yang boleh diabaikan.
+- **Rumus & prosedur:** prosedur: baca rumus beserta syaratnya → cek radikan → baru terapkan; bila gagal → cari jalan lain (faktorkan dulu, Bab 12).
+- **Contoh & latihan:** nilai apakah sifat boleh dipakai pada √(−2 · −8); kerjakan dengan memfaktorkan lebih dulu menjadi √16, lalu bandingkan dengan memecah langsung.
+- **Batas & asumsi:** bila setelah faktorisasi pun masih negatif → pagar Bab 10F berlaku.
+- **Keterkaitan:** memakai kasus Bab 10F sebagai contoh induk.
+
+</details>
+
+<details>
+<summary><strong>E. Pagar besar: akar tidak sebar ke penjumlahan</strong></summary>
+
+**Catatan:** Bab ditutup dengan pagar sejajar Bab 7F: √(a + b) ≠ √a + √b. Kegagalan ditunjukkan dengan angka sekaligus diberi jalan keluar yang benar — menyatukan di bawah satu akar atau menghitung nilai di dalam lebih dulu — sehingga pembaca memiliki prosedur pengganti, bukan hanya larangan.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak sebar akar ke penjumlahan, membuktikannya dengan angka, dan menunjukkan cara yang benar menanganinya.
+- **Poin bahasan:** √(9 + 16) ≠ 3 + 4 dengan perhitungan dua sisi; yang benar: hitung isi dulu atau satukan di bawah akar; hubungan pagar ini dengan Bab 7F pada pangkat.
+- **Definisi & notasi:** akar penjumlahan — radikan berupa jumlah; tidak ada aturan sebar untuk kasus ini.
+- **Rumus & prosedur:** prosedur: uji dengan angka (a = 9, b = 16) → bandingkan → bila perlu hasil akar penjumlahan → kerjakan isinya dulu → akar di langkah akhir.
+- **Contoh & latihan:** uji √(25 + 144) terhadap √25 + √144 dengan menghitung dua sisi, lalu hitung √(36 + 64) dengan cara yang benar (hitung isinya lebih dulu).
+- **Batas & asumsi:** penjumlahan di bawah akar tetap boleh dikerjakan isinya bila hasilnya nonnegatif; yang dilarang hanya memecahnya.
+- **Keterkaitan:** pasangan pagar dengan Bab 7F; membuka jalan ke identitas khas di bagian akhir buku.
+- **Kesalahan umum:** menulis √(a + b) = √a + √b — kesalahan yang langsung terbantah begitu angka disisipkan.
+
+</details>
+</details>
