@@ -785,3 +785,192 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 9: Sifat genap, ganjil, dan simetri grafik</strong></summary>
+
+**Catatan:** Menyubstitusi −x ke dalam aturan membuka satu pemeriksaan simetri yang murah: bila hasilnya kembali persis seperti semula, grafiknya cermin di sumbu tegak (genap); bila hasilnya berlawanan tanda, grafiknya berputar di titik asal (ganjil); bila keduanya tidak terjadi, tidak ada simetri — dan subbab-subbab berikut membangun ketiga kesimpulan itu beserta kegunaannya menghitung tanpa rumus penuh.
+
+<details>
+<summary><strong>A. Uji substitusi −x</strong></summary>
+
+**Catatan:** Uji genap-ganjil dimulai dari satu langkah hitung yang selalu sama: tulis f(−x), sederhanakan, lalu bandingkan dengan f(x) dan −f(x) — bukan dengan melihat gambar, karena gambar hanya menjadi konfirmasi; subbab melatih membaca hasil bandingan itu tanpa tergesa menyimpulkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan uji f(−x) dan menempatkan hasilnya ke salah satu dari tiga kategori.
+- **Poin bahasan:** langkah: ganti seluruh x dengan −x → sederhanakan → bandingkan; tiga hasil: = f(x) → genap; = −f(x) → ganjil; = keduanya tidak → tidak genap dan tidak ganjil; contoh paling jujur: f(x) = x + 1 (f(−x) = −x + 1 — tidak sama dengan x + 1 maupun −x − 1); kesalahan membaca: menganggap f(−x) ≠ f(x) otomatis berarti ganjil (bisa saja keduanya tidak); menampilkan bandingan secara berurutan agar tidak tertukar; verifikasi grafis opsional: cocokkan dengan gambar bila ada.
+- **Definisi & notasi:** uji genap-ganjil; substitusi −x.
+- **Rumus & prosedur:** prosedur: f(−x) → sederhanakan → cocokkan dengan f(x) dan −f(x) → kategorikan.
+- **Contoh & latihan:** jalankan uji pada: f(x) = x² + 3; f(x) = x³ − x; f(x) = x² + x; f(x) = 1/x² (sederhanakan dulu — hasilnya apa); nyatakan bahwa fungsi konstanta nol memenuhi kedua syarat sekaligus (fungsi 0 — kategorinya apa).
+- **Batas & asumsi:** seluruh x dan −x berada di domain (syarat awal: domain simetris terhadap 0 — subbab D).
+- **Keterkaitan:** memakai evaluasi Bab 1C; grafik konfirmasi → Bab 3.
+
+</details>
+
+<details>
+<summary><strong>B. Fungsi genap: cermin pada sumbu tegak</strong></summary>
+
+**Catatan:** Fungsi genap memenuhi f(−x) = f(x) — nilainya sama di dua titik yang berselisih tanda — dan konsekuensi grafisnya persis cermin terhadap sumbu-tegak: apa pun yang terjadi di kanan, ada salinan identik di kiri; contoh klasiknya memuat x², |x|, dan fungsi konstan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali fungsi genap, membuktikannya dengan uji, dan memakai simetri-nya.
+- **Poin bahasan:** definisi: f(−x) = f(x) untuk semua x di domain; syarat domain: bila x ada maka −x juga ada (domain simetris); sifat grafis: cermin terhadap sumbu-tegak; contoh: x², |x|, x² + 5, konstan; pemanfaatan hitung: f(−3) = f(3) bila f genap (tanpa substitusi penuh); fungsi genap + ganjil ≠ otomatis genap (penjumlahan tidak dijamin); membaca gambar: bagian kiri adalah bayangan kanan; kasus domain tidak simetris → tidak layak disebut genap (contoh f(x) = x² dengan domain [0, ∞) — hati-hati).
+- **Definisi & notasi:** fungsi genap; simetri sumbu-tegak; domain simetris.
+- **Rumus & prosedur:** rumus: f(−x) = f(x); prosedur: cek domain simetris → uji substitusi → simpulkan → (opsional) konfirmasi gambar.
+- **Contoh & latihan:** buktikan genap: f(x) = 2x² − 1; f(x) = |x| + x²; manfaatkan f genap dengan f(4) = 9: tulis f(−4); tunjukkan f(x) = x² dengan D = [0, 2) tidak memenuhi syarat domain simetris (apa yang hilang).
+- **Batas & asumsi:** seluruh klaim disertai syarat domain simetris.
+- **Keterkaitan:** konfirmasi visual ada pada sumbu simetri parabola (Bab 4C) dan bentuk V mutlak (Bab 7B).
+
+</details>
+
+<details>
+<summary><strong>C. Fungsi ganjil: putaran di titik asal</strong></summary>
+
+**Catatan:** Fungsi ganjil memenuhi f(−x) = −f(x): nilai di dua titik berselisih-tanda saling berlawanan — dan pada gambar ini berarti simetri putar 180° terhadap titik asal: kuadran I bertukar dengan kuadran III; x³, x, dan 1/x adalah anggota keluarganya.
+
+**Brief:**
+- **Tujuan:** Pembaca membuktikan sifat ganjil dan membaca implikasi grafis dan hitungnya.
+- **Poin bahasan:** definisi: f(−x) = −f(x); syarat domain sama: simetris terhadap 0; sifat grafis: simetri pusat di asal (putar setengah lingkaran); contoh: x, x³, 1/x, x + 1/x (terbukti dari −x − 1/x = −(x + 1/x)); pemanfaatan: f(−5) = −f(5); hal yang tertukar: tanda negatif ada di HASIL fungsi, bukan di definisi "ganjil" sebagai bilangan genap-ganjil; fungsi ganjil selalu bernilai 0 di x = 0 bila 0 di domainnya (f(0) = −f(0) → f(0) = 0); implikasi grafis untuk potong asal; bandingkan dengan genap (subbab B) dalam satu tabel perbandingan.
+- **Definisi & notasi:** fungsi ganjil; simetri pusat asal.
+- **Rumus & prosedur:** rumus: f(−x) = −f(x); prosedur: uji substitusi → pastikan domain simetris → simpulkan → konfirmasi gambar.
+- **Contoh & latihan:** buktikan ganjil: f(x) = x³; f(x) = 1/x (domainnya real kecuali 0 — putuskan simetri atau tidak); hitung f(−2) bila f ganjil dan f(2) = 11; jelaskan mengapa f(0) wajib nol bila 0 di domain dan f ganjil; tentukan kategori f(x) = x³ + 1 (genap, ganjil, atau keduanya tidak — jalankan uji).
+- **Batas & asumsi:** tanpa menganggap seluruh fungsi ganjil bernilai nol di asal tanpa syarat domain.
+- **Keterkaitan:** kontras langsung dengan subbab B.
+- **Kesalahan umum:** tertukar definisi genap dan ganjil saat menghafal — genap: f(−x) = f(x) (nilai IDENTIK); ganjil: f(−x) = −f(x) (nilai BERLAWANAN); akibat salah tempel: fungsi x³ disebut genap karena "pangkatnya ganjil", atau x² disebut ganjil — kategori ditentukan hasil uji substitusi, bukan pangkat terlihat.
+
+</details>
+
+<details>
+<summary><strong>D. Klasifikasi campuran dan batas-batasnya</strong></summary>
+
+**Catatan:** Sebagian besar fungsi nyata tidak masuk kategori mana pun — dan subbab ini menegaskan tiga hal: bila kedua uji gagal, jawabannya "tidak genap dan tidak ganjil" (bukan salah satu yang tersisa), domain harus simetris lebih dulu, serta penjumlahan/pengalian genap-ganjil punya pola yang terbatas dan jelas batasnya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengklasifikasi fungsi campuran dan menilai klaim sifat dengan syarat lengkap.
+- **Poin bahasan:** kategori: genap / ganjil / keduanya tidak (dan hanya fungsi 0 yang keduanya — bila domainnya simetris); syarat pra: domain simetris terhadap 0 — tanpa itu uji berhenti; operasi terbatas: genap + genap = genap; ganjil + ganjil = ganjil; genap + ganjil = belum tentu (contoh x² + x); perkalian: genap × genap = genap; ganjil × ganjil = genap; genap × ganjil = ganjil (pola tanda); kasus perkalian dengan fungsi yang tidak termasuk keduanya → hasil tidak dijamin; menulis alasan uji pada setiap klasifikasi; menahan diri dari klasifikasi berdasar wujud aturan saja (subbab A).
+- **Definisi & notasi:** tiga kategori; pola operasi genap-ganjil.
+- **Rumus & prosedur:** rumus: (f·g)(−x) mengikuti perkalian tanda f(−x)·g(−x); prosedur: uji tiap komponen → terapkan pola → simpulkan.
+- **Contoh & latihan:** klasifikasi: f(x) = x⁴ + x²; f(x) = x³ + x; f(x) = x² − x (mengapa keduanya tidak terpenuhi); tentukan kategori x²·|x| (pola perkalian mana yang berlaku); tunjukkan bahwa domain D = (−∞, −1) ∪ (1, ∞) memenuhi syarat simetris sementara D = [−2, 3) tidak.
+- **Batas & asumsi:** pola operasi hanya untuk fungsi yang sudah dikategorikan; domain selalu diperiksa.
+- **Keterkaitan:** menutup teori genap-ganjil; bekal membaca pola grafik.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan simetri</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir: membuktikan sifat, memanfaatkannya menghitung, membaca simetri dari gambar, sampai mengecek domain — format jawabannya selalu berpasangan: hasil uji substitusi, lalu kalimat simpulan yang menyebut syarat domainnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir simetri dengan uji dan syarat lengkap.
+- **Poin bahasan:** rangkaian: cek domain simetris → uji f(−x) → cocokkan ke definisi → simpulkan → (bila diminta) konfirmasi gambar; pemanfaatan hitung: f(−a) dari f(a) pada fungsi terkategori; membaca gambar: cermin sumbu-tegak vs putaran asal — uji dua titik; membangun fungsi ganjil dari satu aturan parsial (f(3) = 7 dan f ganjil → f(−3) = −7); kasus 0 tidak di domain → tidak ada kontradiksi pada ganjil; konsistensi: simpulan menyebut kategori DAN syarat.
+- **Definisi & notasi:** seluruh perangkat Bab 9; kriteria selesai: uji tertulis + domain dicek + simpulan kategori benar.
+- **Rumus & prosedur:** prosedur per butir: domain → substitusi → kategorikan → manfaatkan.
+- **Contoh & latihan:** enam butir: (1) buktikan f(x) = x² + 1/x² genap (cek dulu: domainnya simetris atau tidak); (2) klasifikasi: f(x) = x⁵ + x³; (3) dari gambar cermin sumbu-tegak: tulis satu pasangan nilai (f(2) = 5 → f(−2)); (4) bila f adalah fungsi ganjil dengan f(2) = 7, tentukan f(−2) (sifat mana yang dipakai); (5) jelaskan mengapa f(x) = x² + c memenuhi f(−1) = f(1) untuk setiap nilai c (uji substitusi mana yang menjelaskan); (6) f(x) = x² didefinisikan pada himpunan real yang BUKAN bilangan bulat — buktikan domainnya simetris terhadap 0, lalu simpulkan kategori f-nya.
+- **Batas & asumsi:** seluruh fungsi pada domain simetris kecuali disebut lain.
+- **Keterkaitan:** menutup simetri; Bab 10 memakai fungsi-dalam-fungsi.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 10: Komposisi fungsi</strong></summary>
+
+**Catatan:** Komposisi adalah pemasangan dua mesin: hasil keluar dari g masuk ke dalam f — dan tiga hal yang paling menentukan keberhasilan adalah membaca urutannya dengan benar, menghitung domain hasil pasangan (bukan sekadar gabungan domain), serta kemampuan membedah bentuk akhir kembali menjadi dua mesin terpisah.
+
+<details>
+<summary><strong>A. Definisi dan pembacaan (f ∘ g)(x)</strong></summary>
+
+**Catatan:** Notasi (f ∘ g)(x) berarti f(g(x)) — mesin g dijalankan lebih dulu, hasilnya diserahkan ke f — dan urutan baca inilah yang paling menentukan: salah urutan menghasilkan fungsi berbeda meski pasangan hurufnya sama.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan dan membaca komposisi dua fungsi dengan urutan yang tepat.
+- **Poin bahasan:** definisi: (f ∘ g)(x) = f(g(x)) — g dulu, f kemudian; membaca: "f dari g pada x"; tata nama: f ∘ g ≠ g ∘ f umumnya (subbab B); bentuk bergaya f(g(x)) lebih sering dipakai saat menghitung; fungsi dalam fungsi: g(x) menjadi masukan bagi f; menulis ulang bentuk berlapis: f(2x + 1) = komposisi dari mana-mana (f apa, g apa); kasus tiga lapis (ringan): h(f(g(x))) — urutan baca tetap dari dalam; mengganti fungsi induk: dari aturan f(x) = x² + 1 dan g(x) = 2x → (f ∘ g)(x) = (2x)² + 1.
+- **Definisi & notasi:** komposisi f ∘ g; fungsi lapis dalam-luar.
+- **Rumus & prosedur:** rumus: (f ∘ g)(x) = f(g(x)); prosedur: identifikasi fungsi dalam → substitusi seluruh masukan f dengan aturan g → sederhanakan.
+- **Contoh & latihan:** tulis dalam f(g(x)): f(x) = x + 3, g(x) = x²; hitung (f ∘ g)(2) dan (g ∘ f)(2) untuk f(x) = 2x, g(x) = x + 1 (apakah hasilnya sama — catat); bedah: f(g(x)) = √(3x − 5): tentukan f dan g; tulis (f ∘ g ∘ h)(x) sebagai berlapis untuk f(u) = u², g(v) = v + 1, h(x) = 2x.
+- **Batas & asumsi:** seluruh substitusi memakai fungsi yang terdefinisi pada titik yang diminta.
+- **Keterkaitan:** transformasi f(x + h) adalah komposisi khusus (Bab 5B).
+
+</details>
+
+<details>
+<summary><strong>B. Urutan: mengapa komposisi tidak komutatif</strong></summary>
+
+**Catatan:** Mengganti urutan mesin menghasilkan fungsi lain — dan karena pesan inilah yang paling sering terlewat, subbab membuktikannya lewat contoh hitung paling sederhana, lalu menuliskan konsekuensi praktisnya: tanda baca ∘ selalu dibaca dari dalam.
+
+**Brief:**
+- **Tujuan:** Pembaca mendemonstrasikan (f ∘ g) ≠ (g ∘ f) dan membaca urutan dari bentuk akhir.
+- **Poin bahasan:** bukti hitung: f(x) = 2x, g(x) = x + 1 → (f ∘ g)(x) = 2x + 2 vs (g ∘ f)(x) = 2x + 1 (dua fungsi berbeda pada titik yang sama); kapan kebetulan sama: pasangan khusus (mis. f dan g sama-sama linier tanpa-intersep tertentu — cukup disebut sebagai kebetulan, bukan aturan); membaca bentuk akhir: f(2x + 3) → urutan: linear dulu baru f; dalam penulisan (f ∘ g) = f ∘ g, yang di dalam kurung terpasang pertama; kebiasaan menulis langkah: "g(x) = … lalu f(nilai itu)"; kaitan transformasi: menambah h di dalam adalah komposisi dengan fungsi geser (Bab 5B) — konsistensi pembacaan arah.
+- **Definisi & notasi:** sifat tak-komutatif; bacaan dalam-ke-luar.
+- **Rumus & prosedur:** rumus: umumnya (f ∘ g)(x) ≠ (g ∘ f)(x); prosedur: hitung dua arah pada satu titik → bandingkan → bila berbeda, urutan yang diperiksa ulang.
+- **Contoh & latihan:** hitung dua arah untuk f(x) = x², g(x) = x − 3 pada x = 5 (hasilnya berbeda apa); tulis ulang h(x) = (3x − 1)² sebagai f ∘ g (mana yang jadi g); sebutkan urutan langkah membaca f(g(2x)) dari dalam; buktikan dengan satu titik bahwa komposisi identitas e(x) = x bersifat netral di kiri dan kanan: (e ∘ f) = f = (f ∘ e).
+- **Batas & asumsi:** kebetulan sama pada pasangan tertentu tidak mengubah sifat umumnya.
+- **Keterkaitan:** menutup urutan; domain → subbab C.
+- **Kesalahan umum:** menganggap komposisi dapat ditukar — (f ∘ g) dan (g ∘ f) adalah dua fungsi berbeda pada umumnya; tanda ∘ dibaca dari dalam (g berjalan lebih dulu), dan kesalahan urutan ini baru terlihat saat diuji pada satu titik: untuk f(x) = 2x dan g(x) = x + 1, (f ∘ g)(0) = 2 sementara (g ∘ f)(0) = 1.
+
+</details>
+
+<details>
+<summary><strong>C. Evaluasi bertahap</strong></summary>
+
+**Catatan:** Menghitung nilai komposisi di titik dikerjakan dari dalam ke luar dalam dua langkah terpisah — kerjakan g dulu sampai dapat bilangan, baru masukkan bilangan itu ke f — dan kebiasaan menuliskan langkah pertama secara eksplisit inilah yang menekan kesalahan substitusi langsung.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung (f ∘ g)(a) dengan urutan langkah yang tertib.
+- **Poin bahasan:** langkah 1: hitung g(a) → dapat bilangan; langkah 2: hitung f(bilangan itu); alternatif salah: menyubstitusi a ke f dulu (hasil berbeda — buktikan pada contoh); menulis dua baris terpisah setiap kali; kasus tiga lapis: nilai dikerjakan berantai (h → f → g) berurutan; kasus hasil berupa ekspresi (bukan angka): (f ∘ g)(x) dikerjakan sebagai aturan; verifikasi: bandingkan dengan pendekatan (f ∘ g)(x) lalu substitusi (bila cepat).
+- **Definisi & notasi:** nilai komposisi; langkah berantai.
+- **Rumus & prosedur:** rumus: (f ∘ g)(a) = f(g(a)); prosedur: g(a) = b → f(b) = hasil → catat dua langkah.
+- **Contoh & latihan:** hitung dengan menulis dua langkah: f(x) = 3x − 1, g(x) = x²: (f ∘ g)(−2) dan (g ∘ f)(2); tiga lapis: f(x) = x + 1, g(x) = 2x, h(x) = x²: (f ∘ g ∘ h)(3); hitung (g ∘ f)(−2) pada butir pertama (apakah sama dengan (f ∘ g)(−2) — catat selisihnya).
+- **Batas & asumsi:** seluruh nilai masuk berada di domain mesin terkait.
+- **Keterkaitan:** memakai evaluasi Bab 1C dua tingkat.
+
+</details>
+
+<details>
+<summary><strong>D. Domain komposisi</strong></summary>
+
+**Catatan:** Domain (f ∘ g) bukan sekadar "semua x yang sah untuk g": yang dibutuhkan adalah x yang sah untuk g DAN hasilnya masuk ke domain f — irisan dua syarat berlapis inilah yang paling sering terlewat, dan subbab melatih menuliskannya sebagai langkah terpisah sebelum mengevaluasi apa pun.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain komposisi dengan dua syarat berlapis.
+- **Poin bahasan:** syarat 1: x ∈ domain g; syarat 2: g(x) ∈ domain f; hasil: irisan keduanya; contoh klasik: f(x) = 1/x dan g(x) = x − 3 → semua x kecuali yang membuat g(x) = 0 (x = 3) — domain f tidak menolak x mentah, melainkan hasil g; membandingkan D_g dengan D_{f∘g} (bisa sama, bisa lebih sempit); menulis langkah: daftar D_f dan D_g → syarat g(x) ∈ D_f → selesaikan → gabung; kasus dua syarat dengan akar (g(x) = √…): gabungkan dengan D_g; kebiasaan: domain ditulis SETELAH bentuk akhir disederhanakan, tetapi titik yang gugur tetap dicatat.
+- **Definisi & notasi:** domain komposisi; syarat berlapis.
+- **Rumus & prosedur:** rumus: D_{f∘g} = { x ∈ D_g : g(x) ∈ D_f }; prosedur: D_g → syarat g(x) ∈ D_f → iriskan → tulis.
+- **Contoh & latihan:** tentukan domain: f(x) = 1/x, g(x) = x² − 4; f(x) = √x, g(x) = 3 − x; f(x) = 1/√(x), g(x) = x + 2 (syaratnya menumpuk di mana); tulis beda: domain g(x) = x − 3 dengan domain (f ∘ g) bila f(x) = 1/(x − 3).
+- **Batas & asumsi:** real; tanpa menyederhanakan yang menghapus titik gugur.
+- **Keterkaitan:** memakai Bab 2 penuh; hati-hati Bab 6A (titik gugur).
+
+</details>
+
+<details>
+<summary><strong>E. Membedah kembali bentuk komposisi</strong></summary>
+
+**Catatan:** Arah terbaliknya sama penting: diberi bentuk akhir f(g(x)), tugasnya menemukan pasangan f dan g yang sah — dan karena pemecahannya tidak selalu unik, subbab menanam kebiasaan memverifikasi pasangan pilihan dengan menyusun ulang komposisinya.
+
+**Brief:**
+- **Tujuan:** Pembaca menemukan f dan g dari sebuah ekspresi berlapis dan memverifikasi hasilnya.
+- **Poin bahasan:** strategi lapis: tandai ekspresi INNER paling dalam sebagai g, sisanya sebagai f (dengan masukan berupa kotak); contoh: (3x − 5)⁴ → g = 3x − 5, f = u⁴; tidak unik: (x²)³ bisa g(x) = x² dengan f(u) = u³, ATAU g(x) = x dengan f(u) = u⁶ — dua-duanya sah (pilihan dibebaskan); verifikasi wajib: susun ulang f ∘ g dan cocokkan bentuk awal; mengapa berguna: transformasi (Bab 5) dan invers (Bab 13) keduanya membaca struktur lapis; kasus mutlak dan akar di lapis dalam: g = fungsi akar/mutlak, f lapis luar; kebiasaan: uji titik sebagai cek ringan.
+- **Definisi & notasi:** bedah lapis; keunikan tidak dijamin.
+- **Rumus & prosedur:** prosedur: tandai bagian dalam → tulis f(u) dan g(x) → susun ulang → cocokkan → (opsional) uji satu titik.
+- **Contoh & latihan:** bedah lapis (pilih satu pasangan sah lalu verifikasi): √(2x + 7); |x² − 1| + 4; (5 − 3x)⁻¹ gaya pecahan: 1/(5 − 3x); (x² + 1)⁵; tulis g yang membuat (f ∘ g)(x) = f memakai g = x² + 1 pada f apa pun (komposisi apa ini).
+- **Batas & asumsi:** seluruh pasangan diverifikasi ulang; jawaban tidak diwajibkan unik.
+- **Keterkaitan:** bekal invers fungsi Bab 13 (membaca lapis-lapis dari luar).
+
+</details>
+
+<details>
+<summary><strong>F. Latihan komposisi</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir penuh — menulis, menghitung, menguji urutan, menentukan domain, sampai membedah — dengan disiplin yang sama pada tiap butir: urutan tertulis dulu, dua langkah hitung terlihat, dan domain dinyatakan pada jawaban yang menuntutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir komposisi dua arah termasuk domain.
+- **Poin bahasan:** rangkaian: kenali yang ditanya (tulis/hitung/domain/bedah) → jalankan dari dalam ke luar → catat urutan → simpulkan; kasus (f ∘ g) ≠ (g ∘ f) selalu diuji satu titik; domain dua syarat berlapis; verifikasi bedah dengan menyusun ulang; konsistensi nilai: (f ∘ g)(a) vs substitusi pada (f ∘ g)(x) hasil menyederhanaan harus sama; setiap jawaban akhir menyebut fungsi dan domain bila ditanya.
+- **Definisi & notasi:** seluruh perangkat Bab 10; kriteria selesai: urutan benar + hitung dua langkah + domain lengkap.
+- **Rumus & prosedur:** prosedur: baca → tentukan g dulu → eksekusi → domain → verifikasi.
+- **Contoh & latihan:** enam butir: (1) f(x) = x − 4, g(x) = 3x: tulis (f ∘ g) dan (g ∘ f) lalu bandingkan pada x = 2; (2) hitung (f ∘ g)(5) dengan f(x) = x² + 1, g(x) = √(x − 1); (3) domain (f ∘ g) untuk f(x) = 1/(x + 2), g(x) = x²; (4) bedah h(x) = (x + 1)² + 3 menjadi dua lapis lalu verifikasi; (5) bila (f ∘ g)(x) = 2x + 6 dan g(x) = x + 3, tulis aturan f (bedah bentuk); (6) buktikan dengan satu titik bahwa (f ∘ g) ≠ (g ∘ f) untuk f(x) = x² dan g(x) = x + 2.
+- **Batas & asumsi:** seluruh nilai dan domain real; jawaban bedah boleh lebih dari satu selama verifikasi lolos.
+- **Keterkaitan:** menutup komposisi; Bab 11 memecah rantai untuk kebutuhan tertentu.
+
+</details>
+</details>
