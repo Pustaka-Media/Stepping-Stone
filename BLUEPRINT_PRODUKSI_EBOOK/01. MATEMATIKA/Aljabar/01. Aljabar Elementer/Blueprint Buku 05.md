@@ -771,3 +771,207 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 9: Faktorisasi dasar: tinjau dan langkah pertama</strong></summary>
+
+**Catatan:** Faktorisasi adalah kebalikan pengembangan yang sudah dikuasai Bab 4 — hanya kali ini hasil kanonik dipecah kembali menjadi hasil kali — dan karena sebagian besar pola sudah pernah dilihat pada persamaan dan identitas, bab ini menata ulang pengetahuan tersebar itu menjadi urutan langkah: tarik faktor bersama lebih dulu, baru kenali pola di sisanya.
+
+<details>
+<summary><strong>A. Faktorisasi sebagai kebalikan pengembangan</strong></summary>
+
+**Catatan:** Hubungan dua arah dipasang ulang secara eksplisit: mengembangkan mengubah hasil kali menjadi jumlah, memfaktorkan mengubah jumlah kembali menjadi hasil kali — dan karena itulah setiap jawaban faktorisasi WAJIB dapat dikembangkan ulang untuk memeriksanya, suatu verifikasi murah yang sering dilewatkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan faktorisasi sebagai operasi balikan pengembangan dan memeriksanya dua arah.
+- **Poin bahasan:** diagram: hasil kali ⇔ jumlah (kembangkan ↔ faktorkan); tujuan faktorisasi: memperlihatkan akar, mempersingkat bentuk, membagi habis; mengapa hasil faktorisasi tidak unik pada parameter (mis. k faktor); verifikasi wajib: kembalikan hasil kali → cocok dengan asli (derajat + pimpinan + satu titik uji); menentukan "selesai": semua faktor sudah berderajat 1 atau tak terfaktor lanjut pada nyata.
+- **Definisi & notasi:** faktorisasi (over real); kriteria selesai faktorisasi.
+- **Rumus & prosedur:** prosedur: bentuk kanonik → tarik faktor bersama → kenali pola → ulangi pada tiap faktor → kembangkan untuk verifikasi.
+- **Contoh & latihan:** tulis kembali sebagai hasil kali lalu verifikasi: x² + 5x + 6; 2x² − 8; tunjukkan (x + 3)(x + 4) dan x² + 7x + 12 adalah dua arah satu bentuk; faktorkan x³ + 2x² + x lalu kembangkan hasilnya.
+- **Batas & asumsi:** real; berhenti bila tak terfaktor real (bukan berarti gagal).
+- **Keterkaitan:** membalik Bab 4B.
+
+</details>
+
+<details>
+<summary><strong>B. Tarik faktor bersama</strong></summary>
+
+**Catatan:** Langkah pertama yang paling sering dijalankan sekaligus paling sering setengah-setengah: satu suku yang tersisa setelah penarikan menjadikan hasil tidak sempurna — subbab menegaskan syarat penarikan: setiap suku hasil KURANGAN harus ditinggalkan benar-benar kosong, dan faktor yang ditarik adalah yang terbesar yang benar-benar dimiliki semua suku.
+
+**Brief:**
+- **Tujuan:** Pembaca menarik faktor bersama derajat tertinggi dan memeriksa keutuhan hasilnya.
+- **Poin bahasan:** tarik koefisien bersama + pangkat variabel terkecil (x yang benar-benar dimiliki semua suku); pengecekan: hasil dalam kurung tidak boleh menyisakan suku yang masih memuat faktor yang ditarik; penarikan bertahap: 6x² − 9x → 3x(2x − 3); tarik seluruh bentuk (bila semua suku negatif → tarik −1); setelah menarik → cek lagi pola di dalam (bisa faktorkan lagi!).
+- **Definisi & notasi:** faktor bersama; penarikan berlapis.
+- **Rumus & prosedur:** rumus: aₖxᵏ + aₘxᵐ = xᵐ·min(...)(sisa); prosedur: tentukan gcd koefisien + pangkat minimum → tulis di luar → sisakan hasil bagi per suku → lanjut ke pola.
+- **Contoh & latihan:** faktorkan: 4x³ − 6x²; x⁴ − 2x³ + x²; −x² + 5x − 7 (arah tanda); 6x²y… tetap satu variabel: 6x² + 9x − 15 → tarik apa dulu.
+- **Batas & asumsi:** tarik dulu sebelum pola lain; bila tak ada faktor bersama, lanjut pola (subbab C–D).
+- **Keterkaitan:** gerbang seluruh faktorisasi buku.
+- **Kesalahan umum:** menarik sebagian suku (mis. hanya 3x dari 6x² − 9x + 4x) dan mengabaikan suku yang tersisa — faktor bersama harus benar-benar meninggalkan semua suku di dalam kurung bersih dari unsur itu.
+
+</details>
+
+<details>
+<summary><strong>C. Pola tiga suku: (x + a)(x + b)</strong></summary>
+
+**Catatan:** Trinomial pimpinan-1 langsung terbaca dari pasangan konstanta: yang dijumlah = koefisien tengah, yang diperkalian = konstanta — dan karena tanda konstanta mengunci pilihan pasangan, subbab memasang tabel tanda kecil untuk empat kombinasi (+/−) agar pencarian pasangan tidak lagi trial-and-error tanpa arah.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan trinomial x² + px + q melalui pasangan konstanta bertanda.
+- **Poin bahasan:** pola: x² + (a + b)x + ab = (x + a)(x + b); tanda q menentukan: q > 0 → se-tanda (sama dengan tanda p); q < 0 → berlawanan (yang lebih besar mengikuti tanda p); kasus p = 0 (kuadrat nol-tengah); trinomial pimpinan ≠ 1 → keluarkan pimpinan dulu ATAU pakai pencarian dua suku (Bab 9D tinjau); verifikasi kembangkan.
+- **Definisi & notasi:** pasangan konstanta; pola trinomial pimpinan-1.
+- **Rumus & prosedur:** rumus: x² + px + q = (x + a)(x + b), a + b = p, ab = q; prosedur: baca p dan q → cari pasangan bertanda → tulis faktornya → kembangkan verifikasi.
+- **Contoh & latihan:** faktorkan: x² + 7x + 12; x² − 5x + 6; x² − 9 (struktur beda — subbab D); x² − 4x + 4 (kasus pasangan sama); 2x² + 7x + 3 (pimpinan 2 — tiru langkah pola yang cocok).
+- **Batas & asumsi:** akar rasional dulu; tak ketemu pasangan → tandai (Bab 12 menyediakan kandidat sistematis).
+- **Keterkaitan:** memakai pola Buku 02 dan pengalaman Buku 03 Bab 6.
+
+</details>
+
+<details>
+<summary><strong>D. Beda kuadrat dan kuadrat sempurna</strong></summary>
+
+**Catatan:** Dua identitas faktorisasi paling berguna dipisahkan dengan jelas: selisih dua kuadrat yang terbuka menjadi dua faktor linear berlawanan-tanda, dan kuadrat sempurna yang justru menggabungkan kembali menjadi persegi tunggal — yang pertama memperpendek, yang kedua malah menyatukan, dan keduanya sering tertukar dalam latihan terburu-buru.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai beda kuadrat dan pengenalan kuadrat sempurna pada trinomial (dan bentuk lain).
+- **Poin bahasan:** a² − b² = (a − b)(a + b) — ingat: hanya SELISIH, bukan jumlah; bentuk tak langsung: x⁴ − 9 = (x²)² − 3² → mungkin bisa lagi (cek D sisa!); kuadrat sempurna: a² ± 2ab + b² = (a ± b)² — dikenali dari tanda tengah dan akar konstanta; mengapa a² + b² tidak terfaktor nyata (Bab 17 menegaskan); hubungan dengan diskriminan Buku 03: kuadrat sempurna = D 0.
+- **Definisi & notasi:** beda kuadrat (tinjau menyeluruh); kuadrat sempurna.
+- **Rumus & prosedur:** rumus: a² − b² = (a − b)(a + b); a² ± 2ab + b² = (a ± b)²; prosedur: tulis sebagai beda dua persegi → faktorkan → cek apakah tiap faktor bisa lagi.
+- **Contoh & latihan:** faktorkan: 9x² − 25; x⁴ − 16x² (tarik x² dulu, baru beda kuadrat); x² − 6x + 9; 4x² + 12x + 9; tunjukkan x² + 9 tidak terfaktor nyata dengan memeriksa D.
+- **Batas & asumsi:** hanya pola dua langkah; bentuk empat suku → Bab 10A.
+- **Keterkaitan:** menyempurnakan tinjau Buku 02–03.
+
+</details>
+
+<details>
+<summary><strong>E. Rangkaian bertahap: keluarkan lalu kenali pola</strong></summary>
+
+**Catatan:** Sebagian besar soal faktorisasi bukan satu langkah — ada yang perlu tarik dulu baru beda kuadrat, ada yang tarik lalu trinomial — dan kuncinya adalah melatih MEMERIKSA ULANG hasil tiap tahap: sebelum mencari pola berikutnya, lihat lagi isi dalam kurung; kegagalan terbanyak justru berhenti pada tahap yang belum selesai.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan rangkaian faktorisasi bertahap dengan pemeriksaan per tahap.
+- **Poin bahasan:** urutan baku: tarik bersama → cek pola → faktorkan tiap hasil → cek lagi; tahap mana sering berhenti prematur: setelah keluarkan x, isinya masih beda-kuadrat; membedakan "tak terfaktor" dengan "belum selesai"; menulis seluruh tahap (jangan lompat); verifikasi akhir mengembangkan penuh.
+- **Definisi & notasi:** faktorisasi bertahap; pemeriksaan per tahap.
+- **Rumus & prosedur:** prosedur per butir: tarik → pola → ulangi cek → selesai bila semua faktor final → verifikasi.
+- **Contoh & latihan:** faktorkan sampai tuntas: 2x³ − 8x; x⁴ − 5x² + 4; 3x³ − 12x² + 12x; −x⁴ + 16 (arah tanda dulu); x³ − 4x (dua langkah: tarik x dulu, baru pola berikutnya).
+- **Batas & asumsi:** berhenti bila faktor tersisa tak terfaktor nyata (tulis demikian); kelanjutan kuadrat tersisa → rumus akar bila perlu.
+- **Keterkaitan:** merangkum Bab 9A–D.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan rangkap faktorisasi dasar</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir campuran yang sengaja berurutan dari mudah ke berlapis — trinomial polos, beda kuadrat tak langsung, penarikan dengan tanda negatif, sampai tiga-tahap — seluruhnya ditutup verifikasi kembalikan-hasil-kali; enam butir ini adalah pemanasan wajib sebelum bentuk-bentuk khas Bab 10.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan enam faktorisasi campuran dengan urutan baku dan verifikasi.
+- **Poin bahasan:** urutan baku tetap: kanonik → tarik → pola → cek ulang → verifikasi; kasus tanda negatif di pimpinan (tarik −1 dulu agar pola terbaca); kasus beda kuadrat berlapis; kasus trinomial yang tak terfaktor nyata → tulis apa adanya + alasan D < 0; membandingkan derajat faktor × = derajat asli; penulisan hasil: faktor terurut rapi.
+- **Definisi & notasi:** seluruh perangkat Bab 9; kriteria selesai: semua faktor final + verifikasi cocok.
+- **Rumus & prosedur:** prosedur per butir: jalur baku → verifikasi.
+- **Contoh & latihan:** enam butir: x² + 9x + 20; 49 − x²; 12x³ − 18x²; −2x² + 8; x⁴ − 10x² + 25 (bentuk apa — kelipatan pola); 6x³ + 9x² − 6x.
+- **Batas & asumsi:** seluruh bentuk satu variabel nyata; pola khas berderajat tinggi → Bab 10.
+- **Keterkaitan:** menutup dasar; Bab 10 naik ke bentuk khas.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 10: Faktorisasi lanjutan: empat suku dan bentuk pangkat</strong></summary>
+
+**Catatan:** Bab ini membuka tiga wilayah yang tidak tertangani bentuk dasar: empat suku yang harus dikelompokkan, identitas pangkat kubik, serta polinomial pangkat tinggi yang ternyata masih bisa dipecah berkat susunan simetrisnya — semuanya tetap bertumpu pada langkah lama (tarik bersama dan beda kuadrat), hanya ditambah satu keberanian: mengatur ulang atau menambah-mengurangi dengan sadar.
+
+<details>
+<summary><strong>A. Empat suku: kelompokkan dua-dua</strong></summary>
+
+**Catatan:** Grouping adalah tarik-faktor bersama yang dijalankan dua kali: empat suku dipecah dua-dua, tiap kelompok menarik faktornya sendiri, lalu faktor kembar di luar ditarik sekali lagi — dan bila langkah terakhir tidak menemukan kembar, berarti pengelompokannya harus diganti (Bab 10B).
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan empat suku melalui pengelompokkan dua-dua sampai faktor bersama terakhir ditemukan.
+- **Poin bahasan:** langkah: (dua suku pertama) + (dua suku terakhir) → tarik per kelompok → faktor kembar di luar → tarik sekali lagi; syarat berhasil: kelompok menghasilkan faktor identik; mengapa urutan pengelompokan berpengaruh (2+2, 1+3, pengaturan ulang); pemeriksaan: hasil akhir benar-benar hasil kali empat suku atau tiga faktor; verifikasi kembangkan.
+- **Definisi & notasi:** grouping (pengelompokkan); faktor kembar luar.
+- **Rumus & prosedur:** pola: ac + bc + ad + bd = (a + b)(c + d); prosedur: kelompokkan → tarik per kelompok → tarik kembar → verifikasi.
+- **Contoh & latihan:** faktorkan: x³ + x² + 2x + 2; ax + ay + bx + by (bentuk umum); 3x³ − 6x² + 5x − 10; ubah urutan dulu bila perlu: x³ + 3x² + 4x + 12.
+- **Batas & asumsi:** pola 2+2 utama; pengelompokan lain boleh dicoba bila 2+2 gagal.
+- **Keterkaitan:** kelanjutan tarik bersama Bab 9B.
+
+</details>
+
+<details>
+<summary><strong>B. Mengatur ulang dan mengganti bentuk</strong></summary>
+
+**Catatan:** Bila pengelompokan polos gagal, dua koreksi tersedia: mengatur ulang urutan suku agar kelompoknya bersahabat, atau memperkenalkan pengali tambahan (tambah-kurangi satu suku) supaya pola muncul — keduanya gerakan sadar yang menambah dan mengurangi nilai sama, sehingga nilai polinomialnya sendiri tidak berubah.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelamatkan faktorisasi empat suku lewat pengaturan ulang atau penambahan pengali.
+- **Poin bahasan:** atur ulang: pindah suku (penjumlahan komutatif) lalu kelompokkan pola baru; tambah-kurangi: sisipkan ± k·suku untuk menciptakan pasangan (cukup dikenali bentuknya — nilai total polinomial tidak berubah bila pengali ditambah dan dikurangi pada saat yang sama); kewaspadaan: penambahan pengali hanya sah bila diimbangi pengurangan yang sama; menuliskan tiap tahap transparan; bila dua jalur berbeda muncul → jalur yang lebih pendek menang, hasil wajib sama.
+- **Definisi & notasi:** pengelompokan ulang; penyisipan pengali (tambah-kurangi).
+- **Rumus & prosedur:** prosedur: gagal 2+2 → coba urutan lain → coba sisip ±kx → kelompokkan → tarik kembar → verifikasi.
+- **Contoh & latihan:** faktorkan dengan atur ulang: x³ + 2x² + 3x + 6 (coba geser pasangan suku sebelum dikelompokkan); 2x³ + x² + 6x + 3 (pilih kelompok yang memberi faktor kembar); tulis ulang 4x² + 4x − x − 1 bila suku telah dipisah lalu faktorkan.
+- **Batas & asumsi:** sisipan hanya untuk memunculkan pola; bentuk yang tetap gagal → tandai tak terfaktor (mis. cek D bila menyisakan kuadrat).
+- **Keterkaitan:** pendalaman Bab 10A.
+
+</details>
+
+<details>
+<summary><strong>C. Selisih dan jumlah pangkat kubik</strong></summary>
+
+**Catatan:** Dua identitas kubik diperkenalkan sebagai penambah pola: a³ − b³ terpecah rapi menjadi (a − b)(a² + ab + b²), dan a³ + b³ menjadi (a + b)(a² − ab + b²) — yang terakhir mudah terlewat karena pola penanda "+" justru melahirkan tanda tengah "−" pada faktor kuadratnya.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai identitas faktorisasi kubik pada bentuk langsung maupun bersisipan koefisien.
+- **Poin bahasan:** a³ − b³ = (a − b)(a² + ab + b²); a³ + b³ = (a + b)(a² − ab + b²); membaca a dan b: dari akar pangkat tiga (9x³ → a = x… perhatikan 9 bukan persegi kubik sempurna — kenali yang bisa); tanda di kuadrat tidak menghasilkan tanda baru (c² + … selalu positif) → faktor kuadrat umumnya tak terfaktor nyata (cek D); berbeda dengan beda kuadrat yang tuntas jadi linear semua; menjaga koefisien a³ mis. 8x³ = (2x)³.
+- **Definisi & notasi:** identitas kubik (tinjau identitas Buku 02 dari sudut faktorisasi).
+- **Rumus & prosedur:** rumus: a³ ∓ b³ = (a ∓ b)(a² ± ab + b²); prosedur: ekstrak a dan b → pasang identitas → cek sisa kuadratnya D → verifikasi.
+- **Contoh & latihan:** faktorkan: x³ − 27; 8x³ + 1; 64x³ − 125; x³ + 8x² + 16x (tarik dulu — bukan identitas kubik polos, uji kemampuan memilih).
+- **Batas & asumsi:** pangkat tiga langsung; pangkat lebih tinggi → subbab D.
+- **Keterkaitan:** identitas khas Buku 02 dibaca ulang sebagai alat faktorisasi.
+
+</details>
+
+<details>
+<summary><strong>D. Selisih pangkat lebih tinggi</strong></summary>
+
+**Catatan:** Pola kubik umum ke bentuk aⁿ − bⁿ: selalu ada faktor (a − b), dan sisanya baru dibaca menurut genap-ganjil n — sementara aⁿ + bⁿ hanya bisa dipecah ketika n ganjil (jadi a + b); subbab menanam pembacaan ini agar "pangkat berapa pun" tidak lagi terasa menakutkan.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan selisih/jumlah pangkat tinggi memakai pola aⁿ − bⁿ dan aⁿ + bⁿ.
+- **Poin bahasan:** aⁿ − bⁿ selalu memuat (a − b); aⁿ + bⁿ memuat (a + b) hanya bila n ganjil; n genap pada jumlah → tidak terfaktor nyata (salah satu contoh: a² + b²); faktor sisa ditulis apa adanya bila tak terfaktor lanjut; contoh populer: x⁴ − 16 dua tahap (beda kuadrat dua kali — kaitkan pola ini); pemeriksaan: derajat total.
+- **Definisi & notasi:** pola aⁿ ∓ bⁿ; faktor pertama wajib.
+- **Rumus & prosedur:** rumus: aⁿ − bⁿ = (a − b)·(…); aⁿ + bⁿ (n ganjil) = (a + b)·(…); prosedur: tulis sebagai pangkat → tarik faktor wajib → sisa: faktorkan lagi bila memungkinkan → verifikasi.
+- **Contoh & latihan:** faktorkan: x⁵ − 32; x³ + 64 (64 = 4³ → cocok identitas jumlah); x⁶ − 64 (dua jalur: beda kuadrat dulu atau pola pangkat — bandingkan hasilnya); x⁴ + 4x² + 4 (kenali bentuknya, lalu pastikan faktor sisanya final).
+- **Batas & asumsi:** faktor sisa boleh dibiarkan non-linear bila D < 0; faktor sisa kuadrat dengan D ≥ 0 → faktorkan penuh.
+- **Keterkaitan:** generalisasi Bab 10C.
+
+</details>
+
+<details>
+<summary><strong>E. Bentuk kuadratik-berpangkat: y = x²</strong></summary>
+
+**Catatan:** Trinomial berpangkat 4 seperti ax⁴ + bx² + c ternyata trinomial biasa yang menyamar: dengan substitusi y = x² seluruh bentuk kembali ke pola Bab 9C — asalkan setelah kembali ke x, tiap faktor kuadrat diperiksa lagi kemungkinan terfaktornya; teknik substitusi bentuk ini juga terpakai pada pangkat 6 dan seterusnya.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan polinomial bentuk kuadratik-berpangkat melalui substitusi y = xᵐ.
+- **Poin bahasan:** mengenali pola: pangkat 4-2-0 atau kelipatannya; substitusi y = x² (atau y = x³ bila pangkat 6-3-0) → faktorkan sebagai trinomial → kembalikan ke x → lanjutkan (faktor kuadrat mungkin pecah lagi / D < 0); kasus pangkat tengah tidak eksplisit → menulis x⁴ − 5x² + 4; setelah kembali: pangkat y² → x⁴ harus dibaca ulang; verifikasi derajat.
+- **Definisi & notasi:** bentuk kuadratik-berpangkat (bentuk dalam y = xᵐ).
+- **Rumus & prosedur:** prosedur: tulis ax²ᵐ + bxᵐ + c → y = xᵐ → faktorkan → y-substitusi balik → cek D tiap faktor → verifikasi.
+- **Contoh & latihan:** faktorkan: x⁴ − 13x² + 36; x⁴ − 5x² + 4 (bandingkan contoh E sebelumnya); x⁶ − 7x³ + 10; 16x⁴ − 81 (dua jalur: beda kuadrat dua kali ATAU bentuk y — pilih & jelaskan).
+- **Batas & asumsi:** hanya pangkat genap berselang; pangkat ganjil 3-… → teknik lain.
+- **Keterkaitan:** memakai pola Bab 9C pada bentuk berpangkat.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif faktorisasi lanjutan</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir yang memaksa keputusan bentuk: grouping biasa, atur ulang, kubik, selisih pangkat tinggi, bentuk y = x², dan satu butir rangkap yang bisa dikerjakan dua jalur — ujian pilihan teknik, bukan hafalan.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih teknik faktorisasi yang tepat untuk enam bentuk dan menuntaskan sampai faktor final.
+- **Poin bahasan:** peta keputusan: 4 suku → grouping (2+2 → atur ulang); pangkat 3 → identitas kubik; pangkat tinggi berselang → y = xᵐ; selisih dua pangkat → pola aⁿ − bⁿ; tiap tahap ditutup cek ulang; berhenti resmi: tak terfaktor nyata → tulis + alasan; verifikasi kembangkan wajib.
+- **Definisi & notasi:** seluruh perangkat Bab 10; peta pilihan teknik.
+- **Rumus & prosedur:** prosedur per butir: identifikasi bentuk → pilih teknik → jalankan → cek D sisa → verifikasi.
+- **Contoh & latihan:** enam butir: 2x³ + 6x² + 4x + 12; x³ − x² − 4x + 4 (kelompokkan dua-dua lalu cek faktor kembar); x³ − 8x² + 16x (tarik dulu, baru pola berikutnya); x⁴ − 81; x³ + 125; x⁴ + 4x² + 4 (dari kuadrat sempurna — pastikan faktor sisanya sudah final).
+- **Batas & asumsi:** seluruh bentuk nyata; faktor sisanya yang tak terfaktor ditulis apa adanya.
+- **Keterkaitan:** menutup faktorisasi alat; Bab 11 menggabungkan dengan akar.
+
+</details>
+</details>
