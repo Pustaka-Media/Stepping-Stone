@@ -375,3 +375,192 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 5: Akar sebagai titik batas dan tabel tanda</strong></summary>
+
+**Catatan:** Bab ini membangun metode utama seluruh bagian nonlinear: pertidaksamaan kuadrat tidak diselesaikan dengan "menebak rentang" melainkan dengan membaca tanda — dan tanda hanya bisa berubah di titik akar. Dari prinsip sederhana itu lahir urutan kerja baku: susun kanonik, faktorkan, letakkan akar di garis, uji satu titik tiap rentang, lalu baca jawabannya dari tabel.
+
+<details>
+<summary><strong>A. Mengapa akar menjadi titik batas wilayah</strong></summary>
+
+**Catatan:** Alasan filosofi langkah dipasang sekali: nilai tanda sebuah hasil kali hanya mungkin berubah ketika salah satu faktornya melewati nol — dan nol itulah akar persamaan; karena itu garis bilangan cukup dipotong DI AKAR saja, dan di antara dua akar berturut-turut tanda dijamin tetap. Dari sinilah seluruh efisiensi analisis tanda berasal.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan mengapa penyelesaian kuadrat dicari lewat akar dan mengapa cukup menguji satu titik per rentang.
+- **Poin bahasan:** faktor linear hanya melewati nol di akarnya; antara dua akar berturut-turut, tanda tiap faktor tidak berubah → tanda hasil kali tetap; mengapa rentang bisa diwakili satu titik uji; akar = batas wilayah, bukan "jawaban" pertidaksamaan; mengapa menebak tanpa akar rawan salah.
+- **Definisi & notasi:** titik batas — nilai akar yang memisahkan rentang tanda; titik uji — bilangan yang dipilih di dalam satu rentang.
+- **Rumus & prosedur:** prosedur alasan: faktorkan → titik nol tiap faktor = titik potong garis → pilih satu titik uji tiap potong → tanda di antara potongan konstan.
+- **Contoh & latihan:** sebutkan titik potong dari (x − 1)(x + 4): mengapa tanda hasil kali di rentang −4 < x < 1 tidak berubah sepanjang rentang itu; tentukan titik uji yang layak untuk rentang x > 5.
+- **Batas & asumsi:** berlaku untuk bentuk yang sudah terfaktor (atau mudah difaktorkan); bentuk tak terfaktor → Bab 7 dan faktorisasi Buku 03.
+- **Keterkaitan:** memakai faktorisasi Buku 03 Bab 6 dan akar sebagai konsep dari buku itu.
+
+</details>
+
+<details>
+<summary><strong>B. Urutan baku: kanonik, faktor, titik akar</strong></summary>
+
+**Catatan:** Tiga langkah persiapan ditulis berurutan dan tidak boleh ditukar: pertidaksamaan disusun dengan nol di satu sisi (kanan wajib nol!), bentuk difaktorkan, lalu seluruh akar diletakkan berurutan di garis bilangan — tanpa langkah pertama, tanda yang dibaca bisa berasal dari ekspresi yang belum utuh.
+
+**Brief:**
+- **Tujuan:** Pembaca menyiapkan pertidaksamaan kuadrat ke bentuk tabel-tanda siap pakai.
+- **Poin bahasan:** kenapa kanan wajib nol (tanda dibaca dari hasil kali = nol); memindahkan sambil menjaga tanda; mengurutkan akar dari kecil ke besar; mencatat status ketat/tidak dari tanda asli (untuk titik akar nanti); akar tak bulat tetap ditulis apa adanya.
+- **Definisi & notasi:** bentuk kanonik pertidaksamaan — ax² + bx + c ⋛ 0; daftar titik akar terurut.
+- **Rumus & prosedur:** prosedur: pindahkan semua ke kiri → pastikan kanan 0 → faktorkan → tulis akar berurut di garis → lanjut ke uji titik.
+- **Contoh & latihan:** siapkan ke bentuk siap tabel: x² < 5x; (x − 2)(x + 3) ≥ 4; −x² + 4x ≥ 0 (buka tanda dulu); 2x² + 3 ≤ 7x.
+- **Batas & asumsi:** bentuk kanonik adalah prasyarat; faktorisasi gagal → Buku 03 Bab 7–8 menyediakan akarnya.
+- **Keterkaitan:** langkah kanonik meniru Buku 03 Bab 5C.
+
+</details>
+
+<details>
+<summary><strong>C. Uji titik dan tabel tanda</strong></summary>
+
+**Catatan:** Langkah pembacaan dikerjakan sistematis: pilih satu titik uji yang enak dihitung pada tiap rentang, substitusikan ke bentuk faktor (bukan bentuk asli yang sudah dipindah-pindah), catat tanda hasil kalinya, dan tabel terisi — sebuah kerja satu kali yang menghasilkan seluruh informasi tanda sekaligus.
+
+**Brief:**
+- **Tujuan:** Pembaca mengisi tabel tanda melalui uji titik dan membaca tanda tiap rentang.
+- **Poin bahasan:** memilih titik uji bulat sederhana di dalam rentang; substitusi ke bentuk faktor lebih hemat; menghitung tanda tiap faktor → tanda hasil kali; tabel berisi tanda per rentang; alternatif: menghitung tanda faktor satu per satu lalu mengalikan tandanya; menjaga perhitungan tetap singkat.
+- **Definisi & notasi:** tabel tanda — tabel berisi tanda (+/−) tiap rentang; titik uji dipilih, bukan diwakili sembarang.
+- **Rumus & prosedur:** prosedur: tentukan rentang dari titik akar → pilih titik uji → substitusikan ke faktor → tanda hasil kali = perkalian tanda faktor → catat tabel.
+- **Contoh & latihan:** buat tabel tanda untuk x² − 5x + 6 > 0 (akar 2 dan 3; uji 0, 2,5, 4); dan untuk (x + 1)(2x − 4) ≤ 0 — tulis tanda tiap rentang.
+- **Batas & asumsi:** titik uji harus benar-benar berada di rentangnya; akar tepat ditulis sebagai batas (statusnya subbab berikutnya).
+- **Keterkaitan:** kelanjutan langsung Bab 5A–B.
+
+</details>
+
+<details>
+<summary><strong>D. Membaca solusi dari tabel sesuai tanda</strong></summary>
+
+**Catatan:** Setelah tabel terisi, pekerjaan tinggal membaca: pertidaksamaan menanyakan tanda mana — karena itu rentang dengan tanda yang diminta itulah jawabannya, dan bisa jadi satu rentang, dua rentang terpisah, atau tidak ada sama sekali; subbab menegaskan bahwa jawaban mengikuti PERTANYAAN di tanda, bukan rentang pertama yang kebetulan positif.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih rentang-rentang yang sesuai tanda yang ditanya dan menuliskannya lengkap.
+- **Poin bahasan:** >0 → rentang bertanda +; <0 → bertanda −; ≥/≤ → sertakan titik akar yang memberi nilai 0; bisa satu atau dua rentang terpisah (dibaca "atau" — dirujuk ke Bab 14); menulis solusi dengan garis bilangan dan rantai; pemeriksaan: ambil satu titik dari tiap rentang terpilih.
+- **Definisi & notasi:** membaca sesuai tanda — kaidah pemilihan rentang; rentang terpisah — dua segmen solusi.
+- **Rumus & prosedur:** prosedur: baca tanda yang ditanya → pilih rentang ber-tanda itu → tentukan status titik akar (Bab 5E) → tulis solusi lengkap → uji titik.
+- **Contoh & latihan:** dari tabel (x − 1)(x − 4): tulis solusi untuk >0, <0, ≥0, dan ≤0 — empat pertanyaan berbeda pada tabel yang sama.
+- **Batas & asumsi:** penulisan dua rentang terpisah menunggu logika "dan/atau" (Bab 14) untuk istilah resminya — di sini cukup ditulis dua rentang.
+- **Keterkaitan:** menghubungkan tabel dengan penulisan rentang Bab 2E.
+
+</details>
+
+<details>
+<summary><strong>E. Status titik akar: ketat, sentuh, dan konstan</strong></summary>
+
+**Catatan:** Tiga status khusus dirapikan: pada tanda ketat, titik akar TIDAK ikut meski nilainya nol; ketika diskriminan nol (akar kembar), pertidaksamaan tidak lagi memotong garis tetapi hanya menyentuh nol di satu titik; dan ketika diskriminan negatif, tanda tidak pernah berubah sama sekali — tiga wajah yang harus dikenali sebelum menulis kesimpulan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan status titik akar pada penulisan solusi dan menangani kasus D = 0 serta D < 0.
+- **Poin bahasan:** tanda ketat → titik akar keluar dari solusi; tanda ≥/≤ → ikut bila nilainya memang 0; D = 0: faktor (x − p)² → tanda tidak berubah saat melewati p (pangkat genap) → sentuhan nol di p; membaca: x² − 4x + 4 > 0 → semua kecuali 2; ≥0 → semua nilai; <0 → hampa; D < 0 → tanda sama di seluruh garis → semua/ada/tidak tergantung tanda a dan pertanyaan (rincian Bab 6D).
+- **Definisi & notasi:** sentuhan nol — faktor berpangkat genap yang hanya bernilai nol di titiknya; status solusi: semua nilai / hampa / kecuali satu titik.
+- **Rumus & prosedur:** prosedur: periksa D → D > 0 → tabel biasa; D = 0 → baca faktor berpangkat genap; D < 0 → lanjut ke Bab 6D → tulis solusi sesuai status.
+- **Contoh & latihan:** tentukan solusi: (x − 3)² ≥ 0; (x − 3)² > 0; (x − 3)² < 0 (tiga pertanyaan pada faktor sama); x² − 6x + 9 ≤ 0.
+- **Batas & asumsi:** pangkat genap pada faktor = tanda tidak berganti; pangkat ganjil (x − p)³ = 0 → tetap berganti (dirujuk Bab 7).
+- **Keterkaitan:** membuka jalan ke pangkat-n Bab 7.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan bentuk siap tabel</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir yang seluruhnya harus melewati urutan baku sampai tabel — termasuk butir berkanonik negatif dan butir dengan kanan belum nol — dan satu pemeriksaan wajib: setiap rentang terpilih diuji dengan titiknya sendiri sebelum ditulis sebagai jawaban.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian pertidaksamaan kuadrat bentuk dasar dengan tabel tanda lengkap dan solusi tervalidasi.
+- **Poin bahasan:** urutan tetap: kanonik → faktor → titik akar → uji → baca sesuai tanda → status titik; kasus D = 0 di tengah rangkaian; kasus dua rentang terpisah; uji titik per rentang terpilih; penulisan garis bilangan.
+- **Definisi & notasi:** seluruh perangkat Bab 5; kriteria selesai: tabel + solusi + uji titik.
+- **Rumus & prosedur:** prosedur per butir: susun → faktor → tabel → baca → uji → tulis.
+- **Contoh & latihan:** lima butir: x² − 9 < 0; x² − 4x + 4 > 0; −x² + x ≥ 0 (positifkan dulu); x² < 4x − 5 (pindahkan semua ke kiri, baru periksa D); x² + 1 > 0 (baca tanpa terburu-buru menyimpulkan hampa).
+- **Batas & asumsi:** seluruh bentuk terfaktor rapi di bilangan; bentuk gagal faktor → tandai untuk Bab 7.
+- **Keterkaitan:** menutup Bab 5; Bab 6 menangani sisa kasus kuadrat.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 6: Pertidaksamaan kuadrat lanjutan</strong></summary>
+
+**Catatan:** Bab ini menuntaskan kasus kuadrat yang belum tuntas: bentuk yang belum siap tabel, koefisien kuadrat negatif, diskriminan nol, dan diskriminan negatif — masing-masing memiliki keputusan akhirnya sendiri, dan kesemuanya mengarah ke satu kebiasaan: membaca struktur dan tanda SEBELUM menulis kesimpulan, bukan sesudah.
+
+<details>
+<summary><strong>A. Bentuk belum siap: kanan wajib nol</strong></summary>
+
+**Catatan:** Kesalahan struktural paling umum pada kuadrat adalah menyelesaikan pertidaksamaan yang kanannya masih berisi angka atau ekspresi — membaca tanda hasil kali hanya sah bila seluruhnya sudah berdiri terhadap nol; subbab menegaskan langkah pindahkan dulu sebagai prasyarat mutlak, bukan pilihan gaya.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun pertidaksamaan kuadrat bentuk apa pun ke kanonik sebelum memakai tabel tanda.
+- **Poin bahasan:** mengapa (x − 2)(x + 3) < 5 tidak boleh dibaca langsung (5 bukan nol); memindahkan seluruh kanan ke kiri dengan menjaga tanda; membuka dan menggabungkan suku sejenis; akhirnya baru faktorisasi; kesalahan klasik: membaca tabel dari faktor yang belum dikurangi kanan.
+- **Definisi & notasi:** bentuk siap tabel — segala sesuatu terhadap nol di satu sisi; langkah wajib, bukan gaya.
+- **Rumus & prosedur:** prosedur: pindahkan → buka/urutkan → faktorkan (Buku 03) → titik akar → tabel → baca.
+- **Contoh & latihan:** susun dulu baru selesaikan: (x − 4)(x + 1) ≤ 6; x(x + 3) > 10; 3x² + 1 < 2x² − 5x.
+- **Batas & asumsi:** kanan nol adalah syarat membaca tanda hasil kali; tanpa itu tabel tidak sah.
+- **Keterkaitan:** memakai seluruh Bab 5 setelah penyusunan.
+
+</details>
+
+<details>
+<summary><strong>B. Koefisien negatif: positifkan lebih dulu</strong></summary>
+
+**Catatan:** Ketika koefisien x² negatif, dua jalan tersedia — membaca tabel apa adanya (tanda hasil kali otomatis terbalik) atau mengalih seluruh persamaan dengan −1 lebih dulu supaya kuadratnya positif — dan jalan kedua disarankan karena mengembalikan seluruh kasus ke bentuk yang sudah akrab, dengan satu konsekuensi wajib: tanda pertidaksamaan DIBALIK.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan dengan koefisien kuadrat negatif melalui pengalian −1 yang benar.
+- **Poin bahasan:** mengapa −x² + … merepotkan dibaca (tanda terbalik di semua rentang); mengalih dengan −1 = operasi negatif → balik tanda (Bab 1E); setelah dipositifkan, seluruh prosedur Bab 5 berlaku utuh; alternatif: baca tabel langsung (boleh, asal sadar arah); menandai baris pembalikan pada catatan kerja.
+- **Definisi & notasi:** positifkan — mengalih seluruh pertidaksamaan dengan −1 agar koefisien kuadrat > 0; baris pembalikan tanda sebagai penanda.
+- **Rumus & prosedur:** rumus: bila a < 0 → −(ax² + bx + c ⋛ 0) → (−a)x² + (−b)x + (−c) ⋚ 0 dengan tanda terbalik; prosedur: pindahkan → positifkan (balik tanda) → faktor → tabel → baca.
+- **Contoh & latihan:** selesaikan −x² + 4x − 3 ≥ 0 dengan dua jalan: positifkan dulu, dan baca tabel tanpa mempositifkan — cocokkan hasilnya; −2x² < 4x.
+- **Batas & asumsi:** pengalian −1 selalu membalik tanda; jangan lupa di satu sisi saja.
+- **Keterkaitan:** aplikasi paling nyata aturan Bab 1E.
+
+</details>
+
+<details>
+<summary><strong>C. Diskriminan nol: sentuhan, bukan pemotongan</strong></summary>
+
+**Catatan:** Kasus D = 0 dipisahkan dari tabel biasa: bentuknya berupa persegi tunggal yang hanya menyentuh nol di satu titik — sehingga pertidaksamaan dengan tanda ">"/"<" tidak pernah menyentuh nilai itu, sementara tanda "≥"/"≤" mencakup seluruh garis; satu kasus kecil dengan empat kesimpulan yang sering tertukar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan kuadrat ber-D-nol dengan membaca langsung tanpa tabel penuh.
+- **Poin bahasan:** D = 0 → bentuk a(x − p)² ⋛ 0; (x − p)² ≥ 0 selalu, = 0 hanya di p, > 0 di mana-mana kecuali p; mengapa tabel dua rentang tidak diperlukan (tanda tidak berganti); keempat kesimpulan per tanda; memeriksa dengan substitusi titik p dan titik lain.
+- **Definisi & notasi:** bentuk persegi tunggal — a(x − p)²; sentuhan (Bab 5E) dipakai ulang.
+- **Rumus & prosedur:** rumus: a(x − p)² > 0 (a > 0) → semua x ≠ p; ≥ 0 → semua x; < 0 → hampa; ≤ 0 → x = p saja; prosedur: deteksi D = 0 → tulis bentuk persegi → baca sifat kuadrat.
+- **Contoh & latihan:** selesaikan: x² − 10x + 25 ≥ 0; 4x² − 12x + 9 < 0; −(x − 2)² ≤ 0 (perhatikan tanda a).
+- **Batas & asumsi:** hanya D = 0; bentuk persegi dengan a < 0 → tanda kebalikan (dipositifkan dulu).
+- **Keterkaitan:** pendalaman Bab 5E.
+
+</details>
+
+<details>
+<summary><strong>D. Diskriminan negatif: tanda konstan</strong></summary>
+
+**Catatan:** Kasus paling menipu: ketika D < 0 tidak ada akar yang memotong garis, tanda hasil kali TIDAK PERNAH berubah di seluruh bilangan real — dan karena itu kesimpulannya bukan "tanpa penyelesaian" secara otomatis, melainkan tergantung tanda a dan tanda yang ditanya: bisa "semua nilai", bisa "hampa"; dua kemungkinan yang justru sering tertukar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan ber-D-negatif dengan membaca tanda konstan dan memilih kesimpulan yang benar.
+- **Poin bahasan:** D < 0 → tanpa titik potong → tanda sama di seluruh garis; tanda konstan itu identik dengan tanda koefisien a pada bentuk ax² + bx + c; a > 0 dan tanya >0 → semua nilai; a > 0 dan tanya <0 → hampa; a < 0 → kebalikan; mengapa "tidak ada akar" ≠ "tidak ada solusi" — inilah inti subbab.
+- **Definisi & notasi:** tanda konstan — tanda yang sama pada seluruh garis; hampa — himpunan penyelesaian kosong.
+- **Rumus & prosedur:** prosedur: hitung D → bila < 0 → tentukan tanda a → cocokkan dengan pertanyaan → tulis "semua nilai" atau "tanpa penyelesaian"; periksa dengan satu titik substitusi.
+- **Contoh & latihan:** tentukan solusi: x² − 2x + 5 > 0; x² − 2x + 5 ≤ 0; −x² + 4x − 10 ≥ 0 — satu kasus berbeda kesimpulan; lalu hitung D untuk memastikan.
+- **Batas & asumsi:** D < 0 → tanpa akar real (pagar buku); kesimpulan dibaca dari tanda a dan pertanyaan, bukan dari ketiadaan akar.
+- **Keterkaitan:** menutup klasifikasi Bab 5E dan Buku 03 Bab 8C pada konteks pertidaksamaan.
+- **Kesalahan umum:** menyimpulkan "tanpa penyelesaian" hanya karena diskriminan negatif — padahal tanpa akar berarti tandanya tidak berubah, dan hasilnya bisa justru seluruh bilangan real.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif pertidaksamaan kuadrat</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian enam butir yang memaksa seluruh keputusan berjalan: kanan belum nol, a negatif, D nol, D negatif, dua rentang, dan satu kasus hampa — satu rangkaian penuh yang membuktikan bahwa bentuk kuadrat apa pun kini punya jalan keluar yang jelas.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian kuadrat campuran dengan keputusan yang tepat per butir dan hasil tervalidasi.
+- **Poin bahasan:** peta keputusan: susun kanonik → hitung D (sekali) → D > 0: tabel; D = 0: baca persegi; D < 0: tanda a; positifkan bila a < 0; uji titik untuk rentang terpilih; status ketat per titik.
+- **Definisi & notasi:** seluruh perangkat Bab 5–6; peta keputusan sebagai ringkasan.
+- **Rumus & prosedur:** prosedur per butir: kanonik → D → cabang teknik → baca → uji → tulis.
+- **Contoh & latihan:** enam butir: x² + 9 < 6x; −2x² + 8x ≤ 6; x² − 6x + 9 > 0; (x + 2)(x − 5) ≥ 7; 4x² + 1 > 0; x² − 4x + 8 < 0 — tentukan status tiap solusi (rentang ganda / semua / hampa / kecuali titik).
+- **Batas & asumsi:** seluruh bentuk nyata real; akar bulat tidak diwajibkan — bila D > 0 tidak terfaktor, tulis akar dengan rumus Buku 03 bila perlu.
+- **Keterkaitan:** menutup kuadrat; Bab 7 naik ke derajat lebih tinggi.
+
+</details>
+</details>
