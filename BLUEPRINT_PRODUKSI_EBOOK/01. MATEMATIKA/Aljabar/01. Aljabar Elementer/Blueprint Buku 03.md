@@ -204,3 +204,191 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 3: Linear berlapis kurung dan berpecahan</strong></summary>
+
+**Catatan:** Bab ini menghadirkan persamaan linear dalam bentuk paling seram yang sebetulnya masih linear: kurung bertingkat, tanda negatif di depan kurung, serta pecahan dengan penyebut bilangan. Semuanya hanya memerlukan urutan membuka yang benar — dan sebab itulah subbab demi subbab menyusun urutan kerja yang rapi, termasuk satu kasus tepi yang ternyata identitas.
+
+<details>
+<summary><strong>A. Kurung berlapis dan sebar tanda negatif</strong></summary>
+
+**Catatan:** Membuka kurung berlapis dikerjakan dengan aturan tunggal yang diterapkan berulang: sebarkan faktor luar ke seluruh isi, lalu ulangi. Kasus paling rawan — tanda negatif di depan kurung — disorot karena kerap hanya menempel di suku pertama, padahal wajib menyebar ke semua.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka kurung berlapis termasuk bertanda negatif dengan tanda yang benar pada seluruh suku.
+- **Poin bahasan:** menyebarkan faktor luar ke setiap suku; urutan membuka dari luar ke dalam atau konsisten satu arah; −(a − b) = −a + b; −2(x − 3) = −2x + 6; mengecek tanda tiap suku hasil sebelum melangkah.
+- **Definisi & notasi:** kurung berlapis — kurung di dalam kurung; sebar tanda — menerapkan perkalian/penandaan ke seluruh isi kurung.
+- **Rumus & prosedur:** rumus: a(b + c) = ab + ac; −(b − c) = −b + c; prosedur: sebarkan faktor luar → buka sisa kurung → gabungkan suku sejenis → lanjut ke langkah baku.
+- **Contoh & latihan:** buka 4[2x − (3x − 5)], −3(x − 2) + 2(4 − x), dan 2[3 − (x + 4)] − 5; tandai suku mana yang tandanya berubah dan mengapa.
+- **Batas & asumsi:** seluruh isi kurung bentuk linear; tanda kurung dibiarkan utuh sampai disebarkan (tidak dihapus seenaknya).
+- **Keterkaitan:** pendalaman sebar tanda dari Bab 2D.
+
+</details>
+
+<details>
+<summary><strong>B. Pecahan dengan penyebut bilangan</strong></summary>
+
+**Catatan:** Pecahan yang penyebutnya angka tetap — bukan variabel — tidak membuat persamaan non-linear; cukup mengalih dua sisi dengan persekutuan penyebut sehingga pecahan hilang dalam satu langkah, dan langkah ini aman karena pengalinya pasti tidak nol.
+
+**Brief:**
+- **Tujuan:** Pembaca menghilangkan pecahan konstanta dari persamaan linear dengan mengalih dua sisi ke persekutuan penyebutnya.
+- **Poin bahasan:** penyebut angka tetap → pengali pasti ≠ 0 (aman menurut Bab 1D); memilih persekutuan sederhana; mengalih seluruh sisi, bukan hanya suku berpecahan; hasil berupa bentuk tanpa pecahan; keuntungan: langkah baku langsung jalan.
+- **Definisi & notasi:** persekutuan penyebut — bilangan habis dibagi semua penyebut (cukup KPK); pecahan konstanta — pecahan yang penyebutnya bilangan tanpa variabel.
+- **Rumus & prosedur:** prosedur: tulis penyebut-penyebut → tentukan persekutuan → kalikan dua sisi dengannya → sebarkan → susun kanonik → langkah baku.
+- **Contoh & latihan:** selesaikan x/3 + x/4 = 7; (2x − 1)/5 = (x + 3)/2; 2x/3 − 1 = x/6 + 4.
+- **Batas & asumsi:** penyebut bilangan bulat tidak nol; penyebut bervariabel → Bab 13.
+- **Keterkaitan:** memakai operasi ekuivalen Bab 1D dengan pengali terpilih.
+
+</details>
+
+<details>
+<summary><strong>C. Pecahan dalam bentuk pecahan</strong></summary>
+
+**Catatan:** Bentuk (ax + b)/c = d dan turunannya diselesaikan dua cara: keluarkan penyebut dengan mengalih, atau kerjakan pecahan kanan-kiri bersamaan — keduanya menghasilkan bentuk kanonik yang sama; pilihan hanya soal kepraktisan, dan latihan membandingkan keduanya menanam fleksibilitas.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan dengan pecahan bentuk (ax + b)/c melalui salah satu cara yang benar.
+- **Poin bahasan:** cara 1: kalikan dua sisi dengan c; cara 2: tulis kanan sebagai pecahan berpenyebut c lalu samakan pembilang; keduanya berujung bentuk kanonik; bentuk c/(ax + b)? — bila penyebutnya variabel, tandai ke Bab 13; periksa akhir.
+- **Definisi & notasi:** penyebut bersama pada sisi kanan; seluruh istilah subbab sebelumnya.
+- **Rumus & prosedur:** prosedur cara 1: kalikan dua sisi dengan penyebut → buka pembilang → langkah baku; prosedur cara 2: samakan penyebut → samakan pembilang → langkah baku → periksa.
+- **Contoh & latihan:** selesaikan (3x − 4)/2 = 5 dengan dua cara berbeda; (x + 7)/3 = (2x − 1)/6.
+- **Batas & asumsi:** c ≠ 0 seluruh langkah; penyebut variabel → rujuk Bab 13.
+- **Keterkaitan:** memakai Bab 3B; persiapan pecahan sejati di Bab 13.
+
+</details>
+
+<details>
+<summary><strong>D. Urutan kerja yang efisien pada bentuk campuran</strong></summary>
+
+**Catatan:** Ketika kurung, pecahan, dan dua sisi variabel bertemu, urutan membuka menentukan banyaknya langkah; subbab menunjukkan dua urutan yang umum dipakai — buka dulu baru hilangkan pecahan, atau sebaliknya — lalu menetapkan satu urutan baku sebagai standar penulisan catatan kerja.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih dan menjalankan urutan kerja yang efisien pada persamaan linear bentuk campuran.
+- **Poin bahasan:** urutan baku: buka kurung → gabungkan suku sejenis → hilangkan pecahan → susun kanonik → langkah baku; alternatif yang sah dan kapan cocok; mengapa satu operasi per baris memudahkan pemeriksaan; kesalahan urutan yang memperbanyak pekerjaan.
+- **Definisi & notasi:** urutan baku — langkah standar penulisan kerja; tidak ada istilah baru.
+- **Rumus & prosedur:** prosedur per butir: identifikasi rintangan (kurung? pecahan? dua sisi?) → jalankan urutan baku → periksa substitusi.
+- **Contoh & latihan:** selesaikan 2(x + 3)/3 − x = (x − 1)/2 + 1 dan 3[2x − (x + 4)] = 5x − 7 dengan catatan langkah rapi.
+- **Batas & asumsi:** seluruh penyebut bilangan; bentuk lebih liar dari itu masuk Bab 5–6 (bukan linear murni).
+- **Keterkaitan:** menggabungkan Bab 3A–C.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus tepi: persamaan yang berakhir identitas</strong></summary>
+
+**Catatan:** Persamaan berpecahan tertentu ternyata benar untuk semua nilai setelah dibuka — (2x − 4)/2 = x − 2 misalnya — dan kasus ini melengkapi pengelompokan Bab 2E: linear kondisional selalu satu akar, tetapi bentuk berpecahan bisa berubah menjadi identitas atau kontradiksi, keduanya wajib dikenali dari bentuk akhir, bukan dari tampilan awal.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali persamaan berpecahan yang berakhir identitas atau kontradiksi dan menuliskan statusnya dengan benar.
+- **Poin bahasan:** membuka bentuk (ax + b)/c → membandingkan koefisien variabel dan konstanta; kasus keduanya nol → identitas; kasus variabel hilang tetapi kontradiksi → habis; mengapa bentuk awal terlihat seperti persamaan biasa; konsekuensi: jawaban "semua bilangan" bukan kesalahan menulis.
+- **Definisi & notasi:** membandingkan koefisien — menimbang bagian variabel dan konstanta setelah penyederhanaan; seluruh status dari Bab 1B dan 2E.
+- **Rumus & prosedur:** prosedur: buka dan sederhanakan ke bentuk A·x + B = C·x + D → bila A = C dan B = D → identitas; A = C dan B ≠ D → habis; A ≠ C → satu akar.
+- **Contoh & latihan:** tentukan status: (4x − 6)/2 = 2x − 3; (4x − 6)/2 = 2x + 1; selesaikan yang ternyata kondisional.
+- **Batas & asumsi:** kesimpulan status hanya setelah bentuk rapi; jangan menyimpulkan dari pecahan yang belum dibuka.
+- **Keterkaitan:** konsekuensi langsung Bab 1B dan Bab 2E pada bentuk berpecahan.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif linear berlapis</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan rangkap yang memaksa urutan kerja dipilih sendiri: setiap butir menggabungkan minimal dua rintangan — kurung berlapis, pecahan konstanta, atau dua sisi variabel — dan wajib ditutup pemeriksaan substitusi sebelum jawaban dianggap selesai.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian persamaan linear campuran dengan urutan kerja pilihannya sendiri dan hasil terverifikasi.
+- **Poin bahasan:** memetakan rintangan tiap butir lebih dulu; menjalankan urutan baku; mencatat satu operasi per baris; substitusi akhir; menilai status bila variabel terhapus.
+- **Definisi & notasi:** seluruh perangkat Bab 1–3; kriteria selesai: bentuk akhir + pemeriksaan lulus.
+- **Rumus & prosedur:** prosedur: baca → petakan rintangan → kerjakan dengan urutan baku → periksa → tulis himpunan penyelesaian.
+- **Contoh & latihan:** selesaikan lima butir campuran: 5 − 3(x − 2) = 2x − (x + 1); 2[3x − (4 − x)] = 4(x + 2); x/4 + (x − 2)/6 = 1; (5x + 1)/3 − 2 = (x − 3)/2; 3(2x − 5)/5 = 6 − x.
+- **Batas & asumsi:** seluruh butir linear kondisional kecuali yang memang berakhir identitas/habis; hasil nonbulat sah.
+- **Keterkaitan:** menutup teknik linear murni; Bab 4 memakainya pada soal cerita.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 4: Menerjemahkan cerita ke persamaan linear</strong></summary>
+
+**Catatan:** Bab ini mengubah kosakata sehari-hari menjadi persamaan linear — keterampilan yang bukan soal menambah rumus melainkan soal ketepatan menerjemahkan: setiap frasa punya padanan notasi, dan setiap variabel punya makna yang harus tetap terbaca di jawaban akhir; salah terjemah sekali, seluruh perhitungan berikutnya meskipun rapi tetap salah sasaran.
+
+<details>
+<summary><strong>A. Peta kata ke simbol</strong></summary>
+
+**Catatan:** Kosakata persamaan dipasang sebagai peta dua arah: kata "jumlah", "selisih", "kali", "bagi", "sebanyak", dan "seperempat" masing-masing memetakan ke satu notasi, lengkap dengan peringatan urutan yang paling sering tertukar — jumlah dan selisih tidak boleh ditulis seenaknya.
+
+**Brief:**
+- **Tujuan:** Pembaca menerjemahkan frasa kunci soal cerita ke notasi aljabar dengan urutan yang benar.
+- **Poin bahasan:** "jumlah/ditambah" → +, "selisih/dikurangi" → −, "kali" → ·, "hasil bagi/dibagi" → :; "tiga kali bilangan" → 3x; "seperempat bilangan" → x/4; urutan baca: "A dikurangi B" ≠ "B dikurangi A"; "sebanyak 5 lebih dari" → +5.
+- **Definisi & notasi:** peta kata–simbol — daftar padanan kosakata; variabel ditetapkan dulu: "x = bilangan yang dimaksud".
+- **Rumus & prosedur:** prosedur: tetapkan variabel → tandai frasa kunci → tulis sesuai urutan baca → pasang tanda sama dengan bila ada pernyataan keadaan akhir.
+- **Contoh & latihan:** tulis sebagai simbol: "selisih bilangan dengan 4", "tiga kali bilangan ditambah seperdua bilangan", "hasil bagi bilangan dengan 6 sama dengan 2" → lengkapi menjadi persamaan.
+- **Batas & asumsi:** hanya kalimat tanpa tanda < >; frasa "lebih besar dari" → Buku 04.
+- **Keterkaitan:** memakai bahasa aljabar buku pertama pada konteks baru.
+
+</details>
+
+<details>
+<summary><strong>B. Struktur soal: satu bilangan dicari</strong></summary>
+
+**Catatan:** Tipe soal dasar dibongkar strukturnya: satu bilangan diketahui hubungannya dengan dirinya sendiri, sehingga satu persamaan cukup — menulis definisi variabel dulu, lalu kalimat hubungan, lalu menyusun ulang jawaban ke dalam kalimat asli menjadi tiga langkah yang tidak boleh dilewat.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan soal satu-bilangan: menetapkan variabel, menulis persamaan, menyelesaikan, lalu menjawab dengan kalimat.
+- **Poin bahasan:** menetapkan variabel sebagai langkah nol; kalimat "hasilnya" = tanda sama dengan; menyelesaikan dengan langkah baku; mengembalikan jawaban ke bahasa asli; menyebut satuan bila ada.
+- **Definisi & notasi:** langkah nol — penamaan variabel yang mencerminkan arti soal; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur 5 langkah: namakan → tulis persamaan → selesaikan → periksa → jawab dengan kalimat.
+- **Contoh & latihan:** "jumlah tiga kali suatu bilangan dan 7 sama dengan 22" → selesaikan dan tulis jawaban kalimat; "sebuah bilangan dikalikan 5 lalu dikurangi 8 hasilnya −3".
+- **Batas & asumsi:** persamaan tunggal satu variabel; soal yang membutuhkan dua persamaan → Bab 10 (sistem).
+- **Keterkaitan:** memakai Bab 2 sebagai mesin penyelesai.
+
+</details>
+
+<details>
+<summary><strong>C. Situasi ukuran dan geometri sederhana</strong></summary>
+
+**Catatan:** Persamaan linear dipakai pada situasi bersatuan: panjang, lebar, dan keliling persegi panjang; harga satuan dan jumlah — struktur yang sedikit lebih padat tetapi tetap satu persamaan, dengan kekhususan: jawaban wajib masuk akal terhadap situasi (panjang tidak mungkin negatif).
+
+**Brief:**
+- **Tujuan:** Pembaca memodelkan situasi ukuran/keuangan sederhana menjadi persamaan linear dan menilai kewajaran hasilnya.
+- **Poin bahasan:** keliling = 2(p + l) sebagai fakta yang mengikat variabel; "diperpanjang/dipotong" → pertambahan pada satu sisi; harga × jumlah = total; menetapkan variabel dari yang ditanya; pengecekan kewajaran hasil terhadap situasi.
+- **Definisi & notasi:** besaran bersatuan — bilangan yang dibawa makna (cm, rupiah); langkah nol menetapkan variabel beserta satuan.
+- **Rumus & prosedur:** prosedur: baca situasi → tetapkan variabel bersatuan → tulis hubungan (rumus keliling/harga sebagai pengikat) → selesaikan → uji kewajaran.
+- **Contoh & latihan:** keliling persegi panjang 44 cm dengan panjang 5 cm lebih dari lebarnya → cari kedua sisi; 3 kg apel dan 2 kg jeruk berbayar 55.000 dengan apel 5.000 lebih mahal per kg dari jeruk → cari harga jeruk (model satu persamaan dengan pembebanan satuan).
+- **Batas & asumsi:** pemodelan tetap satu persamaan; situasi dengan dua harga berbeda yang butuh dua persamaan → Bab 10–11.
+- **Keterkaitan:** menerapkan Bab 4A–B pada situasi bersatuan.
+
+</details>
+
+<details>
+<summary><strong>D. Menolak hasil yang tidak masuk akal</strong></summary>
+
+**Catatan:** Pemeriksaan konteks diperkenalkan sebagai lapis kedua setelah pemeriksaan aljabar: seorang berumur −3 tahun atau mesin memproduksi pecahan unit adalah jawaban yang lahir dari persamaan yang salah terjemah — dan tugas pembaca bukan hanya menemukannya, tetapi menelusuri ke kalimat mana terjemahannya meleset.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai hasil penyelesaian terhadap konteks soal dan menelusuri terjemahan yang keliru ketika hasilnya mustahil.
+- **Poin bahasan:** syarat konteks: umur ≥ 0, panjang > 0, jumlah barang bulat bila konteks menuntut; hasil aljabar sah tetapi konteks menolak → periksa ulang tulisan persamaan; menemukan titik salah terjemah pada kalimat sumber; membedakan hasil aneh tapi sah (untung = 0) dari hasil mustahil.
+- **Definisi & notasi:** pemeriksaan konteks — penilaian hasil terhadap makna situasi; bukan bagian dari pemeriksaan substitusi aljabar.
+- **Rumus & prosedur:** prosedur: selesaikan → substitusi (aljabar lulus) → bandingkan dengan syarat konteks → bila gugur → telusuri terjemahan → perbaiki persamaan → ulangi.
+- **Contoh & latihan:** "umur kakak 4 tahun lebih dari adik, jumlah umur 18" → selesaikan; buat varian soal yang justru menghasilkan umur negatif dan temukan kesalahan terjemahnya; putuskan hasil mana yang tetap sah meski tidak bulat.
+- **Batas & asumsi:** aturan konteks dibaca dari kalimat soal sendiri; tidak ada aturan umum baku untuk semua soal.
+- **Keterkaitan:** lapis pemeriksaan kedua setelah Bab 1F.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan rangkap model linear</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan campuran yang setara ujian mini bagian linear: membaca soal, memilih variabel, menulis, menyelesaikan, memeriksa aljabar dan konteks, lalu menulis jawaban akhir dalam kalimat — satu rangkaian penuh yang setara dengan bekal menuju persamaan kuadrat.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian soal cerita linear dengan rangkaian lima langkah lengkap dan jawaban terkristalisasi.
+- **Poin bahasan:** rangkaian lima langkah (namakan → tulis → selesaikan → periksa → jawab); campuran soal bilangan murni, ukuran, dan harga; pemeriksaan ganda: substitusi + konteks; menuliskan jawaban akhir sebagai kalimat lengkap.
+- **Definisi & notasi:** seluruh perangkat Bab 4; tidak ada istilah baru.
+- **Rumus & prosedur:** prosedur: baca sampai paham → namakan → tulis persamaan → selesaikan (Bab 2–3) → periksa dua lapis → jawab.
+- **Contoh & latihan:** tiga soal campuran: (1) bilangan dikalikan 6 hasilnya 12 kurang dari bilangan itu; (2) persegi panjang keliling 60 m, panjang tiga kali lebar → cari lebar; (3) beli 3 pulpen dan 2 buku berbayar 25.000 dengan pulpen 2.000 lebih mahal harganya dari buku → cari harga pulpen (model satu persamaan lewat pembebanan) — lengkapi dengan jawaban kalimat tiap butir.
+- **Batas & asumsi:** seluruh soal dapat dimodelkan satu persamaan; soal yang butuh dua persamaan disimpan untuk bagian sistem.
+- **Keterkaitan:** menutup seluruh bagian linear; Bab 5 membuka persamaan kuadrat.
+
+</details>
+</details>
