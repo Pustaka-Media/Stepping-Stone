@@ -1337,3 +1337,192 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 15: Pangkat pecahan a^(m/n)</strong></summary>
+
+**Catatan:** Bab ini menyatukan dua bagian buku: akar dan pangkat menyatu dalam satu notasi — a^(m/n). Pembaca mulai dari definisi bacaan pangkat pecahan, lalu berlatih mengalih dua arah antara bentuk akar dan bentuk eksponen, sampai pada batas keberlakuan yang kini tidak lagi mengandung kejutan: radikan tetap harus nonnegatif.
+
+<details>
+<summary><strong>A. a^(1/n) = akar ke-n, dengan syaratnya</strong></summary>
+
+**Catatan:** Definisi pertama dipasang: pangkat 1/n adalah akar — dan pengertian ini sekalian mewariskan syarat akar berpindah ke bentuk eksponen; sifat pemangkatan dari Bab 6 terbukti konsisten saat eksponen diuji dengan pecahan berpenyebut n.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan a^(1/n) sebagai bentuk akar dan menyebut syarat keberlakuannya.
+- **Poin bahasan:** a^(1/n) = √a untuk n = 2 dan akar ke-n secara umum; uji konsistensi dari sifat pangkat: (a^(1/n))^n = a; syarat radikan; cara membaca notasi pangkat pecahan.
+- **Definisi & notasi:** a^(1/n) — pangkat pecahan berpenyebut n; ekuivalen akar ke-n; n bulat ≥ 2.
+- **Rumus & prosedur:** rumus: a^(1/n) = √[n]{a}; prosedur: tulis pecahan eksponen → ambil penyebutnya sebagai indeks akar → periksa radikan.
+- **Contoh & latihan:** tulis 8^(1/2), 8^(1/3), dan 16^(1/4) dalam bentuk akar, lalu hitung nilainya.
+- **Batas & asumsi:** a ≥ 0 pada seluruh subbab; indeks akar bulat ≥ 2.
+- **Keterkaitan:** menyambungkan Bab 10–14 dengan sifat pangkat Bab 6.
+
+</details>
+
+<details>
+<summary><strong>B. a^(m/n): dua bacaan — akar lalu pangkat</strong></summary>
+
+**Catatan:** Pangkat pecahan penuh diperkenalkan lewat dua bacaan yang setara: kerjakan akar dulu lalu pangkat, atau pangkat dulu lalu akar — keduanya menghasilkan nilai sama, dan pilihan hanya soal kepraktisan, sebagaimana dua jalan menyederhanakan radikan yang sudah dikuasai.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan ulang a^(m/n) dengan dua cara benar dan memilih jalan yang lebih ringkas.
+- **Poin bahasan:** membaca penyebut sebagai indeks akar; membaca pembilang sebagai pangkat hasil akar; dua bentuk setara (a^(1/n))^m dan (a^m)^(1/n); memilih jalan dari bentuk a; keputusan tidak mengubah nilai.
+- **Definisi & notasi:** a^(m/n) — pangkat pecahan dengan pembilang pangkat dan penyebut indeks akar; pangkat pecahan negatif tetap mengikuti aturan Bab 3 (balikan).
+- **Rumus & prosedur:** rumus: a^(m/n) = (√[n]{a})^m = √[n]{a^m}; prosedur: baca eksponen → pilih urutan yang paling sedikit langkah → kerjakan → sederhanakan.
+- **Contoh & latihan:** tulis 27^(2/3) dengan dua jalan berbeda, pastikan hasilnya sama, lalu kerjakan 4^(3/2).
+- **Batas & asumsi:** pangkat pecahan hanya diterapkan pada bilangan nonnegatif pada buku ini; kasus negatif dirujuk ke Buku 10.
+- **Keterkaitan:** memakai sifat dari Bab 6 dan Bab 15A.
+
+</details>
+
+<details>
+<summary><strong>C. Alih bentuk: eksponen ↔ akar dua arah</strong></summary>
+
+**Catatan:** Latihan mengalih disusun sebagai keterampilan inti: dari bentuk akar ditulis sebagai eksponen pecahan, dan sebaliknya — kemampuan yang membuat soal bentuk campuran sekalipun dapat dibaca ulang dalam satu bahasa yang paling familiar.
+
+**Brief:**
+- **Tujuan:** Pembaca mengubah bentuk akar menjadi pangkat pecahan dan sebaliknya tanpa kehilangan nilai.
+- **Poin bahasan:** √a → a^(1/2); a^(3/5) → √[5]{a³}; bentuk campuran akar × pangkat; menjaga eksponen pembilang/penyebut tetap terbaca benar; memakai alih untuk mempercepat penyederhanaan.
+- **Definisi & notasi:** alih bentuk — penulisan ulang tanpa perubahan nilai; kedua bentuk setara secara definisi.
+- **Rumus & prosedur:** rumus: √[n]{a^m} = a^(m/n) dan a^(m/n) = (√[n]{a})^m; prosedur: cocokkan posisi m dan n → tulis ulang → periksa dengan kuadrat/akar balik bila ragu.
+- **Contoh & latihan:** ubah ∛64 menjadi eksponen pecahan, ubah 9^(1/2) dan 9^(3/2) ke bentuk akar, lalu sederhanakan keduanya.
+- **Batas & asumsi:** seluruh nilai real nonnegatif; bentuk akar bulat biasa tetap boleh dibiarkan begitu saja.
+- **Keterkaitan:** menggabungkan Bab 15A–B dengan teknik Bab 10–12.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat pangkat tetap berlaku pada eksponen pecahan</strong></summary>
+
+**Catatan:** Sifat mengalih, membagi, dan memangkat pangkat dari bagian awal buku dinyatakan berlaku penuh — bahkan ketika eksponen pecahan — sehingga seluruh perangkat aturan lama otomatis tersedia untuk soal baru; konsekuensinya, bentuk seperti (a^(1/2)·b^(1/2))² disederhanakan tanpa teknik tambahan.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan sifat pangkat lama pada eksponen pecahan dengan langkah yang benar.
+- **Poin bahasan:** mengalih basis sama: jumlah eksponen pecahan; membagi: selisih; memangkat pangkat: kali; membagi pangkat pecahan serupa (pangkat fasih); mengecek hasil dengan bentuk akar.
+- **Definisi & notasi:** seluruh sifat Bab 4–6 dinyatakan berlaku; tidak ada sifat baru untuk eksponen pecahan.
+- **Rumus & prosedur:** rumus: a^(m/n)·a^(p/q) = a^(m/n + p/q); (a^(m/n))^k = a^(mk/n); prosedur: pastikan basis sama → oper eksponen sebagai pecahan → sederhanakan hasil eksponennya.
+- **Contoh & latihan:** hitung 4^(1/2) · 4^(1/4), sederhanakan (9^(1/3))³, dan kerjakan 8^(2/3) ÷ 8^(1/3).
+- **Batas & asumsi:** aturan pecahan dasar berlaku saat menjumlah eksponen; basis sama adalah syarat mutlak.
+- **Keterkaitan:** pemakaian ulang Bab 4–6 pada konteks baru.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan khas pangkat pecahan</strong></summary>
+
+**Catatan:** Subbab menangkap tiga salah tulis yang paling sering muncul: menganggap penyebut eksponen seperti pembagi nilai, mencampur aturan pangkat dengan aturan pecahan di dalam eksponennya, dan membiarkan negatif tanpa syarat — semuanya dilacak lewat pemeriksaan pada kasus nyata seperti 8^(2/3) yang hasilnya sudah dikenal.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali dan memperbaiki tiga kesalahan khas pangkat pecahan dengan pemeriksaan nilai.
+- **Poin bahasan:** a^(m/n) ≠ a^m/n (penyebut adalah indeks akar, bukan pembagi); a^(2/3) ≠ (a²)/3; pangkat negatif pecahan tetap berarti balikan; memverifikasi lewat bentuk akar.
+- **Definisi & notasi:** pemeriksa: tulis ulang sebagai akar → hitung → bandingkan dengan klaim salah; istilah tetap Bab 15.
+- **Rumus & prosedur:** prosedur perbaikan: ubah klaim ke bentuk akar → kerjakan benar → tunjukkan selisih → perbaiki penulisannya.
+- **Contoh & latihan:** nilai benar/salah: 8^(2/3) = 2; 8^(2/3) = 16/3; 9^(-1/2) = −3; lalu kerjakan 27^(2/3) dengan benar sebagai pembanding.
+- **Batas & asumsi:** kebenaran dinilai dari nilai nyata, bukan kesesuaian tampilan; pemeriksaan wajib dikerjakan.
+- **Keterkaitan:** pasangan kesalahan Bab 6D dan Bab 2E pada konteks baru.
+- **Kesalahan umum:** membaca penyebut eksponen sebagai pembagi hasil — memecah notasi yang justru baru dipasang.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif pangkat pecahan</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan padu: mengalih dua arah, menjalankan sifat pangkat, lalu mengecek hasil lewat bentuk akar — rangkaian yang memastikan pembaca benar-benar melihat a^(m/n) sebagai jembatan, bukan aturan baru yang berdiri sendiri.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian soal pangkat pecahan dengan dua representasi dan hasil terverifikasi.
+- **Poin bahasan:** alih bentuk dua arah; sifat pangkat pada eksponen pecahan; nilai konkret dari bentuk pecahan; pemeriksa balik lewat akar; urutan kerja per butir.
+- **Definisi & notasi:** seluruh istilah Bab 15; kriteria bentuk sederhana dari Bab 12E berlaku bila hasil akhirnya bentuk akar.
+- **Rumus & prosedur:** prosedur: tulis eksponen pecahan → pilih jalan (akar dulu/pangkat dulu) → jalankan sifat bila ada operasi → sederhanakan → cek balik.
+- **Contoh & latihan:** enam butir: ubah √100 ke eksponen; ubah 16^(3/4) ke bentuk akar; hitung 81^(3/2) − 16^(3/4); sederhanakan 4^(1/4) · 4^(3/4); ekspresikan ∛9 sebagai 9^(1/3) lalu evaluasi perkiraannya; nilai 64^(1/6).
+- **Batas & asumsi:** seluruh bilangan nonnegatif; hasil akhir nonnegatif kecuali tanda di luar eksponen.
+- **Keterkaitan:** menutup Bab 15; Bab 16 memakai bentuk akar untuk menimbang besar-kecil.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 16: Estimasi dan perbandingan nilai akar</strong></summary>
+
+**Catatan:** Bab ini melatih dua keterampilan praktis: menimbang nilai akar tanpa menghitung pasti, dan memutuskan mana lebih besar antara dua bentuk akar. Keduanya berdiri pada prinsip aman: bilangan nonnegatif yang dipecahkan secara utuh, maka penambahan atau pengalian monoton mempertahankan urutannya.
+
+<details>
+<summary><strong>A. Estimasi akar dengan apitan bilangan perseksi</strong></summary>
+
+**Catatan:** Teknik apit dari Bab 10C diperdalam menjadi alat estimasi: radikan diapit dua perseksi sempurna, akar diapit dua bilangan, lalu diperkirakan lebih dekat ke yang mana — jawaban estimasi yang jujur dan cukup untuk menimbang ulang suatu bentuk tanpa pembulatan asal-asalan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengestimasi nilai akar dengan apitan perseksi sempurna dan menyatakan kehalusan perkiraannya.
+- **Poin bahasan:** apit bawah-atas dari radikan; akar dari dua ujung apitan; memperkirakan posisi relatif terhadap titik tengah; menulis perkiraan sebagai perbandingan (lebih dekat ke …); pemanfaatan dalam memvalidasi hasil hitung.
+- **Definisi & notasi:** apitan akar — ketikan dua bilangan bulat pengapit yang keduanya dikuadratkan; perkiraan bertanda "<" lebih aman daripada desimal keliru.
+- **Rumus & prosedur:** rumus: k² < n < (k+1)² → k < √n < k+1; prosedur: temukan k → bandingkan jarak n ke k² dan (k+1)² → simpulkan perkiraan.
+- **Contoh & latihan:** estimasi √60 dan √85, sebutkan lebih dekat ke bilangan bulat yang mana, lalu perkirakan apakah √70 > 8.
+- **Batas & asumsi:** estimasi tidak menggantikan nilai pasti bila soal memintanya; kehalusan sampai setengah unit cukup untuk penimbangan.
+- **Keterkaitan:** pendalaman Bab 10C.
+
+</details>
+
+<details>
+<summary><strong>B. Perbandingan dengan mengkuadratkan dua sisi</strong></summary>
+
+**Catatan:** Untuk bentuk nonnegatif, membandingkan nilai sama dengan membandingkan kuadratnya — akar hilang tanpa membalik tanda. Sifat monoton inilah yang membuat teknik aman, dan subbab menegaskan syarat bilangan nonnegatif sebagai prasyarat, bukan formalitas.
+
+**Brief:**
+- **Tujuan:** Pembaca membandingkan dua nilai akar dengan mengkuadratkan dua sisi dan menyebut syarat keamanannya.
+- **Poin bahasan:** bila a, b ≥ 0: a > b ⇔ a² > b²; kuadratkan radikan masing-masing lalu bandingkan; syarat nonnegatif; memakai perkiraan Bab 16A bila perlu.
+- **Definisi & notasi:** teknik kuadrat-balik — membandingkan dengan menaikkan ke pangkat dua; tanda perbandingan tetap searah pada bilangan nonnegatif.
+- **Rumus & prosedur:** rumus: a ≥ 0, b ≥ 0: a > b ⇔ a² > b²; prosedur: pastikan dua sisi nonnegatif → kuadratkan → bandingkan hasil sederhana → tulis kesimpulan dengan tanda asal.
+- **Contoh & latihan:** bandingkan √50 dengan 7, √3 dengan 1,8, dan √(3² + 4²) dengan 5.
+- **Batas & asumsi:** tanpa pengkuadratan bila ada kemungkinan sisi negatif (balikan ke nilai mutlak Bab 10D); kuadrat dua sisi negatif akan membalik tanda.
+- **Keterkaitan:** memakai sifat pangkat dari Bab 1 dan nonnegatif Bab 10.
+
+</details>
+
+<details>
+<summary><strong>C. Membandingkan bentuk campuran (a√n vs b√m)</strong></summary>
+
+**Catatan:** Bentuk campuran — koefisien luar dan radikan dalam — dibandingkan dengan menyesuaikan bentuk dulu: samakan radikannya bila mungkin, atau kuadratkan keduanya; dua jalan yang dilatih bergantian agar pembaca bisa memilih berdasarkan bentuk soal, bukan kebetulan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan bentuk campuran mana yang lebih besar dengan salah satu dari dua jalan yang benar.
+- **Poin bahasan:** jalan pertama: samakan radikan lalu bandingkan koefisien; jalan kedua: kuadratkan keduanya; bentuk yang ternyata sama setelah disederhanakan; mengecek hasil dengan estimasi kasar.
+- **Definisi & notasi:** bentuk campuran — a√n dengan a > 0 dan n tanpa faktor perseksi; teknik dari Bab 13A dan 16B dipakai bergantian.
+- **Rumus & prosedur:** prosedur jalan 1: sederhanakan → samakan radikan → bandingkan koefisien; prosedur jalan 2: kuadratkan dua bentuk → bandingkan bilangan bulat → simpulkan.
+- **Contoh & latihan:** bandingkan 3√2 dengan 5, 2√7 dengan 3√3, dan putuskan mana yang lebih besar antara √50 dengan 7√2 setelah menyederhanakan bentuknya.
+- **Batas & asumsi:** koefisien positif; bila tanda bisa negatif → kembali ke nilai mutlak sebelum membandingkan.
+- **Keterkaitan:** menggabungkan Bab 13 dan Bab 16B.
+
+</details>
+
+<details>
+<summary><strong>D. Estimasi penjumlahan akar dan pemagaran</strong></summary>
+
+**Catatan:** Subbab memakai estimasi sebagai alat menjawab cepat: menambahkan beberapa akar secara perkiraan, lalu menyimpulkan hasil berada di antara dua bilangan bulat — keahlian yang berguna memvalidasi jawaban sebelum dikirim, sekaligus menahan pembaca menghitung akar kuadrat bukan perseksi ke desimal yang tidak diminta.
+
+**Brief:**
+- **Tujuan:** Pembaca mengestimasi jumlah beberapa akar dan menyimpulkan batas hasil dengan pemagaran.
+- **Poin bahasan:** mengestimasi tiap suku dengan apitan → menambahkan batas bawah dan batas atas terpisah → hasil jumlah berada di antaranya; menuliskan simpulan sebagai apitan; kapan memakai nilai perkiraan √2 ≈ 1,41 dan √3 ≈ 1,73 (bila diizinkan soal).
+- **Definisi & notasi:** pemagaran — membatasi hasil dari bawah dan atas; perkiraan nilai akar kecil umum dipakai bila dinyatakan soal.
+- **Rumus & prosedur:** rumus: jika a₁ < x < b₁ dan a₂ < x₂ < b₂ → a₁ + a₂ < hasil < b₁ + b₂; prosedur: apit tiap suku → jumlahkan ujung sejajar → simpulkan.
+- **Contoh & latihan:** tentukan apitan hasil √50 + √20, dan perkirakan apakah √10 + √15 lebih besar dari 7 (dengan mengecek batasnya).
+- **Batas & asumsi:** pemagaran menghasilkan batas, bukan nilai persis; bila perkiraan mendekati ambang → gunakan teknik perbandingan subbab sebelumnya.
+- **Keterkaitan:** memakai Bab 16A dan teknik penjumlahan Bab 13.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan estimasi dan perbandingan</strong></summary>
+
+**Catatan:** Bab ditutup dengan campuran soal: apit dan estimasi, kuadrat-balik, bandingkan bentuk campuran, serta putuskan apakah sebuah kesimpulan perbandingan aman — memastikan pembaca memilih teknik sesuai bentuk soal dan selalu menyertakan alasan tanda.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih teknik yang tepat untuk tiap butir perbandingan/estimasi dan menuliskan alurnya.
+- **Poin bahasan:** memetakan butir ke teknik (apit / kuadrat-balik / samakan radikan); menuliskan alasan tanda perbandingan; mengecek hasil dengan estimasi kasar; menandai butir yang tidak bisa diputuskan.
+- **Definisi & notasi:** seluruh istilah Bab 16; alasan wajib ditulis, bukan hanya tanda akhir.
+- **Rumus & prosedur:** prosedur: kenali bentuk soal → pilih teknik → kerjakan dengan alasan → cek kasar → simpulkan.
+- **Contoh & latihan:** enam butir: √80 ? 9 (bandingkan); 4√3 ? 2√13; apit √130; √45 + √5 ? 11 (pakai pemagaran); manakah 10^(1/2) dan 100^(1/4) yang lebih besar; apakah −√2 < −1,4 (ingat tanda di luar).
+- **Batas & asumsi:** seluruh penimbangan dalam bilangan real; bila teknik memerlukan syarat yang tidak terpenuhi, tuliskan sebagai tidak dapat diputuskan dengan cara itu.
+- **Keterkaitan:** menutup Bab 16; bagian identitas khas berikutnya memakai kembali keterampilan menyamakan bentuk.
+
+</details>
+</details>
