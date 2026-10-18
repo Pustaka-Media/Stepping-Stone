@@ -582,3 +582,192 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 7: Akar, multiplicitas, dan Vieta umum</strong></summary>
+
+**Catatan:** Bab ini merapikan seluruh pengetahuan tentang akar menjadi satu sistem: akar sebagai nol polinomial, pangkat berulang yang disebut multiplicitas, pembacaan jumlah akar dari bentuk terfaktor, sampai dua rumus Vieta yang mengikat koefisien dengan jumlah dan hasil kali akar — kerangka yang nanti menjadi tulang punggung teorema dasar (Bab 17).
+
+<details>
+<summary><strong>A. Akar sebagai nol polinomial</strong></summary>
+
+**Catatan:** Akar didefinisikan dengan satu persyaratan tunggal — nilai yang membuat P bernilai nol — dan karena itu "mencari akar" adalah kebalikan "menyusun P": keduanya memakai objek yang sama; subbab juga merapikan bedanya akar nyata dan akar non-nyata (yang hanya didefinisikan setelah bilangan kompleks tersedia di Bab 15).
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan akar sebuah polinomial melalui substitusi dan menautkannya dengan persamaan.
+- **Poin bahasan:** definisi: c akar P ⇔ P(c) = 0; mengapa akar = penyelesaian P(x) = 0 (kaitkan dengan persamaan Buku 03 — objeknya sama, sudut pandangnya kini objek); menghitung P(c) substitusi (Buku 05 Bab 1A); akar nyata vs akar yang butuh bilangan lebih luas (Bab 15); menulis daftar akar dengan notasi {…}; akar 0: terjadi saat suku konstanta nol.
+- **Definisi & notasi:** nol polinomial (akar); daftar akar; domain awal: bilangan real.
+- **Rumus & prosedur:** prosedur cari akar: bentuk rapi → substitusikan kandidat → cocokkan nol → daftarkan; atau faktorkan lalu baca dari hasil kali.
+- **Contoh & latihan:** tentukan semua akar nyata: P(x) = x² − 9; P(x) = x(x − 2)(x + 5); P(x) = x² + 4 (tanpa akar nyata — tandai dulu, putuskan penuh setelah Bab 17); hitung P(−1) untuk P(x) = 2x³ − x lalu simpulkan akar atau bukan.
+- **Batas & asumsi:** nyata lebih dulu; keberadaan akar non-real → Bab 15–17.
+- **Keterkaitan:** memakai persamaan Buku 03 sebagai gerbang.
+
+</details>
+
+<details>
+<summary><strong>B. Akar dan faktor: dua wajah satu kebenaran</strong></summary>
+
+**Catatan:** Setiap akar menuliskan dirinya sebagai faktor linear dan kebalikannya — relasi dua arah teorema faktor kini dijadikan alat tulis harian: dari daftar akar → bentuk hasil kali; dari bentuk terfaktor → daftar akar; keduanya hanya membalik arah baca.
+
+**Brief:**
+- **Tujuan:** Pembaca berpindah bebas antara daftar akar dan bentuk hasil kali faktor linear.
+- **Poin bahasan:** c akar ⇔ (x − c) faktor (teorema faktor Bab 6C); dari akar a, b, c → P = k(x − a)(x − b)(x − c) dengan k parameter pimpinan; dari bentuk terfaktor → akar dibaca langsung termasuk akar berulang; kapan k ≠ 1 (infiniti polinomial dengan akar sama); membaca akar dari faktor berpangkat: (x − 3)² memberi akar 3 dengan kelipatan (Bab 7C); pemeriksaan: derajat hasil kali = jumlah pangkat = derajat.
+- **Definisi & notasi:** parameter pimpinan k; translasi akar ⇔ faktor.
+- **Rumus & prosedur:** rumus: akar {r₁…rₙ} → P(x) = aₙ(x − r₁)…(x − rₙ); prosedur: pilih arah → tulis → periksa derajat.
+- **Contoh & latihan:** tulis polinomial pimpinan 1 dengan akar 2, −1, 5; baca seluruh akar dari P(x) = −2(x + 4)²(x − 1); tentukan k bila k(x − 3)(x + 3) harus berkoefisien x sebesar 6.
+- **Batas & asumsi:** daftar akar lengkap (real dulu); daftar parsial → faktor parsial Bab 6D.
+- **Keterkaitan:** memakai Bab 6C–E.
+
+</details>
+
+<details>
+<summary><strong>C. Multiplicitas: akar yang berulang</strong></summary>
+
+**Catatan:** Sebuah nilai bisa menjadi nol polinomial lebih dari sekali — tanda persisnya adalah faktornya berpangkat lebih dari satu; dan pangkat itu (multiplicitas) menentukan berapa kali akar dihitung dalam jumlah akar nanti, sehingga kebiasaan "menyebut akar sekali meski berpangkat tiga" segera ditinggalkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan multiplicitas suatu akar dari bentuk terfaktor maupun dari pembagian berulang.
+- **Poin bahasan:** definisi: akar c berpangkat m bila (x − c)ᵐ membagi P tetapi (x − c)ᵐ⁺¹ tidak; membaca dari bentuk: (x − 2)³ → akar 2 multiplicitas 3; menentukan lewat pembagian bertahap: bagi sekali → hasil bagi masih 0 di c? → bagi lagi (Bab 6D dengan uji ulang); mengapa akar berpangkat genap dan ganjil berbeda perilaku grafiknya (rujuk Buku 06); menjumlahkan akar: tiap akar dihitung sebanyak multiplicitasnya.
+- **Definisi & notasi:** multiplicitas (kelipatan) akar; akar kembar/ganda — multiplicitas ≥ 2.
+- **Rumus & prosedur:** prosedur: baca bentuk terfaktor → ekstrak pangkat faktor → multiplicitas; atau bagi berulang sampai hasil bagi tak lagi nol di c.
+- **Contoh & latihan:** sebutkan seluruh akar beserta multiplicitasnya: (x − 1)²(x + 6); x³ − 3x² + 3x − 1 (faktorkan dulu, kenali bentuk hasil kali tiga faktor identik); dari hasil sintetis dua kali nol di c = −1, tulis faktor dan multiplicitasnya.
+- **Batas & asumsi:** multiplicitas dihitung pada faktor linear polinomial nyata; pembacaan bentuk lain → Bab 11.
+- **Keterkaitan:** menyiapkan penghitungan akar Bab 7D dan faktorisasi Bab 12.
+
+</details>
+
+<details>
+<summary><strong>D. Membaca jumlah akar dari bentuk terfaktor</strong></summary>
+
+**Catatan:** Dari bentuk hasil kali, jumlah akar tidak perlu dicari — tinggal dibaca: berapa banyak faktor linear (dihitung dengan pengulangan pangkatnya), dan untuk apa bentuk faktor non-linear yang tersisa; subbab mematangkan pembacaan ini termasuk pada kasus faktor tak terfaktor lanjut.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung jumlah akar (dengan pengulangan) dan memilah mana yang nyata dari bentuk terfaktor.
+- **Poin bahasan:** tiap (x − c)ᵏ menyumbang k akar (nilai c dihitung k kali); faktor kuadrat tanpa akar real (D < 0) menyumbang 0 akar nyata (rujuk Buku 03 Bab 8C) — total akar seluruhnya tetap dijumlah sesuai derajat setelah Bab 17; memisahkan "jumlah nyata" dan "jumlah penuh"; membaca faktor kuadrat yang terfaktor lagi di real; kaitan: jumlah nyata ≤ derajat.
+- **Definisi & notasi:** jumlah akar berpengulangan; akar nyata vs total.
+- **Rumus & prosedur:** rumus: deg P = Σ pangkat seluruh faktor (nyata maupun belum); prosedur: identifikasi pangkat tiap faktor → jumlahkan → bandingkan derajat (selalu cocok!).
+- **Contoh & latihan:** hitung: jumlah akar nyata dan total dari (x − 2)³(x + 1)(x² + 9); dari x⁴ − 16 (faktorkan penuh dulu — berapa nyata, berapa total); tentukan pangkat k bila (x − 1)ᵏ membagi xᵏ − 1 (uji ringan).
+- **Batas & asumsi:** pembacaan "total" memakai kelengkapan akar yang dibuktikan Bab 17 — di sini cukup sebagai konsistensi derajat-faktor.
+- **Keterkaitan:** jembatan ke teorema dasar Bab 17.
+- **Kesalahan umum:** menghitung akar dari daftar NILAI berbeda saja — (x − 2)³(x + 1) memberi empat akar berpengulangan (2 tiga kali, −1 sekali), bukan dua, dan pembacaan inilah yang menjaga jumlahnya sama dengan derajat.
+
+</details>
+
+<details>
+<summary><strong>E. Vieta umum: jumlah dan hasil kali akar</strong></summary>
+
+**Catatan:** Dua rumus Vieta menautkan koefisien dan akar tanpa perlu mencari akarnya satu per satu — dan karena tandanya bergantung pada posisi koefisien maupun ganjil-genap derajat, subbab memasangnya sebagai pola berpola yang dibaca dari bentuk kanonik pimpinan-1, lengkap dengan tiga butir latihan menangkap tanda.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai rumus jumlah dan hasil kali akar (Vieta) untuk derajat 2 dan 3 serta memperluas polanya.
+- **Poin bahasan:** untuk pimpinan 1: jumlah akar = −koefisien xⁿ⁻¹; hasil kali akar (n genap) = konstanta; hasil kali (n ganjil) = −konstanta; kuadrat: r₁ + r₂ = −b, r₁r₂ = c (dasar dari Buku 03); kubik: r₁+r₂+r₃ = −b; pasangan dua-dua; mengapa tanda bergeser (faktor (x − r) menghasilkan tanda −r saat dibuka); memakai tanpa mencari akar: menyelesaikan pertanyaan r₁² + r₂² dari jumlah dan hasil kali.
+- **Definisi & notasi:** relasi Vieta; pertanyaan simetris akar (jumlah kuadrat, hasil kali pasangan).
+- **Rumus & prosedur:** rumus: pimpinan 1 derajat n: Σrᵢ = −aₙ₋₁; Πrᵢ = (−1)ⁿ·a₀; prosedur: tulis kanonik → baca koefisien → terapkan → evaluasi bentuk simetris.
+- **Contoh & latihan:** untuk P(x) = x² − 5x + 6: baca jumlah & hasil kali (tanpa mencari akar), lalu cocokkan dengan akar nyata; untuk x³ − 4x² + x − 12: baca tiga angka Vieta; jika r₁ + r₂ = 4 dan r₁r₂ = −1 → tulis polinomial kuadratnya (gerbang Bab 8B).
+- **Batas & asumsi:** rumus untuk kanonik pimpinan 1; pimpinan aₙ ≠ 1 → bagi dulu dengan aₙ (koefisien menjadi pecahan).
+- **Keterkaitan:** merangkum akar sebagai kumpulan terkendali; Bab 8 membalik rumusnya.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan rangkap akar dan Vieta</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir — baca akar dari bentuk, translasi akar-faktor, multiplicitas lewat pembagian berulang, hitung jumlah akar nyata-vs-total, dan dua butir Vieta berpola tanda — seluruhnya dikerjakan tanpa memfaktorkan berlebihan, karena kemampuan MEMBACA lebih diutamakan daripada menghafal pola faktorisasi.
+
+**Brief:**
+- **Tujuan:** Pembaca mengoperasikan seluruh perangkat akar-multiplicitas-Vieta dalam enam situasi.
+- **Poin bahasan:** peta: bentuk terfaktor → baca langsung; bentuk kanonik → Vieta; butir berpangkat → pembagian berulang; pemeriksaan silang: cocokkan Vieta dengan akar bila bisa ditemukan; kasus faktor tanpa akar real pada hitungan nyata; menjaga tanda Vieta (ganjil-genap).
+- **Definisi & notasi:** seluruh perangkat Bab 7; kriteria selesai: jawaban + konsistensi derajat (jumlah total = deg).
+- **Rumus & prosedur:** prosedur per butir: kenali bentuk → pilih alat (baca/Vieta/pembagian) → hitung → cocokkan derajat.
+- **Contoh & latihan:** enam butir: (1) akar + multiplicitas dari (x + 2)²(x − 7)³; (2) tulis P pimpinan 3 dengan akar 0, 4; (3) nyatakan kembali akar dari x² + 9x + 20 tanpa rumus kuadrat; (4) jumlah nyata & total untuk (x² + 1)(x − 5)²; (5) Vieta untuk 2x² − 6x + 4 (setelah pimpinan 1); (6) jika akar x² + px + q berjumlah 7 dan berbeda 1 → p dan q (bentuk sistem ringan).
+- **Batas & asumsi:** akar non-real nyatakan simbolis bila perlu; penuh baru setelah Bab 17.
+- **Keterkaitan:** Bab 8 membalik seluruh alat ini untuk menyusun polinomial.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 8: Menyusun polinomial dari syarat</strong></summary>
+
+**Catatan:** Bab ini membalik seluruh kerja sebelumnya: bukan mencari akar dari polinomial, melainkan menyusun polinomial dari akar dan syarat yang diberikan — dengan satu prinsip penentu: pilih bentuk paling rendah yang memenuhi semua syarat, lalu pakai parameter sesedikit mungkin; terlalu banyak parameter berarti syarat belum habis dibaca.
+
+<details>
+<summary><strong>A. Dari daftar akar ke bentuk hasil kali</strong></summary>
+
+**Catatan:** Jalan pertama menyusun polinomial sudah dipersiapkan Bab 7B: akar-akar menuliskan faktornya, lalu satu parameter pimpinan menyelesaikan sisanya — subbab mematangkan pemilihan antara "pimpinan ditentukan" dan "pimpinan dibiarkan bebas" sesuai isi pertanyaan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun polinomial dari daftar akar (lengkap/parsial) dengan parameter yang tepat.
+- **Poin bahasan:** akar lengkap → P = aₙ(x − r₁)…(x − rₙ); akar parsial → sisa faktornya dibiarkan berupa f(x) generik derajat tertentu (atau tambahkan faktor bebas); bila derajat total ditentukan → jumlah pangkat faktor wajib cocok; bila pimpinan ditentukan → substitusi syaratnya; bila pertanyaan "semua polinomial …" → parameter dibiarkan; memeriksa: derajat + satu nilai uji.
+- **Definisi & notasi:** konstruksi berparameter; penyebut syarat (derajat/pimpinan) vs penyebut bebas.
+- **Rumus & prosedur:** prosedur: tulis faktor dari tiap akar → tentukan pangkat dari multiplicitas → pilih parameter → isi syarat → verifikasi derajat & satu titik.
+- **Contoh & latihan:** susun: pimpinan 2 dengan akar −1, 3 (multiplicitas 2 untuk 3); derajat 3 dengan akar 0 dan 5, pimpinan bebas; semua polinomial derajat 2 dengan akar 4 dan −4 (apa bentuk paling umumnya).
+- **Batas & asumsi:** akar real dulu; akar non-real → konstruksi khusus setelah Bab 18.
+- **Keterkaitan:** membalik Bab 7B.
+
+</details>
+
+<details>
+<summary><strong>B. Dari Vieta terbalik: jumlah dan hasil kali</strong></summary>
+
+**Catatan:** Ketika yang diketahui bukan akarnya melainkan jumlah dan hasil kalianya, Vieta dibalik: kuadrat dari dua syarat itu langsung menjadi x² − Sx + P, dan kubik dari tiga potongan koefisien — tanpa satu pun akar perlu ditemukan; inilah keuntungan terbesar menyimpan relasi, bukan nilai.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun polinomial (derajat 2–3) dari data jumlah/hasil kali akar lewat pembalikan Vieta.
+- **Poin bahasan:** kuadrat: dari S dan P → x² − Sx + P; kubik: x³ − (Σr)x² + (Σ pasangan)x − (Πr) dengan tanda hasil kali bergantung ganjil-genap; bila pimpinan ≠ 1 → kalikan seluruh bentuk dengan aₙ; memeriksa dengan pola Vieta maju (Bab 7E) sebagai verifikasi dua arah; kasus akar tidak nyata namun data nyata → bentuk tetap sama.
+- **Definisi & notasi:** pembalikan Vieta; bentuk kanonik dari data simetris.
+- **Rumus & prosedur:** rumus: kuadrat: x² − Sx + P; kubik: x³ − Sx² + S₂x − P (S₂ = Σ pasangan); prosedur: identifikasi data → susun koefisien dengan tanda benar → (× aₙ bila perlu) → verifikasi maju.
+- **Contoh & latihan:** tulis polinomial: akar berjumlah 5 dan berperkalian 6; kubik dengan Σr = 2, Σ pasangan = −3, Πr = 4; periksa hasil kuadrat Anda dengan mencari akarnya (akar nyata tentu ketemu).
+- **Batas & asumsi:** data berupa bilangan nyata; konjugat non-real menghasilkan koefisien nyata (Bab 18 menegaskan).
+- **Keterkaitan:** membalik Bab 7E.
+
+</details>
+
+<details>
+<summary><strong>C. Dari nilai pada beberapa titik</strong></summary>
+
+**Catatan:** Syarat seperti "P(1) = 3 dan P(−1) = 7" tidak langsung menentukan akar, tetapi tetap menekan koefisien: masukkan bentuk kanonik berparameter lalu substitusikan — tiap titik memberi satu persamaan, dan jumlah persamaan itulah yang mengunci parameter; subbab juga menanam batas: tanpa batasan derajat, jawabannya selalu berpuluh-puluh bentuk.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan koefisien polinomial dari nilai-nilai yang diketahui pada titik-titik tertentu.
+- **Poin bahasan:** tulis bentuk paling umum sesuai derajat yang disyaratkan (P(x) = ax² + bx + c) → substitusikan tiap titik → sistem koefisien (Bab 2B); jumlah syarat = jumlah parameter yang bisa dikunci; kasus titik nol (P(2) = 0) → langsung fakta faktor (teorema faktor) — lebih kuat dari substitusi biasa; menandai "derajat tidak dinyatakan" → asumsikan paling rendah lalu tulis catatan.
+- **Definisi & notasi:** syarat nilai; sistem koefisien dari substitusi.
+- **Rumus & prosedur:** prosedur: pilih bentuk berderajat minimum → substitusikan tiap titik → selesaikan parameter → verifikasi balik ke semua titik.
+- **Contoh & latihan:** tentukan P berderajat ≤ 2 dengan P(0) = 1, P(1) = 4, P(−1) = 0; dari P(2) = 0 dan P(3) = 0 serta derajat 2 → bentuknya (dibandingkan dengan Bab 8A); bila hanya P(1) = 5 yang diketahui untuk derajat 2 → berapa kebebasan tersisa (sebutkan bentuk umumnya).
+- **Batas & asumsi:** titik sebanyak parameter untuk solusi unik; lebih sedikit → solusi berparameter.
+- **Keterkaitan:** memakai pencocokan Bab 2B.
+
+</details>
+
+<details>
+<summary><strong>D. Syarat derajat dan keunikan solusi</strong></summary>
+
+**Catatan:** Tidak semua paket syarat mengunci satu polinomial — subbab ini membaca kecukupan: masing-masing syarat menekan berapa parameter, kapan solusi unik, dan kapan masih berparameter; keputusan "bentuk paling rendah yang memenuhi" menjadi hukum pemilihan yang menjaga jawaban tetap ringkas.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai kecukupan syarat dan menyusun bentuk unik atau berparameter secara sadar.
+- **Poin bahasan:** jumlah parameter bentuk derajat n = n + 1 (koefisien); tiap syarat independen mengurangi satu (bila tidak menggandakan); keunikan: syarat ≥ parameter; kasus kontradiksi antar syarat → tidak ada polinomial yang memenuhi; memilih derajat minimum lebih dulu → baru naik bila tak cukup; menulis simpulan: "P unik" / "P ber-parameter …" / "tidak ada".
+- **Definisi & notasi:** parameter kebebasan; syarat independen; bentuk-minimum.
+- **Rumus & prosedur:** prosedur: hitung parameter bentuk minimum → cocokkan dengan jumlah syarat → susun sistem → simpulkan status → tulis bentuk akhir.
+- **Contoh & latihan:** putuskan status lalu susun: (1) derajat ≤ 1 dengan dua titik berbeda; (2) derajat ≤ 2 dengan dua titik; (3) derajat ≤ 2 dengan P(1) = 2 dan P(1) = 5 (baca pelan-pelan); (4) derajat ≤ 2 dengan tiga titik kolinear — kontradiksi atau ada?
+- **Batas & asumsi:** titik diberikan eksplisit; syarat implisit lain (pimpinan dll.) dihitung sebagai syarat tambahan.
+- **Keterkaitan:** merangkum Bab 8A–C.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan konstruksi rangkap</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir konstruksi campuran — dari akar, dari Vieta terbalik, dari nilai titik, dan dua butir kecukupan-syarat — dengan satu bentuk pengecekan universal: setelah menyusun, derajat diperiksa lalu SELURUH syarat asli disubstitusikan kembali satu per satu.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih jalur konstruksi yang tepat dan memverifikasi hasil terhadap seluruh syarat.
+- **Poin bahasan:** peta: akar → hasil kali; jumlah/hasil-kali → Vieta balik; nilai titik → sistem koefisien; kecukupan → hitung parameter; verifikasi ganda: derajat + substitusi semua syarat; menyederhanakan jawaban akhir (kalikan parameter bila perlu); kasus solusi berparameter → tulis dengan parameter bebasnya.
+- **Definisi & notasi:** seluruh perangkat Bab 8; kriteria selesai: semua syarat terpenuhi + bentuk paling ringkas.
+- **Rumus & prosedur:** prosedur per butir: baca syarat → pilih jalur → susun → verifikasi → tulis.
+- **Contoh & latihan:** lima butir: (1) akar 1, 2, 3 dengan pimpinan −1; (2) Σr = 0, Πr = −8 untuk kuadrat pimpinan 1; (3) P(−1) = 0, P(0) = 0, P(1) = 4 dengan derajat minimum; (4) derajat ≤ 2 dengan tiga titik (0,1), (1,3), (2,7) — kolinear atau tidak (apakah solusi ada?); (5) semua polinomial kuadrat dengan akar berjumlah 6 (berparameter apa saja).
+- **Batas & asumsi:** seluruh syarat real; konstruksi kompleks → Bab 18.
+- **Keterkaitan:** menutup konstruksi; Bab 9 membuka faktorisasi sebagai alat bongkar.
+
+</details>
+</details>
