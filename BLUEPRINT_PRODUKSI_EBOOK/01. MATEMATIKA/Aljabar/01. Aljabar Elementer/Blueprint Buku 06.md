@@ -220,3 +220,191 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 3: Grafik fungsi: membaca dan menggambar</strong></summary>
+
+**Catatan:** Grafik adalah potret seluruh pasangan (x, f(x)) — dan bab ini memasang dua kebiasaan dasar yang dipakai sepanjang buku: menarik gambar dari aturan dengan daftar titik yang dirancang, serta membaca kembali informasi (nilai, domain, kecocokan fungsi) dari gambar tanpa salah menafsirkan arah sumbu.
+
+<details>
+<summary><strong>A. Dari aturan ke titik, dari titik ke kurva</strong></summary>
+
+**Catatan:** Menggambar grafik dimulai dari tabel titik: pilih beberapa masukan yang mewakili (nol, angka positif-negatif, akar aturan), hitung hasilnya, tandai pasangannya, lalu sambung hanya bila aturannya menyambung — dan langkah "kapan disambung, kapan dibiarkan terpisah" adalah inti disiplin subbab ini.
+
+**Brief:**
+- **Tujuan:** Pembaca menggambar grafik fungsi aljabar dari aturan dengan memilih titik yang mewakili.
+- **Poin bahasan:** rencana titik: selalu sertakan x = 0 dan akar aturan (bila ada), lalu pasangan simetris ±1, ±2; menandai di bidang kartesius (sumbu datar x, sumbu tegak y); menyambung: fungsi polinomial/pecahan di domainnya = garis/lengkung menyambung; fungsi berdefinisi terbatas = titik terpisah saja; verifikasi cepat: dua titik wajib cocok dengan aturan; skala sumbu dibuat sama agar bentuk tidak menyesatkan; kebiasaan menulis titik di dekat titik yang ditandai.
+- **Definisi & notasi:** tabel nilai; bidang kartesius; kurva menyambung.
+- **Rumus & prosedur:** prosedur: pilih 4–6 titik → hitung → plot → sambung sesuai sifat aturan → verifikasi 2 titik.
+- **Contoh & latihan:** gambar f(x) = 2x − 1 (cukup dua titik — titik mana); gambar f(x) = x² − 4 (sertakan akarnya); gambar f(x) = 3 pada −1 ≤ x ≤ 1 (di luar rentang itu tidak ada gambar — catat alasannya).
+- **Batas & asumsi:** tanpa turunan — bentuk gambar dari titik dan sifat aturan; skala disederhanakan.
+- **Keterkaitan:** memakai evaluasi Bab 1C.
+
+</details>
+
+<details>
+<summary><strong>B. Garis tegak: memisahkan fungsi dari non-fungsi</strong></summary>
+
+**Catatan:** Pada gambar, sifat "fungsi" diperiksa sekali lihat: satu garis tegak boleh memotong kurva sekali saja — bila ada tegak yang memotong dua kali, gambar itu merepresentasikan relasi, bukan fungsi; subbab melatih uji ini pada gambar lengkung maupun gambar titik-titik.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai sebuah grafik mewakili fungsi atau tidak memakai uji garis tegak.
+- **Poin bahasan:** uji garis tegak: tiap x pada domain punya tepat satu potongan; tiga kegagalan: tegak memotong dua (kembar hasil), tegak tidak kena (tanpa hasil pada x itu), dan titik vertikal (satu x, banyak y); pada gambar titik: bila dua titik sejajar datar (x sama) → bukan fungsi; hubungan balik: semua grafik fungsi-versi-buku berstatus lulus uji ini; uji dipakai ulang pada Bab 11 (satu-satu = tegak lebih ketat); menuliskan alasan uji secara eksplisit pada jawaban.
+- **Definisi & notasi:** uji garis tegak (vertical line test).
+- **Rumus & prosedur:** rumus: grafik = fungsi ⇔ tiap garis tegak pada domain memotong tepat satu kali; prosedur: bayangkan tegak bergerak kiri-kanan → catat temuan (dua/tidak kena) → simpulkan.
+- **Contoh & latihan:** putuskan: lingkaran x² + y² = 4 (dua hasil pada x = 0); parabola terbuka kanan x = y² (dua hasil pada y = 1); himpunan tiga titik {(1, 2), (2, 3), (3, 4)} — layak fungsi; dua grafik yang sama-sama lengkung tetapi satu lulus satu tidak — jelaskan bedanya.
+- **Batas & asumsi:** domain dibaca dari gambar (bagian yang benar-benar ada), bukan dari seluruh sumbu.
+- **Keterkaitan:** menyambung Bab 1A; persiapan syarat invers Bab 11.
+
+</details>
+
+<details>
+<summary><strong>C. Membaca nilai: f(a) = b dan titik (a, b)</strong></summary>
+
+**Catatan:** Hubungan aturan, nilai, dan titik ditulis dalam satu bahasa tunggal: f(a) = b berarti titik (a, b) ADA di grafik, dan sebaliknya — karena kesalahan paling mahal pada soal grafik adalah menukar urutan pasangan ini, subbab melatih membaca dua arah dengan disiplin "yang di dalam kurung selalu x".
+
+**Brief:**
+- **Tujuan:** Pembaca mengonversi antara f(a) = b, titik (a, b), dan gambarnya tanpa menukar posisi.
+- **Poin bahasan:** tiga wujud satu fakta: aturan f(a) = b ↔ titik (a, b) ↔ ada di grafik; membaca f(3) dari gambar: cari 3 di sumbu datar → baca tegaknya; mencari x dengan f(x) = 5: cari 5 di sumbu tegak → baca datarnya (boleh lebih dari satu); PERINGATAN arah: f(2) = 5 → titik (2, 5), bukan (5, 2); grafik memotong sumbu-y tepat di f(0); memakai titik untuk memeriksa kecocokan aturan (substitusi); menutup jawaban dengan kalimat nilai atau pasangan yang ditanya.
+- **Definisi & notasi:** korespondensi aturan–nilai–titik; pembacaan dua arah.
+- **Rumus & prosedur:** rumus: (a, b) di grafik ⇔ f(a) = b; prosedur: identifikasi yang dicari (x atau y) → cari di sumbu yang tepat → baca pasangannya → tulis dalam wujud yang ditanya.
+- **Contoh & latihan:** dari grafik f: baca f(1); cari semua x dengan f(x) = 0; tentukan titik yang dijamin ada bila diketahui f(−2) = 4; dari titik (0, 7) pada grafik g: sebutkan nilai g(0) tanpa perhitungan lain.
+- **Batas & asumsi:** grafik akurat dibaca dari yang tersurat (tanpa menebak nilai di antara titik bila bukan kurva menyambung).
+- **Keterkaitan:** korespondensi ini dipakai komposisi Bab 9 dan invers Bab 11.
+
+</details>
+
+<details>
+<summary><strong>D. Potong sumbu dan titik kunci</strong></summary>
+
+**Catatan:** Tiga titik yang selalu dicari pada setiap grafik: potong sumbu-y (selalu ada, di x = 0), potong sumbu-x (bisa nol, satu, atau banyak — yaitu akar), dan titik awal/akhir daerah bila fungsi berdefinisi terbatas; ketiganya menghubungkan grafik langsung ke persamaan yang sudah dikuasai.
+
+**Brief:**
+- **Tujuan:** Pembaca menemukan dan memakai titik potong sumbu sebagai jembatan grafik–persamaan.
+- **Poin bahasan:** potong y: substitusi x = 0 (lewat satu); potong x: selesaikan f(x) = 0 — kembali ke Bab 5 Buku 03 (persamaan), bukan menebak dari gambar; hubungan: akar = titik potong x; kuadrat: nol, satu (D = 0), atau dua titik potong (D > 0) dan D < 0 tanpa potong; fungsi pecahan: potong x dari pembilang (penyebut tidak menghasilkan potong, ia menjauh); potong asimptot → Bab 6; daerah terbatas: tandai ujung terbuka/tertutup; verifikasi silang: nilai potong-y dibaca dari gambar harus sama dengan f(0) hitungan.
+- **Definisi & notasi:** titik potong sumbu; akar sebagai potong-x.
+- **Rumus & prosedur:** rumus: potong-y = f(0); potong-x: f(x) = 0; prosedur: hitung f(0) → selesaikan f(x) = 0 → tandai kedua titik pada gambar.
+- **Contoh & latihan:** temukan potong kedua sumbu: f(x) = 3x − 12; f(x) = x² − 5x + 6 (dua akar — cocokkan dengan faktorisasi); f(x) = 1/(x − 2) (potong-y: berapa; potong-x: ada atau tidak — putuskan); nyatakan mengapa f(x) = x² + 1 tidak punya potong sumbu-x (bandingkan hitungan dengan gambar).
+- **Batas & asumsi:** penyelesaian f(x) = 0 memakai alat Buku 03–05 yang relevan.
+- **Keterkaitan:** menyambung ke Buku 05 sebagai fungsi; asimptot → Bab 6.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan menggambar dan membaca</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir dua-arah — menggambar dari aturan lalu membaca balik, dan menilai gambar yang diberikan — dengan format kerja tetap: tabel titik, tanda terbuka/tertutup, uji tegak, serta pemeriksaan dua titik pada tiap hasil.
+
+**Brief:**
+- **Tujuan:** Pembaca bergantian menggambar dan membaca grafik pada enam butir campuran.
+- **Poin bahasan:** rangkaian menggambar: rencana titik → plot → sambung/biar terpisah → tandai potong sumbu → verifikasi; rangkaian membaca: uji fungsi → domain/rentang → nilai tertentu → titik potong; kasus daerah terbatas (ujung terbuka); kasus grafik non-fungsi (uji tegak gagal); konsistensi aturan vs gambar: bila benturan, gambar diperiksa ulang terhadap dua titik; menulis temuan dalam kalimat lengkap.
+- **Definisi & notasi:** seluruh perangkat Bab 3; kriteria selesai: gambar terverifikasi 2 titik / bacaan lengkap empat komponen.
+- **Rumus & prosedur:** prosedur: kenali arah soal → jalankan rencana → verifikasi.
+- **Contoh & latihan:** enam butir: (1) gambar f(x) = −x² + 4 (sertakan akar dan potong y); (2) gambar f(x) = x untuk −1 ≤ x < 2; (3) dari gambar lingkaran: sebutkan dua alasan ia bukan fungsi; (4) baca dari grafik: f(0), semua x dengan f(x) = 3, domain, rentang; (5) nilai titik (−1, 4) ada di grafik g — apa artinya g(−1); (6) gambar fungsi yang domainnya {−1, 0, 1} dengan hasil {2, 2, 5} (grafiknya berapa titik).
+- **Batas & asumsi:** gambar yang diberikan digambar/deskripsikan dalam soal; tanpa analisis turunan.
+- **Keterkaitan:** bekal grafik bentuk dasar (Bab 4) dan transformasi (Bab 5).
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 4: Fungsi linier dan kuadrat</strong></summary>
+
+**Catatan:** Dua keluarga paling sering muncul — garis lurus dan parabola — diberi perlakuan penuh di sini: membaca aturan dari bentuknya, menemukan aturan dari titik, sampai membaca puncak, sumbu simetri, dan jumlah titik potong langsung dari koefisien; seluruhnya dengan aljabar murni, tanpa analisis turunan.
+
+<details>
+<summary><strong>A. Garis: kemiringan dan intersep</strong></summary>
+
+**Catatan:** Bentuk f(x) = mx + c menyimpan dua informasi grafis langsung: c adalah titik potong sumbu-y dan m adalah laju perubahan — naik bila m positif, turun bila m negatif, makin curam makin besar |m| — sehingga aturan dan gambar bisa saling diprediksi tanpa menghitung titik banyak-banyak.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca kemiringan dan intersep dari aturan linier serta membalikkannya.
+- **Poin bahasan:** bentuk kemiringan-intersep: m = kemiringan, c = potong-y; tanda m: positif → menaik kiri-kanan, negatif → menurun; |m|: 1 = sudut 45° (skala seragam), 2 = dua kali curam; m = 0 → garis datar (fungsi konstanta); menemukan c: f(0); dua garis sejajar (m sama, c beda) vs tegak lurus (m₁·m₂ = −1 — hanya untuk pengenalan perbandingan); menggambar cepat dari m dan c.
+- **Definisi & notasi:** kemiringan m; intersep y; bentuk f(x) = mx + c.
+- **Rumus & prosedur:** rumus: m = (y₂ − y₁)/(x₂ − x₁); prosedur: kenali m, c → tandai (0, c) → pakai m untuk titik kedua → gambar.
+- **Contoh & latihan:** dari f(x) = −2x + 5: sebutkan m, c, dan titik kedua; dari kemiringan 3 melalui (0, −1): tulis aturannya; bandingkan mana yang lebih curam: f(x) = 0,5x + 2 atau g(x) = −0,5x + 2 (dan apa beda arah).
+- **Batas & asumsi:** sumbu berskala sama untuk istilah curam; rumus kemiringan hanya untuk dua titik nyata.
+- **Keterkaitan:** dua titik → aturan (subbab B).
+
+</details>
+
+<details>
+<summary><strong>B. Dua titik menjadi aturan</strong></summary>
+
+**Catatan:** Masalah kebalikannya dikerjakan langkah demi langkah: diberi dua titik, hitung kemiringan, lalu kembalikan satu titik ke aturan untuk menemukan intersep — dan karena kelurusan dua titik bersifat unik, jawaban berupa SATU garis; subbab juga menutup kasus dua titik yang ternyata satu sumbu tegak (bukan fungsi).
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan aturan linier dari dua titik dan mengecek hasilnya.
+- **Poin bahasan:** langkah: m dari rumus selisih → substitusi satu titik → cari c → tulis f(x) = mx + c; verifikasi: titik KEDUA wajib masuk; kasus x sama di dua titik → bukan fungsi (tegak) — simpulkan tanpa memaksa rumus; kasus titik potong-y diberikan langsung (0, c) → langkah memendek; kecepatan: dua titik dengan selisih rapi (integer) diselesaikan hitungan lisan; menulis simpulan berupa aturan lengkap.
+- **Definisi & notasi:** interpolasi dua titik; garis unik dua titik.
+- **Rumus & prosedur:** rumus: m = (y₂ − y₁)/(x₂ − x₁); c = y₁ − m·x₁; prosedur: m → c → f(x) → uji titik kedua.
+- **Contoh & latihan:** tulis aturan garis melalui (1, 5) dan (3, 11); melalui (−2, 3) dan (4, 3) (m-nya berapa — apa bentuk grafiknya); melalui (2, 1) dan (2, 7) — mengapa aturan linier tidak mungkin (uji tegak); melalui (0, −4) dan (3, 2).
+- **Batas & asumsi:** dua titik berbeda x (kecuali butir khusus yang menuntut simpulan non-fungsi).
+- **Keterkaitan:** memakai Bab 4A; meneruskan Bab 1D (wujud tabel → aturan).
+
+</details>
+
+<details>
+<summary><strong>C. Parabola: bentuk kanonik dan puncak</strong></summary>
+
+**Catatan:** Menulis kuadrat dalam bentuk f(x) = a(x − h)² + k (melengkapi kuadrat sempurna) sekaligus menyingkapkan seluruh grafiknya: puncak di (h, k), sumbu simetri x = h, dan arah buka mengikuti tanda a — tiga fakta yang dibaca tanpa menghitung titik satu per satu.
+
+**Brief:**
+- **Tujuan:** Pembaca mengubah kuadrat ke bentuk kanonik dan menurunkan puncak serta sumbu simetri.
+- **Poin bahasan:** bentuk kanonik: f(x) = a(x − h)² + k → puncak (h, k); arah buka: a > 0 naik (puncak minimum), a < 0 turun (puncak maksimum) — disimpulkan dari (x − h)² ≥ 0 dikali a; sumbu simetri: x = h (cermin kiri-kanan); melengkapi kuadrat (Buku 04); titik puncak vs titik potong: dua pekerjaan berbeda; alternatif h = −b/2a (dari koefisien biasa) — sekali pakai langsung dapat h, lalu k = f(h); verifikasi: h berada di tengah dua akar bila akarnya dikenal.
+- **Definisi & notasi:** bentuk kanonik; puncak; sumbu simetri.
+- **Rumus & prosedur:** rumus: h = −b/2a; k = f(h); prosedur: lengkapi kuadrat (atau pakai h) → tulis kanonik → sebutkan puncak, sumbu, arah buka.
+- **Contoh & latihan:** tulis bentuk kanonik lalu sebutkan puncak: f(x) = x² − 6x + 5; f(x) = −2x² + 8x − 3; dari puncak (2, −3) dan melewati (0, 1): tentukan a dan tulis aturannya; mengapa puncak f(x) = x² + 4x + 8 tidak pernah menyentuh sumbu-x (hubungkan dengan diskriminan).
+- **Batas & asumsi:** puncak ditentukan lewat aljabar (bentuk kanonik), bukan analisis turunan; daftar "min/maks" hanya pada konteks bentuk kuadrat ini.
+- **Keterkaitan:** kelengkapan kuadrat Buku 04; sumbu simetri dipakai Bab 5.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk akar dan jumlah titik potong</strong></summary>
+
+**Catatan:** Bila dua titik potong x sudah dikenal, kuadrat ditulis dalam bentuk f(x) = a(x − r₁)(x − r₂) — bentuk ini langsung menunjukkan akar, sementara puncaknya tetap diperoleh dari bentuk kanonik; subbab menautkan tiga wujud kuadrat (biasa, kanonik, akar) sebagai satu fungsi yang sama.
+
+**Brief:**
+- **Tujuan:** Pembaca berpindah di antara tiga bentuk kuadrat dan mengambil informasi dari masing-masing.
+- **Poin bahasan:** bentuk akar dari dua titik potong + satu titik lain untuk menentukan a; tiga bentuk ↔ tiga informasi: biasa → koefisien semua, kanonik → puncak, akar → titik potong; rangkaian konversi: akar → kembangkan → lengkapi kuadrat → kanonik; kasus akar berpangkat dua (D = 0) → puncak tepat di sumbu-x; kasus tanpa akar nyata → tetap ada grafik (hanya tidak menyentuh sumbu-x); verifikasi silang: bentuk akar dan kanonik menghasilkan nilai sama pada satu titik.
+- **Definisi & notasi:** bentuk akar kuadrat; tiga-bentuk setara.
+- **Rumus & prosedur:** rumus: f(x) = a(x − r₁)(x − r₂); prosedur: temukan a (dari data) → tulis bentuk akar → kembangkan → (bila perlu) lengkapi → cocokkan titik.
+- **Contoh & latihan:** tulis kuadrat berpotong di x = 1 dan x = 5 dengan melewati (0, 15); dari f(x) = −(x + 2)(x − 4): sebutkan titik potong dan puncaknya; dari f(x) = 2(x − 3)²: titik potongnya berapa (dan mengapa); cocokkan: kembangkan (x + 1)(x + 3) lalu lengkapi kuadrat — puncaknya sama.
+- **Batas & asumsi:** kuadrat real; data konsisten (dua titik potong ≠ satu titik).
+- **Keterkaitan:** memakai faktorisasi Buku 05 sekaligus menutupnya sebagai fungsi.
+
+</details>
+
+<details>
+<summary><strong>E. Diskriminan membaca grafik</strong></summary>
+
+**Catatan:** Diskriminan adalah termometer jumlah titik potong: D > 0 → dua potongan, D = 0 → tepat satu (menyentuh), D < 0 → tidak ada — dan kasus terakhir justru yang paling sering disalahpahami: tidak ada potongan sumbu-x sama sekali BUKAN berarti tidak ada grafik.
+
+**Brief:**
+- **Tujuan:** Pembaca memprediksi potongan sumbu-x dari D dan memverifikasi lewat gambar.
+- **Poin bahasan:** tabel D vs potongan: >0 dua, =0 satu (puncak menyentuh, di x = −b/2a), <0 nol; D < 0: parabola tetap ada — seluruh nilainya satu tanda (positif bila a > 0); membaca posisi puncak terhadap sumbu-x: tanda k menentukan di atas/di bawah, D menentukan memotong/tidak — dua informasi melengkapi; D = 0: puncak DI sumbu-x (menyentuh) — bukan "hanya satu titik grafik"; menggambar dengan cepat: tanda a → arah, k → tinggi, D → potongan; kesimpulan selalu disertai alasan D.
+- **Definisi & notasi:** diskriminan; status potong-sumbu.
+- **Rumus & prosedur:** rumus: D = b² − 4ac; prosedur: hitung D → baca status → tentukan arah a → gambar kasar → verifikasi puncak.
+- **Contoh & latihan:** tanpa menggambar penuh, nyatakan status potong-x: x² − 4x + 4; x² − 4x + 8; −x² + 6x − 5; untuk yang D < 0: tulis satu kalimat simpulan grafis yang benar (tanpa menghilangkan grafiknya); gambar kasar ketiganya dan cocokkan dengan status.
+- **Batas & asumsi:** interpretasi D hanya pada kuadrat; simpulan "tanpa potong x" ≠ "tanpa grafik".
+- **Keterkaitan:** diskriminan Buku 03 kini dibaca lewat grafik.
+- **Kesalahan umum:** menyimpulkan kuadrat dengan D < 0 "tidak punya grafik" atau "tidak ada nilainya" — grafiknya tetap utuh seluruh real, hanya tidak menyentuh sumbu-x; pada gambar, seluruh kurva berada di satu sisi sumbu (atas bila a > 0, bawah bila a < 0).
+
+</details>
+
+<details>
+<summary><strong>F. Latihan linier-kuadrat</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir yang menggabungkan seluruh jalur — dari aturan ke gambar, dari gambar ke aturan, dari dua titik ke aturan, dan dari akar/puncak ke lengkung — semuanya berpaku pada satu pemeriksaan akhir: gambar dan aturan menyebutkan hal yang sama.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir linier-kuadrat dengan konversi dua arah.
+- **Poin bahasan:** pilihan jalur per butir: bentuk mana yang diberi vs mana yang ditanya (kanonik untuk puncak, akar untuk potong, biasa untuk kebutuhan umum); konversi antar-bentuk tanpa kehilangan titik; verifikasi: satu titik diuji pada aturan hasil; menandai puncak dan potong-x pada gambar; D dipakai bila butir menuntut status potongan; menulis simpulan lengkap (puncak, arah, potong) sesuai yang diminta butir.
+- **Definisi & notasi:** seluruh perangkat Bab 4; kriteria selesai: bentuk tepat + titik kunci terpasang + verifikasi lolos.
+- **Rumus & prosedur:** prosedur: baca yang diberi → pilih bentuk → konversi → hitung titik kunci → verifikasi.
+- **Contoh & latihan:** enam butir: (1) gambar f(x) = 0,5x − 3 dan tentukan nilai x saat f(x) = 6; (2) dari puncak (−1, 4) dan potong-y 3: tulis kuadratnya; (3) f(x) = 2x² + 8x + 5: kanonik, puncak, status D; (4) dari gambar garis yang melewati (1, 4) dan (−1, 0): tulis aturannya; (5) dua kuadrat dengan a berlawanan tanda dan puncak sama-sama di (2, 5): bedakan grafiknya; (6) tentukan c agar f(x) = x² − 4x + c menyentuh sumbu-x (D-nya harus berapa).
+- **Batas & asumsi:** tanpa turunan; puncak hanya lewat kanonik.
+- **Keterkaitan:** menutup bentuk dasar; Bab 5 memindahkan seluruh ini lewat transformasi.
+
+</details>
+</details>
