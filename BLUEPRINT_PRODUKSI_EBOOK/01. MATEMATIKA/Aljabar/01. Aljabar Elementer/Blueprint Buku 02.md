@@ -1063,3 +1063,277 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 12: Menyederhanakan bentuk akar dengan faktor perseksi</strong></summary>
+
+**Catatan:** Bab ini melatih satu keterampilan inti: menemukan perseksi sempurna tersembunyi di dalam radikan lalu mengeluarkannya sebagai bilangan bulat. Seluruh teknik berakar pada sifat √(ab) = √a·√b, dan hasil akhirnya adalah bentuk paling ringkas yang membuat penjumlahan maupun perbandingan berikutnya menjadi mungkin.
+
+<details>
+<summary><strong>A. Memfaktorkan radikan: mencari perseksi tersembunyi</strong></summary>
+
+**Catatan:** Langkah pertama penyederhanaan adalah memecah radikan menjadi faktor yang satu di antaranya perseksi sempurna; kebiasaan memeriksa faktor 4, 9, 16, 25 lebih dulu mempercepat pekerjaan tanpa perlu faktorisasi penuh.
+
+**Brief:**
+- **Tujuan:** Pembaca memecah radikan menjadi perkalian yang memuat perseksi sempurna sebagai faktornya.
+- **Poin bahasan:** memeriksa faktor perseksi kecil (4, 9, 16, 25, 36); memisahkan faktor kuadrat dari faktor sisa; memakai sifat memecah akar; hasil sisa boleh tetap di bawah akar.
+- **Definisi & notasi:** faktor perseksi — faktor yang merupakan kuadrat bilangan bulat; bentuk tersederhana — keluaran akhir tanpa faktor perseksi di dalam radikan.
+- **Rumus & prosedur:** prosedur: faktorkan radikan → kelompokkan faktor perseksi → pecah memakai √(ab) → keluarkan akar tiap perseksi → tulis hasil gabungan.
+- **Contoh & latihan:** pecah 50 dan 72 menjadi perkalian yang memuat perseksi sempurna, lalu keluarkan akarnya.
+- **Batas & asumsi:** semua bilangan nonnegatif; faktorisasi sampai faktor prima cukup untuk menemukan pasangan kuadrat.
+- **Keterkaitan:** memakai sifat Bab 11A dan daftar perseksi Bab 10B.
+
+</details>
+
+<details>
+<summary><strong>B. √(a² · b) = a√b: mengeluarkan faktor kuadrat</strong></summary>
+
+**Catatan:** Bentuk umum hasil pemfaktoran ditetapkan: bilangan bulat keluar tanpa akar, faktor sisa tetap di dalam — lengkap dengan syarat bahwa yang dikeluarkan adalah hasil akar a², sehingga tanda dan nilai tidak berubah selama semua bilangan nonnegatif.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan ulang √(a²·b) menjadi a√b dan memakainya pada bilangan konkret.
+- **Poin bahasan:** a² sebagai faktor keluar; b tidak punya faktor perseksi tersisa; mengapa a keluar tanpa akar; memeriksa hasil dengan mengkuadratkan balikan.
+- **Definisi & notasi:** bentuk a√b — a bilangan bulat di luar akar, b bilangan tanpa faktor perseksi tersisa; syarat a ≥ 0.
+- **Rumus & prosedur:** rumus: √(a²b) = a√b, a ≥ 0, b ≥ 0; prosedur: keluarkan akar faktor kuadrat → gabungkan sisa di bawah akar → cek balik.
+- **Contoh & latihan:** sederhanakan √36 dan √50 dalam bentuk a√b, lalu cek hasil dengan mengkuadratkan.
+- **Batas & asumsi:** bentuk akhir dianggap sederhana bila sudah tak ada faktor perseksi tersisa; kaidah kesamaan bentuk sederhana dibahas pada Bab 12E.
+- **Keterkaitan:** konsekuensi langsung Bab 11A.
+
+</details>
+
+<details>
+<summary><strong>C. Langkah rapi menyederhanakan √n yang besar</strong></summary>
+
+**Catatan:** Untuk radikan besar, urutan langkah baku dipasang: cek dulu apakah radikan perseksi sempurna, baru pecah; setiap langkah ditulis berurutan supaya kesalahan memecah mudah ditelusuri dan hasil akhir bisa dicek balik.
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan radikan besar dengan urutan langkah tertulis yang rapi dan hasil terverifikasi.
+- **Poin bahasan:** cek perseksi sempurna lebih dulu; memecah bertahap; menuliskan satu langkah per baris; pemeriksaan balik dengan mengkuadratkan hasil.
+- **Definisi & notasi:** bentuk campuran akar — gabungan bilangan bulat dan akar (misalnya 3√2); istilah dipakai hanya untuk menyebut bentuk hasil.
+- **Rumus & prosedur:** prosedur: (1) uji akar bulat? → (2) bila tidak, cari faktor perseksi → (3) pecah → (4) tulis bentuk a√b → (5) cek balik.
+- **Contoh & latihan:** sederhanakan √72, √128, dan √150 dengan catatan langkah dan pemeriksaan.
+- **Batas & asumsi:** radikan bilangan bulat positif; radikan pecahan ditangani Bab 12D.
+- **Keterkaitan:** memakai seluruh teknik Bab 12A–B.
+
+</details>
+
+<details>
+<summary><strong>D. Menyederhanakan radikan pecahan</strong></summary>
+
+**Catatan:** Penyederhanaan diterapkan pada pecahan: sisi pembilang dan penyebut ditangani terpisah, atau isi pecahan difaktorkan lebih dulu — dua jalan dengan hasil sama, dipilih sesuai bentuk awal yang paling mudah dikerjakan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan akar pecahan dengan salah satu dari dua jalan yang benar dan membandingkan keduanya.
+- **Poin bahasan:** memecah dulu ke √pembilang/√penyebut lalu menyederhanakan dua sisi; memfaktorkan isi pecahan lebih dulu; syarat penyebut > 0; hasil akhir: pecahan berakar tersederhana.
+- **Definisi & notasi:** pecahan berakar tersederhana — tiap radikan sudah tanpa faktor perseksi dan pecahannya sudah paling sederhana.
+- **Rumus & prosedur:** rumus: √(a/b) = √a/√b; prosedur: pilih jalan → kerjakan dua sisi/isi → sederhanakan pecahan hasil → cek balik.
+- **Contoh & latihan:** sederhanakan √(50/9) dan √(72/25) dengan dua jalan berbeda, pastikan hasilnya sama.
+- **Batas & asumsi:** penyebut tidak nol dan hasil nyata; bila hasil masih memerlukan operasi pecahan di luar akar, biarkan sebagai bentuk berakar.
+- **Keterkaitan:** memakai sifat Bab 11B.
+
+</details>
+
+<details>
+<summary><strong>E. Kapan bentuk sudah dianggap sederhana</strong></summary>
+
+**Catatan:** Subbab menetapkan kriteria bentuk akhir: tidak ada faktor perseksi di dalam radikan, radikan bukan pecahan, dan pecahan sudah paling sederhana — kriteria yang membuat hasil akhir setiap orang bisa dibandingkan apakah sama, sekaligus menjadi standar penilaian seluruh latihan akar.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai apakah sebuah bentuk akar sudah tersederhana dan menyebut butir mana yang masih perlu dikerjakan.
+- **Poin bahasan:** tiga kriteria bentuk sederhana; membandingkan dua bentuk yang ternyata sama berbeda tulisan; menyelesaikan pekerjaan yang masih tersisa dari penilaian.
+- **Definisi & notasi:** kriteria bentuk sederhana — daftar tiga pemeriksaan di atas; kesamaan bentuk ≠ kesamaan penulisan.
+- **Rumus & prosedur:** prosedur periksa: faktor perseksi di radikan? → radikan pecahan? → pecahan sudah paling sederhana? → bila semua tidak → bentuk sudah sederhana.
+- **Contoh & latihan:** nilai bentuk berikut: √18; 3√2; √(3/4); 7/√3 — tentukan mana yang sudah sederhana dan kerjakan yang belum.
+- **Batas & asumsi:** kriteria ini berlaku untuk keperluan buku ini dan dipakai konsisten di seluruh latihannya.
+- **Keterkaitan:** menjadi standar penutup sebelum operasi penjumlahan akar.
+
+</details>
+
+<details>
+<summary><strong>F. Kesalahan umum mengeluarkan faktor dari radikan</strong></summary>
+
+**Catatan:** Bab ditutup dengan katalog kesalahan pencabutan faktor: mengeluarkan bilangan yang bukan faktor kuadrat penuh, mencabut faktor dari radikan penjumlahan, dan menuliskan hasil keluar tanpa memeriksa balik — ketiganya ditangkap oleh pemeriksaan kuadrat balik yang kini sudah menjadi kebiasaan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga kesalahan mencabut faktor dan memperbaikinya dengan pemeriksaan balik.
+- **Poin bahasan:** √(4x) = 2√x, bukan 4√x; √(9 + 16) tidak boleh dicabut per suku (rujuk pagar Bab 11E); hasil keluar yang tidak dicek balik; perbaikan tiap butir.
+- **Definisi & notasi:** pemeriksa balik: kuadratkan hasil — bila tidak mengembalikan radikan awal, langkah salah; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur perbaikan: faktorkan ulang radikan → tentukan faktor perseksi sebenarnya → keluarkan akarnya → cek balik.
+- **Contoh & latihan:** perbaiki klaim: √(4x) = 4√x; √75 = 5√3 (periksa); √(25·6) = 5√6 — tentukan mana yang benar dan membetulkan yang salah.
+- **Batas & asumsi:** kesalahan dinilai dari ketepatan langkah; hasil akhir wajib memenuhi kriteria Bab 12E.
+- **Keterkaitan:** memakai pagar Bab 11D–E dan kriteria Bab 12E.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 13: Jumlah dan selisih bentuk akar sejenis</strong></summary>
+
+**Catatan:** Bab ini mengoperasikan penjumlahan bentuk akar dengan satu syarat tegas: hanya bentuk sejenis yang boleh digabung, dan cara menggabungnya mengikuti pola koefisien — persis seperti suku sejenis di buku sebelumnya. Bentuk yang tidak sejenis justru dibiarkan apa adanya, bukan dipaksa menyatu.
+
+<details>
+<summary><strong>A. Bentuk sejenis: syarat radikan sama dan pangkat akar sama</strong></summary>
+
+**Catatan:** Kriteria sejenis untuk akar diperkenalkan berpasangan dengan kriteria suku sejenis: isi radikan sama dan pangkat akarnya sama — keduanya harus terpenuhi, dan koefisien di depannya bebas berbeda justru karena itu yang akan dioperasikan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan sepasang bentuk akar sejenis atau tidak sejenis beserta alasannya.
+- **Poin bahasan:** syarat: radikan identik + pangkat akar identik; koefisien boleh berbeda; membedakan √8 dan 2√8 (sejenis) dari √8 dan √18 (belum); menyamakan bentuk lebih dulu bila memungkinkan.
+- **Definisi & notasi:** bentuk sejenis — bentuk a√n dan b√n dengan n sama; koefisien — bilangan di luar akar.
+- **Rumus & prosedur:** prosedur: sederhanakan semua bentuk lebih dulu → cocokkan radikan dan pangkatnya → kelompokkan yang identik.
+- **Contoh & latihan:** kelompokkan pasangan sejenis dari: √2 dan 5√2; √8 dan 2√2 (setelah disederhanakan); 3√5 dan 4√7.
+- **Batas & asumsi:** penyamaan bentuk memakai Bab 12 lebih dulu; pangkat akar seluruh buku ini kuadrat.
+- **Keterkaitan:** analogi langsung suku sejenis buku sebelumnya.
+
+</details>
+
+<details>
+<summary><strong>B. Menjumlah dan mengurangkan bentuk sejenis</strong></summary>
+
+**Catatan:** Operasi digarap pada koefisiennya saja — radikan tetap ditulis apa adanya — dan alasan aturan ini kembali berakar pada faktorisasi: mengeluarkan akar bersama dari dua suku; dengan begitu penjumlahan akar bukan kegiatan hafalan melainkan sifat distributif yang dikenal.
+
+**Brief:**
+- **Tujuan:** Pembaca menjumlahkan dan mengurangkan dua bentuk akar sejenis dengan mengoperasikan koefisiennya.
+- **Poin bahasan:** menjaga radikan, mengoper koefisien; mengeluarkan √n sebagai faktor bersama sebagai alasan aturan; koefisien 1 tersirat; hasil nol menghapus suku.
+- **Definisi & notasi:** a√n + b√n = (a + b)√n; koefisien negatif tetap membawa tandanya.
+- **Rumus & prosedur:** rumus: a√n ± b√n = (a ± b)√n; prosedur: pastikan sejenis → oper koefisien → tulis ulang dengan radikan sama.
+- **Contoh & latihan:** hitung 3√2 + 7√2, 9√5 − 4√5, dan 6√3 − 6√3.
+- **Batas & asumsi:** hanya bentuk sejenis; bentuk beda radikan masuk subbab berikutnya.
+- **Keterkaitan:** memakai sifat distributif buku sebelumnya pada konteks akar.
+
+</details>
+
+<details>
+<summary><strong>C. Menyederhanakan lebih dulu sebelum menjumlah</strong></summary>
+
+**Catatan:** Kasus nyata sering datang dalam bentuk yang belum sejenis padahal sesudah disederhanakan justru sejenis — √8 dan √2 misalnya. Urutan baku ditegaskan: sederhanakan semua bentuk dulu, baru uji kesamaan, baru jumlahkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan penjumlahan bentuk akar yang memerlukan penyederhanaan lebih dulu.
+- **Poin bahasan:** menyederhanakan tiap suku → menguji kembali kesamaan → menjumlahkan; kasus yang ternyata sejenis setelah disederhanakan; kasus yang tetap tidak sejenis; langkah ditulis berurutan.
+- **Definisi & notasi:** urutan baku: sederhanakan → uji → jumlahkan; seluruh simbol Bab 12–13.
+- **Rumus & prosedur:** prosedur: (1) sederhanakan tiap bentuk memakai Bab 12 → (2) cocokkan radikan → (3) bila sama → jumlahkan koefisien; bila beda → tulis apa adanya.
+- **Contoh & latihan:** hitung √8 + √2, √50 − √18, dan 2√12 + 3√27.
+- **Batas & asumsi:** hasil akhir wajib disederhanakan mengikuti kriteria Bab 12E.
+- **Keterkaitan:** menggabungkan Bab 12 dan Bab 13A–B.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk tidak sejenis: dibiarkan, tidak dipaksakan</strong></summary>
+
+**Catatan:** Subbab memasang pagar operasi ini: √2 + √3 tetap √2 + √3 — tidak ada bentuk lain yang setara dengannya, dan memaksa menjadi √5 adalah kesalahan sejajar pagar sebar di dua bab sebelumnya; yang boleh dilakukan hanyalah menuliskannya rapi.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak penggabungan bentuk tidak sejenis dan menjelaskan mengapa hasilnya tetap bentuk penjumlahan.
+- **Poin bahasan:** √2 + √3 ≠ √5 dengan bukti angka (kuadratkan kedua sisi penjumlahan → 5 + 2√6); dua akar tidak bisa dipadatkan; menulis hasil apa adanya; mengecek apakah ternyata bisa disederhanakan setelah dicoba.
+- **Definisi & notasi:** penjumlahan bentuk beda — dibiarkan sebagai bentuk penjumlahan dua suku; tidak ada aturan penyatuan.
+- **Rumus & prosedur:** prosedur: uji kesamaan setelah penyederhanaan → tidak sejenis → tulis ulang rapi → jangan gabungkan.
+- **Contoh & latihan:** tentukan hasil: √2 + √3 (tidak sejenis — biarkan), √7 + 2√11 (beda radikan), dan nilai klaim √9 + √16 = √25 (bandingkan sisi kirinya).
+- **Batas & asumsi:** penyederhanaan lanjutan yang memungkinkan tetap dicoba lebih dulu (Bab 13C) sebelum menyimpulkan tidak sejenis.
+- **Keterkaitan:** pagar paralel Bab 7F dan Bab 11E.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan rangkap: sederhanakan, uji, jumlahkan</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan tiga tahap yang kini menjadi prosedur harian: menyederhanakan tiap bentuk, menguji sejenis atau tidak, lalu menjumlahkan yang bisa digabung; hasil akhir dinilai terhadap kriteria bentuk sederhana, sehingga pemeriksaan tidak berhenti pada "angka keluar".
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian soal jumlah bentuk akar lengkap dengan tahap penyederhanaan dan penilaian hasil akhir.
+- **Poin bahasan:** urutan tiga tahap baku; kasus yang setelah disederhanakan seluruhnya sejenis; kasus campuran sejenis-tidak; menilai hasil akhir terhadap kriteria Bab 12E.
+- **Definisi & notasi:** seluruh istilah Bab 12–13; penilaian memakai kriteria bentuk sederhana.
+- **Rumus & prosedur:** prosedur tiga tahap: sederhanakan → uji → jumlahkan → nilai hasil akhir.
+- **Contoh & latihan:** hitung √50 + 2√18 − √32 (seluruhnya ternyata sejenis setelah disederhanakan), lalu √12 + √27 + √45, dan tentukan mana dari √15 + √24 dan √6 yang menyusun bentuk paling ringkas.
+- **Batas & asumsi:** operasi dibatasi penjumlahan dan pengurangan; perkalian dua bentuk akar dirujuk setelah pangkat pecahan dibahas bila diperlukan.
+- **Keterkaitan:** menutup Bab 13; Bab 14 mengangkat bentuk akar ke posisi penyebut.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 14: Pecahan berakar — akar di penyebut dan penyederhanaannya</strong></summary>
+
+**Catatan:** Bab ini menuntaskan operasi bentuk akar: ketika akar menempati penyebut, tulisannya disusun ulang menjadi bentuk yang lebih mudah dioperasikan tanpa mengubah nilainya. Prinsipnya sama sekali bukan hafalan rumus — hanya penerapan sifat memekat pecahan secara berbalik arah, disiplin yang sudah dibangun sejak buku pertama.
+
+<details>
+<summary><strong>A. Mengapa akar di penyebut perlu disusun ulang</strong></summary>
+
+**Catatan:** Alasan kebiasaan menyusun ulang diperkenalkan lebih dulu sebelum tekniknya: bentuk dengan akar di penyebut menyulitkan penyederhanaan dan perbandingan, sementara menyusun ulang memakai perkalian dengan bentuk serupa menghasilkan tulisan yang setara namun lebih terkendali.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan kegunaan menyusun ulang pecahan berakar dan memilih faktor perkalian yang tepat.
+- **Poin bahasan:** kesulitan bentuk a/√b; menyamakan bentuk dengan perkalian bersamaan; faktor √b/√b yang hasilnya √(b²)/b; nilai yang tetap sama; memilih faktor dari penyebutnya.
+- **Definisi & notasi:** penyusunan ulang — mengalih pembilang dan penyebut dengan bentuk yang sama; prinsip: nilai tak berubah.
+- **Rumus & prosedur:** rumus: a/√b = (a√b)/(√b·√b) = (a√b)/b; prosedur: kenali penyebut → kalikan dua sisi dengan √b → sederhanakan penyebut hasil.
+- **Contoh & latihan:** susun ulang 5/√3 ke bentuk tanpa akar di penyebut, lalu 7/√7 (perhatikan hasilnya).
+- **Batas & asumsi:** b > 0; penyusunan hanya mengubah bentuk, bukan nilai.
+- **Keterkaitan:** memakai sifat Bab 11B dan sifat distributif sebagai alat perpanjangan.
+
+</details>
+
+<details>
+<summary><strong>B. Langkah baku dua arah pada pecahan berakar</strong></summary>
+
+**Catatan:** Dua arah pekerjaan disejajarkan: menyusun ulang ke bentuk tanpa akar di penyebut, atau justru mengeluarkan akar bersama agar lebih ringkas — keputusan diambil dari bentuk awal dan kebutuhan langkah berikutnya, bukan dari kebiasaan satu arah saja.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih dan menjalankan arah penyusunan yang sesuai untuk sebuah pecahan berakar.
+- **Poin bahasan:** kapan menyusun ulang (akar di penyebut) dan kapan memekat (akar terpisah); menyederhanakan akar yang sudah keluar; menjaga penyebut tetap sederhana; pemeriksaan nilai tetap.
+- **Definisi & notasi:** dua arah penyusunan memakai satu prinsip sama: mengalih pembilang dan penyebut dengan bentuk identik sehingga nilai tak berubah.
+- **Rumus & prosedur:** prosedur: periksa bentuk → tentukan tujuan langkah berikutnya → pilih arah → kerjakan → sederhanakan hasil akhir.
+- **Contoh & latihan:** kerjakan 12/√6 (susun ulang), dan √24/√3 (mekatkan dulu lalu sederhanakan), bandingkan bentuk akhir keduanya.
+- **Batas & asumsi:** seluruh radikan nonnegatif dan penyebut tidak nol; tanpa penjumlahan di dalam akar.
+- **Keterkaitan:** menggabungkan Bab 11C dan Bab 14A.
+
+</details>
+
+<details>
+<summary><strong>C. Penjumlahan pada pembilang dan penyebut: tidak boleh dibagi seenaknya</strong></summary>
+
+**Catatan:** Subbab menangani salah paham pembagian penjumlahan: (a + b)/c boleh dipecah, tetapi a/(b + c) tidak bisa dipecah begitu saja — dan pada pecahan berakar, kesalahan ini muncul saat pembilang berjumlah sementara penyebutnya satu; batas ini dipasang dengan contoh angka yang memperlihatkan kegagalan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan bagian mana dari pecahan yang sah dipecah dan menolak pemecahan yang mengubah nilai.
+- **Poin bahasan:** (a + b)/c = a/c + b/c sah; a/(b + c) ≠ a/b + a/c; menerapkan pada pembilang berakar; menguji dengan angka nyata.
+- **Definisi & notasi:** pemecahan sah — hanya pada penjumlahan di pembilang dengan penyebut tunggal; uji nilai tetap dengan substitusi.
+- **Rumus & prosedur:** rumus: (a + b)/c = a/c + b/c; prosedur uji: kerjakan dua bentuk dengan angka → bila beda → pemecahan tidak sah.
+- **Contoh & latihan:** nilai benar/salah: (4 + √9)/3 = 4/3 + √9/3; dan 5/(1 + √4) = 5/1 + 5/√4.
+- **Batas & asumsi:** pengetesan satu kasus menunjukkan kegagalan; kebenaran umum hanya untuk bentuk yang rumusnya berlaku.
+- **Keterkaitan:** memakai identitas pecahan buku sebelumnya.
+
+</details>
+
+<details>
+<summary><strong>D. Kesalahan umum pada pecahan berakar</strong></summary>
+
+**Catatan:** Katalog kesalahan bagian akar ditutup di sini: memecah penyebut penjumlahan, melupakan faktor pengali di pembilang, serta menyederhanakan radikan dengan membatalkan suku — semuanya ditangkap oleh pemeriksaan substitusi yang kini menjadi alat baku.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga kesalahan khas pecahan berakar dan memeriksanya dengan substitusi nilai.
+- **Poin bahasan:** pemecahan penyebut penjumlahan yang mengubah nilai; lupa mengalih pembilang saat menyusun ulang; membatalkan suku penjumlahan di radikan; substitusi sebagai detektor.
+- **Definisi & notasi:** pemeriksa substitusi: ganti simbol dengan angka → bandingkan dua bentuk; tidak ada istilah baru.
+- **Rumus & prosedur:** prosedur perbaikan: uji dengan angka → temukan bentuk yang nilainya berubah → kerjakan ulang dengan aturan Bab 14A–C → cek lagi.
+- **Contoh & latihan:** uji tiga klaim: 5/(√2 + 1) = 5/√2 + 5/1 (uji dengan angka); 6/(2√3) boleh disederhanakan menjadi 3/√3 lalu disusun ulang; √(3 + 4) = √3 + 2 (hitung kiri dan kanan).
+- **Batas & asumsi:** seluruh klaim diuji dengan substitusi sebelum diterima; klaim benar pun wajib diperiksa.
+- **Keterkaitan:** memakai pagar Bab 11E dan Bab 13D.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif bagian akar</strong></summary>
+
+**Catatan:** Bab sekaligus bagian akar ditutup dengan rangkaian soal yang meminta seluruh perangkat: menyederhanakan radikan, menguji sejenis, menjumlahkan, lalu menyusun ulang pecahan berakar — satu urutan kerja lengkap yang menandai bagian akar selesai sebelum pangkat pecahan mempertemukan kembali akar dengan eksponen.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian soal campuran bagian akar dengan urutan kerja yang benar dan hasil tersederhana.
+- **Poin bahasan:** menyederhanakan radikan besar → menjumlahkan yang sejenis → menyusun ulang pecahan berakar → menilai hasil akhir dengan kriteria; urutan kerja per butir; pemeriksa balik.
+- **Definisi & notasi:** seluruh istilah Bab 10–14; kriteria bentuk sederhana Bab 12E sebagai standar penilaian.
+- **Rumus & prosedur:** prosedur per butir: kenali bentuk → jalankan tahapan yang relevan → sederhanakan → cek balik/nilai tetap.
+- **Contoh & latihan:** empat butir berantai: sederhanakan √98; hitung √50 − 2√2 (sejenis setelah disederhanakan); susun ulang 4/√5 ke bentuk tanpa akar di penyebut; dan nilai akhir dari (3√2 + √8)/2.
+- **Batas & asumsi:** seluruh bentuk real; tanpa operasi perkalian dua bentuk akar yang menghasilkan radikan campuran — itu baru setelah pangkat pecahan.
+- **Keterkaitan:** menutup bagian akar; Bab 15 menghubungkan akar kembali ke eksponen.
+
+</details>
+</details>
