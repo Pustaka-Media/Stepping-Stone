@@ -10,6 +10,8 @@ Catatan penamaan 2026-10-16: folder `PANDUAN_MENULIS_BLUEPRINT/` beserta berkas 
 
 Catatan aturan jumlah 2026-10-18: atas Perintah Operator, aturan lama jumlah bab dan subbab DIHAPUS dan diganti: Pasal 6 mensyaratkan 18–24 bab per buku dengan jumlah yang wajib bervariasi antar buku (tidak boleh seragam); Pasal 7 mensyaratkan 5–7 subbab per bab dengan jumlah yang wajib bervariasi antar bab (tidak boleh seragam); setiap subbab wajib mempunyai tepat 1 Brief.
 
+Catatan label Brief 2026-10-18: daftar sepuluh komponen Brief lama DIHAPUS dan diganti delapan label Pasal 8 dengan urutan tetap — tujuh label inti (Tujuan, Poin bahasan, Definisi & notasi, Rumus & prosedur, Contoh & latihan, Batas & asumsi, Keterkaitan) selalu tampil, dan label Kesalahan umum diisi hanya bila ada miskonsepsi khas topik.
+
 <details>
 <summary><strong>1. IDENTITAS PERAN DAN TANGGUNG JAWAB</strong></summary>
 
@@ -109,7 +111,7 @@ Pola wajib, berurutan dari atas ke bawah:
 3. Setiap Bab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `Bab N: judul bab`.
 4. Di bawah judul Bab ada tepat satu paragraf `**Catatan:**`.
 5. Langsung Subbab. Setiap Subbab berupa toggle mandiri yang ringkasannya dicetak tebal dan berbunyi `X. judul subbab`, dengan X huruf A sampai Z.
-6. Di bawah judul Subbab ada tepat satu paragraf `**Catatan:**`, lalu `**Brief:**` dengan sepuluh label Pasal 8 dalam urutan yang tetap.
+6. Di bawah judul Subbab ada tepat satu paragraf `**Catatan:**`, lalu `**Brief:**` dengan delapan label Pasal 8 dalam urutan yang tetap: tujuh label inti selalu tampil, dan label kedelapan (Kesalahan umum) hanya ditulis bila ada miskonsepsi khas topik.
 7. Sesudah Subbab terakhir toggle Bab ditutup, dan sesudah Bab terakhir tidak ada penutup buku maupun pemisah.
 
 Ketentuan turunan:
@@ -193,24 +195,30 @@ Ketentuan:
 <details>
 <summary><strong>E. Standar Brief untuk Setiap Subbab (Pasal 8)</strong></summary>
 
-Setiap subbab wajib mempunyai Brief tersendiri yang lengkap, teknis, bermanfaat, dan membantu proses penulisan materi.
+Setiap subbab wajib mempunyai tepat 1 Brief tersendiri. Brief adalah spesifikasi penulisan yang dibaca AI Agent pembangun naskah — termasuk agent yang bertugas di Google Docs — agar subbab dapat ditulis lengkap tanpa menebak maksud penyusun blueprint dan tanpa mengarang isi. Brief bukan pengulangan judul subbab.
 
-Brief bukan sekadar pengulangan judul subbab. Brief adalah spesifikasi isi yang membantu AI Agent atau penulis lain memahami apa yang harus dibahas dan bagaimana pembahasannya harus dibatasi.
+Ketentuan label ini ditetapkan Operator pada 2026-10-18 dan MENGGANTIKAN daftar sepuluh komponen lama (Tujuan, Cakupan, Kedalaman, Istilah dan definisi, Notasi, Persamaan atau metode, Asumsi dan batas, Contoh penerapan, Kesalahan umum, Keterkaitan). Seluruh ketentuan lama berupa keharusan mengisi sepuluh komponen tersebut DIHAPUS.
 
-Setiap Brief harus mencakup komponen yang relevan berikut:
+Struktur dan isi Brief
 
-1. Tujuan: Hal yang harus dipahami atau mampu dilakukan pembaca.
-2. Cakupan: Konsep, prinsip, metode, atau fenomena yang wajib dibahas.
-3. Kedalaman: Sejauh mana materi perlu dijelaskan, diturunkan, atau diterapkan.
-4. Istilah dan definisi: Terminologi dan besaran yang perlu didefinisikan.
-5. Notasi: Simbol, variabel, indeks, dan konvensi yang perlu dijelaskan.
-6. Persamaan atau metode: Rumus, penurunan, prosedur, atau pendekatan yang relevan.
-7. Asumsi dan batas: Kondisi berlakunya teori, model, atau metode.
-8. Contoh penerapan: Contoh konseptual, matematis, praktis, atau kasus yang sesuai.
-9. Kesalahan umum: Miskonsepsi atau kesalahan analisis yang perlu dicegah.
-10. Keterkaitan: Hubungan dengan subbab sebelumnya, subbab berikutnya, atau prasyarat yang relevan.
+Brief memuat delapan label dengan urutan tetap: tujuh label inti yang wajib selalu tampil, ditambah satu label opsional.
 
-Tidak semua subbab memerlukan seluruh komponen dengan panjang yang sama. Namun, Brief harus selalu cukup spesifik untuk memandu penulisan tanpa menebak maksud penyusun blueprint.
+1. **Tujuan** — apa yang pembaca pahami atau mampu setelah menempuh subbab ini. Isi 1–2 kalimat; menjadi acuan pembuka dan penutup naskah.
+2. **Poin bahasan** — daftar berbutir hal yang WAJIB muncul dalam naskah subbab ini. Ini kerangka tulis utama: setiap butir berupa topik konkret, bukan frasa umum seperti "bahas teori".
+3. **Definisi & notasi** — istilah, besaran, dan simbol yang wajib didefinisikan beserta konvensi penulisannya, supaya naskah konsisten antar subbab dan agent tidak mengarang definisi.
+4. **Rumus & prosedur** — persamaan, penurunan, atau langkah prosedur yang harus dijelaskan berurutan dalam naskah, beserta urutan penurunannya.
+5. **Contoh & latihan** — contoh konkret dengan angka atau kasus yang dipakai, dan soal latihan yang wajib tersedia bila relevan.
+6. **Batas & asumsi** — apa yang TIDAK dibahas di subbab ini, termasuk batas kedalaman (misalnya "cukup sampai penjelasan ini; pembuktian formal ditunda ke Buku X"), beserta syarat agar teori, model, atau metode berlaku. Label ini yang menjaga agent tidak melebar ke subbab atau buku lain.
+7. **Keterkaitan** — prasyarat dari subbab sebelumnya dan penunjuk ke subbab berikutnya, supaya naskah menyambung tanpa lompatan.
+8. **Kesalahan umum** — LABEL OPSIONAL. Ditulis hanya bila ada miskonsepsi khas topik ini yang perlu dicegah; bila tidak ada, baris label ini tidak ditulis sama sekali.
+
+Cara mengisi (secukupnya):
+
+- Label 1–7 selalu ditulis lengkap dalam urutan di atas. Bila salah satu tidak relevan bagi subbab, isinya ditulis `—`; barisnya tidak boleh dihilangkan.
+- Isi setiap label ringkas: 1–3 kalimat, atau daftar pendek berbutir pada Poin bahasan. Brief memandu penulisan, bukan menulis naskah menggantikan agent.
+- Minimal Tujuan, Poin bahasan, dan Batas & asumsi wajib terisi nyata, bukan `—`.
+- Jangan menyalin Brief yang sama ke banyak subbab. Subbab yang berkaitan tetap mempunyai fokus dan kontribusi yang berbeda.
+- Topik yang tidak muncul di label Brief tidak boleh dikarang agent; bila sebuah topik ternyata perlu ada, perbaiki Brief-nya lebih dulu.
 
 Larangan Brief
 
@@ -224,8 +232,6 @@ Dilarang menggunakan Brief seperti:
 - "Bahas kelebihan dan kekurangan."
 
 Kalimat semacam itu hanya boleh digunakan sebagai bagian kecil dari Brief yang jauh lebih spesifik, bukan sebagai keseluruhan instruksi.
-
-Hindari menyalin Brief yang sama ke banyak subbab. Jika beberapa subbab berkaitan, masing-masing harus mempunyai fokus dan kontribusi yang jelas.
 
 </details>
 </details>
@@ -495,7 +501,7 @@ Laporan audit harus mencakup:
 6. Skor kualitas dengan alasan.
 7. Audit per buku.
 8. Audit judul semua buku dan bab.
-9. Audit Brief dan kelengkapan komponen.
+9. Audit Brief dan kelengkapan label Brief sesuai Pasal 8.
 10. Temuan duplikasi dan bahasa generik.
 11. Temuan teknis dan pedagogis.
 12. Peta prasyarat dan kesinambungan.
