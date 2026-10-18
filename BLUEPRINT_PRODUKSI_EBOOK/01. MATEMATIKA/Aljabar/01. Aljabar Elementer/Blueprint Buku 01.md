@@ -501,3 +501,195 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 6: Bilangan bulat dan operasi bertanda</strong></summary>
+
+**Catatan:** Bab ini menangani bilangan bulat beserta dua operasi utamanya dengan penekanan pada tanda sebagai data yang harus dibawa sejak awal. Melalui penjumlahan bertanda dan pengurangan yang diubah menjadi penjumlahan lawan, pembaca memperoleh satu prosedur tunggal yang menggantikan banyak kebuncahan aturan terpisah.
+
+<details>
+<summary><strong>A. Bilangan bulat: tanda sebagai bagian data</strong></summary>
+
+**Catatan:** Subbab memposisikan tanda + atau − sebagai bagian yang melekat pada bilangan, bukan instruksi operasi yang mengambang; pemisahan ini menjadi dasar membaca ekspresi bertanda panjang tanpa salah tafsir di kemudian hari.
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan tanda bilangan dari tanda operasi dalam satu tulisan dan membacanya dengan benar.
+- **Poin bahasan:** bilangan bulat terdiri atas bilangan negatif, nol, dan positif; menulis bilangan negatif: tanda − melekat pada bilangannya; +3 dan 3 dua tulisan untuk bilangan yang sama.
+- **Definisi & notasi:** tanda bilangan — bagian dari identitas bilangan; −7 dan −(7) sama nilainya; tanda + di depan bilangan positif boleh ditulis, biasanya dihilangkan.
+- **Rumus & prosedur:** prosedur membaca: cari tanda yang menempel paling dekat dengan bilangan/variabel → putuskan mana tanda bilangan → baru tentukan operasinya.
+- **Contoh & latihan:** sebutkan bagian mana yang tanda bilangan dan mana tanda operasi pada −5 − 3, −5 + 3, dan 5 − (−3).
+- **Batas & asumsi:** baru membaca tulisan; penghitungannya di dua subbab berikutnya.
+- **Keterkaitan:** memakai ℤ dari Bab 2B dan tanda urutan dari Bab 4B.
+- **Kesalahan umum:** membaca −5 − 3 sebagai "lima minus tiga" tanpa menghitung jarak di sisi negatif garis bilangan.
+
+</details>
+
+<details>
+<summary><strong>B. Penjumlahan bertanda pada garis bilangan</strong></summary>
+
+**Catatan:** Penjumlahan dua bilangan bulat dikerjakan dengan satu aturan visual — berjalan sesuai tanda kedua penjumlah — sehingga kasus positif-negatif, negatif-positif, dan negatif-negatif tidak memerlukan tiga hafalan terpisah.
+
+**Brief:**
+- **Tujuan:** Pembaca menambah dua bilangan bulat bertanda campuran dengan hasil yang benar beserta penjelasan langkahnya.
+- **Poin bahasan:** penjumlahan sebagai langkah pada garis bilangan; dua tanda sama: jumlah mutlak bertanda sama; tanda beda: selisih mutlak bertanda bilangan yang mutlaknya lebih besar; posisi nol.
+- **Definisi & notasi:** mutlak bilangan dipakai sebagai panjang langkah; hasil bertanda disesuaikan dengan arah akhir.
+- **Rumus & prosedur:** rumus ringkas: (+) + (+) = +; (−) + (−) = − dengan nilai dijumlahkan; (+) + (−) atau (−) + (+): bandingkan mutlaknya, hasil mengikuti yang lebih besar.
+- **Contoh & latihan:** hitung −8 + 5, 7 + (−12), −9 + (−4), dan −6 + 0, masing-masing dengan satu kalimat langkah.
+- **Batas & asumsi:** hanya dua bilangan sekaligus; penjumlahan tiga atau lebih disusun bertahap memakai sifat asosiatif.
+- **Keterkaitan:** menjadi bekal membuka kurung bertanda pada Bab 14.
+
+</details>
+
+<details>
+<summary><strong>C. Pengurangan sebagai penjumlahan lawan bilangan</strong></summary>
+
+**Catatan:** Pengurangan didefinisikan ulang menjadi penjumlahan lawan, lalu seluruh kasus dikerjakan dengan prosedur yang sudah ada; definisi ini sekaligus menjelaskan mengapa dua tanda berdempetan boleh disusun ulang dengan aman.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pengurangan bilangan bulat dengan mengubahnya menjadi penjumlahan lawan.
+- **Poin bahasan:** a − b = a + (−b); pengurangan bilangan negatif; menemukan lawan sebuah bilangan; pengurangan nol dan pengurangan dari nol.
+- **Definisi & notasi:** lawan bilangan — bilangan yang penjumlahannya menghasilkan nol; −(−a) = a.
+- **Rumus & prosedur:** rumus: a − b = a + (−b); prosedur: tulis ulang sebagai penjumlahan → jalankan aturan Bab 6B.
+- **Contoh & latihan:** hitung 4 − 9, −3 − (−7), 0 − (−5), dan −6 − 6, lalu cek hasil tiap butir dengan menambahkan lawannya kembali.
+- **Batas & asumsi:** definisi berlaku atas bilangan bulat dan real; pengurangan dalam konteks selisih jarak dibahas pada Bab 10.
+- **Keterkaitan:** memakai persis aturan penjumlahan Bab 6B.
+- **Kesalahan umum:** menerapkan dua tanda sebagai tanda hasil tunggal tanpa menimbang mutlaknya — misalnya menulis −3 − (−7) = −10.
+
+</details>
+
+<details>
+<summary><strong>D. Ekspresi bertanda dan urutan operasinya</strong></summary>
+
+**Catatan:** Bab menyatukan tanda dengan urutan operasi: ekspresi campuran seperti −3 + 8 − 5 dinilai dari kiri ke kanan sambil menjaga tanda tiap suku, membentuk kebiasaan langkah tertulis yang rapi sebelum ekspresi bertambah panjang pada bab-bab berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi ekspresi bertanda yang memuat dua atau tiga langkah secara berurutan dan benar.
+- **Poin bahasan:** urutan kiri ke kanan untuk penjumlahan dan pengurangan sejajar; menjaga tanda tiap suku selama bekerja; menulis ulang pengurangan beruntun sebagai penjumlahan lawan.
+- **Definisi & notasi:** suku — bagian ekspresi yang dipisahkan tanda + atau − di depannya; tanda di depan suku ikut saat suku dipindah.
+- **Rumus & prosedur:** prosedur: tulis ulang pengurangan → kerjakan dari kiri satu langkah demi satu langkah → catat hasil tiap langkah.
+- **Contoh & latihan:** hitung −3 + 8 − 5 + 2 dan 6 − 10 + 4 − (−2), lengkap dengan catatan langkah.
+- **Batas & asumsi:** ekspresi hanya memuat penjumlahan dan pengurangan; perkalian masuk ketika distributif dibahas ulang di Bab 14.
+- **Keterkaitan:** bekal langsung untuk membuka tanda kurung pada Bab 14.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan tanda yang paling sering muncul</strong></summary>
+
+**Catatan:** Bab ditutup dengan mengumpulkan empat kesalahan tanda paling produktif — salah baca tanda di depan suku, salah menangani dua tanda berturut, salah pindah suku, dan salah membaca tanda bilangan dalam kalimat — beserta cara memeriksanya dengan substitusi angka sederhana.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali empat kesalahan tanda umum, menjelaskan sebabnya, dan memeriksa ulang hasil dengan substitusi.
+- **Poin bahasan:** salah baca − a − b; −(a − b) yang salah dibuka menjadi −a − b; memindahkan suku tanpa mengganti tandanya; membaca "kurang tujuh" sebagai −7 tetapi melupakannya saat di dalam ekspresi.
+- **Definisi & notasi:** tidak ada simbol baru; pengecekan memakai substitusi nilai sembarang ke dua bentuk tulisan.
+- **Rumus & prosedur:** prosedur pemeriksaan: ganti variabel (bila ada) dengan angka mudah → hitung dua bentuk → bila beda, salah satu pembukaan kurung bermasalah.
+- **Contoh & latihan:** uji pembukaan 5 − (2 − x) dengan x = 3 pada kedua bentuk: 5 − (2 − x) dan 5 − 2 + x.
+- **Batas & asumsi:** pemeriksaan dengan satu nilai menemukan kecocokan, bukan membuktikan identitas; pembuktian identitas ada pada bab penyederhanaan.
+- **Keterkaitan:** dirujuk kembali saat membuka kurung berlapis pada Bab 14.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 7: Bilangan rasional — operasi pecahan dan bentuk desimalnya</strong></summary>
+
+**Catatan:** Bab ini mengolah ℚ secara operasional: empat operasi pecahan, sifat yang menopangnya, sampai hubungan pecahan dengan desimalnya. Pembagian besar kecil dikerjakan melalui alasan sifat pecahan, bukan sekadar "balik lalu kali", sehingga pemahaman bertahan ketika bentuk pecahan bertambah rumit.
+
+<details>
+<summary><strong>A. Bilangan rasional sebagai hasil bagi p/q (q ≠ 0)</strong></summary>
+
+**Catatan:** Definisi ℚ diulang secara operasional: setiap bilangan rasional bisa ditulis p/q dan setiap p/q (q ≠ 0) adalah bilangan rasional, lengkap dengan representasi bilangan bulat; ulangan ini menyiapkan alasan keempat operasi berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan ulang sebuah bilangan rasional dalam bentuk p/q dan menyatakan operasi apa yang sah di atasnya.
+- **Poin bahasan:** dua arah definisi: setiap rasional punya bentuk hasil bagi, dan setiap hasil bagi dengan penyebut tidak nol adalah rasional; bilangan bulat sebagai pecahan penyebut 1; larangan q = 0.
+- **Definisi & notasi:** p/q dengan p, q ∈ ℤ dan q ≠ 0; pembilang = p, penyebut = q.
+- **Rumus & prosedur:** prosedur tulis ulang: ekspresikan bilangan sebagai pembilang/penyebut bulat → sederhanakan bila ada faktor bersama → pastikan penyebut positif bila disepakati begitu.
+- **Contoh & latihan:** tulis −6 sebagai pecahan berpenyebut 4, dan 2,75 sebagai pecahan senilai p/q.
+- **Batas & asumsi:** penyederhanaan memakai identitas a·k/b·k dengan k ≠ 0 (Bab 16F), bukan algoritma faktorisasi khusus.
+- **Keterkaitan:** melanjutkan ℚ dari Bab 2C menuju operasinya.
+
+</details>
+
+<details>
+<summary><strong>B. Penjumlahan dan pengurangan pecahan</strong></summary>
+
+**Catatan:** Penjumlahan pecahan dibangun dari kebutuhan menyamakan satuan: penyebut sama langsung dijumlahkan pembilangnya, penyebut beda disamakan lebih dulu; pendekatan satuan ini menjelaskan alih-alih menghafal cara menyamakan penyebut.
+
+**Brief:**
+- **Tujuan:** Pembaca menjumlah dan mengurangkan dua pecahan dengan penyebut sama maupun berbeda.
+- **Poin bahasan:** penyebut sama: jumlahkan pembilangnya; penyebut beda: samakan penyebutnya lebih dulu; hasil selalu disederhanakan; pecahan bertanda negatif.
+- **Definisi & notasi:** pecahan senilai — pecahan dengan nilai sama; penyamaan penyebut memakai pengalikan pembilang dan penyebut dengan bilangan yang sama tidak nol.
+- **Rumus & prosedur:** rumus: a/c + b/c = (a + b)/c; a/c + b/d = (ad + bc)/(cd) untuk c, d ≠ 0.
+- **Contoh & latihan:** hitung 3/8 + 1/8, 2/3 − 3/5, dan −1/4 + 5/6.
+- **Batas & asumsi:** cara menyamakan memakai faktor bersama yang sederhana; mencari penyebut persekutuan terkecil secara sistematis menjadi wilayah Aritmatika.
+- **Keterkaitan:** memakai komutatif dan asosiatif Bab 5 untuk menyusun ulang pembilangnya.
+- **Kesalahan umum:** menjumlahkan pembilang dan penyebut sekaligus (2/3 + 1/3 ≠ 3/6); mengubah penyebut tanpa mengubah pembilang dengan faktor yang sama.
+
+</details>
+
+<details>
+<summary><strong>C. Perkalian dan pembagian pecahan</strong></summary>
+
+**Catatan:** Perkalian diperkenalkan sebagai perkalian pembilang dengan pembilang; pembagian didefinisikan melalui perkalian dengan kebalikan, lengkap dengan alasan mengapa kebalikan itu ada — sehingga "balik lalu kali" menjadi akibat, bukan aturan yang dihafal.
+
+**Brief:**
+- **Tujuan:** Pembaca mengalikan dan membagi dua pecahan beserta pecahan bertanda negatif dengan langkah yang benar.
+- **Poin bahasan:** pembilang × pembilang dan penyebut × penyebut; kebalikan sebuah pecahan a/b adalah b/a dengan a ≠ 0; pembagian menjadi perkalian kebalikan; penyederhanaan sebelum menghitung.
+- **Definisi & notasi:** kebalikan — bilangan yang perkaliannya dengan asal menghasilkan 1; kebalikan a/b (a ≠ 0) adalah b/a.
+- **Rumus & prosedur:** rumus: (a/b)·(c/d) = ac/bd; a/b ÷ c/d = a/b · d/c dengan c ≠ 0, d ≠ 0.
+- **Contoh & latihan:** hitung 2/3 · 9/4, 3/5 ÷ 2/7, dan (−4/9) ÷ (−2/3), menyederhanakan sebelum menghitung.
+- **Batas & asumsi:** penyebut dan pembilang pembagi tidak boleh nol; pecahan aljabar dengan variabel baru dibahas pada Bab 16.
+- **Keterkaitan:** melengkapi empat operasi bersama subbab B.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat distributif di atas operasi pecahan</strong></summary>
+
+**Catatan:** Sifat distributif diuji ulang di atas pecahan sebagai contoh sifat yang berlaku umum, sekaligus melatih dua arah kerja: menyebarkan faktor dan mengeluarkan faktor bersama, yang keduanya dipakai lagi pada penyederhanaan ekspresi.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan distributif pada pecahan dan mengeluarkan faktor bersama dari dua suku pecahan.
+- **Poin bahasan:** (a/b)(c + d) disebarkan ke tiap suku; arah sebaliknya: ca + cb = c(a + b) dengan c berupa pecahan; faktor bersama dapat dikeluarkan untuk mempersingkat.
+- **Definisi & notasi:** faktor bersama — bilangan atau pecahan yang membagi habis kedua suku; tidak ada simbol baru.
+- **Rumus & prosedur:** rumus: (a/b)·(c + d) = ac/b + ad/b; ca + cb = c(a + b).
+- **Contoh & latihan:** sebar 3/4 · (2/3 + 4/5), lalu keluarkan faktor 2/7 dari 6/35 + 4/7.
+- **Batas & asumsi:** hanya penjumlahan dan pengurangan di dalam kurung; aturan bentuk lain menjadi milik Buku 05.
+- **Keterkaitan:** langsung bersandar pada Bab 5C.
+
+</details>
+
+<details>
+<summary><strong>E. Bentuk desimal: sempurna dan berulang</strong></summary>
+
+**Catatan:** Hubungan pecahan-desimal diperjelas: pembagian selalu menghasilkan desimal yang berakhir atau berulang, dan keduanya tetap bilangan rasional; subbab menutup salah tafsir klasik bahwa hanya desimal pendek yang rasional.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan pecahan sebagai desimal (dan sebaliknya bila berulang) serta mengklasifikasikan hasilnya.
+- **Poin bahasan:** pembagian sebagai sumber desimal; desimal berakhir = pecahan berpenyebut faktor 2 dan 5; desimal berulang = pecahan rasional; menulis ulang desimal berulang dengan cara pendek.
+- **Definisi & notasi:** desimal sempurna — berhenti setelah digit tertentu; desimal berulang — pola digit berulang tanpa henti, ditulis dengan titik di atas digit awal pola.
+- **Rumus & prosedur:** prosedur menulis desimal berulang: kenali pola → pisahkan bagian tidak berulang → susun pecahan senilainya.
+- **Contoh & latihan:** ubah 3/8 menjadi desimal, tulis 0,777… sebagai pecahan, dan tunjukkan 1/6 = 0,1666… berulang.
+- **Batas & asumsi:** pembuktian menyeluruh tentang sifat berulang berada di luar cakupan; cukup bekerja pada contoh yang diberikan.
+- **Keterkaitan:** memperkuat keanggotaan ℚ dari Bab 2C dan perbandingan bentuk dari Bab 4C.
+- **Kesalahan umum:** menganggap desimal berulang bukan bilangan; menganggap 0,999… ≠ 1 tanpa menimbang bahwa selisihnya harus lebih kecil dari 1/n untuk semua n.
+
+</details>
+
+<details>
+<summary><strong>F. Menyederhanakan pecahan dengan identitas a·k/b·k</strong></summary>
+
+**Catatan:** Bab ditutup dengan identitas yang menyatukan seluruh penyederhanaan: mengalihkan pembilang dan penyebut dengan bilangan tidak nol yang sama tidak mengubah nilai; kehati-hatian pada k ≠ 0 dan pada pembatalan yang tidak sah menjadi penutup penting sebelum fraksi aljabar muncul di Bab 16.
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan pecahan dan menjelaskan identitas yang mendasarinya beserta syarat k tidak nol.
+- **Poin bahasan:** a·k/(b·k) = a/b untuk k ≠ 0; membatalkan faktor yang sama di pembilang dan penyebut; pembatalan yang melibatkan penjumlahan tidak sah.
+- **Definisi & notasi:** pecahan paling sederhana — pembilang dan penyebutnya tidak lagi punya faktor bersama selain 1 dan −1; bilangan bulat boleh ditulis berpenyebut 1.
+- **Rumus & prosedur:** rumus: a·k / (b·k) = a/b, k ≠ 0; prosedur: faktorkan dua sisi → batalkan pasangan faktor identik → tulis sisa.
+- **Contoh & latihan:** sederhanakan 12/18, −21/49, dan 45/60; tentukan apakah 5/(5 + x) boleh disederhanakan menjadi 1/(1 + x).
+- **Batas & asumsi:** pembatalan hanya antara faktor perkalian, bukan antara suku penjumlahan; faktorisasi terperinci memakai pembagian bersisa menjadi wilayah Aritmatika.
+- **Keterkaitan:** dipakai lagi pada pecahan aljabar Bab 16D dan pada penyederhanaan ekspresi umum.
+
+</details>
+</details>
