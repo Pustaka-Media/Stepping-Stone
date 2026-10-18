@@ -1207,3 +1207,191 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 13: Urutan operasi dalam ekspresi aljabar</strong></summary>
+
+**Catatan:** Bab ini menetapkan konvensi tunggal pembacaan ekspresi: kelompok bertanda kurung lebih dulu, lalu operasi pada tingkat yang sama dari kiri ke kanan. Konvensi ini menjadi dasar mengevaluasi ekspresi di mana pun ia muncul sepanjang seri, termasuk saat hasilnya harus diperiksa kembali dengan estimasi.
+
+<details>
+<summary><strong>A. Konvensi urutan operasi yang disepakati</strong></summary>
+
+**Catatan:** Satu urutan baku diperkenalkan beserta alasannya — supaya satu ekspresi bernilai sama bagi siapa pun yang membacanya — dan dilatih pada ekspresi tanpa kurung lebih dulu agar sisanya tinggal menambahkan peran pengelompok.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi ekspresi bertingkat tanpa kurung dengan urutan konvensi yang benar.
+- **Poin bahasan:** penjumlahan dan pengurangan sejajar dikerjakan kiri ke kanan; perkalian dan pembagian sejajar dikerjakan kiri ke kanan; perkalian/pembagian lebih dulu dari penjumlahan/pengurangan; peran pangkat hanya disinggung sebagai bagian konvensi, aturannya di Buku 02.
+- **Definisi & notasi:** konvensi urutan operasi — kesepakatan baca bersama; "tingkat operasi" — kelompok operasi yang diprioritaskan.
+- **Rumus & prosedur:** rumus ringkas: (1) kelompok bertanda kurung → (2) perkalian/pembagian → (3) penjumlahan/pengurangan; dalam tingkat yang sama: kiri ke kanan.
+- **Contoh & latihan:** hitung 6 + 4 · 3 : 2 − 5 dan 12 : 3 + 6 · 2 dengan menulis tiap langkahnya.
+- **Batas & asumsi:** ekspresi bebas kurung untuk tahap pertama; pangkat baru disentuh sebagai penanda bila muncul, bukan untuk latihan aturan.
+- **Keterkaitan:** menindaklanjuti pemeriksaan urutan dari Bab 11F.
+
+</details>
+
+<details>
+<summary><strong>B. Peran tanda kurung mengubah urutan</strong></summary>
+
+**Catatan:** Kurung diperkenalkan sebagai pemprioritas buatan: apa pun di dalamnya dihitung lebih dulu; latihan membandingkan ekspresi dengan dan tanpa kurung memperlihatkan langsung besaran pengaruhnya terhadap hasil.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi ekspresi yang memuat kurung dan menjelaskan perbedaan hasilnya dengan versi tanpa kurung.
+- **Poin bahasan:** isi kurung dihitung lebih dulu; menghilangkan kurung tidak boleh dilakukan tanpa distributif yang benar; membandingkan dua versi untuk melihat peran kurung.
+- **Definisi & notasi:** kurung () mengelompokkan ekspresi menjadi satu kesatuan yang dinilai lebih dulu.
+- **Rumus & prosedur:** prosedur: kerjakan isi tiap kurung → hasilkan ekspresi baru tanpa kurung → lanjutkan konvensi Bab 13A.
+- **Contoh & latihan:** hitung (5 + 3) · 2 dan 5 + 3 · 2, lalu hitung 4 · (7 − 3) : 2 dan bandingkan dengan 4 · 7 − 3 : 2.
+- **Batas & asumsi:** isi kurung berupa ekspresi yang sudah bisa dinilai saat itu juga; nilai variabel baru diatur di Bab 18.
+- **Keterkaitan:** bekal langsung untuk membuka kurung pada Bab 14.
+
+</details>
+
+<details>
+<summary><strong>C. Ekspresi ambigu yang butuh penulisan ulang</strong></summary>
+
+**Catatan:** Subbab menunjukkan bahwa sebagian tulisan matematis masih bisa menerima dua pembacaan jika penulisnya lalai, lalu melatih menuliskannya ulang menjadi satu-satunya pembacaan yang dimaksud — baik dengan konvensi maupun dengan menambah kurung.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali ekspresi yang rawan salah baca dan menuliskannya ulang tanpa ambiguitas.
+- **Poin bahasan:** tulisan bertumpuk tanda tanpa konvensi yang jelas; kebutuhan kurung saat maksud penulis berbeda dari konvensi; mengecek dengan membayangkan dua pembacaan.
+- **Definisi & notasi:** ambiguitas — keadaan satu tulisan menerima dua pembacaan; penulisan ulang mempertahankan maksud asli penulis.
+- **Rumus & prosedur:** prosedur: baca dengan konvensi → baca dengan tafsir penulis → bila beda → tambah kurung atau tulis bertahap.
+- **Contoh & latihan:** tulis ulang "hasil kali 3 dan 5 ditambah 4" menjadi dua versi berbeda, lalu tentukan versi yang cocok untuk maksud "tiga kali hasil penjumlahan 5 dan 4".
+- **Batas & asumsi:** penulisan ulang mengikuti maksud yang dinyatakan; bila maksud tidak diketahui, kedua versi tetap dilaporkan.
+- **Keterkaitan:** memakai diskusi ambigu dari Bab 12B.
+
+</details>
+
+<details>
+<summary><strong>D. Mengevaluasi bertahap dan mencatat tiap langkah</strong></summary>
+
+**Catatan:** Subbab menekankan disiplin menulis: satu baris satu langkah, hasil langkah sebelumnya disalin apa adanya; kebiasaan ini membuat kesalahan dapat ditelusuri dan diperbaiki di tempatnya, bukan ditebak ulang dari awal.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi sebuah ekspresi dengan catatan langkah yang rapi dan hasil konsisten di tiap baris.
+- **Poin bahasan:** satu langkah per baris; menyalin hasil langkah tanpa mengubahnya; mengerjakan bagian sejajar kiri ke kanan; menandai bagian yang sudah selesai.
+- **Definisi & notasi:** langkah evaluasi — satu operasi yang dikerjakan per baris; hasil antara — nilai setelah sebagian operasi selesai.
+- **Rumus & prosedur:** prosedur: tulis ekspresi → kerjakan operasi prioritas tertinggi yang tersisa → tulis hasil baru → ulangi sampai satu angka.
+- **Contoh & latihan:** evaluasi 18 − 3 · 4 + 10 : 2 dengan catatan langkah, lalu evaluasi ((6 + 2) · 3 − 4) : 5.
+- **Batas & asumsi:** seluruh bilangan dinyatakan; substitusi variabel baru masuk pada Bab 18.
+- **Keterkaitan:** disiplin ini dipakai pada Bab 15F dan Bab 18B.
+
+</details>
+
+<details>
+<summary><strong>E. Memeriksa hasil dengan estimasi kasar</strong></summary>
+
+**Catatan:** Bab ditutup dengan menyambung kembali ke Bab 9: setiap hasil evaluasi diperiksa terhadap estimasi awal; bila meleset, kesalahan dicari dari langkah yang dicatat — bukan dihitung ulang buta — sehingga prosedur perbaikan menjadi sistematis.
+
+**Brief:**
+- **Tujuan:** Pembaca memeriksa hasil evaluasi dengan estimasi dan melacak langkah keliru dari catatan langkahnya.
+- **Poin bahasan:** estimasi ditulis sebelum menghitung; membandingkan hasil tepat dengan pagar estimasi; melacak kesalahan dari langkah catatan; memperbaiki hanya langkah yang bermasalah.
+- **Definisi & notasi:** pagar estimasi dan langkah catatan memakai penamaan Bab 9B dan Bab 13D.
+- **Rumus & prosedur:** prosedur: estimasi → hitung bertahap → cocokkan → bila meleset → periksa baris langkah dari atas → perbaiki baris itu saja.
+- **Contoh & latihan:** kerjakan 9,9 · 3,1 − 7 dengan estimasi lebih dulu; bila hasilnya tidak masuk pagar, tunjukkan bagaimana melacak kesalahannya.
+- **Batas & asumsi:** estimasi hanya detektor, bukan pengganti hitung tepat; toleransi disesuaikan kasar-kira hasilnya.
+- **Keterkaitan:** menutup Bab 13; Bab 14 mulai menangani kurung secara operasional.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 14: Tanda kurung dan aturan membukanya</strong></summary>
+
+**Catatan:** Bab ini menangani kurung secara operasional: membuka, menyebar faktor, dan menjaga tanda melalui beberapa lapis sekaligus. Setiap langkah dirancang menghasilkan ekspresi tanpa kurung yang nilainya persis sama, sehingga seluruh teknik penyederhanaan berikutnya dapat bekerja tanpa halangan.
+
+<details>
+<summary><strong>A. Tanda kurung sebagai pengelompok ekspresi</strong></summary>
+
+**Catatan:** Pengulangan peran kurung dari sisi menulis: selama kurung belum dibuka, isinya diperlakukan satu kesatuan; subbab memantapkan keputusan "buka lebih dulu atau biarkan" sebelum teknik distributif dipegang pada subbab berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca memutuskan kapan ekspresi perlu kurung dibuka dan menuliskan kondisi sebelum dibuka dengan urutan yang benar.
+- **Poin bahasan:** kurung menjaga isinya tetap satu blok; membuka kurung = mengganti blok dengan ekspresi setara tanpa kurung; satu kurung dengan faktor di depan, kurung tanpa faktor, dan beberapa kurung berurutan.
+- **Definisi & notasi:** faktor depan kurung — bilangan atau tanda yang berdiri tepat sebelum kurung; hasil buka kurung — ekspresi setara tanpa tanda kurung luar.
+- **Rumus & prosedur:** prosedur: identifikasi faktor depan → tentukan isi kurung → jalankan aturan Bab 14B atau 14C sesuai bentuk → tulis tanpa kurung luar.
+- **Contoh & latihan:** sebut faktor depan dan isi pada 3(x + 2), −(4 − x), dan 5(2x − 1) − 3(x + 4) tanpa mengerjakan pembukaannya.
+- **Batas & asumsi:** kurung yang dimaksud hanya kurung biasa (bukan pangkat atau akar); kurung berlapis dikerjakan bertahap di Bab 14D.
+- **Keterkaitan:** melanjutkan Bab 13B dengan teknik penuh.
+
+</details>
+
+<details>
+<summary><strong>B. Distributif untuk membuka kurung</strong></summary>
+
+**Catatan:** Membuka kurung dikerjakan dengan sifat distributif: faktor depan dikalikan ke tiap suku di dalam, lengkap dengan tanda masing-masing; latihan dimulai dari faktor positif tunggal sebelum bertemu tanda minus.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka kurung dengan faktor bilangan positif menghasilkan ekspresi setara yang benar.
+- **Poin bahasan:** faktor dikalikan ke setiap suku di dalam; tanda suku di dalam ikut terbawa; hasil tanpa kurung luar; memeriksa dengan substitusi.
+- **Definisi & notasi:** buka kurung — mengganti a(b + c) menjadi bentuk tanpa kurung memakai sifat distributif.
+- **Rumus & prosedur:** rumus: a(b + c) = ab + ac dan a(b − c) = ab − ac; prosedur: kalikan faktor ke tiap suku → tulis hasil dengan tanda suku masing-masing.
+- **Contoh & latihan:** buka 4(x + 3), 2(5 − y), dan 7(2x − 3) − 4, lalu periksa salah satunya dengan x = 2.
+- **Batas & asumsi:** faktor berupa bilangan (boleh pecahan); perkalian dua faktor variabel di dalam kurung dibatasi cakupan Buku 05.
+- **Keterkaitan:** bersandar pada Bab 5C; dilanjutkan ke kasus tanda minus.
+
+</details>
+
+<details>
+<summary><strong>C. Tanda minus di depan kurung</strong></summary>
+
+**Catatan:** Kasus khusus paling rawan ditangani sendiri: minus di depan kurung berarti −1 memutarbalikkan tanda seluruh isinya; latihan memfaktorkan −1 lebih dulu memperlihatkan bahwa tidak ada aturan baru, hanya penerapan aturan yang sama.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka kurung bertanda minus dengan seluruh tanda isinya terbalik dengan benar.
+- **Poin bahasan:** −(a + b) = −a − b; −(a − b) = −a + b; memperlakukan − di depan sebagai faktor −1; menulis −1 eksplisit bila ragu.
+- **Definisi & notasi:** faktor −1 — penulisan eksplisit untuk mempermudah melihat rotasi tanda; rotasi tanda — mengganti + menjadi − dan sebaliknya untuk tiap suku.
+- **Rumus & prosedur:** rumus: −(a + b) = −a − b; −(a − b) = −a + b; prosedur: tulis −1(…) → sebar → sederhanakan.
+- **Contoh & latihan:** buka −(x − 7), −(3x + 5), dan −(−2x + 4), lalu uji dengan substitusi ke dua bentuk.
+- **Batas & asumsi:** berlaku untuk kurung satu lapis; lapisan ganda dikerjakan berurutan di Bab 14D.
+- **Keterkaitan:** mengulang temuan Bab 6E secara sistematis.
+
+</details>
+
+<details>
+<summary><strong>D. Kurung berlapis: buka satu lapis demi satu lapis</strong></summary>
+
+**Catatan:** Kurung bertingkat ditangani dengan strategi dari dalam ke luar: satu lapis dibuka, hasilnya menjadi bentuk baru, baru lapis berikutnya; pendekatan berurutan ini menghilangkan godaan mengerjakan dua lapis sekaligus yang paling sering menimbulkan salah tanda.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka dua lapis kurung secara berurutan dengan hasil yang benar.
+- **Poin bahasan:** urutan dalam ke luar; menyederhanakan isi lapis dalam lebih dulu; menyalin ulang ekspresi antar lapis; memeriksa tiap lapis dengan substitusi kecil.
+- **Definisi & notasi:** lapis dalam — kurung terdalam; lapis luar — kurung yang memuat hasil lapis dalam; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: buka lapis terdalam → sederhanakan hasilnya → ulangi ke lapis berikutnya → berhenti bila sudah tanpa kurung.
+- **Contoh & latihan:** buka 3(2x − (x + 4)) dan 5 − 2(3 − (2x − 1)), lengkap dengan catatan langkah tiap lapis.
+- **Batas & asumsi:** isi setiap lapis berupa ekspresi linear dalam satu variabel; bentuk campuran lain mengikuti aturan yang sama tetapi latihan dibatasi.
+- **Keterkaitan:** menggabungkan Bab 14B dan 14C.
+
+</details>
+
+<details>
+<summary><strong>E. Kurung di atas pecahan bertanda</strong></summary>
+
+**Catatan:** Pembukaan kurung diterapkan pada ekspresi yang memuat pecahan dan tanda negatif: tanda disebar persis sama, hanya bilangannya berupa pecahan; subbab memastikan teknik yang sudah ada tidak berubah hanya karena muncul garis miring.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka kurung yang memuat pecahan dan tanda negatif dengan hasil yang benar.
+- **Poin bahasan:** faktor pecahan menyebar ke tiap suku; menyederhanakan tiap suku hasil sebaran; tanda negatif pada faktor maupun pada suku di dalam; menjaga penyebut tetap pada sukunya.
+- **Definisi & notasi:** ekspresi berpecahan — ekspresi yang memuat pembagian tertulis; penyederhanaan tiap suku mengidentitas a·k/b·k dari Bab 7F.
+- **Rumus & prosedur:** rumus: (a/b)(c + d) = (a/b)c + (a/b)d; prosedur: sebar → tulis tiap suku sebagai pecahan → sederhanakan per suku.
+- **Contoh & latihan:** buka (3/4)(2x + 4) dan −(x/2 − 5), lalu sederhanakan hasilnya.
+- **Batas & asumsi:** penyebut variabel baru masuk cakupan Bab 16 dan Buku 05; di sini penyebut berupa bilangan.
+- **Keterkaitan:** menyatukan Bab 14B/C dengan operasi pecahan Bab 7.
+
+</details>
+
+<details>
+<summary><strong>F. Tanda yang terlepas saat kurung dibuka</strong></summary>
+
+**Catatan:** Bab ditutup dengan katalog kegagalan tanda — tanda yang hilang pada suku terakhir, tanda ganda yang tertukar, dan kurung yang dibuka tapi isinya tidak disederhanakan — beserta pemeriksaan substitusi yang menangkap semuanya dalam satu percobaan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga kegagalan tanda saat kurung dibuka dan memeriksanya dengan substitusi.
+- **Poin bahasan:** tanda di suku terakhir yang lupa disebarkan; − yang tertukar menjadi − pada kedua suku; membuka kurung tetapi melupakan suku di luar; pemeriksaan dengan angka mudah.
+- **Definisi & notasi:** tidak ada simbol baru; pemeriksaan memakai cara Bab 6E dan Bab 14B.
+- **Rumus & prosedur:** prosedur: buka dengan hati-hati → substitusi angka ke bentuk sebelum dan sesudah → bila beda → telusuri baris sebaran yang bermasalah.
+- **Contoh & latihan:** uji pembukaan 6 − 2(x − 3) dengan x = 0 pada kedua bentuk; tentukan langkah mana yang bila dilewat membuat hasilnya meleset.
+- **Batas & asumsi:** satu nilai substitusi menemukan ketidakcocokan, bukan membuktikan kebenaran; bukti kebenaran ada pada kesetaraan langkah distributif.
+- **Keterkaitan:** menutup Bab 14; Bab 15 mulai menggabungkan suku hasil pembukaan.
+
+</details>
+</details>
