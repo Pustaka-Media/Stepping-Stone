@@ -614,3 +614,174 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 7: Fungsi nilai mutlak dan fungsi bertitik belah</strong></summary>
+
+**Catatan:** Nilai mutlak memaksa aturan menjadi dua cabang tergantung tanda masukannya, dan dari sinilah muncul keluarga fungsi bertitik belah — aturan yang sengaja ditulis per-daerah; bab ini membedah pembacaan dua cabang itu, grafiknya, serta persamaan yang melibatkannya, semuanya dengan menautkannya ke pertidaksamaan nilai mutlak yang sudah dikuasai.
+
+<details>
+<summary><strong>A. Nilai mutlak dan dua cabang aturan</strong></summary>
+
+**Catatan:** |x| berarti jarak x dari nol — dan untuk perhitungan ia dipecah menjadi dua aturan: x sendiri bila non-negatif, −x bila negatif; kebiasaan menulis dua cabang inilah yang mengubah ekspresi bermutlak menjadi fungsi aljabar biasa yang siap digambar dan diselesaikan.
+
+**Brief:**
+- **Tujuan:** Pembaca memecah nilai mutlak menjadi dua cabang aturan dan memakainya mengevaluasi.
+- **Poin bahasan:** definisi jarak: |x| ≥ 0, |0| = 0; definisi pecahan: |x| = x untuk x ≥ 0, = −x untuk x < 0; evaluasi: |−7| = 7 dan |3| = 3 (dua cabang teruji); sifat: |x| = |−x|, |x|² = x², |x·y| = |x|·|y| (dipakai, bukan dihafal); f(x) = |x| sebagai fungsi: domain real, rentang ≥ 0; fungsi |f(x)| dengan f apa pun: cabang mengikuti tanda f(x), bukan tanda x (perhatian khusus); kebiasaan: menghapus mutlak dengan menyebut kondisi cabangnya.
+- **Definisi & notasi:** nilai mutlak; definisi dua cabang; jarak di garis bilangan.
+- **Rumus & prosedur:** rumus: |u| = u bila u ≥ 0; = −u bila u < 0; prosedur: tentukan tanda isi mutlak → pilih cabang → sederhanakan.
+- **Contoh & latihan:** tulis pecahan dua cabang dari f(x) = |x − 3|; hitung f(−1), f(5) untuk f(x) = |2x + 1|; sebutkan isi mana yang tidak pernah negatif pada f(x) = |x| + 4 (apa implikasinya bagi rentang); bandingkan |−2| + |3| dengan |−2 + 3| (kapan jumlah mutlak boleh dibuka satu per satu).
+- **Batas & asumsi:** real; pembukaan mutlak pada penjumlahan hanya sah bila tanda isinya diketahui.
+- **Keterkaitan:** pertidaksamaan mutlak Buku 04; grafik → subbab B.
+
+</details>
+
+<details>
+<summary><strong>B. Grafik nilai mutlak dan transformasinya</strong></summary>
+
+**Catatan:** Grafik f(x) = |x| berbentuk V dengan puncak di asal, dan seluruh transformasi Bab 5 berlaku utuh di atasnya — yang perlu dilatih adalah membaca bentuk V hasil penyuntingan (ke mana puncak, apakah tertukar arah) langsung dari aturan, tanpa menggambar ulang dari tabel.
+
+**Brief:**
+- **Tujuan:** Pembaca menggambar dan membaca grafik fungsi mutlak hasil transformasi.
+- **Poin bahasan:** bentuk dasar: V, puncak (0, 0), dua lengan menaik simetris; puncak baru dibaca dari nol dalam |x − h| + k: puncak di (h, k); pantulan tegak: −|x| → V terbalik (puncak tetap di tempatnya); skala: a|x| mempercuram kedua lengan; sifat simetri: simetris terhadap x = h (sumbu puncak) — pengantar genap-ganjil (Bab 9); membaca domain/rentang dari bentuk (seluruh real / ≥ k); pemeriksaan: titik puncak wajib memuaskan aturan.
+- **Definisi & notasi:** bentuk dasar V; sumbu simetri mutlak.
+- **Rumus & prosedur:** rumus: f(x) = a|x − h| + k → puncak (h, k); prosedur: identifikasi a, h, k → tandai puncak → ambil satu titik di tiap lengan → gambar.
+- **Contoh & latihan:** gambar dan sebutkan puncak: |x − 2| + 1; −|x + 3| + 5; 2|x| − 4 (potong-x-nya); dari gambar V dengan puncak (4, −1) lalu lengan kanan melewati (5, 0): tulis aturannya; tentukan tanda f(x) = |x| − |x − 6| pada x = 10 (positif atau negatif).
+- **Batas & asumsi:** transformasi memakai aturan Bab 5 tanpa perubahan; tanpa turunan.
+- **Keterkaitan:** langsung dari Bab 5; simetri → Bab 9.
+
+</details>
+
+<details>
+<summary><strong>C. Fungsi bertitik belah</strong></summary>
+
+**Catatan:** Fungsi bertitik belah menulis ATURAN BERBEDA pada tiap daerah masukan — kasus klasiknya dua cabang mutlak, tetapi bentuknya bebas (konstanta di satu daerah, garis di daerah lain); keterampilan utamanya membaca aturan per daerah dengan benar, termasuk menangani batas daerah yang termasuk atau tidak.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca, mengevaluasi, dan menggambar fungsi bertitik belah.
+- **Poin bahasan:** membaca notasi: syarat di bawah tiap aturan menentukan daerahnya; mengevaluasi: pilih daerah dulu, baru aturan (contoh f(2) pada daerah x < 1 memakai aturan daerah itu, bukan yang terlihat di depan); batas daerah: tanda ≤/< menentukan titik termasuk atau terbuka (kembali ke konvensi grafik); mengevaluasi di titik batas: dua aturan wajib menghasilkan nilai sama agar grafik menyambung (bila beda → langkah terputus: lingkaran terbuka/tertutup); menggambar: tiap daerah digambar pada kotaknya lalu diperiksa kesambungan; hubungan dengan mutlak: f(x) = |x| = dua cabang linear.
+- **Definisi & notasi:** fungsi bertitik belah; daerah definisi; titik batas.
+- **Rumus & prosedur:** prosedur evaluasi: cocokkan x ke daerah → pakai aturan daerah → hitung; prosedur gambar: gambar tiap cabang di daerahnya → tandai titik batas (buka/tutup) → cek kesambungan.
+- **Contoh & latihan:** dari f(x) = { x + 1 bila x < 0; x² + 1 bila x ≥ 0 }: hitung f(−2), f(0), f(3); gambar f(x) = { 2 bila x ≤ 1; x bila x > 1 } (bersambung atau tidak di x = 1 — cek); tulis f(x) = |x − 1| sebagai fungsi bertitik belah (cabangnya apa saja).
+- **Batas & asumsi:** daerah disebut eksplisit dalam soal; nilai batas mengikuti tanda yang tertulis.
+- **Keterkaitan:** memakai cabang mutlak subbab A; kait grafik Bab 3B.
+
+</details>
+
+<details>
+<summary><strong>D. Persamaan nilai mutlak sebagai persamaan fungsi</strong></summary>
+
+**Catatan:** Persamaan |f(x)| = c dibaca dari dua sisi sekaligus: sisi fungsi mengatakan "jarak hasil f dari nol sama c", sisi grafik mengatakan "potong garis datar y = c"; kedua pembacaan ini saling mengunci, dan untuk kasus linear ia kembali persis ke berkas penyelesaian Buku 04.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan |f(x)| = c dan ketidaksamaan |f(x)| < c dengan dua jalur.
+- **Poin bahasan:** jalur aljabar: |u| = c (c > 0) → u = c atau u = −c; u = 0 → satu kasus; kasus c < 0 → tanpa penyelesaian (jarak tidak negatif); grafik: |f(x)| = c ↔ potong y = c (berapa titik potong — bergantung bentuk f); ketidaksamaan: |u| < c → −c < u < c (pemakaian Buku 04); kasus komposisi ringan |f(x)| = |g(x)| → f = g atau f = −g; menulis daftar penyelesaian lengkap dan mengecek tiap akar ke persamaan awal; kait domain: penyelesaian di luar domain fungsi dibuang.
+- **Definisi & notasi:** persamaan mutlak; jalur dua-arah; pemeriksaan akar.
+- **Rumus & prosedur:** rumus: |f(x)| = c ⇔ f(x) = c ∨ f(x) = −c (c ≥ 0); prosedur: pecah dua jalur → selesaikan → saring domain → cek ulang.
+- **Contoh & latihan:** selesaikan: |2x − 6| = 4; |x − 3| = 0; |x + 1| = −2 (mengapa kosong); |x² − 4| = 3 (empat kandidat akar — uraikan jalurnya); |x − 2| < 5 sebagai rentang x.
+- **Batas & asumsi:** c bilangan real; penyelesaian wajib dicek ulang (kasus dua-arah bisa menambah akar palsu bila aslinya ketidaksamaan).
+- **Keterkaitan:** menutup seluruh mutlak Buku 04 dari sudut fungsi.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan mutlak dan bertitik belah</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir campuran — memecah cabang, menggambar V hasil transformasi, mengevaluasi bertitik belah, sampai persamaan dua-jalur — dengan format tetap: daftar daerah/aturan dulu, baru eksekusi, tutup dengan cek titik.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir mutlak-bertitik belah dengan disiplin cabang dan cek.
+- **Poin bahasan:** rangkaian per butir: kenali wujud (mutlak langsung / bertitik belah / persamaan) → tulis cabang + daerahnya → kerjakan per daerah → gabung hasil → cek titik batas dan domain; kesalahan paling sering: memakai aturan cabang yang salah daerah; menandai lingkaran terbuka pada perpotongan aturan yang tidak menyambung; persamaan: cek ulang seluruh kandidat; gambar: puncak V dulu baru titik pendukung.
+- **Definisi & notasi:** seluruh perangkat Bab 7; kriteria selesai: cabang benar + daerah benar + cek lolos.
+- **Rumus & prosedur:** prosedur: daftar cabang → eksekusi → saring → cek.
+- **Contoh & latihan:** enam butir: (1) tulis dua cabang f(x) = |3x + 6| lalu gambar; (2) dari fungsi bertitik belah tiga daerah (konstanta–linier–konstanta): hitung nilai di tiap daerah dan di dua titik batas; (3) gambar −2|x − 1| + 6 (puncak dan potong-x); (4) selesaikan |x² − 9| = 0 dan |x² − 9| = 16 (bandingkan jumlah akarnya); (5) baca fungsi bertitik belah dari gambar: satu garis datar lalu menaik — tulis aturan per daerahnya; (6) tentukan b agar |x − b| = 3 memiliki penyelesaian x = −1 dan x = 7 (kesesuaian dua jalur).
+- **Batas & asumsi:** seluruh real kecuali dinyatakan; tanpa turunan.
+- **Keterkaitan:** menutup mutlak; Bab 8 menangani akar sebagai fungsi.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 8: Fungsi akar</strong></summary>
+
+**Catatan:** Akar kuadrat adalah operasi aljabar terakhir yang belum berbentuk fungsi di buku ini — dan tiga hal dibangun di sini: domainnya (kembali ke radikand), grafiknya (kurva setengah parabola yang dimulai dari titik ujung), serta hubungannya dengan nilai mutlak dan kuadrat yang menjelaskan mengapa fungsinya tidak bisa dibalik utuh.
+
+<details>
+<summary><strong>A. Fungsi akar: domain dan bentuk dasar</strong></summary>
+
+**Catatan:** f(x) = √(ax + b) hidup hanya pada radikand ≥ 0, dan di titik ujungnya ia bermula — dari titik itu grafiknya memanjang ke satu arah; subbab menegaskan bahwa akar kuadrat selalu bernilai non-negatif, sehingga rentangnya terbatas bahkan sebelum gambar dibuat.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain, rentang, dan titik ujung fungsi akar kuadrat.
+- **Poin bahasan:** domain: ax + b ≥ 0 (selesaikan ketidaksamaan — Bab 2C); rentang: seluruh hasil ≥ 0 (akar membangkitkan nilai non-negatif); titik ujung: x pada ax + b = 0 → nilai f = 0 (titik awal di sumbu-datarnya); contoh dasar: f(x) = √(x − 4): domain [4, ∞), titik ujung (4, 0), nilai f(8) = 2; membedakan √x (fungsi, satu hasil) dari y² = x (relasi dua cabang — subbab C); sederhana √(ax + b) dengan memindahkan b lalu a (transformasi bertahap — Bab 5); kebiasaan: tulis domain pada setiap jawaban.
+- **Definisi & notasi:** fungsi akar kuadrat; titik ujung (awal).
+- **Rumus & prosedur:** rumus: D = {x : ax + b ≥ 0}; R = {y : y ≥ 0}; prosedur: selesaikan ax + b ≥ 0 → titik ujung → satu titik pendukung → gambar.
+- **Contoh & latihan:** tentukan D, R, titik ujung: √(x + 5); √(3 − x) (arah ketidaksamaannya berubah); hitung f(13) untuk f(x) = √(2x − 5); tunjukkan f(x) = −√x tidak lagi memenuhi kisaran hasil akar (apa yang berubah pada rentangnya).
+- **Batas & asumsi:** real; akar kuadrat utama (indeks ganjil cukup disinggung sebagai kelainan).
+- **Keterkaitan:** domain Bab 2C; transformasi → Bab 5.
+
+</details>
+
+<details>
+<summary><strong>B. √(x²), |x|, dan sifat akar yang menipu</strong></summary>
+
+**Catatan:** Dua kesalahan klasik berpangkal pada rumus yang tampak sepele: √(x²) bukan x melainkan |x|, dan √(a·b) tidak selalu boleh dibelah bebas bila isinya bisa negatif; subbab memasang ketiga peringatan itu dengan contoh yang membuat kesalahannya langsung terlihat.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai sifat akar dengan syaratnya dan menghindari pembukaan palsu.
+- **Poin bahasan:** √(x²) = |x| (bukan x) — bukti: x = −3 → √9 = 3 ≠ −3; kapan √(x²) = x: bila x ≥ 0 (cabang sesuai Bab 7A); sifat √(a·b) = √a·√b hanya untuk a, b ≥ 0 (bukti kasus gagal: a = b = −1 → sisi kiri √(1) = 1, sedangkan √(−1)·√(−1) tidak terdefinisi real — syarat ini tidak boleh dilepas); √(a²) = |a| untuk bilangan apa pun; √(x² + y²) TIDAK terbelah (ringan sebagai penutup); kaitan: f(x) = √(x²) dan f(x) = |x| adalah fungsi yang sama persis (domain, rentang, nilai) — konfirmasi melalui Bab 1E; kebiasaan: bungkus hasil kuadrat dengan mutlak bila tanda masukan belum diketahui.
+- **Definisi & notasi:** identitas √(x²) = |x|; syarat pemisalan akar.
+- **Rumus & prosedur:** rumus: √(x²) = |x|; √(a·b) = √a·√b ⇔ a, b ≥ 0; prosedur: sebelum membela, periksa tanda isinya → bila tidak diketahui, pakai |…|.
+- **Contoh & latihan:** sederhanakan: √(x²) untuk x < 0; √((x − 2)²) untuk seluruh real (tulis bentuk akhirnya); hitung √(9)·√(4) dan bandingkan dengan √(36); tunjukkan dengan x = −5 mengapa √(x²) = x gagal; apakah √(x² + 6x + 9) = x + 3 untuk seluruh real (uji dua nilai).
+- **Batas & asumsi:** seluruh langkah di atas di atas real; syarat tanda selalu diperiksa sebelum membela.
+- **Keterkaitan:** memakai Bab 7A; menutup lubang pada Bab 4D (bentuk akar kuadrat).
+
+</details>
+
+<details>
+<summary><strong>C. Akar sebagai setengah parabola</strong></summary>
+
+**Catatan:** Hubungan fungsi akar dan kuadrat dibedah di sini: y = √u adalah bagian atas dari y² = u — kurva parabola yang dibelah dua pada sumbu-datarnya — sehingga seluruh sifat (titik ujung, simetri parabola yang tersisa) bisa dipinjam, sementara bagian bawah ditolak karena melanggar syarat fungsi.
+
+**Brief:**
+- **Tujuan:** Pembaca menggambar √(ax² + bx + c) ringan dan memahami pembagian dua-bagian ini.
+- **Poin bahasan:** y = x² (parabola utuh) vs y = √x (hanya kuadran I — titik (a², a) terpetakan balik); mengapa y² = x bukan fungsi (uji tegak — dua hasil untuk x > 0) dan bagaimana √x menyelamatkannya (hanya cabang ≥ 0); √(x²) = |x| memotong parabola menjadi dua lengan — jembatan ke Bab 7B; menggambar √(f(x)) dengan f kuadrat: domain = tempat f ≥ 0, lalu ikuti bentuknya; titik ujung berada tepat pada akar f (kait B05); pemeriksaan: nilai hasil tidak pernah negatif pada gambar; hati-hati: √(pembilang/penyebut) tidak otomatis terbelah (syarat ≥ 0 per bagian).
+- **Definisi & notasi:** cabang atas parabola; relasi vs fungsi akar.
+- **Rumus & prosedur:** rumus: y = √u ⇔ y ≥ 0 dan y² = u; prosedur: tentukan tempat f ≥ 0 → titik ujung (akar f) → beberapa titik → gambar (hanya di atas).
+- **Contoh & latihan:** gambar f(x) = √(4 − x²) pada daerahnya (kurva apa — bentuk setengah apa; ingat −x² ≥ 0); gambarkan y = √x lalu tandai titik (9, 3) dan (16, 4); mengapa y = −√x justru menghasilkan setengah parabola bawah; tentukan domain f(x) = √(x² − x) lalu sebutkan titik ujungnya.
+- **Batas & asumsi:** hanya akar kuadrat; penggambaran memakai titik dan sifat (tanpa analisis kurva lanjut).
+- **Keterkaitan:** menghubungkan B05 (akar polinomial) dengan grafik; invers parsial → Bab 13.
+
+</details>
+
+<details>
+<summary><strong>D. Domain, rentang, dan titik kunci dari grafik akar</strong></summary>
+
+**Catatan:** Untuk fungsi akar, ketiga bacaan grafik memakai pola yang sama dan murah: ujung kurva menandai batas domain, kisaran tegak yang tersentuh menandai rentang, dan potong sumbu tetap dihitung dari aturan — subbab melatih ketiganya pada satu gambar sekaligus, termasuk ketika akar membungkus pecahan.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan D, R, dan titik potong dari grafik fungsi akar.
+- **Poin bahasan:** domain: mulai dari titik ujung (ke mana kurva berjalan); rentang: dari tinggi terendah ke tertinggi yang tersentuh (untuk √… utama: mulai 0 ke atas); potong-x: akar pembungkus = 0 (cek juga ke domain); potong-y: f(0) bila 0 di domain; kasus akar membungkus pecahan: domain = irisan (syarat ≥ 0 dan penyebut ≠ 0) — gambar mungkin terputus; titik lepas pada pecahan di bawah akar: hati-hati (nilai mendekati, tidak terdefinisi); verifikasi: dua titik dihitung vs dibaca; menulis simpulan dengan ketiga komponen.
+- **Definisi & notasi:** bacaan ujung-kurva; tiga komponen simpulan grafis.
+- **Rumus & prosedur:** prosedur: temukan titik ujung → D dari kondisi akar → R dari tegaknya kurva → hitung potong → verifikasi 2 titik.
+- **Contoh & latihan:** dari aturan f(x) = √(x + 3) − 1: sebutkan D, R, titik ujung, potong-y; dari gambar akar dengan ujung (2, 0) yang naik ke kanan: tulis D dan R; f(x) = 1/√(x − 1): tentukan domain (dua syarat) dan rentangnya (buktikan seluruh hasil positif lewat satu titik dan sifat akar).
+- **Batas & asumsi:** tanpa turunan; gambar dibaca dari sifat akar.
+- **Keterkaitan:** merangkum Bab 2 + Bab 8A pada satu gambar.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan fungsi akar</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir yang bergerak dari perhitungan sampai gambar: menentukan domain-rentang, menyederhanakan sifat akar, menulis relasi-vs-fungsi, dan menggambar titik ujung — semuanya dengan penutup wajib: nilai hasil tidak pernah negatif dan domain selalu disebut.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir fungsi akar dengan dua pemeriksaan wajib (D dan tanda hasil).
+- **Poin bahasan:** rangkaian per butir: syarat radikand → D → titik ujung → 1–2 titik → R → gambar bila diminta; sifat √(x²) dipakai saat masukan tidak pasti; kasus pecahan di bawah akar (dua syarat); kasus √(−x) (domain di kiri nol — arah ketidaksamaan terbalik); menolak hasil negatif pada √ … hasil; verifikasi: titik ujung wajib memuaskan aturan.
+- **Definisi & notasi:** seluruh perangkat Bab 8; kriteria selesai: syarat + ujung + rentang konsisten.
+- **Rumus & prosedur:** prosedur: syarat → ujung → titik → simpulkan → verifikasi.
+- **Contoh & latihan:** enam butir: (1) D dan R f(x) = √(x); (2) D dan titik ujung f(x) = √(−x + 9); (3) sederhanakan √((2x − 6)²) untuk seluruh real (hasil dalam |…|); (4) gambar f(x) = √x − 2 pada x ≥ 0 (titik ujung dan potong-y-nya); (5) f(x) = √(x² − 4): domainnya dua rentang — tulis (kait akar polinomial Buku 05); (6) buktikan dengan dua titik bahwa g(x) = √(x) dan h(x) = −√(x) tidak pernah berbagi nilai non-nol (kapan mereka berpotongan).
+- **Batas & asumsi:** real; √ = akar kuadrat utama; tanpa turunan.
+- **Keterkaitan:** menutup keluarga akar; Bab 9 memeriksa simetri f(−x).
+
+</details>
+</details>
