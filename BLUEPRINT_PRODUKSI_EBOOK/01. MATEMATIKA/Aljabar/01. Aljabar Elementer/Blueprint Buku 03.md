@@ -392,3 +392,208 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 5: Persamaan kuadrat: pintu masuk</strong></summary>
+
+**Catatan:** Bab ini membuka bagian kuadrat dengan menegaskan perbedaan paling mendasar: persamaan pangkat dua tidak dijamin punya satu jawaban — bisa dua, satu, atau sama sekali tidak. Sebelum segala rumus muncul, pembaca dibiasakan menyusun bentuk kanonik, menebak-uji kandidat, dan memperlakukan kuadrat x² = k sebagai keluarga tersendiri dengan aturan tandanya sendiri.
+
+<details>
+<summary><strong>A. Bentuk kanonik ax² + bx + c = 0 dan syarat a ≠ 0</strong></summary>
+
+**Catatan:** Persamaan kuadrat didefinisikan dari bentuk kanoniknya: a tidak nol — syarat inilah yang membedakannya dari linear sekaligus yang membuatnya "berpotensi dua akar"; istilah koefisien a, b, c dipasang dengan nama tetap yang akan dipakai di seluruh sisa bagian kuadrat, termasuk saat rumus masuk.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali persamaan kuadrat, menyebut koefisiennya, dan menyusun persamaan sembarangan ke bentuk kanonik.
+- **Poin bahasan:** ciri: pangkat tertinggi variabel = 2 dan koefisiennya tidak nol; bentuk kanonik ax² + bx + c = 0; syarat a ≠ 0; perbedaan dengan linear dan dengan pangkat-n (Bab 15); menyusun ke kanonik: buka kurung, kumpulkan ke satu sisi, urutkan pangkat menurun.
+- **Definisi & notasi:** persamaan kuadrat — bentuk ax² + bx + c = 0 dengan a ≠ 0; koefisien a, b, c; istilah "kanonik" untuk bentuk yang semua suku di sisi kiri.
+- **Rumus & prosedur:** rumus: ax² + bx + c = 0, a ≠ 0; prosedur susun: pindahkan semua ke satu sisi → buka → gabungkan → urutkan → pastikan a ≠ 0.
+- **Contoh & latihan:** tentukan mana yang kuadrat: x² − 5x = 0; 2x² + 3 = 7x (susun dulu); x³ − x = 0 (apa pangkat tertingginya?); 5x − 10 = 0 (apa bentuknya?).
+- **Batas & asumsi:** pangkat tertinggi tepat 2; persamaan berpecahan atau berakar yang menghasilkan bentuk kuadrat baru dinilai pada bentuk akhirnya (Bab 13–14).
+- **Keterkaitan:** paralel Bab 2A pada pangkat lebih tinggi.
+
+</details>
+
+<details>
+<summary><strong>B. Kuadrat bisa berakhir dua, satu, atau nol akar</strong></summary>
+
+**Catatan:** Ekspektasi jawaban diperluas di sini: linear tunggal selalu satu akar, tetapi kuadrat punya tiga kemungkinan keluaran — dan ketiganya muncul jelas dalam kasus paling sederhana x² = k, sehingga ketika rumus lengkap datang nanti, tiga wajah itu sudah tidak mengejutkan siapa pun.
+
+**Brief:**
+- **Tujuan:** Pembaca mengantisipasi tiga kemungkinan jumlah akar kuadrat dan menghubungkannya dengan kasus x² = k.
+- **Poin bahasan:** x² = 9 → dua akar (3 dan −3); x² = 0 → satu akar; x² = −4 → tidak ada akar real; alasan tanda: kuadrat real tidak pernah negatif; himpunan penyelesaian ditulis lengkap dengan tanda ± bila dua; mengapa menebak satu akar lalu berhenti itu keliru.
+- **Definisi & notasi:** akar kembar — kasus satu akar dua kali; tidak real — status di luar bilangan real (rujuk Buku 10); ± — lambang "positif atau negatif".
+- **Rumus & prosedur:** rumus: x² = k, k > 0 → x = ±√k; k = 0 → x = 0; k < 0 → tidak ada akar real; prosedur: tulis bentuk x² = k → tentukan tanda k → jalankan kasusnya.
+- **Contoh & latihan:** selesaikan x² = 25, 4x² = 0, x² + 9 = 0; tulis himpunan penyelesaian masing-masing dengan notasi { }.
+- **Batas & asumsi:** real saja; k < 0 tidak dijawab dengan bilangan baru di buku ini.
+- **Keterkaitan:** memakai pagar akar negatif dari Buku 02.
+
+</details>
+
+<details>
+<summary><strong>C. Langkah nol: susun kanonik tanpa membagi apa pun</strong></summary>
+
+**Catatan:** Sebelum teknik pencarian akar, satu kebiasaan dipasang: menyusun seluruh persamaan ke ax² + bx + c = 0 dengan cara menambah, membuka, dan mengumpulkan — tanpa membagi dua sisi dengan variabel apa pun; kebiasaan ini melindungi akar nol yang sering terbuang diam-diam.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun persamaan kuadrat apa pun ke bentuk kanonik tanpa melakukan pembagian yang berisiko.
+- **Poin bahasan:** pindahkan semua suku ke kiri; buka kurung dan sebarkan kuadrat binomial bila ada; gabungkan suku sejenis; mengapa membagi dengan variabel dilarang di langkah nol; bentuk kanonik sebagai bahasa bersama semua teknik berikutnya.
+- **Definisi & notasi:** langkah nol — penyusunan ke kanonik sebelum teknik apa pun; istilah kuadrat binomial (x + p)² memakai identitas Buku 02.
+- **Rumus & prosedur:** prosedur: pindahkan → buka (memakai identitas pangkat 2) → gabungkan → urutkan → verifikasi tidak ada pembagian dengan variabel.
+- **Contoh & latihan:** susun ke kanonik: (x + 3)² = 2x + 5; x(x − 4) = 12; 3x − x² + 6 = 0; (2x − 1)(x + 4) = 3x.
+- **Batas & asumsi:** hasil akhir wajib berbentuk ax² + bx + c = 0 dengan a ≠ 0; bila ternyata a terhapus → persamaan menyusut jadi linear (selesaikan sebagai linear).
+- **Keterkaitan:** memakai identitas Buku 02 dan operasi ekuivalen Bab 1D.
+
+</details>
+
+<details>
+<summary><strong>D. Menebak dan menguji kandidat akar</strong></summary>
+
+**Catatan:** Sebelum ada rumus, kandidat akar kuadrat biasanya ditemukan dengan menebak dari struktur: akar bulat yang kalikan-kuadrat-nya cocok, atau angka kecil yang mudah diuji — dan setiap tebakan tetap wajib melewati uji substitusi resmi; keterampilan ini dipertahankan karena menebak-efisien sering lebih cepat daripada rumus untuk soal-soal berangka sederhana.
+
+**Brief:**
+- **Tujuan:** Pembaca menemukan kandidat akar kuadrat dengan menebak terarah dan memverifikasinya.
+- **Poin bahasan:** menebak dari konstanta (misalnya c = 16 → kandidat ±1, ±2, ±4); menebak dari bentuk (x ± p)²; mengapa kandidat negatif wajib ikut dicoba; uji substitusi sebagai hakim akhir; berhenti menebak bila sudah ketemu semua (kuadrat maksimal dua akar nyata… dua akar menurut pangkat).
+- **Definisi & notasi:** kandidat akar — nilai yang diduga sebelum diverifikasi; uji tetap substitusi balik (Bab 1F).
+- **Rumus & prosedur:** prosedur: baca konstanta → daftar pembaginya (positif dan negatif) → substitusi cepat → yang benar = akar → temukan akar kedua bila kuadrat penuh.
+- **Contoh & latihan:** cari akar tiap persamaan dengan menebak lalu menguji kandidatnya: x² − 7x + 12 = 0; x² − 9 = 0; x² − 5x = 0; periksa daftar kandidat negatif pada x² + 3x + 2 = 0.
+- **Batas & asumsi:** tebak-uji berguna saat akar sederhana; akar yang tidak bulat menunggu teknik Bab 7–8.
+- **Keterkaitan:** verifikasi memakai Bab 1F; pintu ke pemfaktoran Bab 6.
+
+</details>
+
+<details>
+<summary><strong>E. Kasus tanpa akar real dan pagar bilangan kompleks</strong></summary>
+
+**Catatan:** Kasus x² = k dengan k negatif ditutup rapat: tidak ada bilangan real yang jika dikuadratkan negatif, sehingga persamaan seperti x² + 4 = 0 sungguh-sungguh tanpa penyelesaian dalam cakupan buku ini — bukan berarti matematika kehabisan jawaban, hanya berarti jawabannya menunggu di luar pagar yang sudah dipasang sejak Buku 02.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak akar real untuk persamaan kuadrat berdiskriminan negatif dan menyebut tempat jawabannya.
+- **Poin bahasan:** kuadrat bilangan real ≥ 0 → x² = −k (k > 0) mustahil; menyusun ke kanonik lalu membaca bentuk ax² + c = 0; mengapa sekali "sudah dijawab" keliru; rujukan Buku 10 untuk bilangan kompleks; membedakan "tidak ada akar real" dari " salah hitung".
+- **Definisi & notasi:** tanpa akar real — status persamaan yang himpunan penyelesaiannya kosong di R; diskriminan negatif baru diresmikan di Bab 8 (di sini baru dikenali dari kasus x² = k).
+- **Rumus & prosedur:** prosedur: susun kanonik → bila hanya x² dan konstanta → tulis x² = −konstanta → bila kanan negatif → tidak ada akar real → tulis himpunan kosong.
+- **Contoh & latihan:** tentukan status: x² + 16 = 0; 2x² + 18 = 0; x² − 8 = 0 (bandingkan); tulis penyelesaiannya.
+- **Batas & asumsi:** cakupan real; kompleks = Buku 10.
+- **Keterkaitan:** pagar akar negatif Buku 02, kini pada konteks persamaan.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan pintu masuk kuadrat</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian yang menguji seluruh pintu masuk: menyusun kanonik, mengenali tiga kemungkinan jumlah akar, menebak-uji kandidat pada soal berangka, dan menulis himpunan penyelesaian lengkap — bekal minimal sebelum pemfaktoran menjadi senjata utama di bab berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian persamaan kuadrat awal dengan urutan susun-kanonik dan hasil terverifikasi.
+- **Poin bahasan:** urutan tetap: susun → klasifikasi kemungkinan → cari kandidat → uji → tulis himpunan; kasus dua akar, satu akar, dan tanpa akar pada satu rangkaian; kandidat negatif sering terlewat; pemeriksaan tiap akar.
+- **Definisi & notasi:** seluruh istilah Bab 5; himpunan penyelesaian { } tetap format jawaban.
+- **Rumus & prosedur:** prosedur per butir: susun kanonik → tebak kandidat → substitusi → susun himpunan akhir.
+- **Contoh & latihan:** lima butir: (x − 6)(x − 2) = 0 terbuka dulu lalu selesaikan; x² − 4x = 0; x² = 49; x² − 10x + 25 = 0 (akar kembar — tebak); x² + 36 = 0 (statusnya apa).
+- **Batas & asumsi:** seluruh jawaban real; tanpa rumus lengkap dulu — itu urusan Bab 7–8.
+- **Keterkaitan:** menutup Bab 5; Bab 6 memberi teknik pemfaktoran sistematis.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 6: Pemfaktoran sebagai penyelesai</strong></summary>
+
+**Catatan:** Bab ini memasang senjata utama persamaan kuadrat: prinsip hasil kali nol — bila perkalian dua faktor bernilai nol, salah satunya wajib nol — yang mengubah persamaan menjadi dua persamaan kecil yang jauh lebih mudah. Bersamanya, satu kesalahan klasik dipagari sejak awal: membagi dua sisi dengan variabel, yang diam-diam membunuh akar nol.
+
+<details>
+<summary><strong>A. Prinsip hasil kali nol</strong></summary>
+
+**Catatan:** Prinsip kerja diperkenalkan dengan alasan yang bisa dicek langsung: dari sifat bilangan real, perkalian dua bilangan sama dengan nol jika dan hanya jika setidaknya satu faktornya nol — dan persis pada aturan inilah seluruh teknik faktorisasi menjadi penyelesai, bukan sekadar penulis ulang.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai prinsip hasil kali nol untuk menyelesaikan persamaan yang sudah berbentuk perkalian.
+- **Poin bahasan:** jika A · B = 0 → A = 0 atau B = 0; tidak berlaku sebaliknya untuk penjumlahan (a + b = 0 tidak berarti a = 0 atau b = 0); setelah prinsip: dua persamaan sederhana dipecah; mencakup tiga faktor atau lebih; verifikasi semua hasil.
+- **Definisi & notasi:** prinsip hasil kali nol — kaidah dasar pemecahan; faktor — bagian perkalian.
+- **Rumus & prosedur:** rumus: A · B = 0 ⇔ (A = 0 atau B = 0); prosedur: pastikan salah satu faktor = 0 → tulis dua persamaan terpisah → selesaikan masing-masing → gabungkan hasilnya dalam satu himpunan.
+- **Contoh & latihan:** selesaikan (x − 5)(x + 3) = 0; (2x + 1)(x − 7) = 0; (x − 1)(x + 4)(x − 2) = 0 — tulis semua akarnya.
+- **Batas & asumsi:** hanya berlaku pada bentuk perkalian = 0; bentuk lain wajib disusun dulu (Bab 6C–E).
+- **Keterkaitan:** dilengkapi oleh pemfaktoran buku sebelumnya (Bab 19 Buku 02).
+
+</details>
+
+<details>
+<summary><strong>B. Faktor x keluar dan akar yang sering hilang</strong></summary>
+
+**Catatan:** Bentuk bx² + cx = 0 diselesaikan dengan mengeluarkan faktor x — memberi dua akar: nol dan akar dari faktor sisanya; justru karena akar nol inilah subbab memagari kebiasaan keliru membagi dua sisi dengan variabel, langkah yang terlihat ringan tetapi membuang satu jawaban tanpa suara.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan kuadrat tanpa suku konstanta melalui pemfaktoran faktor bersama dan tidak menghilangkan akar nol.
+- **Poin bahasan:** mengeluarkan faktor x: bx² + cx = x(bx + c); prinsip hasil kali nol pada bentuk ini → dua akar; mengapa membagi dua sisi dengan x membuang akar nol; bukti kegagalan dengan angka; menulis dua akar lengkap.
+- **Definisi & notasi:** faktor bersama variabel — dikeluarkan, bukan dibagi (pemfaktoran ≠ pembagian dua sisi); akar nol sah.
+- **Rumus & prosedur:** rumus: bx² + cx = x(bx + c); prosedur: keluarkan faktor bersama → pasang prinsip hasil kali nol → selesaikan tiap faktor → gabungkan akar.
+- **Contoh & latihan:** selesaikan 3x² − 9x = 0; x² + 6x = 0; 2x − x² = 0 (urutkan dulu); jelaskan apa yang hilang bila 3x² − 9x = 0 dibagi x sejak awal.
+- **Batas & asumsi:** bentuk tanpa konstanta atau yang bisa dikeluarkan faktornya; bentuk lengkap → subbab berikutnya.
+- **Keterkaitan:** memakai keluar-faktor Buku 02 Bab 19.
+- **Kesalahan umum:** membagi dua sisi dengan variabel — akar x = 0 terbuang diam-diam dan himpunan penyelesaian jadi tidak lengkap.
+
+</details>
+
+<details>
+<summary><strong>C. Bentuk beda perseksi: x² − k = 0</strong></summary>
+
+**Catatan:** Bentuk tanpa suku tengah ditangani lewat pemfaktoran beda perseksi — dua akar simetris ±√k muncul sekaligus dari satu baris faktorisasi — dan kaidah x² = k dari Bab 5B terbukti sebagai satu hal yang sama dengan cara berbeda.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan bentuk x² − k dengan pemfaktoran beda perseksi dan membandingkannya dengan cara x² = k.
+- **Poin bahasan:** memfaktor x² − k menjadi (x − √k)(x + √k); dua akar simetris; k = bilangan perseksi sempurna maupun bukan; perbandingan hasil dengan cara x² = k di Bab 5; k negatif: tetap pagar real.
+- **Definisi & notasi:** beda perseksi pada konteks kuadrat; akar simetris — berjarak sama dari nol dengan tanda berbeda.
+- **Rumus & prosedur:** rumus: x² − k = (x − √k)(x + √k), k ≥ 0; prosedur: kenali bentuk → faktorkan → prinsip hasil kali nol → dua akar → tulis himpunan.
+- **Contoh & latihan:** selesaikan x² − 25 = 0; 4x² − 49 = 0 (faktor dulu bentuk kuadratnya); x² − 8 = 0 (akar tak bulat — biarkan dalam bentuk akar).
+- **Batas & asumsi:** k ≥ 0 untuk akar real; bentuk dengan suku tengah → subbab berikutnya.
+- **Keterkaitan:** memakai beda perseksi Buku 02 Bab 19A.
+
+</details>
+
+<details>
+<summary><strong>D. Faktorisasi bentuk monik x² + bx + c</strong></summary>
+
+**Catatan:** Jantung faktorisasi: mencari dua bilangan yang jumlah dan hasil kalinya cocok dengan koefisien — kaidah yang didorong langsung oleh bentuk hasil kali (x + p)(x + q), sehingga pencarian bukan tebakan acak melainkan sistem dua syarat yang terbatas; sekaligus ini adalah persiapan tak langsung menuju rumus Viete di Bab 9.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan bentuk x² + bx + c dengan mencari dua bilangan yang memenuhi jumlah dan hasil kali yang dituntut.
+- **Poin bahasan:** dari (x + p)(x + q): p + q = b dan p · q = c — dua syarat yang menuntut satu pasangan bilangan; memeriksa kandidat lewat hasil kali dulu; bentuk dengan tanda negatif: perhatikan tanda p dan q; verifikasi dengan membuka balik.
+- **Definisi & notasi:** bentuk monik — koefisien x² bernilai 1; p dan q — bilangan yang dicari; istilah "jumlah" dan "hasil kali" sebagai dua syarat.
+- **Rumus & prosedur:** rumus: x² + bx + c = (x + p)(x + q) dengan p + q = b, pq = c; prosedur: baca b dan c → cari pasangan hasil kali c → cocokkan jumlahnya → tulis dua faktor → prinsip hasil kali nol.
+- **Contoh & latihan:** faktorkan dan selesaikan: x² + 7x + 12 = 0; x² − x − 6 = 0; x² − 10x + 25 = 0; x² + 4x − 12 = 0.
+- **Batas & asumsi:** hanya bentuk monik dengan akar faktor bilangan; bentuk tak terfaktor dengan bilangan → Bab 7–8.
+- **Keterkaitan:** memakai pola persegi lengkap dan beda perseksi Buku 02 sebagai kasus khusus.
+
+</details>
+
+<details>
+<summary><strong>E. Bentuk ax² + bx + c dengan a ≠ 1</strong></summary>
+
+**Catatan:** Ketika koefisien di depan x² bukan satu, pemfaktoran menjadi soal pembagian terbagi: mencari pembagian konstanta yang cocok untuk kedua faktor linear — teknik yang sedikit lebih menuntut tetapi tetap sistematis, dan selalu ditutup dengan membuka balik untuk memastikan dua faktor benar-benar mengembalikan bentuk awal.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan bentuk ax² + bx + c dengan a ≠ 1 dan memverifikasinya dengan membuka balik.
+- **Poin bahasan:** dugaan bentuk (px + q)(rx + s); syarat: p · r = a dan q · s = c, silang+silang menghasilkan b; menguji pasangan pembagian yang sedikit; membuka balik sebagai hakim akhir; kasus yang ternyata tidak terfaktor rapi di bilangan.
+- **Definisi & notasi:** bentuk non-monik — koefisien x² ≠ 1; pembagian terbagi — membagi a dan c saat mencari pasangan faktor.
+- **Rumus & prosedur:** rumus: ax² + bx + c = (px + q)(rx + s) dengan pr = a, qs = c, ps + qr = b; prosedur: cocokkan pr dengan a → cocokkan qs dengan c → periksa jumlah silang → bila cocok → prinsip hasil kali nol → verifikasi buka-balik.
+- **Contoh & latihan:** faktorkan dan selesaikan: 2x² + 5x + 2 = 0; 3x² − 12 = 0 (faktor bersama dulu); 2x² − 7x + 3 = 0; periksa balik satu hasil faktorisasi.
+- **Batas & asumsi:** a ≠ 0; bila tidak menemukan pasangan dalam bilangan → bentuk ini memerlukan Bab 7–8.
+- **Keterkaitan:** memakai pemfaktoran bertingkat Buku 02 Bab 19C.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif faktorisasi penyelesai</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian yang memaksa keputusan: bentuk mana yang terlebih dulu disusun kanonik, mana yang sudah siap faktor bersama, mana yang menuntut pasangan bilangan, dan mana yang sengaja dibiarkan — satu rangkaian yang menutup metode faktorisasi sebelum metode kedua (melengkapkan persegi) dibuka.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih teknik faktorisasi yang tepat untuk tiap bentuk dan menyelesaikannya sampai himpunan akar lengkap.
+- **Poin bahasan:** alur keputusan: susun kanonik → faktor bersama → bentuk monik/non-monik → prinsip hasil kali nol → verifikasi; kasus sengaja tidak terfaktor (tandai untuk Bab 7–8); akar nol wajib ikut; pemeriksaan semua akar.
+- **Definisi & notasi:** seluruh perangkat Bab 6; alur keputusan sebagai ringkasan.
+- **Rumus & prosedur:** prosedur: petakan bentuk → faktor sesuai pola → prinsip hasil kali nol → uji semua kandidat → tulis himpunan.
+- **Contoh & latihan:** enam butir: x(2x − 9) = 0; 5x² = 5x; 4x² − 9 = 0; x² + 11x + 30 = 0; 6x² + x − 2 = 0; x² + 2x + 5 = 0 (uji kandidat → kenapa gagal → catat untuk bab berikutnya).
+- **Batas & asumsi:** faktorisasi hanya menghasilkan akar bilangan bila faktornya rapi; kegagalan faktor bukan kegagalan persamaan.
+- **Keterkaitan:** menutup Bab 6; Bab 7 menyelesaikan bentuk yang gagal difaktorkan.
+
+</details>
+</details>
