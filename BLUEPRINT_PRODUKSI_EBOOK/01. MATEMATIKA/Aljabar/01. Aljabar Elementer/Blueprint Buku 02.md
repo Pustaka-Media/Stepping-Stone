@@ -1526,3 +1526,209 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 17: Identitas khas pangkat 2</strong></summary>
+
+**Catatan:** Bab ini memasang tiga rumus identitas pangkat dua yang dipakai berulang sepanjang sisa buku — dan nanti di seluruh rangkaian matematika: kuadrat jumlah, kuadrat selisih, serta hubungan keduanya dengan jumlah kuadrat murni. Setiap rumus dibangun dari perkalian segi empat yang bisa diperiksa mata, bukan dari kepercayaan buta pada hafalan.
+
+<details>
+<summary><strong>A. (a + b)² = a² + 2ab + b² — bukti segi empat</strong></summary>
+
+**Catatan:** Rumus pertama dibangun dengan membagi persegi sisi (a+b) menjadi empat daerah berluas a², ab, ab, dan b² — pemeriksaan visual yang membuat suku tengah 2ab mustahil terlupakan, karena dua potongan seluas ab memang ada di sana.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka (a + b)² memakai perkalian segi empat dan menuliskan hasilnya dengan urutan suku yang benar.
+- **Poin bahasan:** membuka dua faktor dengan sifat distributif; asal suku tengah 2ab dari dua produk silang; gambar persegi sisi a+b; membandingkan dengan hasil kalikan biasa; urutan suku bebas tetapi seluruh suku wajib ada.
+- **Definisi & notasi:** identitas pangkat 2 — ekuivalensi simbol yang berlaku untuk semua nilai; rumus: (a + b)² = a² + 2ab + b².
+- **Rumus & prosedur:** rumus: (a + b)² = a² + 2ab + b²; prosedur: kalikan dua faktor satu per satu → kumpulkan suku sejenis → cocokkan dengan rumus.
+- **Contoh & latihan:** buka (x + 3)² dan (2x + 5)², lalu cocokkan hasilnya dengan rumus langsung.
+- **Batas & asumsi:** berlaku untuk semua bilangan dan bentuk aljabar; bukan hanya bilangan konkret.
+- **Keterkaitan:** pengembangan dari sifat distributif buku sebelumnya dan pemangkatan binomial Bab 6.
+
+</details>
+
+<details>
+<summary><strong>B. (a − b)² = a² − 2ab + b² — varian tandanya</strong></summary>
+
+**Catatan:** Varian selisih diturunkan dari varian jumlah dengan mengganti b menjadi −b sekali jalan — teknik substitusi yang memperlihatkan kedua rumus sebetulnya satu, dan tanda positif pada b² kini jelas berasal dari pengalian dua tanda negatif.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka (a − b)² dan menjelaskan posisi tanda pada tiap suku.
+- **Poin bahasan:** substitusi b → −b pada rumus jumlah; dua tanda negatif pada akhir suku b²; suku tengah bernilai negatif; membuktikan ulang dengan perkalian langsung; pola tanda: positif, negatif, positif.
+- **Definisi & notasi:** rumus: (a − b)² = a² − 2ab + b²; b² tanpa tanda di rumus berarti bermakna positif pada posisi akhir.
+- **Rumus & prosedur:** rumus: (a − b)² = a² − 2ab + b²; prosedur: kerjakan sebagai (a + (−b))² → kenali a, −b → jalankan rumus jumlah → rapikan tanda.
+- **Contoh & latihan:** buka (x − 4)² dan (3y − 2)², lalu tunjukkan suku manakah yang bernilai negatif dan mengapa.
+- **Batas & asumsi:** b pada penulisan (a − b)² boleh bilangan apa pun; yang pasti tanda di antara suku sudah terpasang di rumus.
+- **Keterkaitan:** turunan langsung dari rumus Bab 17A.
+
+</details>
+
+<details>
+<summary><strong>C. Hubungan (a+b)², (a−b)², dan a² + b²</strong></summary>
+
+**Catatan:** Tiga bentuk dirajut: bentuk tengah yang hilang ketika a² + b² diminta langsung, serta rumus penghubung (a+b)² − 4ab = (a−b)² — kaitan yang membuat masalah "jumlah dan kali dua bilangan diketahui" bisa dijawab tanpa mencari bilangan itu sendiri.
+
+**Brief:**
+- **Tujuan:** Pembaca memindahkan nilai antara tiga bentuk kuadrat dan memakainya pada soal jumlah-kali.
+- **Poin bahasan:** a² + b² = (a + b)² − 2ab; (a − b)² = (a + b)² − 4ab; soal: bila x + y = 7 dan xy = 12 → cari x² + y²; hubungan kuadrat selisih dan jumlah lewat 4ab; kapan tiap rumus lebih praktis.
+- **Definisi & notasi:** rumus penghubung — turunan aljabar dari Bab 17A–B; istilah "jumlah dan kali" untuk bentuk soal.
+- **Rumus & prosedur:** rumus: a² + b² = (a+b)² − 2ab; (a−b)² = (a+b)² − 4ab; prosedur: kenali data yang diketahui → pilih rumus penghubung → substitusi → hitung.
+- **Contoh & latihan:** jika x + y = 10 dan xy = 21, hitung x² + y²; jika (x + y)² = 49 dan (x − y)² = 9, hitung 4xy.
+- **Batas & asumsi:** seluruh rumus ekuivalensi aljabar, berlaku untuk semua nilai; soal bilangan bulat tidak diwajibkan ada solusi nyata.
+- **Keterkaitan:** memakai Bab 17A–B sebagai bahan dasar.
+
+</details>
+
+<details>
+<summary><strong>D. Hitung cepat kuadrat di sekitar bulat pangbulat</strong></summary>
+
+**Catatan:** Aplikasi langsung: bilangan seperti 99 atau 101 ditulis ulang sebagai (100 − 1) atau (100 + 1), lalu rumus pangkat dua mengerjakan sisanya — menunjukkan identitas bukan sekadar hafalan latihan tetapi alat mempersingkat perhitungan yang dilakukan orang matematis lama.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung kuadrat bilangan dekat pangkat sepuluh memakai identitas tanpa alat hitung.
+- **Poin bahasan:** menulis ulang bilangan sebagai (pangkat sepuluh ± selisih); menjalankan rumus pada kedua bentuk; menyusun hasil angka (ratusan, puluhan, satuan); pemeriksaan kasar dengan estimasi; kapan teknik ini lebih cepat daripada kalikan biasa.
+- **Definisi & notasi:** menulis ulang — ekspresi asli dijabarkan sebagai (100 ± d) atau (1000 ± d) tanpa mengubah nilai; tidak ada simbol baru.
+- **Rumus & prosedur:** rumus: (100 ± d)² = 10000 ± 200d + d²; prosedur: pilih basis → tulis selisih → jalankan identitas → jumlahkan bagian.
+- **Contoh & latihan:** hitung 102², 99², dan 1004² dengan menulis ulang, lalu cocokkan satu di antaranya dengan kalikan biasa.
+- **Batas & asumsi:** teknik berguna pada bilangan dekat pangkat sepuluh/seratus; pada sembarang bilangan tetap memakai perkalian biasa.
+- **Keterkaitan:** penerapan langsung Bab 17A–B.
+
+</details>
+
+<details>
+<summary><strong>E. Mengenali persegi lengkap: dari tiga suku balik ke satu kuadrat</strong></summary>
+
+**Catatan:** Arah berbalik rumus dilatih: memeriksa apakah tiga suku memenuhi pola a², 2ab, b² lalu menyatukannya kembali menjadi (a ± b)² — keterampilan yang menjadi gerbang pemfaktoran bentuk persegi lengkap dan kunci mengevaluasi akar dari kuadrat penjumlahan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali bentuk persegi lengkap pada trinomial dan menyatukannya menjadi kuadrat binomial.
+- **Poin bahasan:** syarat dua suku ujung sempurna dan suku tengah tepat dua kali akar keduanya; langkah menentukan a dan b dari ujung; memeriksa tanda suku tengah → memilih varian jumlah/selisih; mengapa bentuk ini disebut persegi lengkap; kaitan dengan evaluasi akar dari trinomial persegi lengkap.
+- **Definisi & notasi:** persegi lengkap — trinomial a² ± 2ab + b²; proses: menyatukan tiga suku menjadi (a ± b)².
+- **Rumus & prosedur:** rumus: a² + 2ab + b² = (a + b)² dan a² − 2ab + b² = (a − b)²; prosedur: periksa ujung → hitung 2√a²√b² → cocokkan suku tengah → tulis sebagai (a ± b)².
+- **Contoh & latihan:** satukan x² + 6x + 9, 4y² − 12y + 9, dan 9m² + 30m + 25 menjadi kuadrat binomial; lalu nilai √(x² + 2xy + y²) untuk x, y ≥ 0.
+- **Batas & asumsi:** hanya tiga suku yang pola lengkapnya terpenuhi; tiga suku tanpa pola tetap dibiarkan.
+- **Keterkaitan:** arah balik Bab 17A–B; menjadi bahan pemfaktoran Bab 19.
+
+</details>
+
+<details>
+<summary><strong>F. Kesalahan umum pada identitas pangkat 2</strong></summary>
+
+**Catatan:** Bab ditutup dengan kesalahan paling ikonik di seluruh aljabar elementer: (a + b)² = a² + b² — hasil pemangkatan otomatis yang menghapus suku tengah. Bersamanya, dua kerabat lebih halus dicatat: lupa faktor 2 dan salah tanda pada varian selisih — semuanya tertangkap oleh membuka-balik perkalian.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak tiga klaim salah pada pangkat binomial dan membetulkannya dengan membuka-balik.
+- **Poin bahasan:** (a+b)² ≠ a²+b² (dua suku silang ab memang ada); (a−b)² ≠ a²−b²; lupa faktor 2 pada suku tengah; pemeriksaan dengan membuka dua faktor satu per satu; nilai angka memperlihatkan kegagalan.
+- **Definisi & notasi:** membuka-balik — mengalikan dua faktor untuk verifikasi; tidak ada istilah baru.
+- **Rumus & prosedur:** prosedur perbaikan: buka dua faktor → bandingkan dengan klaim → temukan suku yang hilang/salah → tulis dengan rumus benar.
+- **Contoh & latihan:** nilai benar/salah: (5 + 3)² = 5² + 3²; (x − 7)² = x² − 49; (2 + y)² = 4 + 2y + y² — kerjakan masing-masing dengan angka atau membuka-balik.
+- **Batas & asumsi:** klaim diuji dengan substitusi maupun perkalian; dua metode sepakat = kesimpulan kuat.
+- **Keterkaitan:** pasangan pagar Bab 11E, kini pada pangkat binomial.
+- **Kesalahan umum:** memangkatkan tiap suku di dalam kurung seolah rumus pangkat berlaku sebar pada penjumlahan — persis seperti pagar pangkat pecahan Bab 7F.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 18: Identitas khas pangkat 3</strong></summary>
+
+**Catatan:** Bab ini melanjutkan keluarga identitas ke pangkat tiga: pembukaan binomial pangkat tiga dan pemecahan bentuk jumlah/selisih kubik. Strukturnya sengaja meniru Bab 17 — dibuka, diberi rumus, dihubungkan, lalu ditutup dengan pagar yang sama: yang disebarkan adalah perkalian, bukan kuadrat/akar terhadap penjumlahan.
+
+<details>
+<summary><strong>A. Membuka (a + b)³: empat potongan yang teratur</strong></summary>
+
+**Catatan:** Pembukaan pangkat tiga dibangun dari perkalian bertahap: (a+b)² dari bab sebelumnya dikalikan (a+b) sekali lagi, menghasilkan empat suku dengan koefisien 1, 3, 3, 1 — pola yang muncul dari perhitungan, bukan dari kebetulan, dan mudah diperiksa dengan kasus angka.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka (a + b)³ dengan dua langkah perkalian dan menuliskan empat sukunya.
+- **Poin bahasan:** (a+b)³ = (a+b)²·(a+b); menyelesaikan perkalian tiga faktor bertahap; mengumpulkan suku sejenis; pola koefisien 1, 3, 3, 1; pemeriksaan dengan a = b = 1.
+- **Definisi & notasi:** rumus: (a + b)³ = a³ + 3a²b + 3ab² + b³; istilah binomial pangkat tiga.
+- **Rumus & prosedur:** rumus: (a + b)³ = a³ + 3a²b + 3ab² + b³; prosedur: kuadratkan dulu → kalikan hasilnya dengan (a+b) → kumpulkan suku → cocokkan rumus.
+- **Contoh & latihan:** buka (x + 2)³, lalu uji rumus pada a = 1, b = 1 dengan menghitung 2³ langsung.
+- **Batas & asumsi:** berlaku untuk semua nilai; koefisien dari pengalian pasti, bukan tebakan.
+- **Keterkaitan:** pembangunan dari identitas Bab 17A.
+
+</details>
+
+<details>
+<summary><strong>B. (a − b)³: varian tanda berselang</strong></summary>
+
+**Catatan:** Varian selisih diturunkan sekali lagi dengan substitusi −b: pola tanda + − + − muncul otomatis dari pengalian, dan subbab melatih membaca pola tanda ini dari rumus — bukan menghafalnya terpisah sebagai rumus kedua.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka (a − b)³ dan menjelaskan pola tanda pada empat sukunya.
+- **Poin bahasan:** substitusi b → −b pada rumus jumlah; pola tanda +, −, +, − untuk suku; suku b³ bernilai negatif; membaca posisi tanda dari rumus; verifikasi dengan angka.
+- **Definisi & notasi:** rumus: (a − b)³ = a³ − 3a²b + 3ab² − b³; pola tanda — urutan tanda pada suku berurutan.
+- **Rumus & prosedur:** rumus: (a − b)³ = a³ − 3a²b + 3ab² − b³; prosedur: kerjakan sebagai (a + (−b))³ → substitusi → rapikan tanda per suku → cocokkan pola.
+- **Contoh & latihan:** buka (y − 3)³ dan (2x − 1)³, lalu sebutkan suku manakah yang bernilai negatif.
+- **Batas & asumsi:** pola tanda hanya berlaku pada urutan rumus ini; pada perpangkatan eksponen biasa (Bab 3–4) tidak ada pola berselang.
+- **Keterkaitan:** paralel Bab 17B.
+
+</details>
+
+<details>
+<summary><strong>C. a³ − b³ = (a − b)(a² + ab + b²)</strong></summary>
+
+**Catatan:** Pemecahan selisih kubik dibangun sebagai fakta pembagian: a³ − b³ habis dibagi (a − b), dan faktor keduanya ditulis lengkap dengan tandanya — pola tanda di faktor kedua (positif semua) sering tertukar dengan varian jumlah, sehingga subbab mengikatnya lewat konstruksi, bukan hafalan kosong.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai rumus pemecahan selisih kubik pada dua arah dan mengingat pola tandanya.
+- **Poin bahasan:** mengapa (a − b) menjadi faktor (uji a = b → hasil 0); faktor kedua a² + ab + b²; dua arah rumus; memakai pada angka untuk menghitung cepat; menghubungkan dengan pangkat pecahan bila perlu.
+- **Definisi & notasi:** pemecahan selisih kubik — menulis beda dua kubik sebagai perkalian dua faktor; rumus: a³ − b³ = (a − b)(a² + ab + b²).
+- **Rumus & prosedur:** rumus: a³ − b³ = (a − b)(a² + ab + b²); prosedur: kenali pola beda kubik → tentukan a dan b → susun dua faktor → verifikasi kalikan balik.
+- **Contoh & latihan:** pecah 8x³ − 27 menjadi dua faktor; kalikan balik satu hasil pemecahan untuk memastikan; hitung 10³ − 9³ lewat pemecahan.
+- **Batas & asumsi:** pola berlaku pada bentuk beda dua kubik murni; suku tengah selalu positif pada rumus ini.
+- **Keterkaitan:** disusun dari sifat pembagian pangkat Bab 5 dan identitas Bab 17.
+
+</details>
+
+<details>
+<summary><strong>D. a³ + b³ = (a + b)(a² − ab + b²)</strong></summary>
+
+**Catatan:** Varian jumlah kubik diturunkan dari varian selisih dengan mengganti b menjadi −b — teknik substitusi yang sama seperti Bab 17B — sehingga pola tanda di faktor kedua (negatif di tengah) terlihat sebagai konsekuensi, bukan fakta terpisah yang harus dihafal berdua.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai rumus pemecahan jumlah kubik dan menjelaskan asal tanda negatif di faktor keduanya.
+- **Poin bahasan:** substitusi pada rumus beda kubik; a³ + b³ = (a + b)(a² − ab + b²); uji a = −b → hasil 0 (faktor a + b); dua arah rumus; membandingkan pola tanda dua varian.
+- **Definisi & notasi:** pemecahan jumlah kubik; rumus: a³ + b³ = (a + b)(a² − ab + b²); pola tanda: faktor kedua bercelah positif–negatif–positif.
+- **Rumus & prosedur:** rumus: a³ + b³ = (a + b)(a² − ab + b²); prosedur: kenali pola jumlah kubik → tentukan a dan b → susun faktor → verifikasi kalikan balik.
+- **Contoh & latihan:** pecah 27y³ + 64 menjadi dua faktor; kalikan balik untuk memastikan; bandingkan pola tanda hasilnya dengan Bab 18C.
+- **Batas & asumsi:** hanya jumlah dua kubik murni; bentuk campuran lain → pemfaktoran Bab 19.
+- **Keterkaitan:** turunan Bab 18C dengan teknik substitusi Bab 17B.
+
+</details>
+
+<details>
+<summary><strong>E. Aplikasi: penghitungan cepat dan penyederhanaan</strong></summary>
+
+**Catatan:** Rumus-rumus pangkat tiga dipakai dalam dua arah pekerjaan nyata: menghitung kuadrat kubik bilangan dekat pangkat bulat, serta memperpendek pecahan yang faktor kubiknya saling membatalkan — memperlihatkan identitas kubik sebagai alat, bukan sebagai tujuan hafalan.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai identitas pangkat tiga untuk perhitungan cepat dan penyederhanaan pecahan.
+- **Poin bahasan:** menulis 99³ sebagai (100 − 1)³ lalu menjalankan rumus; memperpendek pecahan yang pembilang/penyebutnya bentuk kubik; mengenali a³ ± b³ dari bentuk angka; langkah kerja yang dicatat.
+- **Definisi & notasi:** seluruh rumus Bab 18A–D; penulisan ulang bilangan memakai teknik Bab 17D.
+- **Rumus & prosedur:** prosedur: tulis ulang bilangan/faktor → cocokkan dengan pola rumus → jalankan identitas → sederhanakan hasil.
+- **Contoh & latihan:** hitung 101³ dengan menulis ulang sebagai (100 + 1)³; periksa apakah pembilang (x³ + 8) cocok dengan pola jumlah kubik lalu sederhanakan pecahannya bila polanya terpenuhi; dan hitung 8³ − 6³ lewat rumus.
+- **Batas & asumsi:** penyederhanaan berlaku bila pola kubik benar terpenuhi; pembagian di dalam soal diasumsikan tidak nol.
+- **Keterkaitan:** memakai seluruh Bab 18A–D.
+
+</details>
+
+<details>
+<summary><strong>F. Kesalahan umum pada identitas pangkat 3</strong></summary>
+
+**Catatan:** Bab ditutup dengan pagar sejajar Bab 17F: a³ + b³ ≠ (a + b)³ — potongan tengah 3a²b dan 3ab² nyata dan harus dibayar. Bersamanya, kesalahan menukar tanda antara kedua rumus pemecahan kubik dicatat, sekaligus kekeliruan menganggap akar ke-tiga menyebar ke penjumlahan.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak tiga klaim salah pada pangkat dan pemecahan kubik serta membetulkannya dengan rumus.
+- **Poin bahasan:** a³ + b³ ≠ (a+b)³ (kurang 3a²b + 3ab²); menukar pola tanda antara pemecahan beda dan jumlah kubik; ∛(a + b) ≠ ∛a + ∛b (pagar akar Bab 11E); pemeriksaan dengan angka dan kalikan-balik.
+- **Definisi & notasi:** kalikan-balik — verifikasi pemecahan; pagar akar dan pagar pangkat disebut ulang dengan rujukan babnya.
+- **Rumus & prosedur:** prosedur: uji klaim dengan angka → bila gagal → buka/perluas dengan rumus → bandingkan suku yang hilang → tulis koreksinya.
+- **Contoh & latihan:** nilai benar/salah: 2³ + 3³ = 5³; x³ − y³ = (x − y)³; ∛(1 + 7) = 1 + 2 — kerjakan masing-masing dan tulis jawaban benarnya.
+- **Batas & asumsi:** pemeriksaan angka menggugurkan klaim; klaim generik perlu pembuktian, bukan satu contoh.
+- **Keterkaitan:** pagar paralel Bab 7F dan Bab 17F.
+- **Kesalahan umum:** memangkatkan tiap suku di dalam kurung ke pangkat tiga — akar dan pangkat tidak pernah sebar ke penjumlahan.
+
+</details>
+</details>
