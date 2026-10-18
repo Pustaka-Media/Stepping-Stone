@@ -1163,3 +1163,223 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 13: Strategi menemukan akar: uji, turun derajat, data parsial</strong></summary>
+
+**Catatan:** Semua alat pencari-akar kini berbaris dalam satu bab strategi: ketika soal tidak menyodorkan akar siap pakai, yang menentukan keberhasilan adalah PEMILIHAN pintu masuk — pola koefisien, kandidat kecil, data akar parsial, atau syarat parameter — dan subbab-subbab berikut mengelompokkan keempat pintu itu beserta urutan penyelesaiannya masing-masing.
+
+<details>
+<summary><strong>A. Membaca soal: memilih pintu masuk</strong></summary>
+
+**Catatan:** Sebelum menguji satu angka pun, bentuk soal dibaca ke dalam empat pintu masuk: ada pola koefisien (jumlah nol, tanda berselang) → uji cepat; ada daftar kandidat wajib → teorema akar rasional; ada data akar parsial → pembagian langsung; ada parameter → P(c) = 0; pilihan yang tepat memangkas separuh kerja, pilihan yang salah membuat butir sederhana terasa berputar-putar.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih pintu masuk yang tepat untuk menemukan akar berdasarkan ciri soal.
+- **Poin bahasan:** ciri → pintu: jumlah koefisien nol → x = 1; tanda berselang → tanpa akar positif (pemandu urutan); tanpa pola → daftar kandidat (Bab 12); keterangan "akar 2 diketahui" → sintetis langsung; parameter → teorema faktor; gabungan pintu: pola untuk memangkas daftar; mencatat pintu yang dipakai pada catatan kerja (bila macet, ganti pintu).
+- **Definisi & notasi:** pintu masuk pencarian akar; peta keputusan (versi akar).
+- **Rumus & prosedur:** prosedur: baca ciri → cocokkan ke empat pintu → jalankan → bila gagal → pindah pintu berikutnya → tutup dengan kriteria berhenti Bab 11D.
+- **Contoh & latihan:** tentukan pintu masuk (belum menyelesaikan penuh): x³ + 2x² − 5x + 6 (perhatikan jumlah koefisiennya); 4x³ − 4x² − 7x − 3 (mulai dari daftar kandidat); x³ − 5x² + 10x − 8 dengan keterangan (x − 2)² faktor; x³ + ax² − 4x + b dengan dua akar diketahui.
+- **Batas & asumsi:** seluruh pintu sudah diajarkan di Bab 6–12; kunci memilih ada di ciri soal, bukan di hafalan.
+- **Keterkaitan:** merangkum Bab 6–12 menjadi satu peta.
+
+</details>
+
+<details>
+<summary><strong>B. Masalah parameter: menjadikan akar sebagai syarat</strong></summary>
+
+**Catatan:** Ketika pertanyaannya parameter dan pemberitahuannya "x = c adalah akar", seluruh masalah langsung menyusut menjadi satu substitusi: P(c) = 0 — dan karena di sisi lain c muncul sebagai faktor yang diketahui, subbab melatih dua jalur penulisan syarat yang sama-sama sah: substitusi nilai, atau ekstraksi faktor.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan parameter polinomial dari syarat keberadaan akar tertentu.
+- **Poin bahasan:** syarat "c akar P" ⇔ P(c) = 0 (teorema faktor); substitusi langsung → persamaan parameter → selesaikan; jalur alternatif: bagi P dengan (x − c) → parameter diidentifikasi dari hasil bagi; kasus dua syarat → dua persamaan (sistem parameter Bab 2B); memverifikasi: substitusikan kembali parameter hasil; kasus parameter pada pangkat (kaitkan syarat derajat Bab 2C).
+- **Definisi & notasi:** syarat keberadaan akar; parameter penyeimbang.
+- **Rumus & prosedur:** prosedur: tulis P(c) = 0 → masukkan c → kumpulkan parameter → selesaikan → verifikasi substitusi ulang.
+- **Contoh & latihan:** tentukan parameter: P(x) = x³ + kx² − 4x + 6 dengan P(−1) = 0; P(x) = ax² − 3x + 4 memiliki akar x = 2; P(x) = x³ − 4x + m dengan (x − 2) faktor; bila (x − 1) dan (x + 3) keduanya faktor dari x³ + ax² + bx − 3, cari a dan b.
+- **Batas & asumsi:** "merupakan akar" selalu berarti P(c) = 0 (bukan P(c) ≠ 0); parameter real.
+- **Keterkaitan:** memakai Bab 6A–C dan Bab 2B.
+
+</details>
+
+<details>
+<summary><strong>C. Data akar parsial: bagi, lalu tangani sisa</strong></summary>
+
+**Catatan:** Soal sering memberi sebagian akar saja — dan kuncinya jumlah akar: derajat n berarti n pengulangan akar (Bab 7D), sehingga k faktor yang diketahui memakan k slot, dan sisanya diserahkan pada pembagian bertahap sampai tersisa faktor yang bisa dibaca langsung.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan faktorisasi dari sebagian akar yang diketahui dan menghitung sisa akar yang belum.
+- **Poin bahasan:** siapkan daftar: total slot = derajat; k faktor diketahui → k slot terpakai; bagi satu per satu (hasil bagi menyusut) → sisa akhir berderajat kecil; sisa kuadrat → rumus/diskriminan; jumlah sisa akar = derajat − k − (berpengulangan dihitung sesuai pangkat); konsistensi wajib: pangkat faktor + sisa = derajat awal; menutup butir: semua akar nyata terdaftar atau sisa dinyatakan tak terfaktor.
+- **Definisi & notasi:** data akar parsial; slot akar; pembagian bertahap.
+- **Rumus & prosedur:** prosedur: daftar slot → sintetis tiap akar diketahui → tangani sisa → rekap jumlah → cocokkan derajat.
+- **Contoh & latihan:** lengkapi: derajat 4 dengan (x − 1) dan (x + 2) faktor → faktorkan penuh; derajat 3 dengan dua akar nyata 1 dan 3 → akar ketiganya tanpa kandidat ulang (pakai Vieta atau bagi); P(x) = x⁴ − 3x³ + … dengan dua akar diberikan — jalankan langkah pertama.
+- **Batas & asumsi:** data benar (konsisten derajat); bila data melampaui derajat → kontradiksi, tandai.
+- **Keterkaitan:** memakai Bab 6E dan Bab 7D.
+
+</details>
+
+<details>
+<summary><strong>D. Akar ganda dalam data: menghitung pangkat dengan benar</strong></summary>
+
+**Catatan:** Data "x = 2 adalah akar" tidak menyatakan pangkatnya — dan kesimpulan pangkat ganda hanya sah setelah pembagian ganda membuktikannya; subbab memisahkan tiga lapis pengetahuan: akar ada (satu uji), pangkat berapa (uji ulang pada hasil bagi), dan sisa akar tersisa (slot total dikurangi seluruh pengulangan).
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan pangkat akar dari data parsial dan menghitung sisa akar konsisten.
+- **Poin bahasan:** satu uji sukses hanya menjamin pangkat ≥ 1; pembagian ganda menentukan pangkat tepat (Bab 11B); perhitungan slot: derajat = Σ pangkat akar nyata + akar sisa; kesalahan menghitung akar berpangkat sebagai satu; menutup dengan daftar lengkap beserta multiplicities; kasus pangkat maksimal: derajat k dengan k akar sama → bentuk a(x − c)ᵏ (cocokkan dengan Vieta bila perlu).
+- **Definisi & notasi:** pangkat terbukti vs pangkat dugaan; rekap akhir berpengulangan.
+- **Rumus & prosedur:** prosedur: uji akar → bagi → uji hasil bagi → ulangi sampai gagal → hitung pangkat → sisakan slot → tutup sisa.
+- **Contoh & latihan:** dari data "x = 2 akar" pada x⁴ − 6x³ + 12x² − 8x: buktikan pangkatnya dan tulis faktorisasi penuh; derajat 5 dengan akar −1 berpangkat 2 dan akar 4 → berapa slot tersisa dan apa bentuk faktor terakhir.
+- **Batas & asumsi:** hanya klaim pangkat yang terbukti pembagian yang ditulis.
+- **Keterkaitan:** menggabungkan Bab 11B dengan Bab 13C.
+
+</details>
+
+<details>
+<summary><strong>E. Trik urutan dan penghematan uji</strong></summary>
+
+**Catatan:** Pencarian yang rapi menyimpan waktu lewat tiga kebiasaan kecil: mulai dari kandidat dengan pembilang/penyebut terkecil, memanfaatkan pola tanda untuk melewatkan setengah daftar secara sah, dan SEGERA beralih ke rumus ketika tersisa kuadrat — bukan terus menguji kandidat yang mustahil menolong.
+
+**Brief:**
+- **Tujuan:** Pembaca mengefisienkan pencarian akar dengan urutan uji dan pengamatan pola yang sah.
+- **Poin bahasan:** urutan uji yang disarankan: ±1 → ±2 → sisanya menurut besar; pola tanda berselang → kandidat positif boleh ditunda (bukan dihapus); jumlah koefisien nol → uji x = 1 lebih dulu; deteksi sisa-kuadrat → berhenti uji, pakai rumus; menghitung berapa kandidat tersisa sebelum mulai (untuk memastikan daftar habis = simpulan); menjaga catatan uji agar tidak mengulang.
+- **Definisi & notasi:** urutan uji efisien; titik alih ke rumus.
+- **Rumus & prosedur:** prosedur: susun daftar → terapkan pola tanda → uji berurutan → alih ke rumus bila sisa kuadrat → simpulkan.
+- **Contoh & latihan:** hematkan pencarian: x³ − 2x² − 5x + 6 (pola mana yang menolong lebih dulu); 3x³ − 4x² + 6x − 8 (kelompokkan dulu boleh — bandingkan jumlah uji); 2x³ + 9x² + 12x + 5 (semua tanda positif — apa artinya untuk urutan uji).
+- **Batas & asumsi:** penghematan hanya mempercepat; daftar tetap dinyatakan habis untuk simpulan tanpa-akar-rasional.
+- **Keterkaitan:** pendalaman Bab 12C–D.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan strategi rangkap</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir yang seluruhnya dimulai dari pertanyaan yang sama — "pintu mana yang kau pakai" — lalu dikerjakan sampai daftar akar lengkap: enam butir ini adalah latihan memilih, bukan sekadar mengerjakan.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih pintu masuk dan menuntaskan enam soal akar dengan langkah paling pendek.
+- **Poin bahasan:** tiap butir wajib dibuka dengan sebutan pintu masuk + alasannya; rangkaian kerja: pintu → temuan awal → putaran bagi → sisa kuadrat/rumus → rekap derajat → verifikasi; kasus parameter di tengah; kasus data parsial dengan pangkat ganda; kasus tanpa akar rasional (tulis simpulan amannya); verifikasi akhir: kembalikan hasil kali (derajat + pimpinan + satu titik).
+- **Definisi & notasi:** seluruh peta Bab 13; kriteria selesai: pintu tepat + rekap derajat cocok + verifikasi.
+- **Rumus & prosedur:** prosedur per butir: pilih pintu → jalankan alur → rekap → verifikasi.
+- **Contoh & latihan:** enam butir: (1) x³ + 6x² + 11x + 6 (kenali pola koefisiennya lebih dulu); (2) x³ + ax² + bx + 5 dengan −1 akar ganda → tentukan a dan b; (3) derajat 4, akar 1 dan −1 berpangkat masing-masing 1, sisanya dua akar sama → bentuk akarnya; (4) 2x³ − x² − 10x + 5 (grouping atau daftar kandidat — pilih satu); (5) x⁴ − 2x³ − 7x² + 4x + 12 (mulai dari ±1, lalu lanjutkan kandidat berikutnya); (6) dengan (x + 1)² faktor dari x⁴ + 2x³ − 5x² + kx + m dan satu data tambahan → k dan m.
+- **Batas & asumsi:** seluruh butir dapat diselesaikan dengan alat Bab 6–13; non-real ditunda ke Bab 16–17.
+- **Keterkaitan:** menutup pencarian akar nyata; Bab 14 membangun tempat tinggal bagi akar yang tersisa.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 14: Bilangan kompleks: konstruksi dan operasi</strong></summary>
+
+**Catatan:** Sampai di sini, x² + 1 = 0 selalu ditutup dengan "tanpa akar nyata" — bab ini membukanya: satu benda baru diperkenalkan, i dengan sifat i² = −1, lalu seluruh operasi aritmetika dibangun di atasnya sampai bentuk a + bi bisa dijumlahkan, dikurangkan, dan dikalikan seperti bilangan biasa; inilah panggung tempat teorema dasar polinomial akan berdiri.
+
+<details>
+<summary><strong>A. Mengapa real tidak cukup</strong></summary>
+
+**Catatan:** Kebutuhan diperluas dimulai dari kenyataan paling sederhana: tidak ada bilangan nyata yang jika dikuadratkan menjadi −1, tetapi persamaan x² + 1 = 0 tetap ditulis sah — dan ketika satu bilangan baru didefinisikan sebagai solusinya, seluruh aritmetika harus dibangun ulang di atas definisi itu, bukan diimpor begitu saja.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan asal usul bilangan kompleks dari persamaan yang tak terpecah di real.
+- **Poin bahasan:** bukti singkat tak-mungkin di real: kuadrat real ≥ 0; definisi yang diusulkan: satu benda i dengan i² = −1; kehati-hatian: i bukan akar real, dan x² + 1 = 0 di atas real tetap tanpa penyelesaian — i menambah DOMAIN, bukan menemukan akar real; lingkup pembangunan baru: a + bi dengan a, b real; batas yang dijaga: bilangan kompleks TIDAK punya urutan lebih besar-kurang (Bab 14C menegaskan).
+- **Definisi & notasi:** unit imajiner i (i² = −1); perluasan bilangan real.
+- **Rumus & prosedur:** rumus: i² = −1; i³ = −i; i⁴ = 1 (siklus dipakai berulang); prosedur penulisan: semua bentuk akhir → a + bi.
+- **Contoh & latihan:** sebutkan mengapa tak ada real dengan kuadrat −1; hitung: i⁵, i⁷, i^(10) (pakai siklus empat); tentukan mana yang terdefinisi sebagai bilangan baru: 3 + 2i, √−4 (tulis dalam bentuk baru).
+- **Batas & asumsi:** a dan b selalu real; kuadrat akar negatif ditulis 2i (bukan +2i salah tanda).
+- **Keterkaitan:** memenuhi syarat teorema dasar Bab 16.
+
+</details>
+
+<details>
+<summary><strong>B. Bentuk a + bi dan bagian-bagiannya</strong></summary>
+
+**Catatan:** Setiap bilangan kompleks ditulis dalam satu bentuk baku a + bi — dengan nama bagian yang tidak boleh tertukar: a bagian real dan b bagian imaginer murni (b, bukan bi) — dan seluruh operasi berikutnya hanyalah permainan menata dua bagian ini.
+
+**Brief:**
+- **Tujuan:** Pembaca menulis bilangan kompleks dalam bentuk standar dan menyebutkan bagiannya.
+- **Poin bahasan:** bentuk: z = a + bi; bagian real Re z = a; bagian imaginer Im z = b (sebuah bilangan real, bukan bi); kasus murni: bi (a = 0), real (b = 0); menyederhanakan √−9 menjadi 3i; menata ekspresi menjadi a + bi (langkah dasar seluruh bab); bilangan kompleks identik bila kedua bagiannya sama (subbab C).
+- **Definisi & notasi:** bentuk standar a + bi; bagian real / bagian imaginer.
+- **Rumus & prosedur:** prosedur: keluarkan i dari semua akar negatif → kelompokkan bagian real dan imaginer → tulis a + bi.
+- **Contoh & latihan:** tulis dalam bentuk a + bi: 4 − √−25; (3i)(2i); −7 + √−16; sebutkan Re dan Im dari z = −5 + 2i; ubah (2 + 3i) + (6 − i) menjadi satu bentuk.
+- **Batas & asumsi:** akar negatif hanya di bawah radikal konstanta; bentuk akhir selalu a + bi.
+- **Keterkaitan:** bekal operasi Bab 14D–E.
+- **Kesalahan umum:** menyebut bagian imaginer bilangan z = a + bi sebagai "bi" — yang benar Im z = b (bilangan real itu sendiri); saat mencari parameter dari kesetaraan, 2yi = 4i dibandingkan lewat b = 4 → y = 2, bukan membandingkan 2y dengan 4i.
+
+</details>
+
+<details>
+<summary><strong>C. Kesetaraan dan sifat tidak-urut</strong></summary>
+
+**Catatan:** Dua aturan dasar dipasang di sini supaya tidak salah di kemudian hari: dua bilangan kompleks sama KALAU DAN HANYA KALAU bagian real dan imaginer masing-masing sama; dan bilangan kompleks TIDAK bisa dibandingkan lebih besar-kurangnya — "5 + 2i lebih besar dari 3 + 4i" bukan pernyataan yang sah, hanya nilai mutlaknya yang masih bisa dibandingkan (Bab 15).
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan kesetaraan bilangan kompleks dan menghindari perbandingan urutan yang tak sah.
+- **Poin bahasan:** aturan kesetaraan: a + bi = c + di ⇔ a = c dan b = d; menemukan parameter dari kesetaraan (pencocokan koefisien versi kompleks — lanjutan Bab 2B); mengapa urutan tidak bisa didefinisikan konsisten dengan aritmetikanya (ringan, sebagai fakta baku); akibat: tidak ada "x > 5" pada variabel kompleks — pertidaksamaan buku ini tetap nyata; memakai |z| bila pembanding justru diperlukan.
+- **Definisi & notasi:** kesetaraan kompleks; sifat tidak-urut; domain pertidaksamaan tetap real.
+- **Rumus & prosedur:** rumus: a + bi = c + di ⇔ (a = c ∧ b = d); prosedur: samakan bagian real dengan real, imaginer dengan imaginer → parameter.
+- **Contoh & latihan:** tentukan x dan y: (3x − 1) + 2yi = 7 + 4i; sebutkan mengapa 3 + 4i tidak dapat dinyatakan lebih besar dari 2 + 5i; cari seluruh bilangan z = a + bi dengan sifat z = −z.
+- **Batas & asumsi:** kesetaraan hanya alat yang sah di sini; pembanding besar-kecil → lewat modulus.
+- **Keterkaitan:** menutup fondasi sebelum operasi.
+
+</details>
+
+<details>
+<summary><strong>D. Penjumlahan dan pengurangan</strong></summary>
+
+**Catatan:** Operasi pertama pada bilangan kompleks tidak menyentuh i sama sekali: bagian real dijumlah dengan bagian real, bagian imaginer dengan bagian imaginer — hukum dua-kolom ini membuat kompleks terasa persis seperti menata pasangan bilangan biasa, asalkan penulisan selalu berbentuk a + bi terlebih dulu.
+
+**Brief:**
+- **Tujuan:** Pembaca menjumlahkan dan mengurangkan bilangan kompleks dengan mengelompokkan per bagian.
+- **Poin bahasan:** (a + bi) ± (c + di) = (a ± c) + (b ± d)i; syarat: kedua suku sudah bentuk a + bi; pengurangan: sebar minus ke seluruh suku kanan (kaidah lama tetap!); kasus suku imaginer habis → hasil real; komutatif dan asosiatif tetap berlaku; menyederhanakan bentuk yang belum rapi lebih dulu.
+- **Definisi & notasi:** penjumlahan kompleks — dua kolom terpisah.
+- **Rumus & prosedur:** rumus: (a + bi) + (c + di) = (a + c) + (b + d)i; prosedur: tulis bentuk standar → kelompokkan real dan imaginer → susun hasil a + bi.
+- **Contoh & latihan:** hitung: (3 + 2i) + (5 − 7i); (4 − i) − (2 + 3i); (6 + i) − 6 − i (hasilnya apa — uji kelengkapan); (2 + i) + (3 − i) + (−5 + 4i).
+- **Batas & asumsi:** belum ada perkalian di sini; seluruh bentuk akhir a + bi.
+- **Keterkaitan:** operasi dasar Bab 3 dipetakan ulang ke dua kolom.
+
+</details>
+
+<details>
+<summary><strong>E. Perkalian dan kuadrat unit imajiner</strong></summary>
+
+**Catatan:** Perkalian kompleks memakai distributif lama, tetapi seluruh keunikannya berpusat pada satu langkah: setiap kali i × i muncul, ia berubah menjadi −1 — dan begitu disadari, (a + bi)(c + di) selalu runtuh ke bentuk real + imaginer yang rapi tanpa aturan tambahan apa pun.
+
+**Brief:**
+- **Tujuan:** Pembaca mengalikan dua bilangan kompleks sampai bentuk a + bi yang benar.
+- **Poin bahasan:** distributif empat suku; substitusi i² = −1 pada langkah akhir; rumus lengkap: (a + bi)(c + di) = (ac − bd) + (ad + bc)i; kasus murni: (bi)(di) = −bd real; kasus (a + bi)(a − bi) → nyata (pengantar konjugat Bab 15); kuadrat bentuk: (a + bi)² = (a² − b²) + 2abi; pemeriksaan: perkalian dua bagian dulu dengan jalur distributif.
+- **Definisi & notasi:** perkalian kompleks; substitusi i² = −1.
+- **Rumus & prosedur:** rumus: (a + bi)(c + di) = (ac − bd) + (ad + bc)i; prosedur: sebar empat suku → gabungkan i² jadi −1 → kelompokkan dua bagian → a + bi.
+- **Contoh & latihan:** hitung: (2 + 3i)(4 − i); (3i)(−2i); (1 + i)²; (5 − 2i)(5 + 2i) (hasilnya nyata — catat sifatnya); cari bentuk z = a + bi dengan z² bernilai real (bagian imaginer mana yang harus hilang).
+- **Batas & asumsi:** koefisien real; pembagian → Bab 15.
+- **Keterkaitan:** memakai distributif Bab 4B.
+
+</details>
+
+<details>
+<summary><strong>F. Ekspresi campuran dan siklus pangkat</strong></summary>
+
+**Catatan:** Sebelum bab ditutup, ekspresi campuran dikumpulkan: perkalian disusul penjumlahan, pangkat kuadrat pada bentuk kompleks, dan pangkat tinggi unit imajiner yang berputar dalam siklus empat — tiga keterampilan yang membuat operasi kompleks terasa setara dengan keterampilan aritmetika biasa.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian operasi campuran kompleks dengan urutan langkah yang benar.
+- **Poin bahasan:** urutan beda pangkat lebih dulu (kuadrat) baru kalikan/tambah; siklus i: i, −1, −i, 1 berulang tiap 4 (dipakai untuk i^n apa pun); menyusun ulang hasil ke a + bi; pemeriksaan: untuk pangkat besar, tulis sisa bagi 4; menahan diri: tanpa konjugat, bentuk pecahan belum bisa disederhanakan (Bab 15 menutupnya).
+- **Definisi & notasi:** siklus pangkat i; ekspresi campuran kompleks.
+- **Rumus & prosedur:** prosedur: kuadratkan → sebar → i² → kelompokkan → (opsional) i^n via sisa 4 → a + bi.
+- **Contoh & latihan:** hitung: (2 + i)² − 3(1 − i); (1 + i)(1 − i) + 2i³; i²⁰²⁶ (gunakan sisa bagi 4); (3 − 2i)(1 + i) + (4 + i)(2 − i).
+- **Batas & asumsi:** semua bentuk diakhiri a + bi; pembagian bertanda pecahan → Bab 15C.
+- **Keterkaitan:** menutup aritmetika; Bab 15 menambahkan konjugat, modulus, dan pembagian.
+
+</details>
+
+<details>
+<summary><strong>G. Latihan operasi rangkap</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir latihan campuran yang menjalankan seluruh perangkat — penjumlahan, pengurangan, perkalian, kuadrat, dan siklus pangkat — dalam satu baris kerja yang rapi: setiap butir dibuka dengan menata bentuk standar, diakhiri dengan bentuk a + bi, dan diverifikasi pada satu titik bilangan asli.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir latihan operasi kompleks tanpa kehilangan langkah di tengah rangkaian.
+- **Poin bahasan:** urutan kerja: (1) tulis semua suku a + bi; (2) kuadrat lebih dulu bila ada pangkat; (3) sebar perkalian; (4) kelompokkan real dan imaginer; (5) i² → −1, i^n → siklus; verifikasi: substitusi bilangan real sederhana (misalnya 0) ke ekspresi awal dan hasil akhir harus selaras; menemukan kesalahan tanda pada pengurangan sebagai titik rawan utama.
+- **Definisi & notasi:** seluruh perangkat Bab 14A–F; kriteria selesai: bentuk a + bi rapi + verifikasi selaras.
+- **Rumus & prosedur:** prosedur: baca urutan → eksekusi per langkah → kelompokkan → verifikasi titik.
+- **Contoh & latihan:** enam butir: (1) (7 − 3i) + (−2 + 9i) − (4 − i); (2) (2 − i)(3 + 2i) − (5 + i); (3) (1 − i)³; (4) −3(2 − 4i) + (6 + 2i)(1 + i); (5) i⁴⁷ + i⁴⁸ + i⁴⁹; (6) bila (2 + i)(x + yi) = 5 + 5i, cari pasangan (x, y) lewat kesetaraan bagian.
+- **Batas & asumsi:** tanpa pembagian pecahan; kesetaraan butir (6) memakai Bab 14C.
+- **Keterkaitan:** gerbang terakhir sebelum modulus dan pembagian (Bab 15).
+
+</details>
+</details>
