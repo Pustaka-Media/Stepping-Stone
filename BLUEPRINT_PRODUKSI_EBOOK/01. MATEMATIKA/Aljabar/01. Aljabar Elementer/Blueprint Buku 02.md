@@ -950,7 +950,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menolak hasil akar kuadrat bilangan negatif dalam konteks real dan menyebut tempat materinya.
-- **Poin bahasan:** kuadrat bilangan real selalu ≥ 0 sehingga akar negatif tak punya jawaban real; √(−9) bukan −3 (periksa: (−3)² = 9 ≠ −9); penunjuk ke Buku 10 untuk bilangan kompleks; larangan memisahkan √(−a) menjadi −√a.
+- **Poin bahasan:** kuadrat bilangan real selalu ≥ 0 sehingga akar negatif tak punya jawaban real; √(−9) bukan −3 karena (−3)² = 9 ≠ −9; penunjuk ke Buku 10 untuk bilangan kompleks; larangan memisahkan √(−a) menjadi −√a.
 - **Definisi & notasi:** tidak terdefinisi dalam real — status hasil di luar himpunan jawaban; istilah bilangan kompleks hanya sebagai rujukan nama.
 - **Rumus & prosedur:** prosedur: periksa tanda radikan → nonnegatif → lanjutkan; negatif → hentikan dan catat sebagai di luar cakupan.
 - **Contoh & latihan:** nilai benar/salah: √(−16) = −4; √(−16) = 4; −√16 = −4 — mana yang sah dan mengapa.
