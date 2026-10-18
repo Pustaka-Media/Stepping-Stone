@@ -1079,3 +1079,295 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 12: Sistem bentuk simetris</strong></summary>
+
+**Catatan:** Bab ini menangani sistem yang kelihatan rumit tetapi menyimpan pintu rahasia: ketika persamaan hanya memuat jumlah (x + y) dan hasil kali (xy) — atau bentuk simetris lain — maka x dan y tidak perlu ditemukan satu per satu melainkan bisa diperlakukan sebagai dua akar dari satu persamaan kuadrat. Inversi rumus Viete inilah yang mengubah dua langkah cari-variabel menjadi satu langkah cari-akar.
+
+<details>
+<summary><strong>A. Dari jumlah dan hasil kali ke persamaan akar</strong></summary>
+
+**Catatan:** Inti teknik dibangun langsung dari Bab 9C: dua bilangan yang jumlah dan hasil kalinya diketahui pasti adalah akar dari t² − (jumlah)t + (hasil kali) = 0 — sistem { x + y = s, xy = p } karena itu cukup dipecah menjadi satu persamaan kuadrat, lalu dua akarnya dipasangkan sebagai seluruh pasangan solusi.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan sistem jumlah–hasil-kali dengan menyusun persamaan akar dari rumus Viete terbalik.
+- **Poin bahasan:** mengapa x dan y bisa diperlakukan sebagai dua akar; menyusun t² − st + p = 0; menyelesaikan kuadrat itu; memasangkan hasilnya: dua akar a dan b memberi pasangan (a, b) dan (b, a); mengecek kembali ke jumlah dan hasil kali asli; kapan pasangan tertukar keduanya sah.
+- **Definisi & notasi:** sistem simetris — persamaan yang tertukar variabelnya memberi bentuk sama; pola t² − st + p = 0 — pola Viete terbalik.
+- **Rumus & prosedur:** rumus: x + y = s dan xy = p → t² − st + p = 0; prosedur: baca s dan p → susun pola → selesaikan kuadrat → susun pasangan → uji ke sistem.
+- **Contoh & latihan:** selesaikan { x + y = 7, xy = 12 }; { x + y = 5, xy = −6 }; { x + y = 0, xy = −9 } — tulis SEMUA pasangan.
+- **Batas & asumsi:** hanya bentuk jumlah dan hasil kali murni; bentuk lain disusun ulang lebih dulu (Bab 12B).
+- **Keterkaitan:** pembalikan langsung rumus Viete Bab 9C.
+
+</details>
+
+<details>
+<summary><strong>B. Menyusun ulang bentuk lanjutan dari x + y dan xy</strong></summary>
+
+**Catatan:** Ketika yang diberikan bukan x + y dan xy secara langsung melainkan bentuk turunan seperti x² + y², x² + xy + y², atau persamaan yang belum tersusun rapi, pekerjaan pertama adalah menyusun ulang dengan identitas — baru kemudian nilai sum/prod dipasangkan; subbab ini melatih membaca bentuk diseberangkan sebagai data, bukan sebagai hambatan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengekspresikan bentuk diseberangkan dalam jumlah dan hasil kali lalu melanjutkan ke teknik Bab 12A.
+- **Poin bahasan:** identitas x² + y² = (x + y)² − 2xy; bentuk x² + xy + y² = (x + y)² − xy; membaca persamaan tak tersusun menjadi sum/prod; substitusi nilai sekaligus menghitung bentuk turunan; kapan bentuk tidak bisa dipecah jadi sum/prod.
+- **Definisi & notasi:** bentuk simetris turunan — bentuk dari x dan y yang tidak berubah saat variabel tertukar; identitas memakai Bab 17 Buku 02.
+- **Rumus & prosedur:** rumus: x² + y² = (x+y)² − 2xy; prosedur: cocokkan bentuk dengan identitas → keluarkan (x+y) dan xy → hitung nilainya → lanjutkan sesuai yang ditanya (bentuk turunan selesai di sini; pasangan dibutuhkan → Bab 12A).
+- **Contoh & latihan:** jika x + y = 6 dan xy = 4: hitung x² + y² dan x² + xy + y²; ubah x² − 3xy + y² = 10 bersama data di atas menjadi bentuk sum/prod lalu selesaikan sistem penuh bila memungkinkan.
+- **Batas & asumsi:** hanya bentuk yang benar-benar bisa diekspresikan dari (x + y) dan xy; bentuk asimetris → teknik substitusi biasa (Bab 10–11).
+- **Keterkaitan:** memakai identitas Buku 02 Bab 17C dan Bab 12A.
+
+</details>
+
+<details>
+<summary><strong>C. Bentuk rasio dan selisih</strong></summary>
+
+**Catatan:** Keluarga simetris kedua: sistem yang memuat rasio x/y bersama x − y (atau jumlah) diselesaikan dengan substitusi satu variabel ke rasio — sedikit berbeda jalur dari Bab 12A tetapi satu tujuan sama: memaksa sistem menjadi satu persamaan satu variabel yang bisa diselesaikan mesin lama.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan sistem berisi rasio dua variabel melalui substitusi terarah.
+- **Poin bahasan:** dari x/y = k menulis x = ky; memasukkan ke persamaan selisih/jumlah; hasil: satu persamaan satu variabel (bisa linear/kuadrat); menghitung pasangan lengkap; kasus rasio membawa syarat penyebut variabel ≠ 0 (kembali ke Bab 13); alternatif: tulis ulang rasio sebagai persamaan linear.
+- **Definisi & notasi:** bentuk rasio — x/y dengan y ≠ 0; substitusi terarah — memilih variabel pengganti dari rasio.
+- **Rumus & prosedur:** prosedur: dari rasio → ekspresikan satu variabel → substitusi ke sisa persamaan → selesaikan satu variabel → susun pasangan → uji (termasuk syarat y ≠ 0).
+- **Contoh & latihan:** selesaikan { x/y = 2, x − y = 3 }; { x/y = −1/3, x + y = 8 }; { x = 3y, x² + y² = 40 }.
+- **Batas & asumsi:** penyebut rasio tidak boleh nol — kandidat yang melanggar ditolak; bentuk rasio penuh (dua-duanya pecahan) masuk Bab 13.
+- **Keterkaitan:** memakai Bab 10C dengan titik masuk dari rasio.
+
+</details>
+
+<details>
+<summary><strong>D. Simetri dan urutan pasangan</strong></summary>
+
+**Catatan:** Subbab menajamkan pemahaman urutan: pada sistem simetris penuh (kedua persamaan tak berubah saat x dan y tertukar), dua urutan pasangan sama-sama sah — sementara pada sistem biasa urutan adalah bagian dari jawaban; membedakan dua situasi ini mencegah penulisan pasangan terbalik yang merusak jawaban benar.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan kapan dua urutan pasangan sama-sama sah dan menuliskan solusi sistem simetris lengkap.
+- **Poin bahasan:** sistem simetris: menukar variabel tidak mengubah persamaan mana pun; solusi (a, b) otomatis menghasilkan (b, a); sistem biasa: (a, b) ≠ (b, a) kecuali a = b; mengecek simetri dengan menukar variabel di tiap baris; menulis himpunan pasangan lengkap tanpa tertinggal.
+- **Definisi & notasi:** simetri sistem — invarians terhadap penukaran variabel; himpunan pasangan — daftar seluruh solusi berpasangan.
+- **Rumus & prosedur:** prosedur: uji simetri tiap persamaan → bila simetris → hitung dua akar → susun DUA urutan pasangan → uji; bila tidak simetris → susun sesuai perhitungan.
+- **Contoh & latihan:** tentukan simetri atau tidak: { x + y = 5, xy = 6 } vs { x − y = 5, y − x = 1 }; untuk sistem simetris pertama tulis seluruh pasangan beserta urutannya.
+- **Batas & asumsi:** simetri diperiksa pada persamaan, bukan ditebak dari tampilan; pasangan tetap wajib lulus uji Bab 10A.
+- **Keterkaitan:** melengkapi Bab 12A sebagai aturan penulisan jawaban.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif sistem simetris</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian yang mencampur tiga gerbang: langsung sum–prod, perlu identitas dahulu, dan rasio — satu latihan yang memaksa pembaca mengenali bentuk dulu, baru memilih pintu, lalu menutup dengan uji pasangan seperti wajib pada seluruh bagian sistem.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih gerbang yang tepat untuk tiap sistem simetris dan menyelesaikannya sampai pasangan teruji.
+- **Poin bahasan:** mengenali: sum–prod langsung / perlu identitas / bentuk rasio; menjalankan gerbang terpilih; menangani kasus kuadrat hasil jalur yang D-nya < 0 (sistem tanpa pasangan); menuliskan seluruh pasangan dengan urutan yang sah; uji akhir.
+- **Definisi & notasi:** seluruh perangkat Bab 12; kriteria selesai: semua pasangan + uji lulus.
+- **Rumus & prosedur:** prosedur: baca sistem → identifikasi keluarga → pilih Bab 12A/B/C → selesaikan → uji → tulis himpunan.
+- **Contoh & latihan:** empat butir: { x + y = 10, xy = 21 }; { x² + y² = 25, xy = 12 }; { x/y = 1/2, x + y = 9 }; { x + y = 4, xy = 8 } — catat status tiap sistem.
+- **Batas & asumsi:** real saja; kasus D < 0 menutup sistem tanpa pasangan real.
+- **Keterkaitan:** menutup Bab 12; Bab 13 berpindah ke persamaan berpecahan.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 13: Persamaan berpecahan</strong></summary>
+
+**Catatan:** Bab ini masuk ke wilayah yang secara lahiriah melanggar aturan keekivalen: variabel bersemayam di penyebut, sehingga mengalih dua sisi dengan penyebut berisi variabel adalah operasi yang amannya bergantung pada syarat — dan syarat itulah yang memutuskan apakah kandidat akar diterima atau justru menjadi tamu yang harus diusir.
+
+<details>
+<summary><strong>A. Bentuk persamaan pecahan dan syarat penyebut</strong></summary>
+
+**Catatan:** Definisi dipasang bersama syaratnya sejak awal: persamaan pecahan adalah persamaan dengan variabel di penyebut, dan setiap penyebut membawa syarat tersendiri — tidak boleh bernilai nol; syarat ini bukan catatan kaki melainkan bagian dari persamaan itu sendiri yang hidup sampai jawaban akhir.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali persamaan pecahan, menuliskan syarat tiap penyebutnya, dan menyebut persamaan mana yang sebetulnya sudah linear biasa.
+- **Poin bahasan:** ciri: variabel di penyebut; menyusun syarat tiap penyebut ≠ 0; membedakan pecahan konstanta (Bab 3B) dari pecahan berisi variabel; bentuk umum dengan satu atau dua pecahan; syarat disimpan lebih dulu, dipakai di akhir.
+- **Definisi & notasi:** persamaan pecahan — persamaan yang memuat pecahan berpenyebut variabel; syarat penyebut — larangan nilai yang membuat penyebut nol.
+- **Rumus & prosedur:** prosedur: identifikasi penyebut → tulis syarat ≠ 0 untuk masing-masing → lanjutkan ke teknik penyelesaian.
+- **Contoh & latihan:** tulis syarat: 5/(x − 3) + 2 = 7; (x + 1)/(2x) − 3 = 1; tentukan mana yang persamaan pecahan: x/4 = 3 vs 4/x = 3.
+- **Batas & asumsi:** penyebut nol membuat bentuknya sendiri tidak terdefinisi — bukan sekadar melanggar aturan tambahan.
+- **Keterkaitan:** melanjutkan Bab 3C yang penyebutnya masih bilangan.
+
+</details>
+
+<details>
+<summary><strong>B. Mengalih dengan penyebut berisi variabel</strong></summary>
+
+**Catatan:** Teknik utama diperkenalkan dengan label yang jelas: kalikan dua sisi dengan penyebut — operasi ini aman hanya karena penyebut yang diketahui tidak nol menurut syarat Bab 13A; keluaran akhirnya persamaan biasa (linear atau kuadrat) yang sudah sepenuhnya dikuasai, sehingga persamaan pecahan sesungguhnya hanya membutuhkan pintu masuk dan pintu keluar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan pecahan dengan mengalih dua sisi ke ekspresi penyebut terpilih.
+- **Poin bahasan:** satu penyebut: kalikan dua sisi dengannya; dua penyebut beda: kalikan dengan persekutuannya (bentuk faktor); mengapa aman (syarat ≠ 0); hasil berupa persamaan tanpa pecahan → mesin lama; belum boleh menyimpulkan sebelum syarat dicek.
+- **Definisi & notasi:** persekutuan penyebut berisi variabel — kelipatan yang mencakup semua penyebut; pengalian dua sisi tetap operasi ekuivalen bersyarat.
+- **Rumus & prosedur:** prosedur: tulis ulang bentuk → tentukan pengali (penyebutnya / persekutuannya) → kalikan dua sisi → buka dan susun kanonik → selesaikan sebagai linear/kuadrat → lanjutkan ke pemeriksaan syarat.
+- **Contoh & latihan:** selesaikan 3/(x − 2) = 7; 2/x + 1 = 5; x/(x + 1) = 2/3 — tulis tiap langkah pengalian dua sisi.
+- **Batas & asumsi:** pengalian dengan ekspresi variabel hanya sah setelah syarat ≠ 0 terpasang; tanpa itu, langkahnya berbahaya (Bab 1E).
+- **Keterkaitan:** memakai operasi ekuivalen bersyarat Bab 1E dan teknik Bab 3B.
+
+</details>
+
+<details>
+<summary><strong>C. Kandidat gugur: akar yang membuat penyebut nol</strong></summary>
+
+**Catatan:** Jantung bab ini: setiap kandidat akar wajib diuji bukan hanya ke persamaan asli, tetapi juga ke syarat penyebut — kandidat yang membuat penyebut nol gugur meski lolos hitungan setelah pengalian; penyebabnya sudah dikenal: mengalih dengan penyebut variabel adalah operasi yang bisa menambahkan kandidat palsu.
+
+**Brief:**
+- **Tujuan:** Pembaca menyaring kandidat akar terhadap syarat penyebut dan menuliskan himpunan penyelesaian yang bersih.
+- **Poin bahasan:** dua lapis pemeriksaan: syarat penyebut lebih dulu, lalu persamaan awal; kandidat penyebut-nol = tamu dari langkah pengalian, bukan akar; mengapa bisa lolos hitungan (kandidat berasal dari persamaan turunan); menuliskan saringan sebagai bagian catatan kerja; kasus seluruh kandidat gugur → tanpa penyelesaian.
+- **Definisi & notasi:** kandidat gugur — nilai yang ditolak oleh syarat penyebut; saringan syarat — penyaring wajib setelah penyelesaian.
+- **Rumus & prosedur:** prosedur: selesaikan persamaan turunan → daftar kandidat → cek tiap kandidat ke syarat penyebut → buang yang melanggar → uji sisa ke persamaan awal → tulis himpunan akhir.
+- **Contoh & latihan:** selesaikan dan saring: 4/(x − 1) = x − 1; x/(x − 3) = 3/(x − 3); (x − 4)/(x + 2) = 2/(x + 2) — catat kandidat mana yang gugur dan mengapa.
+- **Batas & asumsi:** syarat dipertimbangkan SEBELUM menulis jawaban akhir; gugur semua = himpunan kosong yang sah.
+- **Keterkaitan:** konsekuensi langsung operasi Bab 1E pada konteks pecahan.
+- **Kesalahan umum:** menyelesaikan persamaan pecahan sampai kuadrat lalu menuliskan semua akar hasil hitungan sebagai penyelesaian tanpa mengembalikan tiap kandidat ke syarat penyebutnya.
+
+</details>
+
+<details>
+<summary><strong>D. Kasus identitas dan habis pada persamaan pecahan</strong></summary>
+
+**Catatan:** Persamaan pecahan tertentu menyusut setelah pengalian: menjadi identitas (benar semua nilai yang lolos syarat) atau kontradiksi (habis) — dua status yang sudah dikenal sejak Bab 1B dan 2E, kini muncul lagi dengan syarat tambahan: "benar untuk semua" berarti semua nilai kecuali yang dilarang penyebutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali persamaan pecahan yang berakhir identitas atau habis dan menuliskan penyelesaiannya dengan syarat penyebut terpasang.
+- **Poin bahasan:** pengalian menghasilkan 0 = 0 (identitas turunan) vs kontradiksi; identitas ≠ semua bilangan bebas — nilai penyebut-nol tetap dilarang; kontradiksi turunan → habis setelah syarat dicek; mengapa kasus ini jarang terlihat di bentuk awal; menulis jawaban: { semua bilangan real kecuali … } atau himpunan kosong.
+- **Definisi & notasi:** identitas bersyarat — identitas yang tetap punya larangan penyebut; himpunan penulisan eksplisit untuk pengecualian.
+- **Rumus & prosedur:** prosedur: jalankan pengalian → amati hasil (0 = 0 / kontradiksi / kuadrat biasa) → klasifikasikan → pasang syarat penyebut pada kesimpulan.
+- **Contoh & latihan:** tentukan status: 1/(x − 2) + 1 = 1/(x − 2); 2/(x + 1) = 2/(x + 1) + 1; lalu selesaikan yang termasuk biasa: 1/(x + 1) = 1/3.
+- **Batas & asumsi:** klasifikasi dari persamaan turunan setelah pengalian; kesimpulan identitas wajib menyertakan pengecualian syarat.
+- **Keterkaitan:** sintesis Bab 1B, 2E, dan 3E pada persamaan pecahan.
+
+</details>
+
+<details>
+<summary><strong>E. Persamaan pecahan campuran</strong></summary>
+
+**Catatan:** Bentuk nyata menggabungkan pecahan linear, suku bebas, dan penyebut berbeda — subbab menyusun urutan kerja lengkapnya: persekutuan penyebut dulu baru pengalian, atau ubah bentuk rapi sebelum masuk mesin; apa pun pilihannya, saringan akhir tetap langkah yang tidak boleh dilewat.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan pecahan multi-penyebut dengan urutan kerja yang tertulis dan hasil tersaring.
+- **Poin bahasan:** menyusun persekutuan penyebut (faktorisasi bila perlu); mengalih dua sisi sekali dengan pengali lengkap; membentuk persamaan kanonik hasil pengalian; jenis persamaan hasil (linear/kuadrat) menentukan mesin akhir; saringan dua lapis tetap wajib; urutan satu operasi per baris.
+- **Definisi & notasi:** persekutuan lengkap — kelipatan seluruh penyebut; seluruh istilah subbab sebelumnya.
+- **Rumus & prosedur:** prosedur: identifikasi penyebut + syarat → persekutuan → kalikan dua sisi → selesaikan → saring → uji → tulis.
+- **Contoh & latihan:** selesaikan: x/2 + 3/(x + 1) = 5; 1/(x − 1) + 1/(x + 1) = 4/(x² − 1) (perhatikan kaitan penyebutnya); (x + 3)/2 − 1 = 2/(x − 2).
+- **Batas & asumsi:** seluruh penyebut linear dalam variabel; persamaan pangkat lebih tinggi hasil pengalian → selesaikan memakai Bab 6–8.
+- **Keterkaitan:** menggabungkan seluruh Bab 13A–D.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif persamaan pecahan</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian lima butir yang mewakili seluruh spektrum: satu penyebut, dua penyebut, kandidat gugur, status habis, dan bentuk yang hasilnya identitas bersyarat — satu uji mini lengkap yang memastikan saringan sudah menjadi kebiasaan sebelum bagian akar dibuka.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian persamaan pecahan campuran dengan saringan lengkap dan kesimpulan yang benar.
+- **Poin bahasan:** urutan tetap: syarat → pengalian → mesin → saring → uji; memilih persekutuan paling hemat; kasus gugur semua; kasus identitas bersyarat; menulis kesimpulan akhir dengan pengecualian bila ada.
+- **Definisi & notasi:** seluruh perangkat Bab 13; kesimpulan akhir: himpunan eksplisit atau himpunan kosong.
+- **Rumus & prosedur:** prosedur per butir: tulis syarat dulu → kerjakan → saring → uji → tulis kesimpulan.
+- **Contoh & latihan:** lima butir: 5/(x + 2) = 1; 1/(x − 4) = 1/(x + 4); 2/(x − 1) = (x + 1)/(x − 1); x/3 − 2/x = 0; (x + 2)/(x − 3) = (x + 2)/(x + 5) — catat status tiap butir.
+- **Batas & asumsi:** hasil akhir selalu disaring terhadap syarat; penyelesaian kuadrat hasil pengalian mengikuti Bab 6–8.
+- **Keterkaitan:** menutup Bab 13; Bab 14 naik ke tingkat akar.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 14: Persamaan bertingkat akar</strong></summary>
+
+**Catatan:** Bab ini menyelesaikan persamaan yang variabelnya berada di dalam akar — dengan satu operasi yang sama berbahayanya dengan di persamaan pecahan: mengkuadratkan dua sisi. Kekuatan operasi itu memang dibutuhkan untuk mengeluarkan akar, tetapi ia juga melahirkan kandidat palsu, sehingga seluruh bab berjalan di atas satu kaidah: kerjakan sampai kandidat, lalu uji semuanya kembali ke persamaan awal.
+
+<details>
+<summary><strong>A. Bentuk √(f(x)) = g(x) dan syaratnya</strong></summary>
+
+**Catatan:** Bentuk dasar dipasang bersama dua syaratnya sejak awal: radikan tidak boleh negatif dan ruas kanan — yang nanti akan jadi hasil akar kuadrat — juga tidak boleh negatif; dua syarat ini menjadi kerangka penyaring yang dipakai berulang, dan menuliskannya lebih dulu menghemat pekerjaan membuang kandidat di akhir.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali persamaan bertingkat akar, menuliskan syarat radikan dan ruas kanan, dan menyiapkan langkah pertamanya.
+- **Poin bahasan:** bentuk √(f(x)) = g(x); syarat: f(x) ≥ 0 dan g(x) ≥ 0; mengapa g(x) ≥ 0 wajib (hasil akar tak pernah negatif); menunda syarat sebagai catatan yang dipakai di akhir; contoh bentuk dengan radikan terisolasi di satu sisi.
+- **Definisi & notasi:** persamaan bertingkat akar — persamaan yang memuat akar berisi variabel; radikan terisolasi — bentuk dengan satu akar berdiri di satu sisi.
+- **Rumus & prosedur:** prosedur: baca bentuk → tulis syarat radikan dan ruas kanan → pastikan akar sudah terisolasi (bila belum → langkah susun dulu) → lanjutkan ke pengkuadratan.
+- **Contoh & latihan:** tulis syarat: √(2x − 4) = x − 3; √(x + 5) = 1 − x; tentukan nilai mana yang langsung melanggar syarat ruas kanan: √(x² + 1) = −2.
+- **Batas & asumsi:** real saja; seluruh teknik bab ini disusun khusus untuk akar kuadrat karena sifat tanda (±) yang khas — bentuk akar berindeks lain tidak diangkat di buku ini.
+- **Keterkaitan:** memakai pagar akar Buku 02 dan operasi Bab 1E.
+
+</details>
+
+<details>
+<summary><strong>B. Mengkuadratkan dua sisi</strong></summary>
+
+**Catatan:** Langkah inti dijalankan: mengkuadratkan kedua ruas untuk menghapus akar — persamaan berakar berubah menjadi persamaan tanpa akar yang bisa ditangani mesin lama. Sejak menit pertama langkah ini dilabeli "menambah kandidat", supaya hasil akhir tidak pernah dibaca sebagai jawaban final sebelum disaring.
+
+**Brief:**
+- **Tujuan:** Pembaca mengeluarkan akar dengan pengkuadratan dua sisi dan melanjutkan hasilnya ke persamaan biasa.
+- **Poin bahasan:** mengapa kuadrat menghapus akar (akar ≥ 0 dan ruas kanan ≥ 0 → kuadrat tidak kehilangan makna di bawah syarat); membentuk kuadrat binomial di ruas kanan (identitas Buku 02); hasil: persamaan linear/kuadrat biasa → mesin Bab 6–8; label: hasil = kandidat sampai diuji.
+- **Definisi & notasi:** pengkuadratan dua sisi — operasi non-ekuivalen yang sah dengan pemeriksaan (Bab 1E); kandidat — status wajib semua hasil langkah ini.
+- **Rumus & prosedur:** rumus: bila kedua ruas ≥ 0 dan L = R → L² = R²; prosedur: isolasi akar → kuadratkan dua sisi → buka (identitas) → susun kanonik → selesaikan sebagai kuadrat → kumpulkan kandidat.
+- **Contoh & latihan:** selesaikan √(x + 7) = x − 5; √(3x + 1) = 5; 2 + √(x − 1) = x (isolasi dulu baru kuadratkan).
+- **Batas & asumsi:** kuadratkan hanya setelah akar terisolasi di satu sisi; sebelum itu, urutkan dulu.
+- **Keterkaitan:** memakai operasi berbahaya Bab 1E dengan pemeriksaan wajib.
+
+</details>
+
+<details>
+<summary><strong>C. Mengapa kandidat palsu muncul dan cara menyingkirkan</strong></summary>
+
+**Catatan:** Asal kandidat palsu dibongkar konseptual: mengkuadratkan membuang informasi tanda (−2 dan 2 berkuadrat sama), sehingga persamaan turunan mengakomodasi solusi yang persamaan awalnya tidak pernah tahu — dan karena itu uji substitusi ke persamaan AWAL (bukan ke bentuk hasil kuadrat) menjadi satu-satunya jalan memutuskan siapa yang bertahan.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan asal kandidat palsu pada pengkuadratan dan menyaring hasil dengan uji ke persamaan awal.
+- **Poin bahasan:** −2 ≠ 2 padahal (−2)² = 2² — informasi tanda hilang saat dikuadratkan; persamaan turunan mencakup kasus tanda berlawanan; uji ke persamaan AWAL (kembali ke bentuk berakar); kandidat lolos syarat Bab 14A tetapi gugur uji → tetap dibuang; seluruh kandidat gugur → tanpa penyelesaian.
+- **Definisi & notasi:** kandidat palsu — hasil persamaan turunan yang tidak memenuhi persamaan awal; dua lapis pemeriksaan: syarat (Bab 14A) + substitusi ke awal.
+- **Rumus & prosedur:** prosedur: daftar kandidat → cek syarat ruas kanan/radikan → substitusi ke persamaan awal → himpunan akhir dari yang lolos keduanya.
+- **Contoh & latihan:** selesaikan dan buang kandidat palsu: √(x − 2) = x − 4; √(2x + 3) = x − 3; jelaskan dengan angka mengapa x = 5 dari √(x − 1) = 3 − x tidak sah (uji ke persamaan awal).
+- **Batas & asumsi:** pemeriksaan terhadap bentuk awal — bukan persamaan turunan; tanpa uji, kesimpulan belum sah.
+- **Keterkaitan:** konsekuensi langsung Bab 1E; paralel saringan pecahan Bab 13C.
+- **Kesalahan umum:** menganggap hasil persamaan setelah pengkuadratan sebagai penyelesaian final — padahal pengkuadratan melahirkan kandidat yang belum tentu pernah memenuhi persamaan awal.
+
+</details>
+
+<details>
+<summary><strong>D. Dua tingkat akar</strong></summary>
+
+**Catatan:** Ketika akar bersarang di dalam akar lain, pengkuadratan dilakukan berulang: satu kali untuk membuka lapis luar, lalu persamaan baru diperiksa bentuknya lagi sebelum langkah berikut — dan setiap tingkat menambah satu putaran saringan, sehingga urutan "kuadratkan–saring" menjadi ritme kerja yang tidak boleh dipotong.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan bertingkat dua dengan pengkuadratan berurutan dan saringan per tingkat.
+- **Poin bahasan:** bentuk √(a + √(b)) — isolasi lapis demi lapis; kuadratkan pertama → hasil masih berakar → ulangi; syarat dicatat per tingkat; saringan ganda: kandidat harus lolos semua tingkat; menjaga persamaan tetap kanonik tiap putaran.
+- **Definisi & notasi:** tingkat akar — lapis akar berlapis; saringan bertingkat — pengujian bertahap mengikuti langkah pengkuadratan.
+- **Rumus & prosedur:** prosedur: isolasi lapis luar → kuadratkan → sederhanakan → bila masih berakar → isolasi lagi → kuadratkan → selesaikan → saring seluruh kandidat ke persamaan AWAL.
+- **Contoh & latihan:** selesaikan √(x + 6) − √(x + 2) = 2 (pindahkan satu akar dulu); √(10 − x) = 1 + √(x − 2) — catat putaran pengkuadratan dan saringan tiap butir.
+- **Batas & asumsi:** dua tingkat cukup untuk cakupan buku; lebih dari itu → keluar cakupan.
+- **Keterkaitan:** mengulang Bab 14B–C dua putaran.
+
+</details>
+
+<details>
+<summary><strong>E. Persamaan berakar tanpa penyelesaian nyata</strong></summary>
+
+**Catatan:** Kasus tanpa jawaban diperiksa dari dua arah: syarat sudah gugur sejak awal (ruas kanan negatif padahal akar tidak pernah negatif), atau seluruh kandidat tersaring habis di akhir — dua pintu menuju himpunan kosong yang sama, keduanya ditulis dengan kesimpulan tegas, bukan dengan mengulang teknik sampai lelah.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali persamaan berakar yang tanpa penyelesaian dari dua pintu menuju himpunan kosong.
+- **Poin bahasan:** pintu 1: syarat ruas kanan sudah mustahil → berhenti lebih dulu (tanpa mengkuadrat); pintu 2: pengkuadratan berjalan penuh tetapi semua kandidat gugur uji awal; membedakan dari salah teknik; menulis himpunan kosong dengan notasi; mengapa mengulang teknik dengan cara lain tidak menambah jawaban.
+- **Definisi & notasi:** pintu gugur awal — syarat melanggar sebelum langkah; pintu gugur akhir — seluruh kandidat tersaring; himpunan kosong = kesimpulan final.
+- **Rumus & prosedur:** prosedur: cek syarat lebih dulu → bila mustahil → himpunan kosong → bila mungkin → jalankan teknik → saring → hasil kosong bila semua gugur.
+- **Contoh & latihan:** tentukan status tanpa melangkah jauh: √(x² + 1) = −3; √(x − 5) = 2 − x (syarat mana yang gugur lebih dulu?); lalu selesaikan penuh: √(3 − x) = x − 5 (kandidat habis semua — buktikan).
+- **Batas & asumsi:** kesimpulan kosong dari alasan sah; tanpa syarat yang diperiksa, "tidak ada solusi" belum boleh dinyatakan.
+- **Keterkaitan:** memakai seluruh Bab 14A–C.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif persamaan berakar</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian yang memaksa alur lengkap dari awal sampai akhir — menulis syarat, mengisolasi, mengkuadratkan, menyaring dua lapis, baru menulis himpunan — termasuk bentuk yang memadukan pecahan dan akar, rangkaian yang menutup seluruh bagian penyelesaian persamaan khusus sebelum persamaan pangkat-n dibuka.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian persamaan berakar dengan alur penuh dan kesimpulan yang teruji.
+- **Poin bahasan:** alur tetap: syarat → isolasi → kuadratkan → mesin → saring (syarat + uji awal) → tulis; kasus tanpa penyelesaian dari dua pintu; bentuk bercampur pecahan (pengalian dulu ke bentuk tanpa pecahan); kasus akar dua tingkat ringan; menuliskan semua kandidat yang lolos.
+- **Definisi & notasi:** seluruh perangkat Bab 14; kriteria selesai: alur penuh + himpunan teruji.
+- **Rumus & prosedur:** prosedur per butir: tulis syarat → isolasi → kuadratkan (per tingkat) → selesaikan → saring dua lapis → himpunan akhir.
+- **Contoh & latihan:** lima butir: √(4 − x) = x; √(x + 9) − x = 1; x − √(2x + 3) = 3; 1 + √(x) = √(2x + 1); √(x + 3) = √(x) + 1 — catat kandidat gugur tiap butir.
+- **Batas & asumsi:** real saja; seluruh bentuk kuadrat-akar (tanpa eksponen variabel di dalam akar — itu bukan persamaan pangkat-n dan dirujuk ke prasyarat kalkulus).
+- **Keterkaitan:** menutup Bab 14; Bab 15 membuka persamaan pangkat-n.
+
+</details>
+</details>
