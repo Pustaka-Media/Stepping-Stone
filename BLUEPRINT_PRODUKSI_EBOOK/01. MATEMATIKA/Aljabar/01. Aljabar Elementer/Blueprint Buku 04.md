@@ -1522,3 +1522,279 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 17: Kesalahan menyeluruh lintas topik</strong></summary>
+
+**Catatan:** Bab ini mengumpulkan kesalahan yang tidak mengenal satu topik tertentu — tanda yang tergeser saat memindah suku, titik batas yang terlupakan, wujud jawaban yang tertukar, dan saringan konteks yang terlewat — lalu menguji keempatnya lewat butir pengecoh yang kesalahannya justru dibuat menyamar sebagai langkah yang wajar.
+
+<details>
+<summary><strong>A. Tanda yang tergeser di jalan</strong></summary>
+
+**Catatan:** Kesalahan paling merata sepanjang buku lahir dari satu kebiasaan kecil: memindahkan suku tanpa menyebar tanda ke SELURUH isinya — tanda plus di sebelah kanan menjadi minum tanpa kebalikan, atau tanda negatif pada ruas kiri hanya dihapus dari suku pertama; subbab memasang aturan tunggal "ubah tanda semua suku satu ruas sekaligus" sebagai tameng utama.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali dan mencegah pergeseran tanda global saat memindah suku.
+- **Poin bahasan:** aturan: memindah suku = menambah −suku itu ke ruas lain, yang menyebar ke semua suku (distributif); kasus: 4 − x > 7 menjadi −x > 7 − 4 (bukan −x > 7 + 4); kasus: −(2x − 3) di sisi kiri yang salah dibuka jadi −2x − 3; pemeriksaan: substitusi titik uji sederhana ke PERTIDAKSAAN ASLI — bila tidak cocok, tanda ada yang tergeser; kebiasaan: mengelompokkan tanpa menukar posisi berlebihan.
+- **Definisi & notasi:** pergeseran tanda — salah ubah saat pindah sisi; aturan tanda-global.
+- **Rumus & prosedur:** rumus: a + b ⋛ c ⇔ a ⋛ c − b; −(a − b) = −a + b; prosedur: pindah → periksa ulang seluruh ruas → uji titik.
+- **Contoh & latihan:** temukan dan perbaiki: 7 − 2x < 3 ditulis 7 − 2x < 3 → 2x < 3 − 7 (perhatikan langkah dua); 5 > 4 − x → x > 4 − 5? (perbaiki dua-duanya); selesaikan dengan benar: 10 − 4x ≥ 2 + x.
+- **Batas & asumsi:** kesalahan tipe ini sah ditemukan lewat uji titik, bukan hanya lewat ulang perhitungan.
+- **Keterkaitan:** menajamkan Bab 2A dan Bab 17 seluruhnya.
+- **Kesalahan umum:** memindahkan satu suku sambil hanya mengubah tandanya sendiri — tanda yang diubah haruslah seluruh ruas, bukan satu suku yang berpindah.
+
+</details>
+
+<details>
+<summary><strong>B. Tanda pada pembagian dan pengalian</strong></summary>
+
+**Catatan:** Satu kali lagi seluruh isi tentang tanda dipadatkan: pengalian negatif membalik tanda, pembagian negatif membalik tanda, dan keduanya berlaku pada dua sisi — tetapi menyebar tanda ke suku TIDAK membalik; empat situasi yang selama ini dipakai terpisah kini diuji dalam satu baris campuran agar keputusannya otomatis.
+
+**Brief:**
+- **Tujuan:** Pembaca memutuskan kapan tanda pertidaksamaan berbalik dalam campuran langkah.
+- **Poin bahasan:** balik TANDA PERTIDAKSAAN hanya pada pengalihan dengan bilangan negatif (kiri ↔ kanan); sebar tanda ke suku (−(a + b)) tidak membalik; membagi dua sisi dengan koefisien negatif membalik; membagi dengan positif tidak; gabungan langkah: buka → kumpulkan → bagi (cek tanda koefisien) → tulis; tabel ringkas 4 situasi + 4 akibat.
+- **Definisi & notasi:** balik-tanda resmi (operasi dua sisi) vs sebar-tanda (operasi satu ekspresi).
+- **Rumus & prosedur:** rumus: a < b, k < 0 → ka > kb; prosedur: label tiap langkah (sebar / alih / bagi) → cek apakah langkah itu jenis yang membalik → jalankan.
+- **Contoh & latihan:** putuskan dulu apakah langkah membalik tanda, baru selesaikan: −5x ≥ 10; 3 − x < 3 + x; −(2x − 1) > 7 (sebar tanda dulu atau alih seluruh ruas — mana yang lebih aman).
+- **Batas & asumsi:** pengalian dua sisi dengan ekspresi bervariabel tidak dipakai (bisa nol) — hanya bilangan tetap.
+- **Keterkaitan:** rangkuman aturan Bab 1E, 3, dan 12B.
+
+</details>
+
+<details>
+<summary><strong>C. Titik batas dan status ketat</strong></summary>
+
+**Catatan:** Isi jawaban bisa sempurna tetapi tetap salah bila status ujungnya keliru: titik ikut pada tanda ketat, keluar pada tanda tidak ketat, titik penyebut tak pernah ikut, titik larang mutlak-non-positif tak pernah ada — empat aturan titik kini disatukan dalam satu daftar yang diperiksa sebagai langkah terakhir SEBELUM jawaban ditutup.
+
+**Brief:**
+- **Tujuan:** Pembaca memeriksa status setiap titik batas dalam solusi secara sistematis.
+- **Poin bahasan:** daftar status: > / < → titik keluar; ≥ / ≤ → titik masuk bila nilainya memenuhi; titik penyebut pecahan → selalu keluar (Bab 8C); kasus mutlak kanan negatif → titik bukan masalah (solusi ditentukan sifat); kasus irisan hampa dan kasus semua-nilai (Bab 5E/6D); mencoret/menambah tanda bulat pada lukisan garis; memeriksa ulang dengan substitusi titik batas yang TIDAK ikut (harus gugur).
+- **Definisi & notasi:** status titik — ikut / tidak / dilarang; daftar periksa empat aturan.
+- **Rumus & prosedur:** prosedur akhir: kumpulkan semua titik batas solusi → tentukan status satu per satu dari tanda aslinya → tulis ulang solusi → substitusi titik yang dikeluarkan (harus salah) dan titik yang dimasukkan (harus benar).
+- **Contoh & latihan:** periksa solusi: x ≥ 4 untuk soal x − 1 > 3 (titik 4 ikut atau tidak — alasannya); solusi x ≤ 2 untuk soal (x − 2)/(x + 5) ≤ 0 (x = 2 wajar? cek penyebutnya); |x + 1| ≥ 0 ditulis x ≠ −1 (apa yang keliru).
+- **Batas & asumsi:** pemeriksaan berlaku untuk semua bentuk; status ditentukan tanda ASLI soal, bukan tanda langkah terakhir.
+- **Keterkaitan:** merangkum Bab 2C, 5E, 8A, dan 9E.
+- **Kesalahan umum:** menyeragamkan tanda ketat dan tidak ketat — "> 4" dan "≥ 4" memiliki isi yang sama di hampir semua titik, tetapi status titik 4-nya berbeda, dan di titik itulah jawaban diuji.
+
+</details>
+
+<details>
+<summary><strong>D. Wujud jawaban yang tertukar</strong></summary>
+
+**Catatan:** Dari seluruh buku ini, kesalahan wujud yang paling mahal adalah mencampur dua arah: irisan ditulis sebagai gabungan (atau sebaliknya), dua ekor disambung jadi satu rantai, atau satu rantai dipotong jadi dua segmen — subbab melatih mengenali kesalahan semacam ini TANPA mengulang perhitungan, hanya dengan membaca wujud akhir dan mencocokkannya dengan penghubung soal.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali kesalahan wujud jawaban lewat pembacaan struktural tanpa perhitungan ulang.
+- **Poin bahasan:** petunjuk baca: hasil lebih LUAS dari syaratnya → pasti gabungan yang seharusnya irisan (atau salah baca); hasil lebih SEMPIT → sebaliknya; dua ekor |x| > a wajib "dua segmen + atau" (Bab 9D); satu rantai terjepit jangan dipotong; irisan sistem jangan ditulis dua ekor (Bab 13A); memakai gambar garis bilangan sebagai hakim cepat; alur perbaikan: baca penghubung → cocokkan wujud → tulis ulang tanpa menghitung ulang.
+- **Definisi & notasi:** kesalahan wujud — penggantian struktur akhir; pemeriksaan struktural.
+- **Rumus & prosedur:** prosedur: (1) tandai penghubung di soal; (2) periksa wujud jawaban (satu rentang / dua segmen / semua / hampa); (3) cocokkan; (4) bila tidak cocok → perbaiki WUJUD, perhitungan dibiarkan.
+- **Contoh & latihan:** perbaiki hanya wujudnya: jawaban "−5 < x < 5" untuk |x| > 5; jawaban "x < 2 atau x < 9" untuk sistem {x < 2; x < 9}; jawaban "0 ≤ x ≤ 10 kecuali 5" yang ditulis "0 ≤ x ≤ 10".
+- **Batas & asumsi:** perbaikan wujud hanya bila perhitungannya sendiri tepat — bila salah, mulai dari Bab 17A.
+- **Keterkaitan:** memakai Bab 14D dan Bab 16A–D.
+
+</details>
+
+<details>
+<summary><strong>E. Konteks yang terlewat di garis akhir</strong></summary>
+
+**Catatan:** Kesalahan terakhir terjadi setelah semua langkah aljabar benar: rentang dinyatakan final padahal situasi aslinya meminta bilangan bulat, batas nol, atau kuota — saringan konteks kembali diuji, kini sebagai pemeriksaan lintas-bentuk yang berlaku pada setiap jawaban situasi di seluruh buku.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan saringan konteks sebagai langkah wajib terakhir pada jawaban berbasis situasi.
+- **Poin bahasan:** rentang aljabar ≠ jawaban situasi (Bab 4D dipakai ulang); daftar pertanyaan penutup: ada syarat bulat? ada batas alami (≥ 0)? ada larangan dari definisi (penyebut)? semua sudah masuk?; kasus saringan mengubah rentang menjadi daftar; kasus saringan menghabiskan jawaban → situasi tak mungkin (bukan kesalahan hitung); menulis jawaban akhir dengan bahasa situasi, bukan simbol telanjang.
+- **Definisi & notasi:** saringan akhir — pemeriksaan konteks sebelum jawaban ditutup; jawaban-situasi vs jawaban-aljabar.
+- **Rumus & prosedur:** prosedur: selesai aljabar → daftar syarat konteks → iriskan → pilih wujud (rentang/daftar/hampa) → tulis kalimat jawaban.
+- **Contoh & latihan:** perbaiki jawaban akhir: "x ≥ 2,5" untuk soal "minimal 3 butir barang bulat"; "−10 ≤ x ≤ 10" untuk soal jarak yang otomatis ≥ 0 (cek saringannya); situasi dengan jawaban aljabar melimpah tetapi konteks menyisakan dua nilai saja → tulis daftarnya.
+- **Batas & asumsi:** syarat konteks hanya dari teks soal; menambah aturan umum sendiri dilarang.
+- **Keterkaitan:** merangkum Bab 4D, 11C, dan 15C.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan pengecoh rangkap</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir yang SELURUHNYA mengandung satu kesalahan halus — tanda tergeser, status titik salah, wujud tertukar, konteks terlewat, langkah pembagian keliru, dan irisan yang ditulis gabungan — tugasnya bukan mengerjakan dari nol melainkan menemukan lalu memperbaiki, karena kemampuan menemukan kesalahan orang lain adalah bukti tertinggi penguasaan sendiri.
+
+**Brief:**
+- **Tujuan:** Pembaca menemukan dan memperbaiki kesalahan dalam enam jawaban yang tersamar.
+- **Poin bahasan:** tiap butir menyediakan "pekerjaan" dan "jawaban" yang tampak masuk akal tetapi mengandung satu cacat; alur: baca jawaban → uji titik / cek wujud / cek status / cek konteks → tunjuk cacatnya → tulis jawaban benar; jenis cacat yang dipakai: tanda, titik, wujud, konteks, pembagian, penghubung; mengapa mengerjakan ulang lebih lambat daripada memeriksa.
+- **Definisi & notasi:** butir pengecoh — soal dengan jawaban keliru tersamar; cacat tunggal per butir.
+- **Rumus & prosedur:** prosedur per butir: uji titik cepat → bila lolos, cek struktur wujud → cek status titik → cek konteks → tunjuk → perbaiki.
+- **Contoh & latihan:** enam butir: (1) soal −3x + 1 > 10 dengan jawaban x > −3; (2) soal |x| < 4 dengan jawaban −4 ≤ x ≤ 4; (3) soal {x > 1; x < 5} dengan jawaban "x < 1 atau x > 5"; (4) soal (x − 1)/3 > 2 dengan jawaban x − 1 > 2 (apa langkah yang hilang); (5) jawaban "2 ≤ x ≤ 6" untuk situasi "bilangan bulat yang dipilih dari rentang 2 sampai 6, kecuali 4" — apa yang terlewat; (6) jawaban "x > 0" untuk |x| > 0.
+- **Batas & asumsi:** satu cacat per butir; jawaban benar wajib ditulis ulang setelah cacat ditemukan.
+- **Keterkaitan:** menguji Bab 17A–E sekaligus.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 18: Peta batas: kapan berhenti dan ke mana melanjutkan</strong></summary>
+
+**Catatan:** Setiap teknik punya wilayahnya sendiri, dan sebagian besar kerugian waktu muncul dari pemakaian teknik di luar wilayah — bab ini memetakan keputusan "bentuk ini pakai apa" sekaligus batas resmi buku: situasi apa yang tetap beres di sini, dan situasi apa yang harus dirujuk ke buku lain agar tidak ditangani dengan alat yang salah.
+
+<details>
+<summary><strong>A. Membaca bentuk: satu lembar keputusan</strong></summary>
+
+**Catatan:** Sebelum menulis langkah pertama, bentuk soal dibaca dulu ke dalam satu peta keputusan: linear → langkah baku; kuadrat → kanonik + tabel; pecahan → aturan tanda + domain; mutlak → rumus induk/definisi; pangkat-n → analisis interval; sistem → irisan; peta inilah yang menjaga pemilihan teknik tidak terjadi secara kebetulan.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih teknik yang tepat berdasarkan pembacaan bentuk pertidaksamaan.
+- **Poin bahasan:** ciri per bentuk: satu pangkat x maksimal (linear); derajat ≥ 2 dengan pangkat bulat (kuadrat/pangkat-n); penyebut variabel (pecahan); nilai mutlak di ekspresi (mutlak); lebih dari satu syarat (sistem); urutan pembacaan: paling eksplisit dulu (mutlak/pecahan di luar) baru bentuk dasar; bentuk campuran → pecah berlapis; menebak teknik dari hafalan tanpa membaca bentuk = akar banyak kesalahan.
+- **Definisi & notasi:** peta keputusan bentuk–teknik; pembacaan berlapis.
+- **Rumus & prosedur:** prosedur: identifikasi fitur (pangkat, penyebut, mutlak, jumlah syarat) → cocokkan ke peta → jalankan tekniknya → tutup dengan daftar periksa Bab 19.
+- **Contoh & latihan:** tentukan teknik (belum menyelesaikan): 2x − 5 > 3x; x² − 4x + 4 ≤ 0; (x − 1)/(x + 2) < 0; |2x − 6| ≥ 4; (x − 1)³(x + 4) > 0; sistem dua linear; bentuk campuran |x − 1| < 3 dan x > 0.
+- **Batas & asumsi:** peta hanya untuk bentuk yang diajarkan di sini; di luar peta → subbab B.
+- **Keterkaitan:** merangkum keputusan Bab 1–16.
+
+</details>
+
+<details>
+<summary><strong>B. Batas resmi buku ini</strong></summary>
+
+**Catatan:** Empat batas ditulis ulang secara resmi di sini, bukan lagi sebagai catatan kaki terpisah: pertidaksamaan dua variabel, optimasi/pemrograman linear, eksponen dengan variabel di pangkatnya, dan sistem linear tiga variabel ke atas — semuanya diarahkan ke tujuan masing-masing supaya tidak ditangani dengan alat satu variabel yang tidak memadai.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali situasi di luar cakupan buku dan menentukan rujukan yang benar.
+- **Poin bahasan:** batas 1: pertidaksamaan dua variabel (daftar titik / garis) → Buku 06 sebagai dasar fungsi lalu cabang geometri/terapan; batas 2: optimasi & pemrograman linear → cabang Matematika Terapan; batas 3: aˣ dengan variabel di pangkat (2ˣ ⋛ 8) → prasyarat kalkulus (fungsi eksponensial); batas 4: sistem linear ≥3 variabel → Buku 07; catatan: bentuk campuran yang MASIH di sini (mutlak + linear, pecahan + sistem) tetap dikerjakan penuh di sini.
+- **Definisi & notasi:** batas cakupan — batas resmi + rujukannya; daftar empat batas.
+- **Rumus & prosedur:** prosedur: baca soal → cocokkan ke peta Bab 18A → bila tidak ada → cocokkan ke daftar empat batas → bila kena → rujuk, jangan dipaksakan.
+- **Contoh & latihan:** tentukan status: 2x + y > 5 (keluar? ke mana); 2ˣ > 16 (bisa ditebak, tetapi resminya ke mana); { x + y = 4 ; 2x − y = 1 } — dikerjakan di sini atau Buku 07 (alasannya); maksimumkan P = 3x + 2y dengan syarat ... (ke mana).
+- **Batas & asumsi:** daftar ini mengikat; mengarang teknik baru di luar daftar tidak dibenarkan.
+- **Keterkaitan:** merangkum seluruh "→ buku lain" tersebar di Bab 1–17.
+
+</details>
+
+<details>
+<summary><strong>C. Dua jalan untuk satu soal: memilih yang lebih aman</strong></summary>
+
+**Catatan:** Sebagian bentuk membuka dua jalan — definisi vs rumus induk, kuadratkan vs pecah dua kasus, tabel vs baca langsung — dan pilihannya bukan soal selera: tiap jalan punya titik rawannya sendiri; subbab membandingkan keamanan kedua jalan per bentuk dan menetapkan jalan utama yang dipakai ketika dikerjakan di bawah tekanan waktu.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih jalur penyelesaian yang paling aman untuk tiap bentuk beraalternatif.
+- **Poin bahasan:** mutlak: rumus induk (cepat, syarat kanan ≥ 0) vs definisi dua-kasus (panjang, hampir selalu aman) → pilih rumus bila syarat jelas, definisi bila ragu; dua mutlak berhadapan: jarak vs kuadratkan (hasil sama, jarak lebih cepat); pangkat genap: konversi mutlak vs pecah tanda (mutlak lebih ringkas); pecahan: aturan tanda vs alih-silang (alih-silang hanya aman bila semua penyebut pasti positif); kuadrat: tabular vs penebakan (dilarang); kapan MENGGANDAKAN pemeriksaan (saat jalan cepat berisiko).
+- **Definisi & notasi:** jalur utama — pilihan baku; jalur cadangan — untuk verifikasi.
+- **Rumus & prosedur:** prosedur: kenali bentuk beraalternatif → pilih jalur utama (peta subbab) → kerjakan → verifikasi singkat dengan jalur cadangan bila waktu memungkinkan.
+- **Contoh & latihan:** tentukan jalur utama lalu kerjakan: |3x − 9| < 6 (dua jalur: mana?); |x − 1| ≥ |x + 3| (jarak atau kuadrat?); (2x − 4)² ≤ 16 (konversi mutlak dulu?); bandingkan hasil dua jalur pada satu butir.
+- **Batas & asumsi:** kedua jalur yang sah selalu menghasilkan hasil sama — bila beda, ada kesalahan di salah satunya.
+- **Keterkaitan:** memakai Bab 10A–C dan Bab 12A–B.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk campuran: urutan membongkar lapisan</strong></summary>
+
+**Catatan:** Sebagian bentuk datang bersusun — nilai mutlak yang memuat pecahan, kuadrat di dalam mutlak, akar yang membungkus bentuk linear — dan kuncinya bukan teknik baru melainkan urutan: bongkar dari lapisan TERLUAR lebih dulu, biarkan hasilnya menjadi bentuk yang sudah dikenal, lalu lanjutkan ke lapisan berikutnya; membongkar serentak justru yang membuat kerja berantakan.
+
+**Brief:**
+- **Tujuan:** Pembaca membongkar bentuk bersusun dengan urutan luar-ke-dalam yang tertib.
+- **Poin bahasan:** mengenali lapisan: pembungkus terluar (mutlak/akar/pangkat) vs isi; urutan: bongkar luar → hasil berupa bentuk dalam → ulangi; mengapa tidak serentak (satu langkah = satu aturan setara); domain dikumpulkan dari SEMUA lapisan (penyebut + syarat akar + mutlak bila perlu); kasus isi luar berupa pecahan → bahaya pengalian penyebut muncul di dalam langkah (kembali ke aturan Bab 8); menandai urutan langkah pada catatan kerja.
+- **Definisi & notasi:** lapisan — pembungkus bersusun; pembongkaran berurutan — satu lapis per langkah.
+- **Rumus & prosedur:** prosedur: identifikasi pembungkus terluar → pilih aturannya (rumus induk / syarat akar / konversi pangkat) → selesaikan satu lapis → ulangi pada sisa bentuk → kumpulkan seluruh syarat → iriskan.
+- **Contoh & latihan:** bongkar berurutan: |x² − 4| < 5 (lapis luar mutlak → sistem dua batas pada kuadrat); |(2x)/(x − 3)| < 1 (lapis pecahan di dalam mutlak — tahap pertama memakai aturan mana); √(x − 1) + 3 ≥ 5 (akar terluar dulu baru simpulkan).
+- **Batas & asumsi:** susunan maksimal dua–tiga lapis pada latihan; urutan luar-dalam dipertahankan meski bisa dipersingkat.
+- **Keterkaitan:** merangkai teknik Bab 5, 8, 9, dan 12 dalam satu urutan baku.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan memetakan teknik</strong></summary>
+
+**Catatan:** Latihan khusus: enam butir berisi BENTUK yang berbeda-bentuk, dan tugas pertamanya bukan menyelesaikan melainkan menyebutkan teknik dan satu syarat utamanya — sebelum akhirnya dikerjakan; kebiasaan ini melatih jeda pembacaan yang selama ini justru paling sering dilewati.
+
+**Brief:**
+- **Tujuan:** Pembaca menetapkan teknik + syarat utama sebelum mengerjakan enam bentuk campuran.
+- **Poin bahasan:** jawaban wajib dua bagian: (i) teknik dari peta Bab 18A; (ii) syarat utamanya (kanonik nol / domain dulu / kanan ≥ 0 / titik belah / irisan); baru dikerjakan penuh; kesalahan umum saat memetakan: melihat angka lalu langsung menghitung; memetakan bentuk campuran: urut dari lapisan paling luar; membandingkan catatan dengan tetangga (bila teknik berbeda, adu argumen).
+- **Definisi & notasi:** peta-kerjakan — urutan dua tahap (petakan dulu, baru kerjakan).
+- **Rumus & prosedur:** prosedur per butir: (1) sebut teknik; (2) sebut syarat; (3) kerjakan; (4) tutup dengan daftar periksa Bab 19B.
+- **Contoh & latihan:** enam butir: (x² − 9)/(x + 1) ≥ 0; ||x| − 2| < 1; √(x + 5) ≤ x − 1; { |x − 1| > 2 ; x < 2x + 5 }; (2x + 6)³ > 0; 1/(x − 2) + 1/(x + 2) ≤ 1.
+- **Batas & asumsi:** seluruh butir ada di dalam peta; bila menemukan butir yang tidak ada di peta → periksa ulang pembacaan bentuknya.
+- **Keterkaitan:** menutup Bab 18; Bab 19 menyediakan daftar periksa penutup.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 19: Daftar periksa dan penutup</strong></summary>
+
+**Catatan:** Bab terakhir bukan materi baru melainkan perangkat pemakaian: daftar periksa per-bentuk, daftar periksa universal, satu alur kerja lengkap sebagai contoh penutup, peta hubungan ke buku-buku lain, lalu rangkuman perjalanan seluruh buku — semua yang dibutuhkan untuk mengerjakan pertidaksamaan dengan urutan yang tidak pernah melompat.
+
+<details>
+<summary><strong>A. Daftar periksa per-bentuk</strong></summary>
+
+**Catatan:** Lima daftar singkat disusun untuk lima keluarga besar — linear, kuadrat/pangkat-n, pecahan, mutlak, sistem — masing-masing berisi tiga sampai empat titik wajib yang selalu sama isinya dari soal ke soal, sehingga setelah latihan berulang daftar ini berubah menjadi kebiasaan baca yang berjalan nyaris otomatis.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai daftar periksa khusus tiap bentuk sebagai langkah sebelum menulis jawaban.
+- **Poin bahasan:** linear: kanonik? tanda bagi koefisien? status ketat?; kuadrat/pangkat-n: kanan nol? akar urut + pangkat faktor? tabel terisi? titik genap/ganjil?; pecahan: domain ditulis? aturan tanda? titik penyebut dibuang?; mutlak: kanan ≥ 0? wujud (terjepit/dua ekor)? irisan kasus?; sistem: per baris selesai? irisan (bukan gabungan)? uji ganda?; kebiasaan: satu daftar dipakai SEBELUM jawaban ditulis.
+- **Definisi & notasi:** daftar periksa per-bentuk — lima kartu pemeriksa.
+- **Rumus & prosedur:** prosedur: kenali bentuk → ambil kartunya → jalankan poin demi poin → tulis jawaban hanya setelah seluruh poin terpenuhi.
+- **Contoh & latihan:** pilih kartu yang tepat lalu jalankan pada: 3x − 7 ≤ 5; x² > 4x; 1 − 2/x ≥ 0; |5 − x| < 2; sistem dua baris — tulis hasil centang tiap poinnya.
+- **Batas & asumsi:** daftar tidak menggantikan pengerjaan; ia memeriksa hasil kerja.
+- **Keterkaitan:** memadatkan seluruh "pemeriksaan" yang tersebar di Bab 1–18.
+
+</details>
+
+<details>
+<summary><strong>B. Daftar periksa universal</strong></summary>
+
+**Catatan:** Di atas lima kartu khusus ada satu daftar yang berlaku untuk SEMUA bentuk — delapan langkah penutup yang dibaca berurutan setiap kali jawaban hendak dikunci: dari kecocokan bentuk sampai konsistensi empat wujud tulisan, karena kesalahan yang lolos di tahap akhir umumnya bukan kesalahan hitung melainkan kesalahan baca dan tulis.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan delapan langkah universal sebelum menyatakan jawaban final.
+- **Poin bahasan:** 8 langkah: (1) pertanyaan aslinya ditanyakan apa (tanda mana? rentang/diskrit?); (2) bentuk terbaca benar (peta Bab 18A); (3) seluruh langkah setara (tanda, kanonik, domain); (4) solusi diuji satu titik dalam; (5) titik batas diperiksa statusnya; (6) konteks/saringan dijalankan bila ada; (7) wujud jawaban sesuai penghubung (irisan/gabungan/semua/hampa); (8) tulisan final konsisten antar wujud + bahasa soal terjawab; kesalahan yang paling sering lolos: langkah 1 dan 7.
+- **Definisi & notasi:** delapan langkah universal; kunci "jawaban final".
+- **Rumus & prosedur:** prosedur: baca 8 langkah → centang satu per satu → bila ada yang gagal, kembali ke bab penyebabnya (peta Bab 19A).
+- **Contoh & latihan:** jalankan 8 langkah pada satu soal campuran: |x − 2| ≤ 4 dengan tambahan syarat x ≠ 0 → tulis hasil centang lalu jawaban final; identifikasi langkah mana yang paling sering terlewat pada pekerjaan sebelumnya.
+- **Batas & asumsi:** 8 langkah berlaku untuk seluruh buku; urutannya tetap.
+- **Keterkaitan:** penutup metode buku.
+
+</details>
+
+<details>
+<summary><strong>C. Satu alur penuh dari kalimat sampai empat wujud</strong></summary>
+
+**Catatan:** Sebagai contoh penutup, satu soal dikerjakan dari kalimat mentah sampai seluruh empat wujud tulisan dengan seluruh daftar periksa berjalan di tengahnya — bukan untuk menunjukkan teknik (sudah dikuasai), melainkan untuk memperlihatkan BENTUK kerja yang benar: urutan, jeda pemeriksaan, dan penutupan jawaban yang rapi.
+
+**Brief:**
+- **Tujuan:** Pembaca meniru alur kerja lengkap dan tertib pada satu soal rangkap.
+- **Poin bahasan:** alur: baca → petakan (Bab 18A) → terjemahkan → selesaikan per baris dengan kartu bentuk (Bab 19A) → iris/gabung → saring konteks → 8 langkah universal (Bab 19B) → tulis empat wujud → jawab bahasa soal; menunjukkan di mana jeda pemeriksaan disisipkan (bukan hanya di akhir); mencatat keputusan kecil (status titik, pilihan jalur) secara eksplisit; hasil: jawaban yang bisa diperiksa orang lain tanpa bertanya.
+- **Definisi & notasi:** alur rangkap penuh — gabungan seluruh prosedur buku.
+- **Rumus & prosedur:** prosedur: ikuti tujuh fase alur; tiap fase ditutup pemeriksaan singkat sebelum fase berikutnya.
+- **Contoh & latihan:** kerjakan penuh: "sebuah bilangan bulat lebih dari 10 dan tidak lebih dari 25, lalu dikurangi 5 hasilnya tetap positif" → selesaikan + tulis empat wujud + kalimat akhir; ulangi mandiri untuk soal: |2x − 6| ≤ 8 dengan konteks bilangan bulat positif.
+- **Batas & asumsi:** soal dipilih dari bentuk yang telah diajarkan; penulisan empat wujud wajib pada contoh penutup.
+- **Keterkaitan:** memakai seluruh kartu Bab 19A dan 8 langkah Bab 19B.
+
+</details>
+
+<details>
+<summary><strong>D. Peta hubungan ke buku lain</strong></summary>
+
+**Catatan:** Buku ini berdiri di antara dua tetangga: faktorisasi dan persamaan dari Buku 03 sebagai prasyarat, serta polinomial dan fungsi dari Buku 05–06 sebagai kelanjutan — ditambah tiga rujukan luar rantun (kalkulus, terapan, geometri) untuk situasi di luar batas; peta ini ditulis sebagai penutup resmi seluruh rujukan yang tersebar.
+
+**Brief:**
+- **Tujuan:** Pembaca memahami posisi buku ini dalam rantun dan memilih kelanjutan belajar yang tepat.
+- **Poin bahasan:** prasyarat: Buku 02 (pangkat/akar), Buku 03 (persamaan, faktorisasi, diskriminan); kelanjutan langsung: Buku 05 (polinomial — akar & bentuk), Buku 06 (fungsi — grafik yang memberi gambaran visual pertidaksamaan); rujukan batas: kalkulus (eksponen variabel, optimalisasi lanjut), Matematika Terapan (pemrograman linear), dua variabel (Buku 06 + geometri); kapan kembali membaca bagian ini: saat menemukan bentuk campuran baru.
+- **Definisi & notasi:** peta prasyarat–kelanjutan–batas; daftar rujukan resmi.
+- **Rumus & prosedur:** prosedur: tentukan titik sekarang (mana yang sudah dikuasai) → pilih langkah berikutnya dari peta → bila kena batas → rujuk sesuai daftar Bab 18B.
+- **Contoh & latihan:** tentukan rujukan: butir eksponen 2ˣ > 50 (ke mana?); butir "maksimumkan luas dengan keliling tetap" (ke mana?); butir faktorisasi polinomial derajat 4 (bisa di sini? bila perlu kembali ke mana?); peran grafik fungsi dalam memeriksa solusi mutlak.
+- **Batas & asumsi:** peta mengikuti batas yang sudah ditetapkan (Bab 18B); tidak ada rujukan baru di luar daftar.
+- **Keterkaitan:** merangkum seluruh "→ buku lain" dalam satu tempat.
+
+</details>
+
+<details>
+<summary><strong>E. Rangkuman perjalanan dan langkah penutup</strong></summary>
+
+**Catatan:** Penutup buku merangkum 19 bab dalam satu lintasan tunggal — dari pertidaksamaan linear pertama, melewati akar dan tanda, memasuki mutlak dan sistem, sampai daftar periksa akhir — dan menutup dengan lima kebiasaan yang harus tetap melekat jauh setelah buku ini ditutup.
+
+**Brief:**
+- **Tujuan:** Pembaca merapikan seluruh isi buku ke dalam satu lintasan dan menyimpan lima kebiasaan akhir.
+- **Poin bahasan:** lintasan: (1–4) dasar–linear–berpecahan–situasi; (5–8) akar & tanda: kuadrat, pangkat-n, pecahan; (9–12) mutlak sampai pangkat-akar; (13–16) irisan, logika, sistem situasi, konstruksi rentang; (17–19) kesalahan, batas, periksa; lima kebiasaan: baca bentuk dulu; kanonik & domain di depan; titik batas diperiksa statusnya; penghubung menentukan wujud; 8 langkah sebelum jawaban final; lanjutan alami: Buku 05 lalu Buku 06.
+- **Definisi & notasi:** lintasan 19 bab; lima kebiasaan.
+- **Rumus & prosedur:** prosedur penutup: telusuri lima bab blok → identifikasi blok paling lemah → kembali ke kartu periksa blok itu (Bab 19A) → ulangi latihan campuran Bab 17F.
+- **Contoh & latihan:** susun peta belajar pribadi: tiga blok materi + status penguasaan (tuntas/perlu ulang) + bab rujukan untuk tiap yang perlu ulang; kerjakan ulang butir pengecoh Bab 17F dan cocokkan dengan daftar periksa universal.
+- **Batas & asumsi:** rangkuman mengikuti urutan bab yang ada; tidak ada materi baru di bagian penutup.
+- **Keterkaitan:** menutup buku; kelanjutan resmi: Buku 05 Polinomial dan Buku 06 Fungsi Aljabar.
+
+</details>
+</details>
