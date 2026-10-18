@@ -974,3 +974,208 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 11: Substitusi lapis: mempercepat ekspresi dan persamaan</strong></summary>
+
+**Catatan:** Ketika sebuah bentuk kecil muncul berulang di dalam ekspresi, komposisi menawarkan jalan pintas: ganti seluruh kemunculan bentuk itu dengan satu simbol baru, kerjakan sebagai masalah biasa, lalu kembalikan — dan bab ini melatih tiga pemakaian nyata (faktorisasi berlapis, persamaan bentuk kuadratik, dan persamaan komposisi) beserta satu batas yang tidak boleh dilanggar: daerah jangkauan simbol pengganti.
+
+<details>
+<summary><strong>A. Pola sub-bentuk berulang</strong></summary>
+
+**Catatan:** Banyak ekspresi kompleks sesungguhnya hanya pola sederhana yang sub-bentuknya diwakili satu simbol: (x² + 1)² + 3(x² + 1) + 2 adalah u² + 3u + 2 dengan u = x² + 1 — dan kemampuan mengenali "sub-bentuk yang berulang" adalah keterampilan utama yang dilatih di sini.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali sub-bentuk berulang dan menyederhanakan ekspresi lewat substitusi.
+- **Poin bahasan:** mengenali pola: satu ekspresi muncul dua kali atau lebih dengan bentuk persis; langkah: beri nama u = sub-bentuk → tulis ulang dalam u → kerjakan (faktorkan/sederhanakan) → kembalikan u → sederhanakan hasil akhir bila memungkinkan; mengapa mempercepat: faktor tiga suku dlm u langsung terbaca; kebiasaan: menulis "u = …" eksplisit agar kembalian tidak tertukar; kasus sub-bentuk berbeda bentuk tetapi berkaitan (u dan 1/u) — cukup disinggung; verifikasi: kembalikan ke x dan kembangkan satu suku bila ragu.
+- **Definisi & notasi:** sub-bentuk; substitusi simbol pengganti.
+- **Rumus & prosedur:** prosedur: tandai sub-bentuk → u = … → tulis ulang → sederhanakan → kembalikan.
+- **Contoh & latihan:** sederhanakan dengan substitusi: (2x + 3)² + 5(2x + 3) + 6; (x − 3)⁴ − 4(x − 3)² + 4 (faktorkan sebagai bentuk u² − 4u + 4); tentukan sub-bentuk pada 1/(x + 1) + 2(x + 1) (apakah satu bentuk sama).
+- **Batas & asumsi:** penggantian hanya mempercepat — bentuk akhir hasil kembalian wajib diperiksa.
+- **Keterkaitan:** memakai faktorisasi Buku 05 dalam bentuk baru.
+
+</details>
+
+<details>
+<summary><strong>B. Persamaan bentuk kuadratik dalam lapis</strong></summary>
+
+**Catatan:** Persamaan seperti (g(x))² + p·g(x) + q = 0 berpura-pura menjadi persamaan kuadrat biasa begitu ditulis dalam u — diselesaikan untuk u, lalu tiap nilai u dibuka kembali menjadi persamaan pada x; dua tahap ini, yang sering disatukan dan menimbulkan akar terlewat, dibedakan tegas di sini.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan bentuk kuadratik-lapis dengan tahap pembukaan yang lengkap.
+- **Poin bahasan:** langkah 1: u = g(x) → selesaikan au² + bu + c = 0 (Buku 03); langkah 2: untuk TIAP nilai u, selesaikan g(x) = u (bisa linear, bisa butuh akar); menghitung jumlah kandidat: dua nilai u × jumlah akar per langkah 2; hati-hati: nilai u yang tidak terjangkau g (di luar rentang g) menghasilkan penyelesaian nol pada langkah 2 — bukan kesalahan, melainkan penyaringan wajar; verifikasi akhir: seluruh kandidat dicek ke persamaan awal; kasus diskriminan langkah 1 negatif → persamaan langsung tanpa penyelesaian (masuk akal: u tak pernah ada).
+- **Definisi & notasi:** bentuk kuadratik dalam lapis; tahap-buka.
+- **Rumus & prosedur:** rumus: u = g(x); au² + bu + c = 0 → u₁, u₂ → g(x) = u₁ atau g(x) = u₂; prosedur: substitusi → selesaikan u → buka per u → kumpulkan → cek.
+- **Contoh & latihan:** selesaikan: (x + 1)² − 5(x + 1) + 6 = 0; x⁴ − 5x² + 4 = 0 (u = x² — empat akar nyata bila ada); (2x − 1)² − 9(2x − 1) = 0 (faktor bersama mana yang ditarik lebih dulu); |x|² − 4|x| + 3 = 0 (dua lapis mutlak — buka berapa jalur).
+- **Batas & asumsi:** seluruh akar diperiksa ulang; langkah 2 memakai alat persamaan Buku 03–04.
+- **Keterkaitan:** memakai Bab 10A (bentuk berlapis).
+
+</details>
+
+<details>
+<summary><strong>C. Persamaan komposisi: dari luar ke dalam</strong></summary>
+
+**Catatan:** Persamaan (f ∘ g)(x) = c diselesaikan dengan MEMBALIK urutan langkah: dari nilai c di luar, kembalikan ke f lebih dulu (f(…) = c → isi dalam kurung), baru pecahkan g(x) = nilai itu — urutan balik inilah kebalikan dari evaluasi Bab 10C, dan tertukarnya membuat langkah dikerjakan berputar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan komposisi dengan urutan balik yang benar.
+- **Poin bahasan:** urutan evaluasi: g dulu → f; urutan penyelesaian: f dulu (dari hasil ke isi) → g; contoh bersih: f(u) = u + 5, g(x) = 3x: f(g(x)) = 11 → g(x) = 6 → x = 2; alternatif salah: menyelesaikan g(x) = 11 lebih dulu (hasil berbeda — buktikan); menulis dua langkah eksplisit seperti kebalikan dari langkah berantai; verifikasi: substitusi balik ke (f ∘ g)(x) = c; kasus f tidak dapat dibalik utuh — tentukan dulu nilai unik yang diizinkan (syarat satu-satu → Bab 12; cukup pakai kasus langsung); kait domain: x hasil akhir wajib di domain g dan nilai tengah di domain f.
+- **Definisi & notasi:** urutan balik komposisi; persamaan komposisi.
+- **Rumus & prosedur:** rumus: f(g(x)) = c → (bila f terbalik pada c) g(x) = f⁻¹(c) → x = …; prosedur: penggal luar → balik f → pecahkan g → verifikasi + domain.
+- **Contoh & latihan:** selesaikan: f(x) = 2x, g(x) = x − 4 dengan (f ∘ g)(x) = 10; f(x) = x² (x ≥ 0), g(x) = x + 3 dengan (f ∘ g)(x) = 16 (dua langkah balik); hitung cepat tanpa membalik: bila g(5) = 2 dan f(2) = 11, berapa (f ∘ g)(5) (latihan urutan maju dulu sebagai pembanding).
+- **Batas & asumsi:** penggalaman luar hanya sah bila nilai dijangkau f (kasus langsung pada butir); verifikasi wajib.
+- **Keterkaitan:** gerbang langsung ke syarat invers (Bab 12).
+
+</details>
+
+<details>
+<summary><strong>D. Batas substitusi: jangkauan simbol pengganti</strong></summary>
+
+**Catatan:** Substitusi u = g(x) membawa satu tanggung jawab tersembunyi: u hanya boleh mewakili nilai-nilai yang benar-benar DICAPAI oleh g — dan langkah terakhir selalu menyaring hasil kembali terhadap jangkauan itu; subbab menanam pemeriksaan ini sebagai kebiasaan, bukan sebagai pengecualian.
+
+**Brief:**
+- **Tujuan:** Pembaca menyaring hasil substitusi terhadap jangkauan g dan menuliskan rentang u yang sah.
+- **Poin bahasan:** jangkauan (rentang) g = himpunan nilai u yang mungkin; menulis rentang u lebih dulu (mis. g(x) = x² ≥ 0 → u ≥ 0); kandidat u di luar rentang → buang tanpa membuka langkah 2 (hemat kerja sekaligus mencegah akar palsu); contoh klasik: selesaikan √(x + 2) = x — kuadratkan menjadi x + 2 = x², dapat dua kandidat, lalu saring dengan syarat hasil akar tidak negatif (hasil akhir x = 2 saja; x = −1 dibuang); kaitan: inilah tahap saring yang sudah dipakai persamaan berakar (Buku 05) dan mutlak (Bab 7D); kebiasaan: daftar syarat di ATAS lembar kerja, bukan setelah bingung.
+- **Definisi & notasi:** jangkauan substitusi; penyaringan hasil.
+- **Rumus & prosedur:** rumus: u = g(x) → tulis D_u = R_g sebelum memulai; prosedur: rentang u → selesaikan → buang di luar rentang → cek persamaan awal.
+- **Contoh & latihan:** tentukan rentang u lebih dulu lalu selesaikan: u = √x pada √x = x − 2; u = x² pada x⁴ − 5x² + 4 = 0 (kandidat u negatif boleh dipakai atau tidak); tunjukkan kandidat mana yang terbuang pada persamaan |x + 1| = x − 4 (saring dengan syarat mutlak ≥ 0 dan x − 4 ≥ 0).
+- **Batas & asumsi:** penyaringan memakai syarat eksplisit (rentang/definisi), bukan perkiraan.
+- **Keterkaitan:** merangkum kebiasaan verifikasi Bab 10D.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan substitusi lapis</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir berurutan dari yang paling bersih sampai yang paling berlapis — dan pada setiap butir, tiga hal wajib tertulis: deklarasi u, langkah balik (bila persamaan), dan penyaringan akhir terhadap jangkauan.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir substitusi dengan deklarasi dan penyaringan lengkap.
+- **Poin bahasan:** rangkaian: kenali sub-bentuk → deklarasi u (sertakan rentangnya) → kerjakan dalam u → kembalikan/buka → saring → verifikasi; kasus faktorisasi berlapis; kasus kuadratik-lapis dua tahap; kasus persamaan komposisi (urutan balik); kasus yang hasil akhirnya terbuang semua (ada kandidat tapi tak ada yang lulus) — ditulis sebagai "tanpa penyelesaian" dengan alasan penyaringan; verifikasi: substitusi ke persamaan/ekspresi awal.
+- **Definisi & notasi:** seluruh perangkat Bab 11; kriteria selesai: u dideklarasikan + rentang disebut + hasil tersaring.
+- **Rumus & prosedur:** prosedur per butir: u → sederhanakan/selesaikan → kembalikan → saring → cek.
+- **Contoh & latihan:** enam butir: (1) faktorkan: (x² − 2x)² − 3(x² − 2x) + 2; (2) selesaikan: (x² + 2x)² = 4(x² + 2x) (faktor bersama atau u — pilih); (3) selesaikan: 1/(x²) − 7/x + 10 = 0 (u = 1/x — jangkauannya apa); (4) komposisi: f(x) = 3x + 1, g(x) = x²: (f ∘ g)(x) = 28 dengan x > 0; (5) rentang: selesaikan √(3x + 1) = x − 1 (u = hasil akar ≥ 0 — saring kandidatnya); (6) tulis satu persamaan yang semua kandidatnya terbuang oleh jangkauan u = x² (kamu menyusun soalnya, lalu tunjukkan penyaringannya).
+- **Batas & asumsi:** tanpa fungsi transenden (eksponen-logaritma di luar cakupan buku); seluruh hasil dicek.
+- **Keterkaitan:** menutup teknik; Bab 12 membalik pemetaan itu sendiri.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 12: Invers fungsi: syarat dan sifat</strong></summary>
+
+**Catatan:** Invers berarti membalikkan arah pemetaan — setiap hasil dikembalikan ke masukan asalnya — tetapi balikan itu hanya menjadi FUNGSI bila setiap hasil menunjuk tepat satu masukan; bab ini membangun seluruh teori di atas satu syarat (satu-satu), sepasang konsekuensi (domain-rentang bertukar), dan satu alat bantu visual (cerminan terhadap garis y = x).
+
+<details>
+<summary><strong>A. Membalik pemetaan dan notasi f⁻¹</strong></summary>
+
+**Catatan:** Bila f memetakan a ke b, inversnya memetakan b kembali ke a — tukar posisi masukan dan hasil — dan notasi f⁻¹ dibaca "f inverse", BUKAN "satu per f": kesalahan bacaan ini begitu mendarah daging sehingga subbab memasangnya di baris pertama sebelum lanjut ke syarat.
+
+**Brief:**
+- **Tujuan:** Pembaca memahami pembalikan pemetaan dan membaca notasi f⁻¹ dengan benar.
+- **Poin bahasan:** contoh konkret: f memetakan 2 → 7; invers memetakan 7 → 2; pasangan terbalik: (a, b) ↔ (b, a); NOTASI: f⁻¹(x) dibaca "f inverse dari x" — bukan 1/f(x); perbedaan nyata: f(x) = 2x → f⁻¹(x) = x/2, sementara 1/f(x) = 1/(2x) (dua fungsi berbeda — buktikan pada satu titik); kapan balikan itu sendiri layak disebut fungsi → subbab B; domain dan rentang bertukar → subbab C; kebiasaan: bila ditanya "invers", selalu sebutkan arah pemetaan yang dibalik.
+- **Definisi & notasi:** fungsi inverse; pasangan terbalik; pembacaan f⁻¹.
+- **Rumus & prosedur:** rumus: f(a) = b ⇔ f⁻¹(b) = a; prosedur: tulis pasangan f → tukar tiap pasangan → periksa apakah hasilnya fungsi (B).
+- **Contoh & latihan:** dari himpunan pasangan {(1, 3), (2, 5), (4, 7)}: tulis pemetaan balikannya; bandingkan f⁻¹ dan 1/f untuk f(x) = 3x pada x = 6 (dua angka berbeda — hitung); bila f(10) = 4 dan f mempunyai inverse, tulis pernyataan balikannya tanpa menghitung lain.
+- **Batas & asumsi:** pembalikan yang diuji "layak fungsi" baru diberi nama f⁻¹ (lanjut B).
+- **Keterkaitan:** uji fungsi Bab 3B dipakai ulang dengan syarat lebih ketat.
+
+</details>
+
+<details>
+<summary><strong>B. Syarat satu-satu dan mengapa kuadrat gagal</strong></summary>
+
+**Catatan:** Invers menjadi fungsi hanya bila setiap hasil punya MASUKAN tunggal — syarat satu-satu — yang pada gambar diperiksa dengan uji garis tegak yang sama, dan pada hitung dengan pernyataan: dua masukan berbeda wajib menghasilkan hasil berbeda; fungsi kuadrat penuh gagal pada titik ini, dan kegagalannya justru menjadi kunci pembatasan domain nanti.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai fungsi satu-satu dan mengenali kegagalan umumnya.
+- **Poin bahasan:** definisi satu-satu: x₁ ≠ x₂ ⇒ f(x₁) ≠ f(x₂); uji grafis: garis tegak (sudah lulus fungsi) + "tiap tegak hanya kena sekali" — sama dengan syarat tidak ada dua hasil berimbas-dua; kegagalan klasik: f(x) = x² pada seluruh real → 3 dan −3 sama-sama memetakai 9 (balikannya butuh memilih); juga gagal: fungsi konstan non-konstan (semua masukan → satu hasil); cakupan buku cukup pada syarat satu-satu — inverse dipakai pada rentang hasil f (domain hasil = rentang f) tanpa syarat tambahan; pengecekan langkah: daftar dua masukan yang diduga "menyatu" lalu hitung; penting: syarat ini soal SIFAT, bukan soal bentuk aturan — x³ satu-satu, x⁴ tidak.
+- **Definisi & notasi:** fungsi satu-satu (injectif ringan); kegagalan dua-masukan-satu-hasil.
+- **Rumus & prosedur:** rumus: satu-satu ⇔ f(x₁) = f(x₂) ⇒ x₁ = x₂; prosedur: uji substitusi dua masukan bebas atau baca grafik tegak → simpulkan.
+- **Contoh & latihan:** putuskan satu-satu: f(x) = 3x − 1; f(x) = x² pada seluruh real; f(x) = x³; f(x) = |x|; f(x) = x² dengan D = {x : x ≥ 0} (pembatasan menyelamatkan — mengapa); tulis dua masukan sebagai bukti gagal untuk fungsi konstan f(x) = 5.
+- **Batas & asumsi:** cakupan buku: cukup syarat satu-satu; pemenuhan lain tidak diminta.
+- **Keterkaitan:** uji tegak Bab 3B; penyelamatan kuadrat → Bab 12E dan Bab 13C.
+- **Kesalahan umum:** menganggap setiap fungsi memiliki inverse — balikan sebuah fungsi hanya menjadi fungsi bila aslinya satu-satu; f(x) = x² pada seluruh real menghasilkan balikan yang menuntuk dua masukan untuk 9 (dari 3 dan −3), sehingga f⁻¹ tidak terdefinisi sebagai fungsi tanpa membatasi domain lebih dulu.
+
+</details>
+
+<details>
+<summary><strong>C. Domain dan rentang bertukar posisi</strong></summary>
+
+**Catatan:** Bila f: A → B adalah satu-satu, maka balikannya adalah fungsi dari B ke A — domain invers persis rentang asli, dan rentang invers persis domain asli; penukaran pasangan ini adalah bagian dari definisi, bukan hasil perhitungan, sehingga ia wajib disebut bahkan sebelum balikan itu dikarang.
+
+**Brief:**
+- **Tujuan:** Pembaca menuliskan domain dan rentang f⁻¹ langsung dari f tanpa membalik aturan lebih dulu.
+- **Poin bahasan:** kaidah: f: A → B (satu-satu) ⇒ f⁻¹: B → A; D_{f⁻1} = R_f; R_{f⁻1} = D_f; implikasi: nilai yang mustahil bagi f menjadi masukan mustahil bagi f⁻¹; mengecek kesesuaian: bila ditanya f⁻¹(9) sedangkan 9 di luar R_f → tidak terdefinisi (jawaban tegas, bukan dibiarkan); contoh daftar pasangan: D dan R dibaca langsung dari kolom; contoh aturan: rentang f dihitung dulu (Bab 2E) → itulah domain f⁻¹; kesalahan lazim: menyalin D_f sebagai D_{f⁻1} padahal yang bertukar adalah D dengan R; verifikasi: ketiga himpunan ditulis pada satu lembar sebelum menghitung balikan.
+- **Definisi & notasi:** pemetaan balik f: A → B; pertukaran D–R.
+- **Rumus & prosedur:** rumus: D_{f⁻1} = R_f; R_{f⁻1} = D_f; prosedur: tulis D_f, R_f → tukar → gunakan untuk uji terdefinisi.
+- **Contoh & latihan:** dari f: {1, 2, 3} → {4, 5}: putuskan apakah mungkin satu-satu (bandingkan jumlah masukan dan hasil); dari f dengan D = {2, 4, 6}, R = {1, 3, 5} satu-satu: tulis D dan R balikannya; f(x) = 2x + 3 dengan D = seluruh real: apa D dan R f⁻¹ (hitung R lewat sifat linier); tentukan apakah f⁻¹(100) terdefinisi bila f(x) = √(x − 1) (R_f-nya apa).
+- **Batas & asumsi:** syarat satu-satu dari subbab B tetap berdiri; pertukaran berlaku sebelum perhitungan.
+- **Keterkaitan:** rentang f sudah dibangun Bab 2E.
+- **Kesalahan umum:** menyalin domain f sebagai domain f⁻¹ — yang bertukar adalah D dan R: bila f(x) = 2x + 3 didefinisikan pada seluruh real, f⁻¹(x) = (x − 3)/2 juga domainnya seluruh real KARENA rentang f seluruh real; tetapi bila domain f hanya [0, ∞), f⁻¹ hanya terdefinisi pada [3, ∞) (rentang f), bukan di seluruh real.
+
+</details>
+
+<details>
+<summary><strong>D. Sifat identitas balikan</strong></summary>
+
+**Catatan:** Pasangan f dan f⁻¹ saling mengembalikan: menerapkan f lalu f⁻¹ membawa kembali ke masukan semula, dan begitu pula sebaliknya — dua pernyataan identitas ini menjadi alat verifikasi paling andal: hasil sebuah perhitungan invers diuji dengan menyusun komposisinya, dan bila identitasnya lulus, hitungannya sah.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai f⁻¹(f(x)) = x dan f(f⁻¹(x)) = x sebagai verifikasi dan pemahaman.
+- **Poin bahasan:** dua identitas: f⁻¹(f(x)) = x untuk x di D_f; f(f⁻¹(x)) = x untuk x di D_{f⁻1}; arti: balikan membatalkan langkah (bukan invers aritmetika 1/f); kait urutan balik Bab 11C: f(g(x)) = c diselesaikan dengan f⁻¹ bila f satu-satu di situ; verifikasi wajib: komposisi dua arah + cocokkan aturan, D, dan R; kasus identitas: f(x) = x (inversnya dirinya sendiri); tidak boleh: memeriksa hanya satu arah (kanan saja) — keduanya dilakukan; menuliskan komposisi pada ekspresi, bukan pada nama saja.
+- **Definisi & notasi:** identitas balikan; pembatalan komposisi.
+- **Rumus & prosedur:** rumus: f⁻¹ ∘ f = id pada D_f; f ∘ f⁻¹ = id pada D_{f⁻1}; prosedur: hitung balikan → susun dua arah → cocokkan domain → simpulkan.
+- **Contoh & latihan:** verifikasi (hitung dua arah) untuk f(x) = 4x − 7 dengan f⁻¹(x) = (x + 7)/4; periksa titik: f(2) = 1 dan f⁻¹(1) = 2 (dua arah kembali); sebutkan mengapa f(x) = x³ dan f⁻¹(x) = ∛x memenuhi kedua identitas pada seluruh real; temukan satu kesalahan klasik: seseorang hanya memeriksa f⁻¹(f(5)) dan menyimpulkan benar — apa yang belum diperiksa.
+- **Batas & asumsi:** identitas berlaku pada daerah masing-masing (domain yang tepat disebut).
+- **Keterkaitan:** memakai komposisi Bab 10 sepenuhnya.
+
+</details>
+
+<details>
+<summary><strong>E. Membatasi domain: menyelamatkan fungsi tak-satu-satu</strong></summary>
+
+**Catatan:** Kuadrat yang tadinya gagal justru menjadi kandidat inverse terbaik begitu domainnya dipotong setengah — dan karena titik puncak memisahkan dua "daging" fungsi, memilih salah satunya membuat tiap hasil kembali menunjuk satu masukan; subbab memakai potongan ini sebagai pintu masuk alami ke pembangunan invers (Bab 13).
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun fungsi satu-satu lewat pembatasan domain dan menuliskan balikannya secara konseptual.
+- **Poin bahasan:** masalah: x² gagal karena dua cabang bertemu; solusi: potong di sumbu simetri x = h → dua kandidat: [h, ∞) atau (−∞, h]; tiap potongan menjadi fungsi berbeda dengan inverse berbeda — sebutkan cabangnya dalam jawaban; kasus mutlak: |x| diselamatkan dengan memotong di puncak (sama prinsip); rumus kaidah: pada kuadrat, hasil ≥ k (sisi puncak); memeriksa ulang satu-satu setelah dipotong (dua titik baru mustahil berbagi hasil); konsekuensi: inverse memilih ± akar sesuai cabang (ingat √ = cabang non-negatif — kait Bab 8A); penulisan lengkap: sertakan domain/range hasil pemotongan.
+- **Definisi & notasi:** domain terpotong; cabang terpilih.
+- **Rumus & prosedur:** rumus: f(x) = x² pada [0, ∞) → satu-satu; pada (−∞, 0] → satu-satu; prosedur: tentukan sumbu simetri → pilih cabang → uji satu-satu → (Bab 13 membangun aturannya).
+- **Contoh & latihan:** tentukan potongan yang membuat f(x) = x² − 4x + 4 satu-satu (dua pilihan rentang — tulis keduanya); |x − 3| pada x ≥ 3 vs x ≤ 3 (mana yang bernilai murni naik); mengapa f(x) = x³ tidak perlu dipotong (bedakan dari kuadrat); tulis fungsi terpotong dari parabola dengan puncak (−2, 1) yang hanya berada di sisi kiri.
+- **Batas & asumsi:** pemilihan cabang selalu dinyatakan eksplisit; tanpa turunan (pemisah = sumbu simetri).
+- **Keterkaitan:** masuk ke prosedur membangun Bab 13C.
+
+</details>
+
+<details>
+<summary><strong>F. Invers pada gambar: cerminan y = x</strong></summary>
+
+**Catatan:** Balikan sebuah fungsi bergambar adalah pantulan terhadap garis y = x — pasangan (a, b) menjadi (b, a) — dan seluruh teori subbab sebelumnya dapat dibaca ulang dari gambar: satu-satu berarti tiap garis tegak bertemu kurva sekali, cerminan tetap menjadi fungsi hanya bila aslinya sudah satu-satu.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca inverse dari grafik dan memverifikasi sifatnya secara visual.
+- **Poin bahasan:** pantulan y = x: (a, b) → (b, a) (garis ini berupa cermin 45° — sumbu datar dan tegak berskala sama); garis y = x sendiri adalah fungsi yang inverse-nya dirinya (titik-titik di garis itu tidak berpindah); membaca domain-rentang dari dua gambar: D hasil = R asli (terkonfirmasi visual); pantulan garis lurus miring (contoh y = 2x + 1 → bayangan menyeberang); memeriksa titik: ambil satu titik asli, tukar koordinatnya, pastikan ada di gambar hasil; kapan pantulan berhenti menjadi fungsi: bila aslinya tak satu-satu (uji tegak pada gambar hasil); menuliskan pasangan titik penting (potong sumbu) sebelum dan sesudah.
+- **Definisi & notasi:** cerminan terhadap y = x; grafik balikan.
+- **Rumus & prosedur:** rumus: (a, b) ∈ grafik f ⇔ (b, a) ∈ grafik f⁻¹; prosedur: tandai 3 titik asli → tukar koordinat → titik-titik hasil → sambung pantulan → uji tegak.
+- **Contoh & latihan:** dari grafik f melalui (0, −2) dan (1, 1): gambar pantulan lalu tulis dua titik hasilnya; tukar koordinat titik (2, −2): hasilnya (−2, 2) — simpulkan bahwa garis y = −x terpantulkan ke dirinya sendiri sebagai garis meski tiap titiknya bertukar pasangan; gambar kasar y = 2x + 1 dan bayangannya; pada gambar hasil, temukan satu garis tegak yang memotong dua kurva dan simpulkan apakah aslinya satu-satu.
+- **Batas & asumsi:** skala sumbu sama agar pantulan 45° terjaga; gambar disediakan/digambar sendiri.
+- **Keterkaitan:** menutup teori invers; Bab 13 membangun aturannya secara aljabar.
+
+</details>
+
+<details>
+<summary><strong>G. Latihan syarat dan sifat invers</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir lintas-sifat — menilai balikan layak-fungsi, menukar domain-rentang, memakai identitas, sampai membaca pantulan — dengan format tetap: syarat diperiksa dulu, himpunan disebut, baru balikan ditulis.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan enam butir teori invers dengan urutan periksa-syarat yang disiplin.
+- **Poin bahasan:** urutan wajib: (1) apakah f fungsi; (2) apakah satu-satu (atau domain dipotong dulu); (3) tulis D dan R balikannya; (4) baru bicara aturan/invers; kasus "balikan tidak terdefinisi sebagai fungsi" → jawaban dijelaskan dengan temuan dua-masukan; identitas dipakai sebagai verifikasi; cerminan dipakai untuk membaca; penulisan pasangan: f(a) = b ⇔ f⁻¹(b) = a pada setiap jawaban; konsistensi: domain selalu ikut tertulis.
+- **Definisi & notasi:** seluruh perangkat Bab 12; kriteria selesai: syarat + D/R + aturan (bila ada) lengkap.
+- **Rumus & prosedur:** prosedur per butir: periksa satu-satu → tukar D/R → eksekusi → verifikasi identitas.
+- **Contoh & latihan:** enam butir: (1) balik pasangan {(0, 1), (1, 3), (3, 8)} — putuskan layak fungsi atau tidak, lalu tulis D/R hasil; (2) f(x) = 5 − 2x: mengapa satu-satu, dan apa D/R f⁻¹ sebelum mencari aturannya; (3) f(x) = x² dengan D = [0, ∞): uji satu-satu lalu tentukan f⁻¹(16) dari pasangan konsep; (4) verifikasi f(x) = (x − 1)/3 dengan f⁻¹(x) = 3x + 1 (dua arah); (5) baca dua titik bayangan dari titik (−2, 5) setelah cerminan y = x; (6) f(x) = |x − 4|: jelaskan mengapa inverse gagal, lalu tulis domain potongan yang menyelamatkannya (dua pilihan).
+- **Batas & asumsi:** tanpa menyebut istilah di luar buku; seluruh balikan diverifikasi.
+- **Keterkaitan:** menutup teori; Bab 13 menurunkan prosedur aljabar.
+
+</details>
+</details>
