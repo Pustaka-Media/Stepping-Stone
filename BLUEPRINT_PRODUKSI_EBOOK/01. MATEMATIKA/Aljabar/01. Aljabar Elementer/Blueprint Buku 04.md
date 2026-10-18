@@ -768,3 +768,208 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 9: Nilai mutlak dasar</strong></summary>
+
+**Catatan:** Nilai mutlak menambah satu lapis kejutan pada pertidaksamaan: satu bentuk yang menyembunyikan dua ekspresi berbeda di balik satu tanda. Alih-alih membongkar tiap soal secara ad hoc, bab ini menyiapkan dua rumus induk — "terjepit" untuk tanda lebih kecil dan "dua ekor" untuk tanda lebih besar — lalu memastikan pembaca tahu persis kapan keduanya boleh dipakai dan apa yang membuat kasus sisi kanan negatif berakhir beda.
+
+<details>
+<summary><strong>A. Sifat dan makna nilai mutlak</strong></summary>
+
+**Catatan:** Sebelum menyelesaikan apa pun, empat sifat disimpan sebagai pegangan: nilai mutlak selalu ≥ 0, bernilai nol hanya bila isinya nol, diperlakukan seperti tanda kurung saat mengalikan pecahan, dan kuadratnya sama dengan kuadrat isinya — yang terakhir membuka jalan "kuadratkan kedua sisi" pada kasus jarak (Bab 10A).
+
+**Brief:**
+- **Tujuan:** Pembaca memakai sifat-sifat nilai mutlak sebagai alat manipulasi dasar.
+- **Poin bahasan:** |x| = jarak x dari nol di garis bilangan; |x| ≥ 0 untuk semua x dan |x| = 0 ⇔ x = 0; |x·y| = |x|·|y| sehingga |2x/5| = 2|x|/5; |x|² = x²; nilai mutlak sebagai "penghapus arah" pada perkalian.
+- **Definisi & notasi:** nilai mutlak |x| — jarak x dari nol; sifat non-negatif; sifat perkalian.
+- **Rumus & prosedur:** rumus: |x| ≥ 0; |xy| = |x||y|; |x/a| = |x|/|a| (a ≠ 0); |x|² = x²; sifat: |x| = 0 ⇔ x = 0.
+- **Contoh & latihan:** nilai: |−7|; |3 − π| (tanpa kalkulator, tandai apa yang diketahui π); sederhanakan: |−4x| untuk x < 0; buktikan |x|² = x² dari definisi sifat dua arah.
+- **Batas & asumsi:** |x| = −x hanya bila x ≤ 0 — jangan dipakai buta-butaan; akar eksternal ≠ nilai mutlak.
+- **Keterkaitan:** menyegarkan mutlak dari Buku 03 Bab 12D sebelum dipakai pada pertidaksamaan.
+
+</details>
+
+<details>
+<summary><strong>B. Dua bentuk kunci: terjepit dan dua ekor</strong></summary>
+
+**Catatan:** Inti seluruh nilai mutlak tersimpan dalam dua rumus induk: |x| < a berarti jaraknya KECIL sehingga x terjepit di antara −a dan a, sementara |x| > a berarti jaraknya BESAR sehingga x jatuh di dua ekor yang terpisah — dua bentuk yang tidak boleh tertukar karena keduanya menghasilkan wujud jawaban yang sama sekali berbeda.
+
+**Brief:**
+- **Tujuan:** Pembaca menyimpan dan menjelaskan dua rumus induk nilai mutlak beserta wujud jawabannya.
+- **Poin bahasan:** |x| < a (a > 0) → −a < x < a — satu rentang; |x| > a (a > 0) → x < −a atau x > a — dua rentang terpisah; versi ≤ dan ≥ (ujung ikut pada keduanya); menjelaskan lewat jarak: dekat vs jauh dari nol; mengapa istilah "atau" pada kasus besar (Bab 14 mengesahkan namanya); salah urutan rumus = jawaban terbalik.
+- **Definisi & notasi:** bentuk terjepit (satu rentang) vs bentuk dua ekor (dua rentang); syarat a > 0.
+- **Rumus & prosedur:** rumus: |x| < a ⇔ −a < x < a; |x| > a ⇔ x < −a atau x > a; versi tanda ≤/≥ mengikuti.
+- **Contoh & latihan:** tulis tanpa mutlak: |x| < 6; |x| ≤ 6; |x| > 6; |x| ≥ 6 — empat rumus, empat wujud; tandai mana yang berupa satu rentang.
+- **Batas & asumsi:** a harus positif (kasus a ≤ 0 → subbab E); tanpa mutlak = tanpa kejutan.
+- **Keterkaitan:** rumus induk untuk seluruh Bab 9–11.
+
+</details>
+
+<details>
+<summary><strong>C. Tanda lebih kecil: rentang terjepit</strong></summary>
+
+**Catatan:** Kasus tanda lebih kecil dipasang langsung tanpa jalan memutar: begitu bentuk terjepit dikenali, pertidaksamaan dapat dibuka dalam satu langkah menjadi rantai dua batas — dan penyelesaiannya langsung berupa rentang yang siap dilukis, lengkap dengan status ujungnya yang mengikuti tanda awal.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan nilai mutlak bertanda lebih kecil dalam satu langkah baku.
+- **Poin bahasan:** memastikan sisi kanan positif lebih dulu (syarat rumus); membuka ke rantai −a < isi < a; status ujung: tanda ketat → ujung keluar; melukis rantai di garis bilangan; menulis tiga wujud solusi; uji titik tengah.
+- **Definisi & notasi:** rantai terjepit — bentuk −a < isi < a; langkah tunggal pembukaan mutlak.
+- **Rumus & prosedur:** rumus: |isi| < a → −a < isi < a (dengan a > 0); prosedur: pastikan kanan > 0 → buka rantai → selesaikan dua batas → tulis rantai → uji.
+- **Contoh & latihan:** selesaikan: |x| < 4; |x| ≤ 0,5; |x| < 0 (baca dulu sebelum menulis apa pun); tulis tiga wujud untuk tiap jawaban.
+- **Batas & asumsi:** isi mutlak masih konstanta-ber-variabel tunggal polos; isi linear → Bab 10B.
+- **Keterkaitan:** penerapan langsung Bab 9B.
+
+</details>
+
+<details>
+<summary><strong>D. Tanda lebih besar: dua ekor terpisah</strong></summary>
+
+**Catatan:** Kasus tanda lebih besar melahirkan dua rentang yang tidak pernah disambung — dan penulisan yang benar harus memakai "atau", bukan garis rentang tunggal yang membentang dari −a ke a; subbab khusus menjaga pembaca tidak menuliskan wujud terjepit untuk pertanyaan yang menuntut dua ekor.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan nilai mutlak bertanda lebih besar dan menulis dua rentangnya tanpa tertukar.
+- **Poin bahasan:** membuka ke dua kasus: x < −a atau x > a; status ujung pada ≥ (ujung ikut masing-masing); menolak menulisnya sebagai −a > x > a (wujud mustahil); melukis dua ekor terpisah; penulisan "x ≤ −5 atau x ≥ 5" sebagai teks dan sebagai himpunan gabungan; pemeriksaan: uji titik di tiap ekor.
+- **Definisi & notasi:** dua ekor terpisah — dua segmen solusi; istilah "atau" dipakai sebagai pembaca alami (nama resminya Bab 14).
+- **Rumus & prosedur:** rumus: |isi| > a → isi < −a atau isi > a (a > 0); prosedur: pastikan kanan > 0 → pecah dua cabang → selesaikan masing-masing → tulis dua rentang + "atau" → uji.
+- **Contoh & latihan:** selesaikan: |x| > 3; |x| ≥ 3; |x| > 0 (apa artinya bila nol sendiri dilarang); tulis sebagai dua segmen terpisah pada garis bilangan.
+- **Batas & asumsi:** a > 0 tetap syarat; isi linear → Bab 10B; penggabungan dua rentang → logika "dan/atau" Bab 14.
+- **Keterkaitan:** pasangan Bab 9C; prakonsep "atau" pertidaksamaan.
+
+</details>
+
+<details>
+<summary><strong>E. Sisi kanan nol dan negatif: keputusan sebelum menulis</strong></summary>
+
+**Catatan:** Rumus induk hanya hidup bila sisi kanan positif — dan ketika kanannya nol atau negatif, jawabannya justru ditentukan oleh sifat non-negatif, bukan oleh rumus; di sini pula kesalahan klasik muncul: menjawab |x| = −3 dengan x = ±3, padahal nilai mutlak mustahil bernilai negatif. Kasus ini dipisahkan agar keputusan "baca sifat dulu, baru pilih rumus" menjadi kebiasaan.
+
+**Brief:**
+- **Tujuan:** Pembaca memutuskan solusi pertidaksamaan nilai mutlak berkanonik non-positif tanpa memaksa rumus induk.
+- **Poin bahasan:** |x| = −3 → mustahil (sifat non-negatif) → tidak ada solusi — bukan x = ±3; |x| < −5 → hampa; |x| ≥ −5 → semua nilai (kanan negatif selalu kalah dari |x|); |x| ≤ 0 → hanya x = 0; urutan keputusan: cek kanan dulu → baru pilih jalur; mengapa rumus −a < isi < a pada a negatif menghasilkan rantai yang keadaannya terbalik.
+- **Definisi & notasi:** keputusan kanan-nol/negatif — cabang pembacaan sebelum rumus; simpulan: semua nilai / hampa / titik tunggal.
+- **Rumus & prosedur:** prosedur: bandingkan kanan dengan 0 → kanan < 0: gunakan sifat |isi| ≥ 0 → baca apakah ≥ 0 selalu kalah/menang → tulis "semua" / "hampa"; kanan = 0: kembalikan ke |isi| = 0.
+- **Contoh & latihan:** tentukan status: |x| = −2; |x| < −0,1; |x| > −8; |x| ≤ 0 — empat keputusan berbeda; periksa ulang dengan substitusi x tunggal pada yang "semua nilai".
+- **Batas & asumsi:** hanya sisi kanan konstanta; sisi kanan mengandung variabel → Bab 11.
+- **Keterkaitan:** sifat Bab 9A dipakai sebagai jaring pengaman rumus induk.
+- **Kesalahan umum:** menjawab |x| = −3 dengan x = ±3 — memakai rumus tanpa mengecek sisi kanan, padahal nilai mutlak tidak pernah bernilai negatif.
+
+</details>
+
+<details>
+<summary><strong>F. Pusat bergeser: |x − c| sebagai jarak ke c</strong></summary>
+
+**Catatan:** Ketika nol di dalam mutlak berganti menjadi (x − c), seluruh gambaran jarak ikut bergeser: kini jarak x terhadap titik c, sehingga terjepit dan dua-ekor tidak lagi berpusat di nol melainkan di c — satu substitusi geometris yang mengubah −a/a menjadi c−a/c+a tanpa memperkenalkan teknik baru.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan |x − c| ⋛ a dengan membaca pusat dan lebar rentangnya.
+- **Poin bahasan:** |x − c| = jarak x ke titik c; versi terjepit: c − a < x < c + a (rentang berpusat c, lebar 2a); versi dua ekor: x < c − a atau x > c + a; mengapa c − a dulu (kecil ke besar); melukis pusat dan batas; mencocokkan kembali dengan kasus c = 0.
+- **Definisi & notasi:** pusat mutlak — titik c; lebar rentang — 2a.
+- **Rumus & prosedur:** rumus: |x − c| < a ⇔ c − a < x < c + a; |x − c| > a ⇔ x < c − a atau x > c + a (a > 0); prosedur: kenali c dan a → pilih bentuk → tulis → uji pusat dan titik luar.
+- **Contoh & latihan:** selesaikan: |x − 4| < 2 (lukis titik 4 dan batasnya); |x + 3| ≤ 5 (bentuk x − (−3): siapa pusatnya); |x − 1| > 3.
+- **Batas & asumsi:** isi linear polos (koefisien x = 1); koefisien ≠ 1 → Bab 10B.
+- **Keterkaitan:** geometri sifat Bab 9A menopang seluruh rumus.
+
+</details>
+
+<details>
+<summary><strong>G. Latihan integratif nilai mutlak dasar</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir campuran yang memaksa pembaca memilih rumus dari bentuk soal — terjepit, dua ekor, pusat bergeser, sampai kanan negatif — dan satu pemeriksaan wajib sebelum menulis jawaban: memastikan sisi kanan positif dan wujud rentang sesuai tanda yang ditanya.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih dan menerapkan jalur yang tepat untuk enam bentuk mutlak berbeda.
+- **Poin bahasan:** urutan keputusan: kanan ≥ 0? → bentuk (pusat nol / bergeser) → tanda (terjepit / dua ekor) → status ujung → tulis + uji; kasus kanan negatif di tengah rangkaian; wujud jawaban: satu rantai vs dua segmen; menolak wujud mustahil (−a > x > a); pemeriksaan titik pusat dan titik luar.
+- **Definisi & notasi:** seluruh perangkat Bab 9; peta keputusan sebagai ringkasan.
+- **Rumus & prosedur:** prosedur per butir: baca kanan → kenali pusat → pilih rumus induk → selesaikan → uji → tulis.
+- **Contoh & latihan:** enam butir: |x| ≥ 2; |x − 5| ≤ 1; |x + 2| > 4; |x| < −1; |x − 3| ≥ 0 (kanan nol: baca maknanya); |x − 0,5| < 0,1 (pusat pecahan, rentang kecil).
+- **Batas & asumsi:** bentuk linier polos di dalam mutlak; bentuk berkoefisien → Bab 10.
+- **Keterkaitan:** menutup dasar; Bab 10 menaikkan tingkat kesulitan.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 10: Nilai mutlak lanjutan</strong></summary>
+
+**Catatan:** Bab ini menaikkan tiga rintangan sekaligus: koefisien di dalam mutlak, dua mutlak yang berhadapan, dan bentuk yang ternyata paling aman dibongkar memakai definisi langsung — bukan rumus. Pilihan antara ketiganya didasarkan pada bentuk soal, dan subbab pertama menempatkan pembacaan jarak sebagai penghubung ke persamaan nilai mutlak yang sudah dikuasai.
+
+<details>
+<summary><strong>A. Dua nilai mutlak berhadapan: jarak dua titik</strong></summary>
+
+**Catatan:** Pertidaksamaan yang membandingkan |x − a| dengan |x − b| tidak lagi bicara tentang angka melainkan tentang jarak: mana yang lebih dekat antara titik a dan titik b — dan karena kedua sisi sama-sama tidak negatif, keputusannya dapat diambil dengan mengkuadratkan kedua sisi, sebuah teknik yang menyatukan soal jarak menjadi bentuk biasa.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan dua nilai mutlak berhadapan lewat interpretasi jarak dan pengkuadratan.
+- **Poin bahasan:** |x − a| = jarak x ke a; membaca pertanyaan: "dekat ke mana"; titik tengah (a + b)/2 sebagai penentu batas; pengkuadratan dua sisi aman karena keduanya ≥ 0 dan sisi kuadrat tidak pernah negatif; hasil: linear biasa (Buku 03 / Bab 2); kasus sama-dengan-bentuk mutlak lain (≥) sudah dibahas pada Buku 03 Bab 13 — kini versi "<".
+- **Definisi & notasi:** pertidaksamaan jarak — perbandingan dua jarak; titik tengah sebagai penentu.
+- **Rumus & prosedur:** rumus: kuadratkan dua sisi → (isi kiri)² ≥ (isi kanan)² → bentuk biasa → selesaikan; prosedur: kenali dua pusat → kuadratkan (atau baca jarak langsung) → linear → uji titik tengah.
+- **Contoh & latihan:** selesaikan: |x − 1| < |x − 5| (kubalah titik tengah mana yang lebih dekat ke 1 dan 5); |x + 2| ≤ |x − 3|; |x − 4| > |x|.
+- **Batas & asumsi:** kedua sisi bentuk mutlak polos; bila salah satu sisi konstanta → pakai rumus induk Bab 9 saja.
+- **Keterkaitan:** melanjutkan Buku 03 Bab 13 (versi ≥) ke versi < dan ≤.
+
+</details>
+
+<details>
+<summary><strong>B. Koefisien di dalam mutlak: akar bentuk ax + b</strong></summary>
+
+**Catatan:** Begitu koefisien x berbeda dari satu, pusatnya pindah ke −b/a dan lebarnya ikut ikut terbagi a — tetapi alih-alih menghafal rumus baru, subbab ini menempatkan akar −b/a sebagai titik awal yang membuat bentuk ax + b kembali terbaca sebagai jarak yang sudah akrab.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan |ax + b| ⋛ c dengan menemukan akar bentuk sebagai pusat.
+- **Poin bahasan:** akar ax + b = −b/a sebagai pusat; lebar rentang = c/|a| (pembagian oleh |a| — nilai mutlak koefisien); alternatif tanpa hafalan: pecah dua cabang definisi (subbab C) — kedua jalan sah; memilih jalur rumus bila cepat; status ujung tetap mengikuti tanda awal.
+- **Definisi & notasi:** pusat akar-bentuk — titik −b/a; lebar terbagi |a|.
+- **Rumus & prosedur:** rumus: |ax + b| < c ⇔ −c < ax + b < c (a ≠ 0, c > 0) → selesaikan rantai; versi > → dua cabang; alternatif: definisi (Bab 10C).
+- **Contoh & latihan:** selesaikan: |2x − 6| < 4 (dua jalan: rantai, atau pecah definisi — cocokkan); |3x + 9| ≥ 6; |−x + 1| < 2 (perhatikan koefisien −1).
+- **Batas & asumsi:** c > 0; c ≤ 0 → kembali ke Bab 9E; a ≠ 0.
+- **Keterkaitan:** rumus induk Bab 9B disesuaikan; pendahulu definisi Bab 10C.
+
+</details>
+
+<details>
+<summary><strong>C. Pecah definisi: jalan baku tanpa rumus</strong></summary>
+
+**Catatan:** Ada satu metode yang selalu berhasil tanpa perlu mengingat bentuk apa pun: pecah nilai mutlak menurut definisinya — bila isi ≥ 0 tulis apa adanya, bila isi < 0 tulis dengan tanda berkebalikan — dua kasus yang masing-masing diselesaikan seperti pertidaksamaan biasa lalu hasilnya disaring dengan syarat kasusnya; kelebihannya justru terlihat pada bentuk-bentuk yang rumus induk tidak siap menanganinya.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan nilai mutlak dengan metode definisi dua-kasus dan penyaringan hasil.
+- **Poin bahasan:** definisi: |u| = u bila u ≥ 0; = −u bila u < 0; langkah: tentukan titik nol isi → buat dua kasus → selesaikan tiap kasus → IRISKAN hasil dengan syarat kasusnya → gabungkan; mengapa hasil kasus tanpa irisan harus dibuang; kapan metode ini lebih aman (bentuk rumit, koefisien negatif, mutlak bertumpuk); perbandingan singkat dengan rumus induk (hasil akhir wajib sama).
+- **Definisi & notasi:** metode definisi / dua-kasus; syarat kasus — irisan wajib; titik nol isi — batas kasus.
+- **Rumus & prosedur:** prosedur: cari titik nol isi → kasus 1 (isi ≥ 0): |u| → u → selesaikan → irisan syarat; kasus 2 (isi < 0): |u| → −u → selesaikan → irisan; gabung dua irisan.
+- **Contoh & latihan:** selesaikan dengan dua kasus: |2x − 1| > 5 (bandingkan hasilnya dengan jalur rumus); |1 − 3x| ≤ 4; kasus dengan hasil kasus bertentangan syaratnya → hampir hampa.
+- **Batas & asumsi:** titik nol isi harus benar; irisan per kasus wajib — tanpa irisan hasil bisa melebar keluar.
+- **Keterkaitan:** definisi Bab 9A dipakai penuh; teknik irisan menyiapkan logika "dan" Bab 13.
+
+</details>
+
+<details>
+<summary><strong>D. Mutlak bertumpuk: satu lapis demi satu lapis</strong></summary>
+
+**Catatan:** Ketika nilai mutlak berada DI DALAM nilai mutlak, strateginya bukan membongkar semuanya sekaligus melainkan membongkar dari luar ke dalam: bentuk |isi| ⋛ k diselesaikan lebih dulu sebagai langkah pertama, dan setelah lapisan luar terbuka, tersisa pertidaksamaan mutlak biasa yang sudah dikuasai — satu rekursi kecil yang menghemat kebingungan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan nilai mutlak bertumpuk dengan strategi luar-ke-dalam.
+- **Poin bahasan:** membaca struktur: lapisan luar dulu (rumus induk terhadap isi bertumpuk) → menghasilkan kasus baru berupa mutlak biasa → selesaikan masing-masing → gabungkan dengan aturan "atau" bila dua cabang; menyaring tiap hasil terhadap syarat bentuk luar (kanan ≥ 0 dsb.); alternatif: kasus definisi berlapis (lebih panjang, tetap sah); uji titik yang menyentuh lapisan dalam.
+- **Definisi & notasi:** mutlak bertumpuk — nilai mutlak berisi mutlak; pembongkaran luar-ke-dalam.
+- **Rumus & prosedur:** prosedur: anggap isi bertumpuk sebagai satu variabel → buka luar dengan rumus induk → dapat dua sub-soal mutlak → buka lagi → saring → gabung.
+- **Contoh & latihan:** selesaikan: ||x| − 4| < 1 (buka luar, lalu dua ekor di dalam); ||x| − 3| ≥ 2; | |x − 1| − 2 | ≤ 0.
+- **Batas & asumsi:** maksimal dua lapis di cakupan ini; lapisan lebih banyak → struktur berulang yang sama.
+- **Keterkaitan:** merangkai ulang Bab 9B–F dua kali berturut-turut.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan rangkap nilai mutlak lanjutan</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir campuran yang menguji pilihan metode — jarak berhadapan, koefisien di dalam, definisi dua-kasus, dan bertumpuk — karena kematangan pada nilai mutlak terlihat bukan dari banyaknya rumus yang dihafal melainkan dari kemampuan memilih jalan terpendek yang benar untuk tiap bentuk.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih metode yang tepat untuk tiap bentuk mutlak dan menghasilkan solusi tervalidasi.
+- **Poin bahasan:** peta pilihan metode: dua mutlak berhadapan → jarak/kuadratkan; koefisien → rantai atau definisi; bertumpuk → luar-ke-dalam; kanan negatif → sifat non-negatif; konsistensi wujud jawaban (rantai vs dua ekor); uji titik pusat dan titik luar tiap solusi; menandai langkah irisan bila memakai definisi.
+- **Definisi & notasi:** seluruh perangkat Bab 9–10; peta metode sebagai ringkasan keputusan.
+- **Rumus & prosedur:** prosedur per butir: identifikasi bentuk → pilih metode → kerjakan → saring → uji → tulis.
+- **Contoh & latihan:** lima butir: |x − 2| < |x + 4|; |4x + 8| > 12; |2 − x| ≤ |3x + 1|; ||x + 1| − 3| < 2; |x − 6| < −2 (putuskan dulu).
+- **Batas & asumsi:** dua mutlak berhadapan hanya bentuk polos; mutlak berjumlah lebih dari dua di luar cakupan buku.
+- **Keterkaitan:** menutup mutlak murni; Bab 11 merangkainya dengan linear.
+
+</details>
+</details>
