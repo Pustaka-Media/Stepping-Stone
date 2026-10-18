@@ -1571,3 +1571,207 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 17: Pasangan konjugat akar dan faktorisasi penuh atas C</strong></summary>
+
+**Catatan:** Bab ini menutup lingkar terakhir teka-teki: pada polinomial berkoefisien NYATA, akar non-real tidak pernah datang sendirian — konjugatnya ikut menjadi akar — sehingga kelompok dua-dua pasangan itu kembali melahirkan faktor berkoefisien real, sementara di sisi lain, atas bilangan kompleks faktorisasi dapat dilanjutkan sampai seluruh faktornya linear; dua pandangan inilah yang membuat "faktor terakhir" bisa dibaca dari kedua ujung.
+
+<details>
+<summary><strong>A. Teorema pasangan konjugat</strong></summary>
+
+**Catatan:** Teorema pasangan konjugat dinyatakan dengan syarat yang tidak boleh lepas: koefisien polinomial harus SEMUA real — bila z adalah akarnya, maka konjugat z̄ juga akar dengan pangkat yang sama; dari syarat koefisien-real itulah seluruh konskuensi berikutnya tumbuh, termasuk fakta bahwa kuadrat D < 0 bukan "akhir cerita" melainkan gerbang ke pasangan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatakan teorema pasangan konjugat beserta syarat sahnya dan menemukan pasangan akar.
+- **Poin bahasan:** pernyataan: P berkoefisien real, z akar ⇒ z̄ akar (pangkat sama); SYARAT: koefisien real — bila ada satu koefisien pun yang kompleks, teorema tidak otomatis (kontraproduk ringan: P = x − (1 + i) punya akar 1 + i tanpa konjugatnya); memakai Vieta kompleks: penjumlahan semua akar real (koefisien real) → akar non-real harus saling meniadakan imajiner → berpasangan; jumlah akar genap untuk non-real; contoh cepat: akar 2 + 3i pada kubik real → langsung ada 2 − 3i.
+- **Definisi & notasi:** teorema pasangan konjugat; pasangan akar non-real.
+- **Rumus & prosedur:** rumus: P(x) ∈ ℝ[x], P(z) = 0 ⇒ P(z̄) = 0; prosedur temukan pasangan: ambil bagian imaginer akar → balik tandanya → daftarkan sebagai akar berikutnya.
+- **Contoh & latihan:** untuk polinomial real, tulis pasangan dari akar: −5i; 1 − i√2; 3 + 0i (apa pasangannya); nyatakan akar ketiga kubik real bila dua akarnya 4 + i dan 4 − i.
+- **Batas & asumsi:** koefisien real (tanpa kecuali); pangkat pasangan sama; akar real berpasangan dengan dirinya sendiri (tidak dihitung ganda).
+- **Keterkaitan:** menyelesaikan teka-teki anggaran Bab 16C.
+- **Kesalahan umum:** menerapkan pasangan konjugat tanpa memeriksa koefisien polinomial — teorema hanya sah untuk koefisien real; pada x − (1 + i), akar 1 + i tidak memiliki pasangan konjugat — satu-satunya akar tetap 1 + i, tanpa memaksa kehadiran 1 − i.
+
+</details>
+
+<details>
+<summary><strong>B. Pasangan melahirkan faktor berkoefisien real</strong></summary>
+
+**Catatan:** Dua faktor linear dari pasangan akar selalu dapat digabung balik menjadi satu kuadrat berkoefisien real — (x − z)(x − z̄) = x² − 2·Re(z)·x + |z|² — dan inilah jembatan dua arah: faktor nyata-tertulis di real melahirkan pasangan kompleks, pasangan kompleks melahirkan kuadrat yang kini jelas mengapa diskriminannya negatif.
+
+**Brief:**
+- **Tujuan:** Pembaca menggabungkan pasangan akar menjadi kuadrat real dan membalikkannya.
+- **Poin bahasan:** rumus gabung: (x − z)(x − z̄) = x² − 2Re(z)x + z·z̄ = x² − 2Re(z)x + |z|²; koefisien selalu real (pasangan meniadakan bagian imaginer); mengapa hasilnya D < 0: 4Re(z)² − 4|z|² = −4(Im z)² ≤ 0 (nol hanya bila Im z = 0); arah sebaliknya: kuadrat real dengan D < 0 → pecah di ℂ menjadi dua faktor konjugat; menerka akar dari kuadrat: Re = −b/2a, |Im| = √(−D)/(2a); menjaga catatan: kedua arah memakai koefisien yang real.
+- **Definisi & notasi:** faktor gabung pasangan; kuadrat induk.
+- **Rumus & prosedur:** rumus: x² − 2Re(z)x + |z|²; invers: a(x² + px + q) dengan D < 0 → a(x − z)(x − z̄); prosedur: pasangan → hitung Re dan |z| → susun kuadrat → verifikasi D < 0.
+- **Contoh & latihan:** gabungkan: (x − (2 + 3i))(x − (2 − 3i)) menjadi kuadrat real; dari x² + 6x + 13 (diskriminannya negatif) tulis dua faktor di ℂ; buktikan langkah: D dari kuadrat pasangan z = 1 − i selalu negatif.
+- **Batas & asumsi:** penggabungan hanya sah untuk pasangan konjugat; koefisien hasil selalu real.
+- **Keterkaitan:** membalik Bab 11D (kuadrat D < 0) ke sisi kompleks.
+
+</details>
+
+<details>
+<summary><strong>C. Mengapa kubik nyata selalu berakar nyata</strong></summary>
+
+**Catatan:** Kombinasi dua teorema menghasilkan karya keras yang sering ditanyakan: kubik berkoefisien real PASTI memiliki akar nyata — pasangan non-real menghabiskan dua slot dengan koefisien imajinernya yang saling meniadakan, dan derajat ganjil menyisakan tepat satu slot yang tidak bisa diisi pasangan; penutup simpulan ini adalah kontrapositif yang paling berguna di seluruh buku.
+
+**Brief:**
+- **Tujuan:** Pembaca membuktikan kelengkapan akar nyata kubik nyata dan memperluasnya ke derajat ganjil.
+- **Poin bahasan:** rantai: Σ akar = koefisien (real) → akar non-real datang berpasangan (kontribusi imajinernya nol) → pada derajat ganjil, sisa jumlah slot ganjil → minimal satu akar real; implikasi: setiap derajat ganjil nyata punya akar nyata → faktor linear nyata tersedia → faktorisasi real berjalan (Bab 11 selalu punya kandidat pertama); kebalikannya TIDAK: derajat genap nyata boleh tanpa akar real (x² + 1) — kapan punnya dan kapan tidak; kait uji nyata: satu kandidat nyata terjamin ADA, meski kandidat kecil belum tentu menemukannya (bagian dalam rahasianya); menutup simpulan dengan syaratnya: "koefisien real, derajat ganjil".
+- **Definisi & notasi:** jaminan akar-nyata derajat-ganjil; kontrapositif pasangan.
+- **Rumus & prosedur:** rumus: P ∈ ℝ[x], deg P ganjil ⇒ ∃ akar nyata; prosedur penutupan: pisahkan pasangan non-real → sisa slot = derajat − 2k → ganjil ⇒ ≥ 1.
+- **Contoh & latihan:** nyatakan keberadaan akar nyata untuk: x³ − 7x + 14; x⁵ + 2x³ − x + 1; mengapa derajat genap tidak termasuk jaminan ini — tunjukkan bahwa x⁴ + 4 memang tanpa akar nyata; tunjukkan bahwa x³ + 3x + 1 punya jaminan (setelah itu boleh mencari kandidatnya).
+- **Batas & asumsi:** kubik/derajat ganjil + koefisien real; jaminan keberadaan, bukan jumlah akar nyata (boleh tiga).
+- **Keterkaitan:** sintesis A + B pada Bab 16C.
+
+</details>
+
+<details>
+<summary><strong>D. Faktorisasi penuh di atas C</strong></summary>
+
+**Catatan:** Di atas real, faktorisasi berhenti pada kuadrat D < 0; di atas kompleks, hal yang sama justru TERUS dipecah sampai semua faktornya linear — teorema dasar menjamin tiap sisa kuadrat punya dua akar, dan bab ini menuliskan kriteria penyelesaian versi kompleks berdampingan dengan versi real yang sudah dimiliki.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan faktorisasi sampai linear di ℂ dan membandingkan dua kriteria berhenti.
+- **Poin bahasan:** kriteria ℂ: semua faktor (x − r) linear + pimpinan → selesai; prosedur: faktorkan real dulu (pintas hemat) → tiap sisa D < 0 dipecah via rumus akar atau pasangan → linear; alternatif tunggal: langsung dari daftar akar lengkap (Bab 16B) — dua jalur konvergen; membandingkan real vs ℂ pada soal yang sama: x⁴ + 1 real = 2 kuadrat, ℂ = 4 linear; verifikasi: derajat total + pimpinan + (bila perlu) satu substitusi.
+- **Definisi & notasi:** faktorisasi atas ℂ; kriteria berhenti ℂ vs real.
+- **Rumus & prosedur:** rumus: P(x) = a·(x − r₁)(x − r₂)…(x − rₙ), seluruh rᵢ di ℂ; prosedur: faktor real → pecah kuadrat sisa (−b ± √D)/(2a) → tulis linear penuh → verifikasi.
+- **Contoh & latihan:** faktorkan penuh di ℂ: x² + 4; x² − 2x + 5; x⁴ + 4 (faktorkan real dulu — baru pecah yang tersisa); bandingkan: ditulis real vs ℂ untuk x² + x + 1.
+- **Batas & asumsi:** seluruh akar dihitung di ℂ; representasi akar non-real memakai akar kuadrat + i.
+- **Keterkaitan:** memakai Bab 16B dan Bab 17B.
+
+</details>
+
+<details>
+<summary><strong>E. Rekonstruksi: dari akar kompleks ke polinomial</strong></summary>
+
+**Catatan:** Arah terbalik dilatih di sini: diberi daftar akar — nyata maupun kompleks — tugasnya adalah menulis kembali polinomialnya, dan kunci tetap sama seperti rekonstruksi di Bab 6: kalikan seluruh (x − rᵢ), lalu paksa pimpinannya; yang berbeda hanya lingkup daftarnya, dan langkah penggabungan pasangan membuat hasil akhir dapat dipilih real atau kompleks sesuai kebutuhan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun polinomial dari daftar akar kompleks, dengan pimpinan terkendali.
+- **Poin bahasan:** rumus dasar: P = a·∏(x − rᵢ) (kembali ke bentuk kanonik); pasangan → gabung dulu (Bab 17B) bila hasil real diinginkan; hasil vs permintaan: bila soal meminta berkoefisien real, WAJIB menggabungkan pasangan; verifikasi: derajat = jumlah slot; pimpinan = a; konstanta = a·(−1)ⁿ·∏rᵢ; kasus pangkat: akar berulang → faktor berpangkat; kasus campuran: 2 real + 1 pasangan → bentuk a(x − p)(x − q)(x² + px + q') format bebas.
+- **Definisi & notasi:** rekonstruksi dari daftar akar; pemaksaan pimpinan.
+- **Rumus & prosedur:** rumus: P(x) = a·∏(x − rᵢ); prosedur: daftar → kelompokkan pasangan → gabung jadi kuadrat real → kalikan linear sisanya → tentukan a (dari data tambahan).
+- **Contoh & latihan:** tulis polinomial berkoefisien real berderajat 3 dengan pimpinan 1 dan akar 2, i, −i; tulis polinomial P berderajat 2 dengan akar 3 + 4i dan pimpinan 2 (bandingkan dengan kuadratnya); dari akar 0, 1 + i, 1 − i (pimpinan −1) tulis bentuk kanoniknya.
+- **Batas & asumsi:** permintaan "koefisien real" mewajibkan pasangan lengkap; data tambahan untuk menentukan a.
+- **Keterkaitan:** lanjutan Bab 6B pada domain ℂ.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan pasangan dan faktorisasi C</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir latihan yang bergerak di dua arah — menemukan pasangan, menggabungkan ke kuadrat, membuktikan jaminan kubik, sampai faktorisasi linear penuh — semuanya dengan satu disiplin: lingkup faktorisasi (real atau ℂ) dan syarat koefisien-real dinyatakan terbuka sebelum mengerjakan.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai teorema pasangan pada enam situasi campuran dengan lingkup yang konsisten.
+- **Poin bahasan:** rangkaian: kenali lingkup + koefisien → tentukan ada pasangan atau tidak → gabung/pecah → faktorkan → verifikasi derajat dan pimpinan; kasus kubik ganjil (jaminan nyata); kasus kuartik dengan dua pasangan; kasus rekonstruksi dari akar non-real; kasus "bedakan real vs ℂ" pada kuadrat D < 0; audit penutup: tiap jawaban menyebut lingkupnya.
+- **Definisi & notasi:** seluruh perangkat Bab 17; kriteria selesai: lingkup + derajat + pimpinan.
+- **Rumus & prosedur:** prosedur per butir: baca lingkup → pilih alat (pasangan/gabung/pecah) → eksekusi → verifikasi.
+- **Contoh & latihan:** enam butir: (1) pasangan dari −3 − 7i (koefisien real) lalu kuadratnya; (2) buktikan 2 − i adalah akar dari x³ − 3x² + x + 5 bila 2 + i akar (cukup lewat konjugat) — cek dulu koefisiennya real; (3) faktorkan real dulu lalu ℂ: x² + 6x + 11; (4) tulis kubik nyata dengan akar 1 dan pasangan ±i (pimpinan 2); (5) hitung sisa akar di ℂ untuk derajat 5 dengan satu pasangan 1 ± 2i dan satu akar nyata ganda; (6) polinomial nyata dengan akar 3 + 4i dan −5 → tulis faktor real berkuadratnya, baru pecah di ℂ.
+- **Batas & asumsi:** seluruh klaim memuat lingkup (real/ℂ) dan syarat koefisien; pengulangan dihitung sesuai pangkat.
+- **Keterkaitan:** menutup teori akar; Bab 18 mengaudit kesalahan lintas-bab.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 18: Kesalahan umum lintas-bab</strong></summary>
+
+**Catatan:** Buku kini lengkap, dan yang paling sering menggugurkan nilai bukan ketidakmampuan melainkan kecelakaan bahasa: tertukarnya "akar" dengan "faktor", "penyelesaian" dengan "identitas", luputnya tanda pada pembagian bersarang, serta simpulan yang lingkupnya melebihi bukti yang dimiliki; bab ini menyaring seluruh polinomial-buku dalam enam butir pemeriksaan berantai.
+
+<details>
+<summary><strong>A. Tertukar istilah: akar, faktor, derajat</strong></summary>
+
+**Catatan:** Tiga pasangan kata paling rawan tertukar dipisahkan di sini: akar vs faktor (x = 2 vs x − 2), penyelesaian persamaan vs kebenaran identitas, derajat vs koefisien pimpinan (5 vs 7 pada 7x⁵); masing-masing dilatih lewat kalimat yang sengaja dibuat "hampir benar" untuk diperbaiki.
+
+**Brief:**
+- **Tujuan:** Pembaca memperbaiki kalimat yang tertukar istilah dan memilih terminologi yang tepat.
+- **Poin bahasan:** akar = bilangan (x = c); faktor = polinomial ((x − c)); derajat = pangkat tertinggi; pimpinan = koefisiennya; persamaan: punya himpunan penyelesaian; identitas: benar untuk SEMUA substitusi; "P(2) = 0" dibaca benar sebagai pernyataan, bukan sebagai penyelesaian persamaan; penyunting kalimat: temukan kata yang salah pakai lalu ganti dengan istilah yang dimaksud; kesalahan menghitung derajat hasil kali = jumlah derajat (bukan yang tertinggi).
+- **Definisi & notasi:** pasangan terminologi rawan; kalimat hampir-benar.
+- **Rumus & prosedur:** prosedur audit: tandai objek kalimat → cocokkan definisi → ganti istilah → baca ulang keseluruhannya.
+- **Contoh & latihan:** perbaiki kalimat: "faktor dari x³ − 8 adalah 2"; "derajat dari (x² + 1)³ adalah 2"; "persamaan x + 1 = x + 1 memiliki penyelesaian x = 3"; tulis sendiri satu kalimat benar yang memuat keempat istilah akar/faktor/derajat/pimpinan.
+- **Batas & asumsi:** kalimat diperbaiki tanpa mengubah angka soal aslinya.
+- **Keterkaitan:** mengaudit istilah seluruh Bab 1–17.
+
+</details>
+
+<details>
+<summary><strong>B. Cekcer tanda pada operasi bersarang</strong></summary>
+
+**Catatan:** Meski peraturannya sudah dua buku, tanda tetap menjadi mesin kesalahan nomor satu: minus yang tidak tersebar saat pengurangan, i² yang dilupakan, dan hasil bagi sintetis yang tertukar — subbab menyaringnya lewat lima baris kerja yang sengaja dibuat penuh perangkap.
+
+**Brief:**
+- **Tujuan:** Pembaca menemukan dan memperbaiki kesalahan tanda pada lima baris hitung bersarang.
+- **Poin bahasan:** daftar periksa tanda: (1) minus pengurangan tersebar ke semua suku kanan; (2) i² → −1; (3) hasil bagi sintetis: suku terakhir dibaca, jangan ditulis balik; (4) penjumlahan koefisien berlawanan tanda; (5) eksponen negatif pada pecahan: balik dan tandai; menulis ulang tiap baris eksplisit bila lebih dari dua operasi; verifikasi cepat: substitusi titik mudah (0, 1) pada keseluruhan.
+- **Definisi & notasi:** perangkap tanda bersarang; verifikasi titik mudah.
+- **Rumus & prosedur:** prosedur: hitung per langkah → tulis hasil tiap langkah → cocokkan tiap tanda → verifikasi titik.
+- **Contoh & latihan:** temukan kesalahan (perbaiki sendiri seluruhnya): (x² − (3x − 4)) disederhanakan jadi x² − 3x − 4; i⁶ = 1; (5 − 3i) − (2 − 5i) = 3 − 2i; 6x² + x − 12 ditulis (3x + 4)(2x − 3); −(x³ − 2x + 1) = −x³ − 2x + 1.
+- **Batas & asumsi:** kesalahan selalu berupa salah tanda, bukan salah konsep.
+- **Keterkaitan:** mengaudit Bab 4, 5, 11, 14.
+
+</details>
+
+<details>
+<summary><strong>C. Turnamen ringkas: pilih metode yang tepat</strong></summary>
+
+**Catatan:** Lima butir cepat meniru ujian berjalan: hanya diberi bentuk soal, tugas pertama memilih metode (grouping, kuadrat sempurna, identitas pangkat, daftar kandidat, rekonstruksi), dan pilihan yang salah membuat waktu terbuang walau hasil akhir mungkin tercapai — turnamen melatih kecepatan memilih, bukan sekadar kecepatan menghitung.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih metode faktorisasi/penyelesaian paling ringkas dalam hitungan detik.
+- **Poin bahasan:** lima butir, dua menit: kenali bentuk → akses gudang metode (Bab 9–13) → pilih satu → kerjakan penuh; penilaian ganda: benar + metode paling pendek; alasan penolakan metode lain ditulis seperlunya; perangkap: soal yang tampak identitas tetapi sebenarnya butuh daftar kandidat; verifikasi singkat: derajat dan satu titik.
+- **Definisi & notasi:** katalog metode buku; turnamen ringkas.
+- **Rumus & prosedur:** prosedur: 10 detik kenali → 10 detik pilih → kerjakan → cek derajat.
+- **Contoh & latihan:** lima butir (pilih metode lalu selesaikan): x⁴ − 16; 2x³ − 18x; x³ − 4x² + x + 6 (tanpa keterangan akar); 6x² + x − 2 (bentuk umum); P(x) = (x + 1)(x² + 4) − 2x(x + 1) (struktur apa yang terlihat lebih dulu).
+- **Batas & asumsi:** seluruh bentuk sudah diajarkan; nilai penuh hanya untuk metode terpendek yang benar.
+- **Keterkaitan:** merangkum Bab 9–13.
+
+</details>
+
+<details>
+<summary><strong>D. Turnamen mode putus: asumsi tersembunyi</strong></summary>
+
+**Catatan:** Turnamen berikutnya tidak menghitung, melainkan memutuskan: lima kalimat kerja dihentikan di tengah jalan dan tugasnya menilai apakah langkah terakhir SAH — boleh berhenti di sini, perlu syarat tambahan, atau melanggar aturan bab — latihan yang persis menguji pemahaman syarat, bukan hafalan rumus.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai kesahuan sebuah langkah penyelesaian dan melengkapi syaratnya bila kurang.
+- **Poin bahasan:** lima kalimat putus: (1) "sisa kuadrat, saya berhenti" (real — perlu D < 0; ℂ — lanjut); (2) "semua kandidat gagal, maka tanpa akar" (perlu: lingkup nyata, khususnya rasional — koreksi bahasanya); (3) "x = 2 akar ganda" (perlu pembagian ganda membuktikan); (4) "jumlah akar = derajat" (perlu: di ℂ berpengulangan); (5) "polinomial ini tidak bisa dipecah lagi" (perlu sebut lingkup); menulis kalimat pengganti yang utuh.
+- **Definisi & notasi:** langkah terputus; syarat sah langkah; audit simpulan.
+- **Rumus & prosedur:** prosedur: baca sampai titik putus → sebut syarat sah → lengkapi atau tolak → tulis kalimat utuh pengganti.
+- **Contoh & latihan:** nilai tiap kalimat putus (lalu lengkapi): "Faktorisasi saya berhenti di (x² + 6x + 13) karena sudah kuadrat"; "Dari daftar kandidat habis, simpulannya: tanpa akar"; "Karena x³ ganjil, semua akarnya nyata"; tulis ulang satu kalimat agar sah.
+- **Batas & asumsi:** penilaian hanya memakai syarat yang tertulis di buku ini.
+- **Keterkaitan:** mengaudit Bab 11D, 12E, 16C, 17A.
+
+</details>
+
+<details>
+<summary><strong>E. Turnamen kombinasi: berpindah bentuk</strong></summary>
+
+**Catatan:** Kesalahan terakhir yang paling halus muncul ketika sebuah soal meminta bentuk A tetapi data diberikan dalam bentuk B — daftar akar vs koefisien, kuadrat real vs pasangan kompleks, kandidat vs faktor — turnamen ini melatih empat kali berpindah bentuk tanpa kehilangan informasi di jembatannya.
+
+**Brief:**
+- **Tujuan:** Pembaca memindahkan data antar-bentuk (kanonik, Vieta, faktorisasi, daftar akar) tanpa kehilangan informasi.
+- **Poin bahasan:** peta perpindahan: daftar akar ⇄ bentuk kanonik (kalikan); kanonik ⇄ koefisien (kembangkan); koefisien ⇄ Vieta (jumlah/hasil kali); kuadrat D < 0 ⇄ pasangan (Bab 17B); kehilangan informasi paling sering: melupakan faktor pimpinan saat berpindah; verifikasi dua arah: pindahkan bolak-balik hasilnya identik; kecepatan: gunakan Vieta bila hanya jumlah/hasil kali yang ditanya (tanpa mengembangkan penuh).
+- **Definisi & notasi:** peta perpindahan bentuk; faktor pimpinan sebagai kunci kehilangan.
+- **Rumus & prosedur:** prosedur: identifikasi bentuk awal + tujuan → ambil jembatan perpindahan → jalankan → verifikasi balik.
+- **Contoh & latihan:** empat kali berpindah: (1) kubik dengan akar 1, 2, 3 dan pimpinan 2 → tulis Σ dan hasil kali tanpa mengembangkan; (2) dari 2x² − 7x − 4 → daftar akar lengkap; (3) dari x² + 10x + 26 → dua faktor di ℂ; (4) dari (x − 1)⁴ → koefisien x³-nya.
+- **Batas & asumsi:** tiap perpindahan wajib mempertahankan pimpinan; informasi yang tidak ditanya tidak perlu dihitung.
+- **Keterkaitan:** menghubungkan Bab 7, 12, 16, 17.
+
+</details>
+
+<details>
+<summary><strong>F. Studi kasus simpulan</strong></summary>
+
+**Catatan:** Tutup buku dengan audit kalimat penutup: enam simpulan penyelesaian diteliti bukan angkanya melainkan bahasanya — lingkup nyata-kompleks, keberadaan-kelengkapan, dan syarat koefisien — karena kesalahan di kalimat terakhir itulah yang paling sering mengubah jawaban benar menjadi salah di mata pemeriksa.
+
+**Brief:**
+- **Tujuan:** Pembaca mengaudit enam simpulan penyelesaian dan menuliskan versi yang utuh.
+- **Poin bahasan:** tiga komponen simpulan: lingkup (real/ℂ/rasional) + kelengkapan (sebagian/penuh) + syarat (koefisien real dkk); daftar kegagalan yang dicari: lingkup hilang, klaim melebihi bukti, syarat tidak disebut; memperbaiki tanpa menghitung ulang (angka hitungnya tidak diubah — hanya kalimatnya); menulis ulang dengan disiplin Bab 16D; checklist penutup buku: setelah tiap butir, tiga komponen sudah terpasang.
+- **Definisi & notasi:** audit simpulan; tiga komponen simpulan.
+- **Rumus & prosedur:** prosedur: baca simpulan → tiga komponen → coret yang hilang → tulis ulang utuh.
+- **Contoh & latihan:** audit: (1) "Maka persamaannya tidak memiliki penyelesaian" (tentukan lingkup yang hilang); (2) "Akarnya adalah 1 dan dua akar lainnya" (sebutkan komponen kelengkapan yang belum terpasang); (3) "Faktorisasi final adalah (x − 2)(x² + 8)" (pastikan lingkup tertulis di depan simpulan); (4) "Karena derajat 4, ada 4 akar" (lengkapi lingkup dan pengulangannya); tulis satu paragraf penutup butir latihan sendiri yang memuat tiga komponen lengkap.
+- **Batas & asumsi:** perbaikan hanya pada bahasa simpulan; angka hitungan tetap yang semula.
+- **Keterkaitan:** menutup buku; daftar periksa penutup → Bab 19.
+
+</details>
+</details>
