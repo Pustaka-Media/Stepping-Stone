@@ -973,3 +973,191 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 11: Mutlak integratif: rangkap dan situasi</strong></summary>
+
+**Catatan:** Bab ini merangkai seluruh perangkat nilai mutlak ke dalam bentuk-bentuk yang lebih berserikat: mutlak berhadapan dengan bentuk linear, dua mutlak yang dijumlahkan, serta situasi nyata yang bahasanya berupa jarak dan toleransi — dan pada tiap kasus, pilihan metode tetap didahului pertanyaan yang sama: bentuk apa ini, dan jalur mana yang sudah terbukti aman untuknya.
+
+<details>
+<summary><strong>A. Mutlak versus bentuk linear</strong></summary>
+
+**Catatan:** Ketika satu sisi memakai nilai mutlak dan sisi lain bentuk linear biasa, rumus induk tidak lagi bisa dipakai apa adanya — sisi kanan bisa bernilai negatif pada sebagian nilai x; jalur paling aman justru yang paling lama: pecah definisi, lalu iriskan tiap kasus dengan syaratnya dan dengan kondisi agar ruas lain ikut non-negatif bila perlu.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan |f(x)| ⋛ g(x) dengan metode definisi dua-kasus yang tervalidasi irisan.
+- **Poin bahasan:** mengapa langsung membuka rumus induk berbahaya (sisi kanan belum tentu positif); jalur definisi: f ≥ 0 → f ⋛ g; f < 0 → −f ⋛ g; tiap kasus menghasilkan linear biasa → diselesaikan Bab 2; irisan tiap hasil dengan syarat kasusnya (wajib); mengapa kuadratkan penuh risiko bila salah satu sisi bisa negatif; membandingkan hasil akhir kedua kasus saat digabung.
+- **Definisi & notasi:** kasus mutlak–linear; irisan dua syarat (syarat kasus + syarat ruas non-negatif bila dipakai kuadrat).
+- **Rumus & prosedur:** prosedur: tentukan titik nol isi → dua kasus → selesaikan linear tiap kasus → iriskan → gabungkan.
+- **Contoh & latihan:** selesaikan: |3x − 6| > x − 1; |x + 2| ≤ 2x + 8; |2 − x| < 3x (cek domain tiap kasus).
+- **Batas & asumsi:** g(x) bentuk linear; bila g(x) selalu positif di domain kasus, boleh dipakai rumus induk dengan syarat diperiksa.
+- **Keterkaitan:** mendalami Bab 10C pada bentuk yang paling sering muncul.
+
+</details>
+
+<details>
+<summary><strong>B. Jumlah dua nilai mutlak</strong></summary>
+
+**Catatan:** Bentuk |x − a| + |x − b| ⋛ k tidak terpecahkan oleh rumus induk mana pun — jumlah dua jarak harus dibaca sebagai jarak total dari dua titik, dan nilainya berubah pola persis di titik a dan b; karenanya garis bilangan dipotong di kedua titik itu, dan di tiap segmen mutlak dibongkar sesuai isinya yang kini pasti ber-TETAP tanda.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan jumlah dua nilai mutlak melalui segmentasi di titik belah.
+- **Poin bahasan:** titik belah a dan b sebagai pemotong segmen; di tiap segmen, tanda tiap mutlak sudah pasti → mutlak dibongkar jadi linear biasa; membaca geometri: total jarak ke dua titik minimal 2|a − b| (kapan tercapai); menyelesaikan tiap segmen lalu MENGIRISKAN dengan rentang segmennya; menyatukan hasil segmen yang lolos.
+- **Definisi & notasi:** titik belah (titik pecah) — nilai yang mengubah tanda isi mutlak; segmentasi — pembacaan per rentang.
+- **Rumus & prosedur:** prosedur: tulis titik belah urut → buat segmen → bongkar mutlak tiap segmen (pakai tanda pasti) → selesaikan → irisan segmen → gabung hasil lolos.
+- **Contoh & latihan:** selesaikan: |x − 1| + |x − 4| < 5 (titik belah 1 dan 4: tiga segmen); |x + 2| + |x − 3| ≥ 7; perhatikan: |x − 1| + |x − 4| < 1 (mengapa hampa bila dibaca dari geometri).
+- **Batas & asumsi:** tepat dua mutlak; tiga atau lebih → segmentasi serupa tetapi lebih panjang (latihan mandiri).
+- **Keterkaitan:** konsep jarak Bab 10A dipakai dua kali sekaligus.
+
+</details>
+
+<details>
+<summary><strong>C. Situasi jarak dan toleransi</strong></summary>
+
+**Catatan:** Nilai mutlak adalah bahasa alami untuk batas kesalahan: "tidak meleset lebih dari 0,3 dari nilai sejati" adalah |x − sejati| ≤ 0,3 dalam bentuk jujur — bab ini melatih menerjemahkan situasi toleransi dan jarak berulang pada proses produksi maupun pengukuran, lalu membaca kembali rentang jawabannya dalam bahasa situasi.
+
+**Brief:**
+- **Tujuan:** Pembaca menerjemahkan situasi toleransi/jarak ke pertidaksamaan mutlak dan mengembalikan jawabannya.
+- **Poin bahasan:** "meleset tidak lebih dari d dari nilai p" → |x − p| ≤ d; "berjarak kurang dari d dari titik a" → |x − a| < d; membaca kembali rentang sebagai interval nilai yang diizinkan; kasus batas baku: nilai nominal ± toleransi; memeriksa titik batas termasuk/tidak dari bahasa situasi ("tidak lebih dari" → ikut); uji titik dalam dan di luar rentang.
+- **Definisi & notasi:** toleransi — batas deviasi maksimum; rentang nominal — p ± d.
+- **Rumus & prosedur:** rumus: |x − p| ≤ d ⇔ p − d ≤ x ≤ p + d; prosedur: identifikasi p dan d → tulis mutlak → selesaikan (Bab 9F) → baca sebagai interval → jawab kalimat.
+- **Contoh & latihan:** selesaikan dan tulis kalimat: panjang seharusnya 12 cm dengan toleransi 0,25 cm → rentang nilai yang diterima; bilangan berjarak kurang dari 4 dari −3 → rentang; "meleset dari 50 gram sebanyak paling banyak 2 gram" → rentang + status ujung.
+- **Batas & asumsi:** situasi dengan satu titik acuan; dua acuan berbeda → Bab 11B.
+- **Keterkaitan:** membalik struktur Bab 4 (kini kebahasaan mutlak).
+
+</details>
+
+<details>
+<summary><strong>D. Perangkap yang mengumpul di akhir bagian</strong></summary>
+
+**Catatan:** Seluruh kesalahan yang tersebar di Bab 9–11 kini dikumpulkan menjadi satu daftar pemeriksaan: sisi kanan mutlak yang belum dipastikan non-negatif, wujud jawaban yang tertukar antara terjepit dan dua ekor, kasus definisi yang luput diiris, serta hasil titik terlarang yang masih tertulis — semuanya diuji lewat empat butir sengaja berbentuk pengecoh yang wajib diperiksa satu per satu.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali dan memperbaiki perangkap khas nilai mutlak melalui empat butir pengecoh.
+- **Poin bahasan:** perangkap: membuka rumus tanpa cek kanan; menulis −a > x > a (wujud mustahil); lupa irisan kasus definisi; menyertakan titik penyebut/terlarang pada pecahan bermutlak; salah pusat pada bentuk ax + b; pengecekan sistematis: cek kanan → cek wujud → cek irisan → cek titik larang → uji titik.
+- **Definisi & notasi:** daftar pemeriksaan akhir bagian mutlak; butir pengecoh — soal yang sengaja mengarahkan ke kesalahan umum.
+- **Rumus & prosedur:** prosedur pemeriksaan: 5 langkah (kanan, wujud, irisan, larang, uji) dijalankan pada setiap jawaban mutlak.
+- **Contoh & latihan:** empat butir pengecoh: |x − 2| ≥ −3 (langsung tulis solusi dan alasan); |x − 4|/|x − 1| < 1 (perhatikan titik larang pada penyebutnya); perbaiki jawaban yang ditulis "−5 < x < 5" untuk |x| > 5; temukan kesalahan pada solusi |2x + 6| ≤ 4 yang ditulis x ≤ −1 tanpa batas kiri.
+- **Batas & asumsi:** butir sengaja mengandung satu kesalahan nyata yang wajib ditemukan; jawaban akhir tetap harus lolos daftar periksa.
+- **Keterkaitan:** merangkum Bab 9–10 dan menyiapkan bagian sistem (Bab 13).
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif rangkap mutlak</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir campuran penuh: linear versus mutlak, jumlah dua mutlak, situasi toleransi, bentuk bertumpuk, dan pengecoh kanan negatif — satu rangkaian yang memaksa pemilihan metode berulang-ulang sekaligus membiasakan daftar periksa lima langkah sebelum jawaban dinyatakan final.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian rangkap mutlak dengan metode tepat dan daftar periksa terjalankan.
+- **Poin bahasan:** urutan keputusan per butir: identifikasi bentuk → pilih metode → kerjakan → irisan → daftar periksa 5 langkah → tulis + uji; kasus hampa yang disengaja di tengah rangkaian; penulisan dua rentang dengan "atau" (nama resminya menyusul); situasi yang jawabannya dikembalikan ke kalimat; menandai titik belah pada catatan kerja.
+- **Definisi & notasi:** seluruh perangkat Bab 9–11; daftar periksa 5 langkah.
+- **Rumus & prosedur:** prosedur: baca bentuk → metode → selesaikan → periksa (kanan, wujud, irisan, larang, uji) → jawab.
+- **Contoh & latihan:** lima butir: |2x − 10| + 4 ≥ 1; |x − 3| + |x + 1| < 6; ukuran 24 V toleransi 0,6 V → rentang penerimaan; ||x| − 5| ≤ 2; |x + 7| < −4 (putuskan tanpa memaksa).
+- **Batas & asumsi:** seluruh bentuk nyata real; penyelesaian analitik tanpa alat hitung.
+- **Keterkaitan:** menutup nilai mutlak; Bab 12 membedah pangkat dan akar.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 12: Perbandingan pangkat dan bentuk akar</strong></summary>
+
+**Catatan:** Bab ini menjawab pertanyaan yang sering terasa ambigu: kapan sebuah pangkat boleh "diturunkan" dari kedua sisi, dan kapan akar boleh diambil — jawabannya bergantung pada genap-ganjilnya pangkat dan pada tanda ruas, sehingga satu aturan tunggal tidak pernah cukup; ketiga jalur berikut — turunkan pangkat, kuadratkan dengan syarat, pangkatkan akar — masing-masing punya syarat masuk yang tegas.
+
+<details>
+<summary><strong>A. Pangkat ganjil: perbandingan terjaga</strong></summary>
+
+**Catatan:** Keistimewaan pangkat ganjil: ia tidak pernah mengubah urutan bilangan — bila a lebih kecil dari b, maka aⁿ juga lebih kecil dari bⁿ untuk n ganjil; karena itu memasukkan atau mengeluarkan pangkat ganjil dari kedua sisi pertidaksamaan adalah langkah setara yang sah, tanpa syarat tambahan, tanpa mutlak, tanpa pembalikan.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan/menaikkan pangkat ganjil pada kedua sisi pertidaksamaan tanpa mengubah solusi.
+- **Poin bahasan:** sifat monoton pangkat ganjil: a < b ⇔ aⁿ < bⁿ (n ganjil); tanpa syarat tanda (berlaku untuk bilangan negatif sekalipun); penerapan: (2x − 1)³ ≤ 27 → tarik akar kubik / turunkan pangkat; membandingkan bilangan negatif lewat pangkat ganjil (−3 < −2 ⇔ −27 < −8); kapan langkah ini TIDAK sah: pangkat genap (subbab berikutnya).
+- **Definisi & notasi:** pangkat ganjil — n = 2k + 1; sifat urutan terjaga.
+- **Rumus & prosedur:** rumus: a < b ⇔ aⁿ < bⁿ (n ganjil); kebalikannya juga: turunkan pangkat kedua sisi (pangkat ganjil) → solusi identik.
+- **Contoh & latihan:** selesaikan: (x − 2)³ < 8; (2x + 1)³ ≥ 125; bandingkan (−5)³ dengan (−4)³ tanpa menghitung penuh; tulis kembali −27 > −64 sebagai perbandingan pangkat kubik.
+- **Batas & asumsi:** pangkat bulat ganjil; pecahan pangkat → subbab E; pangkat genap → subbab B.
+- **Keterkaitan:** menyegarkan sifat pangkat Buku 02 pada konteks perbandingan.
+
+</details>
+
+<details>
+<summary><strong>B. Pangkat genap: tanda ikut menentukan</strong></summary>
+
+**Catatan:** Pangkat genap adalah kebalikan keadaan: ia membuang informasi tanda, sehingga mengeluarkan pangkat genap dari kedua sisi TIDAK pernah setara — solusi harus melewati mutlak lebih dulu; subbab menanam konversi baku a² < b² ⇔ |a| < |b| sebagai cara menurunkan pangkat genap tanpa kehilangan arah.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan pangkat genap pada pertidaksamaan dengan konversi ke nilai mutlak yang benar.
+- **Poin bahasan:** mengapa pangkat genap mengaburkan tanda ((−3)² = 3²); konversi baku: u² < v² ⇔ |u| < |v| (dan versi >); setelah mutlak muncul → rumus induk Bab 9; kesalahan klasik: menurunkan kuadrat langsung (x² ≤ 9 → x ≤ 3 — salah besar, jawabannya −3 ≤ x ≤ 3); memeriksa dengan substitusi nilai negatif; menautkan dengan Bab 5: persamaan kuadrat dan pertidaksamaan kuadrat pun membaca tanda yang sama.
+- **Definisi & notasi:** konversi kuadrat-ke-mutlak; pangkat genap — n = 2k.
+- **Rumus & prosedur:** rumus: u² ⋛ v² ⇔ |u| ⋛ |v| → lanjut Bab 9; prosedur: kenali pangkat genap → konversi ke mutlak → buka rumus induk → selesaikan.
+- **Contoh & latihan:** selesaikan: (2x − 1)² < 25 (konversi dulu, baru buka); (x + 4)² ≥ 16; tunjukkan dengan angka bahwa menurunkan kuadrat tanpa mutlak menyesatkan pada x = −10.
+- **Batas & asumsi:** pangkat genap bulat; v ≥ 0 dijamin kuadrat (bila kanan kuadrat lain); bentuk ax² + bx + c ⋛ 0 → Bab 5–6.
+- **Keterkaitan:** gerbang dari pangkat ke rumus mutlak Bab 9.
+
+</details>
+
+<details>
+<summary><strong>C. Mengkuadratkan dengan syarat</strong></summary>
+
+**Catatan:** Langkah mengkuadratkan kedua sisi hanya setara bila KEDUA sisi tidak negatif — begitu satu sisi berpotensi negatif, kuadrat justru membalik-belah kenyataan; subbab menetapkan syarat masuk yang tegas: pastikan dulu kedua ruas ≥ 0 (atau susun menjadi bentuk itu), baru kuadratkan, dan solusi hasil kuadratan tetap wajib diiris dengan syarat awalnya.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai pengkuadratan pada pertidaksamaan dengan memasang dan menguji syarat non-negatif kedua sisi.
+- **Poin bahasan:** mengapa (−4)² > (−5)² tidak mencerminkan −4 > −5; syarat masuk: kedua sisi ≥ 0; bila sisi kanan negatif dan kiri non-negatif → keputusan langsung (kiri ≥ 0 > kanan tidak mungkin / selalu tergantung tanda); kasus keduanya ≥ 0: kuadratkan → bentuk biasa (Bab 5–7) → IRISAN dengan syarat awal; pemeriksaan akhir wajib titik yang menyentuh batas syarat.
+- **Definisi & notasi:** syarat kuadrat — kedua ruas ≥ 0; irisan solusi-kuadrat dengan syarat.
+- **Rumus & prosedur:** prosedur: tulis syarat non-negatif → pastikan terpenuhi pada domain → kuadratkan (tanda tetap) → selesaikan hasilnya → iriskan dengan syarat.
+- **Contoh & latihan:** selesaikan dengan kuadrat ber-syarat: √(2x + 3) < x (siapkan syarat dulu); √(x − 1) ≥ 2; √(3x − 5) > √(x + 1) (kedua sisi sudah ≥ 0 — syarat apa lagi yang perlu).
+- **Batas & asumsi:** kuadrat hanya setelah syarat non-negatif terpasang; tanpa syarat = langkah tidak setara.
+- **Keterkaitan:** aturan kuadrat Buku 03 Bab 12C diuji ulang pada konteks ketidaksetaraan.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk akar: dari radikal ke pangkat</strong></summary>
+
+**Catatan:** Pertidaksamaan berisi akar diselesaikan dengan menukar wujud: akar pangkat n setara dengan pangkat pecahan 1/n, dan mempangkatkan kembali kedua sisi membalikkannya — asalkan sekali lagi seluruh syarat non-negatif terpasang; akar kuadrat khususnya selalu membawa mutlak saat dinaikkan pangkat dua, dan kebiasaan itu yang menjaga solusi tetap utuh.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan bentuk akar dengan konversi ke pangkat dan syarat lengkap.
+- **Poin bahasan:** √[n]{u} = u^(1/n); mempangkatkan kedua sisi dengan pangkat n: n ganjil menjaga urutan, n genap mensyaratkan kedua ruas non-negatif; akar kuadrat sudah ≥ 0 (sisi kiri aman), sisi kanan wajib ≥ 0 dulu sebelum dikuadratkan; kasus kanan < 0 → keputusan langsung (Bab 9E pola sama); setelah konversi → jalur Bab 12A–B / Bab 5.
+- **Definisi & notasi:** konversi radikal–pangkat pecahan; syarat non-negatif akar.
+- **Rumus & prosedur:** rumus: √[n]{u} ⋛ v → (syarat: u ≥ 0; bila n genap juga v ≥ 0) → u ⋛ vⁿ (dengan mutlak bila perlu) → selesaikan → irisan syarat.
+- **Contoh & latihan:** selesaikan: √(5x − 4) ≤ 3; √[3]{x + 1} > 2; √(x) ≥ √(3x − 8) (tentukan semua syaratnya).
+- **Batas & asumsi:** akar bulat n ≤ 3 pada cakupan latihan; akar indeks lebih tinggi → pola sama.
+- **Keterkaitan:** menyambungkan bentuk akar Buku 02 dengan mesin ketidaksetaraan.
+
+</details>
+
+<details>
+<summary><strong>E. Bentuk pangkat pecahan dan campuran</strong></summary>
+
+**Catatan:** Ketika pangkatnya pecahan — x^(2/3), x^(3/4) — pertidaksamaan masuk ke wilayah yang paling sering keliru: pangkat pecahan genap pada penyebut ekspornya membawa makna mutlak, sementara pangkat ganjilnya terjaga urutannya; subbab menyusun kembali seluruh aturan menjadi satu keputusan tunggal: baca dulu apakah eksponennya berpangkat genap atau ganjil ketika menyusun ulang.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan bentuk x^(p/q) dengan memeriksa sifat q lebih dulu.
+- **Poin bahasan:** x^(1/q) terdefinisi nyata: q ganjil untuk semua x; q genap hanya x ≥ 0 (pagar domain baru); menurunkan kuadrat dalam bentuk pecahan: x^(2/3) ⋛ c ⇔ |x|^(2/3) ⋛ c → kuadratkan bentuk kuadrat; kasus terjaga langsung: p/q ganjil → urutan terjaga; menyusun ke bentuk pangkat bulat (kuadratkan kedua sisi bila aman); domain diperiksa sejak baris pertama.
+- **Definisi & notasi:** eksponen pecahan p/q — pangkat pecahan; q genap → syarat basis ≥ 0.
+- **Rumus & prosedur:** prosedur: tulis domain → identifikasi sifat q (dan p) → pilih: terjaga langsung / lewat mutlak / lewat kuadrat ber-syarat → selesaikan → irisan domain.
+- **Contoh & latihan:** selesaikan: x^(2/3) < 4; x^(3/2) > 0 (sebutkan domain yang terlibat); (2x − 6)^(1/3) ≥ 0 (pangkat ganjil: urutan terjaga).
+- **Batas & asumsi:** pangkat pecahan eksponen tetap; eksponen variabel (2ˣ) → di luar cakupan, dirujuk ke prasyarat kalkulus.
+- **Keterkaitan:** bentuk pangkat pecahan Buku 02 kini berhadapan dengan pertidaksamaan.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif pangkat dan akar</strong></summary>
+
+**Catatan:** Bab ditutup dengan enam butir campuran yang seluruhnya berpusat pada satu keterampilan — melihat bentuk lalu memilih jalur yang setara: pangkat ganjil lurus, pangkat genap lewat mutlak, akar dengan syarat, sampai pangkat pecahan dengan pagar domain; satu kesalahan pemilihan jalur sudah cukup untuk mengubah seluruh solusi.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih jalur setara yang tepat untuk enam bentuk pangkat/akar berbeda.
+- **Poin bahasan:** peta keputusan: eksponen ganjil → terjaga; eksponen genap → mutlak dulu; akar → syarat non-negatif lalu pangkatkan; pecahan → cek q; tiap jalur ditutup irisan syarat + uji titik; kasus hampa/semua muncul dari syarat yang tersaring; penulisan tiga wujud tetap.
+- **Definisi & notasi:** seluruh perangkat Bab 12; peta keputusan eksponen.
+- **Rumus & prosedur:** prosedur per butir: identifikasi eksponen/akar → pasang syarat → pilih jalur → selesaikan → iriskan → uji.
+- **Contoh & latihan:** enam butir: (x + 1)⁵ ≥ 32; (3x − 2)² < 16; √(4x + 5) > 1; √(x + 2) ≤ √(8 − x); x^(4/5) ≤ 16; 1/√(x − 2) > 0 (syarat apa yang menentukan).
+- **Batas & asumsi:** eksponen variabel tidak dijangkau (prasyarat kalkulus); seluruh hasil real.
+- **Keterkaitan:** menutup pangkat-akar; Bab 13 mulai memasangkan dua pertidaksamaan.
+
+</details>
+</details>
