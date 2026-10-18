@@ -803,3 +803,279 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 9: Jumlah dan hasil kali akar</strong></summary>
+
+**Catatan:** Bab ini memperlihatkan bahwa koefisien dan akar saling membawa kabar: dari −b/a dan c/a, jumlah serta hasil kali akar langsung terbaca tanpa menyelesaikan — dan sebaliknya, dari dua akar yang diberikan, persamaan kuadratnya dapat disusun ulang. Hubungan dua arah ini (sering disebut rumus Viete) mempercepat banyak perhitungan sekaligus menjadi alat pemeriksaan yang mandiri terhadap hasil faktorisasi maupun rumus.
+
+<details>
+<summary><strong>A. Mengamati dari bentuk faktor</strong></summary>
+
+**Catatan:** Hubungan akar-koefisien tidak diperkenalkan sebagai hafalan: membuka (x − p)(x − q) menunjukkan b = −(p + q) dan c = p · q secara langsung — dari situ aturan jumlah dan hasil kali dibaca sebagai konsekuensi yang bisa ditelusuri setiap saat, bukan rumus yang asal-usulnya gelap.
+
+**Brief:**
+- **Tujuan:** Pembaca menurunkan hubungan jumlah akar dan hasil kali akar dari membuka bentuk faktor.
+- **Poin bahasan:** membuka (x − p)(x − q) = x² − (p + q)x + pq; membaca b dan c dari hasil bukaan; p + q = −b (pada bentuk monik) dan pq = c; mengapa jumlah muncul dengan tanda berlawanan; mengapa hasil kali tanda-nya mengikuti c; memeriksa dengan akar faktorisasi nyata.
+- **Definisi & notasi:** jumlah akar — p + q; hasil kali akar — p · q; bentuk monik dulu sebagai bahan pengamatan.
+- **Rumus & prosedur:** rumus (monik): p + q = −b, pq = c; prosedur: buka bentuk faktor → cocokkan koefisien → baca jumlah dan hasil kali → verifikasi dengan akar konkret.
+- **Contoh & latihan:** buka (x − 3)(x + 5) lalu sebutkan jumlah dan hasil kali akarnya; bandingkan dengan −b dan c dari x² − 8x − 15 = 0; hitung p + q dan pq untuk x² + 2x + 1 = 0 dari bentuk persegi.
+- **Batas & asumsi:** berlaku untuk persamaan yang sudah kanonik; bentuk lain diseragamkan lebih dulu (Bab 9E).
+- **Keterkaitan:** membuka balik pemfaktoran Bab 6D, kini dibaca sebagai hubungan umum.
+
+</details>
+
+<details>
+<summary><strong>B. Rumus Viete untuk bentuk kanonik</strong></summary>
+
+**Catatan:** Pengamatan itu dinaikkan ke bentuk umum: pada ax² + bx + c = 0 dengan a ≠ 0, jumlah akar = −b/a dan hasil kali = c/a — pembagian dengan a muncul bukan sebagai tambahan hafalan melainkan sebagai konsekuensi koefisien di depan x², dan di situlah letak kesalahan paling umum kelak.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai rumus Viete pada bentuk kanonik mana pun dan menjelaskan peran pembagian dengan a.
+- **Poin bahasan:** jumlah akar = −b/a; hasil kali akar = c/a; mengapa a ikut membagi (koefisien x² tidak satu); tanda jumlah selalu kebalikan b; memakai rumus sebagai pemeriksa hasil hitung (rumus vs faktorisasi vs substitusi); akar kembar: jumlah dan hasil kali tetap berlaku.
+- **Definisi & notasi:** rumus Viete — hubungan baku jumlah dan hasil kali akar dengan koefisien; berlaku pada seluruh akar (nyata maupun yang tercatat dari rumus).
+- **Rumus & prosedur:** rumus: untuk ax² + bx + c = 0 → Σ = −b/a, Π = c/a; prosedur: susun kanonik → tulis a, b, c → substitusi → sederhanakan pecahan.
+- **Contoh & latihan:** tanpa menyelesaikan, hitung jumlah dan hasil kali akar: 2x² − 6x + 4 = 0; 3x² + x − 7 = 0; x² − 5 = 0; cocokkan satu hasil dengan penyelesaian penuh memakai rumus kuadrat.
+- **Batas & asumsi:** persamaan kuadrat penuh (a ≠ 0); untuk pangkat lebih tinggi rumus ini tidak berlaku — itu Buku 05.
+- **Keterkaitan:** generalisasi Bab 9A.
+
+</details>
+
+<details>
+<summary><strong>C. Menyusun persamaan dari dua akar</strong></summary>
+
+**Catatan:** Arah berbalik rumus dilatih: dua bilangan yang diberikan bisa dipakai menyusun persamaan kuadrat — dengan menulis (x − r₁)(x − r₂) = 0 atau memakai pola t² − (jumlah)t + (hasil kali) = 0; dua cara yang bertemu pada bentuk sama, dan keduanya berguna saat soal berbalik arah.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun persamaan kuadrat dari pasangan akar yang diberikan melalui dua cara.
+- **Poin bahasan:** cara 1: langsung (x − r₁)(x − r₂) = 0 lalu buka; cara 2: pola t² − (r₁ + r₂)t + r₁r₂ = 0; hasil bukaan boleh dibiarkan apa adanya atau dikalikan konstanta (banyak bentuk setara); memilih salah satu koefisien utamanya 1; verifikasi: substitusikan kembali dua akarnya.
+- **Definisi & notasi:** persamaan dari akar — menyusun ulang arah mundur; t sebagai variabel persamaan baru (x tetap sah).
+- **Rumus & prosedur:** rumus: t² − (Σ)t + (Π) = 0; prosedur: hitung jumlah → hitung hasil kali → susun pola → buka/rapikan → periksa dengan substitusi akar.
+- **Contoh & latihan:** susun persamaan kuadrat berakar 4 dan −7; akar 3/2 dan −1; akar kembar 5 dan 5; periksa bahwa tiap akar memenuhi persamaan yang kau susun.
+- **Batas & asumsi:** persamaan disusun berbentuk kuadrat (bisa juga dikalikan konstanta apa pun — akar tetap sama).
+- **Keterkaitan:** kebalikan langsung Bab 9B.
+
+</details>
+
+<details>
+<summary><strong>D. Soal jumlah dan hasil kali: mencari koefisien</strong></summary>
+
+**Catatan:** Tipe soal klasik dipasang: akar tidak diminta, melainkan koefisien atau persamaannya — "jumlah akar 10, hasil kali 21" lalu cari persamaan, atau "a diketahui" — seluruhnya dikerjakan lewat Viete tanpa perlu tahu akarnya, persis keunggulan yang membuat rumus ini layak dihafal.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan soal yang memberi jumlah/hasil kali akar untuk menemukan koefisien atau persamaan.
+- **Poin bahasan:** pola umum: Σ dan Π diberikan → −b/a dan c/a → tentukan a (biasanya dipilih 1) → b dan c; mencari persamaan dari Σ dan Π; mencari nilai koefisien tunggal saat satu syarat diberikan; mengecek konsistensi (dari Σ dan Π harus bisa disusun); tidak perlu menyelesaikan akarnya.
+- **Definisi & notasi:** soal Viete — tipe soal yang memberi Σ/Π; tidak ada istilah baru selain bagian rumus.
+- **Rumus & prosedur:** prosedur: tulis −b/a = Σ dan c/a = Π → pilih a → hitung b dan c → susun persamaan → verifikasi cepat dengan D (harus ≥ 0 bila akar diminta nyata).
+- **Contoh & latihan:** jumlah akar 12 dan hasil kali 36 → susun persamaan; jumlah akar −4 dan hasil kali 1/2 → pilih a = 2 agar bersih; jika x² + kx + 9 = 0 punya jumlah akar −6, tentukan k dan akarnya (sekalian).
+- **Batas & asumsi:** akar nyata diasumsikan bila soal menanyakannya; bila D < 0 → rumus tetap memberi bilangan tetapi status akar mengikuti Bab 8C.
+- **Keterkaitan:** memakai Bab 9B–C.
+
+</details>
+
+<details>
+<summary><strong>E. Skala koefisien dan bentuk tidak kanonik</strong></summary>
+
+**Catatan:** Subbab menutup dua celah praktis: persamaan yang belum kanonik harus diseragamkan lebih dulu sebelum Viete dibaca, dan persamaan boleh dikalikan konstanta tanpa mengubah akar — sifat yang membuat banyak bentuk setara bisa dibaca seragam sekaligus menjelaskan mengapa persamaan 2x² − 6x + 4 = 0 berbagi akar dengan x² − 3x + 2 = 0.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai Viete pada bentuk belum kanonik dan menjelaskan invarians akar terhadap pengalian konstanta.
+- **Poin bahasan:** pindahkan semua suku sebelum membaca a, b, c; mengalih bentuk ≠ mengubah akar; mengalikan seluruh persamaan dengan konstanta non-nol: akar tidak berubah → koefisien berubah tetapi −b/a dan c/a tetap; mengecek dua bentuk setara memberi Σ dan Π sama; kapan seragamkan dulu wajib (bentuk tidak tertata).
+- **Definisi & notasi:** kanonik sama dengan bentuk yang siap dibaca Viete; pengalian skala — kalikan seluruh persamaan dengan bilangan ≠ 0.
+- **Rumus & prosedur:** prosedur: susun kanonik → baca a, b, c → hitung −b/a dan c/a → (bila perlu) cocokkan dengan bentuk lain yang setara.
+- **Contoh & latihan:** hitung Σ dan Π: 4x² − 4x = −1 (susun dulu); −x² + 5x − 6 = 0; bandingkan dengan persamaan x² − 5x + 6 = 0 (akarnya sama? buktikan lewat pengalian skala).
+- **Batas & asumsi:** pengalian hanya dengan bilangan ≠ 0; bentuk dengan pecahan koefisien boleh langsung dibaca tanpa diseragamkan asal konsisten.
+- **Keterkaitan:** menutup Bab 9; pemeriksaan Viete kembali muncul sebagai jaring pengaman Bab 18.
+
+</details>
+
+<details>
+<summary><strong>F. Kesalahan khas rumus Viete</strong></summary>
+
+**Catatan:** Bab ditutup dengan tiga kesalahan baku: tanda jumlah yang tertukar (b terbaca positif), lupa membagi dengan a, dan hasil kali yang dipakai tanpa pembagian — semuanya lahir dari membaca rumus sebagai "kumpulan simbol" alih-alih sebagai rasio koefisien; pencegahnya satu: tulis ulang rumus dalam bentuk pecahan sebelum substitusi.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga kesalahan khas Viete dan mencegahnya dengan menulis rumus dalam bentuk rasio.
+- **Poin bahasan:** Σ ≠ b (harus −b/a); lupa /a pada bentuk non-monik; Π ≠ c (harus c/a); memakai Σ/Π tanpa menyusun kanonik; pemeriksaan: pilih soal yang akarnya mudah dihitung ulang.
+- **Definisi & notasi:** bentuk rasio −b/a dan c/a ditulis lengkap sebelum angka masuk; tidak ada istilah baru.
+- **Rumus & prosedur:** prosedur anti-salah: tulis −b/a → substitusi → sederhanakan; tulis c/a → substitusi → sederhanakan; bandingkan dengan hasil faktorisasi bila memungkinkan.
+- **Contoh & latihan:** temukan kesalahan: pada 2x² − 6x + 4 = 0 ditulis jumlah akar = 6 dan hasil kali = 4; perbaiki; hitung benar untuk 3x² + 6x − 9 = 0.
+- **Batas & asumsi:** kesalahan dibaca dari rasio, bukan dari tebakan hasil; pemeriksaan dengan akar nyata menjadi penutup.
+- **Keterkaitan:** pasangan kesalahan rumus kuadrat Bab 8G.
+- **Kesalahan umum:** membaca jumlah akar sebagai −b tanpa membagi a — benar hanya ketika koefisien x² memang satu.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 10: Konsep sistem persamaan dan substitusi</strong></summary>
+
+**Catatan:** Bab ini memperkenalkan keadaan yang lebih dari satu persamaan bekerja bersama: solusi sistem adalah pasangan bilangan yang memenuhi SEMUA persamaan sekaligus — bukan sekadar salah satu. Substitusi diperkenalkan sebagai jembatan tunggal yang mengubah dua persamaan dua variabel menjadi satu persamaan satu variabel, wilayah yang sudah sepenuhnya dikuasai dari bab-bab sebelumnya.
+
+<details>
+<summary><strong>A. Sistem, solusi berpasangan, dan uji kepatuhan</strong></summary>
+
+**Catatan:** Definisi sistem dipasang tegas: daftar persamaan yang dicari solusi bersamanya, ditulis berpasangan { }, dan solusinya sendiri berpasangan — sebuah titik (x, y) yang wajib memenuhi SEMUA baris; subbab menanam kebiasaan menguji pasangan ke setiap persamaan sejak menit pertama.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca sistem persamaan, menguji sebuah pasangan, dan menuliskan solusi sistem dengan notasi berpasangan.
+- **Poin bahasan:** sistem dua persamaan dua variabel; solusi = pasangan (x, y); menguji ke setiap baris (tidak cukup satu); menulis solusi sebagai pasangan berurutan; sistem dengan satu solusi, tanpa solusi, atau banyak solusi (sekilas); mengapa solusi berbeda dari persamaan tunggal.
+- **Definisi & notasi:** sistem persamaan — sekumpulan persamaan yang dicari solusi bersamanya; notasi { }; pasangan berurutan (x, y) — urutan tidak boleh tertukar.
+- **Rumus & prosedur:** prosedur uji pasangan: ambil (a, b) → substitusi x = a, y = b di persamaan pertama → cek → lanjutkan ke persamaan berikutnya → lolos SEMUA = solusi.
+- **Contoh & latihan:** apakah (2, 3) solusi dari x + y = 5 dan x − y = 1? apakah (1, 4) solusi dari y = 2x + 2 dan x + y = 7? tulis satu pasangan lain yang memenuhi x + y = 5 saja, lalu bandingkan dengan yang memenuhi keduanya.
+- **Batas & asumsi:** sistem dua persamaan dua variabel di sini; sistem linear banyak variabel → Buku 07 (Bab 19).
+- **Keterkaitan:** memakai konsep akar Bab 1C pada objek pasangan.
+
+</details>
+
+<details>
+<summary><strong>B. Mengekspresikan satu variabel</strong></summary>
+
+**Catatan:** Langkah pertama substitusi adalah menulis satu variabel dari satu persamaan — persis pekerjaan "y = sesuatu" yang paling alami ketika salah satu persamaan sudah berbentuk itu; subbab menyiapkan keputusan memilih persamaan mana yang paling murah dibuka.
+
+**Brief:**
+- **Tujuan:** Pembaca mengekspresikan satu variabel dari salah satu persamaan sistem dengan langkah ekuivalen.
+- **Poin bahasan:** memilih persamaan yang paling mudah (sudah berbentuk y = … atau koefisien variabelnya 1); memindahkan sisa suku ke sisi lain; hasil berupa "y = f(x)" atau "x = g(y)"; keekivalan langkah dari Bab 1D; ekspresi tetap dalam variabel lain (bukan angka).
+- **Definisi & notasi:** bentuk eksplisit — salah satu variabel sudah berdiri sendiri di satu sisi; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: pilih persamaan termudah → pisahkan satu variabel → periksa langkah → siapkan untuk disubstitusikan.
+- **Contoh & latihan:** dari 2x + y = 7 tulis y = …; dari x − 3y = 10 tulis x = …; dari y = 4x − 2 (sudah siap — apa langkahnya?); bandingkan mana dari x + 3y = 9 dan 4x − y = 2 yang lebih murah dibuka.
+- **Batas & asumsi:** persamaan sistem bisa berbentuk apa pun; yang dipilih adalah yang paling murah.
+- **Keterkaitan:** operasi ekuivalen Bab 1D pada konteks dua variabel.
+
+</details>
+
+<details>
+<summary><strong>C. Substitusi: turun ke satu variabel</strong></summary>
+
+**Catatan:** Inti teknik disusun menjadi satu kalimat: ganti satu variabel dengan ekspresinya di persamaan lain — maka dua persamaan dua variabel menyusut menjadi satu persamaan satu variabel; sejak titik ini, mesin penyelesaian lama (linear, kuadrat, pecahan — apa pun yang muncul) langsung bisa dipakai tanpa belajar apa pun yang baru.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan substitusi penuh: dari sistem menjadi satu persamaan satu variabel lalu menyelesaikannya.
+- **Poin bahasan:** langkah substitusi: masukkan ekspresi dari langkah B ke persamaan SATUNYA yang tersisa; hasil: persamaan satu variabel (bisa linear, bisa kuadrat — pakai bab sebelumnya); menyelesaikan sampai satu variabel terbaca; lalu MENEMUKAN variabel kedua dengan kembali ke ekspresi; penyelesaian baru dianggap selesai setelah pasangan lengkap terbentuk.
+- **Definisi & notasi:** substitusi — mengganti variabel dengan ekspresi setara; tahap "kembali ke ekspresi" sebagai penyelesai kedua.
+- **Rumus & prosedur:** prosedur 4 langkah: (1) ekspresikan satu variabel → (2) substitusi ke persamaan lain → (3) selesaikan satu variabel → (4) kembali ke ekspresi untuk variabel kedua → (5) uji pasangan ke sistem awal.
+- **Contoh & latihan:** selesaikan sistem { y = 2x − 1, 3x + y = 14 }; { y = x + 4, 2x + y = 10 }; catat langkah (4) dan (5) secara eksplisit pada tiap jawaban.
+- **Batas & asumsi:** persamaan hasil substitusi bisa apa pun — yang bisa ditangani seluruh Bab 1–8; sistem non-linear lanjutan → Bab 11–12.
+- **Keterkaitan:** menggabungkan Bab 10A–B dengan seluruh mesin persamaan satu variabel.
+
+</details>
+
+<details>
+<summary><strong>D. Bentuk eksplisit dan menuliskan ulang sistem</strong></summary>
+
+**Catatan:** Kasus persamaan yang sudah berbentuk y = f(x) diperlakukan sebagai jalur cepat substitusi, dan keterampilan menuliskan ulang sistem — dari bentuk tersebar menjadi bentuk kanonik atau sebaliknya — dilatih sebagai bekal menyambungkan soal yang datang dengan beragam wajah tanpa kehilangan makna sistemnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menangani sistem dengan salah satu persamaan berbentuk eksplisit dan menuliskan ulang sistem ke berbagai bentuk tanpa mengubah solusinya.
+- **Poin bahasan:** y = f(x) langsung disubstitusikan (tanpa langkah B); bentuk kanonik vs bentuk eksplisit yang setara; mengubah 3x − y = 4 menjadi y = 3x − 4 dengan aman; menyusun sistem kanonik dari bentuk cerita dua-variabel (persiapan ringan); pentingnya menjaga pasangan tetap terurut saat menulis ulang.
+- **Definisi & notasi:** bentuk eksplisit — y = … atau x = …; bentuk kanonik — semua suku di satu sisi; keduanya setara bila transformasinya ekuivalen.
+- **Rumus & prosedur:** prosedur: baca sistem → pilih jalur tercepat (langsung substitusi bila eksplisit) → atau tulis ulang dulu → lanjutkan Bab 10C.
+- **Contoh & latihan:** selesaikan { y = 2x − 5, 3x + y = 16 } tanpa langkah ekspresi tambahan; tulis ulang { x + 2y = 8, y = x − 1 } ke bentuk dua-duanya kanonik lalu tentukan mana yang lebih murah disubstitusikan.
+- **Batas & asumsi:** penulisan ulang harus ekuivalen; jangan menukar posisi variabel dalam pasangan (x, y) tanpa alasannya.
+- **Keterkaitan:** memperluas Bab 10B–C.
+
+</details>
+
+<details>
+<summary><strong>E. Kesalahan khas sistem dan penutup bab</strong></summary>
+
+**Catatan:** Bab ditutup dengan kesalahan paling sering: pasangan yang hanya memenuhi salah satu persamaan disebut solusi — dan akar x yang ketemu lalu dilupakan pasangannya. Keduanya ditangkap oleh satu rutinitas: uji pasangan ke sistem awal sebelum menulis jawaban, rutinitas yang kini diwajibkan di setiap sistem.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali dua kesalahan khas sistem dan menutup setiap penyelesaian dengan uji pasangan penuh.
+- **Poin bahasan:** lolos satu persamaan ≠ solusi; x selesai tetapi y belum dihitung → jawaban tidak lengkap; menulis (y, x) tertukar saat menyusun jawaban; uji pasangan ke sistem AWAL (bukan ke persamaan hasil substitusi); bila kandidat gugur setelah uji → sistem tanpa solusi (kasus sah).
+- **Definisi & notasi:** uji pasangan penuh — substitusi ke seluruh baris sistem awal; kesimpulan tanpa solusi tetap ditulis sebagai himpunan kosong.
+- **Rumus & prosedur:** prosedur: selesaikan sampai kandidat → hitung variabel kedua → uji semua kandidat ke SEMUA baris → tulis himpunan pasangan yang lolos.
+- **Contoh & latihan:** periksa klaim: (3, 1) disebut solusi dari x + y = 4 dan x − y = 2 — uji ke dua baris; selesaikan { y = x + 2, x + y = 8 } sampai pasangan lengkap dan uji; temukan kesalahan pada penyelesaian yang berhenti di x = 6 tanpa y.
+- **Batas & asumsi:** semua kandidat wajib diuji; kasus kandidat gugur semua diperiksa ulang ke bentuk sistem (bukan asumsi salah hitung saja).
+- **Keterkaitan:** rutinitas ini menjadi syarat Bab 11–12 dan pemeriksaan akhir Bab 18.
+- **Kesalahan umum:** menganggap nilai x yang baru ditemukan sebagai solusi sistem — padahal solusi sistem selalu pasangan, dan pasangannya belum tentu ikut terhitung.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 11: Sistem linear–kuadrat</strong></summary>
+
+**Catatan:** Bab ini menangani sistem paling penting dalam cakupan buku: satu persamaan linear dan satu kuadrat. Substitusi dari sisi linear menghasilkan persamaan kuadrat — sehingga seluruh perangkat Bab 5–8 kembali bekerja — dan yang menentukan jumlah solusi sistem adalah wajah akar persamaan hasil substitusi: dua kandidat, satu, atau tanpa pasangan real.
+
+<details>
+<summary><strong>A. Bentuk sistem dan logika solusinya</strong></summary>
+
+**Catatan:** Kedua komponen sistem dikenali lebih dulu dari struktur aljabarnya saja — satu pangkat 1, satu pangkat 2 — tanpa menyentuh grafik; logika solusi kemudian disusun dari sifat akar persamaan yang akan muncul setelah substitusi, bukan dari menggambar.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali sistem linear–kuadrat dan memprediksi kemungkinan jumlah solusinya dari logika diskriminan.
+- **Poin bahasan:** ciri tiap persamaan; mengapa substitusi akan menghasilkan persamaan kuadrat; kemungkinan: dua pasangan, satu pasangan, atau tanpa pasangan real; kaitan langsung dengan D pada Bab 8C; sistem simetris ringan vs tersusun (dibahas Bab 12).
+- **Definisi & notasi:** sistem linear–kuadrat — satu persamaan pangkat 1 dan satu pangkat 2 dalam dua variabel; pasangan solusi tetap (x, y).
+- **Rumus & prosedur:** prosedur prediksi: identifikasi bentuk → rencanakan substitusi dari linear → ingat: wajah akar hasilnya menentukan jumlah pasangan.
+- **Contoh & latihan:** tentukan termasuk linear–kuadrat atau bukan: { y = x², x + y = 6 }; { y = 2x + 1, y = x − 4 } (dua-duanya linear?); { y = x² − 1, 3x − y = 7 }; prediksi jumlah solusi bila D hasil substitusi nanti positif.
+- **Batas & asumsi:** prediksi baru benar setelah substansinya dijalankan; tanpa substitusi belum boleh memastikan.
+- **Keterkaitan:** memakai klasifikasi bentuk Bab 5A dan logika D Bab 8C.
+
+</details>
+
+<details>
+<summary><strong>B. Substitusi penuh dari sisi linear</strong></summary>
+
+**Catatan:** Langkah teknis disusun berurutan: ekspresikan satu variabel dari persamaan linear, masukkan ke persamaan kuadrat, dan biarkan persamaan kuadrat hasil substitusi berdiri sendiri — tanpa memotong, tanpa menyelipkan langkah; urutan ini dipilih karena linear selalu menyediakan ekspresi eksplisit yang paling murah.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan substitusi linear-ke-kuadrat sampai menghasilkan persamaan kuadrat satu variabel yang kanonik.
+- **Poin bahasan:** memilih variabel yang diekspresikan (dari linear, yang mana pun yang koefisiennya 1); memasukkan ekspresi ke kuadrat penuh — mengganti SEMUA kemunculan; membentuk kuadrat binomial dengan benar (identitas Buku 02); menyusun hasil ke kanonik; belum perlu menyelesaikan — pastikan bentuk dulu rapi.
+- **Definisi & notasi:** substitusi penuh — mengganti seluruh kemunculan variabel; persamaan hasil substitusi — objek baru satu variabel.
+- **Rumus & prosedur:** prosedur: (1) ekspresikan dari linear → (2) ganti ke kuadrat → (3) buka dan gabungkan → (4) susun kanonik → (5) siapkan teknik Bab 6–8.
+- **Contoh & latihan:** dari { y = 2x + 3, y = x² − 4 } susun persamaan kuadrat hasil substitusi (jangan diselesaikan dulu); dari { x = y − 1, x² + y = 9 } ekspresikan dari linear dan bentuk kanonik.
+- **Batas & asumsi:** persamaan linear harus benar-benar bentuk pangkat 1; persamaan kanonik hasil substitusi divalidasi membuka-balik.
+- **Keterkaitan:** teknik Bab 10B–C, kini targetnya persamaan kuadrat.
+
+</details>
+
+<details>
+<summary><strong>C. Menyelesaikan sampai pasangan lengkap</strong></summary>
+
+**Catatan:** Alur penyelesaian penuh disambung: kuadrat hasil substitusi diselesaikan (faktor atau rumus), setiap nilai x dikembalikan ke ekspresi linear untuk y, lalu pasangan disusun lengkap — tahap pengembalian inilah yang sering tertinggal, dan sebab itulah ia mendapat subbab sendiri.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan sistem linear–kuadrat sampai seluruh pasangan (x, y) tersusun dan teruji.
+- **Poin bahasan:** menyelesaikan kuadrat hasil substitusi dengan teknik mana pun; kembali ke ekspresi linear tiap x (bukan ke kuadrat — lebih panjang); menyusun pasangan berurutan; menghitung y per kandidat dengan hati-hati tanda; uji pasangan ke sistem awal (Bab 10E).
+- **Definisi & notasi:** kembali ke ekspresi — tahap menemukan y; pasangan lengkap = solusi sistem.
+- **Rumus & prosedur:** prosedur 5 langkah: substitusi → selesaikan x → kembali ke ekspresi → susun pasangan → uji ke sistem awal.
+- **Contoh & latihan:** selesaikan penuh: { y = x + 1, x² + y = 7 }; { y = x + 4, x² − y = 2 }; { x = y + 2, x² + y² = 10 } — tulis pasangan lengkap tiap jawaban.
+- **Batas & asumsi:** semua langkah dalam bilangan real; akar tak bulat tetap dihitung apa adanya.
+- **Keterkaitan:** memakai Bab 6–8 sebagai penyelesai kuadrat.
+
+</details>
+
+<details>
+<summary><strong>D. Kasus satu dan nol pasangan</strong></summary>
+
+**Catatan:** Dua kasus istimewa diperiksa tuntas: ketika persamaan hasil substitusi berakar kembar (D = 0) sistem punya tepat satu pasangan, dan ketika D < 0 tidak ada pasangan real sama sekali — keduanya bukan keanehan melainkan konsekuensi langsung klasifikasi diskriminan, kini dibaca pada konteks sistem.
+
+**Brief:**
+- **Tujuan:** Pembaca menangani sistem linear–kuadrat dengan satu pasangan atau tanpa pasangan real dan menuliskan kesimpulannya.
+- **Poin bahasan:** D = 0 → satu x → satu pasangan (kasus menyinggung — istilah grafik hanya sebagai penanda nama); D < 0 → kandidat x tidak nyata → sistem tanpa solusi real; mengapa linear tidak selalu menjamin solusi (satu lurus bisa tidak bersua kuadrat nyata); menulis himpunan kosong dengan notasi; jangan tergoda "memaksa" akar imajiner di buku ini.
+- **Definisi & notasi:** satu pasangan — D = 0 pada hasil substitusi; tanpa solusi real — D < 0; pagar real berlaku penuh.
+- **Rumus & prosedur:** prosedur: selesaikan kuadrat hasil substitusi → baca D → jalankan kasusnya → tulis kesimpulan sistem (pasangan tunggal / himpunan kosong).
+- **Contoh & latihan:** selesaikan: { y = 2x + 5, y = x² } (D-nya berapa sebelum y dihitung?); { y = x + 1, x² + y = 0 }; periksa D dan tulis status: { y = 3x − 2, y = x² + 5 }.
+- **Batas & asumsi:** real saja; kasus tanpa solusi bukan alasan mengulang teknik dengan cara lain.
+- **Keterkaitan:** klasifikasi D Bab 8C–D pada konteks sistem.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif linear–kuadrat</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian yang memakai alur lengkap dari membaca sistem sampai uji pasangan, termasuk bentuk di mana persamaan linear harus disusun ulang lebih dulu dan kasus dengan akar pecahan — memastikan seluruh rantai kerja berjalan otomatis sebelum bentuk simetris dibahas.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian sistem linear–kuadrat dengan alur lima langkah lengkap dan hasil teruji.
+- **Poin bahasan:** alur tetap: ekspresikan → substitusi → selesaikan x → kembali untuk y → uji; kasus linear yang perlu disusun ulang dulu; kasus D = 0 dan D < 0 muncul dalam rangkaian; hasil akar pecahan/bertanda; menulis semua pasangan dalam satu himpunan.
+- **Definisi & notasi:** seluruh perangkat Bab 10–11; kriteria selesai: seluruh pasangan lengkap + lolos uji.
+- **Rumus & prosedur:** prosedur per butir: identifikasi → jalankan alur 5 langkah → uji → tulis himpunan pasangan.
+- **Contoh & latihan:** empat butir: { y = x + 1, x² + y² = 25 }; { 2x − y = 4, y = x² − 4x }; { y = −x, x² − y = 6 }; { y = 4 − x, y = x² − 6x + 9 } — catat status tiap sistem (dua / satu / nol pasangan).
+- **Batas & asumsi:** semua bentuk nyata real; kasus khusus lain (bentuk rasio) → Bab 12.
+- **Keterkaitan:** menutup Bab 11; Bab 12 menangani sistem berbentuk simetris.
+
+</details>
+</details>
