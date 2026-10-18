@@ -1161,3 +1161,192 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 13: Sistem pertidaksamaan dan irisan</strong></summary>
+
+**Catatan:** Dua pertidaksamaan yang berjalan bersama tidak menambah teknik baru — tiap anggota diselesaikan dengan mesin masing-masing — melainkan menambah satu keputusan baru: nilai yang dijawab harus memenuhi SEMUA syarat sekaligus, dan karena itu jawabannya selalu berupa irisan, bagian yang sama dari kedua penyelesaian yang telah ditemukan.
+
+<details>
+<summary><strong>A. Irisan sebagai "harus memenuhi dua-duanya"</strong></summary>
+
+**Catatan:** Konsep irisan dipasang lewat gambar paling sederhana: dua garis bilangan yang ditumpuk vertikal, lalu segmen yang berada di bawah keduanya dicentang — hasil akhirnya selalu lebih sempit (atau setara) dari salah satu penyelesaian, dan ketidaksimetrian inilah yang membedakannya dari gabungan yang menyusul di Bab 14.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan sistem pertidaksamaan sebagai irisan dan membayangkan penyaringannya.
+- **Poin bahasan:** sistem = kumpulan syarat yang SEMUANYa wajib terpenuhi; irisan dua rentang = bagian yang sama; irisan selalu ≤ lebih luas dari tiap anggota (menyempit, tidak melebar); melukis dua garis bertumpuk → centang yang selaras; notasi {x | ... dan ...}; tiga wujud irisan: rentang biasa, titik tunggal, himpunan kosong.
+- **Definisi & notasi:** irisan — bagian yang dimiliki bersama; sistem pertidaksamaan — dua atau lebih syarat serentak.
+- **Rumus & prosedur:** rumus: S = S₁ ∩ S₂ (baca: irisan); prosedur gambar: tulis tiap solusi di garis sendiri → tumpuk → centang yang ada di dua-duanya.
+- **Contoh & latihan:** gambarkan irisan: {x | x > 1 dan x > 4}; {x | x < 6 dan x > 2}; {x | x ≥ 0 dan x ≤ −3} (apa hasilnya bila tidak ada yang selaras).
+- **Batas & asumsi:** dua syarat lebih dulu (tiga+ → pola sama); nama resmi "dan" → Bab 14.
+- **Keterkaitan:** irisan mutlak Bab 10C–11 sudah berperilaku sama; bab ini memberi namanya.
+
+</details>
+
+<details>
+<summary><strong>B. Prosedur baku: selesaikan masing-masing, lalu iriskan</strong></summary>
+
+**Catatan:** Urutan kerja sistem ditetapkan sekali untuk semua: tiap pertidaksamaan diselesaikan dulu secara terpisah sampai berupa rentang bersih, baru kedua rentang diiris — dan karena urutannya begitu, kesalahan pada satu anggota otomatis terisolasi dan bisa diperiksa satu per satu tanpa merusak anggota lain.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan sistem pertidaksamaan dua anggota dengan urutan terpisah-lalu-iris yang rapi.
+- **Poin bahasan:** mengapa tidak mencampur langkah saat menyelesaikan (konsistensi catatan); tiap anggota: kanonik → tekniknya masing-masing → rentang bersih; iriskan kedua rentang (pindah ke titik-titik batasnya); menulis hasil akhir sebagai satu rantai atau himpunan; pemeriksaan: uji titik di irisan DAN titik di luar yang ditolak salah satu syarat.
+- **Definisi & notasi:** prosedur dua tahap — selesaikan lalu iriskan; titik ditolak — nilai yang lolos satu syarat tetapi tidak dua-duanya.
+- **Rumus & prosedur:** prosedur: (1) selesaikan tiap baris sistem → S₁, S₂; (2) tulis S₁ ∩ S₂ dari batas-batasnya; (3) uji satu titik dalam irisan dan satu di luar.
+- **Contoh & latihan:** selesaikan sistem: { 2x − 1 > 5 ; x + 3 ≤ 10 }; { x/2 < 3 ; 3x − 4 ≥ −1 } — tulis rentang tiap anggota sebelum mengiris.
+- **Batas & asumsi:** irisan dilakukan setelah tiap anggota berbentuk rentang; sistem >2 anggota dikerjakan bergiliran.
+- **Keterkaitan:** seluruh mesin Bab 2–12 dipakai per baris.
+
+</details>
+
+<details>
+<summary><strong>C. Irisan pada bentuk campuran: linear dan mutlak</strong></summary>
+
+**Catatan:** Sistem yang satu anggotanya linear dan satunya berbentuk mutlak adalah titik temu dua bagian buku ini: tiap anggota memakai metodenya sendiri — rumus induk pada mutlak, langkah baku pada linear — lalu kedua hasil bertemu di irisan; tidak ada teknik gabungan baru, hanya disiplin menyelesaikan terpisah.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan sistem campuran linear-mutlak dengan metode per-anggota yang tepat.
+- **Poin bahasan:** peta: anggota linear → Bab 2–3; anggota mutlak → Bab 9–10; menyelesaikan keduanya dulu secara independen; mengiris hasil akhir; kasus anggota mutlak berupa dua ekor → irisan dua ekor dengan rentang linear (bisa meninggalkan satu ekor, dua, atau nol); pemeriksaan titik per ekor.
+- **Definisi & notasi:** sistem campuran — anggota dengan bentuk berbeda; irisan rentang-tunggal dengan rentang-ganda.
+- **Rumus & prosedur:** prosedur: selesaikan tiap anggota dengan metodenya → tulis hasil → iriskan (bila ada dua ekor, iris per ekor) → gabungkan ekor yang lolos.
+- **Contoh & latihan:** selesaikan: { |x − 1| < 4 ; 2x + 1 ≥ 7 }; { |x| > 2 ; x − 4 < 3 } (dua ekor menyaring linear); { |x + 3| ≤ 1 ; x > 10 }.
+- **Batas & asumsi:** tiap anggota tetap bentuk yang sudah dikuasai; mutlak berjumlah >2 → Bab 10D–E.
+- **Keterkaitan:** menyatukan Bab 9–11 dengan Bab 2–3.
+
+</details>
+
+<details>
+<summary><strong>D. Tiga syarat dan penyaringan bertahap</strong></summary>
+
+**Catatan:** Sistem tiga anggota tidak membutuhkan cara baru — irisan dilakukan bergiliran, dua dulu lalu hasilnya diiris dengan yang ketiga — dan urutan ini penting: mengiris ketiganya sekaligus dalam kepala justru memancing salah pilih batas, terutama saat salah satu syaratnya berupa mutlak yang menghasilkan dua ekor.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan sistem tiga pertidaksamaan dengan irisan bergiliran yang tertib.
+- **Poin bahasan:** irisan berantai: (S₁ ∩ S₂) ∩ S₃ — hasil dua-syarat menjadi penyaring syarat ketiga; mengapa urutan ekuivalen tetapi bertahap lebih aman; menjaga catatan rentang tiap tahap; menggambar tiga garis bertumpuk bila perlu; kasus: syarat ketiga justru menghabiskan seluruh irisan → hampa; mengapa "ramai" tidak berarti "luas" (justru sebaliknya).
+- **Definisi & notasi:** irisan berantai — irisan dua-dua secara berurutan; S₁ ∩ S₂ ∩ S₃.
+- **Rumus & prosedur:** prosedur: iris dua pertama → tulis hasilnya → iris hasil itu dengan ketiga → uji titik akhir.
+- **Contoh & latihan:** selesaikan: { x > 1 ; x < 6 ; 2x ≤ 9 }; { |x| < 5 ; x > −1 ; x − 2 ≥ 0 }; { x ≥ 4 ; x ≤ 4 ; x ≠ 4 } (baca pelan-pelan).
+- **Batas & asumsi:** semua anggota satu variabel; anggota pecahan diperlakukan dengan domainnya masing-masing.
+- **Keterkaitan:** pendalaman Bab 13B.
+
+</details>
+
+<details>
+<summary><strong>E. Sistem hampa: ketika tidak ada yang selaras</strong></summary>
+
+**Catatan:** Ada kalanya irisan benar-benar kosong — dua rentang yang berjalan di arah berbeda, atau syarat yang saling mengunci pada titik yang dilarang salah satunya — dan "hampa" adalah jawaban yang sah, bukan tanda kesalahan pengerjaan; subbab melatih mengenali ketidakselarasan lebih awal, bahkan sebelum rentang lengkap ditulis.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali dan menyimpulkan sistem tanpa penyelesaian dengan tepat.
+- **Poin bahasan:** ciri visual: dua rentang tidak pernah tumpang tindih di garis bertumpuk; contoh kunci: x > 5 dan x < 2; kasus halus: x > 3 dan x ≥ 3 → ternyata selaras (x > 3) — jangan tergesa menyimpulkan hampa; kasus titik tunggal yang lolos dua syarat; menulis "tanpa penyelesaian" / ∅ vs menulis rentang kosong; menyaring lebih awal dengan membandingkan batas.
+- **Definisi & notasi:** sistem hampa — irisan kosong (∅); ciri ketidakselarasan arah dua batas.
+- **Rumus & prosedur:** prosedur: selesaikan tiap anggota → bandingkan batasnya pada garis bertumpuk → bila tidak ada wilayah bersama → ∅; wajib tetap menulis langkah sebelumnya.
+- **Contoh & latihan:** tentukan status: { x ≥ 7 ; x ≤ 2 }; { |x − 4| < 1 ; x > 10 }; { x > 0 ; −x > 5 } — buktikan hampa lewat garis bertumpuk; bandingkan dengan { x ≥ 2 ; x ≤ 7 } yang justru penuh.
+- **Batas & asumsi:** hampa hanya disimpulkan setelah tiap anggota terpecahkan; "kosong" bukan karena lupa mengerjakan.
+- **Keterkaitan:** meneruskan kasus hampa Bab 5E/6D ke konteks dua syarat.
+
+</details>
+
+<details>
+<summary><strong>F. Latihan integratif sistem pertidaksamaan</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima rangkaian sistem campuran — dua linear, linear-mutlak, tiga syarat, sampai satu yang hampa — seluruhnya dikerjakan dengan urutan yang sama dan diakhiri dua pemeriksaan: satu titik di dalam irisan yang harus lolos SEMUA baris, dan satu titik di luar yang pasti gugur salah satu.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian sistem campuran dengan urutan baku dan bukti uji-titik ganda.
+- **Poin bahasan:** urutan tetap: selesaikan per baris → iriskan bergiliran → tulis → uji ganda; kasus dua ekor menyaring linear; kasus tiga syarat; kasus hampa di tengah rangkaian; mencatat titik yang ditolak tiap syarat; status titik batas mengikuti tanda masing-masing baris.
+- **Definisi & notasi:** seluruh perangkat Bab 13; bukti uji ganda — titik dalam + titik luar.
+- **Rumus & prosedur:** prosedur per sistem: baris 1 → baris 2 → (baris 3) → irisan → uji → tulis.
+- **Contoh & latihan:** lima sistem: { 3x − 2 ≤ 7 ; x + 4 > 1 }; { |x| ≥ 1 ; |x| < 4 } (iriskan dua ekornya dengan rentang dalam); { (x − 1)/2 > 0 ; x < 5 }; { x − 3 ≥ 0 ; x + 1 ≤ 0 } (putuskan dulu); { |2x − 2| ≤ 6 ; x > −x + 4 }.
+- **Batas & asumsi:** seluruh anggota bentuk dikuasai Bab 2–12; gabungan "atau" antar baris → Bab 14 (sistem = "dan").
+- **Keterkaitan:** menutup irisan; Bab 14 menamai "dan/atau" secara resmi.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 14: Logika "dan" serta "atau"</strong></summary>
+
+**Catatan:** Bab ini menamai dua kata yang selama ini dipakai tanpa peresmian: "dan" berarti irisan — nilai harus lolos kedua-duanya — sedangkan "atau" berarti gabungan — cukup lolos salah satu; penamaan ini menutup seluruh buku, dan sekaligus mengunci satu perbedaan struktural yang paling sering tertukar dalam menulis penyelesaian.
+
+<details>
+<summary><strong>A. "Dan" adalah irisan</strong></summary>
+
+**Catatan:** Seluruh penggunaan kata "dan" di sepanjang buku kini diresmikan: ketika dua syarat disambung "dan", penyelesaiannya adalah irisan — persis yang sudah dikerjakan pada Bab 13 — dan sifat dasarnya ikut terkunci: menyambung dengan "dan" SELALU menyempitkan, tidak pernah menambah wilayah.
+
+**Brief:**
+- **Tujuan:** Pembaca mengesahkan "dan" = irisan dan memakai sifatnya untuk memeriksa jawaban.
+- **Poin bahasan:** definisi: A dan B → x harus memenuhi A dan B → irisan; sifat: hasil ≤ masing-masing; membaca ulang penyelesaian Bab 13 dengan nama resmi; menulis dengan simbol ∩ dan kata "dan"; pemeriksaan cepat: bila "hasil" lebih luas dari salah satu syaratnya, pasti keliru; kapan irisan justru sama dengan salah satu (syarat lebih lemah mengandung yang kuat).
+- **Definisi & notasi:** konjungsi — penghubung "dan"; irisan setara; sifat menyempit.
+- **Rumus & prosedur:** rumus: A ∩ B; sifat: A ∩ B ⊆ A dan A ∩ B ⊆ B; prosedur: baca soal → kenali penghubung → pilih irisan.
+- **Contoh & latihan:** tulis irisannya: {x | x < 3} dan {x | x > −1}; {x | x ≥ 5} dan {x | x ≤ 5} (hasil apa yang wajar); cek apakah 6 memenuhi sistem pertama di atas.
+- **Batas & asumsi:** "dan" logis (keduanya wajib); "dan" sehari-hari yang berarti urutan tidak diangkat.
+- **Keterkaitan:** memberi nama resmi prakonsep Bab 9D dan Bab 13.
+
+</details>
+
+<details>
+<summary><strong>B. "Atau" adalah gabungan</strong></summary>
+
+**Catatan:** Sebaliknya, "atau" menambah: nilai cukup memenuhi salah satu syarat, sehingga penyelesaiannya gabungan kedua — dan karena itu selalu lebih luas (atau setara) dengan tiap bagiannya; dua ekor nilai mutlak yang selama ini ditulis dengan "atau" akhirnya mendapat dasar resminya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengesahkan "atau" = gabungan dan menulis hasilnya konsisten.
+- **Poin bahasan:** definisi: A atau B → cukup salah satu → gabungan; sifat: hasil ≥ masing-masing; kasus dua ekor mutlak (Bab 9D) sebagai "atau" pertama; menulis gabungan dua rentang: disambung bila bertemu, tetap terpisah (dengan "atau") bila berjauhan; notasi ∪; mengapa tidak pernah mengiris ketika kata di soal "atau".
+- **Definisi & notasi:** disjungsi — penghubung "atau"; gabungan setara; sifat melebar.
+- **Rumus & prosedur:** rumus: A ∪ B; sifat: A ⊆ A ∪ B dan B ⊆ A ∪ B; prosedur: baca penghubung → gabungkan → rapikan (sambung bila bersebelihan).
+- **Contoh & latihan:** tulis gabungannya: {x | x < −2} atau {x | x > 2}; {x | x ≤ 1} atau {x | x ≥ 0} (apa hasil gabungan bila saling menutup); tulis sebagai satu rentang bila bisa.
+- **Batas & asumsi:** "atau" inklusif (boleh dua-duanya juga); "atau" eksklusif (tepat satu) tidak dibedakan dalam penulisan umum.
+- **Keterkaitan:** melengkapi Bab 9D, Bab 11B, dan penulisan dua ekor mana pun.
+
+</details>
+
+<details>
+<summary><strong>C. Membaca penghubung dari bahasa soal</strong></summary>
+
+**Catatan:** Bahasa sehari-hari tidak selalu menuliskan penghubungnya secara eksplisit, dan di situlah kesalahan translasi lahir — "semua bilangan yang memenuhi keduanya", "salah satunya saja", hingga frasa "atau keduanya sekaligus" perlu dipetakan ke irisan atau gabungan sebelum mesin penyelesaian dijalankan.
+
+**Brief:**
+- **Tujuan:** Pembaca memetakan bahasa soal (eksplisit maupun tersirat) ke penghubung logis yang tepat.
+- **Poin bahasan:** petunjuk "dan": "keduanya", "serentak", "sekaligus", "memenuhi semua syarat" → irisan; petunjuk "atau": "salah satu", "setidaknya", "salah satunya atau keduanya" → gabungan; soal tanpa penghubung → baca struktur pertanyaannya (apakah menuntut satu kasus atau beberapa); kehati-hatian: frasa "lebih dari 5 tetapi kurang dari 8" = dua syarat yang disambung "dan" (rantai); menulis ulang soal bahasa menjadi simbol sebelum menyelesaikan.
+- **Definisi & notasi:** peta penghubung — bahasa → ∩ / ∪; rantai sebagai "dan" tersambung.
+- **Rumus & prosedur:** prosedur: tandai frasa penghubung → tulis ∩ atau ∪ → selesaikan tiap anggota → satukan sesuai penghubung → uji titik.
+- **Contoh & latihan:** tentukan penghubung: "x lebih dari 3 dan kurang dari 9"; "bilangan bulat kurang dari 2 atau lebih dari 5"; "semua x yang memenuhi ketiga syarat berikut"; tulis masing-masing dalam notasi ∩/∪.
+- **Batas & asumsi:** penghubung di antara pertidaksamaan satu variabel saja; penalaran silogisme formal di luar cakupan.
+- **Keterkaitan:** memakai Bab 14A–B pada bahasa nyata.
+
+</details>
+
+<details>
+<summary><strong>D. Perangkap: menyambung hasil yang salah</strong></summary>
+
+**Catatan:** Kesalahan paling mahal di seluruh bagian ini bukan pada perhitungan melainkan pada penyambungan: hasil dua ekor yang diiris (padahal harus digabung), atau dua rentang jauh yang disambung menjadi satu (padahal tetap terpisah) — keduanya lahir dari penghubung yang terlewat saat membaca soal; subbab mengumpulkan keduanya menjadi butir pengecoh yang wajib diperiksa penghubungnya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali kesalahan penggantian irisan-gabungan dan memperbaikinya.
+- **Poin bahasan:** kesalahan 1: menuliskan |x| > 5 sebagai −5 < x < 5 (iris padahal gabungan); kesalahan 2: menyambung x < −5 atau x > 5 menjadi satu rentang tunggal yang mustahil; kesalahan 3: memakai irisan pada soal dengan "salah satu"; kesalahan 4: menggabungkan dua rentang yang berjauhan tanpa tanda "atau"; pemeriksaan: baca ulang soal → kata penghubung → cocokkan dengan wujud jawaban; uji titik: satu dari tiap bagian jawaban.
+- **Definisi & notasi:** penyambungan salah — penggantian ∩/∪; daftar periksa penghubung.
+- **Rumus & prosedur:** prosedur pemeriksaan: (1) kata penghubung di soal; (2) wujud jawaban (satu rantai / dua segmen); (3) cocokkan keduanya; (4) uji satu titik dari tiap segmen jawaban.
+- **Contoh & latihan:** perbaiki kesalahan: solusi "x > 4" ditulis untuk soal "x > 4 atau x < 0"; jawaban ditulis "−3 < x < 3" untuk soal |x| > 3; temukan penyambungan keliru pada "x ≤ −1 dan x ≥ 2".
+- **Batas & asumsi:** kesalahan ditemukan dari struktur jawaban, bukan dari ulang perhitungan.
+- **Keterkaitan:** mempertajam Bab 9D, Bab 11B, dan Bab 13E.
+- **Kesalahan umum:** menyambung dua segmen hasil "atau" menjadi satu rantai (atau mengiris hasil "dan" menjadi dua segmen) — penghubung soal yang terlewat membuat wujud penyelesaian jatuh salah pilih meski perhitungannya sendiri tepat.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan rangkap "dan"/"atau"</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir yang bergiliran menguji kedua penghubung: membaca bahasa, menentukan irisan atau gabungan, mengerjakan, lalu memverifikasi dengan titik dari tiap segmen — keterampilan terakhir yang dibutuhkan sebelum dua pertidaksamaan disusun sendiri dari situasi (Bab 15).
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan penghubung, menyelesaikan, dan memverifikasi rangkaian soal "dan"/"atau".
+- **Poin bahasan:** rangkaian: baca → penghubung → selesaikan anggota → satukan (∩/∪) → rapikan wujud → uji tiap segmen; kasus gabungan yang menutup seluruh garis; kasus irisan hampa; kasus rantai "lebih dari tetapi kurang dari"; menulis akhir: satu rentang / dua segmen dengan "atau" / ∅ / semua nilai.
+- **Definisi & notasi:** seluruh perangkat Bab 14; kriteria selesai: penghubung tepat + wujud benar + uji tiap segmen.
+- **Rumus & prosedur:** prosedur: baca → petakan penghubung → kerjakan → satukan → uji → tulis.
+- **Contoh & latihan:** lima butir: "x ≥ 2 dan x < 7" → tulis rentangnya; "x ≤ −3 atau x ≥ −3" (apa hasilnya, buktikan); |x − 1| > 4 atau x < 0 (gabungkan hasilnya); " −2 < x < 2 dan x ≠ 0" (iris dengan titik larang); tentukan penghubung tanpa menyelesaikan dulu, lalu selesaikan: "semua x yang memenuhi salah satu: |x| < 1 atau x = 4".
+- **Batas & asumsi:** penghubung di antara pertidaksamaan satu variabel; sistem campuran dua variabel → Buku 07.
+- **Keterkaitan:** menutup logika; Bab 15 menyusun dua pertidaksamaan dari situasi.
+
+</details>
+</details>
