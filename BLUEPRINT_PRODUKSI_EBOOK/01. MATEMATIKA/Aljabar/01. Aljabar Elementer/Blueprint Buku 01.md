@@ -1395,3 +1395,293 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 15: Gabung suku sejenis dan penyederhanaan ekspresi</strong></summary>
+
+**Catatan:** Bab ini adalah puncak manipulasi ekspresi: membuka kurung (bila perlu), lalu menggabungkan suku yang benar-benar sejenis berdasarkan penanda identitasnya. Kriteria "sejenis" ditegaskan tegas agar tidak ada suku yang digabung secara keliru hanya karena tampak mirip.
+
+<details>
+<summary><strong>A. Suku sejenis: variabel dan pangkatnya sama</strong></summary>
+
+**Catatan:** Kriteria suku sejenis diperkenalkan memakai penanda identitas dari Bab 11D — variabel dan eksponennya sama — sehingga 3x dan 5x sejenis, sedangkan 3x dan 3x² tidak; kriteria ini menjadi uji tunggal yang dipakai sepanjang bab.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan sepasang suku sejenis atau tidak sejenis berdasarkan penanda identitasnya.
+- **Poin bahasan:** penanda sejenis: variabel sama dan eksponen sama; konstanta dengan konstanta; peran eksponen sebagai pemisah jenis; menghitung mutlak penanda (4a dan −4a tetap sejenis).
+- **Definisi & notasi:** suku sejenis — suku dengan variabel dan pangkat identik; penanda identitas — pasangan variabel-pangkat pada suku.
+- **Rumus & prosedur:** prosedur: baca variabel tiap suku → baca pangkatnya → cocokkan pasangannya → kelompokkan yang sama.
+- **Contoh & latihan:** kelompokkan suku sejenis dari 5x, 5x², −3x, 7, dan 4x²; sebutkan pasangan yang boleh digabung.
+- **Batas & asumsi:** pangkat dinilai dari penulisannya saja; menyamakan pangkat dengan aturan pangkat bukan bagian subbab ini.
+- **Keterkaitan:** memakai eksponen sebagai notasi dari Bab 11D.
+
+</details>
+
+<details>
+<summary><strong>B. Menambah dan mengurangkan suku sejenis</strong></summary>
+
+**Catatan:** Penggabungan dikerjakan dengan menambahkan koefisiennya saja — variabelnya ditulis kembali apa adanya — dan alasan aturan ini diperjelas lewat distributif: mengeluarkan variabel yang sama dari dua suku; dengan begitu aturan menjadi akibat, bukan mantra.
+
+**Brief:**
+- **Tujuan:** Pembaca menjumlahkan dan mengurangkan suku sejenis dengan mengoperasikan koefisiennya.
+- **Poin bahasan:** menjaga variabel, mengoper koefisien; mengeluarkan faktor bersama sebagai alasan aturan; suku tanpa variabel dengan suku tanpa variabel; hasil koefisien nol menghapus suku.
+- **Definisi & notasi:** jumlah koefisien — penjumlahan bagian bilangan dari dua suku sejenis; hasil penggabungan tetap satu suku.
+- **Rumus & prosedur:** rumus: ax + bx = (a + b)x; prosedur: pastikan sejenis → tulis jumlah koefisien dalam kurung → buka kembali → sederhanakan konstanta hasil.
+- **Contoh & latihan:** sederhanakan 7x + 2x, 9y − 4y − 7y, dan 6 + 3 − 2.
+- **Batas & asumsi:** hanya penjumlahan/pengurangan antar suku; perkalian suku dengan suku masuk cakupan Buku 05.
+- **Keterkaitan:** berakar pada distributif Bab 5C dan koefisien Bab 11B.
+
+</details>
+
+<details>
+<summary><strong>C. Menyusun ulang suku dengan sifat komutatif</strong></summary>
+
+**Catatan:** Sebelum digabung, suku sering perlu dipertemukan dari posisi berbeda; sifat komutatif dan asosiatif menjadi dasar memindahkan suku, termasuk aturan pindah suku dengan mengganti tandanya yang teruji di sini lewat penjumlahan dua sisi.
+
+**Brief:**
+- **Tujuan:** Pembaca memindahkan suku dalam ekspresi dan menyusunnya ke dalam kelompok sejenis sebelum digabung.
+- **Poin bahasan:** memindah suku antar sisi persamaan dengan membalik tanda sebagai akibat langkah yang sama di kedua sisi; menyusun ulang urutan suku; mengelompokkan konstanta bersama.
+- **Definisi & notasi:** langkah pindah suku — pemindahan dengan penambahan lawan di kedua sisi (hanya dalam konteks persamaan); penyusunan ulang — memakai komutatif tanpa mengubah nilai ekspresi.
+- **Rumus & prosedur:** rumus: a + b = b + a; a − b = a + (−b); prosedur: kelompokkan sejenis → susun dekat-dekat → gabung.
+- **Contoh & latihan:** susun 3 + 5x − 2 + x menjadi kelompok bersebelahan lalu sederhanakan; jelaskan mengapa 5x − 2 ≠ x − 2 hanya karena angka 5 dan 2 ditukar tempat.
+- **Batas & asumsi:** pindah suku diartikan pada penulisan ekspresi setara; definisi persamaan penuh milik Buku 03.
+- **Keterkaitan:** kembali ke sifat Bab 5A dan 5B.
+
+</details>
+
+<details>
+<summary><strong>D. Ekspresi yang tidak boleh digabungkan</strong></summary>
+
+**Catatan:** Subbab membalik sisi latihan: memperlihatkan pasangan yang TIDAK sejenis dan alasan mencampurnya akan mengubah makna; deret kasus jebakan dikumpulkan agar uji identitas dipraktikkan sebagai kebiasaan, bukan formalitas.
+
+**Brief:**
+- **Tujuan:** Pembaca menolak penggabungan yang salah dan menjelaskan alasan penolakannya dengan uji identitas.
+- **Poin bahasan:** 3x + 3x² tidak sejenis; 4x + 4y beda variabel; 2 + 2x tidak menjadi 4x; penyebutan "tampak mirip" bukan kriteria; cara tetap menulis tanpa menggabung.
+- **Definisi & notasi:** uji identitas — pemeriksaan variabel dan pangkat sesuai Bab 15A; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: jalankan uji identitas → bila gagal → tulis ulang urutkan tanpa menggabung → bila lolos → kerjakan Bab 15B.
+- **Contoh & latihan:** nilai benar/salah pada empat pernyataan penggabungan, termasuk 2x + 3x² = 5x² dan 7 + y = 7y, beserta pembetulannya.
+- **Batas & asumsi:** penolakannya bersyarat identitas; bila variabelnya bisa disamakan lewat aturan lain, itu pekerjaan bab/buku berbeda.
+- **Keterkaitan:** menjadi penjaga sebelum langkah lanjut pada 15F.
+
+</details>
+
+<details>
+<summary><strong>E. Membaca koefisien hasil penjumlahan suku</strong></summary>
+
+**Catatan:** Subbab melatih membaca hasil penggabungan sebagai satu suku utuh: berapa koefisiennya, variabel apa, dan apa artinya bila koefisien itu nol atau negatif; kemampuan membaca hasil ini dipakai saat hasil akhir perlu ditafsirkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut koefisien dan variabel dari hasil gabungan serta menafsirkan koefisien nol dan negatif.
+- **Poin bahasan:** hasil penggabungan berupa satu suku berkoefisien gabungan; koefisien nol berarti suku hilang; koefisien negatif mengubah arah pengaruh variabel; membaca hasil dari bentuk termudah.
+- **Definisi & notasi:** hasil tersederhana — bentuk tanpa suku sejenis yang tertinggal; koefisien hasil = jumlah koefisien sebelumnya.
+- **Rumus & prosedur:** prosedur: gabung suku sejenis → tulis hasil berkoefisien tunggal → sebutkan koefisien beserta tandanya.
+- **Contoh & latihan:** dari 4x − 9 + 6x − 11, sederhanakan lalu sebutkan koefisien hasil dan konstanta hasilnya; apa arti hasil 5x − 5 ketika hasilnya nol pada x tertentu (penunjuk arah ke Buku 03).
+- **Batas & asumsi:** makna "hasil nol" hanya ditandai sebagai persoalan persamaan → dirujuk ke Buku 03.
+- **Keterkaitan:** memakai membaca koefisien Bab 11B.
+
+</details>
+
+<details>
+<summary><strong>F. Langkah rapi menyederhanakan ekspresi campuran</strong></summary>
+
+**Catatan:** Seluruh teknik digabung dalam satu urutan baku: buka semua kurung lebih dulu, baru gabungkan suku sejenis; urutan ini menjadi prosedur standar yang dipakai ulang pada buku-buku berikutnya setiap kali ekspresi perlu diringkas.
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan ekspresi campuran (berkurung dan bersuku majemuk) dengan urutan langkah yang baku.
+- **Poin bahasan:** urutan: buka kurung → kelompokkan sejenis → gabungkan → susun hasil rapi (suku turun menurut pangkat bila diinginkan); satu langkah per baris; pemeriksaan substitusi.
+- **Definisi & notasi:** penyederhanaan baku — urutan dua tahap di atas; penulisan rapi: konstanta di akhir atau di awal secara konsisten.
+- **Rumus & prosedur:** prosedur dua tahap: (1) buka semua kurung memakai Bab 14 → (2) gabung semua suku sejenis memakai Bab 15B → (3) cek dengan substitusi satu nilai.
+- **Contoh & latihan:** sederhanakan 3(2x + 1) − 4(x − 2) dan 2(x + 3) − (5x − 1), lengkap dengan catatan tahap dan pemeriksaan akhir.
+- **Batas & asumsi:** seluruh bentuk linear dalam satu variabel; bentuk pecahan diselesaikan bila penyebutnya sudah bilangan (Bab 16).
+- **Keterkaitan:** memakai Bab 14A–D dan Bab 15A–C sebagai alatnya.
+
+</details>
+
+<details>
+<summary><strong>G. Ekspresi dengan kurung dan suku sejenis sekaligus</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan integratif berlapis: beberapa kurung, tanda minus, dan suku campuran dalam satu tulisan; penyelesaiannya menuntut seluruh disiplin langkah yang dibangun Bab 13–15 dan menjadi pemeriksaan kesiapan menuju substansi buku lain.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan ekspresi dua lapis berkurung yang juga memuat suku sejenis tersebar, sampai bentuk paling ringkas.
+- **Poin bahasan:** beberapa kurung dibuka berurutan; suku dari hasil buka berbagai kurung digabung; konstanta tersebar digabung; langkah ditulis rapi dan hasil diperiksa substitusi.
+- **Definisi & notasi:** seluruh simbol dari Bab 11–15; tidak ada istilah baru pada subbab penutup ini.
+- **Rumus & prosedur:** prosedur baku Bab 15F dijalankan dua putaran bila perlu: buka → gabung → cek.
+- **Contoh & latihan:** sederhanakan 5 − 2(3 − (2x − 1)) + 4(x + 2) dan 3(x − 2) − 2(1 − x) + 7, dengan catatan langkah dan cek substitusi x = 1.
+- **Batas & asumsi:** tidak ada persamaan yang diselesaikan; hasil berupa ekspresi tersederhana. Persamaan, pertidaksamaan, polinomial, dan fungsi masing-masing ada di Buku 03–06.
+- **Keterkaitan:** menutup Bab 15; Bab 16 menangani pecahan aljabar sebagai bentuk ekspresi lanjutan.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 16: Fraksi aljabar dan larangan penyebut nol</strong></summary>
+
+**Catatan:** Bab ini memperlakukan pecahan yang memuat variabel sebagai ekspresi sah dengan syarat ketat: penyebutnya tidak boleh nol. Dari pembacaan tanda sampai identitas penyederhanaan, seluruh materi dibatasi pada apa yang dibutuhkan untuk menulis dan merapikan — operasi polinomial penuh menjadi milik Buku 05.
+
+<details>
+<summary><strong>A. Fraksi aljabar a/b dengan penyebut tidak nol</strong></summary>
+
+**Catatan:** Definisi fraksi aljabar dibuka dari aturan dasar pembagian: penyebut nol tidak pernah diperbolehkan, sekarang bahkan isinya memuat variabel; larangan ini ditegaskan sebagai syarat identitas, bukan sekadar peringatan tambahan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatakan syarat keberlakuan fraksi aljabar dan menuliskan fraksi aljabar dari situasi pembagian.
+- **Poin bahasan:** penyebut tidak boleh nol bahkan saat memuat variabel; menuliskan situasi sebagai a/b; membaca fraksi aljabar sebagai satu ekspresi utuh; menandai larangan penyebut.
+- **Definisi & notasi:** fraksi aljabar — pecahan yang pembilang dan/atau penyebutnya memuat ekspresi aljabar; syarat b ≠ 0 selalu disertakan saat penyebut bervariabel.
+- **Rumus & prosedur:** prosedur: tulis sebagai pembilang/penyebut → catat syarat penyebut ≠ 0 → baru kerjakan operasi.
+- **Contoh & latihan:** tulis "x dibagi 5" dan "5 dibagi (x − 3)" sebagai fraksi aljabar lengkap dengan syaratnya; mengapa (x − 3) di penyebut menuntut x ≠ 3.
+- **Batas & asumsi:** larangan penyebut nol dipakai sebagai syarat, belum untuk menyelesaikan pertidaksamaan domain — domain formal ada di Buku 06.
+- **Keterkaitan:** melanjutkan syarat q ≠ 0 dari Bab 7A.
+
+</details>
+
+<details>
+<summary><strong>B. Tanda pada pembilang, penyebut, dan fraksi utuh</strong></summary>
+
+**Catatan:** Tiga tempat penempatan tanda negatif dibedakan dengan tegas: di pembilang, di penyebut, atau di depan garis — ketiganya menyatakan bilangan yang sama dan boleh dipindahkan di antara tempat itu; latihan memindahkan tanda mencegah salah baca pada operasi berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menempatkan dan memindahkan tanda negatif pada fraksi aljabar dengan makna yang tetap.
+- **Poin bahasan:** −(a/b) = (−a)/b = a/(−b); tanda di depan fraksi vs tanda pada salah satu sisi; menyamakan penyebut positif sebagai kebiasaan penulisan; fraksi utuh bertanda.
+- **Definisi & notasi:** fraksi utuh — pecahan yang nilainya bilangan bulat; tanda fraksi dibawa ke pembilang bila disepakati begitu.
+- **Rumus & prosedur:** rumus: −(a/b) = (−a)/b = a/(−b) dengan b ≠ 0; prosedur: pindahkan tanda ke pembilang → baru bandingkan/operasikan.
+- **Contoh & latihan:** tulis ulang −(2x − 1)/4 menjadi dua bentuk lain, lalu bandingkan −3/7 dengan 3/(−7).
+- **Batas & asumsi:** pemindahan tanda hanya di antara tiga tempat itu; tanda di dalam ekspresi pembilang tetap mengikuti aturan Bab 14.
+- **Keterkaitan:** memakai aturan tanda Bab 6 dan Bab 14C.
+
+</details>
+
+<details>
+<summary><strong>C. Menulis pecahan berlapis tanpa ambigu</strong></summary>
+
+**Catatan:** Pecahan dalam pecahan diperkenalkan sebagai notasi bertingkat yang pembacaannya harus eksplisit: garis miring panjang memisahkan pembilang dan penyebut utuh; subbab memastikan tulisan seperti 1/2x terbaca tanpa salah tempat sebelum manipulasi apa pun dimulai.
+
+**Brief:**
+- **Tujuan:** Pembaca menulis dan membaca pecahan berlapis dengan penanda pemisah yang jelas.
+- **Poin bahasan:** garis fraksi sebagai pemisah utuh; membaca 1/(2x) vs (1/2)x; kebutuhan kurung pada pembilang atau penyebut majemuk; menulis ulang pecahan berlapis menjadi perkalian kebalikan.
+- **Definisi & notasi:** pecahan berlapis — pecahan yang isinya memuat pecahan; pemisah utuh ditulis dengan garis mendatar atau garis miring berpasangan.
+- **Rumus & prosedur:** prosedur: baca dari pemisah utuh → kelilingi masing-masing sisi dengan kurung bila majemuk → tulis ulang bila perlu.
+- **Contoh & latihan:** tulis ulang 3 ÷ (2/5) menjadi pecahan berlapis, lalu ubah menjadi perkalian; bedakan penulisan 1/2x yang rawan jadi dua tafsir dan perbaikinya.
+- **Batas & asumsi:** baru penulisan dan pembacaan; operasi bagi pecahan aljabar penuh mengikuti Bab 7C dengan syarat masing-masing penyebut tidak nol.
+- **Keterkaitan:** bersandar pada kejelasan tulisan dari Bab 13C.
+
+</details>
+
+<details>
+<summary><strong>D. Identitas (a·k)/(b·k) dengan k ≠ 0</strong></summary>
+
+**Catatan:** Identitas penyederhanaan dari Bab 7F dibawa ke fraksi aljabar: pembatalan hanya sah antara faktor perkalian, bukan antara suku penjumlahan; contoh penyebaran dan penarikan faktor dipakai membedakan dua situasi yang sekilas serupa.
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan fraksi aljabar dengan membatalkan faktor identik dan menolak pembatalan yang tidak sah.
+- **Poin bahasan:** pembatalan antara faktor perkalian; pembatalan tidak sah antara suku (a + k)/(b + k) ≠ a/b; menarik faktor dari pembilang dan penyebut sebelum membatalkan; syarat k ≠ 0 atau faktor yang dibatalkan tidak nol.
+- **Definisi & notasi:** faktor vs suku — bagian hasil perkalian vs hasil penjumlahan; identitas berlaku hanya untuk faktor.
+- **Rumus & prosedur:** rumus: (a·k)/(b·k) = a/b, k ≠ 0; prosedur: faktorkan dua sisi → batalkan pasangan identik → sederhanakan.
+- **Contoh & latihan:** sederhanakan (6x)/(9x²) bila x ≠ 0, dan nilai apakah (x + 2)/(x + 2) selalu sama dengan 1 — dengan syarat apa.
+- **Batas & asumsi:** faktorisasi memakai pemisahan faktor sederhana; faktorisasi polinomial sistematis menjadi milik Buku 05 dan Buku 38.
+- **Keterkaitan:** mengangkat Bab 7F ke bentuk bervariabel.
+
+</details>
+
+<details>
+<summary><strong>E. Batas: operasi polinomial penuh di Buku 05</strong></summary>
+
+**Catatan:** Bab ditutup dengan pagar cakupan: apa yang boleh dikerjakan dengan fraksi aljabar di buku ini (menulis, membaca tanda, menyederhanakan faktor) dan apa yang menunggu Buku 05 (perkalian, pembagian, dan operasi polinomial utuh), agar tidak ada pengulangan yang saling menimpa.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut cakupan fraksi aljabar di buku ini versus yang dirujuk ke Buku 05.
+- **Poin bahasan:** boleh: penulisan, tanda, identitas penyederhanaan; ditunda: operasi antar fraksi bervariabel dan pembagian polinomial; alasan pemisahan: Buku 05 mengolah polinomial sebagai objek utuh.
+- **Definisi & notasi:** istilah polinomial — bentuk yang dibahas tuntas di Buku 05; di sini hanya disinggung sebagai isi fraksi.
+- **Rumus & prosedur:** prosedur pilih buku: persoalan mengoperasikan fraksi bervariabel → Buku 05; menyederhanakan faktor → cukup di sini.
+- **Contoh & latihan:** tentukan buku tujuan: menyederhanakan (4x)/(6x²), mengalikan dua fraksi bervariabel, dan menyelesaikan (x + 1)/2 = 3.
+- **Batas & asumsi:** penunjuk arah, bukan materi Buku 05; batas serupa juga berlaku untuk persamaan (Buku 03).
+- **Keterkaitan:** menutup Bab 16; Bab 17 berpindah ke notasi ilmiah.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 17: Notasi ilmiah untuk bilangan besar dan kecil</strong></summary>
+
+**Catatan:** Bab ini mengajarkan satu cara penulisan standar untuk besaran yang sangat besar atau sangat kecil: notasi ilmiah. Seluruh latihan dibatasi pada menulis, membaca, dan membandingkan — manipulasi eksponen yang sesungguhnya baru dibuka di Buku 02 sesuai pembagian cakupan.
+
+<details>
+<summary><strong>A. Notasi ilmiah a × 10ⁿ dan cara membacanya</strong></summary>
+
+**Catatan:** Bentuk a × 10ⁿ diperkenalkan sebagai kesepakatan penulisan: satu bilangan di antara 1 dan 10 dikalikan pangkat sepuluh yang sesuai; cara membaca eksponennya — berapa digit pergeseran — dilatih tanpa menjalankan aturan pangkat.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca dan menulis notasi ilmiah dengan faktor a yang sah dan eksponen yang tepat.
+- **Poin bahasan:** syarat 1 ≤ |a| < 10; makna eksponen positif (pergeseran koma ke kiri) dan negatif (ke kanan); membaca "dikali sepuluh pangkat n".
+- **Definisi & notasi:** notasi ilmiah — bentuk a × 10ⁿ dengan 1 ≤ |a| < 10 dan n bilangan bulat; × boleh ditulis · atau disingkat.
+- **Rumus & prosedur:** rumus bentuk: a × 10ⁿ; prosedur baca: ambil digit pertama sebagai a → hitung pergeseran koma → tulis sebagai eksponen.
+- **Contoh & latihan:** tulis 45 000 dan 0,0032 dalam notasi ilmiah, lalu baca ulang 6,02 × 10²³ menjadi bentuk biasa secara verbal.
+- **Batas & asumsi:** pembacaan dan penulisan saja; perhitungan perkalian/pembagian notasi ilmiah dirujuk ke Buku 02.
+- **Keterkaitan:** memakai eksponen sebagai notasi dari Bab 11D.
+
+</details>
+
+<details>
+<summary><strong>B. Menulis ulang: bentuk standar ↔ notasi ilmiah</strong></summary>
+
+**Catatan:** Dua arah konversi dilatih berulang sampai menjadi kebiasaan: memperpendek bilangan besar dan memanjangkan bilangan kecil, lengkap dengan pemeriksaan bahwa nilai awal dan akhir sebenarnya tetap sama.
+
+**Brief:**
+- **Tujuan:** Pembaca mengonversi bilangan antara bentuk standar dan notasi ilmiah pada dua arah dengan hasil benar.
+- **Poin bahasan:** memindahkan koma dan menyesuaikan tanda eksponen; bilangan negatif tetap memakai tanda di depan a; memeriksa konversi dengan membandingkan urutan besaran.
+- **Definisi & notasi:** bentuk standar — penulisan biasa tanpa pangkat; konversi dua arah memakai aturan yang sama terbalik.
+- **Rumus & prosedur:** prosedur maju: pindahkan koma → hitung langkah → tulis a × 10ⁿ; prosedur mundur: baca eksponen → pindahkan koma sejauh itu.
+- **Contoh & latihan:** konversi 780 000 → notasi ilmiah, dan 4,5 × 10⁻⁴ → bentuk standar; cek dengan membandingkan dengan bilangan sekitarnya.
+- **Batas & asumsi:** pembulatan digit tidak dilakukan di sini; penulisan digit dibiarkan lengkap sesuai sumber angkanya.
+- **Keterkaitan:** menindaklanjuti aturan pembacaan Bab 17A.
+
+</details>
+
+<details>
+<summary><strong>C. Membandingkan dua besaran dari eksponennya</strong></summary>
+
+**Catatan:** Notasi ilmiah ternyata memudahkan perbandingan: eksponen lebih dulu sudah menentukan urutan besaran, baru faktor a di depan yang memutuskan kasus dekat; strategi dua tahap ini menghemat penulisan panjang saat membandingkan angka astronomis.
+
+**Brief:**
+- **Tujuan:** Pembaca membandingkan dua bilangan dalam notasi ilmiah dengan urutan langkah yang efisien.
+- **Poin bahasan:** eksponen berbeda: yang eksponennya lebih besar lebih besar (untuk a positif); eksponen sama: bandingkan faktor a; bilangan negatif memakai aturan urutan Bab 4B.
+- **Definisi & notasi:** pembanding dua tahap — banding eksponen dulu, faktor kemudian; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: pastikan bentuk ilmiah → banding n → bila sama, banding a → bila perlu, konversi ke bentuk standar untuk memastikan.
+- **Contoh & latihan:** bandingkan 3,2 × 10⁵ dengan 7,1 × 10⁴; bandingkan 4,8 × 10⁻³ dengan 2,5 × 10⁻⁴.
+- **Batas & asumsi:** pembanding hanya pada besaran dengan faktor a bertanda sama; kasus campuran tanda mengikuti aturan urutan biasa.
+- **Keterkaitan:** memakai keterampilan Bab 4C dan Bab 17A.
+
+</details>
+
+<details>
+<summary><strong>D. Kesalahan eksponen negatif dan tanda kurung</strong></summary>
+
+**Catatan:** Subbab mengumpulkan kekeliruan khas notasi ilmiah: tanda minus pada eksponen yang tertukar dengan tanda bilangan, dan −4 × 10ⁿ yang salah dibaca sebagai eksponen negatif seluruhnya; keduanya dilatih diperbaiki dengan membaca ulang struktur tulisan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali dan memperbaiki dua kesalahan baca notasi ilmiah yang paling sering terjadi.
+- **Poin bahasan:** 10⁻⁴ ≠ 10⁴ dengan tanda minus; −(5,6 × 10³) ≠ −5,6 × 10⁻³; memisahkan tanda bilangan dari eksponen; membaca ulang per bagian.
+- **Definisi & notasi:** eksponen negatif — pergeseran koma ke kanan, bukan bilangan negatif; tanda bilangan berada di depan faktor a.
+- **Rumus & prosedur:** prosedur baca ulang: tandai tanda bilangan → tandai faktor a → tandai eksponen → baca terpisah lalu gabungkan.
+- **Contoh & latihan:** perbaiki pembacaan −2,3 × 10⁻⁵ dan (−7) × 10², lalu tulis ulang −0,00008 dalam notasi ilmiah yang benar.
+- **Batas & asumsi:** kesalahan dinilai dari pembacaan tulisan; perhitungan tetap masuk Buku 02.
+- **Keterkaitan:** mengingatkan pemisahan tanda dari Bab 6A dan Bab 16B.
+
+</details>
+
+<details>
+<summary><strong>E. Batas: operasi eksponen praktis → Buku 02</strong></summary>
+
+**Catatan:** Bab ditutup dengan menegaskan pagar: notasi ilmiah di buku ini sebatas bahasa — menulis, membaca, membandingkan — sedangkan segala mengalih-membagi pangkat, termasuk yang dipakai pada notasi ilmiah, dirujuk utuh ke Buku 02 agar aturan pangkat dipelajari dalam satu wadah.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut keterampilan notasi ilmiah yang sudah dikuasai setelah bab ini dan ke mana operasi pangkat dirujuk.
+- **Poin bahasan:** sudah: menulis, membaca, membandingkan, menuliskan ulang; ditunda: perkalian/pembagian notasi ilmiah dan seluruh aturan pangkat; alasan: aturan pangkat adalah materi terpusat Buku 02.
+- **Definisi & notasi:** operasi pangkat — mengalih, membagi, dan mengelevasi pangkat; hanya disebut sebagai penanda rujukan.
+- **Rumus & prosedur:** prosedur pilih buku: persoalan mengoperasikan pangkat (termasuk pada notasi ilmiah) → Buku 02; menulis/membaca → cukup di sini.
+- **Contoh & latihan:** tentukan buku tujuan: menulis 1,2 × 10⁻⁶, menghitung (2 × 10³)·(3 × 10⁴), dan menuliskan ulang 0,00045.
+- **Batas & asumsi:** penunjuk arah, bukan materi Buku 02; batas yang sama berlaku untuk fungsi eksponen (prasyarat Calculus).
+- **Keterkaitan:** menutup Bab 17; Bab 18 kembali ke teknik mengevaluasi ekspresi.
+
+</details>
+</details>
