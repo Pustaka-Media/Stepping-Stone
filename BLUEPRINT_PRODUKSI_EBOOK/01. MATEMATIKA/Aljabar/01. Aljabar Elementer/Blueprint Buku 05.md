@@ -1775,3 +1775,89 @@
 
 </details>
 </details>
+<details>
+<summary><strong>Bab 19: Batas materi, strategi akhir, dan daftar periksa penutup</strong></summary>
+
+**Catatan:** Bab penutup bekerja dua arah: ke belakang merangkum seluruh perangkat buku — apa yang sudah dimiliki dan apa yang sengaja tidak dimasukkan — serta ke depan mempersiapkan kebiasaan kerja yang dibawa ke buku berikutnya: peta batas yang tegas, empat titik verifikasi yang tidak boleh dilepas, dan daftar periksa satu halaman untuk semua soal polinomial.
+
+<details>
+<summary><strong>A. Peta cakupan: apa yang menjadi urusan buku ini</strong></summary>
+
+**Catatan:** Kekuatan sebuah buku juga terletak pada batas yang dijaga: buku ini mengurusi polinomial sebagai OBJEK — akar, faktorisasi, dan teorema yang mengaturnya — sementara topik-topik yang sering berdekatan didudukkan pada tempatnya lewat peta batas berikut ini, agar pembaca tahu persis ke mana harus pergi ketika soalnya melangkahi halaman.
+
+**Brief:**
+- **Tujuan:** Pembaca memetakan isi buku dan mengenali batas yang memisahkannya dari buku lain.
+- **Poin bahasan:** isi buku: akar (nyata/kompleks), faktorisasi (real/ℂ), teorema faktor-sisa, Vieta, teorema akar rasional, teorema dasar + pasangan konjugat; batas: sistem & persamaan bernyawa persamaan lain → Buku 03; gelanggang, hasil bagi abstrak, sisa berpangkat tinggi → Buku 17–18; persamaan pangkat-n dengan akar dan pecahan → Buku 21; parsial pecahan penuh → bagian tersendiri di luar buku; algoritma faktorisasi sistematis → Buku 38; fungsi dan grafik polinomial → Buku 06 (penerus langsung); melangkah: buku berikutnya menerima semua perangkat buku ini utuh.
+- **Definisi & notasi:** peta cakupan buku; tanda-terima antar buku.
+- **Rumus & prosedur:** prosedur pemakaian peta: kenali tiga kata kunci soal (persamaan sistem, pangkat-n, atau objek polinomial) → bila objek polinomial → seluruh alat buku ini sah → bila tidak → rujuk buku sesuai peta.
+- **Contoh & latihan:** tentukan urusan buku untuk: faktorkan x⁴ − 10x² + 9 (objek polinomial — buku ini); selesaikan {2x + y = 5, x − y = 1} (ke mana peta); menentukan sisa pangkat besar x⁵⁰ bagi x² − 1 dengan gaya kongruen (ke mana peta); pertidaksamaan (x − 1)(x + 2) ≤ 0 (ke mana peta).
+- **Batas & asumsi:** peta mengikuti pembagian seri 01 Aljabar (data riset); keputusan isi tidak berubah karena ada di luar.
+- **Keterkaitan:** penutup peta; Batas tiap bab sepanjang buku adalah versi rinci dari hal ini.
+
+</details>
+
+<details>
+<summary><strong>B. Strategi akhir: memilih jalur dalam hitungan detik</strong></summary>
+
+**Catatan:** Seluruh bab metode kini masuk ke satu keputusan tunggal — soal masuk, jalur dipilih — dan subbab ini menyusun ulang seluruh peta jalur menjadi tiga pertanyaan berurutan: apa yang ditanya (akar, faktorisasi, atau simpulan), apa yang diberi (daftar, koefisien, parameter, atau tanpa data), lalu jalur mana yang paling pendek dari keduanya; kecepatan memilih inilah beda pengerjaan level tinggi dengan level biasa.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih jalur penyelesaian tuntas dalam hitungan detik berdasarkan struktur soal.
+- **Poin bahasan:** tiga pertanyaan berurutan: (1) apa yang ditanya; (2) apa yang diberi; (3) alat mana dari Bab 9–17 yang bersinggungan langsung; peta ringkas: tanpa data → pola koefisien/daftar kandidat; daftar akar → bentuk kanonik; keterangan akar → sintetis/parameter; non-real → pasangan; pangkat-n → memang bukan urusan (peta A); PERINGATAN: Vieta hanya memberi jumlah dan hasil kali — dari keduanya TIDAK bisa langsung menuliskan daftar akar; kunci menutup: jalur dipilih dicatat di awal, bukan setelah macet; verifikasi empat titik (Bab 19C).
+- **Definisi & notasi:** tiga pertanyaan pemilihan jalur; batas informasi Vieta.
+- **Rumus & prosedur:** rumus: Vieta → Σrᵢ dan hasil-kali rᵢ saja; prosedur: baca → tiga pertanyaan → pilih jalur → catat → kerjakan → verifikasi.
+- **Contoh & latihan:** pilih jalur (jangan kerjakan penuh): x³ − 6x² + 11x − 6 (lihat apa yang diberi); kubik dengan Σ akar 5 dan hasil kali −6 pimpinan 1 (apa yang bisa disimpulkan — dan batasnya apa); daftar akar 1, −1, i → polinomial nyata (dari mana mulainya); sisa pangkat besar x⁵⁰ bagi (x − 2) (jalur mana yang dipakai).
+- **Batas & asumsi:** pemilihan jalur tidak menggantikan pengerjaan penuh; Vieta tidak mengungkap daftar akar per elemen.
+- **Keterkaitan:** merangkum Bab 9–18 menjadi satu peta.
+- **Kesalahan umum:** menganggap jumlah dan hasil-kali akar (Vieta) cukup untuk menuliskan daftar akar — dua angka itu membatasi himpunan solusi (misalnya untuk kubik masih menyisakan himpunan satu-parameter), dan daftar akar baru sah setelah ditemukan lewat kandidat, pembagian, atau data akar eksplisit.
+
+</details>
+
+<details>
+<summary><strong>C. Empat titik verifikasi</strong></summary>
+
+**Catatan:** Setiap jawaban polinomial — apa pun jalurnya — melewati empat pemeriksaan yang sama dan murah: derajat konsisten, koefisien pimpinan cocok, satu titik substitusi selaras, dan lingkup simpulan tertulis; empat titik ini menangkap hampir semua kesalahan yang terjadi pada tahap penulisan akhir tanpa harus mengulang kerja dari awal.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan empat verifikasi wajib pada setiap jawaban akhir.
+- **Poin bahasan:** titik 1 — derajat: jumlah pangkat faktor = derajat soal; titik 2 — pimpinan: hasil kali koefisien depan = pimpinan asli; titik 3 — substitusi: masukkan 0 (atau 1) ke jawaban dan ke soal, keduanya harus selaras; titik 4 — lingkup: simpulan menyebut real/ℂ/rasional sesuai jalur; urutan hafal: derajat-pimpinan-titik-lingkup (bisa disingkat DPT-L); menahan diri: empat titik tidak menggantikan pengerjaan benar — mereka menangkap kesalahan tulis; kebiasaan: catat tanda centang di tepi lembar.
+- **Definisi & notasi:** empat titik verifikasi; singkatan DPT-L.
+- **Rumus & prosedur:** rumus: Σ pangkat = n; ∏ pimpinan faktor = aₙ; P(t) jawaban = P(t) soal; prosedur: selesai menulis → jalankan DPT-L berurutan → perbaiki pada titik yang gagal.
+- **Contoh & latihan:** jalankan DPT-L pada jawaban: (x − 1)²(x + 3) untuk soal derajat 3 pimpinan 2 (apa yang gagal — perbaiki); 3x³ + 6x² − 9x + 7 ditulis 3(x + 3)(x − 1)(x + 2) + 1 (titik uji t = 0 periksa); simpulan "tanpa akar" untuk x² + 4 = 0 (komponen keempat hilang — tulis ulang).
+- **Batas & asumsi:** empat titik untuk jawaban AKHIR; pekerjaan tengah tetap diperiksa langkah demi langkah.
+- **Keterkaitan:** mengaudit Bab 11, 16, 17, 18 dengan satu rangkaian.
+
+</details>
+
+<details>
+<summary><strong>D. Daftar periksa penutup</strong></summary>
+
+**Catatan:** Daftar periksa setinggi satu halaman disusun di sini: sepuluh baris yang merangkum disiplin seluruh buku — dari menata bentuk awal sampai menyebut lingkup simpulan — untuk dipakai saat ujian atau menyelesaikan latihan akhir, bukan untuk dihafal melainkan untuk DITINJAU sebelum lembar dianggap selesai.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai daftar periksa 10 baris pada setiap penyelesaian tuntas.
+- **Poin bahasan:** daftar: (1) bentuk awal ditata (baku/kanonik); (2) pintu masuk dipilih & dicatat; (3) tiap pembagian disusun rapi; (4) akar ganda diverifikasi pembagian ganda; (5) kuadrat sisa dicek D-nya; (6) lingkup nyata vs ℂ ditentukan dini; (7) kandidat/daftar dinyatakan habis sebelum simpulan tanpa-akar; (8) pangkat & multiplicitas ikut dihitung; (9) DPT-L dijalankan; (10) simpulan ditulis dengan tiga komponen; urutan pakai: sekali baca → centang berurutan → perbaiki yang gagal → angkat lembar.
+- **Definisi & notasi:** daftar periksa 10 baris; simpulan tiga komponen (Bab 18F).
+- **Rumus & prosedur:** prosedur: baca sepuluh baris → centang → kembalikan ke baris gagal → tutup.
+- **Contoh & latihan:** pakai daftar pada: faktorisasi penuh x³ − 4x² + x + 6 (baris mana yang bekerja — mana yang terlewat); uji butir tanpa jawaban: x⁴ − 5x² + 4 dan x² − 4x + 5 (bandingkan baris yang dipakai kedua soal).
+- **Batas & asumsi:** daftar disusun dari isi buku; tidak ada baris yang merujuk materi di luar.
+- **Keterkaitan:** merangkum Bab 1–18 menjadi instrumen tunggal.
+
+</details>
+
+<details>
+<summary><strong>E. Arsip latihan penutup dan pintu ke Buku 06</strong></summary>
+
+**Catatan:** Buku ditutup dengan lima butir arsip berlapis — tiap butir sengaja membutuhkan dua atau lebih bab sekaligus — sebagai pengukur akhir kesiapan, lalu satu kalimat jembatan: polinomial yang tuntas difaktorkan dan diakarkan kini berubah peran menjadi FUNGSI yang nilai dan grafiknya menuntut buku berikutnya, membawa seluruh perangkat buku ini tanpa kehilangan apa pun.
+
+**Brief:**
+- **Tujuan:** Pembaca menuntaskan lima butir arsip lapis dan memahami kelanjutan alat buku ke Buku 06.
+- **Poin bahasan:** lima butir, tiap butir menandai minimal dua bab sumbernya; rangkaian lapis biasa: kandidat → sintetis → ganda → sisa D → pasangan kompleks; kasus parameter + Vieta bersama; kasus "tentukan lingkup simpulan" tanpa perhitungan ulang; verifikasi DPT-L wajib di tiap butir; jembatan: dari P(x) sebagai ekspresi → y = P(x) sebagai pemetaan (Buku 06 menerima seluruh identitas, Vieta, dan teorema buku ini utuh); menutup dengan daftar periksa (Bab 19D) tetap di tangan.
+- **Definisi & notasi:** arsip lapis; jembatan ke Buku 06.
+- **Rumus & prosedur:** prosedur: kerjakan penuh → tandai bab sumber → DPT-L → cocokkan simpulan tiga komponen.
+- **Contoh & latihan:** lima butir arsip: (1) faktorkan penuh di ℂ: x³ − 8x² + 25x − 26 (ada satu akar nyata — sisanya pasangan); (2) kubik nyata dengan akar 1 ± i√3 dan pimpinan 2 → tulis kanonik dan bentuk hasil kembangnya; (3) tentukan a dan b agar (x + 2)² menjadi faktor dari x⁴ + 2x³ + ax² + 8x + b (dua syarat, dua variabel); (4) tanpa menghitung penuh: dari P = 2(x − 3)(x² + 1)² — sebutkan jumlah seluruh akar di ℂ lalu jumlah akar NYATAnya saja; (5) audit: "Karena semua kandidat habis, persamaannya tidak punya penyelesaian" — tulis ulang tiga komponen lengkapnya.
+- **Batas & asumsi:** seluruh butir memakai alat buku ini saja; kelanjutan grafik/fungsi → Buku 06.
+- **Keterkaitan:** penutup buku; pintu langsung ke Buku 06 Fungsi Aljabar.
+
+</details>
+</details>
