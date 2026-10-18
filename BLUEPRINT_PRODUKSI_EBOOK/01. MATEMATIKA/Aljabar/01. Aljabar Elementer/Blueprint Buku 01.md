@@ -693,3 +693,297 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 8: Bilangan irasional — mengenal, menempatkan, membandingkan</strong></summary>
+
+**Catatan:** Bab ini melengkapi peta bilangan dengan anggota ℝ yang tidak bisa ditulis sebagai hasil bagi: bilangan irasional. Fokusnya praktis — mengenali cirinya, menuliskan desimalnya, dan menempatkannya di antara bilangan rasional — karena pembuktian keirasionalan yang menyeluruh menjadi milik rumpun Teori Bilangan.
+
+<details>
+<summary><strong>A. Ciri bilangan irasional dan contoh utamanya</strong></summary>
+
+**Catatan:** Subbab mengumpulkan contoh irasional yang lazim dipakai — akar bilangan yang bukan perseksi sempurna dan bilangan π — beserta cirinya sebagai bilangan yang tidak dapat ditulis p/q; penekanan pada pengenalan lewat ciri, bukan hafalan daftar.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut ciri bilangan irasional dan mengenali minimal tiga contoh utamanya dalam berbagai bentuk tulisan.
+- **Poin bahasan:** irasional = bilangan real yang bukan anggota ℚ; √n tidak perseksi sempurna; π sebagai irasional; berbagai cara menulis irasional (akar, pecahan bentuk, desimal).
+- **Definisi & notasi:** perseksi sempurna — bilangan bulat positif yang akar kuadratnya bilangan bulat; √ berarti akar kuadrat nonnegatif.
+- **Rumus & prosedur:** prosedur identifikasi awal: tulis sebagai p/q → bila bentuk itu tidak mungkin ditemukan dari bentuk yang diketahui → masuk kategori irasional.
+- **Contoh & latihan:** kelompokkan √9, √5, π, 0,1010010001… (pola tak berulang), dan −2/7 ke ℚ atau bilangan irasional.
+- **Batas & asumsi:** pengenalan tanpa pembuktian formal; pembuktian keirasionalan dirujuk ke rumpun Teori Bilangan.
+- **Keterkaitan:** melengkapi rantai keanggotaan Bab 2D.
+
+</details>
+
+<details>
+<summary><strong>B. Desimal tak hingga yang tidak berulang</strong></summary>
+
+**Catatan:** Hubungan bilangan rasional dengan desimal berulang dari Bab 7E dibalik: bilangan dengan desimal tak hingga yang tidak berulang justru tidak pernah rasional; pernyataan dua arah ini menutup kebingungan paling umum soal "desimal panjang".
+
+**Brief:**
+- **Tujuan:** Pembaca membedakan desimal berulang dari desimal tak berulang dan menyimpulkan sifat rasional-irasionalnya dengan benar.
+- **Poin bahasan:** rasional ⇔ desimal berakhir atau berulang; desimal tak hingga tak berulang = irasional; menulis potongan pola yang tidak pernah menjadi siklus.
+- **Definisi & notasi:** pola tak berulang — susunan digit yang tidak pernah membentuk siklus tetap; titik di atas hanya dipakai untuk digit berulang.
+- **Rumus & prosedur:** prosedur: periksa apakah pola siklus ada → bila ada, rasional; bila pola berubah tanpa siklus, tidak rasional.
+- **Contoh & latihan:** tentukan sifat 0,333…, 0,123123123…, dan 0,101001000100001… beserta alasannya.
+- **Batas & asumsi:** penilaian pola didasarkan pada bentuk yang ditulis/diberikan; bukti kelanjutan desimal pembagian tidak dikerjakan.
+- **Keterkaitan:** memakai hasil Bab 7E sebagai lawan bicaranya.
+- **Kesalahan umum:** menganggap "terlalu panjang untuk dihitung" berarti pasti irasional — 1/3 ditulis 0,333… panjang tetapi tetap rasional.
+
+</details>
+
+<details>
+<summary><strong>C. Menempatkan irasional di antara dua rasional</strong></summary>
+
+**Catatan:** Pembaca melatih menaruh bilangan irasional pada posisi yang pasti benar — di antara dua rasional yang mudah ditulis — memakai perbandingan bentuk dan estimasi akar; keterampilan ini dipakai saat menggambar titik irasional di garis bilangan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan dua bilangan rasional yang mengapit sebuah irasional dan menyusunnya dalam urutan.
+- **Poin bahasan:** akar antara dua bilangan bulat berturut-turut; mempersempit apitan dengan desimal pendek; menyusun irasional dan rasional dalam satu rantai urutan.
+- **Definisi & notasi:** apit — pasangan rasional yang lebih kecil dan lebih besar dari bilangan yang bersangkutan; rantai urutan memakai < dari Bab 4B.
+- **Rumus & prosedur:** prosedur: kuadratkan bilangan bulat di sekitar akar → tentukan dua bilangan yang mengapit → tulis rantai apitnya.
+- **Contoh & latihan:** apit √70 di antara dua bilangan bulat, lalu persempit ke dua desimal; susun urutan −√3, −1,4, −1,41.
+- **Batas & asumsi:** apitan cukup sampai kebutuhan soal; metode perbaikan tak hingga tidak disinggung.
+- **Keterkaitan:** memakai keterampilan Bab 4C dan Bab 4D.
+
+</details>
+
+<details>
+<summary><strong>D. Operasi campuran: hasil tidak selalu irasional</strong></summary>
+
+**Catatan:** Subbab menahan kecenderungan menebak sifat hasil dari penampilan: √2 · √2 = 2 rasional, tetapi √2 + 1 tidak; contoh-contoh dikumpulkan untuk menunjukkan bahwa sifat hasil harus ditimbang per kasus.
+
+**Brief:**
+- **Tujuan:** Pembaca menilai sifat rasional-irasional dari hasil operasi sederhana antara irasional dan rasional tanpa menebak.
+- **Poin bahasan:** perkalian dua akar identik bisa menghasilkan bilangan bulat; penjumlahan irasional dengan rasional biasanya tetap bukan hasil bagi; sifat hasil ditimbang dari bentuk akhir, bukan dari penampilan suku awalnya.
+- **Definisi & notasi:** operasi campuran — penjumlahan/perkalian antara bilangan rasional dan irasional; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: kerjakan operasinya lebih dulu → cocokkan hasil dengan bentuk yang dikenali → baru simpulkan sifatnya.
+- **Contoh & latihan:** tentukan sifat hasil √2·√2, √2 + 1, dan √2·3 satu per satu dengan alasan singkat.
+- **Batas & asumsi:** hanya operasi yang hasilnya bisa disederhanakan dengan aturan pangkat yang sudah diketahui; aturan pangkat lanjut milik Buku 02.
+- **Keterkaitan:** mengingatkan kembali rantai keanggotaan Bab 2D.
+- **Kesalahan umum:** menganggap satu operasi dengan bahan irasional pasti menghasilkan irasional; menulis √2·√2 = √4 tanpa menyederhanakannya lebih lanjut.
+
+</details>
+
+<details>
+<summary><strong>E. Larangan menebak sifat bilangan dari bentuk tulisan</strong></summary>
+
+**Catatan:** Bab ditutup dengan peringatan merangkum: sifat bilangan ditentukan definisi dan alasan, bukan tampilan tulisan; beberapa kasus jebakan dikumpulkan agar pembaca berlatih menahan diri sebelum menyimpulkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menguji ulang tiga klaim penampilan palsu dan menggantinya dengan simpulan yang berdasar definisi.
+- **Poin bahasan:** desimal panjang ≠ irasional; akar ≠ selalu irasional; pecahan besar ≠ selalu lebih besar; penampilan seperti .000 di ekor bilangan tidak mengubah keanggotaan.
+- **Definisi & notasi:** tidak ada simbol baru; definisi ℚ dan irasional dipakai ulang sebagai alat uji.
+- **Rumus & prosedur:** prosedur uji klaim: baca ulang definisi → cari bukti atau pengecualian → tulis simpulan yang memakai definisi.
+- **Contoh & latihan:** nilai klaim "semua bilangan berawalan 0, pasti irasional" dan perbaiki dengan contoh yang tepat.
+- **Batas & asumsi:** klaim dinilai pada bilangan yang terdefinisi jelas; kasus batas yang butuh pembuktian panjang tidak diambil.
+- **Keterkaitan:** menutup Bab 8; Bab 9 berpindah ke ketepatan hitungan.
+
+</details>
+</details>
+
+
+<details>
+<summary><strong>Bab 9: Pembulatan dan estimasi — menjaga ketepatan hitungan</strong></summary>
+
+**Catatan:** Bab ini menanamkan dua kebiasaan penjaga mutu hitungan: memperkirakan sebelum menghitung dan menimbang ulang ketepatan setelahnya. Pembulatan diperlakukan sebagai keputusan yang membawa konsekuensi, bukan formalitas yang boleh dilakukan kapan saja di tengah perhitungan berantai.
+
+<details>
+<summary><strong>A. Pembulatan dan konsekuensi kehilangan ketepatan</strong></summary>
+
+**Catatan:** Subbab memperkenalkan pembulatan pada tempat kedudukannya — saat ketelitian tertentu disepakati — beserta konsekuensi bahwa setiap pembulatan menambah jarak antara angka tulis dengan angka aslinya.
+
+**Brief:**
+- **Tujuan:** Pembaca membulatkan bilangan ke tempat tertentu dengan aturan yang benar dan menyebut besaran ketepatan yang hilang.
+- **Poin bahasan:** tempat pembulatan (satuan, desimal pertama); aturan naik bila digit penilai ≥ 5; pembulatan bilangan negatif: bulatkan mutlaknya lalu pasang kembali tandanya; jarak hasil bulat dari bilangan asli.
+- **Definisi & notasi:** pembulatan — mengganti bilangan dengan bilangan terdekat pada tempat yang disepakati; "ke desimal ke-n" berarti menyisakan n digit di belakang koma.
+- **Rumus & prosedur:** prosedur: tentukan tempat → lihat digit di sebelah kanannya → naikkan satu bila ≥ 5, biarkan bila < 5 → tulis ulang dengan tempat yang sama.
+- **Contoh & latihan:** bulatkan 3,14159 ke desimal kedua dan ke satuan, lalu bulatkan −7,5 ke satuan.
+- **Batas & asumsi:** memakai pembulatan standar (≥ 5 naik); aturan pembulatan khusus tiap bidang tidak dicampur di sini.
+- **Keterkaitan:** bekal memeriksa hasil pada Bab 13 dan Bab 18.
+
+</details>
+
+<details>
+<summary><strong>B. Estimasi sebelum menghitung sebagai pemeriksa</strong></summary>
+
+**Catatan:** Estimasi diperkenalkan bukan sebagai jawaban, melainkan sebagai pagar bagi hasil yang akan datang: bila hasil hitung jauh di luar pagar, ada langkah yang salah; kebiasaan ini menjadi alat deteksi kesalahan mandiri.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun perkiraan kasar hasil hitung sebelum mengerjakannya dan memakainya menolak hasil yang tidak masuk akal.
+- **Poin bahasan:** membulatkan setiap bilangan ke bilangan mudah lebih dulu; menentukan rentang hasil; menimbang tanda hasil sebagai bagian pagar.
+- **Definisi & notasi:** estimasi — perkiraan hasil tanpa tuntutan ketepatan digit; pagar estimasi — sepasang batas hasil.
+- **Rumus & prosedur:** prosedur: ganti tiap bilangan dengan bilangan mudah di sekitarnya → kerjakan hitungan kasar → catat sebagai rentang hasil.
+- **Contoh & latihan:** perkirakan hasil 19,8 · 4,1 sebelum menghitung, lalu cocokkan hasil tepatnya dengan perkiraan itu.
+- **Batas & asumsi:** estimasi hanya untuk pemeriksaan dan penyaringan; nilai tepat tetap dihitung ketika diminta.
+- **Keterkaitan:** memakai penempatan kasar Bab 4D.
+
+</details>
+
+<details>
+<summary><strong>C. Membaca ulang hasil dari ketepatan yang dipilih</strong></summary>
+
+**Catatan:** Subbab melatih menafsirkan ulang sebuah angka hasil — berapa digit yang benar-benar dipercaya, ke mana ia membulat — supaya pembaca tidak membaca angka hasil hitung lebih teliti daripada ketelitian bahannya.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan digit yang dapat dipercaya pada sebuah hasil pembulatan dan menuliskan kembali hasil sesuai ketepatan yang dipakai.
+- **Poin bahasan:** ketepatan mengikuti ketelitian bahan awal; menulis hasil dengan digit tempat yang disepakati; membaca hasil sebagai rentang, bukan titik tunggal.
+- **Definisi & notasi:** ketepatan hasil — jumlah digit yang diandalkan; hasil ditulis sesuai tempat pembulatan yang dipakai dalam perhitungannya.
+- **Rumus & prosedur:** prosedur: teliti ketelitian tiap bilangan yang dipakai → tentukan tempat pembulatan yang wajar → tulis hasil pada tempat itu.
+- **Contoh & latihan:** hasil pembulatan 42,67 menjadi 43 dibaca "sekitar 43"; tulis ulang hasil 2,718… pada desimal pertama dan kedua beserta maknanya.
+- **Batas & asumsi:** analisis kesalahan baku (galat relatif) di luar cakupan; cukup membaca hasil pada tempat yang dipilih.
+- **Keterkaitan:** melanjutkan aturan Bab 9A.
+
+</details>
+
+<details>
+<summary><strong>D. Latihan: hitung lalu cocokkan dengan estimasi</strong></summary>
+
+**Catatan:** Latihan padu memaksa dua kebiasaan berjalan berpasangan: estimasi ditulis lebih dulu, hasil hitung menyusul, lalu keduanya dibandingkan; setiap hasil yang jauh dari estimasi wajib dicari sebab langkahnya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengerjakan hitungan bertahap yang disertai estimasi awal dan menilai kecocokan keduanya.
+- **Poin bahasan:** menulis estimasi sebelum langkah pertama; membandingkan hasil tepat dengan pagar estimasi; melacak langkah ketika hasil keluar pagar.
+- **Definisi & notasi:** tidak ada simbol baru; langkah hitung ditulis berurutan dengan hasil tiap langkah.
+- **Rumus & prosedur:** prosedur: estimasi → hitung bertahap → cocokkan → bila tidak cocok, periksa ulang langkah dari atas.
+- **Contoh & latihan:** kerjakan (19,8 · 4,1) − 2,7 dengan estimasi lebih dulu, lalu tulis catatan kecocokannya.
+- **Batas & asumsi:** soal dibatasi operasi yang sudah dibahas (jumlah, kurang, kali, bagi pecahan); persamaan dan pertidaksamaan tidak dipakai.
+- **Keterkaitan:** menggabungkan Bab 4D, 9A, dan 9B.
+
+</details>
+
+<details>
+<summary><strong>E. Batas penggunaan pembulatan dalam hitungan berantai</strong></summary>
+
+**Catatan:** Bab ditutup dengan peringatan pembulatan di tengah jalan: setiap pembulatan dini menumpuk kesalahan, sehingga pembulatan hanya dilakukan di akhir kecuali memang diminta; contoh memperlihatkan selisih dua cara yang berbeda hasil.
+
+**Brief:**
+- **Tujuan:** Pembaca menunjukkan mengapa membulatkan di setiap langkah menghasilkan hasil akhir yang lebih menjauh dari nilai benarnya.
+- **Poin bahasan:** kesalahan pembulatan menumpuk antarlangkah; membulatkan hanya di akhir sebagai kebiasaan baku; pembulatan di tengah hanya bila memang diminta soal.
+- **Definisi & notasi:** pembulatan bertahap — membulatkan hasil tiap langkah; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: kerjakan dua versi — satu dibulatkan di awal, satu dibulatkan di akhir → bandingkan jarak keduanya ke hasil penuh.
+- **Contoh & latihan:** bandingkan hasil mengerjakan 7,48 · 3,52 dengan membulatkan faktor lebih dulu versus membulatkan di akhir.
+- **Batas & asumsi:** perbandingan menunjukkan arah kesalahan, bukan nilai galat baku.
+- **Keterkaitan:** menutup Bab 9; Bab 10 kembali ke alat notasi — nilai mutlak.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 10: Nilai mutlak sebagai notasi jarak</strong></summary>
+
+**Catatan:** Bab ini mendefinisikan nilai mutlak sebagai jarak dari nol beserta sifat dasarnya, lalu membawanya ke jarak antara dua titik. Seluruh manipulasi dibatasi pada penyederhanaan bertanda dan evaluasi — penyelesaian pertidaksamaan nilai mutlak tetap menjadi milik Buku 04 sesuai batas seri.
+
+<details>
+<summary><strong>A. Nilai mutlak sebagai jarak dari titik nol</strong></summary>
+
+**Catatan:** Definisi nilai mutlak dibuka dari arti geometrisnya — seberapa jauh bilangan dari nol tanpa peduli arah — sehingga hasilnya tidak pernah negatif dan definisi per kasus tidak terasa sebagai hafalan.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan nilai mutlak sebagai jarak dan menuliskan nilai mutlak beberapa bilangan dengan benar.
+- **Poin bahasan:** jarak dari 0 selalu nonnegatif; −4 dan 4 berjarak sama dari 0; membaca |baca| sebagai "jarak bilangan itu dari nol".
+- **Definisi & notasi:** |a| — nilai mutlak a, jarak a dari titik 0 pada garis bilangan.
+- **Rumus & prosedur:** definisi per kasus: |a| = a bila a ≥ 0; |a| = −a bila a < 0.
+- **Contoh & latihan:** hitung |−7|, |0|, |5|, dan |−2,5|, lalu sebutkan bilangan yang nilainya 3 bila dipakai nilai mutlak.
+- **Batas & asumsi:** definisi berlaku atas bilangan real; penggunaan dalam pertidaksamaan dirujuk ke Buku 04.
+- **Keterkaitan:** memakai penempatan garis bilangan Bab 4 dan sifat nonnegatif dari Bab 9A.
+
+</details>
+
+<details>
+<summary><strong>B. Sifat dasar |a| ≥ 0, |ab| = |a|·|b|, dan |a|² = a²</strong></summary>
+
+**Catatan:** Tiga sifat dasar dikumpulkan sebagai alat kerja: hasil tidak negatif, sifat perkalian, dan penyetaraan kuadrat dengan nilai mutlak kuadrat; ketiganya menjadi senjata utama menyederhanakan ekspresi bertanda pada bab-bab selanjutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai tiga sifat dasar nilai mutlak untuk menyederhanakan dan mengevaluasi ekspresi sederhana.
+- **Poin bahasan:** |a| ≥ 0 untuk semua a; |a·b| = |a|·|b|; |a|² = a² sehingga a² selalu nonnegatif; sifat berantai untuk dua atau tiga faktor.
+- **Definisi & notasi:** sifat nilai mutlak — tiga identitas di atas; berlaku untuk seluruh bilangan real.
+- **Rumus & prosedur:** rumus: |a| ≥ 0; |ab| = |a||b|; |a|² = a²; contoh prosedur: pecah faktor → ambil mutlak tiap faktor → kalikan.
+- **Contoh & latihan:** hitung |6·(−5)| dari sifat perkalian, dan tentukan nilai bila diketahui b² = 49.
+- **Batas & asumsi:** sifat |a + b| = |a| + |b| TIDAK dinyatakan berlaku umum — hanya benar pada kondisi tertentu yang tidak dibahas di sini.
+- **Keterkaitan:** dipakai pada Bab 10F dan sebagai pemeriksa hasil kuadrat kapan pun.
+- **Kesalahan umum:** menganggap |a + b| = |a| + |b| selalu; menganggap a² = |a| padahal keduanya hanya bersamaan kuadratnya.
+
+</details>
+
+<details>
+<summary><strong>C. Menyederhanakan −|a| dan −(−|a|)</strong></summary>
+
+**Catatan:** Subbab mengelola tanda minus yang menempel di luar simbol nilai mutlak: satu minus membalik hasil, dua minus mengembalikan; latihan menulis ulang bertahap mencegah salah baca yang paling sering terjadi di ekspresi campuran.
+
+**Brief:**
+- **Tujuan:** Pembaca menyederhanakan ekspresi bertanda nilai mutlak yang memuat minus di luar dan di dalam simbol.
+- **Poin bahasan:** −|a| selalu nonpositif; −(−|a|) = |a|; minus di dalam: −|−a| vs |−a|; langkah menulis ulang dari dalam ke luar.
+- **Definisi & notasi:** −|a| — kebalikan bilangan |a|; penulisan berlapis dibaca dari simbol terdalam ke luar.
+- **Rumus & prosedur:** rumus: −(−|a|) = |a|; −|a| = −a bila a ≥ 0; prosedur: hitung mutlak lebih dulu → baru terapkan minus di luar.
+- **Contoh & latihan:** sederhanakan −|−8|, −(−|3|), dan −|−2| + |−5|.
+- **Batas & asumsi:** hanya penyederhanaan tanda; pertidaksamaan tidak muncul.
+- **Keterkaitan:** bekal membuka tanda kurung pada Bab 14.
+
+</details>
+
+<details>
+<summary><strong>D. Kasus a ≥ 0 dan a &lt; 0 dalam satu aturan</strong></summary>
+
+**Catatan:** Pembaca diajak melihat definisi per kasus sebagai satu prosedur tunggal: tentukan tanda bilangan di dalamnya lebih dulu, baru pilih cabang aturannya; kebiasaan menentukan kasus ini persis yang akan dipakai ulang saat pertidaksamaan nilai mutlak nanti.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan kasus tanda suatu bilangan lalu memilih definisi yang sesuai untuk menyederhanakan nilainya.
+- **Poin bahasan:** memeriksa tanda bilangan di dalam tanda mutlak; cabang a ≥ 0 memakai nilai langsung; cabang a < 0 memakai kebalikannya; kasus a = 0 masuk cabang pertama.
+- **Definisi & notasi:** cabang definisi — pilihan aturan berdasarkan tanda; tidak ada simbol baru di luar definisi Bab 10A.
+- **Rumus & prosedur:** prosedur: tentukan tanda → tulis cabangnya → substitusi → sederhanakan hasil akhir.
+- **Contoh & latihan:** tentukan kasus dan nilainya untuk |3 − 8| dan |8 − 3|, lalu jelaskan mengapa hasilnya sama padahal isinya tertukar.
+- **Batas & asumsi:** kasus ditentukan dari bilangan atau ekspresi yang nilainya sudah dapat diputuskan pada titik itu.
+- **Keterkaitan:** berpasangan dengan sifat Bab 10B.
+
+</details>
+
+<details>
+<summary><strong>E. |a − b| sebagai jarak antara dua titik</strong></summary>
+
+**Catatan:** Notasi nilai mutlak dinaikkan satu tingkat: selisih di dalam mutlak dibaca sebagai jarak dua titik di garis bilangan; pembacaan geometris ini membuat sifat |a − b| = |b − a| terasa alami, bukan aturan tambahan.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca |a − b| sebagai jarak dua bilangan dan menghitungnya dari posisi di garis bilangan.
+- **Poin bahasan:** jarak tidak peduli arah sehingga |a − b| = |b − a|; jarak antara bilangan negatif dan positif; menghitung jarak dengan mengurangkan lalu mengambil mutlak.
+- **Definisi & notasi:** |a − b| — jarak antara a dan b pada garis bilangan.
+- **Rumus & prosedur:** rumus: jarak = |a − b| = |b − a|; prosedur: tulis selisih → ambil mutlak hasilnya.
+- **Contoh & latihan:** hitung jarak antara −3 dan 4, antara −5 dan −1, lalu tulis pernyataan "jarak x dari −2" memakai notasi nilai mutlak.
+- **Batas & asumsi:** interpretasi jarak hanya pada garis bilangan satu dimensi; jarak dua titik bidang dirujuk ke cabang Geometri.
+- **Keterkaitan:** menyatukan Bab 4A (garis bilangan) dengan definisi Bab 10A.
+
+</details>
+
+<details>
+<summary><strong>F. Mengevaluasi |a| ketika a berupa ekspresi</strong></summary>
+
+**Catatan:** Nilai mutlak diterapkan pada ekspresi, bukan lagi bilangan tunggal: pembaca mengevaluasi isi lebih dulu baru mengambil mutlaknya, atau menentukan kasusnya bila tandanya belum pasti; urutan ini menjaga agar tanda minus tidak tertukar dengan langkah mutlak.
+
+**Brief:**
+- **Tujuan:** Pembaca mengevaluasi nilai mutlak suatu ekspresi dengan urutan langkah yang benar.
+- **Poin bahasan:** evaluasi isi ekspresi lebih dulu; baru ambil nilai mutlak hasilnya; substitusi nilai negatif dengan tanda kurung; menentukan kasus ketika hasil isi belum pasti.
+- **Definisi & notasi:** |ekspresi| — nilai mutlak diambil setelah ekspresi dinilai; substitusi memakai kurung sesuai Bab 18C.
+- **Rumus & prosedur:** prosedur: substitusi/sederhanakan isi → tentukan tanda hasil → terapkan definisi per kasus → tulis hasil nonnegatif.
+- **Contoh & latihan:** hitung |2 − 9|, |−3 − (−7)|, dan |4 − x| untuk x = −1 serta x = 6.
+- **Batas & asumsi:** bila kasus tidak dapat diputuskan dari nilai yang diberikan, ekspresi dibiarkan dalam bentuk bertanda mutlaknya.
+- **Keterkaitan:** menggabungkan Bab 10D dengan keterampilan substitusi yang dirampungkan pada Bab 18.
+
+</details>
+
+<details>
+<summary><strong>G. Batas: pertidaksamaan nilai mutlak menjadi milik Buku 04</strong></summary>
+
+**Catatan:** Bab ditutup dengan menegaskan pagar cakupan: nilai mutlak di sini baru sebatas notasi, sifat, dan evaluasi; segala pernyataan "nilai mutlak lebih kecil dari …" beserta penyelesaiannya diserahkan utuh kepada Buku 04 agar tidak terjadi pengulangan yang tidak terkoordinasi.
+
+**Brief:**
+- **Tujuan:** Pembaca menyebut apa yang sudah bisa dikerjakan dengan nilai mutlak setelah bab ini dan apa yang harus menunggu Buku 04.
+- **Poin bahasan:** yang sudah: definisi, sifat, penyederhanaan, evaluasi, jarak; yang ditunda: pertidaksamaan nilai mutlak dan sistemnya; alasan pemisahan agar tiap buku punya fokus tunggal.
+- **Definisi & notasi:** istilah pertidaksamaan — pernyataan dengan <, >, ≤, ≥; hanya disebut sebagai penanda arah, belum dikerjakan.
+- **Rumus & prosedur:** prosedur memilih buku: baca jenis persoalan → bila memuat tanda urutan dengan nilai mutlak → buka Buku 04.
+- **Contoh & latihan:** tentukan buku tujuan tiga persoalan: menghitung |−4 + 1|, menyelesaikan |x − 3| < 5, dan menyederhanakan −|2 − 2x|.
+- **Batas & asumsi:** penunjuk arah, bukan materi Buku 04; batas yang sama berlaku untuk persamaan (Buku 03) dan polinomial (Buku 05).
+- **Keterkaitan:** menutup Bab 10; Bab 11 kembali ke bahasa: anatomi ekspresi.
+
+</details>
+</details>
