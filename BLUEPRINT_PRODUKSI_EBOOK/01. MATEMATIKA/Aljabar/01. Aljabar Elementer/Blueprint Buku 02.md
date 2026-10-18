@@ -489,7 +489,7 @@
 - **Poin bahasan:** mengurangkan eksponen dengan urutan yang salah (m dikurangi n, bukan sebaliknya); menuliskan hasil sebagai pembagian eksponen, bukan selisihnya; tanda negatif pada eksponen yang terlepas; perbaikan tiap butir dengan membuka pembilang dan penyebut.
 - **Definisi & notasi:** pemeriksa memakai buka-pembatalan; tidak ada simbol baru.
 - **Rumus & prosedur:** prosedur perbaikan: tulis klaim → buka pembilang/penyebut → batalkan faktor → simpulkan bentuk benar.
-- **Contoh & latihan:** nilai tiga klaim: 2⁶ : 2³ = 2² (periksa dengan pembukaan), 5⁴ : 5² = 5², dan 8³ : 8⁵ = 8⁻² — tentukan mana yang benar dan perbaiki yang salah beserta alasannya.
+- **Contoh & latihan:** nilai tiga klaim: 2⁶ : 2³ = 2², 5⁴ : 5² = 5², dan 8³ : 8⁵ = 8⁻² — tentukan mana yang benar dengan membuka pangkatnya, lalu perbaiki yang salah beserta alasannya.
 - **Batas & asumsi:** perbaikan berbasis bentuk; nilai angka dihitung bila diminta.
 - **Keterkaitan:** menutup Bab 5; Bab 6 menangani pangkat dari pangkat.
 
@@ -1142,7 +1142,7 @@
 - **Tujuan:** Pembaca menilai apakah sebuah bentuk akar sudah tersederhana dan menyebut butir mana yang masih perlu dikerjakan.
 - **Poin bahasan:** tiga kriteria bentuk sederhana; membandingkan dua bentuk yang ternyata sama berbeda tulisan; menyelesaikan pekerjaan yang masih tersisa dari penilaian.
 - **Definisi & notasi:** kriteria bentuk sederhana — daftar tiga pemeriksaan di atas; kesamaan bentuk ≠ kesamaan penulisan.
-- **Rumus & prosedur:** prosedur periksa: faktor perseksi di radikan? → radikan pecahan? → pecahan sudah paling sederhana? → bila semua tidak → bentuk sudah sederhana.
+- **Rumus & prosedur:** prosedur: faktor perseksi di radikan? → radikan pecahan? → pecahan sudah paling sederhana? → bila semua tidak → bentuk sudah sederhana.
 - **Contoh & latihan:** nilai bentuk berikut: √18; 3√2; √(3/4); 7/√3 — tentukan mana yang sudah sederhana dan kerjakan yang belum.
 - **Batas & asumsi:** kriteria ini berlaku untuk keperluan buku ini dan dipakai konsisten di seluruh latihannya.
 - **Keterkaitan:** menjadi standar penutup sebelum operasi penjumlahan akar.
@@ -1159,7 +1159,7 @@
 - **Poin bahasan:** √(4x) = 2√x, bukan 4√x; √(9 + 16) tidak boleh dicabut per suku (rujuk pagar Bab 11E); hasil keluar yang tidak dicek balik; perbaikan tiap butir.
 - **Definisi & notasi:** pemeriksa balik: kuadratkan hasil — bila tidak mengembalikan radikan awal, langkah salah; tidak ada simbol baru.
 - **Rumus & prosedur:** prosedur perbaikan: faktorkan ulang radikan → tentukan faktor perseksi sebenarnya → keluarkan akarnya → cek balik.
-- **Contoh & latihan:** perbaiki klaim: √(4x) = 4√x; √75 = 5√3 (periksa); √(25·6) = 5√6 — tentukan mana yang benar dan membetulkan yang salah.
+- **Contoh & latihan:** perbaiki klaim: √(4x) = 4√x; √75 = 5√3; √(25 · 6) = 5√6 — tentukan mana yang benar dan membetulkan yang salah.
 - **Batas & asumsi:** kesalahan dinilai dari ketepatan langkah; hasil akhir wajib memenuhi kriteria Bab 12E.
 - **Keterkaitan:** memakai pagar Bab 11D–E dan kriteria Bab 12E.
 
@@ -1298,7 +1298,7 @@
 - **Tujuan:** Pembaca menentukan bagian mana dari pecahan yang sah dipecah dan menolak pemecahan yang mengubah nilai.
 - **Poin bahasan:** (a + b)/c = a/c + b/c sah; a/(b + c) ≠ a/b + a/c; menerapkan pada pembilang berakar; menguji dengan angka nyata.
 - **Definisi & notasi:** pemecahan sah — hanya pada penjumlahan di pembilang dengan penyebut tunggal; uji nilai tetap dengan substitusi.
-- **Rumus & prosedur:** rumus: (a + b)/c = a/c + b/c; prosedur uji: kerjakan dua bentuk dengan angka → bila beda → pemecahan tidak sah.
+- **Rumus & prosedur:** rumus: (a + b)/c = a/c + b/c; prosedur: kerjakan dua bentuk dengan angka → bila beda → pemecahan tidak sah.
 - **Contoh & latihan:** nilai benar/salah: (4 + √9)/3 = 4/3 + √9/3; dan 5/(1 + √4) = 5/1 + 5/√4.
 - **Batas & asumsi:** pengetesan satu kasus menunjukkan kegagalan; kebenaran umum hanya untuk bentuk yang rumusnya berlaku.
 - **Keterkaitan:** memakai identitas pecahan buku sebelumnya.
