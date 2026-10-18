@@ -1576,3 +1576,175 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 17: Persamaan pangkat-n yang dibongkar dengan identitas</strong></summary>
+
+**Catatan:** Bab ini menunjukkan sumber pemfaktoran persamaan pangkat-n: identitas dari buku sebelumnya — perbedaan perseksi, pangkat tiga, dan pola berpasangan — bukan tebakan. Setiap bentuk dibaca dulu untuk dikenali, lalu dibongkar dengan identitas yang cocok; ketika tidak ada yang cocok, subbab terakhir menegaskan berhenti dengan kesimpulan yang jujur.
+
+<details>
+<summary><strong>A. Perbedaan pangkat: beda perseksi dan beda kubik</strong></summary>
+
+**Catatan:** Bentuk beda dua pangkat adalah pintu paling umum: x² − k, x³ − k³, bahkan x⁶ − k⁶ yang dibongkar berlapis memakai beda perseksi berkali-kali — tiap lapis membuka faktor baru, dan prinsip hasil kali nol baru diterapkan setelah seluruh lapis terbuka.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan bentuk beda pangkat (derajat 2, 3, dan kelipatannya) dengan identitas dan menyelesaikan persamaannya.
+- **Poin bahasan:** a² − b² = (a − b)(a + b); a³ − b³ = (a − b)(a² + ab + b²); x⁶ − k⁶ dibuka berlapis (beda perseksi dulu, ulangi pada faktor yang masih beda perseksi); faktor kuadrat sisa dicek D-nya (D < 0 → tanpa tambahan akar real); mengapa bentuk ini langsung terbaca sebagai kandidat identitas.
+- **Definisi & notasi:** bentuk beda pangkat — selisih dua pangkat; pembongkaran berlapis — membuka faktor sisa yang masih berpola.
+- **Rumus & prosedur:** rumus: a² − b², a³ − b³ (Buku 02 Bab 19 dan 18); prosedur: kenali bentuk → pilih identitas → bongkar → prinsip hasil kali nol → cek faktor sisa → himpunan akar.
+- **Contoh & latihan:** selesaikan x² − 49 = 0; x³ − 27 = 0; x⁴ − 16 = 0 (buka berlapis); x⁶ − 64 = 0 — catat akar real tiap faktor sisa.
+- **Batas & asumsi:** identitas hanya untuk bentuk beda pangkat yang cocok; bentuk campuran → subbab lain.
+- **Keterkaitan:** memakai identitas Buku 02 Bab 18C dan 19A.
+
+</details>
+
+<details>
+<summary><strong>B. Jumlah pangkat genap dan faktor bersama berlapis</strong></summary>
+
+**Catatan:** Dua pola pemula diperkasa: bentuk penjumlahan pangkat genap (yang difaktorkan setelah faktor bersama keluar) dan persamaan yang mengharuskan faktor bersama dikeluarkan BERULANG sebelum pola lain terlihat — keduanya menegaskan satu aturan urutan: faktor bersama selalu langkah pertama, berapa pun derajatnya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengeluarkan faktor bersama bertingkat dari persamaan pangkat-n lalu mengenali pola pada faktor sisanya.
+- **Poin bahasan:** mengapa a² + b² tidak terfaktor real (berbeda dengan beda) — langsung berhenti bila itu satu-satunya faktor sisa; x²(x² − 5x + 6) = 0 sebagai dua tahap; mengulang pengeluaran faktor bersama bila ada pangkat lebih tinggi; akar nol dari faktor berpangkat; mengecek sisa terakhir dengan faktorisasi biasa.
+- **Definisi & notasi:** faktor bersama berpangkat — faktor xⁿ dengan n ≥ 1; faktor sisa — yang harus diperiksa polanya setelah dikeluarkan.
+- **Rumus & prosedur:** prosedur: keluarkan x^k terbesar → periksa pola faktor sisa (beda perseksi / monik / non-monik / tak terfaktor) → lanjutkan sesuai pola → himpunan akar lengkap termasuk akar nol.
+- **Contoh & latihan:** selesaikan x⁴ − 5x³ + 6x² = 0; x³ − 4x = 0; 2x⁵ − 8x³ = 0; x⁵ + x⁴ = 0.
+- **Batas & asumsi:** akar nol dari tiap x^k wajib tercatat; faktor sisa dengan D < 0 ditutup di situ.
+- **Keterkaitan:** memakai pemfaktoran Buku 02 Bab 19C.
+
+</details>
+
+<details>
+<summary><strong>C. Faktor per kelompok</strong></summary>
+
+**Catatan:** Ketika empat suku tidak terlihat berpola, pemekaran kelompok memberi jalan: dua-duanya dipecah menjadi pasangan yang masing-masing punya faktor bersama, lalu faktor bersama kedua pasangan itu ternyata identik — persis kaidah faktorisasi kelompok yang kini diuji pada persamaan berderajat tiga dan empat.
+
+**Brief:**
+- **Tujuan:** Pembaca memfaktorkan persamaan multi-suku dengan cara mengelompokkan dan menyelesaikannya sampai akhir.
+- **Poin bahasan:** membagi suku menjadi dua pasangan; keluarkan faktor tiap pasangan; pastikan faktor bersama kedua pasangan sama → keluarkan sekali lagi; prinsip hasil kali nol setelahnya; mengapa urutan suku bisa perlu diatur dulu; pengecekan dengan membuka balik.
+- **Definisi & notasi:** faktor per kelompok — pemekaran dua-dua lalu pengeluaran faktor bersama akhir; tidak ada istilah baru lain.
+- **Rumus & prosedur:** prosedur: kelompokkan dua-dua → faktor tiap kelompok → keluarkan faktor bersama akhir → prinsip hasil kali nol → selesaikan tiap faktor → himpunan.
+- **Contoh & latihan:** selesaikan x³ + x² − x − 1 = 0; 2x³ − 3x² − 4x + 6 = 0 (perhatikan pengaturan tanda); x³ − 2x² + x − 2 = 0.
+- **Batas & asumsi:** hanya bentuk yang kelompoknya cocok; tidak selalu berhasil → kombinasikan dengan uji kandidat Bab 15C.
+- **Keterkaitan:** teknik pemfaktoran Buku 02 Bab 19C pada konteks persamaan.
+
+</details>
+
+<details>
+<summary><strong>D. Faktor tak tersederhana: kapan berhenti</strong></summary>
+
+**Catatan:** Tidak semua persamaan terbongkar sampai akar bulat — faktor kuadrat sisa dengan diskriminan negatif misalnya, menghasilkan nol tambahan akar real; subbab menetapkan aturan berhenti yang jujur: setiap faktor sudah diperiksa, D sudah dibaca, dan yang tersisa memang di luar bilangan real — bukan berarti pekerjaan belum selesai.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan titik berhenti yang sah pada persamaan pangkat-n dan menuliskan kesimpulan akhir dengan benar.
+- **Poin bahasan:** memeriksa faktor sisa terakhir dengan D; D < 0 → tanpa tambahan akar real (dengan rujukan Buku 10); derajat vs jumlah akar nyata: jumlah akar real boleh kurang dari derajat karena akar di luar real tidak tercatat — bukan kesalahan hitung; berhenti karena peta lengkap, bukan karena menyerah; menulis himpunan akhir dari seluruh faktor yang lolos.
+- **Definisi & notasi:** peta akar lengkap — kondisi semua faktor sudah diperiksa; akar real vs di luar real (pagar buku).
+- **Rumus & prosedur:** prosedur: bongkar sejauj yang bisa → periksa D tiap faktor sisa → daftar akar real → cocokkan dengan derajat → bila ada "kurang" → jelaskan dari faktor ber-D-negatif → tulis kesimpulan.
+- **Contoh & latihan:** selesaikan dan catat: x³ − 1 = 0; x⁴ + 16 = 0 (buktikan tidak ada faktor pola — apa kesimpulannya); (x − 2)(x² + 9) = 0; tentukan jumlah akar real dari x³ − 3x² + 4x − 12 = 0 setelah faktor per kelompok.
+- **Batas & asumsi:** kesimpulan "tanpa akar real" hanya setelah seluruh jalur faktorisasi yang wajar dicoba; jangan menuliskan akar non-real apa pun di buku ini.
+- **Keterkaitan:** memakai diskriminan Bab 8C dan pagar Bab 5E.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif identitas pangkat-n</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian yang menggabungkan seluruh pintu pemfaktoran pada bentuk berderajat tiga dan empat — mengenali bentuk, memilih identitas, mengelompokkan, mengeluarkan faktor bersama, sampai kapan berhenti — satu latihan lengkap yang menutup penyelesaian persamaan sebelum kesalahan umum dirangkum.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih pintu pemfaktoran yang tepat untuk tiap butir dan menyelesaikannya sampai peta akar lengkap.
+- **Poin bahasan:** peta keputusan: beda pangkat? identitas kubik? faktor bersama? kelompok? uji kandidat?; D faktor sisa; akar nol wajib tercatat; akar berganda ditandai; pemeriksaan akhir substitusi; kesimpulan jujur untuk yang tak terfaktor.
+- **Definisi & notasi:** seluruh perangkat Bab 15–17; kriteria selesai: peta faktor lengkap + akar real teruji.
+- **Rumus & prosedur:** prosedur: pindai → pilih pintu → bongkar → prinsip hasil kali nol → saring D → uji → himpunan.
+- **Contoh & latihan:** lima butir: 3x³ − 75x = 0; x⁴ − 81 = 0; 2x³ + 5x² − 3x = 0; x³ − 6x² + 12x − 8 = 0 (perhatikan bentuknya); x³ + 8 = 0 (jumlah kubik — faktornya siapa).
+- **Batas & asumsi:** seluruh butir real; rangkaian ini mewakili seluruh teknik bukan rumus — tanpa rumus umum derajat tiga.
+- **Keterkaitan:** menutup Bab 17; Bab 18 merangkum kesalahan lintas-bab.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 18: Kesalahan umum menyeluruh</strong></summary>
+
+**Catatan:** Bab ini menyusun ulang kesalahan yang tersebar di seluruh buku ke dalam empat kubu — akar hilang, akar tambahan, salah baca koefisien, dan sistem yang setengah jadi — lalu menutupnya dengan satu pertahanan universal: setiap kandidat diuji ke bentuk AWAL persamaan beserta seluruh syaratnya; daftar ini dirancang untuk dibaca ulang saat mengerjakan ujian buku, bukan sekadar halaman yang dilewati.
+
+<details>
+<summary><strong>A. Kubu akar hilang</strong></summary>
+
+**Catatan:** Kesalahan pertama membuang jawaban yang sah: membagi dua sisi dengan variabel, melupakan tanda ±, mengabaikan akar nol dari faktor x, atau berhenti pada kandidat pertama — keempatnya memiliki satu gejala sama: himpunan penyelesaian lebih pendek daripada yang seharusnya.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali empat cara menghilangkan akar dan mencegahnya dengan aturan yang sudah dipasang di bab masing-masing.
+- **Poin bahasan:** bagi dengan variabel → akar nol hilang (Bab 6B); lupa ± pada x² = k (Bab 5B); lupa akar dari faktor berpangkat/x^k (Bab 15B); berhenti setelah kandidat pertama (kuadrat punya dua); mencegah: menulis jumlah akar maksimum dari derajat lalu memastikan terisi atau dijelaskan.
+- **Definisi & notasi:** daftar jumlah-akar-seharusnya — proyeksi sederhana dari derajat/tanda kuadrat sebagai pemeriksa kelengkapan.
+- **Rumus & prosedur:** prosedur pencegahan: hitung proyeksi jumlah akar real → bandingkan dengan himpunan tulisan → bila kurang → telusuri langkah yang bisa membuang → perbaiki.
+- **Contoh & latihan:** perbaiki penyelesaian: x² − 9 = 0 ditulis x = 3; 3x² − 6x = 0 ditulis x = 2 (setelah dibagi x); 2x − x² = 0 ditulis x = 2 saja.
+- **Batas & asumsi:** jumlah proyeksi hanya benar untuk bentuk kuadrat lurus; persamaan lain dinilai dari peta faktor.
+- **Keterkaitan:** merangkum Bab 5B, 6B, 15B, 15D.
+
+</details>
+
+<details>
+<summary><strong>B. Kubu akar tambahan</strong></summary>
+
+**Catatan:** Kebalikannya: kandidat palsu yang lolos karena lalai menyaring — dari pengkuadratan berakar, pengalian penyebut variabel, sampai substitusi bentuk yang melanggar definisinya; semuanya punya satu penawar yang sama: kembali ke bentuk awal dan jalankan seluruh syarat sebelum menulis jawaban.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali tiga sumber kandidat palsu dan menyaringnya dengan urutan syarat yang benar.
+- **Poin bahasan:** pengkuadratan → uji ke persamaan awal (Bab 14C); pengalian penyebut variabel → syarat penyebut (Bab 13C); substitusi u = x² → syarat u ≥ 0 (Bab 16B); keduanya tetap dijalankan pada setiap kandidat — syarat dan substitusi awal, urutan bebas asal keduanya jalan; menuliskan kandidat gugur dengan alasan singkat.
+- **Definisi & notasi:** kandidat palsu dan dua lapis pemeriksaan (sudah didefinisikan Bab 14C); catatan gugur — alasan penolakan yang ikut ditulis.
+- **Rumus & prosedur:** prosedur: daftar kandidat → cek semua syarat → cek persamaan awal → himpunan dari yang lolos keduanya → tulis alasan gugur.
+- **Contoh & latihan:** perbaiki: 5/(x − 2) = 1 ditulis {7} tanpa pemeriksa (apa yang perlu dicek?); √(x + 3) = x − 1 ditulis semua akar hasil kuadrat — jalankan penyaringannya; uji kandidat u negatif pada x⁴ − 5x² − 6 = 0.
+- **Batas & asumsi:** kandidat gugur tetap dicatat sebagai ditolak, bukan dihapus dari catatan kerja.
+- **Keterkaitan:** merangkum Bab 1E, 13C, 14C, 16B.
+
+</details>
+
+<details>
+<summary><strong>C. Kubu salah baca bentuk dan koefisien</strong></summary>
+
+**Catatan:** Kesalahan kedua tidak bergerak — salah membaca: a, b, c dari bentuk belum kanonik, rumus kuadrat yang strukturnya terpotong, Viete tanpa pembagian a, atau langkah yang menyebar ke penjumlahan; kubu ini menangkap kesalahan sebelum dihitung, dan pencegahnya adalah kebiasaan menyusun ulang dan membaca struktur sebelum angka masuk.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali kesalahan membaca bentuk dan struktur sebelum perhitungan dimulai.
+- **Poin bahasan:** membaca koefisien dari bentuk belum kanonik (Bab 8A); struktur rumus: pembilang utuh / penyebut utuh (Bab 8G); Viete: −b/a dan c/a (Bab 9F); penyebaran kuadrat/pangkat ke penjumlahan (Bab 5C, pagar Buku 02); kebiasaan: tulis kanonik dan struktur rumus dulu sebelum angka.
+- **Definisi & notasi:** membaca struktur — memeriksa susunan sebelum substitusi angka; seluruh rujukan bab berlaku penuh.
+- **Rumus & prosedur:** prosedur: tulis ulang bentuk → tandai bagian (koefisien, struktur rumus) → baru hitung → bandingkan skala hasil (apakah masuk akal).
+- **Contoh & latihan:** perbaiki pembacaan: dari 2x² = 5x + 3 ditulis a = 2, b = 0, c = 5; dari (x + 4)² ditulis x² + 16; dari 3x² − 6x + 4 = 0 ditulis jumlah akar 6.
+- **Batas & asumsi:** kesalahan membaca harus ditemukan SEBELUM perhitungan panjang; perbaikan = menulis ulang bentuk, bukan menebak hasil akhir.
+- **Keterkaitan:** merangkum Bab 5C, 8A/G, 9F dan pagar Buku 02.
+
+</details>
+
+<details>
+<summary><strong>D. Kubu sistem setengah jadi</strong></summary>
+
+**Catatan:** Untuk sistem, kesalahan paling sering berhenti di tengah jalan: nilai x yang ketemu ditulis sebagai jawaban tanpa menghitung y, pasangan yang tertukar, atau kandidat yang diuji hanya ke satu persamaan; kubu ini menegaskan bahwa solusi sistem adalah entitas berpasangan yang baru sah setelah lulus uji penuh ke sistem awal.
+
+**Brief:**
+- **Tujuan:** Pembaca menangkap tiga kesalahan akhir pada penyelesaian sistem dan menutupnya dengan uji pasangan penuh.
+- **Poin bahasan:** berhenti di x (Bab 10E); pasangan (y, x) tertukar pada sistem tidak simetris; uji ke satu baris saja; pasangan dari jalur simetris yang tertinggal satu urutan; uji akhir ke SISTEM AWAL bukan persamaan hasil substitusi.
+- **Definisi & notasi:** uji pasangan penuh — substitusi ke seluruh baris; kesimpulan sistem: himpunan pasangan lengkap.
+- **Rumus & prosedur:** prosedur: selesaikan jalur → hitung SEMUA variabel → uji tiap pasangan ke SEMUA baris → tulis himpunan lengkap dengan urutan yang sah.
+- **Contoh & latihan:** perbaiki: { y = x + 1, x + y = 7 } dengan jawaban "x = 3" (apa yang kurang?); uji pasangan (1, 4) ke sistem { x + y = 5, x − y = 3 }; tulis ulang solusi sistem simetris yang hanya mencantumkan satu urutan pasangan.
+- **Batas & asumsi:** tanpa uji penuh, kesimpulan sistem belum sah; kasus kandidat gugur → periksa ulang sebelum menyimpulkan tanpa solusi.
+- **Keterkaitan:** merangkum Bab 10–12 dan 16.
+
+</details>
+
+<details>
+<summary><strong>E. Pertahanan universal: uji akhir lengkap</strong></summary>
+
+**Catatan:** Bab ditutup dengan satu rutinitas yang menangkap hampir semua kesalahan empat kubu di atas: substitusi semua kandidat ke persamaan/sistem AWAL, lengkap dengan seluruh syarat yang melekat — rutinitas yang kini sudah berulang kali dipakai, dan di sini diberi nama serta daftar syarat baku sebagai alat pakai umum.
+
+**Brief:**
+- **Tujuan:** Pembaca menjalankan uji akhir lengkap secara sistematis sebagai langkah terakhir semua penyelesaian di buku ini.
+- **Poin bahasan:** komponen pemeriksaan akhir: substitusi ke bentuk awal; syarat penyebut ≠ 0; syarat radikan dan ruas kanan ≥ 0; syarat substitusi bentuk (u ≥ 0); kelengkapan (pasangan/derajat/±); menulis alasan gugur singkat; bila semua lolos → jawaban sah.
+- **Definisi & notasi:** uji akhir lengkap — gabungan substitusi awal + seluruh syarat + pemeriksaan kelengkapan; daftar syarat baku sebagai checklist tetap.
+- **Rumus & prosedur:** prosedur: (1) daftar kandidat → (2) jalankan syarat yang relevan → (3) substitusi ke awal → (4) cek kelengkapan → (5) tulis himpunan final beserta alasan gugur.
+- **Contoh & latihan:** jalankan uji akhir lengkap pada dua hasil: penyelesaian sistem { x + y = 6, xy = 8 } (uji tiap pasangan ke dua baris) dan persamaan berakar √(4 − x) = x − 2 (tulis seluruh langkah syarat radikan, ruas kanan, dan substitusi akhir).
+- **Batas & asumsi:** uji akhir menggantikan semua keberuntungan dalam menghitung; tetap tidak menggantikan ketepatan menerjemahkan soal (itu urusan pemeriksaan konteks Bab 4D).
+- **Keterkaitan:** menutup Bab 18; Bab 19 memetakan batas buku.
+
+</details>
+</details>
