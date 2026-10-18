@@ -597,3 +597,209 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 7: Melengkapkan persegi</strong></summary>
+
+**Catatan:** Bab ini mengajarkan satu teknik yang bekerja hampir di mana pun: mengubah suku kuadrat-suku-tengah menjadi persegi lengkap dengan menambahkan bilangan yang tepat — pada DUA sisi persamaan. Teknik ini menyelesaikan persamaan yang gagal difaktorkan, menjadi asal-usul rumus kuadrat, dan memperkenalkan diskriminan lewat tanda kanan setelah persegi dibentuk.
+
+<details>
+<summary><strong>A. Menambah kuadrat setengah koefisien di dua sisi</strong></summary>
+
+**Catatan:** Inti teknik dipasang sekali dan jelas: agar x² + bx menjadi persegi sempurna, tambahkan (b/2)² — dan karena persamaan adalah keseimbangan, bilangan yang sama harus masuk di dua sisi; melanggar aturan kedua ini membuat persamaan patah, dan justru pelanggarannya yang paling sering muncul.
+
+**Brief:**
+- **Tujuan:** Pembaca membentuk persegi lengkap pada satu sisi persamaan dengan menambah (b/2)² di dua sisi dan menuliskan hasilnya.
+- **Poin bahasan:** mengapa (b/2)² tepat (dari identitas (x + p)² = x² + 2px + p² → p = b/2); menambah di dua sisi = operasi ekuivalen (Bab 1D); membaca persegi hasilnya; pemeriksaan: buka balik ke bentuk semula.
+- **Definisi & notasi:** melengkapkan persegi — menambahkan bilangan agar suku kuadrat + tengah menjadi persegi lengkap; (b/2)² — kuadrat setengah koefisien tengah.
+- **Rumus & prosedur:** rumus: x² + bx + (b/2)² = (x + b/2)²; prosedur: identifikasi b → hitung (b/2)² → tulis di kedua sisi → pindahkan konstanta → bentuk (x + p)² = k.
+- **Contoh & latihan:** lengkapi persegi: x² + 6x = 7; x² − 10x + ? = 12 (tentukan ? di dua sisi); x² + 7x = 3.
+- **Batas & asumsi:** koefisien x² = 1 dulu; a ≠ 1 ditangani Bab 8 via rumus.
+- **Keterkaitan:** memakai identitas persegi lengkap Buku 02 Bab 17E dan operasi ekuivalen Bab 1D.
+- **Kesalahan umum:** menambah (b/2)² hanya di satu sisi — bentuk persegi terbentuk tetapi persamaan tidak lagi setara dengan asalnya.
+
+</details>
+
+<details>
+<summary><strong>B. Menyelesaikan bentuk (x + p)² = k</strong></summary>
+
+**Catatan:** Setelah persegi terbentuk, penyelesaian tinggal memakai aturan x² = k dari Bab 5B: akar kuadrat di dua sisi dengan ±, tiga kasus k tetap berlaku — teknik melengkapkan persegi karena itu selalu berakhir pada keputusan yang sudah dikenal, bukan kasus baru.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan bentuk (x + p)² = k sampai himpunan akar lengkap, termasuk kasus k negatif.
+- **Poin bahasan:** mengapa akar ± muncul (kuadrat dari dua bilangan yang sama); langkah: akar kuadrat dua sisi → pecah dua kasus linear → selesaikan; k > 0, k = 0, k < 0 (rujuk Bab 5B–E); p berupa pecahan tetap dikerjakan utuh; pemeriksaan dua akar.
+- **Definisi & notasi:** bentuk terkuadratkan — (x + p)² = k; ± tetap lambang dua kasus.
+- **Rumus & prosedur:** rumus: (x + p)² = k → x + p = ±√k (k ≥ 0) → x = −p ± √k; prosedur: bentuk terkuadratkan → akar kuadrat dua sisi → pecah ± → selesaikan → periksa.
+- **Contoh & latihan:** selesaikan (x − 4)² = 49; (x + 5)² = 18; (2x − 3)² = 12 (akar kuadrat dua sisi lalu linear); (x + 1)² = −16 (statusnya apa).
+- **Batas & asumsi:** k negatif → tanpa akar real (pagar Bab 5E); akar kuadrat dari bilangan bukan perseksi tetap dalam bentuk akar.
+- **Keterkaitan:** kaidah x² = k dari Bab 5B.
+
+</details>
+
+<details>
+<summary><strong>C. Bentuk umum menjadi persegi lengkap</strong></summary>
+
+**Catatan:** Urutan penuh dari bentuk ax² + bx + c = 0 (a = 1) ke bentuk persegi lengkap ditulis rapi: kumpulkan konstanta kanan, pastikan koefisien kuadrat sudah satu, baru tambahkan (b/2)² di dua sisi — satu langkah per baris, supaya asal setiap bilangan bisa ditelusuri ketika pemeriksaan menggugat.
+
+**Brief:**
+- **Tujuan:** Pembaca mengubah persamaan monik bentuk umum menjadi bentuk (x + p)² = k dengan urutan langkah yang tertulis.
+- **Poin bahasan:** urutan: konstanta pindah kanan → koefisien kuadrat pastikan 1 → tambah (b/2)² dua sisi → tulis persegi di kiri → susun ulang kanan; kasus b ganjil (setengahnya pecahan — biarkan); konstanta kanan bisa negatif (lanjut ke kasus tidak real).
+- **Definisi & notasi:** seluruh istilah subbab sebelumnya; bentuk akhir = bentuk terkuadratkan.
+- **Rumus & prosedur:** prosedur 4 langkah di atas, ditutup penyelesaian memakai Bab 7B.
+- **Contoh & latihan:** ubah ke bentuk persegi lalu selesaikan: x² + 8x − 5 = 0; x² − 4x + 9 = 0 (amati kanannya); x² + 3x = 10.
+- **Batas & asumsi:** a = 1; a ≠ 1 → bagi dua sisi dengan a dulu atau langsung ke rumus Bab 8.
+- **Keterkaitan:** memakai Bab 7A–B secara berantai.
+
+</details>
+
+<details>
+<summary><strong>D. Jembatan menuju rumus kuadrat</strong></summary>
+
+**Catatan:** Subbab menunjukkan bahwa langkah yang sama dapat dijalankan pada huruf: menerapkan melengkapkan persegi pada ax² + bx + c = 0 menjadikan seluruh isi terungkap dalam bentuk yang kanan-nya menyimpan koefisien a, b, c — persis di situ rumus kuadrat lahir; jembatan ini membuat rumus berikutnya terbaca sebagai konsekuensi, bukan hafalan.
+
+**Brief:**
+- **Tujuan:** Pembaca melihat asal rumus kuadrat dari penerapan melengkapkan persegi pada bentuk berhuruf.
+- **Poin bahasan:** bagi dengan a dulu (a ≠ 0) → koefisien kuadrat 1 → (b/2a)² ditambahkan → kanan menjadi fraksi dengan penyebut 4a² → akar kuadrat dua sisi → muncul ± dan pembilang −b ± √(b² − 4ac); pada titik ini rumus Bab 8 diperkenalkan sebagai hasil langkah ini.
+- **Definisi & notasi:** istilah diskriminan baru diberi nama di Bab 8; di sini baru fraksinya muncul alami.
+- **Rumus & prosedur:** prosedur ringkas: (1) bagi a → (2) lengkapi persegi → (3) akar kuadrat → (4) pecah ± → hasil = rumus kuadrat.
+- **Contoh & latihan:** jalankan langkah (1)–(2) pada ax² + bx + c = 0 sampai bentuk (x + b/2a)² = (b² − 4ac)/4a²; periksa langkah dengan a = 1, b = 6, c = 5 memakai angka.
+- **Batas & asumsi:** pembuktian berhenti di bentuk kuadratkan sebelum akar diambil; kelengkapan hasil ditampilkan Bab 8B.
+- **Keterkaitan:** langsung menuju Bab 8.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan melengkapkan persegi</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan dua tujuan: menyelesaikan persamaan melalui persegi lengkap sampai akar final, dan sekadar membentuk persegi dari bentuk umum sebagai keterampilan tersendiri — keduanya ditutup pemeriksaan, sekaligus memastikan teknik siap dipakai sebagai mesin pembuktian rumus di bab berikutnya.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan dan membentuk persegi lengkap dengan urutan langkah yang rapi serta hasil terverifikasi.
+- **Poin bahasan:** dua bentuk latihan: selesaikan penuh vs bentuk-saja; kasus kanan positif, nol, dan negatif mewakili tiga status akar; b ganjil dengan pecahan; pemeriksaan substitusi; kaitan hasil dengan diskriminan (dinilai Bab 8).
+- **Definisi & notasi:** seluruh perangkat Bab 7; kriteria hasil: bentuk terkuadratkan rapi atau himpunan akar lengkap.
+- **Rumus & prosedur:** prosedur: susun → lengkapi (tambah (b/2)² dua sisi) → persegi-kan → selesaikan bentuk (x+p)²=k → periksa.
+- **Contoh & latihan:** lima butir: selesaikan x² − 6x + 1 = 0; x² + x − 4 = 0; bentuk saja 2x² + 12x + 7 = 0 (dibagi 2 dulu) sampai bentuk (x + p)² = k; selesaikan x² + 10x + 25 = 0 (kanan nol); x² + 2x + 8 = 0 (amati kanan).
+- **Batas & asumsi:** semua bentuk nyata real; status ketiga butir terakhir dibaca dari tanda kanan, bukan dari tebakan.
+- **Keterkaitan:** menutup Bab 7; Bab 8 mengesahkan hasilnya sebagai rumus.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 8: Rumus kuadrat dan diskriminan</strong></summary>
+
+**Catatan:** Bab ini mengesahkan apa yang dibangun Bab 7: rumus kuadrat yang menyelesaikan SEMUA persamaan kuadrat real, dan diskriminan yang membaca wajah akar tanpa perlu menghitungnya. Bersama rumus, kebiasaan membaca koefisien dari bentuk kanonik dan menyederhanakan hasil akar juga dipasang — karena rumus yang dibaca keliru sama saja dengan tidak punya rumus.
+
+<details>
+<summary><strong>A. Rumus kuadrat: bentuk dan pembacaannya</strong></summary>
+
+**Catatan:** Rumus diperkenalkan sebagai instrumen yang dipakai utuh: tulis ulang persamaan ke kanonik, baca a, b, c menurut posisi, lalu substitusikan — tanpa menghafal-mengartikan ulang; urutan pembacaan ini dipilih karena hampir semua kesalahan rumus berpangkal pada salah baca koefisien.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan rumus kuadrat pada persamaan yang sudah kanonik dengan pembacaan koefisien yang benar.
+- **Poin bahasan:** bentuk rumus: x = (−b ± √(b² − 4ac)) / (2a); membaca a dari x², b dari x, c dari konstanta; urutan: susun kanonik → tandai a, b, c → substitusi → hitung bertahap; ± berarti dua jawaban sekaligus; pemeriksaan akhir dua-duanya.
+- **Definisi & notasi:** rumus kuadrat — penyelesai umum ax² + bx + c = 0, a ≠ 0; pembacaan koefisien hanya dari bentuk kanonik.
+- **Rumus & prosedur:** rumus: x = (−b ± √(b² − 4ac)) / (2a); prosedur: kanonik → tandai koefisien → substitusi → hitung di bawah akar → pecah ± → sederhanakan → periksa.
+- **Contoh & latihan:** selesaikan dengan rumus: x² + 5x + 3 = 0; x² − 6x + 4 = 0; 2x² − 8x + 5 = 0 — tulis koefisien sebelum substitusi.
+- **Batas & asumsi:** a ≠ 0 mutlak; a = 0 bukan persamaan kuadrat.
+- **Keterkaitan:** hasil langsung Bab 7D.
+
+</details>
+
+<details>
+<summary><strong>B. Asal rumus dari melengkapkan persegi</strong></summary>
+
+**Catatan:** Rumus dibuktikan sekali jalan dengan langkah Bab 7D pada huruf: bagi a, lengkapi persegi, akar kuadrat dua sisi, pecah ± — empat langkah yang menunjukkan rumus tidak datang dari luar matematika; pembacaan ulang bukti ini juga menjadi pencegah kesalahan tanda di rumus.
+
+**Brief:**
+- **Tujuan:** Pembaca menelusuri asal rumus kuadrat dari melengkapkan persegi dan menyebut tiap langkah kuncinya.
+- **Poin bahasan:** membagi seluruh persamaan dengan a (a ≠ 0); menambah (b/2a)² di dua sisi; kanan menjadi (b² − 4ac)/4a²; akar kuadrat dua sisi dan pecah ±; hasil menyusun ulang ke rumus; mengapa −b muncul (dari pindah suku b/2a).
+- **Definisi & notasi:** bukti rumus — urutan langkah Bab 7D pada bentuk berhuruf; tidak ada istilah baru.
+- **Rumus & prosedur:** prosedur bukti: bagi a → lengkapi → susun persegi → akar kuadrat → pecah ± → susun ulang = rumus.
+- **Contoh & latihan:** jalankan bukti untuk ax² + 4x + 1 = 0 sampai bentuk kanan sebelum akar; bandingkan hasil substitusi rumus pada x² − 6x + 9 = 0 dengan cara faktorisasi (harus sama).
+- **Batas & asumsi:** bukti memakai real dan a ≠ 0; langkah akar kuadrat bergantung kanan ≥ 0 — status itu yang mengantar subbab berikutnya.
+- **Keterkaitan:** melengkapi Bab 7D dengan hasil akhir.
+
+</details>
+
+<details>
+<summary><strong>C. Diskriminan: tiga wajah akar</strong></summary>
+
+**Catatan:** Fraksi di bawah akar pada rumus diberi nama — diskriminan D = b² − 4ac — dan tandanya ditegaskan sebagai pembaca tunggal wajah akar: positif dua akar beda, nol satu akar kembar, negatif tanpa akar real; ketiganya membuktikan Bab 5B dari koefisien tanpa perlu menyelesaikan apa pun.
+
+**Brief:**
+- **Tujuan:** Pembaca menghitung diskriminan dan memprediksi jumlah serta jenis akar tanpa menyelesaikan persamaan.
+- **Poin bahasan:** definisi D = b² − 4ac; D > 0 → dua akar nyata berbeda; D = 0 → satu akar kembar; D < 0 → tanpa akar real; mengapa tiga kasus (dari tanda kanan setelah persegi terbentuk); status bukan kualitas — D < 0 bukan kesalahan hitung.
+- **Definisi & notasi:** diskriminan — D = b² − 4ac; akar kembar — dua akar yang nilainya sama.
+- **Rumus & prosedur:** rumus: D = b² − 4ac; prosedur: tulis kanonik → tandai a, b, c → hitung D → cocokkan dengan tiga kasus → simpulkan (selesaikan hanya bila diminta).
+- **Contoh & latihan:** hitung D dan tentukan wajah akar: x² − 4x + 4 = 0; 2x² + 3x + 5 = 0; x² − 5 = 0; 3x² − 7x + 1 = 0.
+- **Batas & asumsi:** klasifikasi dalam bilangan real; D < 0 → tanpa akar real (Buku 10 untuk lanjutannya).
+- **Keterkaitan:** menjustifikasi tiga kasus Bab 5B dan status Bab 5E.
+
+</details>
+
+<details>
+<summary><strong>D. Diskriminan sebagai alat putus tanpa menyelesaikan</strong></summary>
+
+**Catatan:** Kegunaan diskriminan diperluas menjadi alat putus mandiri: menentukan wajah akar, mencari syarat agar sebuah persamaan berpangkat dua memiliki akar tertentu, bahkan mengecek ulang hasil faktorisasi — tiga pemakaian yang menempatkan D sebagai pemeriksa cepat, bukan sekadar lampu lalu-lintas.
+
+**Brief:**
+- **Tujuan:** Pembaca memakai diskriminan untuk menentukan wajah akar, mencari syarat parameter, dan memverifikasi hasil faktorisasi.
+- **Poin bahasan:** putus tanpa menyelesaikan; verifikasi: bila sudah terfaktor rapi bilangan → D ≥ 0 wajib; syarat parameter: mencari nilai p agar D = 0 atau D > 0 (bentuk sederhana); membaca D dari koefisien yang diberikan tanpa menyusun ulang; memakai D untuk memilih teknik (faktor vs rumus).
+- **Definisi & notasi:** syarat diskriminan — hubungan D dengan kasus yang diinginkan; parameter hanya sebagai bilangan diberikan (bukan soal analisis parameter penuh).
+- **Rumus & prosedur:** prosedur: tulis D dalam koefisien → samakan dengan tanda yang diminta → putuskan; untuk syarat: hitung D berpikat p → atur tandanya sesuai permintaan.
+- **Contoh & latihan:** tentukan wajah akar: 3x² − 6x + 3 = 0; cari syarat m agar x² − 4x + m = 0 punya akar kembar; jika x² + px + 9 = 0 terfaktor di bilangan, tentukan syarat yang harus dipenuhi p menurut D ≥ 0.
+- **Batas & asumsi:** parameter sebagai bilangan yang dicari syaratnya, bukan penyelesaian persamaan berparameter penuh.
+- **Keterkaitan:** memakai Bab 8C sebagai alat.
+
+</details>
+
+<details>
+<summary><strong>E. Rumus pada bentuk a ≠ 1 dan hasil berpecahan</strong></summary>
+
+**Catatan:** Rumus diuji pada bentuk yang paling sering bikin salah: koefisien a ≠ 1, angka ganjil, dan hasil akar berpecahan — kasus-kasus yang menuntut ketelitian substitusi dan keberanian membiarkan hasil dalam bentuk pecahan/akar, bukan membulatkannya diam-diam.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan persamaan kuadrat berbagai bentuk dengan rumus dan menuliskan hasil dalam bentuk paling sederhana yang sah.
+- **Poin bahasan:** a ≠ 1: b dan c ikut masuk apa adanya; a negatif: bawa tanda utuh; hasil berpecahan dari pembilang dan penyebut; kapan hasil bisa disederhanakan (keduanya habis dibagi) vs tidak; akar kembar dari D = 0 lewat rumus; pemeriksaan akhir dua akar.
+- **Definisi & notasi:** bentuk kanonik tetap prasyarat; penyederhanaan hasil memakai aturan pecahan buku sebelumnya.
+- **Rumus & prosedur:** rumus sama; prosedur: kanonik → substitusi → hitung D dulu (pengaman) → akar → pecah ± → sederhanakan pecahan → periksa.
+- **Contoh & latihan:** selesaikan dengan rumus: 2x² + 6x − 3 = 0; 3x² − 5x + 1 = 0; −x² + 4x − 5 = 0 (status akarnya) — tulis hasil sesederhana mungkin tanpa membulatkan.
+- **Batas & asumsi:** hasil boleh dalam bentuk pecahan dan akar; pembulatan desimal hanya bila soal meminta.
+- **Keterkaitan:** memakai penyederhanaan akar Buku 02.
+
+</details>
+
+<details>
+<summary><strong>F. Rumus dan faktorisasi: memilih senjata</strong></summary>
+
+**Catatan:** Bab menempatkan dua metode berdampingan: faktorisasi (Bab 6) cepat bila akarnya rapi, rumus selalu bisa tetapi lebih panjang; subbab menanam keputusan sadar memilih — termasuk kapan faktorisasi layak dicoba dulu dan kapan langsung ke rumus agar tidak membuang waktu menebak.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih antara faktorisasi dan rumus sesuai bentuk soal dan memverifikasi kedua jalur menghasilkan akar sama.
+- **Poin bahasan:** petunjuk pilih: konstanta kecil dan koefisien sederhana → coba faktor; D ≥ 0 tidak terlihat jelas terfaktor → rumus; uji cepat D sebelum menebak faktor; kedua jalur wajib menghasilkan himpunan akar identik; waktu pengerjaan sebagai pertimbangan.
+- **Definisi & notasi:** strategi pilih metode — keputusan berdasarkan bentuk, bukan favoritisme; seluruh istilah Bab 6 dan 8.
+- **Rumus & prosedur:** prosedur keputusan: kanonik → hitung D (sekali) → coba faktor singkat bila angka bersahabat → bila macet → rumus → verifikasi.
+- **Contoh & latihan:** kerjakan x² − 7x + 10 = 0 dengan DUA cara dan cocokkan hasilnya; tentukan metode terbaik (tanpa mengerjakan penuh): 7x² − 3x + 1 = 0; 4x² − 12x + 9 = 0.
+- **Batas & asumsi:** pilihan hanya soal kecepatan; kebenaran tetap dari pemeriksaan akhir.
+- **Keterkaitan:** menggabungkan Bab 6 dan Bab 8A.
+
+</details>
+
+<details>
+<summary><strong>G. Kesalahan khas penggunaan rumus</strong></summary>
+
+**Catatan:** Bab ditutup dengan katalog kesalahan rumus: tanda −b yang terlupakan, pembagian hanya pada suku pertama, ± yang hilang, dan koefisien dibaca dari bentuk belum kanonik — empat kesalahan yang paling sering mengubah jawaban benar jadi salah, semuanya tertangkap oleh satu kebiasaan: membaca ulang rumus sebagai (pembilang utuh) / (penyebut utuh).
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali empat kesalahan khas rumus kuadrat dan memperbaikinya dengan membaca ulang struktur.
+- **Poin bahasan:** lupa −b (hasil tanda terbalik); √(b² − 4ac) yang dibiarkan hanya menutup b²; 2a hanya membagi salah satu suku pembilang; ± hilang → satu akar tertinggal; a, b, c dibaca dari bentuk belum kanonik; pemeriksaan: substitusi akhir menangkap semuanya.
+- **Definisi & notasi:** struktur rumus: (−b ± √(b² − 4ac)) — pembilang berkurung utuh — dibagi (2a) utuh; tidak ada istilah baru.
+- **Rumus & prosedur:** prosedur koreksi: tulis rumus utuh → tandai bagian → cocokkan hitungan → perbaiki baris yang meleset → verifikasi akar dengan substitusi.
+- **Contoh & latihan:** nilai benar/salah tiap langkah: dari x² − 6x + 5 = 0 ditulis seseorang x = 6 ± √(36 − 20)/2 — temukan kekeliruan strukturnya dan kerjakan ulang dengan benar; periksa juga perhitungan x = (4 ± √16)/4 yang ditulis seseorang menjadi x = 4 ± 1 (hanya suku akarnya yang dibagi).
+- **Batas & asumsi:** kesalahan dibaca dari struktur rumus; pemeriksaan substitusi tetap penutup wajib.
+- **Keterkaitan:** pasangan kesalahan rumus dengan katalog umum Bab 18.
+- **Kesalahan umum:** membagi hanya suku pertama pembilang dengan 2a — hasil kedua akar jatuh tanpa sadar karena membaca rumus sebagai "baca kiri ke kanan" bukan sebagai satu fraksi utuh.
+
+</details>
+</details>
