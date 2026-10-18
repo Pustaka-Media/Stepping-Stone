@@ -310,3 +310,194 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 4: Garis bilangan dan urutan bilangan real</strong></summary>
+
+**Catatan:** Bab ini memetakan bilangan real ke garis tunggal dan memasang tanda urutan di atasnya, sehingga membandingkan dan menempatkan bilangan menjadi keterampilan visual sekaligus verbal. Seluruh contoh berupa penempatan dan perbandingan saja — penyelesaian pertidaksamaan tetap di Buku 04, dan jarak bernilai mutlak baru dibahas pada Bab 10.
+
+<details>
+<summary><strong>A. Garis bilangan: memetakan tiap bilangan real</strong></summary>
+
+**Catatan:** Garis bilangan diperkenalkan sebagai representasi ℝ yang setiap titiknya mewakili tepat satu bilangan; kebiasaan menarik titik dari pecahan dan desimal mematangkan hubungan antara bentuk tulisan bilangan dengan posisinya.
+
+**Brief:**
+- **Tujuan:** Pembaca menarik titik bilangan pada garis bilangan dengan skala yang sesuai dan menjelaskan arti tiap titik.
+- **Poin bahasan:** setiap titik = satu bilangan real dan sebaliknya; memilih skala yang memadai; menarik pecahan dan desimal di antara bilangan bulat.
+- **Definisi & notasi:** garis bilangan — garis dengan arah positif, titik awal 0, dan satuan tetap; ujung kanan diberi panah penanda arah positif.
+- **Rumus & prosedur:** prosedur: tentukan rentang yang perlu ditampilkan → bagi rata sesuai satuan → tarik titik → beri label bilangan.
+- **Contoh & latihan:** tarik −2,5; 3/4; −4; dan 1,2 pada satu garis berskala satuan, lalu tuliskan dua bilangan yang posisinya di antara −1 dan 0.
+- **Batas & asumsi:** pemetaan hanya untuk bilangan yang bentuknya bisa digambar seketika; ketelitian gambar bukan pembuktian urutan.
+- **Keterkaitan:** memakai ℝ dari Bab 2D; berlanjut ke perbandingan pada Bab 4B.
+
+</details>
+
+<details>
+<summary><strong>B. Membaca urutan &lt;, &gt;, ≤, ≥</strong></summary>
+
+**Catatan:** Empat tanda urutan dibaca sebagai pernyataan yang bisa diverifikasi terhadap posisi garis bilangan, termasuk perbedaan tegas dan tidak tegas; pembiasaan membaca ulang pernyataan dengan kalimat sendiri menekan salah baca arah tanda.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca dan menuliskan ulang pernyataan urutan dengan tanda yang tepat serta membandingkan dua bilangan dengan benar.
+- **Poin bahasan:** makna a < b sebagai "a di kiri b pada garis bilangan"; ≤ dan ≥ termasuk kemungkinan sama dengan; ≠ sebagai pelengkap urutan; membalik tanda hanya pada langkah tertentu — bukan saat membaca pernyataan.
+- **Definisi & notasi:** < lebih kecil, > lebih besar, ≤ lebih kecil atau sama dengan, ≥ lebih besar atau sama dengan.
+- **Rumus & prosedur:** prosedur bandingkan: tarik kedua bilangan (atau ubah ke bentuk yang mudah dibandingkan) → lihat siapa yang lebih kiri → tulis tanda yang sesuai.
+- **Contoh & latihan:** bandingkan −7 dengan −3, 5/6 dengan 0,8, dan 2,49 dengan 2,5; tulis ulang "b lebih kecil atau sama dengan −4" memakai simbol.
+- **Batas & asumsi:** membaca dan menulis pernyataan urutan diperbolehkan; manipulasi urutan dalam pertidaksamaan (misalnya mengalikan bilangan negatif) menjadi milik Buku 04.
+- **Keterkaitan:** bersandar pada urutan visual Bab 4A; dipakai saat membandingkan bentuk bilangan di Bab 4C.
+- **Kesalahan umum:** menganggap −7 lebih besar dari −3 karena 7 lebih besar dari 3; mengganti < menjadi > hanya karena kedua sisinya ditukar tanpa menimbang artinya.
+
+</details>
+
+<details>
+<summary><strong>C. Membandingkan pecahan dan desimal dengan tepat</strong></summary>
+
+**Catatan:** Subbab menangani situasi paling rawan salah urut — membandingkan bilangan yang tulisannya berbeda bentuk — dengan dua cara baku: membawa ke bentuk yang sama dan menimbang selisihnya; keduanya melatih keputusan memilih cara, bukan menghafal satu resep.
+
+**Brief:**
+- **Tujuan:** Pembaca memilih dan menjalankan cara yang tepat untuk membandingkan dua pecahan atau desimal.
+- **Poin bahasan:** menyamakan bentuk (penyebut sama atau koma sejajar) sebagai cara pertama; menimbang selisih terhadap 0 sebagai cara kedua; memakai bilangan acuan sederhana untuk menyaring dulu.
+- **Definisi & notasi:** bilangan acuan — bilangan mudah seperti 1/2 atau 1 yang dipakai pembanding cepat; kesamaan pecahan memakai sifat a·k/b·k dari Bab 16.
+- **Rumus & prosedur:** prosedur: samakan bentuk → bandingkan pembilang (penyebut sama) atau digit per digit (desimal) → tulis simpulan.
+- **Contoh & latihan:** bandingkan 5/8 dengan 0,62; 3,14 dengan 22/7; dan −2/5 dengan −0,5.
+- **Batas & asumsi:** penyamaan pecahan memakai faktor yang sama di atas dan di bawah dengan faktor tidak nol; tidak memakai pembilang dan penyebut beda.
+- **Keterkaitan:** memakai operasi pecahan dari Bab 7 sebagai alat bantu jika perlu.
+
+</details>
+
+<details>
+<summary><strong>D. Menempatkan kasar sebelum menghitung</strong></summary>
+
+**Catatan:** Pembaca dilatih menaruh bilangan pada rentang kasar terlebih dahulu — lebih besar atau lebih kecil dari bilangan mudah — sebagai kebiasaan pra-perhitungan; cara ini menyiapkan pemeriksaan hasil di banyak bab berikutnya tanpa memerlukan hitungan teliti.
+
+**Brief:**
+- **Tujuan:** Pembaca menempatkan sebuah bilangan pada rentang kasar yang benar sebelum menghitung nilainya.
+- **Poin bahasan:** bilangan acuan mudah (0, 1, 1/2, −1) sebagai pagar; memperkirakan letak pecahan yang belum dikenal bentuknya; mengecek apakah hasil hitung masuk akal terhadap perkiraan.
+- **Definisi & notasi:** perkiraan kasar — penempatan pada rentang, bukan nilai tepat; penanda "antara" memakai < dua sisi.
+- **Rumus & prosedur:** prosedur: pilih bilangan acuan → tentukan sisi mana bilangan berada → tulis sebagai rantai urutan.
+- **Contoh & latihan:** tentukan bahwa 17/19 berada di antara 1/2 dan 1, dan bahwa −3,5 berada di antara −4 dan −3, tanpa membaginya sampai habis.
+- **Batas & asumsi:** hasil berupa rentang kasar; ketepatan digit tidak dijanjikan.
+- **Keterkaitan:** kebiasaan ini dipakai ulang sebagai pemeriksa pada Bab 9 dan Bab 13.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan membaca skala dan membandingkan posisi</strong></summary>
+
+**Catatan:** Bab ditutup dengan latihan gabungan yang memakai skala bergaris — menarik, membaca, membandingkan, lalu menuliskan kembali sebagai rantai urutan — sehingga keterampilan visual dan verbal tersambung sebelum sifat operasi dibahas pada Bab 5.
+
+**Brief:**
+- **Tujuan:** Pembaca membaca posisi titik pada skala yang diberikan dan menyusun beberapa bilangan sebagai rantai urutan.
+- **Poin bahasan:** membaca skala bersatuan pecahan; menulis ulang urutan sebagai rantai a < b < c; memeriksa konsistensi rantai dengan garis bilangan.
+- **Definisi & notasi:** rantai urutan — penulisan berantai beberapa pernyataan urutan; simbol … untuk melanjutkan pola urutan.
+- **Rumus & prosedur:** prosedur: baca nilai tiap titik → urutkan dari kiri ke kanan → tulis rantai → cocokkan kembali dengan gambar.
+- **Contoh & latihan:** dari lima titik berlabel pada satu skala, tulis lima bilangan dalam urutan menaik, lalu tentukan bilangan yang letaknya tepat di tengah dua titik bertetangga.
+- **Batas & asumsi:** titik tengah ditentukan secara visual atau dengan penjumlahan dua nilai dibagi dua; sifat titik tengah tidak dibuktikan di sini.
+- **Keterkaitan:** menutup Bab 4; Bab 5 mulai membahas sifat yang berlaku atas operasi bilangan itu.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 5: Sifat-sifat operasi di atas bilangan real</strong></summary>
+
+**Catatan:** Bab ini memasang empat pilar — komutatif, asosiatif, distributif, dan peran unsur netral — yang menjadi alasan sah penyusunan ulang ekspresi pada seluruh sisa seri. Penekanan pada kapan sifat berlaku dan kapan tidak membuat pembaca membedakan alasan dari sekadar hafalan rumus.
+
+<details>
+<summary><strong>A. Komutatif: urutan tak mengubah hasil</strong></summary>
+
+**Catatan:** Sifat komutatif diperkenalkan pada penjumlahan dan perkalian sebagai jaminan bahwa urutan boleh ditukar, disertai contoh uji pada beberapa pasang bilangan; penegasan bahwa sifat ini khusus dua operasi menyiapkan peringatan pada Bab 5F.
+
+**Brief:**
+- **Tujuan:** Pembaca menyatakan sifat komutatif untuk penjumlahan dan perkalian serta menggunakannya menulis ulang ekspresi.
+- **Poin bahasan:** a + b = b + a dan a·b = b·a; alasan memakai sifat: menata suku agar lebih mudah dihitung; sifat tidak berlaku otomatis untuk operasi lain.
+- **Definisi & notasi:** sifat komutatif — sifat yang tidak memperhatikan urutan kedua operan.
+- **Rumus & prosedur:** rumus: a + b = b + a; a · b = b · a untuk semua a, b ∈ ℝ.
+- **Contoh & latihan:** tulis ulang 7 + (−3) sebagai −3 + 7 dan 4·(−6) sebagai −6·4, lalu hitung keduanya untuk memastikan hasil sama.
+- **Batas & asumsi:** berlaku atas bilangan real; pengurangan dan pembagian tidak ikut dalam rumus ini.
+- **Keterkaitan:** menjadi dasar menyusun ulang suku pada Bab 15.
+
+</details>
+
+<details>
+<summary><strong>B. Asosiatif: pengelompokan tak mengubah hasil</strong></summary>
+
+**Catatan:** Subbab membedakan asosiatif dari komutatif: yang satu soal pengelompokan dengan tanda kurung, bukan pertukaran urutan; latihan menghitung tiga suku dengan dua cara pengelompokan membuktikan kebebasan itu pada angka konkret.
+
+**Brief:**
+- **Tujuan:** Pembaca menjelaskan arti asosiatif dan membuktikan dengan contoh bahwa pengelompokan tidak mengubah hasil penjumlahan maupun perkalian.
+- **Poin bahasan:** (a + b) + c = a + (b + c); (a·b)·c = a·(b·c); pengelompokan berguna saat salah satu gabungan menghasilkan bilangan bulat.
+- **Definisi & notasi:** asosiatif — sifat pengelompokan; kurung menandai pengelompokan yang dihitung lebih dulu.
+- **Rumus & prosedur:** rumus: (a + b) + c = a + (b + c); (a · b) · c = a · (b · c); contoh kerja: 8 + 7 + 2 dikelompokkan (8 + 2) + 7.
+- **Contoh & latihan:** hitung 4·5·(1/4) dengan mengelompokkan (4·1/4) lebih dulu, lalu bandingkan dengan urutan tanpa pengelompokan.
+- **Batas & asumsi:** pengelompokan tidak membatalkan urutan operasi; ia hanya mengatur mana yang dihitung lebih dulu di dalam tanda yang sama.
+- **Keterkaitan:** dipakai saat membuka tanda kurung berlapis pada Bab 14.
+
+</details>
+
+<details>
+<summary><strong>C. Distributif: jembatan antara perkalian dan penjumlahan</strong></summary>
+
+**Catatan:** Sifat distributif diperkenalkan sebagai penghubung dua operasi yang berbeda tingkatnya, lengkap dengan bentuknya yang memuat pengurangan; kekuatannya sebagai alat utama membuka kurung dan menggabung suku disiapkan di sini secara bertahap.
+
+**Brief:**
+- **Tujuan:** Pembaca menerapkan sifat distributif pada penjumlahan dan pengurangan, termasuk pada faktor bertanda negatif.
+- **Poin bahasan:** a(b + c) = ab + ac; distributif untuk selisih; keluaran negatif yang menyebar ke seluruh suku di dalam kurung.
+- **Definisi & notasi:** faktor — bilangan yang mengalikan seluruh ekspresi di dalam kurung; sifat distributif — aturan menyebar faktor ke tiap suku.
+- **Rumus & prosedur:** rumus: a(b + c) = ab + ac; a(b − c) = ab − ac; prosedur sebar: kalikan faktor ke setiap suku, bawa tanda suku masing-masing.
+- **Contoh & latihan:** buka 3(x + 5), −2(x − 4), dan 7(2x − 3), lalu periksa dengan memasukkan x = 1 ke kedua bentuk.
+- **Batas & asumsi:** hanya sebar faktor ke penjumlahan/pengurangan; aturan perkalian dua binomial lengkap disusun ketika polinomial dibahas di Buku 05.
+- **Keterkaitan:** dipakai langsung pada Bab 14 dan Bab 15.
+- **Kesalahan umum:** mengalikan faktor hanya ke suku pertama; menyebar tanda negatif ke suku pertama tetapi tidak ke suku berikutnya.
+
+</details>
+
+<details>
+<summary><strong>D. Unsur netral dan invers: peran 0 dan 1</strong></summary>
+
+**Catatan:** Peran khusus 0 dan 1 diperjelas sebagai unsur yang tidak mengubah lawannya dan lawan yang membatalkan penjumlahan; pemisahan unsur netral penjumlahan dan perkalian mencegah salah tempat yang sering muncul pada penyederhanaan.
+
+**Brief:**
+- **Tujuan:** Pembaca mengenali peran 0 sebagai unsur netral penjumlahan dan 1 sebagai unsur netral perkalian, beserta inversnya.
+- **Poin bahasan:** a + 0 = a dan a · 1 = a; a + (−a) = 0 sebagai invers penjumlahan; tidak ada invers perkalian untuk 0.
+- **Definisi & notasi:** unsur netral — elemen yang tidak mengubah elemen lain saat dioperasikan; invers — elemen yang menghasilkan unsur netral saat digabungkan.
+- **Rumus & prosedur:** rumus: a + 0 = a; a · 1 = a; a + (−a) = 0; aturan tambahan: pembagian dengan 0 tidak terdefinisi.
+- **Contoh & latihan:** sederhanakan 12 + 0 dan 5·1·(−3), lalu jelaskan mengapa −(−a) kembali ke a sebagai invers dari invers.
+- **Batas & asumsi:** hanya penjumlahan dan perkalian real yang dibahas; struktur grup penuh menjadi milik buku teori grup.
+- **Keterkaitan:** dipakai pada penyederhanaan Bab 15 dan evaluasi Bab 18.
+- **Kesalahan umum:** memperlakukan 0 sebagai bilangan yang boleh jadi penyebut; menganggap 0 dan 1 saling berfungsi sama.
+
+</details>
+
+<details>
+<summary><strong>E. Menguji sifat pada contoh bilangan konkret</strong></summary>
+
+**Catatan:** Subbab melatih kebiasaan memeriksa klaim sifat dengan menguji pada beberapa bilangan termasuk bilangan negatif dan pecahan; penekanan pada "menguji menemukan pengecualian, bukan membuktikan keumuman" menumbuhkan kehati-hiatan berpikir ilmiah.
+
+**Brief:**
+- **Tujuan:** Pembaca menguji keberlakuan sebuah sifat pada kumpulan bilangan tertentu dan menyimpulkan dengan bahasa yang tepat.
+- **Poin bahasan:** menguji dengan bilangan positif, negatif, nol, dan pecahan; satu pengecualian sudah cukup untuk menjatuhkan klaim; pengujian bukan pembuktian untuk kasus umum.
+- **Definisi & notasi:** pengecualian — bilangan yang membuat sifat klaim tidak terpenuhi; klaim diuji pada himpunan yang disebut eksplisit.
+- **Rumus & prosedur:** prosedur: pilih tiga kasus berbeda sifat → hitung dua sisi klaim → cocokkan → simpulkan status klaim pada himpunan uji.
+- **Contoh & latihan:** uji klaim "a + b selalu lebih besar dari a" pada pasang bilangan (2, 3), (2, −5), dan (2, 0), lalu tentukan apakah klaim bertahan.
+- **Batas & asumsi:** hasil pengujian hanya berlaku pada himpunan uji; kesimpulan umum butuh alasan lain yang tidak dikerjakan di sini.
+- **Keterkaitan:** bekal berpikir kritis untuk subbab batas sifat berikutnya.
+
+</details>
+
+<details>
+<summary><strong>F. Batas sifat: di mana sifat tidak berlaku</strong></summary>
+
+**Catatan:** Bab ditutup dengan memetakan batas empat sifat: pengurangan tidak komutatif, pembagian tidak komutatif maupun asosiatif, dan penyebaran tidak berlaku untuk operasi di dalam pangkat yang belum dipelajari; dengan mengetahui batas ini, pembaca berhenti memakai sifat secara buta.
+
+**Brief:**
+- **Tujuan:** Pembaca memberi contoh pengecualian tiap sifat dan menjelaskan mengapa penerapannya harus dibatasi.
+- **Poin bahasan:** 5 − 3 ≠ 3 − 5; 12 : 4 ≠ 4 : 12 dan penguatan dengan tiga bilangan; alasan distributif hanya menjembatani penjumlahan, bukan operasi lain di dalamnya.
+- **Definisi & notasi:** operasi tidak komutatif — operasi yang hasilnya bergantung urutan; tidak ada simbol baru.
+- **Rumus & prosedur:** prosedur: ambil klaim sifat → pilih dua bilangan sederhana → hitung dua arah → bandingkan → simpulkan batasnya.
+- **Contoh & latihan:** tunjukkan (8 − 3) − 2 ≠ 8 − (3 − 2) untuk menolak asosiatifitas pengurangan, dan tulis satu contoh sendiri untuk pembagian.
+- **Batas & asumsi:** batas yang ditulis menyangkut operasi bilangan ini saja; sifat lanjutan atas struktur abstrak menjadi milik buku teori.
+- **Keterkaitan:** menutup Bab 5; Bab 6 mulai menangani operasi bertanda secara menyeluruh.
+
+</details>
+</details>
