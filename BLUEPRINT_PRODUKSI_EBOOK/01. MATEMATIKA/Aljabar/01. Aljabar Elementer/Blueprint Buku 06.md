@@ -17,7 +17,7 @@
 - **Rumus & prosedur:** rumus: f layak fungsi ⇔ tiap x ∈ domain dipetakan ke tepat satu y; prosedur: baca pasangan (x, y) → urutkan per x → pastikan tiap x berulang paling banyak sekali.
 - **Contoh & latihan:** putuskan: tabel x = {1, 2, 3} dengan hasil {4, 5, 6}; diagram dengan anak panah 2 → 5 dan 2 → 7; aturan "pilih satu saudara dari setiap keluarga" (putuskan berdasarkan definisi yang mana).
 - **Batas & asumsi:** aturan dinyatakan eksplisit; pemetaan antar himpunan real (lanjutan buku ini).
-- **Keterkaitan:** pintu masuk; Bab 11–12 memakai sifat khusus fungsi satu-satu.
+- **Keterkaitan:** pintu masuk; Bab 11 memakai substitusi berlapis, sedangkan Bab 12–14 membahas syarat dan prosedur invers.
 
 </details>
 
@@ -184,7 +184,7 @@
 - **Rumus & prosedur:** rumus: R = {y : ∃x ∈ D, f(x) = y}; prosedur: tentukan D → cari batas nilai aturan → cocokkan dengan K → tulis R.
 - **Contoh & latihan:** tentukan rentang: f(x) = x² (K = real); f(x) = x² (D = {x : x ≥ 0}); f(x) = 1/x pada seluruh real kecuali 0 (nilai apa yang tidak pernah muncul); tabel 5 titik → sebutkan rentangnya.
 - **Batas & asumsi:** tanpa turunan — penentuan batas nilai memakai bentuk kanonik/sifat aljabar (Buku 04), bukan analisis turunan.
-- **Keterkaitan:** rentang = domain invers (Bab 11–12).
+- **Keterkaitan:** rentang = domain invers (Bab 12–13).
 
 </details>
 
@@ -1710,6 +1710,181 @@
 - **Contoh & latihan:** lima butir: (1) sketsa y=(x−1)²(x+2); (2) sketsa y=−(x+1)³(x−2)²; (3) tentukan tanda y=2x⁴−8x² pada selang yang dipisahkan akar; (4) gunakan f(0)=−2 untuk melengkapi sketsa f(x)=−(x+2)(x−1)²; (5) dari derajat dan akar saja, tulis dua informasi grafik yang pasti dan satu hal yang belum dapat dipastikan.
 - **Batas & asumsi:** seluruh fungsi polinomial real; tidak diminta lokasi ekstrem eksak.
 - **Keterkaitan:** menutup grafik polinomial; Bab 19 menggabungkan domain dan grafik akar-rasional.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 19: Domain dan grafik fungsi akar-rasional</strong></summary>
+
+**Catatan:** Fungsi yang menempatkan pecahan di dalam akar—atau akar di penyebut—menggabungkan dua aturan domain sekaligus: penyebut tidak boleh nol dan radikand akar genap harus memenuhi tanda yang tepat. Cara aman adalah menyusun garis tanda untuk pecahannya dahulu, lalu menerapkan syarat tambahan bila akar berada di penyebut.
+
+<details>
+<summary><strong>A. Radikand berupa pecahan</strong></summary>
+
+**Catatan:** Untuk √(P(x)/Q(x)), syaratnya P/Q≥0 dan Q≠0; tanda pecahan ditentukan dari akar real P dan Q. Akar pembilang boleh menjadi ujung domain karena radikand nol menghasilkan keluaran nol, sedangkan akar penyebut tetap dikeluarkan.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain akar kuadrat yang radikandnya merupakan fungsi rasional.
+- **Poin bahasan:** tulis dua syarat: Q(x)≠0 dan P(x)/Q(x)≥0; faktorkan P dan Q; urutkan akar real pembilang dan penyebut; uji tanda pada tiap selang; akar P masuk bila Q tidak nol di sana; akar Q tidak pernah masuk; irisan syarat eksplisit dengan domain soal tetap berlaku.
+- **Definisi & notasi:** radikand rasional; syarat nonnegatif; akar pembilang dan penyebut.
+- **Rumus & prosedur:** D={x∈ℝ:Q(x)≠0 dan P(x)/Q(x)≥0}; prosedur: faktorkan → tandai akar/larangan → tabel tanda → masukkan nol pembilang yang sah.
+- **Contoh & latihan:** tentukan domain f(x)=√((x−1)/(x+2)); tentukan domain g(x)=√((x+3)/(x−2)); pada kedua contoh, tandai terpisah ujung yang termasuk dan titik penyebut yang dikecualikan.
+- **Batas & asumsi:** seluruh faktor dan akar yang dianalisis real; akar yang ditulis adalah akar kuadrat utama.
+- **Keterkaitan:** menggabungkan domain akar Bab 2C dan tabel tanda rasional Bab 17C.
+
+</details>
+
+<details>
+<summary><strong>B. Akar pada penyebut: syarat ketat</strong></summary>
+
+**Catatan:** Pada 1/√R(x), radikand harus positif ketat: R(x)>0. Syarat R≥0 saja belum cukup karena nilai R=0 membuat seluruh penyebut nol; contoh-contoh subbab membedakan akar di pembilang dari akar di penyebut.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain fungsi dengan akar kuadrat di penyebut dan membedakan syarat ≥0 dari >0.
+- **Poin bahasan:** 1/√R(x) terdefinisi bila R(x)>0; √R(x)/Q(x) memerlukan R(x)≥0 serta Q(x)≠0; jika akar dan penyebut lain hadir bersamaan, semua syarat diiris; titik R=0 boleh untuk akar di pembilang, tetapi tidak boleh untuk akar yang menjadi penyebut; bila R berupa pecahan, Q_R(x)≠0 tetap menjadi syarat; tulis batas interval terbuka atau tertutup mengikuti syarat.
+- **Definisi & notasi:** radikand positif; penyebut berakar; interval terbuka/tertutup.
+- **Rumus & prosedur:** 1/√R: R>0; √R/Q: R≥0 dan Q≠0; prosedur: tandai posisi akar → tetapkan ≥ atau > → keluarkan nol penyebut lain → gabungkan interval.
+- **Contoh & latihan:** tentukan domain 1/√(x²−4); tentukan domain √(x−1)/(x−3); tentukan domain 1/√((x−1)/(x+2)) dan bandingkan dengan subbab A; tandai hasil pada garis bilangan dan jelaskan mengapa radikand nol ditolak pada penyebut berakar.
+
+- **Batas & asumsi:** real; penyebut seluruh ekspresi wajib tak nol.
+- **Keterkaitan:** melanjutkan aturan akar Bab 8 dan hasil bagi Bab 15.
+- **Kesalahan umum:** memperlakukan 1/√R seperti √R dengan cukup mensyaratkan R≥0; nilai R=0 memang sah untuk akar di pembilang, tetapi membuat penyebut √R bernilai nol, sehingga pecahan 1/√R tidak terdefinisi dan domain yang benar mensyaratkan R>0.
+
+</details>
+
+<details>
+<summary><strong>C. Komposisi akar dan pecahan</strong></summary>
+
+**Catatan:** Bila satu fungsi aljabar ditempatkan di dalam akar atau penyebut fungsi lain, domain komposisi ditentukan dari dalam ke luar: pastikan masukan fungsi luar sah, lalu pastikan fungsi dalam sendiri terdefinisi. Menggabungkan semua syarat menjadi satu pertidaksamaan tanpa mencatat titik larangan mudah menghilangkan celah domain.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain komposisi yang melibatkan akar dan pecahan dengan menuliskan setiap syaratnya.
+- **Poin bahasan:** tahap 1: domain g(x) sebagai fungsi dalam; tahap 2: syarat g(x) berada di domain f; tahap 3: iriskan kedua himpunan; contoh f(u)=√u dan g(x)=(x−1)/(x+2) kembali ke syarat pada subbab A; bila fungsi luar 1/√u, syarat dalam menjadi g(x)>0; bila ada penyebut tambahan, akarnya juga dikeluarkan; domain final boleh terdiri atas beberapa interval terpisah.
+- **Definisi & notasi:** domain komposisi akar-rasional; fungsi komposisi bagian dalam dan luar; syarat berlapis.
+- **Rumus & prosedur:** D_{f∘g}={x∈D_g:g(x)∈D_f}; prosedur: D_g → syarat keluaran g → irisan → urutkan interval → cek satu nilai di tiap interval.
+- **Contoh & latihan:** tentukan domain √((x−1)/(x+2)) dengan menyebut D_g dan syarat luar secara terpisah; tentukan domain 1/√(1/(x−2)); tentukan domain 1/(√(x−2)−1), dengan syarat akar dan nol penyebut ditulis terpisah.
+
+- **Batas & asumsi:** semua fungsi dan masukan real; tidak memakai analisis limit.
+- **Keterkaitan:** menggunakan domain komposisi Bab 10D serta syarat invers akar Bab 13D.
+
+</details>
+
+<details>
+<summary><strong>D. Sketsa dari interval domain dan titik batas</strong></summary>
+
+**Catatan:** Setelah domain fungsi akar-rasional diketahui, sketsa harus mencerminkan interval yang benar-benar ada: titik radikand nol dapat menjadi ujung tertutup, akar di penyebut menjadi titik terbuka, dan interval yang terpisah tidak boleh disambungkan. Aturan aljabar menentukan letak batas tanpa perlu menaksir melalui turunan.
+
+**Brief:**
+- **Tujuan:** Pembaca membuat sketsa awal fungsi akar-rasional yang konsisten dengan domain dan batasnya.
+- **Poin bahasan:** tandai setiap interval domain lebih dulu; ujung radikand nol termasuk bila tidak ada penyebut yang turut nol; titik penyebut nol selalu terbuka; grafik tidak ditarik melintasi interval yang tidak termasuk domain; hitung satu atau dua nilai sah pada tiap komponen untuk menentukan bagian kurva; titik yang tidak terdefinisi tidak diisi hanya karena bentuk yang disederhanakan memiliki nilai di sana; sketsa menunjukkan informasi yang diketahui dan tidak menyatakan bentuk yang belum dibuktikan.
+- **Definisi & notasi:** komponen interval domain; ujung tertutup; titik terlarang.
+- **Rumus & prosedur:** domain → batas terbuka/tertutup → titik nilai sah → sketsa tiap komponen terpisah → cek tanda radikand.
+- **Contoh & latihan:** sketsa domain f(x)=√((x−1)/(x+2)) dengan x=1 tertutup dan x=−2 terlarang; sketsa domain 1/√(x²−4) pada dua interval; tandai mengapa grafik tidak mengisi x=2 pada 1/(√(x−2)−1).
+- **Batas & asumsi:** sketsa kualitatif tanpa turunan atau limit; titik tambahan dihitung hanya di domain.
+- **Keterkaitan:** menerapkan konvensi grafik Bab 3 dan klasifikasi titik domain Bab 6.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan domain dan sketsa akar-rasional</strong></summary>
+
+**Catatan:** Lima soal terakhir memaksa pemilihan syarat yang tepat untuk akar di pembilang, akar di penyebut, serta komposisi bertingkat. Solusi lengkap menyebut interval dan alasan setiap ujung terbuka atau tertutup sebelum dibuat sketsa.
+
+**Brief:**
+- **Tujuan:** Pembaca menggabungkan analisis domain, tabel tanda, dan sketsa untuk fungsi akar-rasional.
+- **Poin bahasan:** tulis syarat radikand dan penyebut; buat tabel tanda untuk radikand pecahan; tentukan interval domain; tandai ujung termasuk atau terlarang; ambil nilai uji hanya di domain; sketsa komponen satu per satu tanpa menyambung celah.
+- **Definisi & notasi:** seluruh perangkat Bab 19; kriteria selesai: domain final dan status batas tercantum.
+- **Rumus & prosedur:** klasifikasikan bentuk → tetapkan syarat ≥0 atau >0 → tabel tanda → interval → batas → sketsa.
+- **Contoh & latihan:** lima butir: (1) domain √((x−2)/(x+1)); (2) domain 1/√(x²−9); (3) domain √(1/(x−4)); (4) domain 1/(√x−2); (5) buat sketsa domain dan titik ujung fungsi pada butir pertama tanpa menghubungkan dua komponennya.
+- **Batas & asumsi:** semua fungsi real; tidak ada perluasan domain setelah penyederhanaan.
+- **Keterkaitan:** menutup keluarga akar-rasional dan merangkum domain Buku 06.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 20: Sintesis fungsi aljabar</strong></summary>
+
+**Catatan:** Bab terakhir merangkai pertanyaan yang selalu datang bersama saat sebuah fungsi dianalisis: di mana ia terdefinisi, bagaimana bentuk gambarnya, bagaimana ia disusun atau dibalik, dan apa yang terjadi ketika dibandingkan dengan fungsi lain. Tujuannya bukan memperkenalkan operasi baru, melainkan menunjukkan urutan kerja yang konsisten dan batas kesimpulan yang dapat dibuat dari data.
+
+<details>
+<summary><strong>A. Menetapkan domain sebelum menghitung</strong></summary>
+
+**Catatan:** Setiap analisis dimulai dengan domain, bukan setelah rumus selesai dimanipulasi. Aturan pecahan, akar, domain eksplisit, dan komposisi menghasilkan syarat yang berbeda; daftar dan irisan syarat mencegah solusi palsu serta membuat setiap nilai fungsi yang dihitung sah.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun domain fungsi aljabar gabungan sebelum mengevaluasi, menggambar, atau membaliknya.
+- **Poin bahasan:** polinomial tidak menambah larangan alami; pecahan mengeluarkan nol penyebut; akar genap mensyaratkan radikand ≥0; akar di penyebut mengubah syarat menjadi >0; komposisi menambah syarat bahwa keluaran fungsi dalam berada di domain fungsi luar; domain eksplisit diiris dengan domain alami; pencoretan tidak memulihkan titik yang sudah dilarang.
+- **Definisi & notasi:** domain alami; domain eksplisit; irisan syarat.
+- **Rumus & prosedur:** daftar semua pembatas → selesaikan masing-masing → ambil irisan → tulis domain final sebelum substitusi.
+- **Contoh & latihan:** tentukan domain p(x)=√((x−1)/(x+2)); tentukan domain q(x)=1/(√(x−2)−1); untuk r(x)=√(x²−4) dengan syarat soal x≤3, tulis irisan domain dan jangan menghapus batas eksplisit.
+- **Batas & asumsi:** bilangan real; semua pembatas yang dinyatakan soal tetap berlaku.
+- **Keterkaitan:** merangkum Bab 2, 10D, 15C, dan 19.
+
+</details>
+
+<details>
+<summary><strong>B. Membaca grafik dari aturan dan data</strong></summary>
+
+**Catatan:** Grafik dibangun dengan informasi yang memang tersedia: domain dan rentang, titik potong, arah ujung untuk polinomial, transformasi, serta batas akar atau pecahan. Bila data tidak cukup untuk menentukan titik ekstrem atau bentuk di seluruh daerah, sketsa harus menandai ketidakpastian itu alih-alih menambahkan fitur rekaan.
+
+**Brief:**
+- **Tujuan:** Pembaca menyusun sketsa dan simpulan grafik dengan membedakan informasi pasti dari perkiraan.
+- **Poin bahasan:** plot titik yang sah dalam domain; tandai akar, potong-y bila 0 di domain, titik terbuka, dan interval terpisah; gunakan transformasi untuk menggeser atau memantulkan grafik induk; untuk polinomial, sertakan arah ujung dan multiplicitas akar; untuk radikal, pertahankan daerah radikand yang sah; uji grafik dengan beberapa nilai yang dihitung; jangan menyimpulkan lokasi puncak dari data yang belum memadai.
+- **Definisi & notasi:** titik kunci; sketsa terikat data; informasi yang belum ditentukan.
+- **Rumus & prosedur:** domain → titik batas dan nol → arah/transformasi → nilai pendukung → sketsa → audit terhadap aturan.
+- **Contoh & latihan:** sketsa y=(x−2)²−3 dengan puncak dan potong sumbu; sketsa y=−(x+1)³(x−2)² dengan arah ujung dan perilaku akar; sketsa y=√((x−1)/(x+2)) dengan dua komponen domain; tulis satu simpulan yang dapat dipastikan dari tiap sketsa dan satu yang belum dapat dipastikan.
+- **Batas & asumsi:** tanpa limit, turunan, atau analisis fungsi kompleks; skala gambar dinyatakan.
+- **Keterkaitan:** menggabungkan Bab 3–9 dan Bab 18–19.
+
+</details>
+
+<details>
+<summary><strong>C. Komposisi dan invers pada satu rangkaian</strong></summary>
+
+**Catatan:** Rangkaian komposisi dapat dianalisis dan dibalik dengan urutan yang jelas: tentukan domain komposisi, hitung aturan gabungan, periksa satu-satu pada domain yang dipilih, lalu tukar masukan-hasil untuk mencari invers. Invers hanya berlaku pada rentang komposisi dan seluruh pemeriksaan dilakukan pada daerah tersebut.
+
+**Brief:**
+- **Tujuan:** Pembaca menentukan domain, rumus, dan invers dari komposisi fungsi aljabar satu-satu.
+- **Poin bahasan:** untuk h=f∘g, D_h={x∈D_g:g(x)∈D_f}; jika f dan g satu-satu pada daerahnya, h juga satu-satu; (f∘g)⁻¹=g⁻¹∘f⁻¹ pada rentang h; domain invers adalah rentang h; verifikasi dengan dua komposisi pada domain masing-masing; bila salah satu fungsi tidak satu-satu, pilih pembatasan domain sebelum menggunakan rumus invers komposisi.
+- **Definisi & notasi:** komposisi satu-satu; domain komposisi; invers komposisi.
+- **Rumus & prosedur:** tetapkan D_h → bentuk h → uji satu-satu → balik urutan mesin → tukar domain/rentang → verifikasi.
+- **Contoh & latihan:** f(u)=√u dan g(x)=3x−1: tentukan domain h=f∘g, rumus h, rentang, dan inversnya; periksa bahwa h⁻¹(h(x))=x pada domain h; jelaskan mengapa pembatasan x≥1/3 menentukan domain invers.
+- **Batas & asumsi:** fungsi real; akar utama; syarat satu-satu dinyatakan sebelum invers.
+- **Keterkaitan:** merangkum Bab 10, 12–14, dan 19C.
+
+</details>
+
+<details>
+<summary><strong>D. Membandingkan fungsi dan mengaudit solusi</strong></summary>
+
+**Catatan:** Sebelum jawaban akhir diterima, masukan solusi harus lolos domain kedua fungsi, nilai kedua sisi harus sama untuk titik potong, dan interval pertidaksamaan harus sesuai tabel tanda. Audit balik ini menangkap kandidat yang muncul karena penguadratan, penyebut yang dicoret, atau titik batas yang keliru ditutup.
+
+**Brief:**
+- **Tujuan:** Pembaca mengaudit penyelesaian persamaan atau pertidaksamaan fungsi dengan pemeriksaan domain dan substitusi balik.
+- **Poin bahasan:** persamaan f=g: substitusi setiap kandidat ke kedua sisi; pertidaksamaan: periksa tanda pada setiap komponen selang; akar hasil penguadratan harus memenuhi persamaan awal; titik penyebut nol tidak boleh menjadi solusi; titik sama pada grafik harus menghasilkan y yang sama; interval tertutup hanya pada akar yang termasuk domain dan dibolehkan oleh tanda tidak ketat.
+- **Definisi & notasi:** kandidat; solusi sah; audit substitusi balik.
+- **Rumus & prosedur:** calon solusi → cek domain → substitusi pada persamaan awal → cek titik batas → tulis himpunan solusi.
+- **Contoh & latihan:** audit solusi √(x+2)=x yang memberi kandidat 2 dan −1; audit domain dan jawaban (x²−1)/(x−1)=x+1; untuk x/(x−2)>0, pastikan x=0 dikeluarkan oleh pertidaksamaan ketat dan x=2 oleh domain.
+- **Batas & asumsi:** pemeriksaan dilakukan pada fungsi asal, bukan hanya bentuk yang sudah disederhanakan.
+- **Keterkaitan:** mengikat domain Bab 2, akar Bab 8, titik potong Bab 16, dan tanda Bab 17.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif penutup</strong></summary>
+
+**Catatan:** Lima tugas akhir menguji apakah pembaca dapat memilih alat yang sesuai untuk satu fungsi atau sepasang fungsi, lalu menjelaskan mengapa setiap langkah sah. Jawaban yang lengkap menggabungkan rumus, domain, representasi grafik, dan verifikasi tanpa keluar ke analisis transenden atau kalkulus.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian tugas fungsi aljabar dengan domain, grafik, komposisi, invers, dan perbandingan yang konsisten.
+- **Poin bahasan:** mulai dari domain; tentukan representasi yang diminta; gunakan operasi fungsi atau komposisi sesuai susunan; periksa satu-satu sebelum invers; cari persamaan selisih untuk titik potong atau tanda; verifikasi seluruh kandidat pada fungsi asal; simpulkan hanya hal yang ditentukan oleh data.
+- **Definisi & notasi:** seluruh perangkat Buku 06; kriteria selesai: setiap klaim memiliki syarat dan pemeriksaan yang sesuai.
+- **Rumus & prosedur:** domain → aturan/nilai → grafik atau komposisi → invers/perbandingan → audit → simpulan.
+- **Contoh & latihan:** lima tugas: (1) untuk f(x)=√(3x−1), tulis domain, rentang, invers, dan domain invers; (2) untuk g(x)=x²−4x, ubah ke bentuk puncak dan tentukan akar serta daerah g≤0; (3) untuk h(x)=√((x−1)/(x+2)), tentukan domain, nilai h(1), dan apakah h(x)=1 mempunyai solusi; (4) untuk p(x)=1/(x−2) dan q(x)=0, tentukan titik potong atau buktikan tidak ada; (5) untuk F(x)=√(3x−1), G(x)=2x+1, tentukan domain F∘G dan rumusnya; buktikan komposisi satu-satu, lalu cari inversnya beserta domain invers.
+- **Batas & asumsi:** seluruh fungsi bernilai real; eksponen-logaritma transenden, kalkulus, dan analisis fungsi kompleks tidak termasuk.
+- **Keterkaitan:** menutup Buku 06 dan Rumpun 01 Aljabar Elementer.
 
 </details>
 </details>
