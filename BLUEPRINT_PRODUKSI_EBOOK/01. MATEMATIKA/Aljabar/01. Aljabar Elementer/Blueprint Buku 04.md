@@ -203,3 +203,175 @@
 
 </details>
 </details>
+
+<details>
+<summary><strong>Bab 3: Linear berkurung dan berpecahan</strong></summary>
+
+**Catatan:** Bab ini menambah dua rintangan pada linear: kurung berlapis dan pecahan konstanta. Keduanya ditangani dengan teknik yang sudah dikenal — sebar tanda dan kali persekutuan — tetapi masing-masing membawa pertanyaan tanda tersendiri: sebaran negatif pada kurung menyebar ke suku (bukan membalik tanda pertidaksamaan), sementara persekutuan penyebut selalu positif sehingga tanda pertidaksamaan pasti aman.
+
+<details>
+<summary><strong>A. Sebar tanda pada kurung: dua makna yang berbeda</strong></summary>
+
+**Catatan:** Peringatan paling penting bab ini: −(a − b) menjadi −a + b (sebar tanda ke suku) sementara tanda pertidaksamaan TIDAK ikut berbalik — keduanya sering tertukar karena sama-sama menyentuh tanda negatif; subbab menanam pemisahan tegas antara sebaran di dalam ekspresi dengan pengalian dua sisi.
+
+**Brief:**
+- **Tujuan:** Pembaca membuka kurung bertanda negatif di dalam pertidaksamaan tanpa keliru membalik tanda pertidaksamaannya.
+- **Poin bahasan:** sebaran: −(x − 5) = −x + 5 (berlaku di dalam ekspresi); pembalikan: hanya saat MENGALIH dua sisi dengan negatif (Bab 1E); mengapa keduanya berbeda (satu operasi di dalam, satu operasi pada sisi); kasus kesalahan klasik: membalik tanda ketika hanya membuka kurung; langkah berikutnya tetap langkah baku biasa.
+- **Definisi & notasi:** sebar tanda — menyebar faktor/penanda ke seluruh suku kurung; pembalikan tanda — operasi pada dua sisi; dua istilah tidak boleh tertukar.
+- **Rumus & prosedur:** rumus: −(b − c) = −b + c; prosedur: sebarkan → gabungkan suku sejenis → langkah baku (percabangan hanya saat membagi koefisien).
+- **Contoh & latihan:** selesaikan −(x − 4) > 2 dengan dua cara tulisan (buka dulu; atau alih seluruh ke kiri) dan buktikan solusinya sama; −2(x + 3) ≤ 5 − x; 4 − (2x − 1) < 3x.
+- **Batas & asumsi:** kurung isi linear; pembalikan tanda tetap hanya untuk pengalihan negatif.
+- **Keterkaitan:** penajaman Bab 2D dengan peringatan khas.
+
+</details>
+
+<details>
+<summary><strong>B. Pecahan konstanta: persekutuan yang pasti positif</strong></summary>
+
+**Catatan:** Pecahan dengan penyebut bilangan murni ternyata aman sejak awal: persekutuannya bisa dipilih positif, dan sekali pengali positif terpilih, aturan tanda tetap dari Bab 1D berlaku utuh tanpa pembalikan — keamanan yang justru tidak dimiliki penyebut berisi variabel.
+
+**Brief:**
+- **Tujuan:** Pembaca menghilangkan pecahan konstanta dari pertidaksamaan linear dengan pengali positif yang tepat.
+- **Poin bahasan:** memilih persekutuan positif (KPK bertanda positif); mengalih dua sisi → tanda tetap (Bab 1D); hasil berupa bentuk tanpa pecahan → langkah baku; alternatif: kalikan tiap suku dengan penyebut; mengapa penyebut negatif tidak pernah dipilih.
+- **Definisi & notasi:** persekutuan positif — kelipatan penyebut yang selalu bilangan positif; pilihan aman yang menghindari pembalikan.
+- **Rumus & prosedur:** prosedur: tentukan penyebut-penyebut → pilih persekutuan POSITIF → kalikan dua sisi → buka sebaran → langkah baku → tulis rentang.
+- **Contoh & latihan:** selesaikan x/3 + x/4 < 2; (2x − 1)/5 ≥ x; 2 − x/2 > (x + 1)/3 — tandai pengali positif tiap butir.
+- **Batas & asumsi:** penyebut bilangan ≠ 0; penyebut bervariabel → Bab 8.
+- **Keterkaitan:** memakai aturan aman Bab 1D.
+
+</details>
+
+<details>
+<summary><strong>C. Beberapa pecahan dalam satu pertidaksamaan</strong></summary>
+
+**Catatan:** Ketika tiga pecahan bersanding, urutan pekerjaan dipilih dari kepraktisan: persekutuan sekali jalan lebih hemat daripada memecah tiga kali — subbab membandingkan kedua jalur lalu menetapkan satu urutan baku, supaya catatan kerja tetap terbaca saat diperiksa ulang.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan pertidaksamaan linear multi-pecahan dengan urutan langkah yang efisien dan tertulis.
+- **Poin bahasan:** jalur 1: kalikan dua sisi dengan persekutuan sekali jalan; jalur 2: ubah seluruh suku menjadi pecahan berpenyebut sama lalu samakan pembilang (untuk ketidaksetaraan perlu kehati-hatian: samakan pembilang hanya bila penyebut positif — di sini penyebut konstanta positif, aman); pilih jalur 1 sebagai baku; sebaran pengali ke semua suku; langkah baku setelahnya.
+- **Definisi & notasi:** persekutuan lengkap — kelipatan semua penyebut dalam satu pertidaksamaan.
+- **Rumus & prosedur:** prosedur: identifikasi semua penyebut → persekutuan positif → kalikan dua sisi → sebarkan → gabungkan → percabangan saat bagi koefisien.
+- **Contoh & latihan:** selesaikan x/2 − x/3 + 1/6 ≤ 1; 1/2 x + 2/3 > 5/6 x − 1; (x + 1)/2 − (x − 1)/3 ≥ 0.
+- **Batas & asumsi:** seluruh penyebut bilangan; pecahan variabel → Bab 8.
+- **Keterkaitan:** pendalaman Bab 3B.
+
+</details>
+
+<details>
+<summary><strong>D. Kasus tepi: langkah yang berakhir 0 ⋛ c</strong></summary>
+
+**Catatan:** Seperti pada persamaan, pertidaksamaan linear bisa berakhir aneh: 0 < 7, 0 ≥ 0, atau 0 > 0 — bukan keliru berhitung melainkan jawaban yang harus dibaca apa adanya: benar untuk semua nilai, atau tidak benar untuk nilai mana pun; subbab menetapkan pembacaan keempat tanda pada nol sebagai tabel kecil yang dihafal sekali dan dipakai selamanya.
+
+**Brief:**
+- **Tujuan:** Pembaca menafsirkan langkah terakhir 0 ⋛ c dan menyimpulkan solusi "semua nilai" atau "tanpa penyelesaian" dengan benar.
+- **Poin bahasan:** membaca keempat tanda ketika ruas kiri 0 dan kanan bilangan tetap: 0 < c (positif) benar; 0 ≤ 0 benar; 0 > 0 salah; 0 < 0 salah; konsekuensi: identitas (semua nilai) vs kontradiksi (hampa); mengapa kasus ini justru tanda bahwa bentuk sudah tergarap rapi; menulis solusi "semua bilangan real".
+- **Definisi & notasi:** hasil identitas — pertidaksamaan benar seluruh domain; hasil hampa — himpunan penyelesaian kosong; tabel pembacaan 0 ⋛ c.
+- **Rumus & prosedur:** prosedur: jalankan langkah baku → baca bentuk akhir → bila variabel hilang → pakai tabel pembacaan → tulis "semua nilai" / "tanpa penyelesaian" / rentang biasa.
+- **Contoh & latihan:** tentukan status: 0 ≥ 0; 0 < −1; 0 ≤ 5; lalu selesaikan dan klasifikasikan: 3x + 2 > 3x + 7; 2(x − 1) ≤ 2x − 2; 4x − 4 ≥ 4x − 4.
+- **Batas & asumsi:** kesimpulan hanya setelah bentuk rapi; jangan menyimpulkan dari bentuk awal yang belum dibuka.
+- **Keterkaitan:** analog langsung Buku 03 Bab 2E pada konteks ketidaksetaraan.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan integratif linear berlapis</strong></summary>
+
+**Catatan:** Bab ditutup dengan lima butir campuran yang menggabungkan sebaran negatif, pecahan konstanta, dan kasus tepi — satu rangkaian yang memaksa pembaca membedakan tiga jenis tanda sekaligus: tanda di dalam kurung, tanda pertidaksamaan, dan tanda pada pembagian akhir.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian linear berlapis dengan pemisahan tiga jenis tanda yang konsisten dan hasil teruji.
+- **Poin bahasan:** urutan kerja tetap: buka → persekutuan → kumpulkan → bagi (percabangan) → baca status akhir; kasus 0 ⋛ c di tengah rangkaian; penulisan tiga wujud; uji titik untuk tiap rentang; menandai status ketat.
+- **Definisi & notasi:** seluruh perangkat Bab 1–3; tiga jenis tanda sebagai pengingat kerja.
+- **Rumus & prosedur:** prosedur per butir: petakan rintangan → jalankan urutan baku → baca status → tulis → uji.
+- **Contoh & latihan:** lima butir: −(3x − 2)/2 ≥ 4; 2(x − 1)/3 − x/2 < 1; −(2 − 5x) < 3x − 8; (4x + 6)/3 ≤ (2x − 1)/2; 5x − 2 ≥ 5x + 3 (statusnya apa).
+- **Batas & asumsi:** seluruh penyebut bilangan; hasil tetap rentang real; kasus hampa/all ditulis lengkap.
+- **Keterkaitan:** menutup linear; Bab 4 memakainya pada situasi rentang.
+
+</details>
+</details>
+
+<details>
+<summary><strong>Bab 4: Menerjemahkan situasi ke rentang penyelesaian</strong></summary>
+
+**Catatan:** Bab ini membalik pekerjaan buku sebelumnya: dari kalimat sehari-hari dibuat pertidaksamaan, dan dari pertidaksamaan dijawab kembali ke kalimat — dengan kosakata yang sedikit lebih kaya daripada persamaan: "sekurang-kurangnya", "tidak lebih dari", dan "antara" semuanya memetakan ke tanda yang berbeda, dan satu frasa yang salah terjemah menggeser seluruh rentang jawaban.
+
+<details>
+<summary><strong>A. Peta kata ke tanda ketidaksetaraan</strong></summary>
+
+**Catatan:** Kosakata rentang dipasang sebagai peta dua arah: frasa komparatif sehari-hari dipasangkan dengan empat tanda, termasuk dua yang paling sering tertukar — "tidak kurang dari" berarti ≥ (bukan >), dan "lebih dari" tanpa "sama dengan" tetap ketat; peta ini menjadi rujukan selama seluruh bab.
+
+**Brief:**
+- **Tujuan:** Pembaca memetakan frasa situasional ke tanda ketidaksetaraan yang tepat.
+- **Poin bahasan:** "lebih besar dari" → >; "kurang dari" → <; "sekurang-kurangnya / tidak kurang dari / minimal" → ≥; "paling banyak / tidak lebih dari / maksimum" → ≤; "antara a dan b" → dua batas (rantai); membedakan "lebih dari 5" (6, 7, …) dari "tidak kurang dari 5" (5, 6, …); membaca frasa ganda "lebih dari tetapi kurang dari" → rentang terbuka dua sisi.
+- **Definisi & notasi:** peta kata–tanda; frasa rentang ganda — dua syarat dalam satu kalimat.
+- **Rumus & prosedur:** prosedur: tandai frasa kunci → pasangkan tanda → tetapkan variabel beserta artinya → tulis pertidaksamaan.
+- **Contoh & latihan:** tulis sebagai pertidaksamaan (x = bilangan yang dimaksud): "paling sedikit 12"; "tidak lebih dari 8"; "lebih dari 20 tetapi kurang dari 35"; "hasil bagi tidak kurang dari 3".
+- **Batas & asumsi:** tanpa tanda "sama dengan" implisit dari konteks; frasa pembanding dua variabel tidak diangkat.
+- **Keterkaitan:** paralel peta kata Buku 03 Bab 4A, kini empat tanda.
+
+</details>
+
+<details>
+<summary><strong>B. Dari situasi satu syarat ke pertidaksamaan</strong></summary>
+
+**Catatan:** Struktur soal satu syarat dibongkar seperti pada persamaan — namakan variabel, tulis pertidaksamaan, selesaikan — hanya keputusan akhirnya berbeda: jawaban bukan satu angka melainkan rentang yang diuji kembali ke situasi aslinya sebelum ditulis dengan bahasa soal.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan situasi satu syarat dari penamaan variabel sampai jawaban kalimat berbasis rentang.
+- **Poin bahasan:** langkah nol: namakan variabel beserta satuan; menulis pertidaksamaan dengan tanda tepat (Bab 4A); menyelesaikan (Bab 2–3); mengembalikan rentang ke bahasa soal ("berarti bilangan yang boleh adalah …"); pemeriksaan titik uji dalam rentang terhadap situasi.
+- **Definisi & notasi:** situasi satu syarat — kalimat dengan satu batas keputusan; tidak ada istilah baru selain langkah nol Buku 03.
+- **Rumus & prosedur:** prosedur 5 langkah: namakan → tulis pertidaksamaan → selesaikan → uji titik dalam rentang → jawab kalimat.
+- **Contoh & latihan:** "hasil perkalian bilangan dengan 3 lebih kecil dari 20" → selesaikan dan tulis kalimat akhir; "sebuah bilangan ditambah 5 tidak kurang dari 12" → rentang + kalimat.
+- **Batas & asumsi:** satu syarat; dua syarat → subbab berikutnya.
+- **Keterkaitan:** memakai mesin linear Bab 2–3.
+
+</details>
+
+<details>
+<summary><strong>C. Dua syarat: rentang terjepit dan rantai</strong></summary>
+
+**Catatan:** Frasa "antara" membawa dua batas sekaligus — dua pertidaksamaan yang berjalan bersama; subbab memperkenalkan rantai a < x < b sebagai cara ringkas menulis keduanya sekaligus, sekaligus menjadi pintu masuk konsep sistem pertidaksamaan yang dibangun penuh di Bab 13.
+
+**Brief:**
+- **Tujuan:** Pembaca mengubah situasi dua syarat menjadi rantai pertidaksamaan lalu menyelesaikannya.
+- **Poin bahasan:** "antara a dan b" → a < x < b (atau ≤ bila batas ikut); menyelesaikan dua batas secara terpisah lalu menggabungkan (irisan pertama); menulis solusi sebagai satu rantai; status ketat tiap ujung dibaca dari frasa asli ("paling banyak" → ujung ikut); memeriksa titik di dalam rantai.
+- **Definisi & notasi:** rantai pertidaksamaan — dua ketidaksetaraan bertulis satu baris; irisan dua batas — rentang yang memenuhi keduanya.
+- **Rumus & prosedur:** prosedur: pisahkan menjadi dua pertidaksamaan → selesaikan masing-masing → gabungkan (ambil bagian yang memenuhi dua-duanya) → tulis rantai → uji titik tengah.
+- **Contoh & latihan:** tulis dan selesaikan: "lebih dari 5 dan tidak lebih dari 12"; "paling sedikit 3 dan kurang dari 10"; "antara −4 dan 2, termasuk batasnya" — tulis tiga wujud solusi akhir.
+- **Batas & asumsi:** dua batas variabel yang sama; dua variabel berbeda tidak diangkat.
+- **Keterkaitan:** prakonsep sistem Bab 13.
+
+</details>
+
+<details>
+<summary><strong>D. Saringan konteks: bilangan bulat, batas alami</strong></summary>
+
+**Catatan:** Situasi nyata sering menambah syarat yang tidak tertulis dalam pertidaksamaannya: jumlah barang tidak mungkin pecahan, umur tidak negatif, kuota berhenti di bilangan bulat — saringan konteks diperkenalkan sebagai lapis kedua setelah rentang aljabar ditemukan, lengkap dengan kebiasaan menulis ulang solusi sebagai daftar nilai bila konteksnya diskrit.
+
+**Brief:**
+- **Tujuan:** Pembaca menyaring rentang aljabar dengan syarat konteks dan menulis ulang solusi sesuai jenisnya.
+- **Poin bahasan:** syarat konteks tertulis vs tersirat (positif, bulat, wajar); irisan rentang aljabar dengan syarat konteks; menulis solusi diskrit sebagai daftar {…} bukan rentang; kasus seluruh rentang gugur konteks → situasi tak mungkin; perbedaan "rentang jawaban aljabar" dari "jawaban situasi".
+- **Definisi & notasi:** saringan konteks — penyaring setelah rentang aljabar; solusi diskrit — daftar nilai bulat terpilih dari rentang.
+- **Rumus & prosedur:** prosedur: selesaikan rentang → daftar syarat konteks → irisan → tulis (rentang real / daftar bulat / himpunan kosong) → jawab kalimat.
+- **Contoh & latihan:** "paling sedikit 3 dan paling banyak 10" dengan konteks jumlah barang → tulis daftar; rentang aljabar −2 < x < 5 dengan konteks bilangan bulat → daftar lengkap; bilangan positif yang tidak lebih dari 4,5 → daftar.
+- **Batas & asumsi:** konteks dibaca dari kalimat soal, bukan aturan umum baku; penulisan daftar hanya bila konteks diskrit.
+- **Keterkaitan:** memakai Bab 4B–C; menyejajarkan dengan pemeriksaan konteks Buku 03 Bab 4D.
+
+</details>
+
+<details>
+<summary><strong>E. Latihan rangkap model rentang</strong></summary>
+
+**Catatan:** Bab ditutup dengan rangkaian lima soal campuran: dari situasi satu syarat, dua syarat berantai, sampai yang wajib disaring konteks — satu ujian mini bagian aplikasi linear yang memastikan peta kata, penulisan rantai, dan saringan akhir sudah menyatu sebelum bentuk kuadrat masuk.
+
+**Brief:**
+- **Tujuan:** Pembaca menyelesaikan rangkaian situasi rentang dengan rangkaian langkah lengkap dan jawaban kontekstual yang benar.
+- **Poin bahasan:** rangkaian lima langkah + saringan konteks bila ada; campuran frasa: "sekurang-kurangnya", "antara", "paling banyak"; menulis tiga wujud untuk rentang dan daftar untuk diskrit; pemeriksaan: apakah titik batas ikut sesuai bahasa soal; jawaban akhir sebagai kalimat.
+- **Definisi & notasi:** seluruh perangkat Bab 4; kriteria selesai: pertidaksamaan benar + rentang + saringan + kalimat jawaban.
+- **Rumus & prosedur:** prosedur: baca sampai paham → namakan → tulis (pisahkan dua syarat bila ada) → selesaikan → saring konteks → jawab.
+- **Contoh & latihan:** tiga soal campuran: (1) bilangan yang dikalikan 4 lalu dikurangi 2 hasilnya paling sedikit 10 → tulis rentang + contoh tiga nilai jawaban; (2) "lebih dari 15 tetapi kurang dari 25" untuk bilangan bulat → daftar; (3) "hasil bagi bilangan dengan 4 tidak lebih dari 3" + bilangan positif → rentang akhir.
+- **Batas & asumsi:** seluruh soal dapat diterjemahkan ke pertidaksamaan linear; situasi kuadrat → dirujuk setelah bab kuadrat (Bab 5–6).
+- **Keterkaitan:** menutup bagian linear aplikatif; Bab 5 membuka pertidaksamaan kuadrat.
+
+</details>
+</details>
