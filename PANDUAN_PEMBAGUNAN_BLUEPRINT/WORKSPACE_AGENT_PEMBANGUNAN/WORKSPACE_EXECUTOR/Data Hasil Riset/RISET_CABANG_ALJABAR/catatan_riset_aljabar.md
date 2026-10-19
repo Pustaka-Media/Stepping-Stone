@@ -40,3 +40,14 @@ Level: **S1 GLOBAL (KDP EN + Play ID/EN)**. Aturan Operator: tanpa asumsi — fa
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `variabel, ekspresi, polinomial, persamaan, pertidaksamaan, matriks...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://math.illinois.edu/resources/department-resources/syllabus-math-500 — `hasil_pencarian_tercatat`
+- **S2** — https://math.virginia.edu/graduate/docs/Syllabus%20for%20Algebra%20General%20Exam%201%20-%20update%202023.pdf — `PERLU VERIFIKASI`
+- **S3** — https://www.math.ugm.ac.id/kurikulum-s1-matematika/ — `PERLU VERIFIKASI`
+- **S4** — https://math.ui.ac.id/wp-content/uploads/sites/334/2025/03/Kurikulum_2016_S1_Mat_f2-1.pdf — `PERLU VERIFIKASI`
+- **S5** — https://www2.math.uu.se/~khf/dachs.pdf — `hasil_pencarian_tercatat`
+- **S6** — https://www.math.northwestern.edu/graduate/prelims/algebra-syllabus.html — `PERLU VERIFIKASI`

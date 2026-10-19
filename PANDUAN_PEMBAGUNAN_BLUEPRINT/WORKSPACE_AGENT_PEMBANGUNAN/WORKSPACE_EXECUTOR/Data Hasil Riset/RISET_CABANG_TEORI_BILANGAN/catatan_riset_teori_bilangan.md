@@ -39,3 +39,13 @@ Level: **S1 GLOBAL (KDP EN/ID) — klasik ke modern**. Aturan Operator: tanpa as
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `keterbagian, prima, komposit, Faktorisasi prima, FPB, KPK...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/lecture-notes/ — `hasil_pencarian_tercatat`
+- **S2** — https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/ — `hasil_pencarian_tercatat`
+- **S3** — https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/cbd5d6e2ae7f4a92bba252a47031a89d_MIT18_781S12_lec1.pdf — `hasil_pencarian_tercatat`
+- **S4** — https://math.mit.edu/~dav/781info.pdf — `PERLU VERIFIKASI`
+- **S5** — https://www.merlot.org/merlot/viewMaterial.htm?id=883807 — `PERLU VERIFIKASI`

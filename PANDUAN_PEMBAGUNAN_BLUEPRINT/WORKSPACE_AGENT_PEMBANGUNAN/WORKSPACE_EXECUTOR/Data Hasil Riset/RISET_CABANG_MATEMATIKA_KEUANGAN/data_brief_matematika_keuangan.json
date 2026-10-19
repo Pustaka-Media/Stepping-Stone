@@ -6,33 +6,44 @@
   "level_kunci": "S1 Terapan (KDP EN/ID)",
   "posisi": "Nilai waktu uang — bunga → anuitas → pinjaman → obligasi/saham → portofolio → derivatif pengantar; penghubung Matematika Terapan & Statistika",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 30 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 30 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://www.soa.org/education/exam-req/edu-exam-fm-detail",
-   "ambilan": "SOA FM: interest, annuities, loans, bonds, duration, immunization"
+   "url": "https://www.soa.org/globalassets/assets/files/edu/2026/syllabi/2026-06-exam-fm-syllabus.pdf",
+   "ambilan": "SOA FM June2026: annuities (immediate/due/perpetuity, arithmetic/geometric), loans (outstanding balance), bonds, general cash flows, immunization (Redington/full), determinants of interest — 6 topik S1",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://www.actuaries.org.uk/studying/prepare-your-exams/cs1",
-   "ambilan": "IFoA CS1: cashflow, yield, term structure (ringkas S1)"
+   "url": "https://analystprep.com/blog/soa-exam-fm-financial-mathematics/",
+   "ambilan": "AnalystPrep FM Guide: Time value 5-15%, Annuities 20-30%, Loans/Bonds 15-25%, Immunization & ALM 15-20% — bobot terverifikasi",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://math.ui.ac.id/aktuaria/",
-   "ambilan": "UI Aktuaria: bunga majemuk, anuitas, amortisasi, obligasi"
+   "url": "https://careeremployer.com/test-prep/study-guides/actuarial-exam-fm-study-guide",
+   "ambilan": "CareerEmployer FM: interest/discount v=1/(1+i), d=i/(1+i), annuity-immediate vs due ä=a(1+i), Macaulay vs modified duration — rumus inti S1",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://www.math.itb.ac.id/akt/matematika-keuangan/",
-   "ambilan": "ITB MA3231: pasar modal, CAPM pengantar, opsi binomial (S1)"
+   "url": "https://www.soa.org/49bcf8/globalassets/assets/files/edu/2023/fall/syllabi/2023-10-exam-fm-syllabus.pdf",
+   "ambilan": "SOA FM Oct2023: learning outcomes — define annuity-immediate/due, present value calculations, duration/convexity, cash flow matching — validasi silang",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://www.khanacademy.org/economics-finance-domain/core-finance",
-   "ambilan": "Khan Finance: time value, NPV, IRR, bonds, stocks (intuisi)"
+   "url": "https://www.math.itb.ac.id/akt/matematika-keuangan/",
+   "ambilan": "ITB Aktuaria MA3231: pasar modal, obligasi, CAPM pengantar, opsi binomial S1 — posisi lokal ID untuk Keuangan",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -414,6 +425,33 @@
    "id": "C2",
    "topik": "Ekonometrika deret waktu lanjut",
    "status": "→ Statistika 08"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://www.soa.org/education/exam-req/edu-exam-fm-detail",
+   "ambilan": "SOA FM: interest, annuities, loans, bonds, duration, immunization"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.actuaries.org.uk/studying/prepare-your-exams/cs1",
+   "ambilan": "IFoA CS1: cashflow, yield, term structure (ringkas S1)"
+  },
+  {
+   "id": "S3",
+   "url": "https://math.ui.ac.id/aktuaria/",
+   "ambilan": "UI Aktuaria: bunga majemuk, anuitas, amortisasi, obligasi"
+  },
+  {
+   "id": "S4",
+   "url": "https://www.math.itb.ac.id/akt/matematika-keuangan/",
+   "ambilan": "ITB MA3231: pasar modal, CAPM pengantar, opsi binomial (S1)"
+  },
+  {
+   "id": "S5",
+   "url": "https://www.khanacademy.org/economics-finance-domain/core-finance",
+   "ambilan": "Khan Finance: time value, NPV, IRR, bonds, stocks (intuisi)"
   }
  ]
 }

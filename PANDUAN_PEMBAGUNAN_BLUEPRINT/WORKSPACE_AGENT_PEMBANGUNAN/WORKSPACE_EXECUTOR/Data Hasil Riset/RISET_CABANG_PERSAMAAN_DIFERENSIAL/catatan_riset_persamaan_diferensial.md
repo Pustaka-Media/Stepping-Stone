@@ -41,3 +41,13 @@ Level: **S1 GLOBAL (KDP EN/ID)**. Aturan Operator: tanpa asumsi — fakta bertan
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `ODE, PDE, orde, linear, homogen, Wronskian...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/syllabus/ — `hasil_pencarian_tercatat`
+- **S2** — https://math.mit.edu/~dyatlov/18.03/ — `hasil_pencarian_tercatat`
+- **S3** — https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/lecture-notes/ — `hasil_pencarian_tercatat`
+- **S4** — https://math.mit.edu/~dunkel/Teach/18.03/2018_CourseNotes.pdf — `PERLU VERIFIKASI`
+- **S5** — https://ocw-origin.odl.mit.edu/courses/mathematics/18-03sc-differential-equations-fall-2011/syllabus/ — `PERLU VERIFIKASI`

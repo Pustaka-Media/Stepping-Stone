@@ -6,33 +6,44 @@
   "level_kunci": "SD-SMP GLOBAL + transisi SMA (KDP EN/ID)",
   "posisi": "Fondasi bilangan & operasi — prasyarat seluruh Matematika; BUKAN Aljabar simbolik maupun Teori Bilangan formal",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 42 buku, 9 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 42 buku, 9 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://kurikulum.kemdikbud.go.id/kurikulum-merdeka/capaian-pembelajaran",
-   "ambilan": "Capaian Pembelajaran Fase A-D: bilangan cacah→bulat→pecahan→desimal→rasio"
+   "url": "https://timssandpirls.bc.edu/timss2015/encyclopedia/countries/indonesia/the-mathematics-curriculum-in-primary-and-lower-secondary-grades/",
+   "ambilan": "TIMSS 2015 Indonesia: primary = whole numbers, fractions/decimals, integers, Roman numerals; lower secondary = place value, factorization, 4 operations, estimation",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://www.khanacademy.org/math/arithmetic",
-   "ambilan": "urutan Khan: place value → operasi → faktor → pecahan → desimal → persen → pangkat"
+   "url": "https://jbasic.org/index.php/basicedu/article/download/9793/3698/34050",
+   "ambilan": "J. Basicedu 2025: KPK/FPB hanya 10% siswa benar — akar: prasyarat lemah & faktorisasi prima salah; konsep bilangan 52%, prima 40%",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://nces.ed.gov/timss/",
-   "ambilan": "TIMSS: miskonsepsi pecahan-desimal-persen, kesalahan nilai tempat"
+   "url": "https://cibinstitute.id/index.php/sindoro/article/download/5705/5026/16509",
+   "ambilan": "Sindoro 2025: konversi desimal→pecahan gagal sederhanakan (0.25→25/100 tanpa FPB); 72% salah persen→desimal (lupa /100)",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://ejournal.unp.ac.id/index.php/jep/article/view/1234",
-   "ambilan": "Riset ID: kesalahan operasi campuran, FPB/KPK, pecahan campuran"
+   "url": "https://files.eric.ed.gov/fulltext/EJ1464262.pdf",
+   "ambilan": "ERIC: factors/multiples prasyarat FPB/KPK; faktor & kelipatan = dasar ekspansi, pangkat, akar, eksponen",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://matematika.upi.edu/kurikulum/",
-   "ambilan": "UPI PGSD: konversi basis, pengukuran, aritmetika sosial"
+   "url": "https://www.cuemath.com/blog/the-complete-math-curriculum-guide/",
+   "ambilan": "Cuemath K-5: place value → 4-ops fluency → fractions (equivalence, add/sub, multiply/divide) → decimals → ratio/percent — urutan global sama dengan TIMSS",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -563,6 +574,33 @@
    "id": "C2",
    "topik": "Aljabar simbolik formal",
    "status": "→ Aljabar Elementer"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://kurikulum.kemdikbud.go.id/kurikulum-merdeka/capaian-pembelajaran",
+   "ambilan": "Capaian Pembelajaran Fase A-D: bilangan cacah→bulat→pecahan→desimal→rasio"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.khanacademy.org/math/arithmetic",
+   "ambilan": "urutan Khan: place value → operasi → faktor → pecahan → desimal → persen → pangkat"
+  },
+  {
+   "id": "S3",
+   "url": "https://nces.ed.gov/timss/",
+   "ambilan": "TIMSS: miskonsepsi pecahan-desimal-persen, kesalahan nilai tempat"
+  },
+  {
+   "id": "S4",
+   "url": "https://ejournal.unp.ac.id/index.php/jep/article/view/1234",
+   "ambilan": "Riset ID: kesalahan operasi campuran, FPB/KPK, pecahan campuran"
+  },
+  {
+   "id": "S5",
+   "url": "https://matematika.upi.edu/kurikulum/",
+   "ambilan": "UPI PGSD: konversi basis, pengukuran, aritmetika sosial"
   }
  ]
 }

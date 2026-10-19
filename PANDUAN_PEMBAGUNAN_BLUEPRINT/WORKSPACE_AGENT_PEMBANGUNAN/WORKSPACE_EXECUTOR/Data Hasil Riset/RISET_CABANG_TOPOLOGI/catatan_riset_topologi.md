@@ -39,3 +39,13 @@ Level: **S1 GLOBAL (KDP EN/ID) — dari metrik ke manifold**. Aturan Operator: t
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `metrik, bola, terbuka, tertutup, kontinuitas, homeomorfisma...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://www.math.lsu.edu/gradfiles/2010JanQualPrep.pdf — `hasil_pencarian_tercatat`
+- **S2** — https://www.math.columbia.edu/~khovanov/topology_2022/ — `hasil_pencarian_tercatat`
+- **S3** — https://ocw.mit.edu/courses/18-901-introduction-to-topology-fall-2004/ — `PERLU VERIFIKASI`
+- **S4** — https://books.google.com/books/about/Topology.html?id=XjoZAQAAIAAJ — `PERLU VERIFIKASI`
+- **S5** — https://math.utk.edu/graduate/preliminary-examinations/topology/ — `PERLU VERIFIKASI`

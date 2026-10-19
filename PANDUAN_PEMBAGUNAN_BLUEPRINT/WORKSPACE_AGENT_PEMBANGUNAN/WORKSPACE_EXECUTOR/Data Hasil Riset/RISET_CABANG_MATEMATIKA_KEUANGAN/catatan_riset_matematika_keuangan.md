@@ -35,3 +35,13 @@ Level: **S1 Terapan (KDP EN/ID)**. Aturan Operator: tanpa asumsi — fakta berta
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `bunga sederhana, bunga majemuk, diskonto, anuitas, amortisasi, sinking fund...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://www.soa.org/globalassets/assets/files/edu/2026/syllabi/2026-06-exam-fm-syllabus.pdf — `hasil_pencarian_tercatat`
+- **S2** — https://analystprep.com/blog/soa-exam-fm-financial-mathematics/ — `hasil_pencarian_tercatat`
+- **S3** — https://careeremployer.com/test-prep/study-guides/actuarial-exam-fm-study-guide — `PERLU VERIFIKASI`
+- **S4** — https://www.soa.org/49bcf8/globalassets/assets/files/edu/2023/fall/syllabi/2023-10-exam-fm-syllabus.pdf — `PERLU VERIFIKASI`
+- **S5** — https://www.math.itb.ac.id/akt/matematika-keuangan/ — `PERLU VERIFIKASI`

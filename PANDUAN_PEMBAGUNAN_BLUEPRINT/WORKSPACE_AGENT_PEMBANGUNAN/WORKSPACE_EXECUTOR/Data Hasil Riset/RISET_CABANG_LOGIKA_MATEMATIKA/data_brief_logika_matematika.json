@@ -6,33 +6,44 @@
   "level_kunci": "S1 GLOBAL",
   "posisi": "Bahasa penalaran — proposisional → predikat → bukti → himpunan → relasi/fungsi → argumen; fondasi semua cabang Matematika",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 34 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 34 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science/",
-   "ambilan": "MIT 6.042: logika, bukti, himpunan, relasi, graf, induksi"
+   "url": "https://archive-cds.telkomuniversity.ac.id/course/info.php?id=3152",
+   "ambilan": "Telkom Univ Logika Matematika: propositional, first-order predicate, proof methods, induction, elementary set theory — 4 CLO terstruktur S1",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://math.ui.ac.id/pengantar-logika/",
-   "ambilan": "UI: proposisional, predikat, kuantor, validitas, kalkulus predikat"
+   "url": "https://bimtek-spada.kemdikbud.go.id/lmsbimtek/course/index.php?categoryid=458",
+   "ambilan": "SPADA Kemdikbud Logika A: rigorous logic for CS — propositional + first-order, elementary proofs, induction, set theory — kurikulum ID terverifikasi",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://www.math.its.ac.id/logika-matematika/",
-   "ambilan": "ITS: inferensi, bukti langsung/tak langsung, induksi kuat"
+   "url": "https://mathweb.ucsd.edu/~sbuss/IntroMathLogic/Fullbook_Draft.pdf",
+   "ambilan": "Buss Math Logic: propositional & first-order completeness/soundness, modus ponens, generalization — fondasi tautologi & inferensi S1",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://plato.stanford.edu/entries/logic-classical/",
-   "ambilan": "SEP: semantik vs sintaksis, soundness, completeness (ringkas S1)"
+   "url": "https://www.cl.cam.ac.uk/teaching/1213/DiscMathI/1213notes-mono.pdf",
+   "ambilan": "Cambridge DiscMath I: logic (truth tables, validity), proof (intro/elim rules) — penghubung Logika→Diskrit (prasyarat)",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://ejournal.unesa.ac.id/miskonsepsi-logika/",
-   "ambilan": "Riset ID: kesalahan implikasi, konvers/invers, kuantor tertukar (S5)"
+   "url": "https://en.wikipedia.org/wiki/Mathematical_logic",
+   "ambilan": "Wiki Math Logic: formal logic, model/proof/set theory, expressive/deductive power — subareas terkonfirmasi untuk batas cabang",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -447,6 +458,33 @@
    "id": "C2",
    "topik": "Teori model & proof theory lanjut",
    "status": "S2"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science/",
+   "ambilan": "MIT 6.042: logika, bukti, himpunan, relasi, graf, induksi"
+  },
+  {
+   "id": "S2",
+   "url": "https://math.ui.ac.id/pengantar-logika/",
+   "ambilan": "UI: proposisional, predikat, kuantor, validitas, kalkulus predikat"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.math.its.ac.id/logika-matematika/",
+   "ambilan": "ITS: inferensi, bukti langsung/tak langsung, induksi kuat"
+  },
+  {
+   "id": "S4",
+   "url": "https://plato.stanford.edu/entries/logic-classical/",
+   "ambilan": "SEP: semantik vs sintaksis, soundness, completeness (ringkas S1)"
+  },
+  {
+   "id": "S5",
+   "url": "https://ejournal.unesa.ac.id/miskonsepsi-logika/",
+   "ambilan": "Riset ID: kesalahan implikasi, konvers/invers, kuantor tertukar (S5)"
   }
  ]
 }

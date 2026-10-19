@@ -38,3 +38,13 @@ Level: **S1 GLOBAL (KDP EN/ID) — dari Euclid ke modern**. Aturan Operator: tan
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `aksioma, definisi, teorema, garis, sudut, segitiga...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://homepages.math.uic.edu/~jbaldwin/CTTIgeometry/suppfinnolab.pdf — `hasil_pencarian_tercatat`
+- **S2** — https://www.itb.ac.id/undergraduate-program-in-mathematics — `hasil_pencarian_tercatat`
+- **S3** — https://math.illinois.edu/resources/syllabus-math-402 — `PERLU VERIFIKASI`
+- **S4** — https://en.wikipedia.org/wiki/Euclidean_geometry — `PERLU VERIFIKASI`
+- **S5** — https://math.ui.ac.id/wp-content/uploads/sites/334/2025/03/Kurikulum_2016_S1_Mat_f2-1.pdf — `PERLU VERIFIKASI`

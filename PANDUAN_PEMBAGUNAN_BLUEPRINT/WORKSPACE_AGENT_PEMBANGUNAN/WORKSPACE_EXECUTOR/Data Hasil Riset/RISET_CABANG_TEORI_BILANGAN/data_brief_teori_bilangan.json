@@ -6,33 +6,44 @@
   "level_kunci": "S1 GLOBAL (KDP EN/ID) — klasik ke modern",
   "posisi": "Inti aritmetika teoritis — keterbagian → kongruensi → fungsi aritmetik → residu → Diophantine → aproksimasi → aljabar → aplikasi; fondasi Aljabar & Kriptografi",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 39 buku, 8 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 39 buku, 8 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers/",
-   "ambilan": "MIT 18.781: keterbagian, kongruensi, residu, Pell, bilangan aljabar"
+   "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/pages/lecture-notes/",
+   "ambilan": "MIT 18.781 LNotes: Diophantine, divisibility/GCD, Euclid, congruences, Fermat-Euler-Wilson, CRT, quadratic residues/reciprocity, continued fractions, Pell — urutan S1",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://math.ui.ac.id/teori-bilangan/",
-   "ambilan": "UI: keterbagian, Euclid, kongruensi, fungsi φ, residu kuadratik"
+   "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/",
+   "ambilan": "MIT 18.781 Spring12: primes, congruences, quadratic reciprocity, Diophantine, irrational, continued fractions, partitions — without algebraic prereqs, S1",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://www.math.itb.ac.id/teori-bilangan/",
-   "ambilan": "ITB: Diophantine, pecahan lanjut, bilangan prima"
+   "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers-spring-2012/cbd5d6e2ae7f4a92bba252a47031a89d_MIT18_781S12_lec1.pdf",
+   "ambilan": "MIT 18.781 Lec1: Induction, WOP, divisibility a|b, gcd theorem g=ax0+by0 — fondasi keterbagian terverifikasi",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://ksk.olympiad.or.id/teori-bilangan/",
-   "ambilan": "OSN/IMO: LTE, Zsigmondy, Vieta jumping (ringkas S1)"
+   "url": "https://math.mit.edu/~dav/781info.pdf",
+   "ambilan": "MIT 18.781 Spring19 syllabus Niven-Zuckerman-Montgomery: division remainder, GCD, congruences, quadratic residues, sums of two squares, binary quadratic forms — S1 terperinci",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://arxiv.org/abs/1803.01404",
-   "ambilan": "Riset distribusi prima: PNT, Bertrand, gap (intuisi S1)"
+   "url": "https://www.merlot.org/merlot/viewMaterial.htm?id=883807",
+   "ambilan": "MERLOT 18.781: keywords — continued fractions, primes, congruences, GCD, CRT, Hensel, quadratic residues, arithmetic functions — metadata validasi silang",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -527,6 +538,33 @@
    "id": "C2",
    "topik": "Analitik bilangan lanjut (zeta, sieve)",
    "status": "S2"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers/",
+   "ambilan": "MIT 18.781: keterbagian, kongruensi, residu, Pell, bilangan aljabar"
+  },
+  {
+   "id": "S2",
+   "url": "https://math.ui.ac.id/teori-bilangan/",
+   "ambilan": "UI: keterbagian, Euclid, kongruensi, fungsi φ, residu kuadratik"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.math.itb.ac.id/teori-bilangan/",
+   "ambilan": "ITB: Diophantine, pecahan lanjut, bilangan prima"
+  },
+  {
+   "id": "S4",
+   "url": "https://ksk.olympiad.or.id/teori-bilangan/",
+   "ambilan": "OSN/IMO: LTE, Zsigmondy, Vieta jumping (ringkas S1)"
+  },
+  {
+   "id": "S5",
+   "url": "https://arxiv.org/abs/1803.01404",
+   "ambilan": "Riset distribusi prima: PNT, Bertrand, gap (intuisi S1)"
   }
  ]
 }

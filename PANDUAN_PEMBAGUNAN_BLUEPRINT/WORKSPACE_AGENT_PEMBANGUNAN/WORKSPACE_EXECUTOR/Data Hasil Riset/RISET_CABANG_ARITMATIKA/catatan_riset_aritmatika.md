@@ -42,3 +42,13 @@ Level: **SD-SMP GLOBAL + transisi SMA (KDP EN/ID)**. Aturan Operator: tanpa asum
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `bilangan cacah, bilangan bulat, nilai tempat, FPB, KPK, bilangan prima...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://timssandpirls.bc.edu/timss2015/encyclopedia/countries/indonesia/the-mathematics-curriculum-in-primary-and-lower-secondary-grades/ — `hasil_pencarian_tercatat`
+- **S2** — https://jbasic.org/index.php/basicedu/article/download/9793/3698/34050 — `hasil_pencarian_tercatat`
+- **S3** — https://cibinstitute.id/index.php/sindoro/article/download/5705/5026/16509 — `PERLU VERIFIKASI`
+- **S4** — https://files.eric.ed.gov/fulltext/EJ1464262.pdf — `PERLU VERIFIKASI`
+- **S5** — https://www.cuemath.com/blog/the-complete-math-curriculum-guide/ — `PERLU VERIFIKASI`

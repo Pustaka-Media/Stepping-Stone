@@ -6,33 +6,44 @@
   "level_kunci": "S1 Terapan (KDP EN/ID)",
   "posisi": "Pemodelan — fondasi → pertumbuhan → optimasi alokasi → jaringan/proyek → antrean/simulasi → keputusan/permainan; inti OR/OM di S1",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 40 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 40 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/15-053-optimization-methods/",
-   "ambilan": "MIT 15.053: linear programming, simplex, dualitas, jaringan, integer"
+   "url": "https://www.pctiltd.com/course/operational-research.html",
+   "ambilan": "PCTI OR: Unit2-4 LPP (formulation, graphical, simplex), Unit8 PERT/CPM, Unit9 Queueing (Kendall, single/multi channel) — struktur OR S1 terverifikasi",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://www.informs.org/Explore/Operations-Research",
-   "ambilan": "INFORMS: model OR — antrean, inventori, simulasi, keputusan"
+   "url": "https://wikieducator.org/M.C.A._Semester_III:_Operations_Research",
+   "ambilan": "WikiEducator MCA OR: LPP simplex, dual, transportation (Vogel), PERT/CPM arrow network, game theory — urutan S1 GLOBAL",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://math.itb.ac.id/riset-operasi/",
-   "ambilan": "ITB MA3051: program linear, transportasi, jaringan, PERT-CPM"
+   "url": "https://www.slideshare.net/slideshow/operations-research-60958212/60958212",
+   "ambilan": "Slideshare OR Outline: LP construction→graphical→simplex→sensitivity→network (MST, shortest, max flow, CPM) — validasi model deterministik",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://math.ui.ac.id/model-matematika/",
-   "ambilan": "UI: pertumbuhan, kompartemen, stabilitas ODE"
+   "url": "https://dokumen.pub/operations-research-9780070669024-0070669023.html",
+   "ambilan": "Hillier Taha OR: M/M/1 queue (Poisson arrival, exponential service), EOQ, simulation — konfirmasi distribusi Poisson/eksponensial untuk antrean",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes/",
-   "ambilan": "MIT 15.070: Markov, queueing pengantar (M/M/1)"
+   "url": "https://ocw.mit.edu/courses/15-053-optimization-methods/",
+   "ambilan": "MIT 15.053 Optimization: linear programming, duality, network flows, integer programming — penghubung ke Ilmu Komputer",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -488,6 +499,33 @@
    "id": "C2",
    "topik": "Optimasi nonlinier besar & metaheuristik",
    "status": "→ Ilmu Komputer"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/15-053-optimization-methods/",
+   "ambilan": "MIT 15.053: linear programming, simplex, dualitas, jaringan, integer"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.informs.org/Explore/Operations-Research",
+   "ambilan": "INFORMS: model OR — antrean, inventori, simulasi, keputusan"
+  },
+  {
+   "id": "S3",
+   "url": "https://math.itb.ac.id/riset-operasi/",
+   "ambilan": "ITB MA3051: program linear, transportasi, jaringan, PERT-CPM"
+  },
+  {
+   "id": "S4",
+   "url": "https://math.ui.ac.id/model-matematika/",
+   "ambilan": "UI: pertumbuhan, kompartemen, stabilitas ODE"
+  },
+  {
+   "id": "S5",
+   "url": "https://ocw.mit.edu/courses/15-070j-advanced-stochastic-processes/",
+   "ambilan": "MIT 15.070: Markov, queueing pengantar (M/M/1)"
   }
  ]
 }

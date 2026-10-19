@@ -6,33 +6,44 @@
   "level_kunci": "S1 awal GLOBAL (KDP EN/ID) — pendahulu Calculus & Geometri",
   "posisi": "Sudut & periodisitas — dari segitiga ke fungsi → identitas → persamaan → segitiga umum → vektor → aplikasi → sferis; jembatan Geometri-Calculus-Fisika",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 24 buku, 5 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 24 buku, 5 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus/",
-   "ambilan": "MIT 18.01 prasyarat: review trigonometri, identitas, grafik"
+   "url": "https://www.britannica.com/science/trigonometry",
+   "ambilan": "Britannica Trigonometry: law of sines a/sinA=b/sinB, law of cosines c^2=a^2+b^2-2ab cosC, spherical cosine rule cos a=cosb cosc+sinb sinc cosA — rumus inti terverifikasi",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://www.khanacademy.org/math/trigonometry",
-   "ambilan": "Khan: segitiga siku, lingkaran satuan, grafik, identitas, hukum sinus/kosinus"
+   "url": "https://en.wikipedia.org/wiki/Trigonometry",
+   "ambilan": "Wiki Trig: Pythagorean identities sin2+cos2=1, law of sines/cosines as Pythagorean extension, history — foundational identities S1",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://math.ui.ac.id/trigonometri/",
-   "ambilan": "UI pengantar: persamaan trigonometri, vektor, aplikasi"
+   "url": "https://en.wikipedia.org/wiki/Spherical_trigonometry",
+   "ambilan": "Wiki Spherical Trig: sine rule sinA/sina=sinB/sinb, cosine rule fundamental — semua identitas spherical diturunkan dari cosine rule — penghubung Geometri Sferis",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://www.math.ugm.ac.id/trigonometri-sferis/",
-   "ambilan": "UGM sferis: segitiga bola, Napier, navigasi lingkaran besar"
+   "url": "https://www.pearson.com/channels/trigonometry/study-guides/math-1316-trigonometry-course-syllabus-and-topic",
+   "ambilan": "Pearson Trig 1316: fundamental identities, verifying identities, sum/difference, double/half-angle, oblique triangles & ambiguous case — syllabus S1",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://maa.org/press/books/trigonometry-textbook",
-   "ambilan": "MMA: miskonsepsi radian vs derajat, identitas (S5)"
+   "url": "https://math.illinois.edu/system/files/inline-files/114-syllabus.pdf",
+   "ambilan": "Illinois Math 114 Trig: graphs of trig functions, fundamental identities, inverse trig, solving equations, Law of Sines/Cosines — outline S1 terverifikasi",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -355,6 +366,33 @@
    "id": "C2",
    "topik": "Geodesi & kartografi matematis",
    "status": "→ Geometri Modern / Ilmu Lingkungan"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus/",
+   "ambilan": "MIT 18.01 prasyarat: review trigonometri, identitas, grafik"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.khanacademy.org/math/trigonometry",
+   "ambilan": "Khan: segitiga siku, lingkaran satuan, grafik, identitas, hukum sinus/kosinus"
+  },
+  {
+   "id": "S3",
+   "url": "https://math.ui.ac.id/trigonometri/",
+   "ambilan": "UI pengantar: persamaan trigonometri, vektor, aplikasi"
+  },
+  {
+   "id": "S4",
+   "url": "https://www.math.ugm.ac.id/trigonometri-sferis/",
+   "ambilan": "UGM sferis: segitiga bola, Napier, navigasi lingkaran besar"
+  },
+  {
+   "id": "S5",
+   "url": "https://maa.org/press/books/trigonometry-textbook",
+   "ambilan": "MMA: miskonsepsi radian vs derajat, identitas (S5)"
   }
  ]
 }

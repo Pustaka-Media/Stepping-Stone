@@ -35,3 +35,13 @@ Level: **S1 GLOBAL**. Aturan Operator: tanpa asumsi — fakta bertanda sumber.
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `proposisi, konjungsi, disjungsi, implikasi, ekuivalensi, tautologi...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://archive-cds.telkomuniversity.ac.id/course/info.php?id=3152 — `hasil_pencarian_tercatat`
+- **S2** — https://bimtek-spada.kemdikbud.go.id/lmsbimtek/course/index.php?categoryid=458 — `hasil_pencarian_tercatat`
+- **S3** — https://mathweb.ucsd.edu/~sbuss/IntroMathLogic/Fullbook_Draft.pdf — `PERLU VERIFIKASI`
+- **S4** — https://www.cl.cam.ac.uk/teaching/1213/DiscMathI/1213notes-mono.pdf — `PERLU VERIFIKASI`
+- **S5** — https://en.wikipedia.org/wiki/Mathematical_logic — `PERLU VERIFIKASI`

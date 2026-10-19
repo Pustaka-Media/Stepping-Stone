@@ -6,33 +6,44 @@
   "level_kunci": "S1 GLOBAL (KDP EN/ID)",
   "posisi": "Inti analisis: limit → turunan → integral → multivariabel → vektor → deret; prasyarat: Aljabar & Trigonometri; penghubung ke PD & Matematika Terapan",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 40 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 40 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus/",
-   "ambilan": "MIT 18.01: limit, turunan, aplikasi, integral, teknik, deret"
+   "url": "https://math.mit.edu/academics/undergrad/first/calculus.html",
+   "ambilan": "MIT 18.01/18.02: 18.01 = differentiation & integration one variable; 18.02 = vectors, partial diff, multiple integrals, line/surface integrals, Green/Gauss/Stokes",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus/",
-   "ambilan": "MIT 18.02: parsial, gradien, Lagrange, integral lipat, vektor, Green-Stoke-Gauss"
+   "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/syllabus/",
+   "ambilan": "MIT 18.02SC syllabus: vectors & matrices → partial derivatives (gradient, Lagrange) → double/triple integrals → vector calculus in 2-3 space — struktur S1 GLOBAL",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://matematika.itb.ac.id/kurikulum-s1/",
-   "ambilan": "ITB Kalkulus I-II + Kalkulus Peubah Banyak—urutan fungsi→limit→turunan→integral→multivariabel"
+   "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/",
+   "ambilan": "MIT 18.02 Fall07: parametric curves, partial derivatives, double/triple integrals, vector calculus — konfirmasi urutan prasyarat→diferensial→integral→vektor",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://math.ui.ac.id/kurikulum-s1-matematika/",
-   "ambilan": "UI Kalkulus I-II, Analisis Real I pengantar rigor epsilon-delta"
+   "url": "https://math.mit.edu/documents/18.01_syllabus.pdf",
+   "ambilan": "MIT 18.01 Fall23: Part 1 integrals & derivatives as language; setup integrals, derivatives meaning & applications — fondasi S1",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
    "url": "https://www.stewartcalculus.com/",
-   "ambilan": "Stewart: struktur buku 8 ed.—prasyarat, limit, turunan, aplikasi, integral, teknik, deret, vektor"
+   "ambilan": "Stewart Calculus 8e: functions→limits→derivatives→applications→integrals→techniques→series→vectors (prasyarat Aljabar & Trigonometri) — struktur buku global",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -497,6 +508,33 @@
    "id": "C2",
    "topik": "Analisis fungsional penuh",
    "status": "S2, di luar lock"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus/",
+   "ambilan": "MIT 18.01: limit, turunan, aplikasi, integral, teknik, deret"
+  },
+  {
+   "id": "S2",
+   "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus/",
+   "ambilan": "MIT 18.02: parsial, gradien, Lagrange, integral lipat, vektor, Green-Stoke-Gauss"
+  },
+  {
+   "id": "S3",
+   "url": "https://matematika.itb.ac.id/kurikulum-s1/",
+   "ambilan": "ITB Kalkulus I-II + Kalkulus Peubah Banyak—urutan fungsi→limit→turunan→integral→multivariabel"
+  },
+  {
+   "id": "S4",
+   "url": "https://math.ui.ac.id/kurikulum-s1-matematika/",
+   "ambilan": "UI Kalkulus I-II, Analisis Real I pengantar rigor epsilon-delta"
+  },
+  {
+   "id": "S5",
+   "url": "https://www.stewartcalculus.com/",
+   "ambilan": "Stewart: struktur buku 8 ed.—prasyarat, limit, turunan, aplikasi, integral, teknik, deret, vektor"
   }
  ]
 }

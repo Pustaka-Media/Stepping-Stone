@@ -6,33 +6,44 @@
   "level_kunci": "S1 GLOBAL (KDP EN/ID) — dari Euclid ke modern",
   "posisi": "Bahasa bentuk & ruang — aksiomatis → datar → analitik → ruang → transformasi → modern → olimpiade; penghubung ke Topologi & Aljabar",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 30 buku, 7 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 30 buku, 7 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus/",
-   "ambilan": "geometri analitik & vektor sebagai prasyarat kalkulus"
+   "url": "https://homepages.math.uic.edu/~jbaldwin/CTTIgeometry/suppfinnolab.pdf",
+   "ambilan": "UIC Baldwin: 3 axiom systems (Euclid/Hilbert/Birkhoff), synthetic vs analytic proof, Hilbert bi-interpretation Euclid↔ordered fields — fondasi aksiomatis S1",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://math.ui.ac.id/kurikulum/",
-   "ambilan": "UI Geometri I-II: Euclid, analitik, transformasi, bola"
+   "url": "https://www.itb.ac.id/undergraduate-program-in-mathematics",
+   "ambilan": "ITB Math Undergrad: Analysis & Geometry group — modeling training, 5 expertise groups — posisi Geometri dalam kurikulum ID",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://www.maa.org/press/books/geometry-revisited-coxeter",
-   "ambilan": "Coxeter: geometri datar klasik, inversi, proyeksi"
+   "url": "https://math.illinois.edu/resources/syllabus-math-402",
+   "ambilan": "Illinois Math 402: Euclid Elements Book I → neutral geometry → parallels 5th postulate → similarity — urutan S1 Euclid→netral→paralel",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://www.math.ugm.ac.id/geometri/",
-   "ambilan": "UGM: geometri Euclid, non-Euclid, diferensial pengantar"
+   "url": "https://en.wikipedia.org/wiki/Euclidean_geometry",
+   "ambilan": "Wiki Euclid: Points/lines/planes, 5 postulates + 5 common notions, Elements 13 books (plane/solid) — ringkasan aksioma terverifikasi",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://artofproblemsolving.com/wiki/index.php/Geometry",
-   "ambilan": "AoPS: teknik olimpiade — power of point, homothety, barycentric"
+   "url": "https://math.ui.ac.id/wp-content/uploads/sites/334/2025/03/Kurikulum_2016_S1_Mat_f2-1.pdf",
+   "ambilan": "UI 2016: Euclid, transformasi linear pada ruang vektor Euclid, aplikasi kuadrat terkecil — jembatan Aljabar-Geometri",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -441,6 +452,33 @@
    "id": "C2",
    "topik": "Geometri aljabar skema",
    "status": "S2"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus/",
+   "ambilan": "geometri analitik & vektor sebagai prasyarat kalkulus"
+  },
+  {
+   "id": "S2",
+   "url": "https://math.ui.ac.id/kurikulum/",
+   "ambilan": "UI Geometri I-II: Euclid, analitik, transformasi, bola"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.maa.org/press/books/geometry-revisited-coxeter",
+   "ambilan": "Coxeter: geometri datar klasik, inversi, proyeksi"
+  },
+  {
+   "id": "S4",
+   "url": "https://www.math.ugm.ac.id/geometri/",
+   "ambilan": "UGM: geometri Euclid, non-Euclid, diferensial pengantar"
+  },
+  {
+   "id": "S5",
+   "url": "https://artofproblemsolving.com/wiki/index.php/Geometry",
+   "ambilan": "AoPS: teknik olimpiade — power of point, homothety, barycentric"
   }
  ]
 }

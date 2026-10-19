@@ -6,33 +6,44 @@
   "level_kunci": "S1 GLOBAL (KDP EN/ID)",
   "posisi": "ODE → PD — keberadaan → orde-tinggi → deret → Laplace → sistem → nonlinier → BVP/Sturm → PDP → aplikasi; poros teknik-fisika",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 41 buku, 9 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 41 buku, 9 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations/",
-   "ambilan": "MIT 18.03: ODE linear, Laplace, sistem, Fourier, BVP"
+   "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/syllabus/",
+   "ambilan": "MIT 18.03 Spring10: 10 Essential Skills — first-order modeling, integrating factors, complex exponentials, second-order constant coeff, Fourier, Laplace, eigenvalues, phase portrait, nonlinear analysis",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://math.itb.ac.id/persamaan-diferensial/",
-   "ambilan": "ITB MA2111/MA2251: ODE & PDP — urutan orde-1→tinggi→sistem→Fourier→PDE"
+   "url": "https://math.mit.edu/~dyatlov/18.03/",
+   "ambilan": "MIT 18.03 Dyatlov 2020: taxonomy ODE (order/linear/homogeneous), harmonic oscillator, Laplace, matrix systems, stability 2x2, autonomous nonlinear — S1 lengkap",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://math.ui.ac.id/pd/",
-   "ambilan": "UI PD: deret, Sturm-Liouville, transformasi, stabilitas"
+   "url": "https://ocw.mit.edu/courses/18-03-differential-equations-spring-2010/pages/lecture-notes/",
+   "ambilan": "MIT 18.03 LNotes: direction fields, existence/uniqueness, numerical methods, linear equations, system response — konfirmasi metode orde-1",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
-   "ambilan": "Paul Lamar: klasifikasikan ODE, metode solving terstruktur"
+   "url": "https://math.mit.edu/~dunkel/Teach/18.03/2018_CourseNotes.pdf",
+   "ambilan": "MIT Dunkel 2018: classification ODE linear vs nonlinear, logistic equation, autonomous systems — contoh pertumbuhan terverifikasi",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S5",
-   "url": "https://www.math.ugm.ac.id/persamaan-diferensial/",
-   "ambilan": "UGM: eksistensi-keunikan Picard, kestabilan Lyapunov"
+   "url": "https://ocw-origin.odl.mit.edu/courses/mathematics/18-03sc-differential-equations-fall-2011/syllabus/",
+   "ambilan": "MIT 18.03SC Fall11: goals — model first-order, direction fields/Euler, critical points/stability, convolution, Laplace, power series — course goals S1",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -555,6 +566,33 @@
    "id": "C2",
    "topik": "Kontrol PDE & numerik large-scale",
    "status": "→ Ilmu Komputer/Teknik"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations/",
+   "ambilan": "MIT 18.03: ODE linear, Laplace, sistem, Fourier, BVP"
+  },
+  {
+   "id": "S2",
+   "url": "https://math.itb.ac.id/persamaan-diferensial/",
+   "ambilan": "ITB MA2111/MA2251: ODE & PDP — urutan orde-1→tinggi→sistem→Fourier→PDE"
+  },
+  {
+   "id": "S3",
+   "url": "https://math.ui.ac.id/pd/",
+   "ambilan": "UI PD: deret, Sturm-Liouville, transformasi, stabilitas"
+  },
+  {
+   "id": "S4",
+   "url": "https://tutorial.math.lamar.edu/Classes/DE/DE.aspx",
+   "ambilan": "Paul Lamar: klasifikasikan ODE, metode solving terstruktur"
+  },
+  {
+   "id": "S5",
+   "url": "https://www.math.ugm.ac.id/persamaan-diferensial/",
+   "ambilan": "UGM: eksistensi-keunikan Picard, kestabilan Lyapunov"
   }
  ]
 }

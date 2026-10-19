@@ -33,3 +33,13 @@ Level: **S1 awal GLOBAL (KDP EN/ID) — pendahulu Calculus & Geometri**. Aturan 
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `radian, derajat, busur, lingkaran satuan, sinus, kosinus...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://www.britannica.com/science/trigonometry — `hasil_pencarian_tercatat`
+- **S2** — https://en.wikipedia.org/wiki/Trigonometry — `PERLU VERIFIKASI`
+- **S3** — https://en.wikipedia.org/wiki/Spherical_trigonometry — `hasil_pencarian_tercatat`
+- **S4** — https://www.pearson.com/channels/trigonometry/study-guides/math-1316-trigonometry-course-syllabus-and-topic — `PERLU VERIFIKASI`
+- **S5** — https://math.illinois.edu/system/files/inline-files/114-syllabus.pdf — `PERLU VERIFIKASI`

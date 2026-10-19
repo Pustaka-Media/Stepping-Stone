@@ -36,3 +36,13 @@ Level: **S1 Terapan (KDP EN/ID)**. Aturan Operator: tanpa asumsi — fakta berta
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `model, peubah keputusan, kendala, fungsi tujuan, program linear, simpleks...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://www.pctiltd.com/course/operational-research.html — `hasil_pencarian_tercatat`
+- **S2** — https://wikieducator.org/M.C.A._Semester_III:_Operations_Research — `hasil_pencarian_tercatat`
+- **S3** — https://www.slideshare.net/slideshow/operations-research-60958212/60958212 — `PERLU VERIFIKASI`
+- **S4** — https://dokumen.pub/operations-research-9780070669024-0070669023.html — `PERLU VERIFIKASI`
+- **S5** — https://ocw.mit.edu/courses/15-053-optimization-methods/ — `PERLU VERIFIKASI`

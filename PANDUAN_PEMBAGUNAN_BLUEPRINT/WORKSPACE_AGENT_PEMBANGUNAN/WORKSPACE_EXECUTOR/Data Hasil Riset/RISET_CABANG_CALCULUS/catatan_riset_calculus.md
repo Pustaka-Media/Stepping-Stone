@@ -36,3 +36,13 @@ Level: **S1 GLOBAL (KDP EN/ID)**. Aturan Operator: tanpa asumsi — fakta bertan
 - Setiap subbab (5–7/bab, 18–24 bab/buku) wajib pakai 8 label Pasal 8; fakta dari `fakta_kunci` masuk ke Poin bahasan/Definisi/Rumus; `kesalahan_umum` wajib jadi satu Brief tersendiri bila relevan.
 - Sumber S1–S5 harus dikutip di Brief (atau [PERLU VERIFIKASI]); jangan klaim tanpa sumber.
 - Istilah baku: `fungsi, limit, kontinuitas, turunan, diferensial, integral tak tentu...` — konsisten di seluruh buku.
+
+## Pembaruan sumber — 2026-10-19
+
+Daftar berikut menggantikan daftar sumber kerja untuk tindak lanjut. Sumber lama disimpan dalam `sumber_sebelum_patch` pada JSON. Hasil pencarian bukan audit halaman penuh; fakta per rumpun belum dipetakan ulang ke sumber baru.
+
+- **S1** — https://math.mit.edu/academics/undergrad/first/calculus.html — `hasil_pencarian_tercatat`
+- **S2** — https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/syllabus/ — `hasil_pencarian_tercatat`
+- **S3** — https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/ — `PERLU VERIFIKASI`
+- **S4** — https://math.mit.edu/documents/18.01_syllabus.pdf — `PERLU VERIFIKASI`
+- **S5** — https://www.stewartcalculus.com/ — `PERLU VERIFIKASI`

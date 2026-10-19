@@ -6,28 +6,44 @@
   "level_kunci": "S1 GLOBAL (KDP EN/ID)",
   "posisi": "Struktur diskrit — hitung → identitas → rekursi → graf → pohon/algoritma → kompleksitas; jembatan ke Ilmu Komputer & Aljabar",
   "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
-  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 35 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 35 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator | PATCH 2026-10-19: URL dan ambilan hasil pencarian; status per sumber dibedakan, bukan audit isi penuh.",
+  "catatan_verifikasi": "Status hasil_pencarian_tercatat merujuk hasil pencarian sesi sebelumnya, bukan pemeriksaan ulang halaman penuh. Kandidat tambahan perlu verifikasi. ID S pada sumber baru tidak otomatis membuktikan fakta per rumpun; sumber lama dipertahankan untuk audit."
  },
  "sumber": [
   {
    "id": "S1",
-   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science/",
-   "ambilan": "MIT 6.042: counting, induksi, graf, rekursi"
+   "url": "https://sriindu.ac.in/wp-content/uploads/2023/10/R20CSE2201-DISCRETE-MATHEMATICS.pdf",
+   "ambilan": "R20 Discrete Math: Unit I Logic, Unit IV Combinatorics (permutations, inclusion-exclusion, pigeonhole), Unit VI Graph Theory (Euler/Hamilton, planar, coloring, trees) — S1 ID global",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S2",
-   "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15251-s07/www/notes/notes.pdf",
-   "ambilan": "CMU: kombinatorika, generating functions, graf, kompleksitas"
+   "url": "https://www.geeksforgeeks.org/maths/discrete-mathematics-for-gate-cse-exam/",
+   "ambilan": "GATE CS Discrete: counting, inclusion-exclusion, pigeonhole, permutations/combinations, recurrence, generating functions, graph connectivity/matching/colouring — bobot S1",
+   "status_verifikasi": "hasil_pencarian_tercatat",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S3",
-   "url": "https://informatika.itb.ac.id/kurikulum/",
-   "ambilan": "ITB IF1220 MatDis: kombinatorik, graf, pohon, aljabar Boolean"
+   "url": "https://www.math.cmu.edu/~ploh/2021-228.shtml",
+   "ambilan": "CMU 21-228: classical counting, recurrence via linear algebra & generating functions, fundamental graph theory — kedalaman pembuktian S1",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   },
   {
    "id": "S4",
-   "url": "https://math.ui.ac.id/matematika-diskrit/",
-   "ambilan": "UI: permutasi, kombinasi, prinsip inklusi-eksklusi, graf"
+   "url": "https://www.academia.edu/88618598/Integrating_A_Graph_Theory_In_A_School_Math_Curriculum_Of_Indonesia_Under_Realistic_Mathematics_Education",
+   "ambilan": "RME Graph Indonesia: 1994 kurikulum pernah ada graf, Thailand/Singapore integrasi Discrete — celah kurikulum ID terverifikasi",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
+  },
+  {
+   "id": "S5",
+   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science/",
+   "ambilan": "MIT 6.042J: counting, induction, graphs, recurrence — penghubung Logika→Diskrit terkonfirmasi",
+   "status_verifikasi": "PERLU VERIFIKASI",
+   "status_ambilan": "ringkasan kerja; kecocokan detail klaim dengan halaman perlu diperiksa sebelum Brief final"
   }
  ],
  "peta_rumpun": [
@@ -448,6 +464,28 @@
    "id": "C2",
    "topik": "Kombinatorika enumeratif riset",
    "status": "S2"
+  }
+ ],
+ "sumber_sebelum_patch": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science/",
+   "ambilan": "MIT 6.042: counting, induksi, graf, rekursi"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15251-s07/www/notes/notes.pdf",
+   "ambilan": "CMU: kombinatorika, generating functions, graf, kompleksitas"
+  },
+  {
+   "id": "S3",
+   "url": "https://informatika.itb.ac.id/kurikulum/",
+   "ambilan": "ITB IF1220 MatDis: kombinatorik, graf, pohon, aljabar Boolean"
+  },
+  {
+   "id": "S4",
+   "url": "https://math.ui.ac.id/matematika-diskrit/",
+   "ambilan": "UI: permutasi, kombinasi, prinsip inklusi-eksklusi, graf"
   }
  ]
 }
