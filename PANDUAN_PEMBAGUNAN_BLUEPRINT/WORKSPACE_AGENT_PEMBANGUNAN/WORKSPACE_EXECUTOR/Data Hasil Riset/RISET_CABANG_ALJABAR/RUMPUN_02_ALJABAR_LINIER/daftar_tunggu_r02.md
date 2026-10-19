@@ -1,11 +1,15 @@
 # Daftar tunggu Rumpun 02
 
-## Pembangunan selanjutnya
+## Gerbang persetujuan aktif
+
+Riset Buku 10–11 telah dicatat bersama pada `indeks_riset_buku_10_11.md`. Berhenti/istirahat dan tunggu persetujuan Operator sebelum membangun keduanya atau melanjutkan riset topik berikutnya. Antrean di bawah bukan izin eksekusi.
+
+## Antrean setelah persetujuan
 
 1. Buku 10 — Bilangan Kompleks: riset polar, de Moivre, akar persatuan, cabang fungsi, holomorfi, kontur dan Möbius. Nyatakan prasyarat Calculus untuk bagian analitik; jangan memangkas batas aktual menjadi aljabar kompleks saja.
 2. Buku 11 — Nilai Eigen dan Diagonalisasi: riset syarat medan, multiplisitas, eigenbasis, teorema spektral dan Jordan. Gunakan bekal basis/peta dan inner product Buku 09; hindari perluasan SVD numerik ke buku ini.
 
-Buku 07–09 dibangun dan diuji lokal. Buku 10–11 belum dibangun; identitas dan batasnya tetap di `peta_pembangunan_r02.json`.
+Buku 07–09 dibangun dan diuji lokal. Buku 10–11 sudah mempunyai bekal riset lokal, tetapi belum dibangun; identitas dan batasnya tetap di `peta_pembangunan_r02.json`.
 
 ## Pemeriksaan yang masih menunggu
 

@@ -53,7 +53,11 @@
         "R02-S6",
         "R02-S7"
       ],
-      "prasyarat_khusus": "Calculus: limit, turunan, integral, deret; diperlukan pada bagian analisis kompleks"
+      "prasyarat_khusus": "Calculus: limit, turunan, integral, deret; diperlukan pada bagian analisis kompleks",
+      "status_riset": "dicatat_menunggu_persetujuan_pembangunan",
+      "catatan_riset": "catatan_riset_buku_10.md",
+      "bekal_terstruktur": "bekal_riset_buku_10.json",
+      "izin_membangun": false
     },
     {
       "nomor": 11,
@@ -64,7 +68,11 @@
         "R02-S1",
         "R02-S5"
       ],
-      "prasyarat_khusus": "Aljabar Elementer dan buku terdahulu yang relevan"
+      "prasyarat_khusus": "Aljabar Elementer dan buku terdahulu yang relevan",
+      "status_riset": "dicatat_menunggu_persetujuan_pembangunan",
+      "catatan_riset": "catatan_riset_buku_11.md",
+      "bekal_terstruktur": "bekal_riset_buku_11.json",
+      "izin_membangun": false
     }
   ],
   "keputusan": "Lima judul dan batas dipertahankan. Buku 07–09 dibangun dan diuji lokal, belum audit independen; Buku 10–11 belum dibangun. Buku 10 tetap memuat analisis kompleks dan Möbius."

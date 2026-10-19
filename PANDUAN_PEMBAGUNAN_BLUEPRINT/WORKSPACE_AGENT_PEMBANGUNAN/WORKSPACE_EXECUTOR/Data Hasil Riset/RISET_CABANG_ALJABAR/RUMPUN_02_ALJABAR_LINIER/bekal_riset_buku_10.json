@@ -1,0 +1,179 @@
+{
+  "buku": 10,
+  "status": "riset_dicatat_menunggu_persetujuan_pembangunan",
+  "izin_membangun": false,
+  "topik": [
+    {
+      "id": "B10-T01",
+      "topik": "Aritmetika yang memeriksa hasilnya sendiri",
+      "kelayakan": "Konjugasi menyatukan pembagian dan modulus, bukan hafalan aturan i.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "z conj(z)=|z|²=x²+y²; 1/z=conj(z)/|z|².",
+      "syarat_dan_batas": "Penyebut z≠0; Im(x+iy)=y real.",
+      "ide_contoh_lokal": "(3+4i)/(1+2i)=11/5−(2/5)i; kalikan kembali.",
+      "miskonsepsi": "Modulus bukan x²+y²; |0|=0, bukan positif.",
+      "sumber": [
+        "R02-S27"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T02",
+      "topik": "Polar, Euler, dan pilihan argumen",
+      "kelayakan": "Satu bilangan memiliki banyak argumen tetapi nilai yang sama.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "z=r exp(iθ), θ modulo 2π; exp(i(a+b))=exp(ia)exp(ib).",
+      "syarat_dan_batas": "Argumen hanya untuk z≠0; tetapkan interval Arg utama.",
+      "ide_contoh_lokal": "−1+i: r=√2, Arg=3π/4; arctan(y/x) tanpa kuadran memberi salah.",
+      "miskonsepsi": "Arg(z₁z₂) tidak selalu jumlah dua Arg utama tanpa penyesuaian 2π.",
+      "sumber": [
+        "R02-S27"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T03",
+      "topik": "De Moivre dan semua akar, bukan satu jawaban",
+      "kelayakan": "Memisahkan pangkat bulat dari ekstraksi akar bercabang.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "z_k=R^(1/n) exp(i(φ+2πk)/n), k=0,…,n−1.",
+      "syarat_dan_batas": "R>0 dan n bulat positif; jika w=0 hanya satu akar berbeda yaitu 0.",
+      "ide_contoh_lokal": "Akar z⁴=−16: 2 exp(i(π/4+kπ/2)); substitusikan pangkat keempat.",
+      "miskonsepsi": "Jangan menghilangkan k atau memakai aturan akar real untuk semua kompleks.",
+      "sumber": [
+        "R02-S27"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T04",
+      "topik": "Akar persatuan sebagai penyaring jumlah",
+      "kelayakan": "Keunikan aljabar: jumlah fase saling membatalkan; cocok untuk latihan eksak.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "ζ=exp(2πi/n); Σ(k=0..n−1)ζ^(mk)=n bila n membagi m, selain itu 0.",
+      "syarat_dan_batas": "Turunan lokal dari deret geometri hingga dan daftar akar S27; tidak membangun algoritme FFT.",
+      "ide_contoh_lokal": "n=4,ζ=i: jumlah pangkat m=1 adalah 0 dan m=4 adalah 4.",
+      "miskonsepsi": "Primitif iff gcd(k,n)=1 untuk ζ^k; bukti orde lokal, bukan menganggap setiap akar primitif.",
+      "sumber": [
+        "R02-S27"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T05",
+      "topik": "Logaritma dan pangkat yang memerlukan domain",
+      "kelayakan": "Identitas real tidak dapat dipindahkan tanpa pilihan cabang.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "log z=ln|z|+i(arg z+2πk); cabang Log; z^a=exp(a Log z).",
+      "syarat_dan_batas": "z≠0; cabang analitik pada domain terbuka yang sesuai, misalnya C tanpa sumbu real nonpositif.",
+      "ide_contoh_lokal": "Log((-1)(-1))=0 sedangkan Log(-1)+Log(-1)=2πi jika memakai nilai utama pada bilangan itu.",
+      "miskonsepsi": "Nilai utama pada cut tidak berarti fungsi holomorf melintasi cut; log 0 tak terdefinisi.",
+      "sumber": [
+        "R02-S27",
+        "R02-S28"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T06",
+      "topik": "Turunan kompleks bukan sekadar dua turunan real",
+      "kelayakan": "Konjugasi menjadi jembatan dari Buku 09 real-linear ke kegagalan holomorfi.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "f′(z₀)=lim(h→0)(f(z₀+h)−f(z₀))/h harus sama untuk semua lintasan.",
+      "syarat_dan_batas": "Bedakan terdiferensial pada titik dari holomorf di lingkungan terbuka.",
+      "ide_contoh_lokal": "conj(h)/h memberi 1 pada h real dan −1 pada h imajiner.",
+      "miskonsepsi": "Dua lintasan berbeda menolak limit; dua lintasan sama belum membuktikan limit.",
+      "sumber": [
+        "R02-S28"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T07",
+      "topik": "Cauchy–Riemann dan Jacobian khusus",
+      "kelayakan": "Menghubungkan analisis kompleks dengan matriks perkalian kompleks.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "u_x=v_y, u_y=−v_x; J=[a,−b;b,a] saat f′=a+ib.",
+      "syarat_dan_batas": "CR perlu jika turunan kompleks ada; CR cukup dengan u,v C1 di lingkungan. Bukti cukup dirancang lokal dari diferensiabilitas real.",
+      "ide_contoh_lokal": "f(z)=z²: J=[2x,−2y;2y,2x]; cocokkan 2z.",
+      "miskonsepsi": "CR di satu titik tanpa regularitas tidak cukup untuk klaim holomorf.",
+      "sumber": [
+        "R02-S28"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T08",
+      "topik": "Integral kontur dan informasi dari batas",
+      "kelayakan": "Formula Cauchy membuat nilai interior ditentukan data pada kurva.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "∫γ f(z)dz=∫ f(γ(t))γ′(t)dt; ∮ f(z)/(z−a) dz=2πif(a).",
+      "syarat_dan_batas": "Kurva tertutup sederhana piecewise C1 positif; f holomorf di lingkungan kurva DAN interior; a di dalam. Definisi parametrik diturunkan dari bekal Calculus.",
+      "ide_contoh_lokal": "∮|z|=1 dz/z=2πi; orientasi balik memberi −2πi, padahal 1/z holomorf pada annulus.",
+      "miskonsepsi": "Tidak boleh menyatakan integral nol hanya karena holomorf pada lintasan tanpa interior.",
+      "sumber": [
+        "R02-S30",
+        "R02-S32"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T09",
+      "topik": "Taylor versus Laurent: domain bagian dari jawaban",
+      "kelayakan": "Satu rumus fungsi dapat menghasilkan seri berbeda di annulus berbeda.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "Taylor a_n=f^(n)(a)/n!; Laurent mencakup pangkat negatif pada annulus holomorfi.",
+      "syarat_dan_batas": "Sebut pusat dan daerah konvergensi; klasifikasi lokal pada disk berlubang.",
+      "ide_contoh_lokal": "1/[z(z−1)]=−1/z−1−z−… untuk 0<|z|<1; =Σ(j≥0)z^(−j−2) untuk |z|>1.",
+      "miskonsepsi": "Seri annulus luar tidak boleh dipakai membaca residu lokal di 0.",
+      "sumber": [
+        "R02-S31",
+        "R02-S32"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T10",
+      "topik": "Singularitas dan residu bukan sinonim",
+      "kelayakan": "Membedakan removable, pole dan essential dengan principal part.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "Res(f,a)=koefisien (z−a)^−1; pole sederhana p/q memberi p(a)/q′(a).",
+      "syarat_dan_batas": "p,q holomorf, q(a)=0,q′(a)≠0; p(a)≠0 memastikan benar pole, jika nol cek pembatalan.",
+      "ide_contoh_lokal": "sin z/z removable dengan limit 1; sin z/z² pole sederhana residu 1; exp(1/z) essential.",
+      "miskonsepsi": "Residu nol tidak menyatakan fungsi holomorf: 1/z² pole beresidu nol.",
+      "sumber": [
+        "R02-S31",
+        "R02-S32"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T11",
+      "topik": "Teorema residu dengan hipotesis yang terlihat",
+      "kelayakan": "Menghitung integral melalui data singularitas lokal, bukan parameterisasi panjang.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "∮γ f dz=2πi ΣRes(f,a_j).",
+      "syarat_dan_batas": "Kurva sederhana positif, finitely many isolated singularities interior, tiada singularitas pada kurva, holomorf pada lingkungan sisanya.",
+      "ide_contoh_lokal": "1/[z(z²+1)] pada |z|=2: residu 1,−1/2,−1/2 sehingga integral 0.",
+      "miskonsepsi": "Pole pada kontur tidak boleh langsung dimasukkan; integral principal value bukan topik inti.",
+      "sumber": [
+        "R02-S32"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    },
+    {
+      "id": "B10-T12",
+      "topik": "Möbius: tiga titik, satu peta, dan matriks",
+      "kelayakan": "Bagian khas Buku 10: aturan pecahan linear terhubung komposisi matriks Buku 08.",
+      "status": "layak_diusulkan_bukan_bab_final",
+      "inti_dan_metode": "T(z)=(az+b)/(cz+d), ad−bc≠0; matriks dikalikan skalar tak nol memberi peta sama; komposisi sesuai produk.",
+      "syarat_dan_batas": "Tangani pole/∞ pada bidang diperluas; tiga input dan tiga output masing-masing berbeda. Bukan peta linear V→V Buku 09.",
+      "ide_contoh_lokal": "T(z)=(z−i)/(z+i) mengirim i→0,0→−1,∞→1, setengah-bidang atas ke disk; invers z=i(1+w)/(1−w).",
+      "miskonsepsi": "Conformal lokal perlu f′≠0; citra sumbu real berhingga adalah lingkaran unit tanpa 1. Teori geometri panjang dirujuk keluar.",
+      "sumber": [
+        "R02-S29"
+      ],
+      "asal_contoh": "rancangan_lokal_atau_adaptasi_elementer; bukan kutipan soal; belum fixture produksi"
+    }
+  ]
+}

@@ -71,3 +71,11 @@ git diff --check
 ```
 
 Fixture Buku 09 sengaja melaporkan contoh terpilih, bukan menjanjikan semua digit atau seluruh pembuktian telah diuji otomatis. Target Buku 07–08 dan stub Buku 10–11 dipertahankan terhadap baseline sebelum pembangunan Buku 09. PR tetap tidak digabungkan.
+
+## Instruksi aktif setelah pembangunan Buku 09
+
+Operator mengubah alur menjadi riset rumpun dahulu, catat bekal penting terstruktur, lalu berhenti menunggu persetujuan. Aturan tercatat pada `Data Hasil Riset/README_RISET_PARALEL.md` bagian Aturan aktif Operator.
+
+Riset Buku 10–11 telah dicatat bersama; pintu masuk `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/indeks_riset_buku_10_11.md`. Catatan utama per buku dan JSON bekal memakai ID topik yang dapat dicari; ledger memuat bagian terbaca dan koreksi sumber. Tidak ada target/Brief/spec produksi 10–11 yang dibuat. Antrean lama bukan instruksi otomatis memulai pembangunan.
+
+**Berhenti/istirahat. Menunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya.** PR tetap terbuka, tidak digabungkan. Untuk memeriksa catatan tanpa internet, jalankan `python3 validasi_riset_10_11.py` dari folder ini. Hasilnya khusus validasi riset, bukan pengesahan produksi atau audit independen.

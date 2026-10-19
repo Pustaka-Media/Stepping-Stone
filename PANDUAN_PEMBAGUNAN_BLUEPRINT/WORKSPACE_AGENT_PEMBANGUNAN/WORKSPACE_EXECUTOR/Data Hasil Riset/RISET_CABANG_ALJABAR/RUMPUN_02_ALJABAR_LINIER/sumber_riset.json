@@ -200,6 +200,94 @@
       "status": "dibaca_dengan_lingkup_tercatat",
       "bagian_dibaca": "Chunk 0,3,5 dari 13; chunk 2,4 gagal.",
       "ambilan": "Medan, jumlah/subruang, direct sum, independensi, awal basis. Ada typo independent/dependent, syarat LI hilang pada butir keunikan, serta indeks penyebut; gunakan definisi dan pembuktian lokal yang benar. Bukan sumber utama untuk bagian sesudah awal basis."
+    },
+    {
+      "id": "R02-S26",
+      "judul": "MIT Orloff, indeks 18.04",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Halaman indeks penuh, bukan seluruh PDF.",
+      "ambilan": "Peta aljabar → analitik → Cauchy → Taylor/Laurent → residu → conformal. Tidak mengambil seluruh aplikasi kuliah sebagai kewajiban buku."
+    },
+    {
+      "id": "R02-S27",
+      "judul": "MIT Orloff, Topic 1",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/6eae09885b0fab3f068e31752198abea_MIT18_04S18_topic1.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0,1,2 dari 7.",
+      "ambilan": "Aritmetika, konjugasi/modulus, polar/Euler, akar ke-n, de Moivre, representasi perkalian sebagai matriks. Koreksi penting: modulus sqrt(x²+y²), nonnegatif bukan selalu positif; akar ke-n berbeda sebanyak n hanya untuk bilangan tak nol. Ekstraksi memuat z² pada contoh akar kubik, radius akar kelima 1+i yang salah (benarnya 2^(1/10)), dan tabel rusak; jangan salin. √−1=±i dibaca sebagai solusi z²=−1, bukan nilai utama akar."
+    },
+    {
+      "id": "R02-S28",
+      "judul": "MIT Orloff, Topic 2",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/330e301bd727c7bdaa679cf44cb75fe3_MIT18_04S18_topic2.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0,2,3 dari 6.",
+      "ambilan": "Limit berbagai arah, konjugasi tidak terdiferensial kompleks, CR perlu dan cukup dengan partial kontinu, fungsi elementer/cabang. Gunakan holomorf pada himpunan terbuka, bukan hanya terdiferensial pada satu titik. Sumber/ekstraksi salah e^z=cos z+i sin z: yang benar e^(iz). Bukti cukup CR tidak diberikan sumber; turunkan lokal dari diferensiabilitas real C1."
+    },
+    {
+      "id": "R02-S29",
+      "judul": "MIT Orloff, Topic 10",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/ef46ddd9941227b8700c945bb7475ae9_MIT18_04S18_topic10.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0,1,2 dari 7.",
+      "ambilan": "Conformal memerlukan f′≠0; Möbius ad−bc≠0, perluasan ∞, garis/lingkaran, tiga titik, komposisi/invers via matriks hingga faktor skalar. Klaim awal analytic automatically conformal dibatasi teorema 10.4; z² gagal di 0. Real axis berhingga pada Cayley tidak mencakup titik 1 tanpa ∞. Tidak mengambil Riemann mapping/Dirichlet/fluida sebagai inti."
+    },
+    {
+      "id": "R02-S30",
+      "judul": "MIT Orloff, Topic 4",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/b1a90df19f643b974555bbbb93138a48_MIT18_04S18_topic4.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0 dari 4.",
+      "ambilan": "Formula integral Cauchy dan turunannya; contoh orientasi/titik di dalam. Teks beberapa eksponen/indeks rusak; simpan bentuk umum dengan n! dan (w−z)^(n+1). Bukti lanjutan PDF belum dibaca."
+    },
+    {
+      "id": "R02-S31",
+      "judul": "MIT Orloff, Topic 7",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/dff6a0c70eefb1e23bb87f8524361801_MIT18_04S18_topic7.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 1,3 dari 5.",
+      "ambilan": "Taylor, koefisien, radius, contoh Laurent di dua annulus, klasifikasi singularitas. Tidak mengklaim seluruh bukti Laurent terbaca (chunk 3 mulai akhir bukti). Gunakan istilah singularitas esensial, bukan pole of infinite order; nol terisolasi perlu domain terhubung dan fungsi tidak identik nol."
+    },
+    {
+      "id": "R02-S32",
+      "judul": "MIT Orloff, Topic 8",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/3c58ce71ec6f7573804221d76158a0bd_MIT18_04S18_topic8.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0,1,2 dari 4.",
+      "ambilan": "Orde nol/pole, residu lokal, pole sederhana/tinggi, teorema residu melalui kontur potong. Formula perlu fungsi holomorf pada lingkungan kontur beserta interior kecuali sejumlah hingga singularitas terisolasi, bukan hanya region yang memuat kurva. Contoh 8.15 memberi 5/24 untuk Res(sinh(z)e^z/z^5,0); hitung ulang lokal menghasilkan 1/3, jangan diwariskan. Kecocokan limit bukan berarti fungsi asli sudah didefinisikan di singularitas removable."
+    },
+    {
+      "id": "R02-S33",
+      "judul": "Margalit–Rabinoff, Diagonalization",
+      "url": "https://textbooks.math.gatech.edu/ila/diagonalization.html",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0,1 dari 4.",
+      "ambilan": "A=PDP^-1 iff basis eigen, pangkat, prosedur dan contoh shear; invertibilitas terpisah. Judul contoh menyebut zero eigenvector, tetapi yang benar eigenvalue nol: eigenvector wajib nonnol. Ekstraksi matriks/≠ rusak; susun ulang dari persamaan."
+    },
+    {
+      "id": "R02-S34",
+      "judul": "Margalit–Rabinoff, Complex Eigenvalues",
+      "url": "https://textbooks.math.gatech.edu/ila/complex-eigenvalues.html",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0 dari 3.",
+      "ambilan": "Eigen kompleks dihitung via kernel; matriks real memberi pasangan konjugat nilai/vector; jumlah n dihitung dengan multiplisitas. Tidak mengklaim bukti blok rotasi-skala bagian lanjutan terbaca. Konjugasi pada ekstraksi hilang; tulis A conj(v)=conj(λ)conj(v) untuk A real."
+    },
+    {
+      "id": "R02-S35",
+      "judul": "Edward Nelson, The Jordan Canonical Form",
+      "url": "https://web.math.princeton.edu/~nelson/217/jordan.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0,1 dari 2; bagian sambungan Theorem 8 pada batas chunk tidak sepenuhnya tampil.",
+      "ambilan": "Annihilating polynomial, kernel pangkat yang stabil, dekomposisi generalized eigenspaces, nilpoten/chains dan teorema Jordan. Pilih konvensi satu di superdiagonal; sumber awalnya subdiagonal dan mengizinkan urutan basis terbalik. Medan tertutup aljabar atau polinomial pemusnah split. Tidak mengklaim salinan lengkap bukti Theorem 8 pada sambungan ekstraksi."
+    },
+    {
+      "id": "R02-S36",
+      "judul": "Dummit, Math 4571 Lecture 27",
+      "url": "https://dummit.cos.northeastern.edu/teaching_sp20_4571/4571_lecture_27_jordan_applications_1.pdf",
+      "status": "dibaca_dengan_lingkup_tercatat",
+      "bagian_dibaca": "Chunk 0,2 dari 4.",
+      "ambilan": "Cayley–Hamilton via Jordan, spectral mapping polinomial, Hermitian dan teorema spektral. Sumber A=U^-1DU memakai penamaan U yang berbeda dari kolom eigen; buku gunakan Q kolom eigen dan A=QDQ*. Catatan normal converse harus dibatasi kompleks; rotasi real normal belum tentu diagonal real. Markov/ODE bukan perluasan inti."
     }
   ],
   "batas_klaim": "Pembacaan sumber tidak otomatis memverifikasi seluruh Brief; contoh aritmetika diuji lokal dan audit substantif lanjutan tetap diperlukan."

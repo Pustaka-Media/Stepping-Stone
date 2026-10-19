@@ -6,7 +6,27 @@
 **Total:** 14 cabang • 500 buku • 92 rumpun (sinkron dengan blueprint existing)  
 **Level kunci:** S1 GLOBAL (KDP EN + Google Play ID/EN) — aturan Operator: setiap fakta Brief wajib bertanda sumber S1-Sn atau `[PERLU VERIFIKASI]`
 
+## Aturan aktif Operator — riset dahulu, pembangunan menunggu persetujuan
+
+Aturan ini menjadi acuan alur kerja; bagian indeks/draf lama di bawah dipertahankan sebagai riwayat, bukan bukti seluruh sumber sudah dibaca atau izin membangun.
+
+1. **Riset materi terlebih dahulu.** Cari pembahasan yang menarik, unik dan layak masuk naskah, secara spesifik sesuai rumpun target dan batas asli setiap buku. Jangan sekadar mengumpulkan tautan atau daftar topik umum.
+2. **Kumpulkan sebelum membangun.** Riset beberapa topik/buku dalam rumpun yang ditugaskan secara bersamaan; pisahkan catatan tiap buku dan tandai keterkaitan serta batasnya agar tidak tumpang tindih.
+3. **Simpan hanya yang penting dan layak.** Catat hasil di `Data Hasil Riset/`, singkat, rapi, terstruktur dan mudah dicari. Setiap butir memuat ID topik, alasan layak, fakta/metode inti, syarat/batas, ide contoh atau miskonsepsi, dan ID sumber. Tidak perlu menyalin sumber penuh.
+4. **Jejak sumber harus jujur.** Simpan URL dan bagian yang benar-benar dibaca; bedakan fakta terverifikasi, ide contoh lokal, kandidat serta `[PERLU VERIFIKASI]`. Akses gagal atau indeks saja bukan verifikasi isi. Koreksi sumber yang salah dicatat agar tidak diwariskan ke Brief.
+5. **Bangun dari catatan lokal setelah izin.** Ketika membangun Brief pada setiap Blueprint Buku, baca catatan riset yang sudah terkumpul; tidak perlu mengulang pencarian internet rutin per Sub Bab. Catatan harus cukup spesifik untuk dipakai langsung sebagai bekal tujuan, bahasan, notasi/metode, latihan, batas dan keterkaitan. Jika ada celah substantif, tandai dan minta persetujuan riset tambahan, bukan mengarang atau diam-diam memperluas riset.
+6. **Gerbang berhenti wajib.** Selesai meriset dan mencatat, berhenti/istirahat dan tunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya. Selesai riset bukan otomatis izin membangun.
+7. **Tidak mengunci rancangan terlalu dini.** Catatan riset bukan Blueprint/Brief, bukan penetapan Bab/Sub Bab final, dan bukan audit independen. Saat pembangunan diizinkan, struktur dan batas buku tetap mengikuti pedoman produksi; tujuh label inti Brief wajib, Kesalahan umum opsional.
+
+### Penugasan aktif Rumpun 02
+
+Riset Buku 10 dan Buku 11 dalam satu putaran. Simpan pada `RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/`; pintu masuk `indeks_riset_buku_10_11.md`. Jangan membangun keduanya atau memulai riset rumpun lain sebelum persetujuan berikutnya. Target Blueprint yang sudah ada tidak diubah oleh putaran riset ini.
+
 ---
+
+## Arsip indeks dan pola riset awal
+
+
 
 ## 1. Daftar 14 Cabang — Status Riset
 
@@ -78,14 +98,16 @@ Setiap `RISET_CABANG_*` memuat 2 berkas:
 
 ## 5. Tindak Lanjut untuk Membangun Brief
 
-1. **Per subbab:** Buka `data_brief_*.json` → `data_brief_per_rumpun` sesuai rumpun → pilih 1–2 fakta_kunci + 1 kesalahan_umum → tulis ke 8 label Brief.
+1. **Per subbab:** Buka `data_brief_*.json` → `data_brief_per_rumpun` sesuai rumpun → pilih 1–2 fakta_kunci + 1 kesalahan_umum → tulis ke tujuh label inti Brief; Kesalahan umum opsional.
 2. **Per buku:** Cek `peta_rumpun` untuk NN dan `daftar_buku` untuk konteks prasyarat & jalur inti.
 3. **Per cabang:** Cek `batas_antar_cabang` agar tidak duplikasi cabang tetangga (mis. Aljabar vs Aritmatika vs Teori Bilangan).
 4. **Celah:** Jika butuh perluasan S2, lihat `celah_opsional` — jangan dimasukkan ke lock S1 tanpa izin Operator.
 
 ---
 
-## 6. Perintah Menjalankan Ulang Generator
+## 6. Arsip Perintah Generator Awal
+
+Catatan: skrip `/tmp/generate_riset.py` bersifat sementara/historis, bukan prasyarat atau sumber kebenaran riset aktif. Jangan menjalankannya untuk menimpa catatan terarah.
 
 ```bash
 python3 /tmp/generate_riset.py
