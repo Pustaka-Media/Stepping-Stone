@@ -410,7 +410,7 @@
 - **Poin bahasan:** kenapa kanan wajib nol (tanda dibaca dari hasil kali = nol); memindahkan sambil menjaga tanda; mengurutkan akar dari kecil ke besar; mencatat status ketat/tidak dari tanda asli (untuk titik akar nanti); akar tak bulat tetap ditulis apa adanya.
 - **Definisi & notasi:** bentuk kanonik pertidaksamaan — ax² + bx + c ⋛ 0; daftar titik akar terurut.
 - **Rumus & prosedur:** prosedur: pindahkan semua ke kiri → pastikan kanan 0 → faktorkan → tulis akar berurut di garis → lanjut ke uji titik.
-- **Contoh & latihan:** siapkan ke bentuk siap senarai: x² < 5x; (x − 2)(x + 3) ≥ 4; −x² + 4x ≥ 0 (buka tanda dulu); 2x² + 3 ≤ 7x.
+- **Contoh & latihan:** siapkan ke bentuk siap senarai: x² < 5x; (x − 2)(x + 3) ≥ 4; −x² + 4x ≥ 0 (buka tanda dulu); 2x² + 3 ≤ 7x. Tingkat lanjut: (x − 4)(x + 1) ≤ 6; x(x + 3) > 10; 3x² + 1 < 2x² − 5x. Bentuk selisih terhadap nol dahulu, lalu pilih teknik Bab 5–6.
 - **Batas & asumsi:** bentuk kanonik adalah prasyarat; faktorisasi gagal → Buku 03 Bab 7–8 menyediakan akarnya.
 - **Keterkaitan:** langkah kanonik meniru Buku 03 Bab 5C.
 
@@ -487,18 +487,18 @@
 **Catatan:** Bab ini menuntaskan kasus kuadrat yang belum tuntas: bentuk yang belum siap senarai, koefisien kuadrat negatif, diskriminan nol, dan diskriminan negatif — masing-masing memiliki keputusan akhirnya sendiri, dan kesemuanya mengarah ke satu kebiasaan: membaca struktur dan tanda SEBELUM menulis kesimpulan, bukan sesudah.
 
 <details>
-<summary><strong>A. Bentuk belum siap: kanan wajib nol</strong></summary>
+<summary><strong>A. Membandingkan dua fungsi kuadrat melalui selisih</strong></summary>
 
-**Catatan:** Kesalahan struktural paling umum pada kuadrat adalah menyelesaikan pertidaksamaan yang kanannya masih berisi angka atau ekspresi — membaca tanda hasil kali hanya sah bila seluruhnya sudah berdiri terhadap nol; subbab menegaskan langkah pindahkan dulu sebagai prasyarat mutlak, bukan pilihan gaya.
+**Catatan:** Alih-alih mengulang penyusunan kanonik, tugas ini menentukan kapan suku kuadrat saling meniadakan dan kapan masalah tetap kuadrat.
 
 **Brief:**
-- **Tujuan:** Pembaca menyusun pertidaksamaan kuadrat bentuk apa pun ke kanonik sebelum memakai senarai tanda per selang.
-- **Poin bahasan:** mengapa (x − 2)(x + 3) < 5 tidak boleh dibaca langsung (5 bukan nol); memindahkan seluruh kanan ke kiri dengan menjaga tanda; membuka dan menggabungkan suku sejenis; akhirnya baru faktorisasi; kesalahan klasik: membaca senarai dari faktor yang belum dikurangi kanan.
-- **Definisi & notasi:** bentuk siap senarai — segala sesuatu terhadap nol di satu sisi; langkah wajib, bukan gaya.
-- **Rumus & prosedur:** prosedur: pindahkan → buka/urutkan → faktorkan (Buku 03) → titik akar → senarai → baca.
-- **Contoh & latihan:** susun dulu baru selesaikan: (x − 4)(x + 1) ≤ 6; x(x + 3) > 10; 3x² + 1 < 2x² − 5x.
-- **Batas & asumsi:** kanan nol adalah syarat membaca tanda hasil kali; tanpa itu senarai tidak sah.
-- **Keterkaitan:** memakai seluruh Bab 5 setelah penyusunan.
+- **Tujuan:** Pembaca membandingkan dua ekspresi kuadrat dan mengklasifikasikan derajat selisih sebelum memilih teknik.
+- **Poin bahasan:** koefisien utama sama dapat menghilangkan suku x²; koefisien berbeda mempertahankan derajat dua; selisih identik nol; status tanda ketat dan tidak ketat pada identitas.
+- **Definisi & notasi:** L(x) − R(x); derajat selisih, bila selisih bukan polinomial nol.
+- **Rumus & prosedur:** hitung koefisien x² pada selisih → periksa apakah nol → klasifikasikan linear, konstan, atau kuadrat → gunakan teknik yang sesuai.
+- **Contoh & latihan:** bandingkan 3x² + 1 < 2x² − 5x (tetap kuadrat); x² + 2x ≤ x² + 6 (linear, x ≤ 3); x² + 1 > x² + 1 (∅), sedangkan versi ≥ berlaku pada ℝ.
+- **Batas & asumsi:** tidak mengulang alasan kanan wajib nol Bab 5B; fokus perubahan derajat dan identitas saat dua bentuk dibandingkan.
+- **Keterkaitan:** memakai Bab 5B dan teknik linear Bab 2; kasus diskriminan dilanjutkan pada Bab 6B–6D.
 
 </details>
 
@@ -519,18 +519,18 @@
 </details>
 
 <details>
-<summary><strong>C. Diskriminan nol: sentuhan, bukan pemotongan</strong></summary>
+<summary><strong>C. Diskriminan nol dengan koefisien negatif dan pecahan</strong></summary>
 
-**Catatan:** Kasus D = 0 dipisahkan dari senarai biasa: bentuknya berupa persegi tunggal yang hanya menyentuh nol di satu titik — sehingga pertidaksamaan dengan tanda ">"/"<" tidak pernah menyentuh nilai itu, sementara tanda "≥"/"≤" mencakup seluruh garis; satu kasus kecil dengan empat kesimpulan yang sering tertukar.
+**Catatan:** Kasus a > 0 sudah dibahas pada Bab 5E. Di sini tanda faktor negatif dan pecahan diuji tanpa menyalin ulang empat kesimpulan dasar.
 
 **Brief:**
-- **Tujuan:** Pembaca menyelesaikan pertidaksamaan kuadrat ber-D-nol dengan membaca langsung tanpa senarai penuh.
-- **Poin bahasan:** D = 0 → bentuk a(x − p)² ⋛ 0; (x − p)² ≥ 0 selalu, = 0 hanya di p, > 0 di mana-mana kecuali p; mengapa senarai dua rentang tidak diperlukan (tanda tidak berganti); keempat kesimpulan per tanda; memeriksa dengan substitusi titik p dan titik lain.
-- **Definisi & notasi:** bentuk persegi tunggal — a(x − p)²; sentuhan (Bab 5E) dipakai ulang.
-- **Rumus & prosedur:** rumus: a(x − p)² > 0 (a > 0) → semua x ≠ p; ≥ 0 → semua x; < 0 → hampa; ≤ 0 → x = p saja; prosedur: deteksi D = 0 → tulis bentuk persegi → baca sifat kuadrat.
-- **Contoh & latihan:** selesaikan: x² − 10x + 25 ≥ 0; 4x² − 12x + 9 < 0; −(x − 2)² ≤ 0 (perhatikan tanda a).
-- **Batas & asumsi:** hanya D = 0; bentuk persegi dengan a < 0 → tanda kebalikan (dipositifkan dulu).
-- **Keterkaitan:** pendalaman Bab 5E.
+- **Tujuan:** Pembaca menentukan solusi bentuk kuadrat sempurna dengan pengali negatif atau pecahan dan memeriksa titik nolnya.
+- **Poin bahasan:** untuk a < 0 nilai a(x − p)² selalu ≤ 0; nol hanya saat x = p; tanda negatif mengubah pembacaan tanda; penyebut pada contoh berupa konstanta positif.
+- **Definisi & notasi:** a(x − p)² dengan a < 0; D = 0.
+- **Rumus & prosedur:** rujuk sifat kuadrat Bab 5E → identifikasi tanda a → baca tanda hasil → periksa p dan satu titik lain.
+- **Contoh & latihan:** −4(x − 1)² ≥ 0 memberi {1}; −(x + 2)²/3 < 0 memberi ℝ \ {−2}; (3x + 6)²/4 ≤ 0 memberi {−2}.
+- **Batas & asumsi:** penyebut konstanta positif, bukan variabel; empat kesimpulan untuk a > 0 cukup dirujuk ke Bab 5E.
+- **Keterkaitan:** melanjutkan Bab 5E dengan pengali negatif dan koefisien pecahan.
 
 </details>
 
@@ -554,14 +554,14 @@
 <details>
 <summary><strong>E. Latihan integratif pertidaksamaan kuadrat</strong></summary>
 
-**Catatan:** Bab ditutup dengan rangkaian enam butir yang memaksa seluruh keputusan berjalan: kanan belum nol, a negatif, D nol, D negatif, dua rentang, dan satu kasus hampa — satu rangkaian penuh yang membuktikan bahwa bentuk kuadrat apa pun kini punya jalan keluar yang jelas.
+**Catatan:** Enam butir campuran menguji pemilihan teknik yang sudah dipelajari tanpa mencetak ulang peta keputusan.
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan rangkaian kuadrat campuran dengan keputusan yang tepat per butir dan hasil tervalidasi.
-- **Poin bahasan:** peta keputusan: susun kanonik → hitung D (sekali) → D > 0: senarai; D = 0: baca persegi; D < 0: tanda a; positifkan bila a < 0; uji titik untuk rentang terpilih; status ketat per titik.
-- **Definisi & notasi:** seluruh perangkat Bab 5–6; peta keputusan sebagai ringkasan.
+- **Poin bahasan:** untuk setiap butir sebutkan jenis kasus, rujukan teknik, status titik batas, dan satu pemeriksaan; bedakan D = 0 (Bab 6C) dan D < 0 (Bab 6D) dari kasus dua akar Bab 5.
+- **Definisi & notasi:** hasil akhir berupa interval, himpunan satu titik, ℝ, atau ∅ sesuai kasus.
 - **Rumus & prosedur:** prosedur per butir: kanonik → D → cabang teknik → baca → uji → tulis.
-- **Contoh & latihan:** enam butir: x² + 9 < 6x; −2x² + 8x ≤ 6; x² − 6x + 9 > 0; (x + 2)(x − 5) ≥ 7; 4x² + 1 > 0; x² − 4x + 8 < 0 — tentukan status tiap solusi (rentang ganda / semua / hampa / kecuali titik).
+- **Contoh & latihan:** enam butir: (1) x² + 9 < 6x — D = 0 (Bab 5E); (2) −2x² + 8x ≤ 6 — dua akar (Bab 6B); (3) −(x − 3)²/2 ≥ 0 — D = 0 (Bab 6C); (4) (x + 2)(x − 5) ≥ 7 — kanan belum nol (Bab 5B); (5) 4x² + 1 > 0 — D < 0 (Bab 6D); (6) x² − 4x + 8 < 0 — D < 0 (Bab 6D). Tulis himpunan solusi dan pemeriksaan, bukan uraian ulang peta.
 - **Batas & asumsi:** seluruh bentuk nyata real; akar bulat tidak diwajibkan — bila D > 0 tidak terfaktor, tulis akar dengan rumus Buku 03 bila perlu.
 - **Keterkaitan:** menutup kuadrat; Bab 7 naik ke derajat lebih tinggi.
 
@@ -903,12 +903,12 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan pertidaksamaan dua nilai mutlak berhadapan lewat interpretasi jarak dan pengkuadratan.
-- **Poin bahasan:** |x − a| = jarak x ke a; membaca pertanyaan: "dekat ke mana"; titik tengah (a + b)/2 sebagai penentu batas; pengkuadratan dua sisi aman karena keduanya ≥ 0 dan sisi kuadrat tidak pernah negatif; hasil: linear biasa (Buku 03 / Bab 2); kasus sama-dengan-bentuk mutlak lain (≥) sudah dibahas pada Buku 03 Bab 13 — kini versi "<".
+- **Poin bahasan:** terjemahkan |x − a| ⋛ |x − b| sebagai perbandingan jarak dari a dan b; untuk a ≠ b titik tengah (a + b)/2 memisahkan daerah yang lebih dekat. Kesamaan terjadi pada titik tengah; gunakan bentuk kuadrat sebagai pemeriksaan karena kedua ruas nonnegatif. Untuk a = b kedua jarak identik, sehingga tanda ketat tidak pernah benar dan tanda tidak ketat selalu benar.
 - **Definisi & notasi:** pertidaksamaan jarak — perbandingan dua jarak; titik tengah sebagai penentu.
 - **Rumus & prosedur:** rumus: kuadratkan dua sisi → (isi kiri)² ≥ (isi kanan)² → bentuk biasa → selesaikan; prosedur: kenali dua pusat → kuadratkan (atau baca jarak langsung) → linear → uji titik tengah.
-- **Contoh & latihan:** selesaikan: |x − 1| < |x − 5| (kubalah titik tengah mana yang lebih dekat ke 1 dan 5); |x + 2| ≤ |x − 3|; |x − 4| > |x|.
+- **Contoh & latihan:** selesaikan: |x − 1| < |x − 5| (kubalah titik tengah mana yang lebih dekat ke 1 dan 5); |x + 2| ≤ |x − 3|; |x − 4| > |x|. untuk |x − 1| ≥ |x + 3|, titik tengah −1 termasuk dan hasil x ≤ −1; bandingkan versi < dengan hasil x > −1.
 - **Batas & asumsi:** kedua sisi bentuk mutlak polos; bila salah satu sisi konstanta → pakai rumus induk Bab 9 saja. Konsep jarak |a − b| sudah dibangun di Buku 01 Bab 10E; di sini hanya penerapannya untuk membandingkan jarak dalam pertidaksamaan dua nilai mutlak.
-- **Keterkaitan:** melanjutkan Buku 03 Bab 13 (versi ≥) ke versi < dan ≤.
+- **Keterkaitan:** konsep jarak dari Buku 01 Bab 10E; perbandingan dua nilai mutlak dimulai di subbab ini.
 
 </details>
 
@@ -1119,15 +1119,15 @@
 <details>
 <summary><strong>D. Bentuk akar: dari radikal ke pangkat</strong></summary>
 
-**Catatan:** Pertidaksamaan berisi akar diselesaikan dengan menukar wujud: akar pangkat n setara dengan pangkat pecahan 1/n, dan mempangkatkan kembali kedua sisi membalikkannya — asalkan sekali lagi seluruh syarat non-negatif terpasang; akar kuadrat khususnya selalu membawa mutlak saat dinaikkan pangkat dua, dan kebiasaan itu yang menjaga solusi tetap utuh.
+**Catatan:** Akar berindeks ganjil terdefinisi dan naik ketat pada seluruh bilangan real. Akar berindeks genap memerlukan radikan nonnegatif; jika pembanding negatif, putuskan langsung dari tanda sebelum mempangkatkan.
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan pertidaksamaan bentuk akar dengan konversi ke pangkat dan syarat lengkap.
-- **Poin bahasan:** √[n]{u} = u^(1/n); mempangkatkan kedua sisi dengan pangkat n: n ganjil menjaga urutan, n genap mensyaratkan kedua ruas non-negatif; akar kuadrat sudah ≥ 0 (sisi kiri aman), sisi kanan wajib ≥ 0 dulu sebelum dikuadratkan; kasus kanan < 0 → keputusan langsung (Bab 9E pola sama); setelah konversi → jalur Bab 12A–B / Bab 5.
-- **Definisi & notasi:** konversi radikal–pangkat pecahan; syarat non-negatif akar.
-- **Rumus & prosedur:** rumus: √[n]{u} ⋛ v → (syarat: u ≥ 0; bila n genap juga v ≥ 0) → u ⋛ vⁿ (dengan mutlak bila perlu) → selesaikan → irisan syarat.
-- **Contoh & latihan:** selesaikan: √(5x − 4) ≤ 3; √[3]{x + 1} > 2; √(x) ≥ √(3x − 8) (tentukan semua syaratnya).
-- **Batas & asumsi:** akar bulat n ≤ 3 pada cakupan latihan; akar indeks lebih tinggi → pola sama.
+- **Poin bahasan:** n ganjil: pemangkatan n menjaga urutan untuk semua real, tanpa syarat tanda u atau v; n genap: u ≥ 0 untuk domain, dan untuk v ≥ 0 kedua sisi dapat dipangkatkan dengan tetap menjaga urutan. Jika v < 0, akar genap selalu > v dan ≥ v pada domain, sedangkan < v, ≤ v, dan = v tidak mempunyai solusi.
+- **Definisi & notasi:** √[n]{u} — akar real ke-n; n bulat ≥ 2. Untuk n genap dipilih akar nonnegatif; untuk n ganjil akar boleh negatif.
+- **Rumus & prosedur:** n ganjil: √[n]{u} ⋛ v ⇔ u ⋛ v^n untuk u, v real. n genap: jika u ≥ 0 dan v ≥ 0, √[n]{u} ⋛ v ⇔ u ⋛ v^n; jika v < 0 gunakan keputusan tanda pada Poin bahasan. Bila v bergantung x, pisahkan daerah v ≥ 0 dan v < 0 lalu gabungkan hasil sah.
+- **Contoh & latihan:** selesaikan √(5x − 4) ≤ 3 menjadi 4/5 ≤ x ≤ 13/5; √[3]{x + 1} > 2 menjadi x > 7 tanpa menambahkan syarat x ≥ −1; √[3]{x + 1} < −2 menjadi x < −9 untuk menguji radikan negatif. Untuk √x ≥ √(3x − 8), domain x ≥ 8/3 dan hasil 8/3 ≤ x ≤ 4. Bandingkan √x > −1 (x ≥ 0) dengan √x < −1 (∅).
+- **Batas & asumsi:** latihan berindeks 2 dan 3; setiap radikal genap membawa syarat domain sendiri. Tidak menambah nilai mutlak tanpa dasar; (√u)² = u untuk u ≥ 0, sedangkan √(u²) = |u|.
 - **Keterkaitan:** menyambungkan bentuk akar Buku 02 dengan mesin ketidaksetaraan.
 
 </details>
@@ -1772,10 +1772,10 @@
 <details>
 <summary><strong>D. Peta hubungan ke buku lain</strong></summary>
 
-**Catatan:** Buku ini berdiri di antara dua tetangga: faktorisasi dan persamaan dari Buku 03 sebagai prasyarat, serta polinomial dan fungsi dari Buku 05–06 sebagai kelanjutan — ditambah tiga rujukan luar rantun (kalkulus, terapan, geometri) untuk situasi di luar batas; peta ini ditulis sebagai penutup resmi seluruh rujukan yang tersebar.
+**Catatan:** Buku ini berdiri di antara dua tetangga: faktorisasi dan persamaan dari Buku 03 sebagai prasyarat, serta polinomial dan fungsi dari Buku 05–06 sebagai kelanjutan — ditambah tiga rujukan luar kerangka (kalkulus, terapan, geometri) untuk situasi di luar batas; peta ini ditulis sebagai penutup resmi seluruh rujukan yang tersebar.
 
 **Brief:**
-- **Tujuan:** Pembaca memahami posisi buku ini dalam rantun dan memilih kelanjutan belajar yang tepat.
+- **Tujuan:** Pembaca memahami posisi buku ini dalam kerangka dan memilih kelanjutan belajar yang tepat.
 - **Poin bahasan:** prasyarat: Buku 02 (pangkat/akar), Buku 03 (persamaan, faktorisasi, diskriminan); kelanjutan langsung: Buku 05 (polinomial — akar & bentuk), Buku 06 (fungsi — grafik yang memberi gambaran visual pertidaksamaan); rujukan batas: kalkulus (eksponen variabel, optimalisasi lanjut), Matematika Terapan (pemrograman linear), dua variabel (Buku 06 + geometri); kapan kembali membaca bagian ini: saat menemukan bentuk campuran baru.
 - **Definisi & notasi:** peta prasyarat–kelanjutan–batas; daftar rujukan resmi.
 - **Rumus & prosedur:** prosedur: tentukan titik sekarang (mana yang sudah dikuasai) → pilih langkah berikutnya dari peta → bila kena batas → rujuk sesuai daftar Bab 18B.
@@ -1795,7 +1795,7 @@
 - **Poin bahasan:** lintasan: (1–4) dasar–linear–berpecahan–situasi; (5–8) akar & tanda: kuadrat, pangkat-n, pecahan; (9–12) mutlak sampai pangkat-akar; (13–16) irisan, logika, sistem situasi, konstruksi rentang; (17–19) kesalahan, batas, periksa; lima kebiasaan: baca bentuk dulu; kanonik & domain di depan; titik batas diperiksa statusnya; penghubung menentukan wujud; 8 langkah sebelum jawaban final; lanjutan alami: Buku 05 lalu Buku 06.
 - **Definisi & notasi:** lintasan 19 bab; lima kebiasaan.
 - **Rumus & prosedur:** prosedur penutup: telusuri lima bab blok → identifikasi blok paling lemah → kembali ke kartu periksa blok itu (Bab 19A) → ulangi latihan campuran Bab 17F.
-- **Contoh & latihan:** susun peta belajar pribadi: tiga blok materi + status penguasaan (tuntas/perlu ulang) + bab rujukan untuk tiap yang perlu ulang; kerjakan ulang butir pengecoh Bab 17F dan cocokkan dengan daftar periksa universal.
+- **Contoh & latihan:** tiga butir campuran: (1) (x − 1)/(x + 2) ≥ 0, domain x ≠ −2 dan hasil (−∞, −2) ∪ [1, ∞); (2) ||x| − 2| ≤ 1, hasil [−3, −1] ∪ [1, 3]; (3) sistem {x > −2; 2x + 1 ≤ 7; x ≠ 1}, hasil (−2, 1) ∪ (1, 3]. Untuk tiap butir tulis bentuk terhadap nol atau ekuivalennya, domain/titik terlarang, irisan atau gabungan interval, lalu verifikasi titik batas dengan daftar periksa Bab 19A.
 - **Batas & asumsi:** rangkuman mengikuti urutan bab yang ada; tidak ada materi baru di bagian penutup.
 - **Keterkaitan:** menutup buku; kelanjutan resmi: Buku 05 Polinomial dan Buku 06 Fungsi Aljabar.
 

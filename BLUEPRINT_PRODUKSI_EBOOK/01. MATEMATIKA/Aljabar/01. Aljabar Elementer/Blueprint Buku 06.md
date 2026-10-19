@@ -61,9 +61,9 @@
 **Catatan:** Sebuah fungsi boleh tampil dalam empat pakaian — aturan eksplisit, senarai, grafik, dan kalimat — dan tugas pertama sering kali menerjemahkan antar-pakaian itu: membaca nilai dari senarai, menarik aturan dari senarai polinomial sederhana, dan mengambil pasangan titik dari grafik.
 
 **Brief:**
-- **Tujuan:** Pembaca menerjemahkan fungsi antar-empat wujud pameran.
+- **Tujuan:** Pembaca menerjemahkan fungsi antar-empat wujud penyajian.
 - **Poin bahasan:** wujud: aturan (f(x) = …), senarai (daftar pasangan), grafik (kumpulan titik/kurva), deskripsi ("nilai dua kali umur"); senarai → aturan: pola selisih tetap (linier), selisih berubah tetap (kuadrat) — pengantar ringan; grafik → nilai: cari x di sumbu datar → baca y; aturan → senarai: substitusi beberapa titik; konsistensi wujud: satu fungsi, empat gambar berbeda; kebiasaan: tandai titik penting (potong sumbu) saat menerjemahkan.
-- **Definisi & notasi:** wujud pameran fungsi; senarai pasangan masukan–hasil.
+- **Definisi & notasi:** wujud penyajian fungsi; senarai pasangan masukan–hasil.
 - **Rumus & prosedur:** prosedur: kenali wujud sumber → baca pasangan (x, y) → bentuk ulang di wujud tujuan → cek dua titik silang.
 - **Contoh & latihan:** senarai pasangan (0, 2), (1, 4), (2, 6), (3, 8): usulkan aturan linear f(x) = 2x + 2 dan jelaskan bahwa empat titik saja tidak menentukan aturan unik tanpa asumsi linear; f(x) = x² − 1: buat senarai 4 titik; dari grafik yang melalui (1, 3) dan (−1, 3): sebutkan dua pasangan yang sah.
 - **Batas & asumsi:** senarai terhingga hanya mewakili fungsi pada titik-titiknya (bukan bukti aturan utuh).
@@ -112,11 +112,11 @@
 <details>
 <summary><strong>A. Domain alami vs domain yang diberikan</strong></summary>
 
-**Catatan:** Setiap fungsi punya dua jenis domain: domain alami (semua real yang membuat aturan bermakna) dan domain yang sengaja diberikan penyusun soal (sebagian, kadang berupa daftar) — keduanya harus dibedakan sebelum menghitung, karena jawaban "semua real" sekaligus menjadi hipotesis yang harus diuji terhadap dua sumber pembatasan.
+**Catatan:** Bedakan domain alami sebuah ekspresi dari domain fungsi yang ditetapkan soal. Domain fungsi harus terdiri atas masukan yang membuat aturan terdefinisi; pembatasan eksplisit diiris dengan domain alami sebelum menghitung.
 
 **Brief:**
 - **Tujuan:** Pembaca menentukan domain alami dan membedakannya dari domain yang diberikan.
-- **Poin bahasan:** domain alami: baku seluruh real kecuali yang membuat aturan bermakna; fungsi polinomial: alami seluruh real (tanpa pembatasan); fungsi pecahan: alami = real − akar penyebut; fungsi akar genap: alami = nilai yang radikandnya ≥ 0; domain diberikan: bila soal menulis "untuk x ≥ 0", itu MENANG atas hitungan alami (irisan, bukan ganti); kebiasaan: menyebut domain pada setiap deklarasi; kasus daftar diskrit: domain eksplisit tanpa aturan real.
+- **Poin bahasan:** domain alami: himpunan seluruh x real yang membuat aturan terdefinisi (bermakna); keluarkan titik yang membuat aturan tidak terdefinisi. Bila tidak ada titik yang menggagalkan aturan, domain alami = ℝ; fungsi polinomial: alami seluruh real (tanpa pembatasan); fungsi pecahan: alami = real − akar penyebut; fungsi akar genap: alami = nilai yang radikandnya ≥ 0; domain diberikan: bila soal menulis "untuk x ≥ 0", itu MENANG atas hitungan alami (irisan, bukan ganti); kebiasaan: menyebut domain pada setiap deklarasi; kasus daftar diskrit: domain eksplisit tanpa aturan real.
 - **Definisi & notasi:** domain alami (implicit); domain eksplisit diberikan.
 - **Rumus & prosedur:** rumus: D = { x ∈ ℝ : aturan bermakna } (alami) atau D = D_baku ∩ D_diberikan; prosedur: identifikasi jenis aturan → daftar pembatas → sebutkan himpunan.
 - **Contoh & latihan:** tentukan domain alami: f(x) = x³ − 4x; g(x) = 1/(x − 3); h(x) = √(x − 5); bila soal menulis k(x) = x² dengan "untuk x ≤ 1", sebutkan domainnya (bedakan dari alami).
@@ -168,7 +168,7 @@
 - **Poin bahasan:** prosedur tiga langkah: identifikasi semua bentuk bermasalah → daftar syarat masing-masing → iriskan; kasus akar di penyebut: syarat radikand > 0 (tidak pernah nol — penyebut juga menolak 0); irisan yang menyusut sampai satu titik atau habis (kotak-kotak antar titik); kasus irisan habis: domain kosong — dinyatakan sebagai ∅, bukan "salah"; mengecek dua nilai contoh (satu lulus, satu gagal) setiap kali; jangan menuliskan syarat sebagian sebagai jawaban.
 - **Definisi & notasi:** ekspresi gabungan; irisan multi-syarat; himpunan kosong.
 - **Rumus & prosedur:** rumus: D = ∩_i D_i; prosedur: syarat 1 → syarat 2 → … → plot singkat di garis bilangan → iris → simpulkan.
-- **Contoh & latihan:** tentukan domain: (√x)/(x − 4); √((x − 1)/(x + 2)) (syarat pecahan ≥ 0 — pakai sign chart Buku 04); 1/(x² + 1) + √(x − 1); putuskan apakah himpunan {1, 4} memenuhi seluruh syarat pada butir pertama (uji cepat).
+- **Contoh & latihan:** tentukan domain: (√x)/(x − 4); √(x − 1) + 1/(x − 3), dengan irisan x ≥ 1 dan x ≠ 3; 1/(x² + 1) + √(x − 1); putuskan apakah himpunan {1, 4} memenuhi seluruh syarat pada butir pertama (uji cepat).
 - **Batas & asumsi:** seluruh syarat real; ∅ sah sebagai jawaban.
 - **Keterkaitan:** merangkum B2A–C; domain hasil komposisi → Bab 9C.
 
@@ -246,14 +246,14 @@
 <details>
 <summary><strong>B. Garis tegak: memisahkan fungsi dari non-fungsi</strong></summary>
 
-**Catatan:** Pada gambar, sifat "fungsi" diperiksa sekali lihat: satu garis tegak boleh memotong kurva sekali saja — bila ada tegak yang memotong dua kali, gambar itu merepresentasikan relasi, bukan fungsi; subbab melatih uji ini pada gambar lengkung maupun gambar titik-titik.
+**Catatan:** Uji garis tegak menilai apakah setiap masukan menghasilkan paling banyak satu nilai pada gambar. Domain dibaca dari proyeksi grafik pada sumbu-x kecuali ditetapkan soal; jika domain ditetapkan, setiap anggotanya wajib memiliki tepat satu hasil.
 
 **Brief:**
 - **Tujuan:** Pembaca menilai sebuah grafik mewakili fungsi atau tidak memakai uji garis tegak.
-- **Poin bahasan:** uji garis tegak: tiap x pada domain punya tepat satu potongan; tiga kegagalan: tegak memotong dua (kembar hasil), tegak tidak kena (tanpa hasil pada x itu), dan titik vertikal (satu x, banyak y); pada gambar titik: bila dua titik sejajar datar (x sama) → bukan fungsi; hubungan balik: semua grafik fungsi-versi-buku berstatus lulus uji ini; syarat satu-satu pada Bab 12B diperiksa dengan uji garis datar (horizontal), bukan uji tegak; menuliskan alasan uji secara eksplisit pada jawaban.
+- **Poin bahasan:** grafik gagal mewakili fungsi bila suatu garis tegak memotong lebih dari sekali, termasuk dua titik yang sejajar vertikal dengan x sama. Garis tegak tanpa potongan hanya menunjukkan x di luar domain yang dibaca dari grafik, bukan kegagalan fungsi. Jika soal menetapkan x itu sebagai anggota domain, ketiadaan hasil berarti grafik belum mendefinisikan fungsi pada domain tersebut. Uji satu-satu memakai garis datar, bukan garis tegak.
 - **Definisi & notasi:** uji garis tegak (vertical line test).
-- **Rumus & prosedur:** rumus: grafik = fungsi ⇔ tiap garis tegak pada domain memotong tepat satu kali; prosedur: bayangkan tegak bergerak kiri-kanan → catat temuan (dua/tidak kena) → simpulkan.
-- **Contoh & latihan:** putuskan: lingkaran x² + y² = 4 (dua hasil pada x = 0); parabola terbuka kanan x = y² (dua hasil pada y = 1); himpunan tiga titik {(1, 2), (2, 3), (3, 4)} — layak fungsi; dua grafik yang sama-sama lengkung tetapi satu lulus satu tidak — jelaskan bedanya.
+- **Rumus & prosedur:** grafik merupakan fungsi pada domain proyeksinya ⇔ setiap garis tegak memotong paling banyak sekali; pada setiap x di domain ada tepat satu titik. Geser garis tegak → cari potongan ganda → cocokkan domain yang ditetapkan → simpulkan.
+- **Contoh & latihan:** lingkaran x² + y² = 4 gagal pada x = 0 karena y = ±2; parabola x = y² gagal pada x = 1 karena y = ±1; {(1, 2), (2, 3), (3, 4)} adalah grafik fungsi pada {1, 2, 3}. Grafik y = 1/x pada ℝ \ {0} tetap fungsi meskipun garis x = 0 tidak memotongnya.
 - **Batas & asumsi:** domain dibaca dari gambar (bagian yang benar-benar ada), bukan dari seluruh sumbu.
 - **Keterkaitan:** menyambung Bab 1A; persiapan syarat invers Bab 12.
 
@@ -353,7 +353,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mengubah kuadrat ke bentuk kanonik dan menurunkan puncak serta sumbu simetri.
-- **Poin bahasan:** bentuk kanonik: f(x) = a(x − h)² + k → puncak (h, k); arah buka: a > 0 naik (puncak minimum), a < 0 turun (puncak maksimum) — disimpulkan dari (x − h)² ≥ 0 dikali a; sumbu simetri: x = h (cermin kiri-kanan); melengkapi kuadrat (Buku 04); titik puncak vs titik potong: dua pekerjaan berbeda; alternatif h = −b/2a (dari koefisien biasa) — sekali pakai langsung dapat h, lalu k = f(h); verifikasi: h berada di tengah dua akar bila akarnya dikenal.
+- **Poin bahasan:** bentuk kanonik: f(x) = a(x − h)² + k → puncak (h, k); arah buka: a > 0 naik (puncak minimum), a < 0 turun (puncak maksimum) — disimpulkan dari (x − h)² ≥ 0 dikali a; sumbu simetri: x = h (cermin kiri-kanan); melengkapi kuadrat (Buku 03 Bab 7); titik puncak vs titik potong: dua pekerjaan berbeda; alternatif h = −b/2a (dari koefisien biasa) — sekali pakai langsung dapat h, lalu k = f(h); verifikasi: h berada di tengah dua akar bila akarnya dikenal.
 - **Definisi & notasi:** bentuk kanonik; puncak; sumbu simetri.
 - **Rumus & prosedur:** rumus: h = −b/2a; k = f(h); prosedur: lengkapi kuadrat (atau pakai h) → tulis kanonik → sebutkan puncak, sumbu, arah buka.
 - **Contoh & latihan:** tulis bentuk kanonik lalu sebutkan puncak: f(x) = x² − 6x + 5; f(x) = −2x² + 8x − 3; dari puncak (2, −3) dan melewati (0, 1): tentukan a dan tulis aturannya; mengapa puncak f(x) = x² + 4x + 8 tidak pernah menyentuh sumbu-x (hubungkan dengan diskriminan).
@@ -998,18 +998,18 @@
 </details>
 
 <details>
-<summary><strong>B. Persamaan bentuk kuadratik dalam lapis</strong></summary>
+<summary><strong>B. Membaca komposisi dari nilai fungsi luar</strong></summary>
 
-**Catatan:** Persamaan seperti (g(x))² + p·g(x) + q = 0 berpura-pura menjadi persamaan kuadrat biasa begitu ditulis dalam u — diselesaikan untuk u, lalu tiap nilai u dibuka kembali menjadi persamaan pada x; dua tahap ini, yang sering disatukan dan menimbulkan akar terlewat, dibedakan tegas di sini.
+**Catatan:** Pengingat substitusi persamaan cukup satu paragraf dengan rujukan Buku 03 Bab 16C. Materi inti di sini adalah pengangkatan nilai fungsi luar menjadi himpunan prapeta pada domain fungsi dalam.
 
 **Brief:**
-- **Tujuan:** Pembaca menyelesaikan persamaan bentuk kuadratik-lapis dengan tahap pembukaan yang lengkap.
-- **Poin bahasan:** langkah 1: u = g(x) → selesaikan au² + bu + c = 0 (Buku 03); langkah 2: untuk TIAP nilai u, selesaikan g(x) = u (bisa linear, bisa butuh akar); menghitung jumlah kandidat: dua nilai u × jumlah akar per langkah 2; hati-hati: nilai u yang tidak terjangkau g (di luar rentang g) menghasilkan penyelesaian nol pada langkah 2 — bukan kesalahan, melainkan penyaringan wajar; verifikasi akhir: seluruh kandidat dicek ke persamaan awal; kasus diskriminan langkah 1 negatif → persamaan langsung tanpa penyelesaian (masuk akal: u tak pernah ada).
-- **Definisi & notasi:** bentuk kuadratik dalam lapis; tahap-buka.
-- **Rumus & prosedur:** rumus: u = g(x); au² + bu + c = 0 → u₁, u₂ → g(x) = u₁ atau g(x) = u₂; prosedur: substitusi → selesaikan u → buka per u → kumpulkan → cek.
-- **Contoh & latihan:** selesaikan: (x + 1)² − 5(x + 1) + 6 = 0; x⁴ − 5x² + 4 = 0 (u = x² — empat akar nyata bila ada); (2x − 1)² − 9(2x − 1) = 0 (faktor bersama mana yang ditarik lebih dulu); |x|² − 4|x| + 3 = 0 (dua lapis mutlak — buka berapa jalur).
-- **Batas & asumsi:** seluruh akar diperiksa ulang; langkah 2 memakai alat persamaan Buku 03–04.
-- **Keterkaitan:** memakai Bab 10A (bentuk berlapis).
+- **Tujuan:** Pembaca menentukan prapeta nilai melalui komposisi dengan memanfaatkan informasi fungsi yang sudah tersedia.
+- **Poin bahasan:** gunakan himpunan prapeta fungsi luar yang diberikan; iris dengan rentang g; kembalikan ke domain g; simpulkan banyak masukan yang sah tanpa mengulang algoritme kuadrat.
+- **Definisi & notasi:** prapeta h⁻¹({k}) berarti himpunan {x : h(x) = k}, bukan klaim bahwa fungsi invers selalu ada; h = F∘g.
+- **Rumus & prosedur:** diberikan {u : F(u) = k} → iris dengan R_g → cari {x dalam D_g : g(x) berada dalam himpunan itu} → verifikasi nilai komposisi.
+- **Contoh & latihan:** diberikan F⁻¹({0}) = {−2, 1, 4}, g(x) = x + 1 dengan D_g = [0, 2]. Rentang g = [1, 3] menyisakan u = 1, sehingga (F∘g)(x) = 0 hanya pada x = 0; tidak perlu mencari rumus F.
+- **Batas & asumsi:** prosedur substitusi persamaan utama: Buku 03 Bab 16C; tidak mengulang contoh kuadrat dalam bentuk linear atau x². Fokus informasi rentang dan prapeta komposisi.
+- **Keterkaitan:** memakai komposisi Bab 10; pemeriksaan rentang dilanjutkan pada Bab 11D.
 
 </details>
 
@@ -1030,33 +1030,33 @@
 </details>
 
 <details>
-<summary><strong>D. Batas substitusi: jangkauan simbol pengganti</strong></summary>
+<summary><strong>D. Rentang fungsi dalam sebagai penyaring prapeta</strong></summary>
 
-**Catatan:** Substitusi u = g(x) membawa satu tanggung jawab tersembunyi: u hanya boleh mewakili nilai-nilai yang benar-benar DICAPAI oleh g — dan langkah terakhir selalu menyaring hasil kembali terhadap jangkauan itu; subbab menanam pemeriksaan ini sebagai kebiasaan, bukan sebagai pengecualian.
+**Catatan:** Rentang fungsi dalam menentukan nilai antara yang mungkin dicapai. Analisis ini dilakukan sebelum membuka kembali persamaan sehingga keluaran fungsi dan domain tetap menjadi fokus.
 
 **Brief:**
-- **Tujuan:** Pembaca menyaring hasil substitusi terhadap jangkauan g dan menuliskan rentang u yang sah.
-- **Poin bahasan:** jangkauan (rentang) g = himpunan nilai u yang mungkin; menulis rentang u lebih dulu (mis. g(x) = x² ≥ 0 → u ≥ 0); kandidat u di luar rentang → buang tanpa membuka langkah 2 (hemat kerja sekaligus mencegah akar palsu); contoh klasik: selesaikan √(x + 2) = x — kuadratkan menjadi x + 2 = x², dapat dua kandidat, lalu saring dengan syarat hasil akar tidak negatif (hasil akhir x = 2 saja; x = −1 dibuang); kaitan: inilah tahap saring yang sudah dipakai persamaan berakar (Buku 05) dan mutlak (Bab 7D); kebiasaan: daftar syarat di ATAS lembar kerja, bukan setelah bingung.
-- **Definisi & notasi:** jangkauan substitusi; penyaringan hasil.
-- **Rumus & prosedur:** rumus: u = g(x) → tulis D_u = R_g sebelum memulai; prosedur: rentang u → selesaikan → buang di luar rentang → cek persamaan awal.
-- **Contoh & latihan:** tentukan rentang u lebih dulu lalu selesaikan: u = √x pada √x = x − 2; u = x² pada x⁴ − 5x² + 4 = 0 (kandidat u negatif boleh dipakai atau tidak); tunjukkan kandidat mana yang terbuang pada persamaan |x + 1| = x − 4 (saring dengan syarat mutlak ≥ 0 dan x − 4 ≥ 0).
-- **Batas & asumsi:** penyaringan memakai syarat eksplisit (rentang/definisi), bukan perkiraan.
-- **Keterkaitan:** merangkum kebiasaan verifikasi Bab 10D.
+- **Tujuan:** Pembaca menghitung rentang fungsi dalam pada domain yang dinyatakan dan menggunakannya untuk menyaring nilai antara.
+- **Poin bahasan:** domain eksplisit mengubah rentang; u = x² − 2x = (x − 1)² − 1; nilai antara di luar rentang tidak mempunyai prapeta; inversi setiap nilai yang lolos harus tetap dalam domain awal.
+- **Definisi & notasi:** D_g — domain g; R_g — rentang g; D_u = R_g untuk variabel antara.
+- **Rumus & prosedur:** tentukan R_g → terima kandidat u yang termasuk R_g → cari prapeta di D_g → verifikasi komposisi; metode penyelesaian substitusi cukup dirujuk.
+- **Contoh & latihan:** untuk g(x) = x² − 2x pada D_g = [0, 3], R_g = [−1, 3]. Pada g(x)² = 4g(x), kandidat antara yang diberikan {0, 4} menyisakan u = 0, sehingga x = 0 atau 2; u = 4 ditolak sebelum pencarian prapeta. Bandingkan jika domain g diperluas menjadi ℝ: u = 4 kini tercapai.
+- **Batas & asumsi:** tidak menurunkan ulang prosedur persamaan kuadrat; prosedur lengkap Buku 03 Bab 16B–16C. Bukan contoh kuadratkan persamaan akar Bab 14 Buku 03.
+- **Keterkaitan:** menggunakan bentuk puncak Bab 4C dan pengangkatan prapeta Bab 11B.
 
 </details>
 
 <details>
 <summary><strong>E. Latihan substitusi lapis</strong></summary>
 
-**Catatan:** Bab ditutup dengan enam butir berurutan dari yang paling bersih sampai yang paling berlapis — dan pada setiap butir, tiga hal wajib tertulis: deklarasi u, langkah balik (bila persamaan), dan penyaringan akhir terhadap jangkauan.
+**Catatan:** Enam tugas menguji representasi fungsi berlapis, informasi yang dapat disimpulkan dari rentang, dan domain yang harus dipertahankan. Metode penyelesaian persamaan tidak diturunkan ulang.
 
 **Brief:**
-- **Tujuan:** Pembaca menuntaskan enam butir substitusi dengan deklarasi dan penyaringan lengkap.
-- **Poin bahasan:** rangkaian: kenali sub-bentuk → deklarasi u (sertakan rentangnya) → kerjakan dalam u → kembalikan/buka → saring → verifikasi; kasus faktorisasi berlapis; kasus kuadratik-lapis dua tahap; kasus persamaan komposisi (urutan balik); kasus yang hasil akhirnya terbuang semua (ada kandidat tapi tak ada yang lulus) — ditulis sebagai "tanpa penyelesaian" dengan alasan penyaringan; verifikasi: substitusi ke persamaan/ekspresi awal.
+- **Tujuan:** Pembaca memisahkan dua sub-bentuk, menentukan pembatas komposisi, dan menilai kecukupan informasi fungsi.
+- **Poin bahasan:** identifikasi lapisan fungsi; bedakan menyederhanakan ekspresi dan mencari prapeta; gunakan rentang yang diberikan; pertahankan domain ketika ekspresi setara disederhanakan; verifikasi klaim dua fungsi sama pada domain yang dinyatakan.
 - **Definisi & notasi:** seluruh perangkat Bab 11; kriteria selesai: u dideklarasikan + rentang disebut + hasil tersaring.
 - **Rumus & prosedur:** prosedur per butir: u → sederhanakan/selesaikan → kembalikan → saring → cek.
-- **Contoh & latihan:** enam butir: (1) faktorkan: (x² − 2x)² − 3(x² − 2x) + 2; (2) selesaikan: (x² + 2x)² = 4(x² + 2x) (faktor bersama atau u — pilih); (3) selesaikan: 1/(x²) − 7/x + 10 = 0 (u = 1/x — jangkauannya apa); (4) komposisi: f(x) = 3x + 1, g(x) = x²: (f ∘ g)(x) = 28 dengan x > 0; (5) rentang: selesaikan √(3x + 1) = x − 1 (u = hasil akar ≥ 0 — saring kandidatnya); (6) tulis satu persamaan yang semua kandidatnya terbuang oleh jangkauan u = x² (kamu menyusun soalnya, lalu tunjukkan penyaringannya).
-- **Batas & asumsi:** tanpa fungsi transenden (eksponen-logaritma di luar cakupan buku); seluruh hasil dicek.
+- **Contoh & latihan:** enam tugas: (1) tulis H(x) = (x² − 2x)² − 3(x² − 2x) + 2 sebagai F∘g tanpa mencari akar; (2) untuk h(x) = √(x + 1) + 1/(x − 2), sebutkan dua sub-bentuk dan domain bersama [−1, ∞) \ {2}; (3) jika R_g = [0, 2] dan F⁻¹({5}) = {−1, 1, 3}, tentukan nilai antara yang mungkin dan jelaskan mengapa rumus/domain g masih diperlukan untuk mendapatkan x; (4) untuk F(u) = 3u + 1 dan g(x) = x² pada x > 0, tentukan rentang H = F∘g dan prapeta {28}; (5) bandingkan H(x) = (x² − 1)/(x − 1) dengan K(x) = x + 1, termasuk domain dan titik lubang; (6) untuk g(x) = (x − 1)² pada [0, 2], jelaskan mengapa nilai antara u = 2 tidak tercapai.
+- **Batas & asumsi:** fokus komposisi, domain, rentang, dan prapeta; penyelesaian aljabar dirujuk ke Buku 03, bukan dijelaskan ulang.
 - **Keterkaitan:** menutup teknik; Bab 12 membalik pemetaan itu sendiri.
 
 </details>
@@ -1090,9 +1090,9 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menilai fungsi satu-satu dan mengenali kegagalan umumnya.
-- **Poin bahasan:** definisi satu-satu: x₁ ≠ x₂ ⇒ f(x₁) ≠ f(x₂); uji grafis satu-satu: setiap garis datar (horizontal) memotong grafik paling banyak sekali; kegagalan klasik: kegagalan klasik: f(x) = x² pada seluruh real → 3 dan −3 sama-sama memetakai 9 (balikannya butuh memilih); juga gagal: fungsi konstan pada domain dengan setidaknya dua masukan (semua masukan menghasilkan nilai sama); cakupan buku cukup pada syarat satu-satu — invers dipakai pada rentang hasil f (domain hasil = rentang f) tanpa syarat tambahan; pengecekan langkah: daftar dua masukan yang diduga "menyatu" lalu hitung; penting: syarat ini soal SIFAT, bukan soal bentuk aturan — x³ satu-satu, x⁴ tidak.
-- **Definisi & notasi:** fungsi satu-satu (injektif (satu-satu)); kegagalan dua-masukan-satu-hasil.
-- **Rumus & prosedur:** rumus: satu-satu ⇔ f(x₁) = f(x₂) ⇒ x₁ = x₂; prosedur: uji substitusi dua masukan bebas atau baca grafik tegak → simpulkan.
+- **Poin bahasan:** definisi satu-satu: x₁ ≠ x₂ ⇒ f(x₁) ≠ f(x₂); uji grafis satu-satu: setiap garis datar (horizontal) memotong grafik paling banyak sekali; kegagalan klasik: f(x) = x² pada seluruh real → 3 dan −3 sama-sama memetakan ke 9 (balikannya butuh memilih); juga gagal: fungsi konstan pada domain dengan setidaknya dua masukan (semua masukan menghasilkan nilai sama); cakupan buku cukup pada syarat satu-satu — invers dipakai pada rentang hasil f (domain hasil = rentang f) tanpa syarat tambahan; pengecekan langkah: daftar dua masukan yang diduga "menyatu" lalu hitung; penting: syarat ini soal SIFAT, bukan soal bentuk aturan — x³ satu-satu, x⁴ tidak.
+- **Definisi & notasi:** fungsi satu-satu (injektif); pasangan masukan berbeda dengan hasil sama sebagai contoh penyangkal.
+- **Rumus & prosedur:** satu-satu ⇔ untuk semua x₁, x₂ dalam domain, f(x₁) = f(x₂) mengakibatkan x₁ = x₂. Buktikan implikasi untuk masukan sembarang secara aljabar, atau gunakan grafik eksak dengan uji garis datar: setiap garis datar memotong paling banyak sekali. Satu pasangan berbeda dengan hasil sama cukup menyangkal; beberapa pasangan numerik tidak membuktikan satu-satu.
 - **Contoh & latihan:** putuskan satu-satu: f(x) = 3x − 1; f(x) = x² pada seluruh real; f(x) = x³; f(x) = |x|; f(x) = x² dengan D = {x : x ≥ 0} (pembatasan menyelamatkan — mengapa); tulis dua masukan sebagai bukti gagal untuk fungsi konstan f(x) = 5.
 - **Batas & asumsi:** cakupan buku: cukup syarat satu-satu; pemenuhan lain tidak diminta.
 - **Keterkaitan:** uji fungsi Bab 3B; penyelamatan kuadrat → Bab 12E dan Bab 13F.
@@ -1489,8 +1489,8 @@
 - **Poin bahasan:** bentuk setara: f(x)=g(x) ⇔ (f−g)(x)=0 pada irisan domain; prosedur: tentukan D_f∩D_g → bentuk selisih → selesaikan nol → saring kandidat → substitusi balik; untuk pecahan, kalikan penyebut hanya setelah nol penyebut dikeluarkan; untuk akar, penguadratan dapat menambah kandidat sehingga cek ke persamaan awal; jumlah solusi adalah banyaknya masukan sah, bukan banyak titik yang tampak berdekatan pada gambar.
 - **Definisi & notasi:** fungsi selisih; akar selisih; kandidat solusi.
 - **Rumus & prosedur:** S={x∈D_f∩D_g:f(x)−g(x)=0}; prosedur lima tahap seperti pada Poin bahasan.
-- **Contoh & latihan:** selesaikan x²=2x lalu nyatakan koordinat kedua titik potong; selesaikan √(x+2)=x dengan syarat domain dan periksa kandidat hasil kuadrat; tunjukkan bahwa 1/(x−1)=0 tidak memiliki solusi pada domain yang sah.
-- **Batas & asumsi:** semua penyelesaian di bilangan real; domain asal tidak boleh dipulihkan melalui pencoretan.
+- **Contoh & latihan:** untuk x² = 2x, tentukan titik potong (0, 0) dan (2, 4). Untuk f(x) = √(x + 2) dan g(x) = x, domain bersama [−2, ∞); penguadratan memberi kandidat 2 dan −1, tetapi −1 gugur karena f(−1) = 1 ≠ −1 = g(−1), bukan karena di luar domain bersama. Titik potong yang sah (2, 2). Jelaskan mengapa 1/(x − 1) = 0 tidak menghasilkan titik potong dengan sumbu-x.
+- **Batas & asumsi:** metode persamaan berakar dirujuk ke Buku 03 Bab 14B–14C, tanpa penurunan ulang; keluaran khas subbab ini adalah koordinat titik potong dan verifikasi dua nilai y.
 - **Keterkaitan:** menggabungkan domain Bab 2, persamaan Buku 03, dan grafik Bab 3.
 
 </details>
@@ -1566,33 +1566,33 @@
 </details>
 
 <details>
-<summary><strong>B. Tanda polinomial dari faktor dan pengulangan akar</strong></summary>
+<summary><strong>B. Membaca daerah tanda polinomial dari data grafik</strong></summary>
 
-**Catatan:** Pada polinomial yang telah difaktorkan, tanda dapat diikuti melintasi akar satu per satu: faktor berpangkat ganjil membalik tanda ketika melewati akarnya, sedangkan faktor berpangkat genap mempertahankan tanda. Koefisien utama menentukan tanda awal pada satu selang; senarai tanda per selang kemudian memberi seluruh daerah positif dan negatif.
+**Catatan:** Data tanda sudah diberikan sebagai senarai; pembaca menerjemahkannya menjadi posisi grafik dan interval, bukan membangun ulang tanda faktor.
 
 **Brief:**
-- **Tujuan:** Pembaca menyusun senarai tanda per selang polinomial dari faktor, akar, dan pangkatnya.
-- **Poin bahasan:** tulis faktor linear dan urutkan akar berbeda; akar berpangkat ganjil menyebabkan perubahan tanda; akar berpangkat genap tidak menyebabkan perubahan tanda; tentukan tanda awal memakai koefisien utama dan satu nilai di selang ujung; isi selang lain dengan membalik atau mempertahankan tanda sesuai paritas pangkat; untuk pertidaksamaan ketat, keluarkan akar; untuk tidak ketat, masukkan akar ke domain.
-- **Definisi & notasi:** multiplicitas/pangkat akar; senarai tanda per selang polinomial.
-- **Rumus & prosedur:** bagi faktor (x−r)^m: saat melewati r, tanda berubah bila m ganjil dan tetap bila m genap; prosedur: akar berurutan → tanda awal → propagasikan tanda → pilih selang.
-- **Contoh & latihan:** buat senarai tanda per selang f(x)=(x−1)²(x+2); buat senarai tanda per selang g(x)=−(x−1)²(x+2); tentukan daerah f(x)≤0 dan g(x)>0; jelaskan tanda di kedua sisi akar ganda x=1.
-- **Batas & asumsi:** bentuk faktor nyata diberikan atau dapat diperoleh dengan pemfaktoran yang sudah dipelajari; tidak diperlukan pendekatan turunan.
-- **Keterkaitan:** membaca akar dan faktorisasi polinomial Buku 05 sebagai perilaku tanda fungsi.
+- **Tujuan:** Pembaca membaca interval positif/negatif dan menyusun sketsa konsisten dari data tanda yang diberikan.
+- **Poin bahasan:** di atas sumbu-x berarti f > 0; di bawah berarti f < 0; akar memberi nol; sentuhan dan perpotongan harus cocok dengan tanda di kedua sisi.
+- **Definisi & notasi:** nol fungsi; interval positif; sketsa konsisten tetapi tidak unik.
+- **Rumus & prosedur:** baca senarai tanda yang diberikan → tulis interval → tandai akar → sketsa posisi relatif terhadap sumbu-x.
+- **Contoh & latihan:** diberikan f nol pada −2 dan 1, negatif pada (−∞, −2), positif pada (−2, 1) dan (1, ∞). Tulis {x : f(x) ≤ 0} = (−∞, −2] ∪ {1}; sketsa yang memotong pada −2 dan menyentuh pada 1, tanpa mengarang ordinat atau puncak.
+- **Batas & asumsi:** tidak menyusun ulang senarai tanda dari faktor; aturan paritas pangkat: Buku 04 Bab 7D. Data tanda tidak menentukan lokasi ekstrem atau satu grafik unik.
+- **Keterkaitan:** memakai pembacaan grafik Bab 3; konstruksi tanda utama berada pada Buku 04 Bab 7C–7D.
 
 </details>
 
 <details>
-<summary><strong>C. Senarai tanda per selang fungsi rasional</strong></summary>
+<summary><strong>C. Titik terlarang pada grafik fungsi rasional</strong></summary>
 
-**Catatan:** Untuk fungsi rasional, senarai tanda per selang memuat dua jenis batas: nol pembilang dapat menjadi nol fungsi, sedangkan nol penyebut selalu dikeluarkan dari domain. Menandai keduanya dengan simbol berbeda sebelum menguji selang mencegah titik terlarang salah dimasukkan ke penyelesaian.
+**Catatan:** Data tanda fungsi rasional dipakai bersama domain untuk membedakan akar dan lubang. Tujuan utamanya menjaga titik terlarang tetap terbuka pada grafik dan interval.
 
 **Brief:**
-- **Tujuan:** Pembaca menentukan tanda fungsi rasional dan menyelesaikan pertidaksamaan dasarnya dengan domain yang benar.
-- **Poin bahasan:** faktor pembilang menentukan calon nol; faktor penyebut menentukan titik terlarang; urutkan semua akar pembilang dan penyebut; pilih satu masukan uji pada setiap selang; akar pembilang masuk bila pertidaksamaan tidak ketat dan penyebut tidak nol di sana; akar penyebut tidak pernah dimasukkan; faktor yang tercoret tetap meninggalkan lubang pada domain asal; tulis gabungan interval dengan titik terbuka/tertutup secara tepat.
+- **Tujuan:** Pembaca membedakan titik nol dan titik terlarang pada grafik serta mempertahankan larangan bentuk asal.
+- **Poin bahasan:** nol penyebut tidak pernah menjadi titik grafik; faktor tercoret meninggalkan lubang; akar pembilang hanya nol fungsi jika termasuk domain; data tanda dibaca tanpa menurunkan ulang metode konstruksinya.
 - **Definisi & notasi:** titik nol; titik terlarang; senarai tanda per selang rasional.
-- **Rumus & prosedur:** untuk P/Q, D={x:Q(x)≠0}; tanda tiap selang dari tanda P dan Q; prosedur: faktorkan → tandai nol dan larangan → uji selang → pilih tanda → cek ujung.
-- **Contoh & latihan:** selesaikan (x−2)/((x+1)(x−3))>0; selesaikan (x²−1)/(x−1)≥0 sambil mempertahankan larangan x=1; tentukan daerah positif 1/(x²−4) dan bedakan nol penyebut dari nol fungsi.
-- **Batas & asumsi:** seluruh akar dan titik terlarang real; nilai fungsi di titik domain terlarang tidak diuji.
+- **Rumus & prosedur:** catat D = {x : Q(x) ≠ 0} → gunakan data tanda yang tersedia → tandai titik grafik yang sah → beri titik terbuka untuk larangan → tulis interval.
+- **Contoh & latihan:** untuk h(x) = (x² − 1)/(x − 1), gunakan h(x) = x + 1 hanya pada x ≠ 1: grafik garis berlubang di (1, 2), akar (−1, 0), dan {x : h(x) ≥ 0} = [−1, 1) ∪ (1, ∞). Untuk k(x) = 1/(x² − 4), diberikan tanda positif pada (−∞, −2) dan (2, ∞), negatif pada (−2, 2); jelaskan mengapa ±2 tidak menjadi nol fungsi.
+- **Batas & asumsi:** konstruksi tanda pecahan dirujuk ke Buku 04 Bab 8; di sini hanya pembacaan grafik/domain, tanpa limit atau pembuktian asimtot.
 - **Keterkaitan:** memakai klasifikasi domain dan penyederhanaan Bab 6 serta operasi hasil bagi Bab 15.
 
 </details>
@@ -1616,15 +1616,15 @@
 <details>
 <summary><strong>E. Latihan daerah tanda dan pertidaksamaan</strong></summary>
 
-**Catatan:** Lima butir rangkuman berpindah dari polinomial ke rasional dan perbandingan dua fungsi. Jawaban akhir harus menunjukkan titik batas, status domain tiap batas, uji tanda per selang, dan interval yang memenuhi tanda yang diminta.
+**Catatan:** Latihan campuran menerjemahkan data tanda dan posisi grafik menjadi interval; seluruh keputusan titik batas harus cocok dengan domain.
 
 **Brief:**
-- **Tujuan:** Pembaca menyelesaikan pertidaksamaan fungsi dengan senarai tanda per selang yang lengkap.
-- **Poin bahasan:** identifikasi nol dan titik domain terlarang; urutkan semua batas; uji satu nilai pada setiap selang; pilih tanda ketat/tidak ketat; verifikasi akar yang dimasukkan dan larangan yang dikeluarkan; gunakan grafik untuk memeriksa posisi relatif, bukan untuk mengarang nilai eksak.
+- **Tujuan:** Pembaca menulis interval dari data tanda/grafik dan menjelaskan status ujungnya.
+- **Poin bahasan:** baca letak grafik terhadap sumbu-x atau grafik pembanding; cocokkan titik nol dan larangan; periksa tanda ketat/tidak ketat tanpa menurunkan ulang konstruksi tanda.
 - **Definisi & notasi:** seluruh perangkat Bab 17; kriteria selesai: himpunan solusi berinterval dan alasan ujungnya jelas.
-- **Rumus & prosedur:** domain → faktor → titik batas → uji tanda → gabungkan selang → cek ujung.
-- **Contoh & latihan:** lima butir: (1) selesaikan x²−5x+6≤0; (2) tentukan tanda −(x−1)²(x+2); (3) selesaikan x/(x−2)>0; (4) selesaikan √(x+3)≥1; (5) tentukan daerah x tempat x²−4x<0, lalu nyatakan di bagian grafik mana kurvanya berada.
-- **Batas & asumsi:** bilangan real; domain alami kecuali soal menyebut pembatasan tambahan.
+- **Rumus & prosedur:** baca data grafik/tanda → tentukan daerah yang diminta → cocokkan domain dan ujung → tulis interval → periksa satu titik.
+- **Contoh & latihan:** lima butir: (1) parabola x² − 5x + 6 diberikan memotong sumbu-x pada 2 dan 3 serta berada di bawah di antaranya: baca f ≤ 0; (2) gunakan data tanda Bab 17B untuk f > 0; (3) grafik h Bab 17C untuk h ≥ 0, pertahankan lubang; (4) grafik √(x + 3) memotong y = 1 pada x = −2 dan naik pada domainnya: baca daerah y ≥ 1; (5) parabola x² − 4x diberikan berada di bawah sumbu-x pada (0, 4): jelaskan status 0 dan 4 untuk tanda < dan ≤.
+- **Batas & asumsi:** data tanda atau grafik disediakan; konstruksi dari faktor merupakan materi Buku 04, tidak diulang.
 - **Keterkaitan:** menutup penggunaan tanda; Bab 18 memakai akar polinomial untuk menyusun sketsa grafik.
 
 </details>
@@ -1668,18 +1668,18 @@
 </details>
 
 <details>
-<summary><strong>C. Menyusun senarai tanda per selang polinomial</strong></summary>
+<summary><strong>C. Menyusun sketsa polinomial dari tanda yang diberikan</strong></summary>
 
-**Catatan:** Seluruh sumbu-x dibagi oleh akar real menjadi selang-selang; pada tiap selang tanda polinomial tetap, dan dapat ditentukan dari tanda koefisien utama serta perubahan pada akar ber-multiplicitas ganjil. Senarai tanda per selang yang sama sekaligus memberi lokasi grafik di atas atau di bawah sumbu-x.
+**Catatan:** Senarai tanda, multiplicitas, dan koefisien utama menjadi data sketsa; tugasnya memeriksa konsistensi grafik, bukan menghasilkan senarai tanda baru.
 
 **Brief:**
-- **Tujuan:** Pembaca menentukan tanda polinomial di setiap selang dan menghubungkannya dengan sketsa.
-- **Poin bahasan:** urutkan akar real berbeda pada garis bilangan; mulai dari selang paling kanan dengan tanda koefisien utama; bergerak ke kiri dan balik tanda hanya pada akar bermultiplicitas ganjil; akar genap mempertahankan tanda; nilai di akar sendiri nol; daerah tanda memeriksa bentuk sketsa; akar nonreal tidak membagi garis bilangan real.
-- **Definisi & notasi:** senarai tanda per selang; selang antarakar; koefisien utama.
-- **Rumus & prosedur:** tanda selang → perbarui di setiap akar sesuai paritas multiplicitas; prosedur: akar terurut → tanda ujung → propagasikan → tandai nol.
-- **Contoh & latihan:** buat senarai tanda per selang f(x)=−(x+1)³(x−2)²; buat senarai tanda per selang p(x)=(x−1)²(x+2) dengan tanda awal positif; tentukan selang grafik tiap fungsi yang berada di bawah sumbu-x.
-- **Batas & asumsi:** semua akar real polinomial yang diperlukan telah diketahui atau diberikan melalui faktorisasi.
-- **Keterkaitan:** memakai Bab 17B dan akar polinomial Buku 05.
+- **Tujuan:** Pembaca menyusun sketsa kualitatif yang konsisten dengan akar, tanda, dan arah ujung yang diberikan.
+- **Poin bahasan:** tanda menentukan atas/bawah sumbu; paritas multiplicitas menentukan potong/sentuh; arah ujung dari derajat dan koefisien utama; informasi tidak cukup untuk menentukan ekstrem.
+- **Definisi & notasi:** sketsa kualitatif; akar bermultiplicitas ganjil/genap; arah ujung.
+- **Rumus & prosedur:** baca data tanda → tandai akar → pilih potong/sentuh → pasang arah ujung → audit terhadap setiap selang.
+- **Contoh & latihan:** untuk f(x) = −(x + 1)³(x − 2)² diberikan f > 0 pada (−∞, −1), f < 0 pada (−1, 2) dan (2, ∞), nol pada −1 dan 2. Sketsa dengan potong pada −1, sentuh pada 2, ujung kiri ke atas dan ujung kanan ke bawah; jangan menetapkan koordinat ekstrem tanpa data tambahan.
+- **Batas & asumsi:** senarai tanda telah diberikan; aturan paritas: Buku 04 Bab 7D. Tanpa konstruksi ulang tanda, turunan, atau klaim sketsa unik.
+- **Keterkaitan:** menggunakan pembacaan tanda Bab 17B dan arah ujung Bab 18A–18B.
 
 </details>
 
@@ -1730,9 +1730,9 @@
 - **Tujuan:** Pembaca menentukan domain akar kuadrat yang radikandnya merupakan fungsi rasional.
 - **Poin bahasan:** tulis dua syarat: Q(x)≠0 dan P(x)/Q(x)≥0; faktorkan P dan Q; urutkan akar real pembilang dan penyebut; uji tanda pada tiap selang; akar P masuk bila Q tidak nol di sana; akar Q tidak pernah masuk; irisan syarat eksplisit dengan domain soal tetap berlaku.
 - **Definisi & notasi:** radikand rasional; syarat nonnegatif; akar pembilang dan penyebut.
-- **Rumus & prosedur:** D={x∈ℝ:Q(x)≠0 dan P(x)/Q(x)≥0}; prosedur: faktorkan → tandai akar/larangan → senarai tanda per selang → masukkan nol pembilang yang sah.
+- **Rumus & prosedur:** D = {x ∈ ℝ : Q(x) ≠ 0 dan P(x)/Q(x) ≥ 0}; gunakan konstruksi tanda rasional Buku 04 Bab 8, lalu terjemahkan hasilnya menjadi domain fungsi akar dan status tiap ujung.
 - **Contoh & latihan:** tentukan domain f(x)=√((x−1)/(x+2)); tentukan domain g(x)=√((x+3)/(x−2)); pada kedua contoh, tandai terpisah ujung yang termasuk dan titik penyebut yang dikecualikan.
-- **Batas & asumsi:** seluruh faktor dan akar yang dianalisis real; akar yang ditulis adalah akar kuadrat utama.
+- **Batas & asumsi:** lokasi utama contoh akar dengan radikan pecahan; tidak menurunkan ulang konstruksi tanda rasional. Akar kuadrat utama, seluruh masukan real.
 - **Keterkaitan:** menggabungkan domain akar Bab 2C dan senarai tanda per selang rasional Bab 17C.
 
 </details>
@@ -1820,7 +1820,7 @@
 - **Poin bahasan:** polinomial tidak menambah larangan alami; pecahan mengeluarkan nol penyebut; akar genap mensyaratkan radikand ≥0; akar di penyebut mengubah syarat menjadi >0; komposisi menambah syarat bahwa keluaran fungsi dalam berada di domain fungsi luar; domain eksplisit diiris dengan domain alami; pencoretan tidak memulihkan titik yang sudah dilarang.
 - **Definisi & notasi:** domain alami; domain eksplisit; irisan syarat.
 - **Rumus & prosedur:** daftar semua pembatas → selesaikan masing-masing → ambil irisan → tulis domain final sebelum substitusi.
-- **Contoh & latihan:** tentukan domain p(x)=√((x−1)/(x+2)); tentukan domain q(x)=1/(√(x−2)−1); untuk r(x)=√(x²−4) dengan syarat soal x≤3, tulis irisan domain dan jangan menghapus batas eksplisit.
+- **Contoh & latihan:** tentukan domain p(x) = √(x² − 4)/(x − 3) + 1/(x + 1), yang menggabungkan syarat akar dan penyebut Bab 19A–19C; tentukan domain q(x)=1/(√(x−2)−1); untuk r(x)=√(x²−4) dengan syarat soal x≤3, tulis irisan domain dan jangan menghapus batas eksplisit.
 - **Batas & asumsi:** bilangan real; semua pembatas yang dinyatakan soal tetap berlaku.
 - **Keterkaitan:** merangkum Bab 2, 10D, 15C, dan 19.
 
@@ -1868,7 +1868,7 @@
 - **Poin bahasan:** persamaan f=g: substitusi setiap kandidat ke kedua sisi; pertidaksamaan: periksa tanda pada setiap komponen selang; akar hasil penguadratan harus memenuhi persamaan awal; titik penyebut nol tidak boleh menjadi solusi; titik sama pada grafik harus menghasilkan y yang sama; interval tertutup hanya pada akar yang termasuk domain dan dibolehkan oleh tanda tidak ketat.
 - **Definisi & notasi:** kandidat; solusi sah; audit substitusi balik.
 - **Rumus & prosedur:** calon solusi → cek domain → substitusi pada persamaan awal → cek titik batas → tulis himpunan solusi.
-- **Contoh & latihan:** audit solusi √(x+2)=x yang memberi kandidat 2 dan −1; audit domain dan jawaban (x²−1)/(x−1)=x+1; untuk x/(x−2)>0, pastikan x=0 dikeluarkan oleh pertidaksamaan ketat dan x=2 oleh domain.
+- **Contoh & latihan:** audit klaim x = 2 untuk |x − 1| = x − 3: kedua fungsi berdomain ℝ tetapi nilai ruasnya 1 dan −1, jadi klaim salah; tunjukkan persamaan tidak memiliki titik potong karena x < 3 membuat ruas kanan negatif dan x ≥ 3 menghasilkan x − 1 ≠ x − 3; audit domain dan jawaban (x²−1)/(x−1)=x+1; untuk x/(x−2)>0, pastikan x=0 dikeluarkan oleh pertidaksamaan ketat dan x=2 oleh domain.
 - **Batas & asumsi:** pemeriksaan dilakukan pada fungsi asal, bukan hanya bentuk yang sudah disederhanakan.
 - **Keterkaitan:** mengikat domain Bab 2, akar Bab 8, titik potong Bab 16, dan tanda Bab 17.
 

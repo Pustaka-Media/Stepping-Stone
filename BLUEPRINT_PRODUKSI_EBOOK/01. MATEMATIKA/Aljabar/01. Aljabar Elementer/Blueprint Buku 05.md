@@ -460,7 +460,7 @@
 - **Definisi & notasi:** variasi pembagian; pembagian habis sebagai penanda faktor.
 - **Rumus & prosedur:** prosedur keputusan: cocokkan derajat → pilih: langsung sederhanakan (monomial), Q = 0 (derajat rendah), atau siklus (panjang/sintetis).
 - **Contoh & latihan:** kerjakan: (6x⁴ − 3x²) ÷ 3x²; (x + 5) ÷ (x² + 1) → Q dan R-nya; tentukan apakah habis: (x² − 9) ÷ (x − 3) dan (x² − 9) ÷ (x + 4) — dua hasil berbeda, jelaskan sikapnya.
-- **Batas & asumsi:** penyederhanaan bentuk pecahan polinomial hanya menyangkut nilai, bukan pembagian polinomial sebagai operasi formal (pembagian formal di gelanggang → Buku 17–18).
+- **Batas & asumsi:** penyederhanaan bentuk pecahan polinomial hanya menyangkut nilai, bukan pembagian polinomial sebagai operasi formal (pembagian formal di gelanggang → rumpun Gelanggang, Lapangan & Galois).
 - **Keterkaitan:** mempersiapkan deteksi faktor di Bab 6.
 
 </details>
@@ -1124,11 +1124,11 @@
 
 **Brief:**
 - **Tujuan:** Pembaca memanfaatkan kasus pimpinan 1 dan pola jumlah-koefisien untuk mempersingkat pencarian.
-- **Poin bahasan:** pimpinan 1 → kandidat = ± faktor konstanta saja (mengapa q selalu 1); pola koefisien berjumlah nol → x = 1 akar (sub x = 1: seluruh koefisien dijumlahkan); pola tanda berselang-seling → tidak ada akar positif (ringan, sebagai pengamatan pemandu — bukan teorema yang harus dibuktikan); memakai pengamatan untuk MENENTUKAN urutan uji (bukan untuk melewatkan kandidat); tetap mencatat hasil uji agar daftar tetap lengkap.
-- **Definisi & notasi:** kasus pimpinan-1; pola jumlah-koefisien; kandidat bulat.
+- **Poin bahasan:** untuk polinomial monik berkoefisien bulat, akar rasional harus bulat dan membagi konstanta tak nol; bila konstanta nol, keluarkan faktor x dahulu. Jumlah koefisien nol berarti P(1) = 0. Aturan Descartes: abaikan koefisien nol, hitung perubahan tanda V; banyak akar positif, dihitung dengan multiplicitas, adalah V dikurangi bilangan genap tak negatif. Tanda berselang-seling tidak menutup akar positif; V = 0 menutup semuanya. Pengamatan menentukan urutan uji, bukan alasan melewati kandidat tanpa bukti.
+- **Definisi & notasi:** monik — koefisien utama 1; V — banyak perubahan tanda setelah koefisien nol diabaikan; multiplicitas — banyak pengulangan akar.
 - **Rumus & prosedur:** prosedur: cek jumlah koefisien → cek pimpinan → susun daftar sesuai kasus → uji.
-- **Contoh & latihan:** manfaatkan pola: x³ + 2x² − 5x + 2 (jumlahkan koefisiennya — bila nol, x = 1 langsung teruji); 2x³ − x² + 6x − 3 (coba kelompokkan dulu, bandingkan kecepatannya dengan daftar penuh); kubik pimpinan 1 dengan konstanta 6 → tulis daftar kandidatnya saja, lalu uji dua yang paling mungkin.
-- **Batas & asumsi:** pengamatan pola hanya mempercepat, tidak menggantikan teorema; kandidat tetap diuji nyata.
+- **Contoh & latihan:** manfaatkan pola: x³ + 2x² − 5x + 2 (jumlahkan koefisiennya — bila nol, x = 1 langsung teruji); 2x³ − x² + 6x − 3 (coba kelompokkan dulu, bandingkan kecepatannya dengan daftar penuh); kubik pimpinan 1 dengan konstanta 6 → tulis daftar kandidatnya saja, lalu uji dua yang paling mungkin. Bantah klaim "tanda berselang-seling menutup akar positif" dengan P(x) = x³ − 4x² + 5x − 2 = (x − 1)²(x − 2): P(1) = 0, V = 3 dan ada tiga akar positif bila dihitung dengan multiplicitas. Bandingkan x³ + 2x² + 5x + 2 dengan V = 0.
+- **Batas & asumsi:** teorema akar rasional berlaku untuk koefisien bulat dan kandidat pecahan paling sederhana; aturan Descartes hanya membatasi banyak akar positif, bukan menentukan nilainya. Tidak ada kandidat positif yang dilewati hanya karena tanda berselang-seling.
 - **Keterkaitan:** pemangkasan atas Bab 12B–C.
 
 </details>
@@ -1144,7 +1144,7 @@
 - **Definisi & notasi:** simpulan tanpa-akar-rasional; batas informasi teorema.
 - **Rumus & prosedur:** prosedur: uji seluruh kandidat → catat hasilnya → simpulkan → faktorkan apa yang sah → tulis alasan.
 - **Contoh & latihan:** untuk x³ − 3x + 1 (kandidat: ±1 — keduanya gagal): tulis simpulan yang benar; bandingkan dengan x³ − x + 1; tentukan langkah terakhir sah: x⁴ + 1 (semua kandidat ±1 gagal — apa yang bisa ditulis, apa yang tidak).
-- **Batas & asumsi:** hanya klaim "tidak rasional" yang dijamin; keberadaan akar nyata/irisal → diskriminan tidak berlaku derajat ≥ 3 (Buku 03 batas) → serahkan pada teorema dasar Bab 17.
+- **Batas & asumsi:** setelah seluruh kandidat rasional diuji dan gagal, simpulan hanya tidak ada akar rasional. Rumus diskriminan b² − 4ac yang dipakai di sini hanya untuk faktor kuadrat; teorema dasar polinomial menjamin akar di ℂ bagi polinomial nonkonstan, bukan akar real. Jangan menyimpulkan keberadaan akar real irasional dari kegagalan kandidat saja.
 - **Keterkaitan:** menutup teorema kandidat; menyambung ke Bab 16–17.
 
 </details>
@@ -1789,11 +1789,11 @@
 
 **Brief:**
 - **Tujuan:** Pembaca memetakan isi buku dan mengenali batas yang memisahkannya dari buku lain.
-- **Poin bahasan:** isi buku: akar (nyata/kompleks), faktorisasi (real/ℂ), teorema faktor-sisa, Vieta, teorema akar rasional, teorema dasar + pasangan konjugat; batas: sistem & persamaan bernyawa persamaan lain → Buku 03; gelanggang, hasil bagi abstrak, sisa berpangkat tinggi → Buku 17–18; persamaan pangkat-n dengan akar dan pecahan → Buku 21; parsial pecahan penuh → bagian tersendiri di luar buku; algoritma faktorisasi sistematis → Buku 38; fungsi dan grafik polinomial → Buku 06 (penerus langsung); melangkah: buku berikutnya menerima semua perangkat buku ini utuh.
-- **Definisi & notasi:** peta cakupan buku; tanda-terima antar buku.
+- **Poin bahasan:** isi buku: akar real/kompleks, faktorisasi, teorema faktor dan sisa, Vieta, teorema akar rasional, teorema dasar polinomial dan pasangan konjugat. Persamaan polinomial, sistem, persamaan dengan akar atau pecahan → Buku 03; fungsi dan grafik → Buku 06. Gelanggang dan hasil bagi abstrak → rumpun Gelanggang, Lapangan & Galois; algoritme faktorisasi lanjut → rumpun Terapan & Komputasi, sesuai judul buku yang relevan. Sisa x^N modulo pembagi polinomial tetap dapat dihitung di sini lewat identitas pembagian, tanpa mengajarkan gelanggang hasil bagi.
+- **Definisi & notasi:** cakupan polinomial sebagai objek; persamaan sebagai tugas mencari nilai variabel; kongruensi polinomial hanya disebut sebagai arah teori lanjut.
 - **Rumus & prosedur:** prosedur pemakaian peta: kenali tiga kata kunci soal (persamaan sistem, pangkat-n, atau objek polinomial) → bila objek polinomial → seluruh alat buku ini sah → bila tidak → rujuk buku sesuai peta.
-- **Contoh & latihan:** tentukan urusan buku untuk: faktorkan x⁴ − 10x² + 9 (objek polinomial — buku ini); selesaikan {2x + y = 5, x − y = 1} (ke mana peta); menentukan sisa pangkat besar x⁵⁰ bagi x² − 1 dengan gaya kongruen (ke mana peta); pertidaksamaan (x − 1)(x + 2) ≤ 0 (ke mana peta).
-- **Batas & asumsi:** peta mengikuti pembagian seri 01 Aljabar (data riset); keputusan isi tidak berubah karena ada di luar. Peta lengkap rumpun hanya pada Buku 01 Bab 19E; di sini cukup keputusan berbasis soal tentang capaian buku ini dan satu tujuan lanjutan yang langsung relevan, bukan pemetaan ulang seluruh buku.
+- **Contoh & latihan:** faktorkan x⁴ − 10x² + 9 dengan alat buku ini; untuk x⁵⁰ dibagi x² − 1, gunakan x⁵⁰ − 1 = (x² − 1)(1 + x² + … + x⁴⁸), sehingga sisa 1. Bedakan perhitungan sisa konkret ini dari definisi gelanggang hasil bagi yang berada di rumpun Gelanggang, Lapangan & Galois.
+- **Batas & asumsi:** peta lengkap rumpun ada pada Buku 01 Bab 19E; di sini hanya batas yang diperlukan oleh contoh konkret. Jangan memakai nomor buku lintas rumpun tanpa judul dan lokasi yang terverifikasi.
 - **Keterkaitan:** penutup peta; Batas tiap bab sepanjang buku adalah versi rinci dari hal ini.
 
 </details>
