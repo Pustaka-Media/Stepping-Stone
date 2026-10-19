@@ -1,0 +1,537 @@
+{
+  "status": "REVIEW_AUTHOR_EXECUTOR_BUKAN_AUDIT_INDEPENDEN",
+  "method": "Pembacaan isi sumber field per Bab dan penajaman urutan/bukti pada daftar critical. Hash mengikat snapshot yang direview, bukan bukti otomatis kebenaran. Tidak mengaku sampling Auditor.",
+  "books": {
+    "23": {
+      "field_sha256": "f995fd3e81a7200e96fea9667d1615970000cc3b1077d068390063104b443a14",
+      "target_sha256": "b5b8c0e37566f19ccc86849ae6ccdc00b06606bed955f167e92777fcb5cbed5e",
+      "chapters": [
+        {
+          "bab": 1,
+          "focus": "Aksi skalar dan aksioma modul",
+          "review_scope": "Modul menggabungkan grup tambah dengan aksi ring; perkalian sesama vektor tidak diwajibkan.",
+          "bounds": "R komutatif ber-1; semua modul unital, termasuk modul nol. Bimodul tidak dibahas.",
+          "ids": [
+            "B23-01A",
+            "B23-01B",
+            "B23-01C",
+            "B23-01D",
+            "B23-01E"
+          ]
+        },
+        {
+          "bab": 2,
+          "focus": "Contoh modul dengan ring skalar tetap",
+          "review_scope": "Objek yang sama harus dinilai bersama ring dan aksi skalarnya.",
+          "bounds": "Contoh atas Z atau field disebut eksplisit; bukan pengajaran ulang ruang vektor.",
+          "ids": [
+            "B23-02A",
+            "B23-02B",
+            "B23-02C",
+            "B23-02D",
+            "B23-02E"
+          ]
+        },
+        {
+          "bab": 3,
+          "focus": "Submodul dan uji penutupan",
+          "review_scope": "Submodul menjaga grup tambah dan semua multiplier ring, bukan hanya satu operator.",
+          "bounds": "M modul unital atas R komutatif ber-1; N subset M.",
+          "ids": [
+            "B23-03A",
+            "B23-03B",
+            "B23-03C",
+            "B23-03D",
+            "B23-03E"
+          ]
+        },
+        {
+          "bab": 4,
+          "focus": "Irisan, jumlah dan jumlah langsung",
+          "review_scope": "Operasi submodul diturunkan dari penutupan; jumlah langsung memerlukan keunikan tambahan.",
+          "bounds": "Semua submodul berada dalam satu R-modul ambient.",
+          "ids": [
+            "B23-04A",
+            "B23-04B",
+            "B23-04C",
+            "B23-04D",
+            "B23-04E",
+            "B23-04F"
+          ]
+        },
+        {
+          "bab": 5,
+          "focus": "Peta linear atas ring",
+          "review_scope": "Linear berarti menjaga grup tambah dan aksi ring yang sama, bukan sekadar menuliskan formula matriks.",
+          "bounds": "R tetap; peta modul tidak harus menjaga satuan sebagai unsur modul.",
+          "ids": [
+            "B23-05A",
+            "B23-05B",
+            "B23-05C",
+            "B23-05D",
+            "B23-05E"
+          ]
+        },
+        {
+          "bab": 6,
+          "focus": "Kernel, image dan faktor isomorfisme",
+          "review_scope": "Theorem grup aditif ditingkatkan dengan pemeriksaan aksi, bukan diulang sebagai teori grup baru.",
+          "bounds": "Semua peta R-linear; quotient modul dibuktikan pada Bab7.",
+          "ids": [
+            "B23-06A",
+            "B23-06B",
+            "B23-06C",
+            "B23-06D",
+            "B23-06E"
+          ]
+        },
+        {
+          "bab": 7,
+          "focus": "Quotient modul dan aksi bebas wakil",
+          "review_scope": "Koset subgroup memperoleh aksi ring jika modulus submodul, bukan hanya subgroup arbitrary.",
+          "bounds": "N submodul R-modul M; R komutatif ber-1.",
+          "ids": [
+            "B23-07A",
+            "B23-07B",
+            "B23-07C",
+            "B23-07D",
+            "B23-07E"
+          ]
+        },
+        {
+          "bab": 8,
+          "focus": "Generator dan kombinasi finite",
+          "review_scope": "Span modul memuat kombinasi linear berhingga; jumlah generator tidak menyatakan rank.",
+          "bounds": "R komutatif ber-1; M modul unital; subset generator boleh infinite.",
+          "ids": [
+            "B23-08A",
+            "B23-08B",
+            "B23-08C",
+            "B23-08D",
+            "B23-08E",
+            "B23-08F"
+          ]
+        },
+        {
+          "bab": 9,
+          "focus": "Modul cyclic sebagai quotient ring skalar",
+          "review_scope": "Satu generator menghasilkan map dari R; ideal annihilator menentukan relasinya.",
+          "bounds": "R komutatif ber-1; M modul unital.",
+          "ids": [
+            "B23-09A",
+            "B23-09B",
+            "B23-09C",
+            "B23-09D",
+            "B23-09E"
+          ]
+        },
+        {
+          "bab": 10,
+          "focus": "Annihilator, torsion dan ring skalar efektif",
+          "review_scope": "Annihilator modul berbeda dari annihilator satu unsur; torsion diberi hipotesis domain.",
+          "bounds": "R komutatif ber-1; domain nonnol saat istilah torsion dipakai.",
+          "ids": [
+            "B23-10A",
+            "B23-10B",
+            "B23-10C",
+            "B23-10D",
+            "B23-10E"
+          ]
+        },
+        {
+          "bab": 11,
+          "focus": "Basis dan definisi bebas",
+          "review_scope": "Bebas berarti koordinat finite unik, bukan hanya ada generating set.",
+          "bounds": "R komutatif ber-1; kasus ring nol dijelaskan terpisah saat rank.",
+          "ids": [
+            "B23-11A",
+            "B23-11B",
+            "B23-11C",
+            "B23-11D",
+            "B23-11E"
+          ]
+        },
+        {
+          "bab": 12,
+          "focus": "Konstruksi bebas dan sifat universal",
+          "review_scope": "Jumlah langsung support finite membuat definisi basis dapat direalisasikan untuk himpunan indeks.",
+          "bounds": "R komutatif ber-1 nonnol dalam konstruksi basis berlabel ini; indeks boleh infinite; tidak ada jumlah infinite di M. Kasus ring nol sudah dipisahkan B23-11E.",
+          "ids": [
+            "B23-12A",
+            "B23-12B",
+            "B23-12C",
+            "B23-12D",
+            "B23-12E",
+            "B23-12F",
+            "B23-12G"
+          ]
+        },
+        {
+          "bab": 13,
+          "focus": "Peta modul bebas dan matriks",
+          "review_scope": "Matriks dibaca sebagai daftar citra basis; unit determinant, bukan sekadar nonzero, mengendalikan inverse.",
+          "bounds": "Basis finite dipilih; R komutatif ber-1.",
+          "ids": [
+            "B23-13A",
+            "B23-13B",
+            "B23-13C",
+            "B23-13D",
+            "B23-13E"
+          ]
+        },
+        {
+          "bab": 14,
+          "focus": "Independensi dan kegagalan intuisi field",
+          "review_scope": "Relation nontrivial memiliki koefisien ring; pembatalan koefisien nonunit tidak dibenarkan.",
+          "bounds": "R komutatif ber-1; domain disebut bila torsion-free dipakai.",
+          "ids": [
+            "B23-14A",
+            "B23-14B",
+            "B23-14C",
+            "B23-14D",
+            "B23-14E"
+          ]
+        },
+        {
+          "bab": 15,
+          "focus": "Rank finite free dan batasnya",
+          "review_scope": "Banyak unsur basis finite menjadi invariant pada ring komutatif nonnol; istilah rank tidak dipaksakan ke semua modul.",
+          "bounds": "R komutatif ber-1 nonnol; hanya free finite yang diberi rank di bab ini.",
+          "ids": [
+            "B23-15A",
+            "B23-15B",
+            "B23-15C",
+            "B23-15D",
+            "B23-15E"
+          ]
+        },
+        {
+          "bab": 16,
+          "focus": "Relation sebagai kernel generator",
+          "review_scope": "Relation merupakan unsur modul bebas pada label generator, bukan daftar basis modul tujuan.",
+          "bounds": "Finite generating set dipilih; homologi dan exact sequences umum tetap Buku26.",
+          "ids": [
+            "B23-16A",
+            "B23-16B",
+            "B23-16C",
+            "B23-16D",
+            "B23-16E"
+          ]
+        },
+        {
+          "bab": 17,
+          "focus": "Presentasi finite dan operasi data",
+          "review_scope": "Matriks presentasi menyatakan relations sebagai kolom; quotientnya bukan kernel matriks itu.",
+          "bounds": "R komutatif ber-1; matriks m×n memiliki target R^m.",
+          "ids": [
+            "B23-17A",
+            "B23-17B",
+            "B23-17C",
+            "B23-17D",
+            "B23-17E",
+            "B23-17F"
+          ]
+        },
+        {
+          "bab": 18,
+          "focus": "Aksi polinomial dan perbandingan skalar",
+          "review_scope": "Operator linear memberi aksi k[x]; contoh ini menyatukan generator, relation dan pilihan ring scalar.",
+          "bounds": "k field; V k-vector space; tidak membuka teori bentuk Jordan lengkap.",
+          "ids": [
+            "B23-18A",
+            "B23-18B",
+            "B23-18C",
+            "B23-18D",
+            "B23-18E"
+          ]
+        }
+      ]
+    },
+    "24": {
+      "field_sha256": "1eb5098f619bfea4aa48cbd7c3fa285cb897597447415ecea9b30c68ac1ece0e",
+      "target_sha256": "84306906b68665793b1c425ded203c023a62d0d3845dc9b750985851e0603fdc",
+      "chapters": [
+        {
+          "bab": 1,
+          "focus": "Ideal finite generated dan Noetherian",
+          "review_scope": "Noetherian mengontrol semua ideal, bukan jumlah anggota ring atau banyak generator satu contoh saja.",
+          "bounds": "R komutatif ber-1; ideal default dua sisi. Domain mengikuti definisi B18-17B.",
+          "ids": [
+            "B24-01A",
+            "B24-01B",
+            "B24-01C",
+            "B24-01D",
+            "B24-01E"
+          ]
+        },
+        {
+          "bab": 2,
+          "focus": "ACC, union rantai dan elemen maksimal",
+          "review_scope": "Ekuivalensi Noetherian diturunkan dua arah; rantai turun tidak ikut dijamin.",
+          "bounds": "R komutatif ber-1; rantai naik ideal terindeks integer positif.",
+          "ids": [
+            "B24-02A",
+            "B24-02B",
+            "B24-02C",
+            "B24-02D",
+            "B24-02E"
+          ]
+        },
+        {
+          "bab": 3,
+          "focus": "Modul Noetherian dan penggabungan generator",
+          "review_scope": "Kondisi semua submodul fg membantu proof Hilbert dan presentasi tanpa memakai exactness umum.",
+          "bounds": "R komutatif ber-1; modul unital Buku23.",
+          "ids": [
+            "B24-03A",
+            "B24-03B",
+            "B24-03C",
+            "B24-03D",
+            "B24-03E"
+          ]
+        },
+        {
+          "bab": 4,
+          "focus": "Modul finite atas ring Noetherian",
+          "review_scope": "Finite free menjadi jembatan dari ideal ring ke submodul serta finite presentation.",
+          "bounds": "R komutatif ber-1 dan Noetherian sepanjang Bab ini.",
+          "ids": [
+            "B24-04A",
+            "B24-04B",
+            "B24-04C",
+            "B24-04D",
+            "B24-04E"
+          ]
+        },
+        {
+          "bab": 5,
+          "focus": "Permanence melalui quotient dan product",
+          "review_scope": "Proof memanfaatkan correspondence dan proyeksi, bukan menganggap subring arbitrary mewarisi Noetherian.",
+          "bounds": "R,S komutatif ber-1; kondisi Noetherian disebut per theorem.",
+          "ids": [
+            "B24-05A",
+            "B24-05B",
+            "B24-05C",
+            "B24-05D",
+            "B24-05E"
+          ]
+        },
+        {
+          "bab": 6,
+          "focus": "Koefisien utama untuk theorem Hilbert",
+          "review_scope": "Keluarga ideal koefisien degree-terbatas menangani coefficient ring yang mungkin mempunyai nol-pembagi.",
+          "bounds": "R komutatif ber-1 Noetherian; J ideal R[x].",
+          "ids": [
+            "B24-06A",
+            "B24-06B",
+            "B24-06C",
+            "B24-06D",
+            "B24-06E",
+            "B24-06F"
+          ]
+        },
+        {
+          "bab": 7,
+          "focus": "Pengurangan degree dan proof Basis Hilbert",
+          "review_scope": "Pengangkatan coefficient diselesaikan dengan induksi degree yang benar-benar menurunkan remainder.",
+          "bounds": "R commutative ber-1 Noetherian; L_d,d0,f_(d,i) dari Bab6.",
+          "ids": [
+            "B24-07A",
+            "B24-07B",
+            "B24-07C",
+            "B24-07D",
+            "B24-07E"
+          ]
+        },
+        {
+          "bab": 8,
+          "focus": "Variabel finite dan aljabar finite type",
+          "review_scope": "Induksi Hilbert serta quotient memberi kelas ring luas tanpa mengubah arti finite type menjadi finite module.",
+          "bounds": "Ring koefisien Noetherian dan semua daftar variabel finite.",
+          "ids": [
+            "B24-08A",
+            "B24-08B",
+            "B24-08C",
+            "B24-08D",
+            "B24-08E"
+          ]
+        },
+        {
+          "bab": 9,
+          "focus": "Ring non-Noetherian dan batas rantai",
+          "review_scope": "Saksi variabel baru memberi proof umum, bukan ekstrapolasi dari grid finite.",
+          "bounds": "k field; ring infinite variables berarti polynomial yang masing-masing memakai finitely many variables.",
+          "ids": [
+            "B24-09A",
+            "B24-09B",
+            "B24-09C",
+            "B24-09D",
+            "B24-09E"
+          ]
+        },
+        {
+          "bab": 10,
+          "focus": "Radical ideal dan nilpotensi quotient",
+          "review_scope": "Radical mencatat pangkat yang masuk ideal; primer dan prima tidak dipertukarkan.",
+          "bounds": "R commutative ber-1; I ideal, proper bila dibutuhkan untuk prima.",
+          "ids": [
+            "B24-10A",
+            "B24-10B",
+            "B24-10C",
+            "B24-10D",
+            "B24-10E",
+            "B24-10F"
+          ]
+        },
+        {
+          "bab": 11,
+          "focus": "Colon ideal dan witness pangkat",
+          "review_scope": "Colon menyimpan annihilator serta stabilisasi; saturation dikenalkan sebagai union tanpa membuka lokalisasi.",
+          "bounds": "R commutative ber-1; Noetherian disebut hanya untuk stabilitas.",
+          "ids": [
+            "B24-11A",
+            "B24-11B",
+            "B24-11C",
+            "B24-11D",
+            "B24-11E"
+          ]
+        },
+        {
+          "bab": 12,
+          "focus": "Ideal primer dan radical prima",
+          "review_scope": "Primer berarti product masuk ideal memaksa satu faktor atau pangkat faktor lain; prima kasus lebih kuat.",
+          "bounds": "R commutative ber-1; Q proper. Primary=primer, prime=prima.",
+          "ids": [
+            "B24-12A",
+            "B24-12B",
+            "B24-12C",
+            "B24-12D",
+            "B24-12E"
+          ]
+        },
+        {
+          "bab": 13,
+          "focus": "Primer melalui nol-pembagi quotient",
+          "review_scope": "Criterion quotient memudahkan verifikasi komponen konkret, tetapi radical maximal memerlukan proof tersendiri.",
+          "bounds": "R commutative ber-1; quotient nonnol karena ideal proper.",
+          "ids": [
+            "B24-13A",
+            "B24-13B",
+            "B24-13C",
+            "B24-13D",
+            "B24-13E"
+          ]
+        },
+        {
+          "bab": 14,
+          "focus": "Ideal irreducible dan finite intersections",
+          "review_scope": "ACC menghasilkan irisan finite ideal irreducible melalui maximal counterexample, bukan algoritme komputasi yang diklaim berhenti.",
+          "bounds": "R commutative ber-1 Noetherian; hanya ideal proper yang diuraikan.",
+          "ids": [
+            "B24-14A",
+            "B24-14B",
+            "B24-14C",
+            "B24-14D",
+            "B24-14E"
+          ]
+        },
+        {
+          "bab": 15,
+          "focus": "Irreducible menjadi primer pada Noetherian",
+          "review_scope": "Stabilisasi annihilator memungkinkan proof lokal yang tidak mengasumsikan primary decomposition terlebih dahulu.",
+          "bounds": "R Noetherian commutative ber-1 nonnol;0 irreducible setelah quotient bila diperlukan.",
+          "ids": [
+            "B24-15A",
+            "B24-15B",
+            "B24-15C",
+            "B24-15D",
+            "B24-15E",
+            "B24-15F"
+          ]
+        },
+        {
+          "bab": 16,
+          "focus": "Dekomposisi primer finite dan minimalitas",
+          "review_scope": "Existence diperoleh dari dua theorem terdahulu; minimality berarti irredundant dengan radicals berbeda.",
+          "bounds": "R Noetherian commutative ber-1; I proper.",
+          "ids": [
+            "B24-16A",
+            "B24-16B",
+            "B24-16C",
+            "B24-16D",
+            "B24-16E"
+          ]
+        },
+        {
+          "bab": 17,
+          "focus": "Sertifikat dekomposisi monomial",
+          "review_scope": "Membership dibuktikan lewat koefisien monomial sehingga contoh tidak bersandar grid finite atau algoritme Gröbner.",
+          "bounds": "k field; R=k[x,y]; I=(x²,xy).",
+          "ids": [
+            "B24-17A",
+            "B24-17B",
+            "B24-17C",
+            "B24-17D",
+            "B24-17E",
+            "B24-17F",
+            "B24-17G"
+          ]
+        },
+        {
+          "bab": 18,
+          "focus": "Prima terkait melalui annihilator",
+          "review_scope": "Associated primes didefinisikan algebraically; contoh embedded tidak dianggap komponen irreducible baru suatu himpunan.",
+          "bounds": "R commutative ber-1; Noetherian untuk theorem existence Bab19.",
+          "ids": [
+            "B24-18A",
+            "B24-18B",
+            "B24-18C",
+            "B24-18D",
+            "B24-18E"
+          ]
+        },
+        {
+          "bab": 19,
+          "focus": "Uniqueness yang benar dan komponen yang berubah",
+          "review_scope": "Radicals minimal decomposition intrinsic; primary components embedded dapat berubah. Bukti lokal menjaga batas dengan lokalisasi.",
+          "bounds": "R Noetherian commutative ber-1; I proper, decomposition finite irredundant dengan radicals berbeda.",
+          "ids": [
+            "B24-19A",
+            "B24-19B",
+            "B24-19C",
+            "B24-19D",
+            "B24-19E",
+            "B24-19F"
+          ]
+        }
+      ]
+    }
+  },
+  "critical_units": {
+    "B23-07E": "Pernyataan06E mendahului quotient hanya sebagai orientasi; proof dipindah ke07E sesudah well-defined aksi. Tidak memakai theorem pertama untuk membuktikan hukum quotient.",
+    "B23-08D": "Minimal generating set terhadap inclusion dipisah minimum cardinality. Tidak lagi memerlukan basis yang belum didefinisikan.",
+    "B23-10D": "Denominator finite membantah fg, bukan basis secara diam-diam; proof Q nonfree diletakkan14D.",
+    "B23-12B": "Basis delta memakai ring nonnol; support finite dan evaluasi t memberi uniqueness. Product infinite tidak diklaim nonfree dengan semua basis.",
+    "B23-14D": "Dua rational nonzero dependent atas Z; basis paling satu; Q bukan cyclic. Torsion-free bukan free.",
+    "B23-15A": "Iso linear membawa pR^m ke pR^n; quotient iso vector spaces dan dimension finite. Butuh maximal ideal ring nonnol dari Buku18, tidak tensor.",
+    "B23-17F": "BA image termuat im C tepat syarat descend map; example24=3·8, bukan chain-map theory.",
+    "B23-18B": "T(a,b)=(0,a); e1 cyclic; kernel map k[x]→V tepat(x²) dari coefficient0 dan1, bukan hanya karena T²=0.",
+    "B24-07C": "Proof Hilbert coefficient-bound menangani nol-pembagi; remainder degree strict lebih kecil atau0, constant base disebut; kedua containment K=J.",
+    "B24-09C": "Criterion cyclic fp⇒kernel fg dibuktikan via lifts u,v: J generated 1−uv(1),u(k_l). Tidak mengandalkan invariansi presentasi tanpa proof.",
+    "B24-15C": "z=sa=rb^n memberi zb=0; equality Ann(b^(n+1))=Ann(b^n) memberi z=0 tanpa membatalkan b.",
+    "B24-16A": "Existence primer bertumpu dua theorem berproof lokal, bukan grid contoh/M2.",
+    "B24-17C": "Monomial basis criterion membuktikan semua polynomial; grid12×12 hanya cross-check terbatas.",
+    "B24-18B": "Ann tuple finite intersection; bila intersection prime, product ideal memaksa satu ideal sama prime. Ann komponen nonzero radical p_i.",
+    "B24-19B": "Keluarga annihilator dalam cyclic submodule nonzero; maksimal relatif via ACC memberi prime; semua radicals p_i dari satu komponen supported. Tidak circular dengan uniqueness.",
+    "B24-19D": "Qλ quotient dual numbers; intersection dengan(x) tepat x(x,y); λ≠μ dibedakan (μ−λ)x. Berlaku semua field termasuk2elemen.",
+    "B24-19E": "p_i minimal dan distinct memberi a_j∈p_j\\p_i; product powers s di semua komponen lain, s luar p_i. Primary memberi reverse containment; tanpa localization ring."
+  },
+  "overlap_decisions": [
+    "B23-06E pernyataan orientasi,07E proof setelah quotient; tidak dua proof identik.",
+    "B23-09C cyclic,16B n generator,17A data finite relation; generalisasi dengan fungsi berbeda.",
+    "B24-02E witness turun,09D merujuknya untuk batas permanence; tidak proof ulang panjang.",
+    "B24-13C criterion quotient komponen,17D merujuknya dalam certificate decomposition.",
+    "Dasar ideal/quotient Buku18, UFD Buku19, vektor Buku09 dan matriks Buku08 dipakai sebagai bekal; tidak dibuat kursus pemilik kedua.",
+    "Buku25 localization/Spec,26 exact/Tor/Ext,27 geometri dan38 Gröbner tidak dibangun."
+  ]
+}

@@ -1,0 +1,1043 @@
+{
+  "coverage": "Subset exact terpilih, bukan seluruh196 contoh/angka. Grid bukan proof universal.",
+  "fixtures": [
+    {
+      "id": "B23-16D",
+      "actual": [
+        0,
+        4
+      ],
+      "expected": [
+        0,
+        4
+      ],
+      "scope": "Seluruh8 calon, bukan theorem peta arbitrary"
+    },
+    {
+      "id": "B23-17B",
+      "actual": 6,
+      "expected": 6,
+      "scope": "Jumlah wakil contoh diagonal"
+    },
+    {
+      "id": "B23-06C",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "Seluruh6 residu"
+    },
+    {
+      "id": "B23-11C",
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "scope": "Koordinat satu contoh"
+    },
+    {
+      "id": "B23-16C",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "Relation dan witness onto, bukan seluruh kernel"
+    },
+    {
+      "id": "B24-11A",
+      "actual": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "expected": [
+        0,
+        3,
+        6,
+        9
+      ],
+      "scope": "Residues colon integer modulo12"
+    },
+    {
+      "id": "B24-11B",
+      "actual": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          4
+        ],
+        [
+          0,
+          2,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "scope": "Seluruh8 residu tiap pangkat contoh"
+    },
+    {
+      "id": "B24-17C-grid-0-0",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-1",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-2",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-3",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-4",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-5",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-6",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-7",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-8",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-9",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-10",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-0-11",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-0",
+      "actual": false,
+      "expected": false,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-1-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-2-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-3-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-4-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-5-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-6-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-7-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-8-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-9-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-10-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-0",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-1",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-2",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-3",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-4",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-5",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-6",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-7",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-8",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-9",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-10",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B24-17C-grid-11-11",
+      "actual": true,
+      "expected": true,
+      "scope": "Grid144 monomial; proof universal tetap criterion coefficient B24-17B,C"
+    },
+    {
+      "id": "B23-18A",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "Nilpotent matrix square is separately checked below"
+    },
+    {
+      "id": "B23-18B",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "Exact matrix product over Z, hence all fields via coefficient map"
+    }
+  ]
+}
