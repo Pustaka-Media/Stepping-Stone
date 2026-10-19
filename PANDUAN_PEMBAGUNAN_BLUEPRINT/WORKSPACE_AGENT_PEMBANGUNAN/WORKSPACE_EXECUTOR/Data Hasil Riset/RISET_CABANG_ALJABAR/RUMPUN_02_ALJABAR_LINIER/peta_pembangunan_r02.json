@@ -31,12 +31,18 @@
       "nomor": 9,
       "judul": "Ruang Vektor dan Transformasi Linear: Basis, Kernel, dan Isomorfisme",
       "batas_asli": "Batas: ruang vektor, subruang, basis, dan transformasi linear beserta kernel serta ruang hasilnya. Nilai eigen dan bentuk kanonik di Buku 11; turunan dan integral vektor menjadi milik cabang Calculus.",
-      "status": "belum_dibangun",
+      "status": "dibangun_dan_lulus_uji_lokal",
       "sumber_peta": [
-        "R02-S1",
-        "R02-S5"
+        "R02-S16",
+        "R02-S17",
+        "R02-S18",
+        "R02-S19",
+        "R02-S20",
+        "R02-S21",
+        "R02-S22",
+        "R02-S23"
       ],
-      "prasyarat_khusus": "Aljabar Elementer dan buku terdahulu yang relevan"
+      "prasyarat_khusus": "SPL/rank/parameterisasi Buku 07 dan matriks/invers Buku 08; tanpa kalkulus. Quotient/dual sebagai pengayaan; inner product real hingga sebagai bekal Buku 11."
     },
     {
       "nomor": 10,
@@ -61,5 +67,5 @@
       "prasyarat_khusus": "Aljabar Elementer dan buku terdahulu yang relevan"
     }
   ],
-  "keputusan": "Lima judul dan batas dipertahankan. Buku 07–08 telah dibangun dan diuji lokal, belum audit independen; Buku 09–11 belum dibangun. Buku 10 tetap memuat analisis kompleks dan Möbius."
+  "keputusan": "Lima judul dan batas dipertahankan. Buku 07–09 dibangun dan diuji lokal, belum audit independen; Buku 10–11 belum dibangun. Buku 10 tetap memuat analisis kompleks dan Möbius."
 }

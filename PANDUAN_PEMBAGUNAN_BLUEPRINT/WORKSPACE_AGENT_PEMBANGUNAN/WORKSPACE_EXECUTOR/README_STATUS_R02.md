@@ -4,7 +4,7 @@
 
 Branch sesi: `arena/b05be8bf-panduan-kerja-arena-agent`. Baseline pembangunan Buku 07: `ce04c38`; baseline sebelum Buku 08: `9526434`. PR terkait: https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/pull/17 ; tetap terbuka dan tidak digabungkan.
 
-Instruksi aktif adalah mulai membangun Blueprint/Brief Rumpun 02 dengan riset internet spesifik. Putaran awal membangun Buku 07, dilanjutkan Buku 08 atas instruksi pengguna. Keduanya lulus pengujian lokal; Buku 09–11 belum dibangun. Jangan menafsirkan hasil lokal ini sebagai penyelesaian seluruh rumpun.
+Instruksi aktif adalah mulai membangun Blueprint/Brief Rumpun 02 dengan riset internet spesifik. Putaran awal membangun Buku 07, dilanjutkan Buku 08 atas instruksi pengguna. Buku 07–09 kini lulus pengujian lokal; Buku 10–11 belum dibangun. Jangan menafsirkan hasil lokal ini sebagai penyelesaian seluruh rumpun.
 
 ## Sumber kebenaran
 
@@ -52,4 +52,22 @@ git diff --check
 
 `matriks_eksak.py` menggunakan Fraction, dua rute determinan independen dan Gauss–Jordan untuk invers. Fixture harapan eksplisit ditulis terpisah pada `angka_buku_08.py`; tidak digenerasikan dari hasil mesin uji. Hasil dan metode hitung ada dalam laporan/JSON validasi, bukan angka perkiraan. Skema/renderer/validator pipeline tetap; guard regresi lama diperbarui untuk mewajibkan sinkronisasi spec buku lanjutan yang kini dibangun, bukan selamanya mengharuskan Buku 08 stub.
 
-Target berikutnya Buku 09, dilanjutkan 10–11 dengan gerbang validasi dan audit yang sama. Jangan merge/auto-merge PR tanpa instruksi pengguna.
+Target berikutnya Buku 10, dilanjutkan Buku 11 dengan gerbang validasi dan audit yang sama. Jangan merge/auto-merge PR tanpa instruksi pengguna.
+
+## Kelanjutan Buku 09
+
+Authoring dan riset tersedia pada `field_brief_buku_09.txt`, `catatan_riset_buku_09.md` dan ledger sumber. Hasil terstruktur, registry, ekspor dan laporan memakai akhiran `_09`; audit mengikuti `instruksi_audit_09.md`. Laporan Buku 07–08 adalah snapshot pembangunannya; JSON regresi dapat diperbarui agar memeriksa spec aktif Buku 09, bukan membekukannya sebagai stub.
+
+```bash
+python3 simpan_riset_09.py
+python3 angka_buku_09.py
+python3 bangun_buku_09.py
+python3 -m blueprint_tools run 'Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/spec_buku_09.json'
+python3 -m blueprint_tools validate 'Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/spec_buku_09.json'
+python3 uji_buku_09.py
+python3 uji_buku_08.py
+python3 uji_r02.py
+git diff --check
+```
+
+Fixture Buku 09 sengaja melaporkan contoh terpilih, bukan menjanjikan semua digit atau seluruh pembuktian telah diuji otomatis. Target Buku 07–08 dan stub Buku 10–11 dipertahankan terhadap baseline sebelum pembangunan Buku 09. PR tetap tidak digabungkan.

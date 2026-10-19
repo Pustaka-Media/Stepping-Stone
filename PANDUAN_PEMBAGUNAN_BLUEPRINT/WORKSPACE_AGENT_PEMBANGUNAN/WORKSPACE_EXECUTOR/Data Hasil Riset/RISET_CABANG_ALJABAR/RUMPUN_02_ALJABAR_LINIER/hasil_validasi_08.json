@@ -40,13 +40,14 @@
   "export_roundtrip_identik": true,
   "injector_idempoten": true,
   "render_deterministik": true,
-  "buku_07_09_10_11_tidak_berubah": true,
+  "buku_07_10_11_tidak_berubah": true,
+  "buku_09_sinkron_spec_aktif_atau_stub": true,
   "jumlah_bab_07_08_berbeda": true,
   "target_sha256": "357a01ebfa1c956bce876f14cfe9c3621715e376737a8aa5444acddf7fc3fa68",
   "batas_uji": [
     "Tidak mengklaim seluruh bukti umum otomatis diverifikasi; yang diuji fixture, identitas tertentu, dan kasus batas.",
     "Pemeriksaan numerik mencakup setiap numeric_ref Sub Bab; sebagian fixture dipakai pada lebih dari satu Sub Bab.",
     "Angka harapan adalah nilai keluaran eksplisit, bukan semua digit di teks atau jumlah seluruh pernyataan matematika.",
-    "Audit substantif independen serta pratinjau Logseq/EPUB belum dilakukan; Buku 09–11 belum dibangun."
+    "Audit substantif independen serta pratinjau Logseq/EPUB belum dilakukan; Buku 09 mengikuti spec aktif bila ada; Buku 10–11 belum dibangun."
   ]
 }

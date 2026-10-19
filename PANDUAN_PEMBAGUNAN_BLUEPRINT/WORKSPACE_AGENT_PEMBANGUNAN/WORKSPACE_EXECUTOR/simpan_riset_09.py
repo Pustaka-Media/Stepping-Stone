@@ -1,0 +1,18 @@
+"""Persistensi ledger hasil pembacaan; tidak mengunduh atau mengklaim bagian yang gagal."""
+import json
+from bangun_buku_09 import DATA
+records=[
+('16','Simon Wadsley, Linear Algebra','https://www.dpmms.cam.ac.uk/~sjw47/LecturesM16.pdf','Chunk 0,1,3,4 dari 14; chunk 2,5,6,7 gagal. PDF dibatasi 30 halaman.','Aksioma, subruang, span, independensi, basis/keunikan; jumlah langsung, pelengkap, peta dan representasi melalui citra basis. Steinitz hanya pernyataan pada bagian terbaca; bukti lokal disusun mandiri. Rank–nullity, change basis dan dual pada bagian lain tidak diklaim dibaca.'),
+('17','Dan Collins, Isomorphism Theorems','https://pi.math.cornell.edu/~dcollins/math4310/IsomorphismTheorems.pdf','Chunk 0 dari 2.','Basis quotient via perluasan; peta V/ker T ke im T dan syarat U⊆ker T. Salah label coset sumber diperbaiki menjadi v+ker T dan v+U, bukan v+im T atau v+W.'),
+('18','Santiago Cañez, Dual Spaces','https://sites.math.northwestern.edu/scg479/courses/notes/dual-spaces.pdf','Chunk 0 dari 2.','Basis dual, dual ganda, dual map dan transpose. Identifikasi inner-product ke dual dibatasi real hingga bila digunakan; kompleks biasanya konjugat-linear. Annihilator tidak dibaca pada sumber ini.'),
+('19','Oxford, Linear Algebra 3: Dual spaces','https://people.maths.ox.ac.uk/flynn/genus2/alg0506/LALect03.pdf','Chunk 0 dari 1, penuh.','Definisi dual, basis dual, annihilator dan dimensi, evaluasi ke dual ganda. Bagian Proof. adalah placeholder: tidak mengklaim bukti tersedia; bukti hingga dirancang lokal dengan perluasan basis.'),
+('20','Margalit–Rabinoff, Bases as Coordinate Systems','https://textbooks.math.gatech.edu/ila/bases-as-coord-systems.html','Chunk 0 dari 2.','Ekspansi unik dengan selisih relasi nol, koordinat pada basis terurut. Rumus perubahan dua basis diturunkan lokal, bukan diatribusikan ke bagian tak terbaca.'),
+('21','Margalit–Rabinoff, The Rank Theorem','https://textbooks.math.gatech.edu/ila/rank-thm.html','Chunk 0 dari 2.','Rank dan nullitas matriks, hitungan pivot dan variabel bebas. Bukti abstrak melalui perluasan basis kernel disusun lokal; ukuran kernel domain dan image kodomain diperiksa terpisah.'),
+('22','Margalit–Rabinoff, Orthogonal Sets','https://textbooks.math.gatech.edu/ila/orthogonal-sets.html','Chunk 0,1 dari 3.','Daftar ortogonal nonnol bebas, normalisasi, proyeksi dan Gram–Schmidt, span prefiks. Input dependen dapat memberi residu nol yang wajib dilewati, tidak dibagi normanya.'),
+('23','Margalit–Rabinoff, The Dot Product','https://textbooks.math.gatech.edu/ila/dot-product.html','Chunk 0 dari 2.','Dot product real, norma, jarak, unit vector. Inner product berbobot dan bukti Cauchy–Schwarz diturunkan lokal dari positif definit, bukan diklaim kutipan bagian ini.'),
+('24','Sheldon Axler, Linear Algebra Done Right, fourth edition','https://linear.axler.net/LADR4e.pdf','Chunk 0 dari 8: frontmatter dan daftar isi saja.','Peta urutan topik saja; tidak dipakai sebagai rujukan substantif Bab/Sub Bab.'),
+('25','Alex Wang, Math 340 Abstract Linear Algebra','https://sites.math.washington.edu/~awaw/teaching/math340_su23/notes.pdf','Chunk 0,3,5 dari 13; chunk 2,4 gagal.','Medan, jumlah/subruang, direct sum, independensi, awal basis. Ada typo independent/dependent, syarat LI hilang pada butir keunikan, serta indeks penyebut; gunakan definisi dan pembuktian lokal yang benar. Bukan sumber utama untuk bagian sesudah awal basis.')]
+p=DATA/'sumber_riset.json';ledger=json.loads(p.read_text());ids={r['id'] for r in ledger['sumber']}
+for n,title,url,scope,use in records:
+ if 'R02-S'+n not in ids:ledger['sumber'].append(dict(id='R02-S'+n,judul=title,url=url,status='dibaca_dengan_lingkup_tercatat',bagian_dibaca=scope,ambilan=use))
+p.write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+'\n')

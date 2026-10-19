@@ -49,10 +49,17 @@ def main():
                          'Pembaca mampu mengidentifikasi entri menurut pasangan indeks baris dan kolom.',1)
     assert changed!=text and render(parse_target(changed,spec))==changed
     # Prior Blueprint is frozen at delivered commit; do not relax this assertion.
-    for n in [7,9,10,11]:
+    for n in [7,10,11]:
         p=ROOT/TARGET/f'Blueprint Buku {n:02}.md'
         original=subprocess.check_output(['git','show','9526434:'+str(p.relative_to(ROOT))],cwd=ROOT)
         assert p.read_bytes()==original,f'Buku {n} berubah di luar target'
+    spec9_path=DATA/'spec_buku_09.json'
+    if spec9_path.exists():
+        spec9=json.loads(spec9_path.read_text());check_spec(spec9)
+        assert (ROOT/TARGET/'Blueprint Buku 09.md').read_text()==render(spec9)
+    else:
+        p=ROOT/TARGET/'Blueprint Buku 09.md'
+        assert p.read_bytes()==subprocess.check_output(['git','show','9526434:'+str(p.relative_to(ROOT))],cwd=ROOT)
     spec7=json.loads((DATA/'spec_buku_07.json').read_text())
     assert len(spec7['chapters'])!=len(spec['chapters'])
     assert (ROOT/TARGET/'Blueprint Buku 07.md').read_text()==render(spec7)
@@ -160,12 +167,12 @@ def main():
       'angka_harapan_dihitung_ulang':expected_count,'angka_meleset':0,'pemeriksaan_identitas_tambahan':laws,
       'matriks_grid_dan_acak_deterministik':len(grid_matrices),'spec_rusak_ditolak':len(bad),'nesting_rusak_ditolak':1,
       'input_atau_jawaban_numerik_rusak_ditolak':invalid,'export_roundtrip_identik':True,'injector_idempoten':True,
-      'render_deterministik':True,'buku_07_09_10_11_tidak_berubah':True,
+      'render_deterministik':True,'buku_07_10_11_tidak_berubah':True,'buku_09_sinkron_spec_aktif_atau_stub':True,
       'jumlah_bab_07_08_berbeda':True,'target_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
       'batas_uji':['Tidak mengklaim seluruh bukti umum otomatis diverifikasi; yang diuji fixture, identitas tertentu, dan kasus batas.',
         'Pemeriksaan numerik mencakup setiap numeric_ref Sub Bab; sebagian fixture dipakai pada lebih dari satu Sub Bab.',
         'Angka harapan adalah nilai keluaran eksplisit, bukan semua digit di teks atau jumlah seluruh pernyataan matematika.',
-        'Audit substantif independen serta pratinjau Logseq/EPUB belum dilakukan; Buku 09–11 belum dibangun.']}
+        'Audit substantif independen serta pratinjau Logseq/EPUB belum dilakukan; Buku 09 mengikuti spec aktif bila ada; Buku 10–11 belum dibangun.']}
     (DATA/'hasil_validasi_08.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(report,ensure_ascii=False,indent=2))
 
