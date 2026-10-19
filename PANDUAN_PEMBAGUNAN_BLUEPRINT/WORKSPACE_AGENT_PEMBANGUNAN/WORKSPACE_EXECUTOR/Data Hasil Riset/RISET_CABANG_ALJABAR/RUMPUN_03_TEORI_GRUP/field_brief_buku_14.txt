@@ -1,0 +1,109 @@
+@ Peta yang menghormati operasi|06|Homomorfisme mempertahankan operasi, bukan sekadar jumlah unsur.|Grup domain dan kodomain sudah terdefinisi dari Buku 12.
+Persamaan homomorfisme|φ(ab)=φ(a)φ(b)|Menguji pelestarian operasi~Tetapkan operasi pada kedua sisi sebelum substitusi.|φ:Z→Z,φ(x)=2x adalah homomorfisme aditif.|Operasi domain dan kodomain bisa ditulis berbeda.
+Identitas dipertahankan|φ(e_G)=e_K|Membuktikan akibat identitas~Gunakan φ(e)=φ(e)² lalu pembatalan.|Mengapa peta konstan ke unsur bukan identitas gagal?|Peta grup tidak bebas memilih citra identitas.
+Invers dipertahankan|φ(a⁻¹)=φ(a)⁻¹|Menurunkan pelestarian invers~Petakan aa⁻¹=e dan gunakan keunikan invers.|Untuk peta aditif, φ(−x)=−φ(x).|Pelestarian invers adalah akibat, bukan aksioma terpisah.
+Pangkat dipertahankan|φ(a^m)=φ(a)^m|Memperluas sifat ke integer~Gunakan induksi dan aturan invers.|Pada peta Z→Z6, citra 5 ditentukan citra 1.|Generator mengurangi informasi yang perlu diberikan.
+Bijection yang bukan homomorfisme|φ(x)=x+1 pada Z|Membedakan fungsi dan struktur~Uji identitas atau pasangan sederhana.|φ(0)=1 sehingga tidak homomorfisme aditif.|Kesamaan kardinalitas tidak cukup bagi isomorfisme.
+Komposisi homomorfisme|ψφ:G→L bila φ:G→K,ψ:K→L|Membuktikan kompatibilitas peta berantai~Petakan ab melalui dua tahap lalu kelompokkan citranya.|Z→Z→Z dengan penggandaan lalu perkalian3 sama perkalian6.|Domain peta kedua harus menerima image peta pertama.
+@ Image dan pembatasan kodomain|06|Image adalah bagian kodomain yang benar-benar dicapai.|Tidak menyimpulkan surjektivitas dari notasi anak panah saja.
+Definisi image|imφ={φ(g):g∈G}|Menentukan himpunan nilai aktual~Hitung citra seluruh domain kecil atau bentuk umum.|φ:Z→Z, x↦2x mempunyai image 2Z.|Kodomain dapat lebih besar daripada image.
+Image merupakan subgrup|φ(a)φ(b)⁻¹=φ(ab⁻¹)|Membuktikan uji subgroup image~Pakai pelestarian invers dan operasi.|Tunjukkan 2Z≤Z melalui peta penggandaan.|Perlu saksi preimage untuk setiap unsur image.
+Surjektif ke image|G→imφ|Mengoreksi kodomain peta~Bedakan peta asli dan peta dengan codomain dipersempit.|Z→2Z,x↦2x onto meski Z→Z tidak onto.|Penyempitan codomain tidak mengganti rumus fungsi.
+Image subgrup domain|φ(H)≤K jika H≤G|Membuktikan pelestarian subgroup maju~Ambil dua citra dari H.|Citra 3Z melalui x↦2x adalah 6Z.|Normalitas image memerlukan syarat tambahan nanti.
+Citra himpunan bukan preimage|φ(H) versus φ⁻¹(L)|Membedakan arah penelusuran~Tulis tipe setiap set sebelum menghitung.|Untuk x↦2x, citra 3Z dan preimage 3Z berbeda.|Notasi inverse-image tidak memerlukan φ invertibel.
+@ Kernel dan injektivitas|06|Kernel mengukur unsur yang menjadi tidak terlihat oleh peta.|Belum mendefinisikan grup hasil bagi sebelum normalitas.
+Definisi kernel|kerφ={g:φ(g)=e_K}|Menghitung unsur yang runtuh~Cari semua solusi persamaan citra identitas.|Z12→Z4,[x]↦[x] mempunyai kernel {0,4,8}.|Kernel adalah subset domain, bukan kodomain.
+Kernel subgrup|φ(ab⁻¹)=e untuk a,b∈kerφ|Membuktikan closure kernel~Gunakan uji dua unsur dan identitas.|Kernel peta nol adalah seluruh domain.|Kernel tidak harus trivial.
+Kernel trivial iff injektif|φ(a)=φ(b) iff a⁻¹b∈kerφ|Membuktikan ekuivalensi kernel trivial dan injektivitas~Ubah kesamaan citra menjadi identitas.|Peta Z→Z,x↦2x injektif dengan kernel {0}.|Tidak onto tidak berarti tidak injektif.
+Preimage satu titik|φ⁻¹(φ(g))=g kerφ|Mendeskripsikan fiber~Buktikan dua inklusi melalui kesamaan citra.|Fiber 1 pada Z12→Z4 ialah {1,5,9}.|Semua fiber nonempty merupakan koset kernel.
+Rumus ukuran homomorfisme hingga|card(G)=card(kerφ)card(imφ)|Menurunkan penghitungan fiber~Gabungkan partisi domain dan ukuran koset.|12=3·4 untuk map Z12→Z4.|Finiteness diperlukan untuk rasio kardinalitas integer.
+@ Homomorfisme dari generator siklik|03,06|Citra generator menentukan peta tetapi harus menghormati relasi periode.|Teori siklik Buku 13 dipakai sebagai prasyarat.
+Peta dari Z|φ(k)=b^k|Membangun peta dari satu pilihan b~Gunakan penjumlahan eksponen untuk homomorfisme.|Z→C5 ditentukan oleh citra 1.|Tidak ada relasi periode yang membatasi b di domain Z.
+Peta dari Cn|b^n=e|Menentukan syarat bebas wakil~Bandingkan eksponen yang berbeda kelipatan n.|C6→C4 dapat mengirim generator ke unsur orde1 atau2.|Tidak setiap pilihan citra memberi fungsi pada kelas residu.
+Menghitung peta Cn ke Cm|n k=0 mod m|Menyelesaikan pilihan citra generator~Hitung solusi k modulo m.|C6→C4 mempunyai dua peta.|Jumlah peta berbeda dari jumlah peta onto.
+Kernel peta siklik|Eksponen yang masuk identitas|Menghitung kernel lewat orde citra~Cari periode b pada domain.|C12→C4,generator↦generator mempunyai kernel orde3.|Citra generator yang sama memberi peta yang sama.
+Peta siklik tak terdefinisi|[x]_m↦[x]_n|Menolak formula bebas wakil yang gagal~Bandingkan wakil 0 dan m.|Z4→Z6 dengan formula identitas wakil gagal.|Formula integer belum tentu peta kelas residu.
+@ Normalitas melalui konjugasi|05,06|Normalitas adalah syarat invariansi subgroup terhadap seluruh induk.|Homomorfisme dan subgrup dari bab sebelumnya sudah tersedia.
+Definisi normal|N◁G iff gNg⁻¹=N semua g|Menguji invariansi subgroup~Periksa kedua inklusi atau gunakan g dan g⁻¹.|Setiap subgroup abelian normal.|Komutativitas mempermudah tetapi tidak diperlukan.
+Koset kiri sama koset kanan|gN=Ng semua g|Membuktikan equivalence normalitas~Kalikan kesamaan himpunan pada sisi yang benar.|Gunakan normalitas 2Z di Z.|Kesamaan satu koset belum normalitas global.
+Kernel selalu normal|φ(gng⁻¹)=e|Membuktikan invariansi kernel~Petakan konjugat dan sederhanakan citranya.|A3=ker sgn dalam S3.|Kernel memberi cara efektif menemukan subgroup normal.
+Subgrup indeks dua|[G:H]=2 ⇒ H◁G|Membuktikan normalitas dari partisi~Koset selain H adalah komplemen H pada kedua sisi.|A3 normal dalam S3.|Tidak perlu menganggap semua subgroup indeks kecil normal.
+Normalitas tidak transitif|N◁H dan H◁G belum N◁G|Menyediakan tandingan rantai~Gunakan subgroup orde2 dari V4 di A4.|⟨(12)(34)⟩ normal di V4 tetapi tidak di A4.|Arah induk harus disebut pada setiap tanda normal.
+@ Operasi himpunan pada subgroup normal|05,06|Pembuktian set-level mendahului pemakaian pada quotient.|N,M normal dalam G bila diperlukan; belum klasifikasi grup.
+Irisan subgroup normal|N∩M◁G|Membuktikan preservasi irisan~Konjugasi mempertahankan keanggotaan dua set.|Irisan dua kernel kembali normal.|Tidak perlu N dan M saling memuat.
+Produk subgroup|HN={hn}|Menguji closure ketika N normal~Pindahkan n melewati h menggunakan konjugasi.|Dalam S3, H=⟨(12)⟩,N=A3 memberi HN=S3.|Produk set belum otomatis subgroup tanpa syarat.
+Normalitas produk dua normal|NM◁G|Memisahkan subgroup dan invariansi~Konjugasikan kedua faktor sekaligus.|Di Z12, jumlah subgroup orde3 dan orde4 adalah seluruh grup.|Irisan dan produk normal mempunyai peran berbeda.
+Image subgroup normal|φ(N)◁imφ|Membuktikan normalitas relatif image~Ambil konjugator yang mempunyai preimage.|Peta embedding tidak menjamin image normal dalam codomain lebih besar.|Surjektivitas diperlukan jika normalitas diminta di seluruh codomain.
+Preimage subgroup normal|φ⁻¹(L)◁G bila L◁K|Membuktikan tarik balik normalitas~Petakan konjugat lalu gunakan invariansi L.|Preimage {0} pada map ke Z4 ialah kernel.|Arah preimage lebih kuat daripada image.
+@ Mengapa quotient membutuhkan normalitas|05|Perubahan wakil harus tidak mengubah kelas hasil produk.|Koset dan partisi Buku 12; komposisi kanan dahulu Buku 13.
+Wakil berbeda dalam satu kelas|aN=a′N|Menentukan uji bebas wakil~Nyatakan a′=an1 dan b′=bn2.|Bandingkan abN dengan an1bn2N.|Setiap pemindahan faktor N perlu alasan.
+Kegagalan pada S3|H=⟨(12)⟩ bukan normal|Membangun dua hasil dari wakil sama~Ambil e dan (12) sebagai wakil H, lalu b=(13).|bH berbeda dari (12)bH.|Bukan setiap set koset membawa produk alami.
+Normalitas memperbaiki produk|n1b=b(b⁻¹n1b)|Membuktikan well-defined multiplication~Gunakan konjugat berada dalam N dan gabungkan faktor akhir.|Turunkan an1bn2N=abN.|Bukti harus menangani perubahan kedua wakil.
+Aksioma pada quotient|(aN)(bN)=abN|Menurunkan struktur grup~Warisi asosiativitas dan berikan identitas serta invers.|Identitas N dan invers a⁻¹N.|Aksioma baru boleh dibahas sesudah bebas wakil.
+Notasi aditif quotient|G/N untuk G abelian|Menerjemahkan ke penjumlahan koset~Jaga perbedaan unsur induk dan kelas.|Pada Z/3Z, (1+3Z)+(2+3Z)=3Z.|Kelas identitas adalah himpunan, bukan integer nol literal.
+@ Proyeksi alami dan ukuran quotient|05,06|Proyeksi membuang informasi tepat sebanyak kernel yang dipilih.|N◁G; quotient bukan subset kanonik G.
+Proyeksi alami|π(g)=gN|Membuktikan π onto dan homomorfisme~Gunakan definisi operasi quotient.|Z→Z/5Z mempunyai proyeksi residu.|Onto berarti setiap kelas punya wakil.
+Kernel proyeksi|kerπ=N|Mengidentifikasi informasi yang dihapus~π(g)=N iff g∈N.|Pada Z12/H, kernel H={0,4,8}.|Setiap subgroup normal muncul sebagai suatu kernel.
+Ukuran quotient finite|card(G/N)=[G:N]|Menghitung kelas berbeda~Gunakan Lagrange, bukan menghitung wakil sebagai unsur baru.|Z12/{0,4,8} mempunyai empat unsur.|Ukuran kelas dan banyak kelas berbeda.
+Quotient trivial|G/G dan G/{e}|Menangani batas ekstrem~Bangun map eksplisit ke grup trivial dan G.|Tunjukkan G/{e} memuat satu kelas tiap unsur.|Menghapus seluruh grup berbeda dari menghapus identitas saja.
+Orde unsur quotient|ord(gN) membagi ord(g) jika finite|Menentukan kapan pangkat kelas identitas~Cari k terkecil dengan g^k∈N.|Dalam Z12/⟨4⟩, kelas 2 berorde2.|Orde citra dapat turun setelah informasi dihapus.
+@ Isomorfisme dan informasi yang dipertahankan|06|Isomorfisme memerlukan peta eksplisit dua arah yang menghormati operasi.|Klasifikasi abelian menyeluruh ditunda Buku 16.
+Definisi isomorfisme|Bijection homomorfisme|Membuktikan struktur sama~Periksa operasi, injektivitas dan onto.|Z4→U(5),[k]↦2^k.|Kesamaan ukuran saja bukan isomorfisme.
+Invers suatu isomorfisme|φ⁻¹ juga homomorfisme|Menurunkan pelestarian operasi invers~Tarik kembali φ(a)φ(b)=φ(ab).|Jelaskan mengapa inverse map sah sebagai peta grup.|Inverse-function memerlukan bijektivitas, berbeda dari preimage set.
+Orde unsur invariant|ordφ(g)=ord g untuk isomorfisme|Membuktikan preservasi periode~Gunakan kedua arah peta.|C4 tidak isomorfik C2×C2 karena orde unsur.|Invariant memberi penolakan tanpa mencoba semua bijeksi.
+Komutativitas invariant|G abelian iff K abelian|Membuktikan pemindahan hukum~Gunakan onto untuk memilih preimage dua unsur K.|S3 tidak isomorfik grup abelian orde6.|Hukum universal berpindah lewat isomorfisme.
+Relasi isomorfik|Refleksif, simetris, transitif|Menyusun operasi peta yang diperlukan~Gunakan identitas, invers dan komposisi.|Rangkai dua isomorfisme eksplisit.|Notasi ≅ berbeda dari kesamaan literal himpunan.
+@ Teorema isomorfisme pertama|06|Codomain hasil teorema adalah image, bukan selalu seluruh target peta.|φ:G→K homomorfisme; bukti lengkap map quotient diwajibkan.
+Mendefinisikan map faktor|g kerφ↦φ(g)|Menulis peta dengan tipe tepat~Nyatakan domain quotient dan codomain imφ.|Gunakan Z12→Z4.|Rumus harus menerima kelas, bukan wakil terselubung.
+Bebas wakil map faktor|a kerφ=b kerφ ⇒ φ(a)=φ(b)|Membuktikan definisi sah~Gunakan a⁻¹b∈kerφ.|Bandingkan wakil 1 dan 5 pada map Z12→Z4.|Kernel tepat mengendalikan kesamaan citra.
+Homomorfisme faktor|φ(ab)=φ(a)φ(b)|Memverifikasi operasi kelas~Bandingkan citra produk dengan produk citra.|Tuliskan diagram perhitungan dua kelas.|Well-defined dan homomorfisme adalah dua pemeriksaan berbeda.
+Bijektivitas ke image|Kernel faktor trivial dan onto imφ|Membuktikan kedua arah~Gunakan definisi image dan fiber kernel.|Quotient Z12/{0,4,8} isomorfik Z4.|Tidak boleh mengganti image dengan codomain tanpa onto.
+Contoh codomain terlalu besar|φ:Z4→Z8,[x]↦[2x]|Menguji batas teorema~Hitung kernel dan image sebenarnya.|Image {0,2,4,6}; quotient domain tetap orde4, bukan8.|Peta injektif belum berarti isomorfisme ke seluruh codomain.
+@ Pemfaktoran peta melalui quotient|06|Informasi yang dihapus proyeksi harus juga dihapus oleh peta tujuan.|Tanpa terminologi teori kategori; N◁G.
+Syarat turun ke quotient|N⊆kerφ|Menentukan kapan map faktor ada~Bandingkan citra gn dan g untuk n∈N.|Z→Z4 turun melalui Z/8Z.|Syarat containment harus mengarah ke kernel.
+Konstruksi faktor umum|ψ(gN)=φ(g)|Membuktikan konsistensi peta faktor umum~Gunakan n∈N di kernel lalu operasi φ.|Z/8Z→Z4 mengirim kelas x ke kelas x.|Formula sama dapat memiliki domain berbeda.
+Keunikan pemfaktoran|ψπ=φ|Membuktikan peta faktor tunggal~Setiap kelas adalah π(g), sehingga nilainya dipaksa.|Jelaskan keunikan pada tiap kelas residu.|Keunikan bersumber dari onto proyeksi.
+Kegagalan syarat kernel|N tidak terkandung kerφ|Menemukan wakil bertabrakan~Ambil n∈N dengan citra nonidentitas.|Z→Z4 tidak turun melalui Z/6Z.|Kontrol relasi lebih penting daripada kesamaan rumus.
+Kernel faktor umum|kerψ=(kerφ)/N|Menghitung informasi tersisa~Kelas berada kernel iff wakil berada kerφ.|Z/8Z→Z4 mempunyai kernel {0,4}.|Kernel tingkat kedua adalah subgroup quotient.
+@ Korespondensi subgrup di atas kernel|06|Subgrup quotient berhubungan dengan subgrup induk yang memuat N.|N◁G; bukan semua subgrup G otomatis memenuhi syarat.
+Pasangan peta subgroup|H↦H/N dan L↦π⁻¹(L)|Menyusun dua arah correspondence~Tetapkan syarat N⊆H.|Pada Z12/N, pilih N={0,6}.|Subgrup yang tidak memuat N tidak masuk daftar atas.
+Dua komposisi saling membalik|π⁻¹(H/N)=H|Membuktikan bijeksi correspondence~Gunakan containment N dalam H pada setiap inklusi.|Periksa untuk H=⟨2⟩ di Z12.|Tanpa containment, preimage membesar.
+Inklusi terpelihara|H1⊆H2 iff H1/N⊆H2/N|Membuktikan preservasi order~Tarik atau dorong anggota melalui π.|Susun rantai subgrup di Z12/{0,6}.|Bijection saja belum menjamin hubungan inklusi.
+Normalitas berkorespondensi|H◁G iff H/N◁G/N|Membuktikan melalui konjugasi kelas~Terjemahkan gHg⁻¹ ke quotient.|Pakai subgroup abelian sebagai verifikasi kecil.|Normalitas relatif terhadap induk yang benar.
+Indeks dalam correspondence|[G:H]=[G/N:H/N]|Menghubungkan dua pencacahan koset~Bangun bijeksi gH↦(gN)(H/N).|Pada Z24,N=⟨12⟩,H=⟨4⟩ kedua indeks4.|Ukuran subgroup quotient sendiri berbeda dari indeks ini.
+@ Teorema isomorfisme kedua|06|Map H ke HN/N mempunyai kernel H∩N.|N◁G dan H≤G; H tidak harus normal di G.
+Subgroup produk HN|HN≤G|Menetapkan domain quotient yang sah~Gunakan normalitas N dan closure hasil produk.|S3=⟨(12)⟩A3.|Produk set harus dibuktikan subgroup sebelum di-quotient.
+Map dari H ke HN/N|h↦hN|Mengidentifikasi image map terbatas~Setiap hnN sama dengan hN.|Tunjukkan peta ini onto HN/N.|Wakil h cukup walau anggota HN berbentuk hn.
+Kernel H∩N|hN=N iff h∈N|Menentukan kernel pembatasan~Gabungkan syarat h∈H dan h∈N.|Pada H=⟨(12)⟩,N=A3, intersection trivial.|Intersection berasal dari domain map yang dibatasi.
+Isomorfisme kedua eksplisit|H/(H∩N)≅HN/N|Menerapkan theorem pertama~Tulis h(H∩N)↦hN dan buktikan tipe.|S3/A3 berorde2 dan diperoleh dari H.|Tidak perlu H normal untuk kesimpulan ini.
+Contoh aditif dengan intersection besar|G=Z12,H=⟨2⟩,N=⟨3⟩|Menghitung kedua sisi~HN=H+N dan H∩N=⟨6⟩.|Kedua quotient mempunyai orde3.|Ukuran sama harus disertai peta, bukan pengganti bukti.
+@ Teorema isomorfisme ketiga|06|Quotient bertingkat menghapus relasi yang sama secara dua tahap.|N⊆H dengan N,H normal di G; normalitas tidak transitif umum.
+Normalitas H/N|H/N◁G/N|Memeriksa prasyarat quotient kedua~Gunakan correspondence normalitas.|G=Z24,N=⟨12⟩,H=⟨4⟩.|Rantai subgroup saja belum cukup untuk semua quotient.
+Map quotient bertingkat|gN↦gH|Membuktikan konsistensi peta quotient bertingkat~Gunakan N⊆H agar perubahan wakil tetap dalam H.|Kelas 1+N dan 13+N menuju kelas yang sama mod H.|Containment menjamin konsistensi dua tingkat.
+Kernel map bertingkat|kerψ=H/N|Mengidentifikasi tahap yang dihapus~ψ(gN)=H iff g∈H.|Pada contoh Z24, kernel faktor berorde3.|Kernel terdiri atas kelas, bukan anggota H mentah.
+Isomorfisme ketiga| (G/N)/(H/N)≅G/H |Menurunkan dari theorem pertama~Gunakan onto map gN↦gH.|Pada contoh, ukuran 12/3=4.|Rumus membutuhkan map dan syarat, bukan pembagian simbol.
+Mengaudit rantai normal yang tidak cukup|N◁H◁G belum G/N terdefinisi|Menolak diagram tidak sah~Cari apakah N normal dalam G secara langsung.|Gunakan N=⟨(12)(34)⟩,H=V4,G=A4.|Kegagalan prasyarat tidak diperbaiki oleh notasi quotient.
+@ Homomorfisme tanda dan determinan|04,06|Contoh berbeda menegaskan bahwa teorema peta tidak tergantung jenis unsur.|Determinan Buku 08 dan tanda Buku 13 prasyarat; tanpa representasi grup.
+Peta tanda|sgn:Sn→{1,−1}|Menguji kernel dan onto~Gunakan multiplicativity dan satu transposisi untuk n≥2.|Kernel An memberi Sn/An≅C2.|Peta onto perlu unsur bertanda negatif.
+Determinan sebagai peta grup|det:GLn(Q)→Q*|Menyusun contoh image dan kernel~Gunakan det(AB), matriks diagonal dan det1.|Ker det=SLn(Q).|Tidak memakai matriks singular sebagai anggota domain.
+Onto determinan|diag(q,1,…,1)|Membuktikan image penuh~Untuk q nonzero, bangun matriks preimage.|GL2(Q)/SL2(Q)≅Q*.|Witness onto membuat theorem pertama tepat codomain.
+Pembatasan determinan|det pada subgroup tertentu|Membedakan image pembatasan~Hitung nilai yang benar-benar tersedia.|Pada GL2(Z), image determinant hanya {1,−1}.|Pembatasan domain dapat mengecilkan image.
+Matriks unipotent aditif|t↦[1,t;0,1]|Membangun isomorfisme contoh~Kalikan dua matriks untuk memperoleh parameter jumlah.|Q aditif isomorfik subgroup shear rasional.|Konstruksi ini contoh peta, bukan klasifikasi grup matriks.
+@ Quotient abelian dan komutator|05,06,09|Quotient menjadi abelian tepat ketika semua komutator dilenyapkan.|Konvensi [a,b]=aba⁻¹b⁻¹; grup komutator berbeda dari aljabar Lie Buku 30.
+Ukuran kegagalan commute|[a,b]=e iff ab=ba|Menurunkan kriteria komutator~Kalikan faktor pada sisi yang tepat.|Hitung komutator (12),(23) di S3.|Komutator berada grup asal, bukan selisih matriks.
+Subgroup komutator|[G,G]=⟨[a,b]:a,b∈G⟩|Menjelaskan perlunya pembangkitan~Bedakan set komutator dan subgroup yang dibangkitkannya.|Dalam grup abelian semua komutator identitas.|Tidak mengasumsikan satu komutator mewakili semua anggota subgroup.
+Normalitas subgroup komutator|g[a,b]g⁻¹=[gag⁻¹,gbg⁻¹]|Membuktikan invariansi pembangkit~Konjugasi membawa komutator ke komutator.|Gunakan formula tanpa tabel enumerasi.|Normalitas menghasilkan quotient yang sah.
+Quotient abelian iff komutator masuk N|[G,G]⊆N|Membuktikan kriteria quotient abelian melalui komutator~Terjemahkan kesamaan aNbN=bNaN.|Untuk S3, quotient oleh A3 abelian.|Syarat membahas seluruh komutator, bukan satu pasangan.
+Faktor peta ke grup abelian|[G,G]⊆kerφ|Menurunkan pemfaktoran abelian~Petakan komutator dan gunakan bab pemfaktoran.|Tunjukkan setiap peta S3 ke grup abelian mematikan 3-siklus.|Tidak mengembangkan teori kategori atau derived length.
+@ Menentukan kesalahan peta dan quotient|05,06|Evaluasi menuntut diagnosis syarat yang gagal sebelum menjalankan teorema.|Tidak mengklaim semua relasi ekuivalensi kompatibel dengan operasi.
+Rumus fungsi yang ambigu|Wakil kelas menentukan output berbeda|Mengaudit well-definedness~Uji dua wakil dari input sama.|Z6→Z4,[x]↦[x] gagal pada 0 dan6.|Kegagalan terjadi sebelum uji homomorfisme.
+Kernel dan codomain tertukar|kerφ⊆G, imφ⊆K|Mengoreksi tipe objek~Tulis domain tiap persamaan dan set.|Pada Z12→Z4, kernel punya tiga unsur domain.|Angka kernel bukan kelas di codomain.
+Normalitas image tanpa onto|φ(N) normal hanya dalam image secara umum|Menyusun counterexample~Embed C2 sebagai subgroup transposisi di S3.|Domain C2 normal dalam dirinya, image tidak normal S3.|Normalitas bergantung induk, bukan hanya peta.
+Isomorfisme tanpa peta|Ukuran sama belum cukup|Menguji klaim ≅ melalui invariant~Bandingkan orde unsur sebelum mencari bijeksi.|C4 dan C2×C2 tidak isomorfik.|Invariant penolak lebih cepat daripada daftar semua peta.
+Pilihan teorema isomorfisme|Kernel, intersection, rantai normal|Memilih theorem sesuai data~Nyatakan map dan kernel sebelum memilih label theorem.|Untuk Z24,N=⟨12⟩,H=⟨4⟩ pilih quotient bertingkat.|Nama theorem tidak menggantikan konstruksi map.
+@ Sertifikat homomorfisme hingga yang lengkap|05,06|Rangkaian bukti akhir menghubungkan fungsi, kernel, normalitas dan quotient.|Pemeriksaan contoh hingga bukan bukti semua grup atau audit independen.
+Map penggandaan pada Z12|φ([x])=[2x]|Menghitung kernel dan image bersama~Uji bebas wakil, homomorfisme lalu hitung solusi 2x=0.|Kernel {0,6}, image {0,2,4,6,8,10}.|Perkalian parameter tetap adalah operasi aditif peta.
+Isomorfisme faktor penggandaan|Z12/{0,6}≅imφ|Membangun bijeksi eksplisit~Petakan kelas x ke kelas 2x dan periksa dua wakil.|Kedua sisi berorde6.|Bijection harus mengikuti quotient yang dihitung.
+Subgrup image dan preimage|Hasil correspondence pada map onto image|Memindahkan satu subgroup konkret~Cari preimage {0,4,8} dalam image genap Z12.|Preimage adalah {0,2,4,6,8,10}.|Pilihan codomain image memperjelas syarat onto.
+Pangkat dalam quotient penggandaan|Orde kelas dibaca dari image|Menguji kompatibilitas invariant~Bandingkan ord(x+kerφ) dengan ord(2x).|Kelas 1 berorde6 dan kelas2 berorde3.|Isomorfisme memberi rute cek yang independen dari daftar koset.
+Rangkaian solusi tanpa lompatan|Fungsi→image→kernel→quotient→isomorfisme|Menyusun bukti dapat dilacak~Catat syarat setiap map dan tunjukkan kapan onto dipakai.|Tulis solusi map penggandaan Z12 dengan peta faktor penuh.|Kebenaran hasil numerik tidak membenarkan langkah bertipe salah.

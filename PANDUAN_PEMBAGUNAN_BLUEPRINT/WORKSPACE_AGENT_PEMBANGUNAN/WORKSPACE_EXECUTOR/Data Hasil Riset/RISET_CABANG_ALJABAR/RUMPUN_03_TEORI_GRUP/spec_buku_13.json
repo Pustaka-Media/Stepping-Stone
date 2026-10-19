@@ -1,0 +1,2233 @@
+{
+  "number": 13,
+  "title": "Grup Siklik dan Grup Permutasi: Orde, Dekomposisi Siklus, dan Tanda Permutasi",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/03. Teori Grup/Blueprint Buku 13.md",
+  "baseline_target_sha256": "bc1b154ea85d4196421c1551592728fb3760c85c81eca25c245ca6bc1430043f",
+  "baseline_commit": "6befe6a96720aaa0d988fd0c1dc9044bea53c043",
+  "metadata": {
+    "fokus": "Grup Siklik dan Grup Permutasi: Orde, Dekomposisi Siklus, dan Tanda Permutasi",
+    "level": "S1 GLOBAL",
+    "posisi": "Rumpun 03 Teori Grup, Buku 13",
+    "prasyarat": "Aksioma, pangkat, orde, subgrup dan Lagrange Buku 12.",
+    "jalur_inti": "Urutan Bab yang dirender; kasus dan bukti lokal mengikuti syarat di Brief.",
+    "pengayaan": "Bukti penuh CFSG tidak dibuka; proof theorem yang ditandai belum terverifikasi tidak diekspansi sebagai fakta bersumber penuh.",
+    "tujuan": [
+      "Siklik menyatakan keberadaan satu generator, bukan bentuk penulisan unsur.",
+      "Kesamaan pangkat memiliki arti berbeda bila periode tidak tersedia.",
+      "Syarat n membagi km menghasilkan rumus, bukan tebakan pembagian eksponen.",
+      "Banyaknya generator dihitung dari residu yang relatif prima.",
+      "Subgrup arbitrary direduksi ke pangkat positif terkecil yang dikandungnya.",
+      "Pembagian integer membalik arah inklusi subgrup dZ.",
+      "Pasangan kembali ke identitas ketika kedua periodenya habis.",
+      "Permutasi mengganti posisi unsur tanpa mengubah himpunan dasarnya.",
+      "Konvensi kanan dahulu harus bertahan pada seluruh hitungan.",
+      "Iterasi berhenti karena bijeksi pada himpunan finite.",
+      "Dekomposisi memecah fungsi menjadi komponen dengan dukungan terpisah.",
+      "Satu periode global adalah kelipatan bersama seluruh periode lokal.",
+      "Menukar dua label memberi kata pembangkit yang tidak unik.",
+      "Tanda harus didefinisikan tanpa bergantung pilihan kata transposisi.",
+      "An merupakan grup permutasi genap; simplicity bukan tujuan bab ini.",
+      "Label yang berbeda dapat menghasilkan struktur panjang siklus sama.",
+      "Rumus konjugasi di sini merupakan komputasi label, bukan teori aksi umum.",
+      "Beberapa invariant harus dipakai bersamaan untuk mempersempit kemungkinan.",
+      "Evaluasi membedakan grup yang dibangkitkan satu permutasi dari seluruh Sn."
+    ],
+    "cakupan": [
+      "Satu generator dan seluruh grup",
+      "Siklik hingga dan tak hingga",
+      "Orde pangkat melalui pembagi bersama",
+      "Generator dan fungsi Euler",
+      "Semua subgrup grup siklik",
+      "Inklusi, irisan dan pembangkitan siklik",
+      "Produk koordinat dan uji siklik",
+      "Permutasi sebagai bijeksi himpunan finite",
+      "Komposisi dan invers permutasi",
+      "Siklus dari iterasi satu permutasi",
+      "Dekomposisi siklus disjoint",
+      "Orde dan pangkat permutasi",
+      "Transposisi sebagai pembangkit",
+      "Paritas yang bebas ekspresi",
+      "Grup alternating dan batas sederhana",
+      "Tipe siklus dan pencacahan",
+      "Pelabelan ulang dan konjugasi konkret",
+      "Invariant orde dan tanda sebagai alat keputusan",
+      "Pemecahan masalah siklik dan permutasi terpadu"
+    ],
+    "batas_cakupan": "Batas: grup siklik dan teori permutasi — orde, dekomposisi siklus, dan tanda. Aksi grup di Buku 15; rupa bangun dan kristal konkret tetap milik cabang Geometri.",
+    "hasil_belajar": [
+      [
+        "Pembaca mampu mengenali cakupan generator pada pembahasan definisi siklik.",
+        "Pembaca mampu menerjemahkan pangkat ke kelipatan pada pembahasan notasi aditif generator.",
+        "Pembaca mampu membuktikan komutativitas siklik pada pembahasan siklik mengimplikasikan abelian.",
+        "Pembaca mampu menyusun tandingan converse pada pembahasan abelian belum siklik.",
+        "Pembaca mampu menyusun sertifikat generator pada pembahasan membuktikan grup dibangkitkan."
+      ],
+      [
+        "Pembaca mampu membuktikan keunikan eksponen pada pembahasan pangkat pada generator tak hingga.",
+        "Pembaca mampu menentukan kesamaan lewat residu pada pembahasan pangkat pada generator berorde n.",
+        "Pembaca mampu menyusun daftar lengkap pada pembahasan bentuk baku anggota hingga.",
+        "Pembaca mampu membuktikan hanya dua generator pada pembahasan generator z.",
+        "Pembaca mampu menyusun reduksi efisien pada pembahasan urutan pangkat dan periode."
+      ],
+      [
+        "Pembaca mampu menerjemahkan masalah orde pada pembahasan persamaan identitas pangkat.",
+        "Pembaca mampu menurunkan rumus orde pada pembahasan reduksi dengan gcd.",
+        "Pembaca mampu memperluas rumus tanpa pengecualian palsu pada pembahasan eksponen negatif dan nol.",
+        "Pembaca mampu membandingkan dua lintasan hitung pada pembahasan orde pangkat bertingkat.",
+        "Pembaca mampu membuktikan versi tanpa modulus pada pembahasan orde pada siklik tak hingga."
+      ],
+      [
+        "Pembaca mampu menghubungkan orde dan cakupan pada pembahasan kriteria generator.",
+        "Pembaca mampu menghasilkan semua generator tanpa pengulangan pada pembahasan daftar unit eksponen.",
+        "Pembaca mampu menghitung generator konkret pada pembahasan jumlah generator.",
+        "Pembaca mampu menerjemahkan eksponen relatif pada pembahasan generator dari generator lain.",
+        "Pembaca mampu mengaudit jalan pintas pada pembahasan kesalahan pembagian orde."
+      ],
+      [
+        "Pembaca mampu menetapkan kasus dasar pada pembahasan subgrup trivial siklik.",
+        "Pembaca mampu membangun kandidat generator H pada pembahasan eksponen positif minimum.",
+        "Pembaca mampu mengklasifikasi subgrup integer pada pembahasan subgrup siklik tak hingga.",
+        "Pembaca mampu membangun subgrup orde d pada pembahasan subgrup orde pembagi.",
+        "Pembaca mampu membuktikan keunikan pada pembahasan keunikan subgrup tiap orde."
+      ],
+      [
+        "Pembaca mampu menyamakan subgrup melalui invariant pada pembahasan kapan dua generator memberi subgrup sama.",
+        "Pembaca mampu menentukan arah pembagian pada pembahasan inklusi pada z.",
+        "Pembaca mampu menurunkan perpotongan pada pembahasan irisan subgrup integer.",
+        "Pembaca mampu menyusun sertifikat Bézout pada pembahasan pembangkitan gabungan integer.",
+        "Pembaca mampu menurunkan kasus finite pada pembahasan irisan pada cn."
+      ],
+      [
+        "Pembaca mampu menurunkan periode bersama pada pembahasan orde pasangan finite.",
+        "Pembaca mampu membuktikan adanya generator pasangan pada pembahasan produk coprime.",
+        "Pembaca mampu menolak siklik pada contoh produk pada pembahasan produk tidak coprime.",
+        "Pembaca mampu menguji kasus batas rumus lcm pada pembahasan koordinat dengan identitas.",
+        "Pembaca mampu menyaring kandidat sistematis pada pembahasan pencarian generator produk."
+      ],
+      [
+        "Pembaca mampu menguji daftar citra pada pembahasan definisi permutasi.",
+        "Pembaca mampu menerjemahkan representasi pada pembahasan notasi dua baris sebagai senarai.",
+        "Pembaca mampu mengidentifikasi operasi netral pada pembahasan identitas permutasi.",
+        "Pembaca mampu mencacah pilihan citra pada pembahasan banyak permutasi.",
+        "Pembaca mampu menetapkan ambient Sn pada pembahasan permutasi pada subset label."
+      ],
+      [
+        "Pembaca mampu menghitung citra setiap titik pada pembahasan komposisi kanan dahulu.",
+        "Pembaca mampu menyediakan saksi dengan label minimum pada pembahasan komposisi tidak komutatif.",
+        "Pembaca mampu menyusun inverse bijection pada pembahasan invers dari daftar citra.",
+        "Pembaca mampu menurunkan pembalikan arah pada pembahasan invers sebuah siklus.",
+        "Pembaca mampu memakai fondasi nonkomutatif pada pembahasan invers produk permutasi."
+      ],
+      [
+        "Pembaca mampu menemukan siklus pertama pada pembahasan lintasan mulai satu titik.",
+        "Pembaca mampu memasukkan siklus panjang satu pada pembahasan titik tetap.",
+        "Pembaca mampu membuktikan ekuivalensi penulisan pada pembahasan rotasi notasi siklus.",
+        "Pembaca mampu menghubungkan panjang dengan periode titik pada pembahasan panjang siklus.",
+        "Pembaca mampu membuktikan disjointness lintasan pada pembahasan siklus berbeda berbagi titik."
+      ],
+      [
+        "Pembaca mampu menyusun dekomposisi lengkap pada pembahasan algoritma titik belum terpakai.",
+        "Pembaca mampu membuktikan komutativitas bersyarat pada pembahasan siklus disjoint commute.",
+        "Pembaca mampu membuktikan sumber keunikan pada pembahasan keunikan dekomposisi.",
+        "Pembaca mampu mengubah kembali ke senarai fungsi pada pembahasan rekonstruksi dari siklus.",
+        "Pembaca mampu mengubah produk menjadi bentuk disjoint pada pembahasan komposisi siklus bertumpang tindih."
+      ],
+      [
+        "Pembaca mampu membuktikan periode global minimum pada pembahasan rumus kpk panjang siklus.",
+        "Pembaca mampu menentukan lompatan label pada pembahasan pangkat satu siklus.",
+        "Pembaca mampu menurunkan formula lintasan modular pada pembahasan banyak siklus setelah dipangkatkan.",
+        "Pembaca mampu menghitung tanpa memperluas kata pada pembahasan pangkat produk disjoint.",
+        "Pembaca mampu menyaring orde dalam Sn pada pembahasan orde mungkin dan mustahil."
+      ],
+      [
+        "Pembaca mampu mengidentifikasi pertukaran tunggal pada pembahasan definisi transposisi.",
+        "Pembaca mampu memverifikasi ekspansi standar pada pembahasan siklus menjadi transposisi.",
+        "Pembaca mampu menyusun bukti pembangkitan pada pembahasan semua sn dibangkitkan transposisi.",
+        "Pembaca mampu membangun transposisi jarak jauh pada pembahasan pertukaran bersebelahan.",
+        "Pembaca mampu menunjukkan ketidakunikan jumlah faktor pada pembahasan panjang ekspansi tidak unik."
+      ],
+      [
+        "Pembaca mampu menghitung invariant kandidat pada pembahasan inversi pada daftar citra.",
+        "Pembaca mampu membuktikan lemma paritas pada pembahasan transposisi mengubah paritas inversi.",
+        "Pembaca mampu membuktikan independensi ekspansi pada pembahasan tanda dari inversi.",
+        "Pembaca mampu menghitung dari ekspansi standar pada pembahasan tanda siklus.",
+        "Pembaca mampu menurunkan aturan perkalian pada pembahasan tanda produk.",
+        "Pembaca mampu membedakan tanda dari identitas pada pembahasan kasus σ²."
+      ],
+      [
+        "Pembaca mampu menguji keanggotaan alternating pada pembahasan definisi an.",
+        "Pembaca mampu membuktikan An subgrup pada pembahasan ketertutupan dan invers an.",
+        "Pembaca mampu membuktikan card(An)=n!/2 pada pembahasan separuh permutasi genap.",
+        "Pembaca mampu menyusun daftar tipe yang genap pada pembahasan unsur a4 menurut bentuk siklus.",
+        "Pembaca mampu menetapkan batas klaim pada pembahasan simplicity bukan akibat definisi an."
+      ],
+      [
+        "Pembaca mampu mengodekan panjang siklus pada pembahasan partisi sebagai cycle type.",
+        "Pembaca mampu menurunkan penghilangan rotasi notasi pada pembahasan menghitung k-siklus.",
+        "Pembaca mampu menghindari penghitungan ganda pada pembahasan menghitung siklus sama panjang.",
+        "Pembaca mampu menyusun argumen pencacahan lengkap pada pembahasan rumus jumlah suatu tipe.",
+        "Pembaca mampu menguji daftar klasifikasi permutasi pada pembahasan konsistensi seluruh tipe."
+      ],
+      [
+        "Pembaca mampu membuktikan formula titik demi titik pada pembahasan mengganti label siklus.",
+        "Pembaca mampu mendeteksi pasangan tak mungkin konjugat pada pembahasan cycle type terpelihara.",
+        "Pembaca mampu membangun konjugator eksplisit pada pembahasan tipe sama memberi relabeling.",
+        "Pembaca mampu membandingkan invariant setelah invers pada pembahasan invers memiliki tipe sama.",
+        "Pembaca mampu membatasi generalisasi hasil pada pembahasan tipe dalam subgroup alternating."
+      ],
+      [
+        "Pembaca mampu membangun dua permutasi pembeda pada pembahasan sama orde berbeda tipe.",
+        "Pembaca mampu memisahkan dua keluaran pada pembahasan sama tanda berbeda orde.",
+        "Pembaca mampu menyelesaikan pencarian terbatas pada pembahasan mencari tipe dari orde target.",
+        "Pembaca mampu menolak data yang tidak konsisten pada pembahasan menggabungkan syarat paritas dan dukungan.",
+        "Pembaca mampu menghasilkan solusi yang dapat diperiksa pada pembahasan sertifikat akhir permutasi."
+      ],
+      [
+        "Pembaca mampu menentukan ukuran pembangkitan konkret pada pembahasan subgrup dari satu permutasi.",
+        "Pembaca mampu menentukan pangkat pembangkit sama pada pembahasan generator pangkat suatu permutasi.",
+        "Pembaca mampu menyelesaikan persamaan pangkat pada pembahasan pangkat sama melalui residu.",
+        "Pembaca mampu menghitung perubahan pembangkitan pada pembahasan subgrup pangkat dan orde.",
+        "Pembaca mampu mengaudit hasil invariant pada pembahasan menguji jawaban dengan label."
+      ]
+    ],
+    "pola_evaluasi": "Pembuktian terarah, tandingan, sertifikat peta/operasi dan hitungan exact; contoh finite bukan proof theorem umum."
+  },
+  "kartu_riset_dasar": [
+    "R03-B13-T01",
+    "R03-B13-T02",
+    "R03-B13-T03"
+  ],
+  "chapters": [
+    {
+      "title": "Satu generator dan seluruh grup",
+      "note": "Siklik menyatakan keberadaan satu generator, bukan bentuk penulisan unsur.",
+      "sources": [
+        "R03-S03"
+      ],
+      "metadata": {
+        "fokus": "Satu generator dan seluruh grup",
+        "capaian": [
+          "Pembaca mampu mengenali cakupan generator pada pembahasan definisi siklik.",
+          "Pembaca mampu menerjemahkan pangkat ke kelipatan pada pembahasan notasi aditif generator.",
+          "Pembaca mampu membuktikan komutativitas siklik pada pembahasan siklik mengimplikasikan abelian.",
+          "Pembaca mampu menyusun tandingan converse pada pembahasan abelian belum siklik.",
+          "Pembaca mampu menyusun sertifikat generator pada pembahasan membuktikan grup dibangkitkan."
+        ],
+        "batas": "Pakai fondasi pangkat Buku 12; tidak mengulang aksioma grup."
+      },
+      "subchapters": [
+        {
+          "title": "Definisi siklik",
+          "note": "Memuat satu unsur berorde besar belum otomatis membuktikan cakupan.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 2,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengenali cakupan generator pada pembahasan definisi siklik.",
+            "Poin bahasan": "• Definisi siklik; • G=⟨a⟩={a^k:k∈Z}. Rujukan: R03-S03.",
+            "Definisi & notasi": "G=⟨a⟩={a^k:k∈Z}.",
+            "Rumus & prosedur": "Periksa setiap unsur merupakan pangkat satu a.",
+            "Contoh & latihan": "Z6 aditif dibangkitkan 1.",
+            "Batas & asumsi": "Pakai fondasi pangkat Buku 12; tidak mengulang aksioma grup.",
+            "Keterkaitan": "Memakai Aksioma, pangkat, orde, subgrup dan Lagrange Buku 12; hasil definisi siklik menyiapkan Bab 1B (Notasi aditif generator)."
+          }
+        },
+        {
+          "title": "Notasi aditif generator",
+          "note": "Pangkat multiplikatif tidak dipakai mentah dalam operasi tambah.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 3,
+          "brief": {
+            "Tujuan": "Pembaca mampu menerjemahkan pangkat ke kelipatan pada pembahasan notasi aditif generator.",
+            "Poin bahasan": "• Notasi aditif generator; • ⟨a⟩={ka:k∈Z}. Rujukan: R03-S03.",
+            "Definisi & notasi": "⟨a⟩={ka:k∈Z}.",
+            "Rumus & prosedur": "Tetapkan operasi sebelum menghitung.",
+            "Contoh & latihan": "Dalam Z12, ⟨4⟩={0,4,8}.",
+            "Batas & asumsi": "Pakai fondasi pangkat Buku 12; tidak mengulang aksioma grup.",
+            "Keterkaitan": "Memakai Bab 1A (Definisi siklik); hasil notasi aditif generator menyiapkan Bab 1C (Siklik mengimplikasikan abelian)."
+          }
+        },
+        {
+          "title": "Siklik mengimplikasikan abelian",
+          "note": "Implikasi balik memerlukan tandingan.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 4,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan komutativitas siklik pada pembahasan siklik mengimplikasikan abelian.",
+            "Poin bahasan": "• Siklik mengimplikasikan abelian; • a^r a^s=a^(r+s). Rujukan: R03-S03.",
+            "Definisi & notasi": "a^r a^s=a^(r+s).",
+            "Rumus & prosedur": "Gunakan penjumlahan eksponen integer.",
+            "Contoh & latihan": "Jelaskan mengapa urutan kelipatan generator tidak berpengaruh.",
+            "Batas & asumsi": "Pakai fondasi pangkat Buku 12; tidak mengulang aksioma grup.",
+            "Keterkaitan": "Memakai Bab 1B (Notasi aditif generator); hasil siklik mengimplikasikan abelian menyiapkan Bab 1D (Abelian belum siklik)."
+          }
+        },
+        {
+          "title": "Abelian belum siklik",
+          "note": "Satu invariant dapat menolak semua kandidat generator.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 5,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun tandingan converse pada pembahasan abelian belum siklik.",
+            "Poin bahasan": "• Abelian belum siklik; • C2×C2. Rujukan: R03-S03.",
+            "Definisi & notasi": "C2×C2.",
+            "Rumus & prosedur": "Hitung orde semua unsur dan bandingkan dengan ukuran grup.",
+            "Contoh & latihan": "Tiga unsur nonidentitas masing-masing berorde dua.",
+            "Batas & asumsi": "Pakai fondasi pangkat Buku 12; tidak mengulang aksioma grup.",
+            "Keterkaitan": "Memakai Bab 1C (Siklik mengimplikasikan abelian); hasil abelian belum siklik menyiapkan Bab 1E (Membuktikan grup dibangkitkan)."
+          }
+        },
+        {
+          "title": "Membuktikan grup dibangkitkan",
+          "note": "Eksistensi generator harus ditunjukkan, bukan ditebak.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 6,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun sertifikat generator pada pembahasan membuktikan grup dibangkitkan.",
+            "Poin bahasan": "• Membuktikan grup dibangkitkan; • Ukuran ⟨a⟩ sama ukuran G hingga. Rujukan: R03-S03.",
+            "Definisi & notasi": "Ukuran ⟨a⟩ sama ukuran G hingga.",
+            "Rumus & prosedur": "Daftar pangkat berbeda hingga seluruh anggota tercakup.",
+            "Contoh & latihan": "Pada U(5), pangkat 2 mencakup empat unit.",
+            "Batas & asumsi": "Pakai fondasi pangkat Buku 12; tidak mengulang aksioma grup.",
+            "Keterkaitan": "Memakai Bab 1D (Abelian belum siklik); hasil membuktikan grup dibangkitkan menyiapkan Bab 2 (Siklik hingga dan tak hingga)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Siklik hingga dan tak hingga",
+      "note": "Kesamaan pangkat memiliki arti berbeda bila periode tidak tersedia.",
+      "sources": [
+        "R03-S03"
+      ],
+      "metadata": {
+        "fokus": "Siklik hingga dan tak hingga",
+        "capaian": [
+          "Pembaca mampu membuktikan keunikan eksponen pada pembahasan pangkat pada generator tak hingga.",
+          "Pembaca mampu menentukan kesamaan lewat residu pada pembahasan pangkat pada generator berorde n.",
+          "Pembaca mampu menyusun daftar lengkap pada pembahasan bentuk baku anggota hingga.",
+          "Pembaca mampu membuktikan hanya dua generator pada pembahasan generator z.",
+          "Pembaca mampu menyusun reduksi efisien pada pembahasan urutan pangkat dan periode."
+        ],
+        "batas": "Isomorfisme formal di Buku 14; di sini korespondensi pangkat saja."
+      },
+      "subchapters": [
+        {
+          "title": "Pangkat pada generator tak hingga",
+          "note": "Tidak ada reduksi eksponen modulo bilangan hingga.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 8,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan keunikan eksponen pada pembahasan pangkat pada generator tak hingga.",
+            "Poin bahasan": "• Pangkat pada generator tak hingga; • a^r=a^s iff r=s. Rujukan: R03-S03.",
+            "Definisi & notasi": "a^r=a^s iff r=s.",
+            "Rumus & prosedur": "Batalkan untuk mendapatkan a^(r−s)=e.",
+            "Contoh & latihan": "Pada Z, kelipatan generator 1 mempunyai indeks unik.",
+            "Batas & asumsi": "Isomorfisme formal di Buku 14; di sini korespondensi pangkat saja.",
+            "Keterkaitan": "Memakai Bab 1 (Satu generator dan seluruh grup); hasil pangkat pada generator tak hingga menyiapkan Bab 2B (Pangkat pada generator berorde n)."
+          }
+        },
+        {
+          "title": "Pangkat pada generator berorde n",
+          "note": "Wakil eksponen bukan unsur yang berbeda.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 9,
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan kesamaan lewat residu pada pembahasan pangkat pada generator berorde n.",
+            "Poin bahasan": "• Pangkat pada generator berorde n; • a^r=a^s iff n membagi r−s. Rujukan: R03-S03.",
+            "Definisi & notasi": "a^r=a^s iff n membagi r−s.",
+            "Rumus & prosedur": "Gunakan pembagian eksponen dan minimalitas n.",
+            "Contoh & latihan": "Dalam C8, a¹¹=a³.",
+            "Batas & asumsi": "Isomorfisme formal di Buku 14; di sini korespondensi pangkat saja.",
+            "Keterkaitan": "Memakai Bab 2A (Pangkat pada generator tak hingga); hasil pangkat pada generator berorde n menyiapkan Bab 2C (Bentuk baku anggota hingga)."
+          }
+        },
+        {
+          "title": "Bentuk baku anggota hingga",
+          "note": "Pencacahan memerlukan cakupan dan keunikan sekaligus.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 10,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun daftar lengkap pada pembahasan bentuk baku anggota hingga.",
+            "Poin bahasan": "• Bentuk baku anggota hingga; • e,a,…,a^(n−1). Rujukan: R03-S03.",
+            "Definisi & notasi": "e,a,…,a^(n−1).",
+            "Rumus & prosedur": "Buktikan mencakup semua pangkat dan tidak berulang.",
+            "Contoh & latihan": "Daftar C5 dalam notasi eksponen.",
+            "Batas & asumsi": "Isomorfisme formal di Buku 14; di sini korespondensi pangkat saja.",
+            "Keterkaitan": "Memakai Bab 2B (Pangkat pada generator berorde n); hasil bentuk baku anggota hingga menyiapkan Bab 2D (Generator Z)."
+          }
+        },
+        {
+          "title": "Generator Z",
+          "note": "Generator negatif bukan pengecualian operasi.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 11,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan hanya dua generator pada pembahasan generator z.",
+            "Poin bahasan": "• Generator Z; • 1 dan −1. Rujukan: R03-S03.",
+            "Definisi & notasi": "1 dan −1.",
+            "Rumus & prosedur": "Tunjukkan kelipatan k melewatkan 1 bila nilai mutlak k>1.",
+            "Contoh & latihan": "Bandingkan ⟨2⟩ dan ⟨−1⟩ di Z.",
+            "Batas & asumsi": "Isomorfisme formal di Buku 14; di sini korespondensi pangkat saja.",
+            "Keterkaitan": "Memakai Bab 2C (Bentuk baku anggota hingga); hasil generator z menyiapkan Bab 2E (Urutan pangkat dan periode)."
+          }
+        },
+        {
+          "title": "Urutan pangkat dan periode",
+          "note": "Sisa negatif harus dinormalisasi secara konsisten.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 12,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun reduksi efisien pada pembahasan urutan pangkat dan periode.",
+            "Poin bahasan": "• Urutan pangkat dan periode; • a^(k+n)=a^k. Rujukan: R03-S03.",
+            "Definisi & notasi": "a^(k+n)=a^k.",
+            "Rumus & prosedur": "Reduksi eksponen integer sebelum menghitung pangkat.",
+            "Contoh & latihan": "Jika ord(a)=7, sederhanakan a^(−10).",
+            "Batas & asumsi": "Isomorfisme formal di Buku 14; di sini korespondensi pangkat saja.",
+            "Keterkaitan": "Memakai Bab 2D (Generator Z); hasil urutan pangkat dan periode menyiapkan Bab 3 (Orde pangkat melalui pembagi bersama)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Orde pangkat melalui pembagi bersama",
+      "note": "Syarat n membagi km menghasilkan rumus, bukan tebakan pembagian eksponen.",
+      "sources": [
+        "R03-S03"
+      ],
+      "metadata": {
+        "fokus": "Orde pangkat melalui pembagi bersama",
+        "capaian": [
+          "Pembaca mampu menerjemahkan masalah orde pada pembahasan persamaan identitas pangkat.",
+          "Pembaca mampu menurunkan rumus orde pada pembahasan reduksi dengan gcd.",
+          "Pembaca mampu memperluas rumus tanpa pengecualian palsu pada pembahasan eksponen negatif dan nol.",
+          "Pembaca mampu membandingkan dua lintasan hitung pada pembahasan orde pangkat bertingkat.",
+          "Pembaca mampu membuktikan versi tanpa modulus pada pembahasan orde pada siklik tak hingga."
+        ],
+        "batas": "ord(a)=n hingga dan n positif; kasus tak hingga ditangani terpisah."
+      },
+      "subchapters": [
+        {
+          "title": "Persamaan identitas pangkat",
+          "note": "Mencari sembarang m belum menemukan orde.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 14,
+          "brief": {
+            "Tujuan": "Pembaca mampu menerjemahkan masalah orde pada pembahasan persamaan identitas pangkat.",
+            "Poin bahasan": "• Persamaan identitas pangkat; • n membagi km. Rujukan: R03-S03.",
+            "Definisi & notasi": "n membagi km.",
+            "Rumus & prosedur": "Cari m positif terkecil dengan (a^k)^m=e.",
+            "Contoh & latihan": "Untuk n=18,k=6, m terkecil ialah 3.",
+            "Batas & asumsi": "ord(a)=n hingga dan n positif; kasus tak hingga ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 2 (Siklik hingga dan tak hingga); hasil persamaan identitas pangkat menyiapkan Bab 3B (Reduksi dengan gcd)."
+          }
+        },
+        {
+          "title": "Reduksi dengan gcd",
+          "note": "Pembagian oleh k umumnya tidak menghasilkan integer tepat.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 15,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan rumus orde pada pembahasan reduksi dengan gcd.",
+            "Poin bahasan": "• Reduksi dengan gcd; • n=dn′, k=dk′, gcd(n′,k′)=1. Rujukan: R03-S03.",
+            "Definisi & notasi": "n=dn′, k=dk′, gcd(n′,k′)=1.",
+            "Rumus & prosedur": "Ubah n membagi km menjadi n′ membagi m.",
+            "Contoh & latihan": "Buktikan ord(a^k)=n/gcd(n,k).",
+            "Batas & asumsi": "ord(a)=n hingga dan n positif; kasus tak hingga ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 3A (Persamaan identitas pangkat); hasil reduksi dengan gcd menyiapkan Bab 3C (Eksponen negatif dan nol)."
+          }
+        },
+        {
+          "title": "Eksponen negatif dan nol",
+          "note": "Rumus harus mencakup unsur identitas.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 16,
+          "brief": {
+            "Tujuan": "Pembaca mampu memperluas rumus tanpa pengecualian palsu pada pembahasan eksponen negatif dan nol.",
+            "Poin bahasan": "• Eksponen negatif dan nol; • gcd(n,−k)=gcd(n,k). Rujukan: R03-S03.",
+            "Definisi & notasi": "gcd(n,−k)=gcd(n,k).",
+            "Rumus & prosedur": "Gunakan ord(e)=1 dan definisi gcd.",
+            "Contoh & latihan": "Dalam C12, hitung orde a⁻⁸ dan a⁰.",
+            "Batas & asumsi": "ord(a)=n hingga dan n positif; kasus tak hingga ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 3B (Reduksi dengan gcd); hasil eksponen negatif dan nol menyiapkan Bab 3D (Orde pangkat bertingkat)."
+          }
+        },
+        {
+          "title": "Orde pangkat bertingkat",
+          "note": "Konsistensi dua metode menjadi pemeriksaan jawaban.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 17,
+          "brief": {
+            "Tujuan": "Pembaca mampu membandingkan dua lintasan hitung pada pembahasan orde pangkat bertingkat.",
+            "Poin bahasan": "• Orde pangkat bertingkat; • ord((a^r)^s). Rujukan: R03-S03.",
+            "Definisi & notasi": "ord((a^r)^s).",
+            "Rumus & prosedur": "Gunakan rumus sekali dengan rs lalu dua kali berturut.",
+            "Contoh & latihan": "Pada C24, tentukan orde (a⁴)³.",
+            "Batas & asumsi": "ord(a)=n hingga dan n positif; kasus tak hingga ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 3C (Eksponen negatif dan nol); hasil orde pangkat bertingkat menyiapkan Bab 3E (Orde pada siklik tak hingga)."
+          }
+        },
+        {
+          "title": "Orde pada siklik tak hingga",
+          "note": "Rumus finite n/gcd tidak dipaksakan ke simbol infinity.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 18,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan versi tanpa modulus pada pembahasan orde pada siklik tak hingga.",
+            "Poin bahasan": "• Orde pada siklik tak hingga; • k≠0 ⇒ ord(a^k)=∞. Rujukan: R03-S03.",
+            "Definisi & notasi": "k≠0 ⇒ ord(a^k)=∞.",
+            "Rumus & prosedur": "Dari a^(km)=e peroleh km=0.",
+            "Contoh & latihan": "Pada Z, unsur 6 berorde tak hingga.",
+            "Batas & asumsi": "ord(a)=n hingga dan n positif; kasus tak hingga ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 3D (Orde pangkat bertingkat); hasil orde pada siklik tak hingga menyiapkan Bab 4 (Generator dan fungsi Euler)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Generator dan fungsi Euler",
+      "note": "Banyaknya generator dihitung dari residu yang relatif prima.",
+      "sources": [
+        "R03-S03"
+      ],
+      "metadata": {
+        "fokus": "Generator dan fungsi Euler",
+        "capaian": [
+          "Pembaca mampu menghubungkan orde dan cakupan pada pembahasan kriteria generator.",
+          "Pembaca mampu menghasilkan semua generator tanpa pengulangan pada pembahasan daftar unit eksponen.",
+          "Pembaca mampu menghitung generator konkret pada pembahasan jumlah generator.",
+          "Pembaca mampu menerjemahkan eksponen relatif pada pembahasan generator dari generator lain.",
+          "Pembaca mampu mengaudit jalan pintas pada pembahasan kesalahan pembagian orde."
+        ],
+        "batas": "Fungsi Euler sebagai pencacahan prasyarat Teori Bilangan; tidak membuktikan Euler theorem."
+      },
+      "subchapters": [
+        {
+          "title": "Kriteria generator",
+          "note": "Orde penuh memberikan sertifikat generator.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 20,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghubungkan orde dan cakupan pada pembahasan kriteria generator.",
+            "Poin bahasan": "• Kriteria generator; • ⟨a^k⟩=G iff gcd(n,k)=1. Rujukan: R03-S03.",
+            "Definisi & notasi": "⟨a^k⟩=G iff gcd(n,k)=1.",
+            "Rumus & prosedur": "Generator harus mempunyai orde n.",
+            "Contoh & latihan": "Untuk C18, uji eksponen 5 dan 6.",
+            "Batas & asumsi": "Fungsi Euler sebagai pencacahan prasyarat Teori Bilangan; tidak membuktikan Euler theorem.",
+            "Keterkaitan": "Memakai Bab 3 (Orde pangkat melalui pembagi bersama); hasil kriteria generator menyiapkan Bab 4B (Daftar unit eksponen)."
+          }
+        },
+        {
+          "title": "Daftar unit eksponen",
+          "note": "Eksponen kongruen tidak dihitung dua kali.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 21,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghasilkan semua generator tanpa pengulangan pada pembahasan daftar unit eksponen.",
+            "Poin bahasan": "• Daftar unit eksponen; • U(n). Rujukan: R03-S03.",
+            "Definisi & notasi": "U(n).",
+            "Rumus & prosedur": "Pilih k dalam rentang 0 sampai n−1 dengan gcd satu.",
+            "Contoh & latihan": "C18 mempunyai generator eksponen 1,5,7,11,13,17.",
+            "Batas & asumsi": "Fungsi Euler sebagai pencacahan prasyarat Teori Bilangan; tidak membuktikan Euler theorem.",
+            "Keterkaitan": "Memakai Bab 4A (Kriteria generator); hasil daftar unit eksponen menyiapkan Bab 4C (Jumlah generator)."
+          }
+        },
+        {
+          "title": "Jumlah generator",
+          "note": "Jumlah generator berbeda dari jumlah subgrup.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 22,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung generator konkret pada pembahasan jumlah generator.",
+            "Poin bahasan": "• Jumlah generator; • φ(n). Rujukan: R03-S03.",
+            "Definisi & notasi": "φ(n).",
+            "Rumus & prosedur": "Hitung residu coprime, lalu cocokkan dengan daftar.",
+            "Contoh & latihan": "φ(12)=4 memberi eksponen 1,5,7,11.",
+            "Batas & asumsi": "Fungsi Euler sebagai pencacahan prasyarat Teori Bilangan; tidak membuktikan Euler theorem.",
+            "Keterkaitan": "Memakai Bab 4B (Daftar unit eksponen); hasil jumlah generator menyiapkan Bab 4D (Generator dari generator lain)."
+          }
+        },
+        {
+          "title": "Generator dari generator lain",
+          "note": "Inverse eksponen bukan inverse unsur grup.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 23,
+          "brief": {
+            "Tujuan": "Pembaca mampu menerjemahkan eksponen relatif pada pembahasan generator dari generator lain.",
+            "Poin bahasan": "• Generator dari generator lain; • b=a^u, gcd(u,n)=1. Rujukan: R03-S03.",
+            "Definisi & notasi": "b=a^u, gcd(u,n)=1.",
+            "Rumus & prosedur": "Cari inverse u modulo n dan nyatakan a sebagai pangkat b.",
+            "Contoh & latihan": "Dalam C7, jika b=a³ maka a=b⁵.",
+            "Batas & asumsi": "Fungsi Euler sebagai pencacahan prasyarat Teori Bilangan; tidak membuktikan Euler theorem.",
+            "Keterkaitan": "Memakai Bab 4C (Jumlah generator); hasil generator dari generator lain menyiapkan Bab 4E (Kesalahan pembagian orde)."
+          }
+        },
+        {
+          "title": "Kesalahan pembagian orde",
+          "note": "Formula salah bisa memberi pecahan untuk besaran integer.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 24,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengaudit jalan pintas pada pembahasan kesalahan pembagian orde.",
+            "Poin bahasan": "• Kesalahan pembagian orde; • ord(a^k) bukan n/k umumnya. Rujukan: R03-S03.",
+            "Definisi & notasi": "ord(a^k) bukan n/k umumnya.",
+            "Rumus & prosedur": "Pilih k yang tidak membagi n dan hitung gcd.",
+            "Contoh & latihan": "Pada C12, ord(a⁸)=3, bukan 12/8.",
+            "Batas & asumsi": "Fungsi Euler sebagai pencacahan prasyarat Teori Bilangan; tidak membuktikan Euler theorem.",
+            "Keterkaitan": "Memakai Bab 4D (Generator dari generator lain); hasil kesalahan pembagian orde menyiapkan Bab 5 (Semua subgrup grup siklik)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Semua subgrup grup siklik",
+      "note": "Subgrup arbitrary direduksi ke pangkat positif terkecil yang dikandungnya.",
+      "sources": [
+        "R03-S03"
+      ],
+      "metadata": {
+        "fokus": "Semua subgrup grup siklik",
+        "capaian": [
+          "Pembaca mampu menetapkan kasus dasar pada pembahasan subgrup trivial siklik.",
+          "Pembaca mampu membangun kandidat generator H pada pembahasan eksponen positif minimum.",
+          "Pembaca mampu mengklasifikasi subgrup integer pada pembahasan subgrup siklik tak hingga.",
+          "Pembaca mampu membangun subgrup orde d pada pembahasan subgrup orde pembagi.",
+          "Pembaca mampu membuktikan keunikan pada pembahasan keunikan subgrup tiap orde."
+        ],
+        "batas": "H≤⟨a⟩; bukti memakai division algorithm integer."
+      },
+      "subchapters": [
+        {
+          "title": "Subgrup trivial siklik",
+          "note": "Pemilihan minimum memerlukan himpunan eksponen nonempty.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 26,
+          "brief": {
+            "Tujuan": "Pembaca mampu menetapkan kasus dasar pada pembahasan subgrup trivial siklik.",
+            "Poin bahasan": "• Subgrup trivial siklik; • {e}=⟨e⟩. Rujukan: R03-S03.",
+            "Definisi & notasi": "{e}=⟨e⟩.",
+            "Rumus & prosedur": "Pisahkan H trivial sebelum memilih eksponen positif.",
+            "Contoh & latihan": "Tuliskan generator trivial di C12.",
+            "Batas & asumsi": "H≤⟨a⟩; bukti memakai division algorithm integer.",
+            "Keterkaitan": "Memakai Bab 4 (Generator dan fungsi Euler); hasil subgrup trivial siklik menyiapkan Bab 5B (Eksponen positif minimum)."
+          }
+        },
+        {
+          "title": "Eksponen positif minimum",
+          "note": "Sisa pembagian dipaksa nol oleh minimalitas.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 27,
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun kandidat generator H pada pembahasan eksponen positif minimum.",
+            "Poin bahasan": "• Eksponen positif minimum; • H nontrivial dan d=min{k>0:a^k∈H}. Rujukan: R03-S03.",
+            "Definisi & notasi": "H nontrivial dan d=min{k>0:a^k∈H}.",
+            "Rumus & prosedur": "Bagi eksponen anggota H oleh d.",
+            "Contoh & latihan": "Turunkan bahwa semua anggota H adalah pangkat a^d.",
+            "Batas & asumsi": "H≤⟨a⟩; bukti memakai division algorithm integer.",
+            "Keterkaitan": "Memakai Bab 5A (Subgrup trivial siklik); hasil eksponen positif minimum menyiapkan Bab 5C (Subgrup siklik tak hingga)."
+          }
+        },
+        {
+          "title": "Subgrup siklik tak hingga",
+          "note": "Tidak perlu struktur hasil bagi untuk klasifikasi ini.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 28,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengklasifikasi subgrup integer pada pembahasan subgrup siklik tak hingga.",
+            "Poin bahasan": "• Subgrup siklik tak hingga; • H=dZ dalam Z. Rujukan: R03-S03.",
+            "Definisi & notasi": "H=dZ dalam Z.",
+            "Rumus & prosedur": "Tangani d=0 dan d positif secara terpisah.",
+            "Contoh & latihan": "Subgrup yang memuat 6 dan 10 juga memuat 2.",
+            "Batas & asumsi": "H≤⟨a⟩; bukti memakai division algorithm integer.",
+            "Keterkaitan": "Memakai Bab 5B (Eksponen positif minimum); hasil subgrup siklik tak hingga menyiapkan Bab 5D (Subgrup orde pembagi)."
+          }
+        },
+        {
+          "title": "Subgrup orde pembagi",
+          "note": "Pembagi n menentukan orde dan eksponen berbeda.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 29,
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun subgrup orde d pada pembahasan subgrup orde pembagi.",
+            "Poin bahasan": "• Subgrup orde pembagi; • d membagi n ⇒ ⟨a^(n/d)⟩. Rujukan: R03-S03.",
+            "Definisi & notasi": "d membagi n ⇒ ⟨a^(n/d)⟩.",
+            "Rumus & prosedur": "Gunakan rumus orde pangkat.",
+            "Contoh & latihan": "Pada C12, subgrup orde 3 dibangkitkan a⁴.",
+            "Batas & asumsi": "H≤⟨a⟩; bukti memakai division algorithm integer.",
+            "Keterkaitan": "Memakai Bab 5C (Subgrup siklik tak hingga); hasil subgrup orde pembagi menyiapkan Bab 5E (Keunikan subgrup tiap orde)."
+          }
+        },
+        {
+          "title": "Keunikan subgrup tiap orde",
+          "note": "Sifat khusus siklik tidak diperluas ke semua grup.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 30,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan keunikan pada pembahasan keunikan subgrup tiap orde.",
+            "Poin bahasan": "• Keunikan subgrup tiap orde; • Satu subgrup untuk setiap d membagi n. Rujukan: R03-S03.",
+            "Definisi & notasi": "Satu subgrup untuk setiap d membagi n.",
+            "Rumus & prosedur": "Gunakan bentuk generator minimal dan rumus orde.",
+            "Contoh & latihan": "C12 mempunyai satu subgrup orde 4.",
+            "Batas & asumsi": "H≤⟨a⟩; bukti memakai division algorithm integer.",
+            "Keterkaitan": "Memakai Bab 5D (Subgrup orde pembagi); hasil keunikan subgrup tiap orde menyiapkan Bab 6 (Inklusi, irisan dan pembangkitan siklik)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Inklusi, irisan dan pembangkitan siklik",
+      "note": "Pembagian integer membalik arah inklusi subgrup dZ.",
+      "sources": [
+        "R03-S03"
+      ],
+      "metadata": {
+        "fokus": "Inklusi, irisan dan pembangkitan siklik",
+        "capaian": [
+          "Pembaca mampu menyamakan subgrup melalui invariant pada pembahasan kapan dua generator memberi subgrup sama.",
+          "Pembaca mampu menentukan arah pembagian pada pembahasan inklusi pada z.",
+          "Pembaca mampu menurunkan perpotongan pada pembahasan irisan subgrup integer.",
+          "Pembaca mampu menyusun sertifikat Bézout pada pembahasan pembangkitan gabungan integer.",
+          "Pembaca mampu menurunkan kasus finite pada pembahasan irisan pada cn."
+        ],
+        "batas": "Kisi di sini hanya peta inklusi; teori kisi umum milik Buku 33."
+      },
+      "subchapters": [
+        {
+          "title": "Kapan dua generator memberi subgrup sama",
+          "note": "Generator berbeda dapat memberi himpunan identik.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 32,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyamakan subgrup melalui invariant pada pembahasan kapan dua generator memberi subgrup sama.",
+            "Poin bahasan": "• Kapan dua generator memberi subgrup sama; • ⟨a^r⟩=⟨a^s⟩ iff gcd(n,r)=gcd(n,s). Rujukan: R03-S03.",
+            "Definisi & notasi": "⟨a^r⟩=⟨a^s⟩ iff gcd(n,r)=gcd(n,s).",
+            "Rumus & prosedur": "Reduksi masing-masing eksponen ke gcd dengan n.",
+            "Contoh & latihan": "Di C12, ⟨a⁴⟩=⟨a⁸⟩.",
+            "Batas & asumsi": "Kisi di sini hanya peta inklusi; teori kisi umum milik Buku 33.",
+            "Keterkaitan": "Memakai Bab 5 (Semua subgrup grup siklik); hasil kapan dua generator memberi subgrup sama menyiapkan Bab 6B (Inklusi pada Z)."
+          }
+        },
+        {
+          "title": "Inklusi pada Z",
+          "note": "Pembagi lebih besar menghasilkan subgrup lebih kecil.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 33,
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan arah pembagian pada pembahasan inklusi pada z.",
+            "Poin bahasan": "• Inklusi pada Z; • rZ⊆sZ iff s membagi r. Rujukan: R03-S03.",
+            "Definisi & notasi": "rZ⊆sZ iff s membagi r.",
+            "Rumus & prosedur": "Uji generator r terhadap sZ.",
+            "Contoh & latihan": "6Z⊆2Z tetapi bukan sebaliknya.",
+            "Batas & asumsi": "Kisi di sini hanya peta inklusi; teori kisi umum milik Buku 33.",
+            "Keterkaitan": "Memakai Bab 6A (Kapan dua generator memberi subgrup sama); hasil inklusi pada z menyiapkan Bab 6C (Irisan subgrup integer)."
+          }
+        },
+        {
+          "title": "Irisan subgrup integer",
+          "note": "Irisan memakai kelipatan bersama, bukan gcd.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 34,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan perpotongan pada pembahasan irisan subgrup integer.",
+            "Poin bahasan": "• Irisan subgrup integer; • rZ∩sZ=lcm(r,s)Z. Rujukan: R03-S03.",
+            "Definisi & notasi": "rZ∩sZ=lcm(r,s)Z.",
+            "Rumus & prosedur": "Cari kelipatan bersama terkecil positif.",
+            "Contoh & latihan": "4Z∩6Z=12Z.",
+            "Batas & asumsi": "Kisi di sini hanya peta inklusi; teori kisi umum milik Buku 33.",
+            "Keterkaitan": "Memakai Bab 6B (Inklusi pada Z); hasil irisan subgrup integer menyiapkan Bab 6D (Pembangkitan gabungan integer)."
+          }
+        },
+        {
+          "title": "Pembangkitan gabungan integer",
+          "note": "Gabungan set berbeda dari subgroup yang dibangkitkan.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 35,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun sertifikat Bézout pada pembahasan pembangkitan gabungan integer.",
+            "Poin bahasan": "• Pembangkitan gabungan integer; • ⟨r,s⟩=gcd(r,s)Z. Rujukan: R03-S03.",
+            "Definisi & notasi": "⟨r,s⟩=gcd(r,s)Z.",
+            "Rumus & prosedur": "Buktikan dua inklusi memakai kombinasi integer.",
+            "Contoh & latihan": "⟨6,10⟩=2Z karena 2=2·6−10.",
+            "Batas & asumsi": "Kisi di sini hanya peta inklusi; teori kisi umum milik Buku 33.",
+            "Keterkaitan": "Memakai Bab 6C (Irisan subgrup integer); hasil pembangkitan gabungan integer menyiapkan Bab 6E (Irisan pada Cn)."
+          }
+        },
+        {
+          "title": "Irisan pada Cn",
+          "note": "Rumus bergantung subgrup berada dalam grup siklik yang sama.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 36,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan kasus finite pada pembahasan irisan pada cn.",
+            "Poin bahasan": "• Irisan pada Cn; • Ukuran H∩K=gcd(ukuran H,ukuran K). Rujukan: R03-S03.",
+            "Definisi & notasi": "Ukuran H∩K=gcd(ukuran H,ukuran K).",
+            "Rumus & prosedur": "Gunakan keunikan subgrup dan pembagi.",
+            "Contoh & latihan": "Pada C24, subgrup orde 8 dan 12 beririsan orde 4.",
+            "Batas & asumsi": "Kisi di sini hanya peta inklusi; teori kisi umum milik Buku 33.",
+            "Keterkaitan": "Memakai Bab 6D (Pembangkitan gabungan integer); hasil irisan pada cn menyiapkan Bab 7 (Produk koordinat dan uji siklik)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Produk koordinat dan uji siklik",
+      "note": "Pasangan kembali ke identitas ketika kedua periodenya habis.",
+      "sources": [
+        "R03-S03"
+      ],
+      "metadata": {
+        "fokus": "Produk koordinat dan uji siklik",
+        "capaian": [
+          "Pembaca mampu menurunkan periode bersama pada pembahasan orde pasangan finite.",
+          "Pembaca mampu membuktikan adanya generator pasangan pada pembahasan produk coprime.",
+          "Pembaca mampu menolak siklik pada contoh produk pada pembahasan produk tidak coprime.",
+          "Pembaca mampu menguji kasus batas rumus lcm pada pembahasan koordinat dengan identitas.",
+          "Pembaca mampu menyaring kandidat sistematis pada pembahasan pencarian generator produk."
+        ],
+        "batas": "Produk sebagai operasi koordinat saja; klasifikasi abelian penuh Buku 16."
+      },
+      "subchapters": [
+        {
+          "title": "Orde pasangan finite",
+          "note": "Orde pasangan bukan selalu hasil kali orde koordinat.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 38,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan periode bersama pada pembahasan orde pasangan finite.",
+            "Poin bahasan": "• Orde pasangan finite; • ord(a,b)=lcm(ord(a),ord(b)). Rujukan: R03-S03.",
+            "Definisi & notasi": "ord(a,b)=lcm(ord(a),ord(b)).",
+            "Rumus & prosedur": "Tentukan kapan dua koordinat identitas serentak.",
+            "Contoh & latihan": "Dalam C4×C6, pasangan generator berorde 12.",
+            "Batas & asumsi": "Produk sebagai operasi koordinat saja; klasifikasi abelian penuh Buku 16.",
+            "Keterkaitan": "Memakai Bab 6 (Inklusi, irisan dan pembangkitan siklik); hasil orde pasangan finite menyiapkan Bab 7B (Produk coprime)."
+          }
+        },
+        {
+          "title": "Produk coprime",
+          "note": "Kardinalitas penuh dipakai setelah periode dibuktikan.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 39,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan adanya generator pasangan pada pembahasan produk coprime.",
+            "Poin bahasan": "• Produk coprime; • gcd(m,n)=1. Rujukan: R03-S03.",
+            "Definisi & notasi": "gcd(m,n)=1.",
+            "Rumus & prosedur": "Bandingkan orde pasangan mn dengan ukuran produk.",
+            "Contoh & latihan": "C3×C4 mempunyai unsur berorde 12.",
+            "Batas & asumsi": "Produk sebagai operasi koordinat saja; klasifikasi abelian penuh Buku 16.",
+            "Keterkaitan": "Memakai Bab 7A (Orde pasangan finite); hasil produk coprime menyiapkan Bab 7C (Produk tidak coprime)."
+          }
+        },
+        {
+          "title": "Produk tidak coprime",
+          "note": "Abelian saja tidak menjamin generator tunggal.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 40,
+          "brief": {
+            "Tujuan": "Pembaca mampu menolak siklik pada contoh produk pada pembahasan produk tidak coprime.",
+            "Poin bahasan": "• Produk tidak coprime; • lcm(m,n)<mn. Rujukan: R03-S03.",
+            "Definisi & notasi": "lcm(m,n)<mn.",
+            "Rumus & prosedur": "Batasi orde seluruh pasangan.",
+            "Contoh & latihan": "C4×C2 tidak mempunyai unsur berorde 8.",
+            "Batas & asumsi": "Produk sebagai operasi koordinat saja; klasifikasi abelian penuh Buku 16.",
+            "Keterkaitan": "Memakai Bab 7B (Produk coprime); hasil produk tidak coprime menyiapkan Bab 7D (Koordinat dengan identitas)."
+          }
+        },
+        {
+          "title": "Koordinat dengan identitas",
+          "note": "Identitas tidak berorde nol.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 41,
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji kasus batas rumus lcm pada pembahasan koordinat dengan identitas.",
+            "Poin bahasan": "• Koordinat dengan identitas; • ord(a,e)=ord(a). Rujukan: R03-S03.",
+            "Definisi & notasi": "ord(a,e)=ord(a).",
+            "Rumus & prosedur": "Gunakan orde identitas satu.",
+            "Contoh & latihan": "Di C6×C4, (generator,e) berorde 6.",
+            "Batas & asumsi": "Produk sebagai operasi koordinat saja; klasifikasi abelian penuh Buku 16.",
+            "Keterkaitan": "Memakai Bab 7C (Produk tidak coprime); hasil koordinat dengan identitas menyiapkan Bab 7E (Pencarian generator produk)."
+          }
+        },
+        {
+          "title": "Pencarian generator produk",
+          "note": "Tidak perlu mengulang teori isomorfisme CRT.",
+          "research_ids": [
+            "R03-S03"
+          ],
+          "source_line": 42,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyaring kandidat sistematis pada pembahasan pencarian generator produk.",
+            "Poin bahasan": "• Pencarian generator produk; • Pasangan berorde sebesar ukuran produk. Rujukan: R03-S03.",
+            "Definisi & notasi": "Pasangan berorde sebesar ukuran produk.",
+            "Rumus & prosedur": "Hitung orde koordinat dan periode bersama.",
+            "Contoh & latihan": "Tentukan generator C2×C3 dengan enumerasi enam pasangan.",
+            "Batas & asumsi": "Produk sebagai operasi koordinat saja; klasifikasi abelian penuh Buku 16.",
+            "Keterkaitan": "Memakai Bab 7D (Koordinat dengan identitas); hasil pencarian generator produk menyiapkan Bab 8 (Permutasi sebagai bijeksi himpunan finite)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Permutasi sebagai bijeksi himpunan finite",
+      "note": "Permutasi mengganti posisi unsur tanpa mengubah himpunan dasarnya.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Permutasi sebagai bijeksi himpunan finite",
+        "capaian": [
+          "Pembaca mampu menguji daftar citra pada pembahasan definisi permutasi.",
+          "Pembaca mampu menerjemahkan representasi pada pembahasan notasi dua baris sebagai senarai.",
+          "Pembaca mampu mengidentifikasi operasi netral pada pembahasan identitas permutasi.",
+          "Pembaca mampu mencacah pilihan citra pada pembahasan banyak permutasi.",
+          "Pembaca mampu menetapkan ambient Sn pada pembahasan permutasi pada subset label."
+        ],
+        "batas": "Belum aksi grup arbitrary atau representasi linear."
+      },
+      "subchapters": [
+        {
+          "title": "Definisi permutasi",
+          "note": "Fungsi yang mengulang satu citra bukan permutasi.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 44,
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji daftar citra pada pembahasan definisi permutasi.",
+            "Poin bahasan": "• Definisi permutasi; • σ:{1,…,n}→{1,…,n} bijektif. Rujukan: R03-S04.",
+            "Definisi & notasi": "σ:{1,…,n}→{1,…,n} bijektif.",
+            "Rumus & prosedur": "Pastikan tiap nilai muncul tepat sekali.",
+            "Contoh & latihan": "Daftar citra (2,3,1) merupakan permutasi.",
+            "Batas & asumsi": "Belum aksi grup arbitrary atau representasi linear.",
+            "Keterkaitan": "Memakai Bab 7 (Produk koordinat dan uji siklik); hasil definisi permutasi menyiapkan Bab 8B (Notasi dua baris sebagai senarai)."
+          }
+        },
+        {
+          "title": "Notasi dua baris sebagai senarai",
+          "note": "Format naskah tidak membutuhkan tabel dua baris.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 45,
+          "brief": {
+            "Tujuan": "Pembaca mampu menerjemahkan representasi pada pembahasan notasi dua baris sebagai senarai.",
+            "Poin bahasan": "• Notasi dua baris sebagai senarai; • i↦σ(i). Rujukan: R03-S04.",
+            "Definisi & notasi": "i↦σ(i).",
+            "Rumus & prosedur": "Tulis pasangan input-output berurutan.",
+            "Contoh & latihan": "Nyatakan 1↦3,2↦1,3↦2.",
+            "Batas & asumsi": "Belum aksi grup arbitrary atau representasi linear.",
+            "Keterkaitan": "Memakai Bab 8A (Definisi permutasi); hasil notasi dua baris sebagai senarai menyiapkan Bab 8C (Identitas permutasi)."
+          }
+        },
+        {
+          "title": "Identitas permutasi",
+          "note": "Siklus kosong atau titik tetap membutuhkan konvensi jelas.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 46,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengidentifikasi operasi netral pada pembahasan identitas permutasi.",
+            "Poin bahasan": "• Identitas permutasi; • id(i)=i. Rujukan: R03-S04.",
+            "Definisi & notasi": "id(i)=i.",
+            "Rumus & prosedur": "Komposisikan dengan fungsi arbitrary.",
+            "Contoh & latihan": "Pada S4, identitas menetapkan keempat posisi.",
+            "Batas & asumsi": "Belum aksi grup arbitrary atau representasi linear.",
+            "Keterkaitan": "Memakai Bab 8B (Notasi dua baris sebagai senarai); hasil identitas permutasi menyiapkan Bab 8D (Banyak permutasi)."
+          }
+        },
+        {
+          "title": "Banyak permutasi",
+          "note": "Jumlah pilihan berkurang pada setiap langkah.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 47,
+          "brief": {
+            "Tujuan": "Pembaca mampu mencacah pilihan citra pada pembahasan banyak permutasi.",
+            "Poin bahasan": "• Banyak permutasi; • card(Sn)=n!. Rujukan: R03-S04.",
+            "Definisi & notasi": "card(Sn)=n!.",
+            "Rumus & prosedur": "Pilih citra berturut tanpa pengulangan.",
+            "Contoh & latihan": "S3 mempunyai enam unsur.",
+            "Batas & asumsi": "Belum aksi grup arbitrary atau representasi linear.",
+            "Keterkaitan": "Memakai Bab 8C (Identitas permutasi); hasil banyak permutasi menyiapkan Bab 8E (Permutasi pada subset label)."
+          }
+        },
+        {
+          "title": "Permutasi pada subset label",
+          "note": "Ambient group berbeda meskipun gerak pada dua label sama.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 48,
+          "brief": {
+            "Tujuan": "Pembaca mampu menetapkan ambient Sn pada pembahasan permutasi pada subset label.",
+            "Poin bahasan": "• Permutasi pada subset label; • σ menetapkan label yang tidak disebut. Rujukan: R03-S04.",
+            "Definisi & notasi": "σ menetapkan label yang tidak disebut.",
+            "Rumus & prosedur": "Tambahkan titik tetap saat memperluas label.",
+            "Contoh & latihan": "(12) dapat dibaca dalam S3 atau S5.",
+            "Batas & asumsi": "Belum aksi grup arbitrary atau representasi linear.",
+            "Keterkaitan": "Memakai Bab 8D (Banyak permutasi); hasil permutasi pada subset label menyiapkan Bab 9 (Komposisi dan invers permutasi)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Komposisi dan invers permutasi",
+      "note": "Konvensi kanan dahulu harus bertahan pada seluruh hitungan.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Komposisi dan invers permutasi",
+        "capaian": [
+          "Pembaca mampu menghitung citra setiap titik pada pembahasan komposisi kanan dahulu.",
+          "Pembaca mampu menyediakan saksi dengan label minimum pada pembahasan komposisi tidak komutatif.",
+          "Pembaca mampu menyusun inverse bijection pada pembahasan invers dari daftar citra.",
+          "Pembaca mampu menurunkan pembalikan arah pada pembahasan invers sebuah siklus.",
+          "Pembaca mampu memakai fondasi nonkomutatif pada pembahasan invers produk permutasi."
+        ],
+        "batas": "σ τ berarti terapkan τ lalu σ."
+      },
+      "subchapters": [
+        {
+          "title": "Komposisi kanan dahulu",
+          "note": "Urutan penulisan bukan urutan penerapan.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 50,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung citra setiap titik pada pembahasan komposisi kanan dahulu.",
+            "Poin bahasan": "• Komposisi kanan dahulu; • (στ)(i)=σ(τ(i)). Rujukan: R03-S04.",
+            "Definisi & notasi": "(στ)(i)=σ(τ(i)).",
+            "Rumus & prosedur": "Lacak input melalui dua fungsi.",
+            "Contoh & latihan": "Hitung (12)(23) pada {1,2,3}.",
+            "Batas & asumsi": "σ τ berarti terapkan τ lalu σ.",
+            "Keterkaitan": "Memakai Bab 8 (Permutasi sebagai bijeksi himpunan finite); hasil komposisi kanan dahulu menyiapkan Bab 9B (Komposisi tidak komutatif)."
+          }
+        },
+        {
+          "title": "Komposisi tidak komutatif",
+          "note": "Satu label berbeda cukup menolak kesamaan fungsi.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 51,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyediakan saksi dengan label minimum pada pembahasan komposisi tidak komutatif.",
+            "Poin bahasan": "• Komposisi tidak komutatif; • στ≠τσ umumnya. Rujukan: R03-S04.",
+            "Definisi & notasi": "στ≠τσ umumnya.",
+            "Rumus & prosedur": "Bandingkan citra 1 dalam dua urutan.",
+            "Contoh & latihan": "Gunakan σ=(12),τ=(23).",
+            "Batas & asumsi": "σ τ berarti terapkan τ lalu σ.",
+            "Keterkaitan": "Memakai Bab 9A (Komposisi kanan dahulu); hasil komposisi tidak komutatif menyiapkan Bab 9C (Invers dari daftar citra)."
+          }
+        },
+        {
+          "title": "Invers dari daftar citra",
+          "note": "Invers tidak berarti membalik urutan daftar sembarang.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 52,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun inverse bijection pada pembahasan invers dari daftar citra.",
+            "Poin bahasan": "• Invers dari daftar citra; • σ⁻¹(σ(i))=i. Rujukan: R03-S04.",
+            "Definisi & notasi": "σ⁻¹(σ(i))=i.",
+            "Rumus & prosedur": "Balik semua pasangan input-output.",
+            "Contoh & latihan": "Invers daftar (2,3,1) adalah (3,1,2).",
+            "Batas & asumsi": "σ τ berarti terapkan τ lalu σ.",
+            "Keterkaitan": "Memakai Bab 9B (Komposisi tidak komutatif); hasil invers dari daftar citra menyiapkan Bab 9D (Invers sebuah siklus)."
+          }
+        },
+        {
+          "title": "Invers sebuah siklus",
+          "note": "Rotasi penulisan siklus bukan pengambilan invers.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 53,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan pembalikan arah pada pembahasan invers sebuah siklus.",
+            "Poin bahasan": "• Invers sebuah siklus; • (a1 a2…ak)⁻¹=(a1 ak…a2). Rujukan: R03-S04.",
+            "Definisi & notasi": "(a1 a2…ak)⁻¹=(a1 ak…a2).",
+            "Rumus & prosedur": "Lacak predecessor setiap titik.",
+            "Contoh & latihan": "Invers (1234) ialah (1432).",
+            "Batas & asumsi": "σ τ berarti terapkan τ lalu σ.",
+            "Keterkaitan": "Memakai Bab 9C (Invers dari daftar citra); hasil invers sebuah siklus menyiapkan Bab 9E (Invers produk permutasi)."
+          }
+        },
+        {
+          "title": "Invers produk permutasi",
+          "note": "Perhitungan eksplisit mengecek konvensi sisi.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 54,
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai fondasi nonkomutatif pada pembahasan invers produk permutasi.",
+            "Poin bahasan": "• Invers produk permutasi; • (στ)⁻¹=τ⁻¹σ⁻¹. Rujukan: R03-S04.",
+            "Definisi & notasi": "(στ)⁻¹=τ⁻¹σ⁻¹.",
+            "Rumus & prosedur": "Terapkan hukum invers Buku 12 lalu cek satu kasus.",
+            "Contoh & latihan": "Uji produk (123)(24) di S4.",
+            "Batas & asumsi": "σ τ berarti terapkan τ lalu σ.",
+            "Keterkaitan": "Memakai Bab 9D (Invers sebuah siklus); hasil invers produk permutasi menyiapkan Bab 10 (Siklus dari iterasi satu permutasi)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Siklus dari iterasi satu permutasi",
+      "note": "Iterasi berhenti karena bijeksi pada himpunan finite.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Siklus dari iterasi satu permutasi",
+        "capaian": [
+          "Pembaca mampu menemukan siklus pertama pada pembahasan lintasan mulai satu titik.",
+          "Pembaca mampu memasukkan siklus panjang satu pada pembahasan titik tetap.",
+          "Pembaca mampu membuktikan ekuivalensi penulisan pada pembahasan rotasi notasi siklus.",
+          "Pembaca mampu menghubungkan panjang dengan periode titik pada pembahasan panjang siklus.",
+          "Pembaca mampu membuktikan disjointness lintasan pada pembahasan siklus berbeda berbagi titik."
+        ],
+        "batas": "Orbit di bab ini hanya lintasan satu permutasi, aksi umum Buku 15."
+      },
+      "subchapters": [
+        {
+          "title": "Lintasan mulai satu titik",
+          "note": "Bijection mencegah ekor sebelum siklus.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 56,
+          "brief": {
+            "Tujuan": "Pembaca mampu menemukan siklus pertama pada pembahasan lintasan mulai satu titik.",
+            "Poin bahasan": "• Lintasan mulai satu titik; • i,σ(i),σ²(i),…. Rujukan: R03-S04.",
+            "Definisi & notasi": "i,σ(i),σ²(i),….",
+            "Rumus & prosedur": "Ulangi citra hingga kembali ke i.",
+            "Contoh & latihan": "Daftar (2,4,3,1) memberi siklus yang memuat 1.",
+            "Batas & asumsi": "Orbit di bab ini hanya lintasan satu permutasi, aksi umum Buku 15.",
+            "Keterkaitan": "Memakai Bab 9 (Komposisi dan invers permutasi); hasil lintasan mulai satu titik menyiapkan Bab 10B (Titik tetap)."
+          }
+        },
+        {
+          "title": "Titik tetap",
+          "note": "Titik tetap memengaruhi cycle type ambient.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 57,
+          "brief": {
+            "Tujuan": "Pembaca mampu memasukkan siklus panjang satu pada pembahasan titik tetap.",
+            "Poin bahasan": "• Titik tetap; • σ(i)=i. Rujukan: R03-S04.",
+            "Definisi & notasi": "σ(i)=i.",
+            "Rumus & prosedur": "Tandai label yang tidak bergerak.",
+            "Contoh & latihan": "Dalam (123) di S5, 4 dan 5 tetap.",
+            "Batas & asumsi": "Orbit di bab ini hanya lintasan satu permutasi, aksi umum Buku 15.",
+            "Keterkaitan": "Memakai Bab 10A (Lintasan mulai satu titik); hasil titik tetap menyiapkan Bab 10C (Rotasi notasi siklus)."
+          }
+        },
+        {
+          "title": "Rotasi notasi siklus",
+          "note": "Rotasi notasi tidak sama dengan permutasi label.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 58,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan ekuivalensi penulisan pada pembahasan rotasi notasi siklus.",
+            "Poin bahasan": "• Rotasi notasi siklus; • (123)=(231). Rujukan: R03-S04.",
+            "Definisi & notasi": "(123)=(231).",
+            "Rumus & prosedur": "Bandingkan citra semua label yang terlibat.",
+            "Contoh & latihan": "Tulis tiga notasi untuk siklus yang sama.",
+            "Batas & asumsi": "Orbit di bab ini hanya lintasan satu permutasi, aksi umum Buku 15.",
+            "Keterkaitan": "Memakai Bab 10B (Titik tetap); hasil rotasi notasi siklus menyiapkan Bab 10D (Panjang siklus)."
+          }
+        },
+        {
+          "title": "Panjang siklus",
+          "note": "Panjang dihitung dari label berbeda, bukan besarnya angka.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 59,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghubungkan panjang dengan periode titik pada pembahasan panjang siklus.",
+            "Poin bahasan": "• Panjang siklus; • k label berbeda. Rujukan: R03-S04.",
+            "Definisi & notasi": "k label berbeda.",
+            "Rumus & prosedur": "Buktikan k iterasi mengembalikan setiap label.",
+            "Contoh & latihan": "Pada (13524), titik 1 kembali setelah lima langkah.",
+            "Batas & asumsi": "Orbit di bab ini hanya lintasan satu permutasi, aksi umum Buku 15.",
+            "Keterkaitan": "Memakai Bab 10C (Rotasi notasi siklus); hasil panjang siklus menyiapkan Bab 10E (Siklus berbeda berbagi titik)."
+          }
+        },
+        {
+          "title": "Siklus berbeda berbagi titik",
+          "note": "Pertemuan satu label menentukan seluruh lintasan.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 60,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan disjointness lintasan pada pembahasan siklus berbeda berbagi titik.",
+            "Poin bahasan": "• Siklus berbeda berbagi titik; • Dua lintasan yang bertemu identik. Rujukan: R03-S04.",
+            "Definisi & notasi": "Dua lintasan yang bertemu identik.",
+            "Rumus & prosedur": "Gunakan inverse iterates dari titik pertemuan.",
+            "Contoh & latihan": "Jelaskan mengapa satu titik tidak berada pada dua siklus disjoint decomposition.",
+            "Batas & asumsi": "Orbit di bab ini hanya lintasan satu permutasi, aksi umum Buku 15.",
+            "Keterkaitan": "Memakai Bab 10D (Panjang siklus); hasil siklus berbeda berbagi titik menyiapkan Bab 11 (Dekomposisi siklus disjoint)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Dekomposisi siklus disjoint",
+      "note": "Dekomposisi memecah fungsi menjadi komponen dengan dukungan terpisah.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Dekomposisi siklus disjoint",
+        "capaian": [
+          "Pembaca mampu menyusun dekomposisi lengkap pada pembahasan algoritma titik belum terpakai.",
+          "Pembaca mampu membuktikan komutativitas bersyarat pada pembahasan siklus disjoint commute.",
+          "Pembaca mampu membuktikan sumber keunikan pada pembahasan keunikan dekomposisi.",
+          "Pembaca mampu mengubah kembali ke senarai fungsi pada pembahasan rekonstruksi dari siklus.",
+          "Pembaca mampu mengubah produk menjadi bentuk disjoint pada pembahasan komposisi siklus bertumpang tindih."
+        ],
+        "batas": "Keunikan sampai urutan faktor dan rotasi penulisan siklus."
+      },
+      "subchapters": [
+        {
+          "title": "Algoritma titik belum terpakai",
+          "note": "Menandai label mencegah siklus dihitung ulang.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 62,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun dekomposisi lengkap pada pembahasan algoritma titik belum terpakai.",
+            "Poin bahasan": "• Algoritma titik belum terpakai; • Visited labels. Rujukan: R03-S04.",
+            "Definisi & notasi": "Visited labels.",
+            "Rumus & prosedur": "Mulai label terkecil yang belum tercatat, ikuti citra dan ulangi.",
+            "Contoh & latihan": "Urai daftar (2,1,4,5,3) menjadi (12)(345).",
+            "Batas & asumsi": "Keunikan sampai urutan faktor dan rotasi penulisan siklus.",
+            "Keterkaitan": "Memakai Bab 10 (Siklus dari iterasi satu permutasi); hasil algoritma titik belum terpakai menyiapkan Bab 11B (Siklus disjoint commute)."
+          }
+        },
+        {
+          "title": "Siklus disjoint commute",
+          "note": "Komutativitas ini tidak berlaku bagi siklus bertumpang tindih.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 63,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan komutativitas bersyarat pada pembahasan siklus disjoint commute.",
+            "Poin bahasan": "• Siklus disjoint commute; • αβ=βα bila dukungan terpisah. Rujukan: R03-S04.",
+            "Definisi & notasi": "αβ=βα bila dukungan terpisah.",
+            "Rumus & prosedur": "Pisah titik di dukungan masing-masing dan di luarnya.",
+            "Contoh & latihan": "(12) dan (345) commute.",
+            "Batas & asumsi": "Keunikan sampai urutan faktor dan rotasi penulisan siklus.",
+            "Keterkaitan": "Memakai Bab 11A (Algoritma titik belum terpakai); hasil siklus disjoint commute menyiapkan Bab 11C (Keunikan dekomposisi)."
+          }
+        },
+        {
+          "title": "Keunikan dekomposisi",
+          "note": "Urutan penulisan berbeda tidak memberi dekomposisi baru.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 64,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan sumber keunikan pada pembahasan keunikan dekomposisi.",
+            "Poin bahasan": "• Keunikan dekomposisi; • Lintasan ditentukan σ. Rujukan: R03-S04.",
+            "Definisi & notasi": "Lintasan ditentukan σ.",
+            "Rumus & prosedur": "Setiap siklus wajib mengikuti citra berulang.",
+            "Contoh & latihan": "Bandingkan dua daftar siklus untuk fungsi yang sama.",
+            "Batas & asumsi": "Keunikan sampai urutan faktor dan rotasi penulisan siklus.",
+            "Keterkaitan": "Memakai Bab 11B (Siklus disjoint commute); hasil keunikan dekomposisi menyiapkan Bab 11D (Rekonstruksi dari siklus)."
+          }
+        },
+        {
+          "title": "Rekonstruksi dari siklus",
+          "note": "Pemeriksaan dua arah menangkap label yang hilang.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 65,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengubah kembali ke senarai fungsi pada pembahasan rekonstruksi dari siklus.",
+            "Poin bahasan": "• Rekonstruksi dari siklus; • Setiap label mendapat satu citra. Rujukan: R03-S04.",
+            "Definisi & notasi": "Setiap label mendapat satu citra.",
+            "Rumus & prosedur": "Baca successor di tiap siklus dan sisipkan fixed points.",
+            "Contoh & latihan": "Rekonstruksi (14)(235) di S6.",
+            "Batas & asumsi": "Keunikan sampai urutan faktor dan rotasi penulisan siklus.",
+            "Keterkaitan": "Memakai Bab 11C (Keunikan dekomposisi); hasil rekonstruksi dari siklus menyiapkan Bab 11E (Komposisi siklus bertumpang tindih)."
+          }
+        },
+        {
+          "title": "Komposisi siklus bertumpang tindih",
+          "note": "Panjang faktor awal tidak langsung memberi cycle type hasil.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 66,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengubah produk menjadi bentuk disjoint pada pembahasan komposisi siklus bertumpang tindih.",
+            "Poin bahasan": "• Komposisi siklus bertumpang tindih; • Bukan disjoint decomposition. Rujukan: R03-S04.",
+            "Definisi & notasi": "Bukan disjoint decomposition.",
+            "Rumus & prosedur": "Komposisikan dahulu sebelum membaca panjang siklus.",
+            "Contoh & latihan": "Urai (123)(234) memakai kanan dahulu.",
+            "Batas & asumsi": "Keunikan sampai urutan faktor dan rotasi penulisan siklus.",
+            "Keterkaitan": "Memakai Bab 11D (Rekonstruksi dari siklus); hasil komposisi siklus bertumpang tindih menyiapkan Bab 12 (Orde dan pangkat permutasi)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Orde dan pangkat permutasi",
+      "note": "Satu periode global adalah kelipatan bersama seluruh periode lokal.",
+      "sources": [
+        "R03-S03",
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Orde dan pangkat permutasi",
+        "capaian": [
+          "Pembaca mampu membuktikan periode global minimum pada pembahasan rumus kpk panjang siklus.",
+          "Pembaca mampu menentukan lompatan label pada pembahasan pangkat satu siklus.",
+          "Pembaca mampu menurunkan formula lintasan modular pada pembahasan banyak siklus setelah dipangkatkan.",
+          "Pembaca mampu menghitung tanpa memperluas kata pada pembahasan pangkat produk disjoint.",
+          "Pembaca mampu menyaring orde dalam Sn pada pembahasan orde mungkin dan mustahil."
+        ],
+        "batas": "Gunakan dekomposisi disjoint; tidak mengklaim rumus untuk produk arbitrary."
+      },
+      "subchapters": [
+        {
+          "title": "Rumus KPK panjang siklus",
+          "note": "Hasil kali panjang hanya tepat bila saling coprime.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 68,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan periode global minimum pada pembahasan rumus kpk panjang siklus.",
+            "Poin bahasan": "• Rumus KPK panjang siklus; • ord(σ)=lcm(l1,…,lr). Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "ord(σ)=lcm(l1,…,lr).",
+            "Rumus & prosedur": "σ^m=id iff semua li membagi m.",
+            "Contoh & latihan": "Untuk (123)(4567), orde 12.",
+            "Batas & asumsi": "Gunakan dekomposisi disjoint; tidak mengklaim rumus untuk produk arbitrary.",
+            "Keterkaitan": "Memakai Bab 11 (Dekomposisi siklus disjoint); hasil rumus kpk panjang siklus menyiapkan Bab 12B (Pangkat satu siklus)."
+          }
+        },
+        {
+          "title": "Pangkat satu siklus",
+          "note": "Pangkat dapat memecah satu siklus menjadi beberapa.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 69,
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan lompatan label pada pembahasan pangkat satu siklus.",
+            "Poin bahasan": "• Pangkat satu siklus; • k-siklus dipangkatkan r. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "k-siklus dipangkatkan r.",
+            "Rumus & prosedur": "Gerakkan r langkah tiap kali dan cari lintasan baru.",
+            "Contoh & latihan": "(123456)²=(135)(246).",
+            "Batas & asumsi": "Gunakan dekomposisi disjoint; tidak mengklaim rumus untuk produk arbitrary.",
+            "Keterkaitan": "Memakai Bab 12A (Rumus KPK panjang siklus); hasil pangkat satu siklus menyiapkan Bab 12C (Banyak siklus setelah dipangkatkan)."
+          }
+        },
+        {
+          "title": "Banyak siklus setelah dipangkatkan",
+          "note": "Gcd mengontrol jumlah dan panjang secara serentak.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 70,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan formula lintasan modular pada pembahasan banyak siklus setelah dipangkatkan.",
+            "Poin bahasan": "• Banyak siklus setelah dipangkatkan; • gcd(k,r) siklus panjang k/gcd(k,r). Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "gcd(k,r) siklus panjang k/gcd(k,r).",
+            "Rumus & prosedur": "Identifikasi label dengan residu modulo k.",
+            "Contoh & latihan": "Pangkat ketiga siklus panjang 6 menjadi tiga transposisi.",
+            "Batas & asumsi": "Gunakan dekomposisi disjoint; tidak mengklaim rumus untuk produk arbitrary.",
+            "Keterkaitan": "Memakai Bab 12B (Pangkat satu siklus); hasil banyak siklus setelah dipangkatkan menyiapkan Bab 12D (Pangkat produk disjoint)."
+          }
+        },
+        {
+          "title": "Pangkat produk disjoint",
+          "note": "Syarat disjoint tidak boleh dihilangkan.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 71,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung tanpa memperluas kata pada pembahasan pangkat produk disjoint.",
+            "Poin bahasan": "• Pangkat produk disjoint; • σ^m=α1^m…αr^m. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "σ^m=α1^m…αr^m.",
+            "Rumus & prosedur": "Gunakan komutativitas dukungan disjoint.",
+            "Contoh & latihan": "σ=(123)(4567), hitung orde σ²=6.",
+            "Batas & asumsi": "Gunakan dekomposisi disjoint; tidak mengklaim rumus untuk produk arbitrary.",
+            "Keterkaitan": "Memakai Bab 12C (Banyak siklus setelah dipangkatkan); hasil pangkat produk disjoint menyiapkan Bab 12E (Orde mungkin dan mustahil)."
+          }
+        },
+        {
+          "title": "Orde mungkin dan mustahil",
+          "note": "Lagrange memberi syarat perlu yang lebih lemah.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 72,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyaring orde dalam Sn pada pembahasan orde mungkin dan mustahil.",
+            "Poin bahasan": "• Orde mungkin dan mustahil; • Partisi n menentukan batas panjang. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "Partisi n menentukan batas panjang.",
+            "Rumus & prosedur": "Cari partisi n dengan KPK target.",
+            "Contoh & latihan": "S4 mempunyai orde unsur 1,2,3,4 tetapi bukan 6.",
+            "Batas & asumsi": "Gunakan dekomposisi disjoint; tidak mengklaim rumus untuk produk arbitrary.",
+            "Keterkaitan": "Memakai Bab 12D (Pangkat produk disjoint); hasil orde mungkin dan mustahil menyiapkan Bab 13 (Transposisi sebagai pembangkit)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Transposisi sebagai pembangkit",
+      "note": "Menukar dua label memberi kata pembangkit yang tidak unik.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Transposisi sebagai pembangkit",
+        "capaian": [
+          "Pembaca mampu mengidentifikasi pertukaran tunggal pada pembahasan definisi transposisi.",
+          "Pembaca mampu memverifikasi ekspansi standar pada pembahasan siklus menjadi transposisi.",
+          "Pembaca mampu menyusun bukti pembangkitan pada pembahasan semua sn dibangkitkan transposisi.",
+          "Pembaca mampu membangun transposisi jarak jauh pada pembahasan pertukaran bersebelahan.",
+          "Pembaca mampu menunjukkan ketidakunikan jumlah faktor pada pembahasan panjang ekspansi tidak unik."
+        ],
+        "batas": "Tidak memakai teori presentasi grup bebas."
+      },
+      "subchapters": [
+        {
+          "title": "Definisi transposisi",
+          "note": "Transposisi berbeda dari produk dua transposisi.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 74,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengidentifikasi pertukaran tunggal pada pembahasan definisi transposisi.",
+            "Poin bahasan": "• Definisi transposisi; • (ab) dengan a≠b. Rujukan: R03-S04.",
+            "Definisi & notasi": "(ab) dengan a≠b.",
+            "Rumus & prosedur": "Periksa dukungan dua dan invers diri sendiri.",
+            "Contoh & latihan": "(24) pada S5 menetapkan tiga label lain.",
+            "Batas & asumsi": "Tidak memakai teori presentasi grup bebas.",
+            "Keterkaitan": "Memakai Bab 12 (Orde dan pangkat permutasi); hasil definisi transposisi menyiapkan Bab 13B (Siklus menjadi transposisi)."
+          }
+        },
+        {
+          "title": "Siklus menjadi transposisi",
+          "note": "Urutan faktor dalam formula esensial.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 75,
+          "brief": {
+            "Tujuan": "Pembaca mampu memverifikasi ekspansi standar pada pembahasan siklus menjadi transposisi.",
+            "Poin bahasan": "• Siklus menjadi transposisi; • (a1…ak)=(a1 ak)…(a1 a2). Rujukan: R03-S04.",
+            "Definisi & notasi": "(a1…ak)=(a1 ak)…(a1 a2).",
+            "Rumus & prosedur": "Lacak a1 dan label lain melalui produk kanan dahulu.",
+            "Contoh & latihan": "(1234)=(14)(13)(12).",
+            "Batas & asumsi": "Tidak memakai teori presentasi grup bebas.",
+            "Keterkaitan": "Memakai Bab 13A (Definisi transposisi); hasil siklus menjadi transposisi menyiapkan Bab 13C (Semua Sn dibangkitkan transposisi)."
+          }
+        },
+        {
+          "title": "Semua Sn dibangkitkan transposisi",
+          "note": "Pembangkitan tidak membuat ekspansi unik.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 76,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun bukti pembangkitan pada pembahasan semua sn dibangkitkan transposisi.",
+            "Poin bahasan": "• Semua Sn dibangkitkan transposisi; • Dekomposisi siklus lalu ekspansi. Rujukan: R03-S04.",
+            "Definisi & notasi": "Dekomposisi siklus lalu ekspansi.",
+            "Rumus & prosedur": "Gabungkan faktor transposisi tiap siklus.",
+            "Contoh & latihan": "Ekspansikan (123)(45).",
+            "Batas & asumsi": "Tidak memakai teori presentasi grup bebas.",
+            "Keterkaitan": "Memakai Bab 13B (Siklus menjadi transposisi); hasil semua sn dibangkitkan transposisi menyiapkan Bab 13D (Pertukaran bersebelahan)."
+          }
+        },
+        {
+          "title": "Pertukaran bersebelahan",
+          "note": "Generator bersebelahan cukup untuk seluruh permutasi.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 77,
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun transposisi jarak jauh pada pembahasan pertukaran bersebelahan.",
+            "Poin bahasan": "• Pertukaran bersebelahan; • (i i+1). Rujukan: R03-S04.",
+            "Definisi & notasi": "(i i+1).",
+            "Rumus & prosedur": "Pindahkan label melalui tetangganya lalu kembalikan.",
+            "Contoh & latihan": "Nyatakan (13)=(12)(23)(12).",
+            "Batas & asumsi": "Tidak memakai teori presentasi grup bebas.",
+            "Keterkaitan": "Memakai Bab 13C (Semua Sn dibangkitkan transposisi); hasil pertukaran bersebelahan menyiapkan Bab 13E (Panjang ekspansi tidak unik)."
+          }
+        },
+        {
+          "title": "Panjang ekspansi tidak unik",
+          "note": "Yang invariant nanti adalah paritas, bukan panjang persis.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 78,
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan ketidakunikan jumlah faktor pada pembahasan panjang ekspansi tidak unik.",
+            "Poin bahasan": "• Panjang ekspansi tidak unik; • (ab)(ab)=id. Rujukan: R03-S04.",
+            "Definisi & notasi": "(ab)(ab)=id.",
+            "Rumus & prosedur": "Sisipkan sepasang transposisi identik.",
+            "Contoh & latihan": "Satu permutasi dapat mempunyai ekspansi dengan panjang berbeda dua.",
+            "Batas & asumsi": "Tidak memakai teori presentasi grup bebas.",
+            "Keterkaitan": "Memakai Bab 13D (Pertukaran bersebelahan); hasil panjang ekspansi tidak unik menyiapkan Bab 14 (Paritas yang bebas ekspresi)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Paritas yang bebas ekspresi",
+      "note": "Tanda harus didefinisikan tanpa bergantung pilihan kata transposisi.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Paritas yang bebas ekspresi",
+        "capaian": [
+          "Pembaca mampu menghitung invariant kandidat pada pembahasan inversi pada daftar citra.",
+          "Pembaca mampu membuktikan lemma paritas pada pembahasan transposisi mengubah paritas inversi.",
+          "Pembaca mampu membuktikan independensi ekspansi pada pembahasan tanda dari inversi.",
+          "Pembaca mampu menghitung dari ekspansi standar pada pembahasan tanda siklus.",
+          "Pembaca mampu menurunkan aturan perkalian pada pembahasan tanda produk.",
+          "Pembaca mampu membedakan tanda dari identitas pada pembahasan kasus σ²."
+        ],
+        "batas": "Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh."
+      },
+      "subchapters": [
+        {
+          "title": "Inversi pada daftar citra",
+          "note": "Nilai label berbeda dari urutan posisi.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 80,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung invariant kandidat pada pembahasan inversi pada daftar citra.",
+            "Poin bahasan": "• Inversi pada daftar citra; • inv(σ)=jumlah i<j dengan σ(i)>σ(j). Rujukan: R03-S04.",
+            "Definisi & notasi": "inv(σ)=jumlah i<j dengan σ(i)>σ(j).",
+            "Rumus & prosedur": "Daftar pasangan yang terbalik.",
+            "Contoh & latihan": "Untuk daftar (3,1,2), ada dua inversi.",
+            "Batas & asumsi": "Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.",
+            "Keterkaitan": "Memakai Bab 13 (Transposisi sebagai pembangkit); hasil inversi pada daftar citra menyiapkan Bab 14B (Transposisi mengubah paritas inversi)."
+          }
+        },
+        {
+          "title": "Transposisi mengubah paritas inversi",
+          "note": "Jumlah inversi tidak harus berubah tepat satu.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 81,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan lemma paritas pada pembahasan transposisi mengubah paritas inversi.",
+            "Poin bahasan": "• Transposisi mengubah paritas inversi; • inv modulo 2 berubah satu. Rujukan: R03-S04.",
+            "Definisi & notasi": "inv modulo 2 berubah satu.",
+            "Rumus & prosedur": "Pisah pasangan yang menyentuh dua posisi yang ditukar.",
+            "Contoh & latihan": "Mulai dengan swap adjacent lalu perluas ke swap arbitrary.",
+            "Batas & asumsi": "Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.",
+            "Keterkaitan": "Memakai Bab 14A (Inversi pada daftar citra); hasil transposisi mengubah paritas inversi menyiapkan Bab 14C (Tanda dari inversi)."
+          }
+        },
+        {
+          "title": "Tanda dari inversi",
+          "note": "Kontradiksi paritas menutup ambiguitas kata.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 82,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan independensi ekspansi pada pembahasan tanda dari inversi.",
+            "Poin bahasan": "• Tanda dari inversi; • sgn(σ)=(−1)^inv(σ). Rujukan: R03-S04.",
+            "Definisi & notasi": "sgn(σ)=(−1)^inv(σ).",
+            "Rumus & prosedur": "Setiap transposisi membalik tanda, identitas bertanda positif.",
+            "Contoh & latihan": "Mengapa identitas tidak mungkin produk ganjil transposisi?",
+            "Batas & asumsi": "Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.",
+            "Keterkaitan": "Memakai Bab 14B (Transposisi mengubah paritas inversi); hasil tanda dari inversi menyiapkan Bab 14D (Tanda siklus)."
+          }
+        },
+        {
+          "title": "Tanda siklus",
+          "note": "Orde dan tanda mengukur sifat berbeda.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 83,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung dari ekspansi standar pada pembahasan tanda siklus.",
+            "Poin bahasan": "• Tanda siklus; • sgn(k-siklus)=(−1)^(k−1). Rujukan: R03-S04.",
+            "Definisi & notasi": "sgn(k-siklus)=(−1)^(k−1).",
+            "Rumus & prosedur": "Gabungkan k−1 transposisi tanpa mengulang bukti invariansi.",
+            "Contoh & latihan": "Tanda (123)(4567) adalah −1.",
+            "Batas & asumsi": "Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.",
+            "Keterkaitan": "Memakai Bab 14C (Tanda dari inversi); hasil tanda siklus menyiapkan Bab 14E (Tanda produk)."
+          }
+        },
+        {
+          "title": "Tanda produk",
+          "note": "Homomorfisme tanda formal dipakai Buku 14.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 84,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan aturan perkalian pada pembahasan tanda produk.",
+            "Poin bahasan": "• Tanda produk; • sgn(στ)=sgn(σ)sgn(τ). Rujukan: R03-S04.",
+            "Definisi & notasi": "sgn(στ)=sgn(σ)sgn(τ).",
+            "Rumus & prosedur": "Gabungkan dua ekspansi transposisi.",
+            "Contoh & latihan": "Produk dua permutasi ganjil selalu genap.",
+            "Batas & asumsi": "Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.",
+            "Keterkaitan": "Memakai Bab 14D (Tanda siklus); hasil tanda produk menyiapkan Bab 14F (Kasus σ²)."
+          }
+        },
+        {
+          "title": "Kasus σ²",
+          "note": "Genap bukan sinonim identitas.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 85,
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan tanda dari identitas pada pembahasan kasus σ².",
+            "Poin bahasan": "• Kasus σ²; • sgn(σ²)=1. Rujukan: R03-S04.",
+            "Definisi & notasi": "sgn(σ²)=1.",
+            "Rumus & prosedur": "Gunakan sifat produk lalu berikan kuadrat nonidentitas.",
+            "Contoh & latihan": "Kuadrat (123) tetap nonidentitas meskipun genap.",
+            "Batas & asumsi": "Buktikan invariansi; jangan memakai hanya beberapa ekspansi contoh.",
+            "Keterkaitan": "Memakai Bab 14E (Tanda produk); hasil kasus σ² menyiapkan Bab 15 (Grup alternating dan batas sederhana)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Grup alternating dan batas sederhana",
+      "note": "An merupakan grup permutasi genap; simplicity bukan tujuan bab ini.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Grup alternating dan batas sederhana",
+        "capaian": [
+          "Pembaca mampu menguji keanggotaan alternating pada pembahasan definisi an.",
+          "Pembaca mampu membuktikan An subgrup pada pembahasan ketertutupan dan invers an.",
+          "Pembaca mampu membuktikan card(An)=n!/2 pada pembahasan separuh permutasi genap.",
+          "Pembaca mampu menyusun daftar tipe yang genap pada pembahasan unsur a4 menurut bentuk siklus.",
+          "Pembaca mampu menetapkan batas klaim pada pembahasan simplicity bukan akibat definisi an."
+        ],
+        "batas": "n≥2 untuk rumus n!/2; kasus n=1 ditangani terpisah."
+      },
+      "subchapters": [
+        {
+          "title": "Definisi An",
+          "note": "Tanda ditentukan permutasi, bukan ambient selama fixed points ditambah.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 87,
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji keanggotaan alternating pada pembahasan definisi an.",
+            "Poin bahasan": "• Definisi An; • An={σ∈Sn:sgnσ=1}. Rujukan: R03-S04.",
+            "Definisi & notasi": "An={σ∈Sn:sgnσ=1}.",
+            "Rumus & prosedur": "Gunakan inversi atau cycle lengths.",
+            "Contoh & latihan": "(123) berada dalam A3, (12) tidak.",
+            "Batas & asumsi": "n≥2 untuk rumus n!/2; kasus n=1 ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 14 (Paritas yang bebas ekspresi); hasil definisi an menyiapkan Bab 15B (Ketertutupan dan invers An)."
+          }
+        },
+        {
+          "title": "Ketertutupan dan invers An",
+          "note": "Definisi subset saja belum membuktikan subgrup.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 88,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan An subgrup pada pembahasan ketertutupan dan invers an.",
+            "Poin bahasan": "• Ketertutupan dan invers An; • Tanda produk dan invers positif. Rujukan: R03-S04.",
+            "Definisi & notasi": "Tanda produk dan invers positif.",
+            "Rumus & prosedur": "Pakai uji subgroup Buku 12 dan multiplicativity tanda.",
+            "Contoh & latihan": "Periksa inverse 3-siklus masih genap.",
+            "Batas & asumsi": "n≥2 untuk rumus n!/2; kasus n=1 ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 15A (Definisi An); hasil ketertutupan dan invers an menyiapkan Bab 15C (Separuh permutasi genap)."
+          }
+        },
+        {
+          "title": "Separuh permutasi genap",
+          "note": "Membagi dua membutuhkan bijeksi, bukan perkiraan simetri.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 89,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan card(An)=n!/2 pada pembahasan separuh permutasi genap.",
+            "Poin bahasan": "• Separuh permutasi genap; • Bijection σ↦(12)σ. Rujukan: R03-S04.",
+            "Definisi & notasi": "Bijection σ↦(12)σ.",
+            "Rumus & prosedur": "Tunjukkan pertukaran antara genap dan ganjil.",
+            "Contoh & latihan": "A4 mempunyai 12 unsur.",
+            "Batas & asumsi": "n≥2 untuk rumus n!/2; kasus n=1 ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 15B (Ketertutupan dan invers An); hasil separuh permutasi genap menyiapkan Bab 15D (Unsur A4 menurut bentuk siklus)."
+          }
+        },
+        {
+          "title": "Unsur A4 menurut bentuk siklus",
+          "note": "Jangan memasukkan 4-siklus yang ganjil.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 90,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun daftar tipe yang genap pada pembahasan unsur a4 menurut bentuk siklus.",
+            "Poin bahasan": "• Unsur A4 menurut bentuk siklus; • Identitas, 3-siklus, double transposition. Rujukan: R03-S04.",
+            "Definisi & notasi": "Identitas, 3-siklus, double transposition.",
+            "Rumus & prosedur": "Periksa partisi 4 dan tanda tiap tipe.",
+            "Contoh & latihan": "Jumlahnya 1+8+3=12.",
+            "Batas & asumsi": "n≥2 untuk rumus n!/2; kasus n=1 ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 15C (Separuh permutasi genap); hasil unsur a4 menurut bentuk siklus menyiapkan Bab 15E (Simplicity bukan akibat definisi An)."
+          }
+        },
+        {
+          "title": "Simplicity bukan akibat definisi An",
+          "note": "Nama alternating tidak sendiri memberi kesederhanaan.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 91,
+          "brief": {
+            "Tujuan": "Pembaca mampu menetapkan batas klaim pada pembahasan simplicity bukan akibat definisi an.",
+            "Poin bahasan": "• Simplicity bukan akibat definisi An; • A3 cyclic; A4 mempunyai V4. Rujukan: R03-S04.",
+            "Definisi & notasi": "A3 cyclic; A4 mempunyai V4.",
+            "Rumus & prosedur": "Sebutkan kelompok hasil yang membutuhkan normalitas Buku 14 dan Buku 16.",
+            "Contoh & latihan": "A4 tidak sederhana, sedangkan theorem An untuk n≥5 ditunda.",
+            "Batas & asumsi": "n≥2 untuk rumus n!/2; kasus n=1 ditangani terpisah.",
+            "Keterkaitan": "Memakai Bab 15D (Unsur A4 menurut bentuk siklus); hasil simplicity bukan akibat definisi an menyiapkan Bab 16 (Tipe siklus dan pencacahan)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Tipe siklus dan pencacahan",
+      "note": "Label yang berbeda dapat menghasilkan struktur panjang siklus sama.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Tipe siklus dan pencacahan",
+        "capaian": [
+          "Pembaca mampu mengodekan panjang siklus pada pembahasan partisi sebagai cycle type.",
+          "Pembaca mampu menurunkan penghilangan rotasi notasi pada pembahasan menghitung k-siklus.",
+          "Pembaca mampu menghindari penghitungan ganda pada pembahasan menghitung siklus sama panjang.",
+          "Pembaca mampu menyusun argumen pencacahan lengkap pada pembahasan rumus jumlah suatu tipe.",
+          "Pembaca mampu menguji daftar klasifikasi permutasi pada pembahasan konsistensi seluruh tipe."
+        ],
+        "batas": "Menghitung dalam Sn, bukan membuktikan class equation aksi umum."
+      },
+      "subchapters": [
+        {
+          "title": "Partisi sebagai cycle type",
+          "note": "Menghapus fixed points mengubah tipe ambient.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 93,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengodekan panjang siklus pada pembahasan partisi sebagai cycle type.",
+            "Poin bahasan": "• Partisi sebagai cycle type; • 1^m1 2^m2… dengan Σi mi=n. Rujukan: R03-S04.",
+            "Definisi & notasi": "1^m1 2^m2… dengan Σi mi=n.",
+            "Rumus & prosedur": "Sertakan fixed points agar total label n.",
+            "Contoh & latihan": "(12)(345) dalam S6 bertipe 1·2·3.",
+            "Batas & asumsi": "Menghitung dalam Sn, bukan membuktikan class equation aksi umum.",
+            "Keterkaitan": "Memakai Bab 15 (Grup alternating dan batas sederhana); hasil partisi sebagai cycle type menyiapkan Bab 16B (Menghitung k-siklus)."
+          }
+        },
+        {
+          "title": "Menghitung k-siklus",
+          "note": "Titik awal berbeda tidak membentuk siklus baru.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 94,
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan penghilangan rotasi notasi pada pembahasan menghitung k-siklus.",
+            "Poin bahasan": "• Menghitung k-siklus; • Pilih k label lalu (k−1)! susunan. Rujukan: R03-S04.",
+            "Definisi & notasi": "Pilih k label lalu (k−1)! susunan.",
+            "Rumus & prosedur": "Bagi k! susunan oleh k titik awal.",
+            "Contoh & latihan": "Ada delapan 3-siklus dalam S4.",
+            "Batas & asumsi": "Menghitung dalam Sn, bukan membuktikan class equation aksi umum.",
+            "Keterkaitan": "Memakai Bab 16A (Partisi sebagai cycle type); hasil menghitung k-siklus menyiapkan Bab 16C (Menghitung siklus sama panjang)."
+          }
+        },
+        {
+          "title": "Menghitung siklus sama panjang",
+          "note": "Urutan komponen bukan data baru.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 95,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghindari penghitungan ganda pada pembahasan menghitung siklus sama panjang.",
+            "Poin bahasan": "• Menghitung siklus sama panjang; • Bagi mi! untuk pengulangan komponen. Rujukan: R03-S04.",
+            "Definisi & notasi": "Bagi mi! untuk pengulangan komponen.",
+            "Rumus & prosedur": "Permutasi urutan siklus disjoint tidak mengubah hasil.",
+            "Contoh & latihan": "Double transpositions di S4 berjumlah tiga.",
+            "Batas & asumsi": "Menghitung dalam Sn, bukan membuktikan class equation aksi umum.",
+            "Keterkaitan": "Memakai Bab 16B (Menghitung k-siklus); hasil menghitung siklus sama panjang menyiapkan Bab 16D (Rumus jumlah suatu tipe)."
+          }
+        },
+        {
+          "title": "Rumus jumlah suatu tipe",
+          "note": "Dua sumber overcount perlu dibagi terpisah.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 96,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun argumen pencacahan lengkap pada pembahasan rumus jumlah suatu tipe.",
+            "Poin bahasan": "• Rumus jumlah suatu tipe; • n!/Π i^mi mi!. Rujukan: R03-S04.",
+            "Definisi & notasi": "n!/Π i^mi mi!.",
+            "Rumus & prosedur": "Bagi susunan label oleh rotasi dan urutan komponen.",
+            "Contoh & latihan": "Hitung tipe (3,2) dalam S5 sebanyak 20.",
+            "Batas & asumsi": "Menghitung dalam Sn, bukan membuktikan class equation aksi umum.",
+            "Keterkaitan": "Memakai Bab 16C (Menghitung siklus sama panjang); hasil rumus jumlah suatu tipe menyiapkan Bab 16E (Konsistensi seluruh tipe)."
+          }
+        },
+        {
+          "title": "Konsistensi seluruh tipe",
+          "note": "Pemeriksaan total mendeteksi tipe yang hilang.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 97,
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji daftar klasifikasi permutasi pada pembahasan konsistensi seluruh tipe.",
+            "Poin bahasan": "• Konsistensi seluruh tipe; • Jumlah seluruh tipe=n!. Rujukan: R03-S04.",
+            "Definisi & notasi": "Jumlah seluruh tipe=n!.",
+            "Rumus & prosedur": "Jumlahkan pencacahan partisi n.",
+            "Contoh & latihan": "Untuk S4, jumlah 1+6+3+8+6=24.",
+            "Batas & asumsi": "Menghitung dalam Sn, bukan membuktikan class equation aksi umum.",
+            "Keterkaitan": "Memakai Bab 16D (Rumus jumlah suatu tipe); hasil konsistensi seluruh tipe menyiapkan Bab 17 (Pelabelan ulang dan konjugasi konkret)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pelabelan ulang dan konjugasi konkret",
+      "note": "Rumus konjugasi di sini merupakan komputasi label, bukan teori aksi umum.",
+      "sources": [
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Pelabelan ulang dan konjugasi konkret",
+        "capaian": [
+          "Pembaca mampu membuktikan formula titik demi titik pada pembahasan mengganti label siklus.",
+          "Pembaca mampu mendeteksi pasangan tak mungkin konjugat pada pembahasan cycle type terpelihara.",
+          "Pembaca mampu membangun konjugator eksplisit pada pembahasan tipe sama memberi relabeling.",
+          "Pembaca mampu membandingkan invariant setelah invers pada pembahasan invers memiliki tipe sama.",
+          "Pembaca mampu membatasi generalisasi hasil pada pembahasan tipe dalam subgroup alternating."
+        ],
+        "batas": "Konjugasi sebagai aksi, centralizer dan persamaan kelas dimiliki Buku 15."
+      },
+      "subchapters": [
+        {
+          "title": "Mengganti label siklus",
+          "note": "Invers τ diperlukan agar label baru dibaca benar.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 99,
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan formula titik demi titik pada pembahasan mengganti label siklus.",
+            "Poin bahasan": "• Mengganti label siklus; • τ(a1…ak)τ⁻¹=(τa1…τak). Rujukan: R03-S04.",
+            "Definisi & notasi": "τ(a1…ak)τ⁻¹=(τa1…τak).",
+            "Rumus & prosedur": "Lacak input τ(ai) melalui tiga peta.",
+            "Contoh & latihan": "Konjugasikan (123) oleh (14).",
+            "Batas & asumsi": "Konjugasi sebagai aksi, centralizer dan persamaan kelas dimiliki Buku 15.",
+            "Keterkaitan": "Memakai Bab 16 (Tipe siklus dan pencacahan); hasil mengganti label siklus menyiapkan Bab 17B (Cycle type terpelihara)."
+          }
+        },
+        {
+          "title": "Cycle type terpelihara",
+          "note": "Tipe berbeda memberi hambatan langsung.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 100,
+          "brief": {
+            "Tujuan": "Pembaca mampu mendeteksi pasangan tak mungkin konjugat pada pembahasan cycle type terpelihara.",
+            "Poin bahasan": "• Cycle type terpelihara; • Konjugasi mempertahankan panjang komponen. Rujukan: R03-S04.",
+            "Definisi & notasi": "Konjugasi mempertahankan panjang komponen.",
+            "Rumus & prosedur": "Gunakan formula relabeling.",
+            "Contoh & latihan": "Transposisi tidak konjugat 3-siklus di S4.",
+            "Batas & asumsi": "Konjugasi sebagai aksi, centralizer dan persamaan kelas dimiliki Buku 15.",
+            "Keterkaitan": "Memakai Bab 17A (Mengganti label siklus); hasil cycle type terpelihara menyiapkan Bab 17C (Tipe sama memberi relabeling)."
+          }
+        },
+        {
+          "title": "Tipe sama memberi relabeling",
+          "note": "Banyak konjugator mungkin, bukan peta tunggal kanonik.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 101,
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun konjugator eksplisit pada pembahasan tipe sama memberi relabeling.",
+            "Poin bahasan": "• Tipe sama memberi relabeling; • Pasangkan posisi pada setiap siklus. Rujukan: R03-S04.",
+            "Definisi & notasi": "Pasangkan posisi pada setiap siklus.",
+            "Rumus & prosedur": "Tentukan τ pada basis label yang menutup seluruh himpunan.",
+            "Contoh & latihan": "Bawa (12)(34) ke (13)(24).",
+            "Batas & asumsi": "Konjugasi sebagai aksi, centralizer dan persamaan kelas dimiliki Buku 15.",
+            "Keterkaitan": "Memakai Bab 17B (Cycle type terpelihara); hasil tipe sama memberi relabeling menyiapkan Bab 17D (Invers memiliki tipe sama)."
+          }
+        },
+        {
+          "title": "Invers memiliki tipe sama",
+          "note": "Tipe sama tidak berarti unsur sama.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 102,
+          "brief": {
+            "Tujuan": "Pembaca mampu membandingkan invariant setelah invers pada pembahasan invers memiliki tipe sama.",
+            "Poin bahasan": "• Invers memiliki tipe sama; • Siklus dibaca arah balik. Rujukan: R03-S04.",
+            "Definisi & notasi": "Siklus dibaca arah balik.",
+            "Rumus & prosedur": "Pertahankan panjang sambil membalik arah.",
+            "Contoh & latihan": "(12345) dan inversnya bertipe sama.",
+            "Batas & asumsi": "Konjugasi sebagai aksi, centralizer dan persamaan kelas dimiliki Buku 15.",
+            "Keterkaitan": "Memakai Bab 17C (Tipe sama memberi relabeling); hasil invers memiliki tipe sama menyiapkan Bab 17E (Tipe dalam subgroup alternating)."
+          }
+        },
+        {
+          "title": "Tipe dalam subgroup alternating",
+          "note": "Ambient group memengaruhi konjugasi yang diizinkan.",
+          "research_ids": [
+            "R03-S04"
+          ],
+          "source_line": 103,
+          "brief": {
+            "Tujuan": "Pembaca mampu membatasi generalisasi hasil pada pembahasan tipe dalam subgroup alternating.",
+            "Poin bahasan": "• Tipe dalam subgroup alternating; • Konjugator di Sn belum tentu di An. Rujukan: R03-S04.",
+            "Definisi & notasi": "Konjugator di Sn belum tentu di An.",
+            "Rumus & prosedur": "Bedakan domain konjugator saat membandingkan.",
+            "Contoh & latihan": "Jangan menyimpulkan semua kelas Sn tetap satu kelas dalam An.",
+            "Batas & asumsi": "Konjugasi sebagai aksi, centralizer dan persamaan kelas dimiliki Buku 15.",
+            "Keterkaitan": "Memakai Bab 17D (Invers memiliki tipe sama); hasil tipe dalam subgroup alternating menyiapkan Bab 18 (Invariant orde dan tanda sebagai alat keputusan)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Invariant orde dan tanda sebagai alat keputusan",
+      "note": "Beberapa invariant harus dipakai bersamaan untuk mempersempit kemungkinan.",
+      "sources": [
+        "R03-S03",
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Invariant orde dan tanda sebagai alat keputusan",
+        "capaian": [
+          "Pembaca mampu membangun dua permutasi pembeda pada pembahasan sama orde berbeda tipe.",
+          "Pembaca mampu memisahkan dua keluaran pada pembahasan sama tanda berbeda orde.",
+          "Pembaca mampu menyelesaikan pencarian terbatas pada pembahasan mencari tipe dari orde target.",
+          "Pembaca mampu menolak data yang tidak konsisten pada pembahasan menggabungkan syarat paritas dan dukungan.",
+          "Pembaca mampu menghasilkan solusi yang dapat diperiksa pada pembahasan sertifikat akhir permutasi."
+        ],
+        "batas": "Tidak menyatakan invariant lengkap bagi isomorfisme grup."
+      },
+      "subchapters": [
+        {
+          "title": "Sama orde berbeda tipe",
+          "note": "Orde sendiri tidak menentukan tanda.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 105,
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun dua permutasi pembeda pada pembahasan sama orde berbeda tipe.",
+            "Poin bahasan": "• Sama orde berbeda tipe; • KPK bukan informasi lengkap. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "KPK bukan informasi lengkap.",
+            "Rumus & prosedur": "Cari partisi dengan KPK sama.",
+            "Contoh & latihan": "Di S6, (12) dan (12)(34) sama-sama orde dua, tanda berbeda.",
+            "Batas & asumsi": "Tidak menyatakan invariant lengkap bagi isomorfisme grup.",
+            "Keterkaitan": "Memakai Bab 17 (Pelabelan ulang dan konjugasi konkret); hasil sama orde berbeda tipe menyiapkan Bab 18B (Sama tanda berbeda orde)."
+          }
+        },
+        {
+          "title": "Sama tanda berbeda orde",
+          "note": "Tanda hanya mempunyai dua nilai.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 106,
+          "brief": {
+            "Tujuan": "Pembaca mampu memisahkan dua keluaran pada pembahasan sama tanda berbeda orde.",
+            "Poin bahasan": "• Sama tanda berbeda orde; • Genap mencakup banyak periode. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "Genap mencakup banyak periode.",
+            "Rumus & prosedur": "Bandingkan contoh genap berperiode berbeda.",
+            "Contoh & latihan": "Identitas dan (123) sama tanda, orde berbeda.",
+            "Batas & asumsi": "Tidak menyatakan invariant lengkap bagi isomorfisme grup.",
+            "Keterkaitan": "Memakai Bab 18A (Sama orde berbeda tipe); hasil sama tanda berbeda orde menyiapkan Bab 18C (Mencari tipe dari orde target)."
+          }
+        },
+        {
+          "title": "Mencari tipe dari orde target",
+          "note": "Lagrange saja tidak menemukan tipe siklus.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 107,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan pencarian terbatas pada pembahasan mencari tipe dari orde target.",
+            "Poin bahasan": "• Mencari tipe dari orde target; • KPK panjang dengan total n. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "KPK panjang dengan total n.",
+            "Rumus & prosedur": "Daftar partisi relevan lalu cek tanda.",
+            "Contoh & latihan": "Cari unsur orde 6 di S5: tipe (3,2), bertanda negatif.",
+            "Batas & asumsi": "Tidak menyatakan invariant lengkap bagi isomorfisme grup.",
+            "Keterkaitan": "Memakai Bab 18B (Sama tanda berbeda orde); hasil mencari tipe dari orde target menyiapkan Bab 18D (Menggabungkan syarat paritas dan dukungan)."
+          }
+        },
+        {
+          "title": "Menggabungkan syarat paritas dan dukungan",
+          "note": "Batas dukungan dapat lebih tajam daripada orde.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 108,
+          "brief": {
+            "Tujuan": "Pembaca mampu menolak data yang tidak konsisten pada pembahasan menggabungkan syarat paritas dan dukungan.",
+            "Poin bahasan": "• Menggabungkan syarat paritas dan dukungan; • Unsur genap yang memindah sedikit label. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "Unsur genap yang memindah sedikit label.",
+            "Rumus & prosedur": "Bandingkan jumlah label bergerak dan tipe genap.",
+            "Contoh & latihan": "Tidak ada transposisi tunggal dalam An.",
+            "Batas & asumsi": "Tidak menyatakan invariant lengkap bagi isomorfisme grup.",
+            "Keterkaitan": "Memakai Bab 18C (Mencari tipe dari orde target); hasil menggabungkan syarat paritas dan dukungan menyiapkan Bab 18E (Sertifikat akhir permutasi)."
+          }
+        },
+        {
+          "title": "Sertifikat akhir permutasi",
+          "note": "Beberapa rute hitung mengurangi kesalahan konvensi.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 109,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghasilkan solusi yang dapat diperiksa pada pembahasan sertifikat akhir permutasi.",
+            "Poin bahasan": "• Sertifikat akhir permutasi; • Daftar citra→siklus→orde→tanda. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "Daftar citra→siklus→orde→tanda.",
+            "Rumus & prosedur": "Tulis keempat representasi konsisten dan cek komposisi invers.",
+            "Contoh & latihan": "Untuk (123)(4567), periksa orde12,tanda−1 dan kuadrat orde6.",
+            "Batas & asumsi": "Tidak menyatakan invariant lengkap bagi isomorfisme grup.",
+            "Keterkaitan": "Memakai Bab 18D (Menggabungkan syarat paritas dan dukungan); hasil sertifikat akhir permutasi menyiapkan Bab 19 (Pemecahan masalah siklik dan permutasi terpadu)."
+          }
+        }
+      ]
+    },
+    {
+      "title": "Pemecahan masalah siklik dan permutasi terpadu",
+      "note": "Evaluasi membedakan grup yang dibangkitkan satu permutasi dari seluruh Sn.",
+      "sources": [
+        "R03-S03",
+        "R03-S04"
+      ],
+      "metadata": {
+        "fokus": "Pemecahan masalah siklik dan permutasi terpadu",
+        "capaian": [
+          "Pembaca mampu menentukan ukuran pembangkitan konkret pada pembahasan subgrup dari satu permutasi.",
+          "Pembaca mampu menentukan pangkat pembangkit sama pada pembahasan generator pangkat suatu permutasi.",
+          "Pembaca mampu menyelesaikan persamaan pangkat pada pembahasan pangkat sama melalui residu.",
+          "Pembaca mampu menghitung perubahan pembangkitan pada pembahasan subgrup pangkat dan orde.",
+          "Pembaca mampu mengaudit hasil invariant pada pembahasan menguji jawaban dengan label."
+        ],
+        "batas": "Tidak menggunakan Cayley atau orbit-stabilizer sebelum Buku 15."
+      },
+      "subchapters": [
+        {
+          "title": "Subgrup dari satu permutasi",
+          "note": "Subgrup ini bukan seluruh S5.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 111,
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan ukuran pembangkitan konkret pada pembahasan subgrup dari satu permutasi.",
+            "Poin bahasan": "• Subgrup dari satu permutasi; • ⟨σ⟩ mempunyai ord(σ) unsur. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "⟨σ⟩ mempunyai ord(σ) unsur.",
+            "Rumus & prosedur": "Gunakan KPK lalu daftar pangkat hingga periode.",
+            "Contoh & latihan": "σ=(12)(345) membangkitkan subgrup orde6 di S5.",
+            "Batas & asumsi": "Tidak menggunakan Cayley atau orbit-stabilizer sebelum Buku 15.",
+            "Keterkaitan": "Memakai Bab 18 (Invariant orde dan tanda sebagai alat keputusan); hasil subgrup dari satu permutasi menyiapkan Bab 19B (Generator pangkat suatu permutasi)."
+          }
+        },
+        {
+          "title": "Generator pangkat suatu permutasi",
+          "note": "Banyak generator tidak mengubah ukuran subgrup.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 112,
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan pangkat pembangkit sama pada pembahasan generator pangkat suatu permutasi.",
+            "Poin bahasan": "• Generator pangkat suatu permutasi; • gcd(k,ordσ)=1. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "gcd(k,ordσ)=1.",
+            "Rumus & prosedur": "Terapkan rumus generator siklik ke ⟨σ⟩.",
+            "Contoh & latihan": "Untuk ordσ=12, gunakan k=1,5,7,11.",
+            "Batas & asumsi": "Tidak menggunakan Cayley atau orbit-stabilizer sebelum Buku 15.",
+            "Keterkaitan": "Memakai Bab 19A (Subgrup dari satu permutasi); hasil generator pangkat suatu permutasi menyiapkan Bab 19C (Pangkat sama melalui residu)."
+          }
+        },
+        {
+          "title": "Pangkat sama melalui residu",
+          "note": "Tidak perlu mengomposisikan puluhan kali.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 113,
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan persamaan pangkat pada pembahasan pangkat sama melalui residu.",
+            "Poin bahasan": "• Pangkat sama melalui residu; • σ^r=σ^s iff ordσ membagi r−s. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "σ^r=σ^s iff ordσ membagi r−s.",
+            "Rumus & prosedur": "Reduksi ke congruence integer.",
+            "Contoh & latihan": "Jika ordσ=12, uji σ²⁹=σ⁵.",
+            "Batas & asumsi": "Tidak menggunakan Cayley atau orbit-stabilizer sebelum Buku 15.",
+            "Keterkaitan": "Memakai Bab 19B (Generator pangkat suatu permutasi); hasil pangkat sama melalui residu menyiapkan Bab 19D (Subgrup pangkat dan orde)."
+          }
+        },
+        {
+          "title": "Subgrup pangkat dan orde",
+          "note": "Mengambil pangkat bisa menghilangkan sebagian unsur.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 114,
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung perubahan pembangkitan pada pembahasan subgrup pangkat dan orde.",
+            "Poin bahasan": "• Subgrup pangkat dan orde; • ⟨σ^k⟩. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "⟨σ^k⟩.",
+            "Rumus & prosedur": "Cari gcd orde dengan k lalu baca ukuran.",
+            "Contoh & latihan": "Jika ordσ=12, ⟨σ⁴⟩ berorde3.",
+            "Batas & asumsi": "Tidak menggunakan Cayley atau orbit-stabilizer sebelum Buku 15.",
+            "Keterkaitan": "Memakai Bab 19C (Pangkat sama melalui residu); hasil subgrup pangkat dan orde menyiapkan Bab 19E (Menguji jawaban dengan label)."
+          }
+        },
+        {
+          "title": "Menguji jawaban dengan label",
+          "note": "Jumlah panjang siklus bukan KPK panjangnya.",
+          "research_ids": [
+            "R03-S03",
+            "R03-S04"
+          ],
+          "source_line": 115,
+          "brief": {
+            "Tujuan": "Pembaca mampu mengaudit hasil invariant pada pembahasan menguji jawaban dengan label.",
+            "Poin bahasan": "• Menguji jawaban dengan label; • Verifikasi σ^ordσ=id. Rujukan: R03-S03, R03-S04.",
+            "Definisi & notasi": "Verifikasi σ^ordσ=id.",
+            "Rumus & prosedur": "Cocokkan periode tiap siklus dan tanda kuadrat.",
+            "Contoh & latihan": "Koreksi klaim (123)(4567) berorde7.",
+            "Batas & asumsi": "Tidak menggunakan Cayley atau orbit-stabilizer sebelum Buku 15.",
+            "Keterkaitan": "Memakai Bab 19D (Subgrup pangkat dan orde); hasil menguji jawaban dengan label menyiapkan Buku 14."
+          }
+        }
+      ]
+    }
+  ]
+}

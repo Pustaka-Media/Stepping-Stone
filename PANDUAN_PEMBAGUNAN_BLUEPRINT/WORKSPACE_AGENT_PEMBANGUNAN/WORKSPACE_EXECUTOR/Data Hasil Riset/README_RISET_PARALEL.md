@@ -42,7 +42,11 @@ Operator menugaskan riset materi untuk Rumpun 04 Gelanggang, Lapangan & Galois (
 
 Tidak ada Blueprint/spec/pipeline produksi yang diubah. Konvensi identitas/subring, normalisasi gcd, syarat Galois dan batas implikasi solvabilitas dicatat untuk mencegah klaim terlalu kuat. Celah bukti dan triangulasi ditulis eksplisit, bukan dianggap selesai karena contoh lolos. Semua catatan wajib commit dan push ke branch sesi. **Berhenti setelah pencatatan; pembangunan maupun riset lanjutan menunggu persetujuan Operator.**
 
-### Penugasan Rumpun 03 — riset dicatat, menunggu keputusan
+### Penugasan Rumpun 03 — Brief dibangun, menunggu audit independen
+
+Operator telah mengotorisasi pembangunan dan kemudian meminta diselesaikan. Seluruh Buku 12–16 kini dibangun melalui pipeline R03 terpisah, tanpa mengubah validator R02. Status aktif, target, hasil cek dan reproduksi: `../README_STATUS_R03.md`, terutama bagian Hasil terukur serta Reproduksi. Instruksi audit berada di `RISET_CABANG_ALJABAR/RUMPUN_03_TEORI_GRUP/instruksi_audit_r03.md`. Pembangunan bukan audit independen; tidak merge PR #17 atau otomatis membangun rumpun lain.
+
+#### Riwayat riset Rumpun 03 (sebelum izin pembangunan)
 
 Operator menugaskan riset beberapa materi berkualitas untuk Rumpun 03 Teori Grup (Buku 12–16). Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_03_TEORI_GRUP/indeks_riset_r03.md`; catatan dipisah per buku, disertai JSON terstruktur, ledger URL/lingkup baca serta validator contoh lokal.
 

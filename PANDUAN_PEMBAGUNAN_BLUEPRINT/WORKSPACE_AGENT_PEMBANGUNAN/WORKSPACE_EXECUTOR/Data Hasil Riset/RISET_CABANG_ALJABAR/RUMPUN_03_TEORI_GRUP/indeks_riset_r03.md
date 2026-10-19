@@ -1,6 +1,10 @@
 # Indeks bekal riset Rumpun 03 — Teori Grup
 
-## Status dan mandat
+## Status aktif setelah otorisasi pembangunan
+
+Operator kemudian memerintahkan pembangunan seluruh Buku 12–16 dan penyelesaiannya. Hasil pembangunan sekarang mengacu `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/README_STATUS_R03.md`, bagian Status akhir pekerjaan dan Reproduksi. Audit independen masih menunggu. Data bekal, source scopes dan hasil riset awal di bawah dipertahankan sebagai snapshot historis; hash target awal/izin false bukan status produk setelah pembangunan. Validator pembangunan adalah `bangun_r03.py` dan `uji_pembangunan_r03.py`, bukan validator target-tidak-berubah fase riset.
+
+## Status dan mandat historis
 
 Riset terarah Buku 12–16 mengikuti `Data Hasil Riset/README_RISET_PARALEL.md`. Hanya materi penting yang cukup spesifik untuk dikembangkan ke naskah; **bukan rancangan Bab/Sub Bab final atau izin membangun**. Semua judul dan batas buku diambil dari target repository, bukan diganti oleh urutan bab sumber.
 
