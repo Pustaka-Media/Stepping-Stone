@@ -1,0 +1,3982 @@
+{
+  "cakupan": "Seluruh contoh ronde17–18; fixture subset terpilih",
+  "contoh": [
+    {
+      "id": "B17-01A",
+      "contoh": "Uji Z dengan tambah/kali dan integer ganjil dengan aturan sama; sediakan saksi kegagalan.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-01B",
+      "contoh": "Tunjukkan −3 invers aditif3; jelaskan mengapa3 tidak perlu invers kali di Z.",
+      "token_angka": [
+        "3",
+        "3",
+        "3"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-01C",
+      "contoh": "Rujuk hasil nonkomutativitas matriks Buku12 tanpa menghitung ulang; latihan bedakan langkah(AB)C→A(BC) dari AB→BA.",
+      "token_angka": [
+        "12"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-01D",
+      "contoh": "Ambil A=E12,B=E21,C=I2 dan hitung A(B+C) serta (A+B)C.",
+      "token_angka": [
+        "12",
+        "21",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-01E",
+      "contoh": "Buktikan 2Z ring; dari e·2=2 dapatkan e=1∉2Z.",
+      "token_angka": [
+        "2",
+        "2",
+        "2",
+        "1",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-02A",
+      "contoh": "Di Z6 batalkan2 dari 2+1=2+1, lalu bandingkan 2·1=2·4.",
+      "token_angka": [
+        "6",
+        "2",
+        "2",
+        "1",
+        "2",
+        "1",
+        "2",
+        "1",
+        "2",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "pembatalan kali tidak sah Z6"
+      ]
+    },
+    {
+      "id": "B17-02B",
+      "contoh": "Selesaikan 4+x=1 di Z7 dan 2+x=5 di M2(Q) dengan konstanta scalar I2.",
+      "token_angka": [
+        "4",
+        "1",
+        "7",
+        "2",
+        "5",
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-02C",
+      "contoh": "Hitung 5·[3] sebagai kelipatan aditif di Z8; bedakan dari label kelas.",
+      "token_angka": [
+        "5",
+        "3",
+        "8"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-02D",
+      "contoh": "Hitung E12E21 dan tunjukkan entri diagonal melanggar bentuk S.",
+      "token_angka": [
+        "12",
+        "21"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-02E",
+      "contoh": "Di Z6, ord_+(2)=3 dan ord_+(3)=2; bandingkan ord_+(1) di Z.",
+      "token_angka": [
+        "6",
+        "2",
+        "3",
+        "3",
+        "2",
+        "1"
+      ],
+      "fixture_terpilih": [
+        "orde aditif2,3 dalam Z6"
+      ]
+    },
+    {
+      "id": "B17-03A",
+      "contoh": "Terapkan pada E12 di M2(Q); jelaskan mengapa a boleh nol-pembagi.",
+      "token_angka": [
+        "12",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-03B",
+      "contoh": "Di M2(Q), ambil a=E12,b=E21 dan hitung dua produk bertanda.",
+      "token_angka": [
+        "2",
+        "12",
+        "21"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-03C",
+      "contoh": "Ambil matriks A=[1,1;0,0],B=E21; bandingkan (−A)(−B) dengan AB.",
+      "token_angka": [
+        "1",
+        "1",
+        "0",
+        "0",
+        "21"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-03D",
+      "contoh": "Perluas (I2+E12)(I2+E21) dan hitung entri diagonal.",
+      "token_angka": [
+        "2",
+        "12",
+        "2",
+        "21"
+      ],
+      "fixture_terpilih": [
+        "ekspansi matriks"
+      ]
+    },
+    {
+      "id": "B17-03E",
+      "contoh": "Gunakan E12,E21: kuadrat jumlah ialah I2, sedangkan2E11 bukan I2.",
+      "token_angka": [
+        "12",
+        "21",
+        "2",
+        "2",
+        "11",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "kuadrat jumlah units silang",
+        "dua silang bukan2ab"
+      ]
+    },
+    {
+      "id": "B17-04A",
+      "contoh": "Tunjukkan I2 identitas M2(Q), tetapi E11 bukan identitas ring seluruhnya.",
+      "token_angka": [
+        "2",
+        "2",
+        "11"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-04B",
+      "contoh": "Pada matriks diagonal, buktikan tidak ada satuan kedua selain I2.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-04C",
+      "contoh": "Periksa ring {0}; jelaskan mengapa ia bukan field dalam konvensi field nonnol.",
+      "token_angka": [
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-04D",
+      "contoh": "Hitung E11I2=E11; jelaskan mengapa ini tidak menjadikan E11 satuan ambient.",
+      "token_angka": [
+        "11",
+        "2",
+        "11",
+        "11"
+      ],
+      "fixture_terpilih": [
+        "satuan subring sudut"
+      ]
+    },
+    {
+      "id": "B17-04E",
+      "contoh": "Bandingkan 2Z dengan Z; jangan memakai ketiadaan invers2 sebagai bukti ketiadaan satuan.",
+      "token_angka": [
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-04F",
+      "contoh": "Q⊆R unital, 2Z⊆Z tidak; subring sudut sebelumnya punya1 sendiri tetapi bukan unital ambient.",
+      "token_angka": [
+        "2",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-05A",
+      "contoh": "Di Z12, periksa5·5=1; bandingkan invers aditif5 ialah7.",
+      "token_angka": [
+        "12",
+        "5",
+        "5",
+        "1",
+        "5",
+        "7"
+      ],
+      "fixture_terpilih": [
+        "dua inverse berbeda Z12"
+      ]
+    },
+    {
+      "id": "B17-05B",
+      "contoh": "Bandingkan U(Z)={±1} dengan GL2(Q)=U(M2(Q)).",
+      "token_angka": [
+        "1",
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-05C",
+      "contoh": "Ambil u=[1,1;0,1], b=E21; hitung u⁻¹b dan bu⁻¹ yang berbeda.",
+      "token_angka": [
+        "1",
+        "1",
+        "0",
+        "1",
+        "21"
+      ],
+      "fixture_terpilih": [
+        "dua sisi solusi matriks"
+      ]
+    },
+    {
+      "id": "B17-05D",
+      "contoh": "Latihan: jalankan argumen pada Z8 dengan a=3,b=3.",
+      "token_angka": [
+        "8",
+        "3",
+        "3"
+      ],
+      "fixture_terpilih": [
+        "invers satu sisi sample Z8"
+      ]
+    },
+    {
+      "id": "B17-05E",
+      "contoh": "2∉U(Z), tetapi2∈U(Q); juga x∈Q[x] bukan unit meski x∈Q(x) unit.",
+      "token_angka": [
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-06A",
+      "contoh": "Di Z12,3·4=0; di M2(Q), E11E22=0.",
+      "token_angka": [
+        "12",
+        "3",
+        "4",
+        "0",
+        "2",
+        "11",
+        "22",
+        "0"
+      ],
+      "fixture_terpilih": [
+        "pasangan nol-pembagi"
+      ]
+    },
+    {
+      "id": "B17-06B",
+      "contoh": "Di Z6,2·1=2·4; jelaskan peran2·3=0.",
+      "token_angka": [
+        "6",
+        "2",
+        "1",
+        "2",
+        "4",
+        "2",
+        "3",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-06C",
+      "contoh": "Uji a=2 di Z dan a=2 di Z6.",
+      "token_angka": [
+        "2",
+        "2",
+        "6"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-06D",
+      "contoh": "Di Z,2 bukan nol-pembagi tetapi bukan unit; ini menolak converse.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-06E",
+      "contoh": "Latihan: cari B≠0 dengan E12B=0 dan C≠0 dengan CE12=0.",
+      "token_angka": [
+        "0",
+        "12",
+        "0",
+        "0",
+        "12",
+        "0"
+      ],
+      "fixture_terpilih": [
+        "saksi singular dua sisi"
+      ]
+    },
+    {
+      "id": "B17-07A",
+      "contoh": "Di Z8,2³=0 tetapi2²=4≠0; bandingkan indeks E12 di M2(Q).",
+      "token_angka": [
+        "8",
+        "2",
+        "0",
+        "2",
+        "4",
+        "0",
+        "12",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "indeks nilpotensi2 Z8"
+      ]
+    },
+    {
+      "id": "B17-07B",
+      "contoh": "Di Z8, invers1−2=7 ialah1+2+4=7.",
+      "token_angka": [
+        "8",
+        "1",
+        "2",
+        "7",
+        "1",
+        "2",
+        "4",
+        "7"
+      ],
+      "fixture_terpilih": [
+        "inverse geometric finite Z8"
+      ]
+    },
+    {
+      "id": "B17-07C",
+      "contoh": "Hasil Z12 adalah0,1,4,9; verifikasi4²=4 dan9²=9.",
+      "token_angka": [
+        "12",
+        "0",
+        "1",
+        "4",
+        "9",
+        "4",
+        "4",
+        "9",
+        "9"
+      ],
+      "fixture_terpilih": [
+        "idempoten Z12"
+      ]
+    },
+    {
+      "id": "B17-07D",
+      "contoh": "Di Z12, e=4 memberi1−e=9; cek4+9=1 dan4·9=0.",
+      "token_angka": [
+        "12",
+        "4",
+        "1",
+        "9",
+        "4",
+        "9",
+        "1",
+        "4",
+        "9",
+        "0"
+      ],
+      "fixture_terpilih": [
+        "idempoten komplementer Z12"
+      ]
+    },
+    {
+      "id": "B17-07E",
+      "contoh": "Di Z12, bandingkan5,6,4,0:5 unit,6 nilpoten,4 idempoten.",
+      "token_angka": [
+        "12",
+        "5",
+        "6",
+        "4",
+        "0",
+        "5",
+        "6",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "tiga sifat Z12"
+      ]
+    },
+    {
+      "id": "B17-08A",
+      "contoh": "Bandingkan char Z=0, char Z6=6 dan char {0}=1.",
+      "token_angka": [
+        "0",
+        "6",
+        "6",
+        "0",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-08B",
+      "contoh": "Di Z6,6a=0 untuk semua a; unsur2 masih berorde aditif3.",
+      "token_angka": [
+        "6",
+        "6",
+        "0",
+        "2",
+        "3"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-08C",
+      "contoh": "Di M2(Z5), tentukan integer m yang memenuhi mI2=0.",
+      "token_angka": [
+        "2",
+        "5",
+        "2",
+        "0"
+      ],
+      "fixture_terpilih": [
+        "periode I2 mod5"
+      ]
+    },
+    {
+      "id": "B17-08D",
+      "contoh": "char(Z4×Z6)=12, bukan24; periksa dua koordinat.",
+      "token_angka": [
+        "4",
+        "6",
+        "12",
+        "24"
+      ],
+      "fixture_terpilih": [
+        "karakteristik Z4xZ6"
+      ]
+    },
+    {
+      "id": "B17-08E",
+      "contoh": "Di Z6, gunakan2·1 dan3·1; bandingkan char matriks M2(F5).",
+      "token_angka": [
+        "6",
+        "2",
+        "1",
+        "3",
+        "1",
+        "2",
+        "5"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-09A",
+      "contoh": "Latihan: tentukan status −1,2,0 di masing-masing ring.",
+      "token_angka": [
+        "1",
+        "2",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-09B",
+      "contoh": "Gunakan n=10,a=3,a′=13,b=4,b′=14.",
+      "token_angka": [
+        "10",
+        "3",
+        "13",
+        "4",
+        "14"
+      ],
+      "fixture_terpilih": [
+        "product dua wakil Z10"
+      ]
+    },
+    {
+      "id": "B17-09C",
+      "contoh": "Bandingkan Z1,Z2,Z4; cari hukum ring yang tetap sah pada ketiganya.",
+      "token_angka": [
+        "1",
+        "2",
+        "4"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-09D",
+      "contoh": "Di Z10, unit1,3,7,9; berikan invers3 dan7.",
+      "token_angka": [
+        "10",
+        "1",
+        "3",
+        "7",
+        "9",
+        "3",
+        "7"
+      ],
+      "fixture_terpilih": [
+        "unit Z10",
+        "invers3 dan7 Z10"
+      ]
+    },
+    {
+      "id": "B17-09E",
+      "contoh": "Uji3 di Z8; bandingkan2 di Z yang regular tetapi bukan unit.",
+      "token_angka": [
+        "3",
+        "8",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "unit3 Z8"
+      ]
+    },
+    {
+      "id": "B17-09F",
+      "contoh": "Unit={1,5,7,11,13,17}; nilpoten={0,6,12}; idempoten={0,1,9,10}.",
+      "token_angka": [
+        "1",
+        "5",
+        "7",
+        "11",
+        "13",
+        "17",
+        "0",
+        "6",
+        "12",
+        "0",
+        "1",
+        "9",
+        "10"
+      ],
+      "fixture_terpilih": [
+        "unit Z18",
+        "nilpoten Z18",
+        "idempoten Z18"
+      ]
+    },
+    {
+      "id": "B17-10A",
+      "contoh": "Bandingkan M2(Q) dengan gabungan semua ukuran yang tidak punya tambah total.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-10B",
+      "contoh": "Di M2(Q), hitung E12E21,E21E12,E12².",
+      "token_angka": [
+        "2",
+        "12",
+        "21",
+        "21",
+        "12",
+        "12"
+      ],
+      "fixture_terpilih": [
+        "matrix units triple"
+      ]
+    },
+    {
+      "id": "B17-10C",
+      "contoh": "Ambil A=E12,B=E21; latihan cari A,B berbeda dengan C=O2, misalnya A=I2.",
+      "token_angka": [
+        "12",
+        "21",
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "selisih product trace nol nonzero"
+      ]
+    },
+    {
+      "id": "B17-10D",
+      "contoh": "A=[2,1;1,1] unit; B=[1,2;2,4] bukan.",
+      "token_angka": [
+        "2",
+        "1",
+        "1",
+        "1",
+        "1",
+        "2",
+        "2",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "dua determinant",
+        "dua product inverse matriks"
+      ]
+    },
+    {
+      "id": "B17-10E",
+      "contoh": "Jelaskan mengapa Q field tetapi M2(Q) bukan field maupun division ring.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-11A",
+      "contoh": "Uji A=[1,2;0,3],B=[4,5;0,6].",
+      "token_angka": [
+        "1",
+        "2",
+        "0",
+        "3",
+        "4",
+        "5",
+        "0",
+        "6"
+      ],
+      "fixture_terpilih": [
+        "product segitiga sample"
+      ]
+    },
+    {
+      "id": "B17-11B",
+      "contoh": "Jelaskan mengapa diagonal berbeda bukan selalu unsur pusat ambient.",
+      "token_angka": [],
+      "fixture_terpilih": [
+        "diagonal tak sentral"
+      ]
+    },
+    {
+      "id": "B17-11C",
+      "contoh": "Cari inverse [2,3;0,5] dan uji entri0 di kiri bawah.",
+      "token_angka": [
+        "2",
+        "3",
+        "0",
+        "5",
+        "0"
+      ],
+      "fixture_terpilih": [
+        "inverse segitiga dua sisi"
+      ]
+    },
+    {
+      "id": "B17-11D",
+      "contoh": "Bandingkan E12 nilpoten dengan setiap unsur N yang kuadratnya nol.",
+      "token_angka": [
+        "12"
+      ],
+      "fixture_terpilih": [
+        "produk subring segitiga ketat"
+      ]
+    },
+    {
+      "id": "B17-11E",
+      "contoh": "Gunakan E12E21 sebagai saksi; latihan bandingkan dengan scalar trace nol.",
+      "token_angka": [
+        "12",
+        "21"
+      ],
+      "fixture_terpilih": [
+        "trace product keluar"
+      ]
+    },
+    {
+      "id": "B17-12A",
+      "contoh": "Konstruksikan Z×Z2 dan nyatakan nol serta satuan.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-12B",
+      "contoh": "Di Z×Z5, tentukan unit dengan komponen pertama±1 dan kedua nonzero.",
+      "token_angka": [
+        "5",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-12C",
+      "contoh": "Gunakan Q×Q untuk menolak klaim produk field selalu field.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-12D",
+      "contoh": "Bandingkan Δ(Z3) berukuran3 dengan Z3×Z3 berukuran9.",
+      "token_angka": [
+        "3",
+        "3",
+        "3",
+        "3",
+        "9"
+      ],
+      "fixture_terpilih": [
+        "ukuran diagonal dan product Z3"
+      ]
+    },
+    {
+      "id": "B17-12E",
+      "contoh": "Uji Z2×{0}⊂Z2×Z3 dan hitung seluruh produknya.",
+      "token_angka": [
+        "2",
+        "0",
+        "2",
+        "3"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-13A",
+      "contoh": "Untuk X={p,q},R=Z, hitung produk f=(1,2),g=(3,4).",
+      "token_angka": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "product fungsi dua titik"
+      ]
+    },
+    {
+      "id": "B17-13B",
+      "contoh": "Bandingkan fungsi konstan pada dua titik dengan fungsi(0,1).",
+      "token_angka": [
+        "0",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-13C",
+      "contoh": "R=Q,X={p,q}: f=(2,3) unit; g=(1,0) bukan.",
+      "token_angka": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-13D",
+      "contoh": "X={p,q,r},A={p,q},B={q,r}; cari produk dan komplemen indikator.",
+      "token_angka": [],
+      "fixture_terpilih": [
+        "indikator intersection"
+      ]
+    },
+    {
+      "id": "B17-13E",
+      "contoh": "Jelaskan mengapa pointwise multiplication tidak mengalami kegagalan ini.",
+      "token_angka": [],
+      "fixture_terpilih": [
+        "komposisi gagal distribusi"
+      ]
+    },
+    {
+      "id": "B17-14A",
+      "contoh": "Di F2[x], x²+x bukan polinomial nol meski nilainya nol pada kedua elemen F2.",
+      "token_angka": [
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "nonzero formal tetapi fungsi nol F2"
+      ]
+    },
+    {
+      "id": "B17-14B",
+      "contoh": "Jumlahkan (1+2x³)+(3x−2x³) di Z[x].",
+      "token_angka": [
+        "1",
+        "2",
+        "3",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "jumlah beda panjang"
+      ]
+    },
+    {
+      "id": "B17-14C",
+      "contoh": "Kalikan(1+2x)(3+x²) di Z[x] dan ulangi mod3.",
+      "token_angka": [
+        "1",
+        "2",
+        "3",
+        "3"
+      ],
+      "fixture_terpilih": [
+        "konvolusi Z",
+        "konvolusi F3"
+      ]
+    },
+    {
+      "id": "B17-14D",
+      "contoh": "Periksa koefisien x² pada f=1+x,g=1+2x,h=1+3x.",
+      "token_angka": [
+        "1",
+        "1",
+        "2",
+        "1",
+        "3"
+      ],
+      "fixture_terpilih": [
+        "koefisien triple x2"
+      ]
+    },
+    {
+      "id": "B17-14E",
+      "contoh": "Di Z4[x], (2x+1)²=1 sehingga derajat turun dari2 ke0.",
+      "token_angka": [
+        "4",
+        "2",
+        "1",
+        "1",
+        "2",
+        "0"
+      ],
+      "fixture_terpilih": [
+        "derajat jatuh mod4"
+      ]
+    },
+    {
+      "id": "B17-14F",
+      "contoh": "Latihan: x³ dan x memberi fungsi sama di F2; buktikan bentuk formal berbeda.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": [
+        "fungsi x3 dan x F2"
+      ]
+    },
+    {
+      "id": "B17-14G",
+      "contoh": "Bandingkan x nonunit di Q[x] dengan1+2x unit di Z4[x].",
+      "token_angka": [
+        "1",
+        "2",
+        "4"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-15A",
+      "contoh": "Buktikan Z[i]⊆C subring melalui bentuk a+bi dengan a,b∈Z.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-15B",
+      "contoh": "Tulis saksi konkret pada dua kandidat nonempty.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-15C",
+      "contoh": "Hitung(1+√2)(3−2√2)=−1+√2; latihan cari inverse1+√2 dalam subring.",
+      "token_angka": [
+        "1",
+        "2",
+        "3",
+        "2",
+        "2",
+        "1",
+        "2",
+        "1",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "product Zsqrt2",
+        "inverse1+sqrt2"
+      ]
+    },
+    {
+      "id": "B17-15D",
+      "contoh": "Bandingkan dengan b genap yang justru stabil terhadap produk; buktikan versi genap.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-15E",
+      "contoh": "Bandingkan Z[√2]⊂R,2Z⊂Z dan QE11⊂M2(Q).",
+      "token_angka": [
+        "2",
+        "2",
+        "11",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-16A",
+      "contoh": "Hitung2Z∩3Z=6Z sebagai subring Z.",
+      "token_angka": [
+        "2",
+        "3",
+        "6"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-16B",
+      "contoh": "Latihan: jelaskan mengapa union subring berantai justru subring.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-16C",
+      "contoh": "Dalam Z, subring umum yang dibangkitkan{2} ialah2Z.",
+      "token_angka": [
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-16D",
+      "contoh": "Untuk A={E12,E21}, dapatkan E11,E22 dan semua matriks integer2×2.",
+      "token_angka": [
+        "12",
+        "21",
+        "11",
+        "22",
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "formula matrix units (0, 0, 0, 0)",
+        "formula matrix units (0, 0, 0, 1)",
+        "formula matrix units (0, 0, 1, 0)",
+        "formula matrix units (0, 0, 1, 1)",
+        "formula matrix units (0, 1, 0, 0)",
+        "formula matrix units (0, 1, 0, 1)",
+        "formula matrix units (0, 1, 1, 0)",
+        "formula matrix units (0, 1, 1, 1)",
+        "formula matrix units (1, 0, 0, 0)",
+        "formula matrix units (1, 0, 0, 1)",
+        "formula matrix units (1, 0, 1, 0)",
+        "formula matrix units (1, 0, 1, 1)",
+        "formula matrix units (1, 1, 0, 0)",
+        "formula matrix units (1, 1, 0, 1)",
+        "formula matrix units (1, 1, 1, 0)",
+        "formula matrix units (1, 1, 1, 1)"
+      ]
+    },
+    {
+      "id": "B17-16E",
+      "contoh": "Dalam Z,⟨2⟩_ring=2Z tetapi⟨2⟩_unital=Z.",
+      "token_angka": [
+        "2",
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-17A",
+      "contoh": "Jelaskan mengapa ring komutatif iff C(R)=R.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-17B",
+      "contoh": "Ambil A=[a,b;c,d] dan tulis keempat entri; uji λI2 dengan B arbitrary.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": [
+        "center equality on finite grid"
+      ]
+    },
+    {
+      "id": "B17-17C",
+      "contoh": "Tunjukkan E12 masuk centralizer tetapi tidak masuk pusat M2(Q).",
+      "token_angka": [
+        "12",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "centralizer E12 finite grid"
+      ]
+    },
+    {
+      "id": "B17-17D",
+      "contoh": "Untuk A={E11,E12} dalam M2(Q), bandingkan dengan pusat yang sudah dihitung.",
+      "token_angka": [
+        "11",
+        "12",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-17E",
+      "contoh": "Ambil a=E12,b=E21 untuk menunjukkan formula gagal jika syarat dihapus.",
+      "token_angka": [
+        "12",
+        "21"
+      ],
+      "fixture_terpilih": [
+        "beda kuadrat gagal tanpa commute"
+      ]
+    },
+    {
+      "id": "B17-18A",
+      "contoh": "Hitung(2+3ε)(4+5ε)=8+22ε.",
+      "token_angka": [
+        "2",
+        "3",
+        "4",
+        "5",
+        "8",
+        "22"
+      ],
+      "fixture_terpilih": [
+        "product pasangan"
+      ]
+    },
+    {
+      "id": "B17-18B",
+      "contoh": "Periksa bahwa ε≠0 walaupun ε²=0; bandingkan dengan ring domain.",
+      "token_angka": [
+        "0",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-18C",
+      "contoh": "Bandingkan2+ε dengan3ε dan0; jelaskan mengapa0 tidak disebut nonzero nol-pembagi.",
+      "token_angka": [
+        "2",
+        "3",
+        "0",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B17-18D",
+      "contoh": "Inverse2+3ε ialah1/2−3ε/4; verifikasi perkalian.",
+      "token_angka": [
+        "2",
+        "3",
+        "1/2",
+        "3",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "inverse dual numbers"
+      ]
+    },
+    {
+      "id": "B17-18E",
+      "contoh": "Bandingkan D dengan Q×Q yang punya idempoten nontrivial.",
+      "token_angka": [],
+      "fixture_terpilih": [
+        "idempoten D pada grid kecil"
+      ]
+    },
+    {
+      "id": "B18-01A",
+      "contoh": "Peta Z→Z6,k↦[k] melestarikan keduanya; latihan periksa k↦2k pada Z.",
+      "token_angka": [
+        "6",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-01B",
+      "contoh": "Gunakan proyeksi Z→Z7 untuk φ(−3) dan φ(0).",
+      "token_angka": [
+        "7",
+        "3",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-01C",
+      "contoh": "φ:Q→M2(Q),q↦qE11 homomorfisme umum dengan φ(1)=E11≠I2.",
+      "token_angka": [
+        "2",
+        "11",
+        "1",
+        "11",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-01D",
+      "contoh": "Bandingkan proyeksi Z→Z6 yang unital dengan map sudut Q→M2(Q).",
+      "token_angka": [
+        "6",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-01E",
+      "contoh": "Untuk transpose M2(Q), gunakan E12,E21 dan bandingkan E11 dengan E22.",
+      "token_angka": [
+        "2",
+        "12",
+        "21",
+        "11",
+        "22"
+      ],
+      "fixture_terpilih": [
+        "map2k gagal multiplicative"
+      ]
+    },
+    {
+      "id": "B18-02A",
+      "contoh": "Untuk Z→Z8,k↦[k], ker=8Z; image berupa kelas residu.",
+      "token_angka": [
+        "8",
+        "8"
+      ],
+      "fixture_terpilih": [
+        "kernel integer mod8 pada truncation"
+      ]
+    },
+    {
+      "id": "B18-02B",
+      "contoh": "Untuk peta evaluasi Z[x]→Z,f↦f(0), uji x dan2x dalam kernel.",
+      "token_angka": [
+        "0",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-02C",
+      "contoh": "Untuk map diagonal T2(Q)→Q×Q, tunjukkan matriks segitiga ketat diserap kedua sisi.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-02D",
+      "contoh": "Bandingkan inklusi Z→Q dengan reduksi Z→Z8.",
+      "token_angka": [
+        "8"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-02E",
+      "contoh": "Untuk Z→Z8, fiber kelas3 ialah3+8Z; bandingkan fiber(1,0) untuk map diagonal k↦(k,k) ke Z².",
+      "token_angka": [
+        "8",
+        "3",
+        "3",
+        "8",
+        "1",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-03A",
+      "contoh": "Inklusi Z→Q mempunyai image Z yang proper di Q.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-03B",
+      "contoh": "Reduksi Z→Z12, T={0,4,8}; preimage4Z.",
+      "token_angka": [
+        "12",
+        "0",
+        "4",
+        "8",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "preimage subring residu"
+      ]
+    },
+    {
+      "id": "B18-03C",
+      "contoh": "Map q↦qE11 menghasilkan image QE11 dengan identitas E11.",
+      "token_angka": [
+        "11",
+        "11",
+        "11"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-03D",
+      "contoh": "Inklusi Z→Q membawa ideal2Z ke2Z yang bukan ideal Q sebab(1/2)·2=1∉2Z.",
+      "token_angka": [
+        "2",
+        "2",
+        "1/2",
+        "2",
+        "1",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-03E",
+      "contoh": "Evaluasi Z[x]→Z,f↦f(0), preimage2Z ialah polynomial berkonstanta genap.",
+      "token_angka": [
+        "0",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-04A",
+      "contoh": "Buktikan nZ ideal Z dari r(nk)=n(rk).",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-04B",
+      "contoh": "Latihan: uji diagonal D2(Q) di M2(Q) dengan E12·I2.",
+      "token_angka": [
+        "2",
+        "2",
+        "12",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "Z bukan ideal Q"
+      ]
+    },
+    {
+      "id": "B18-04C",
+      "contoh": "Di Z, ideal(2) proper tetapi(1)=Z; ring nol tidak punya ideal proper.",
+      "token_angka": [
+        "2",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-04D",
+      "contoh": "Uji klaim2Z ideal Q dan jelaskan mengapa bukan contoh ideal field proper nonzero.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-04E",
+      "contoh": "Di Z6, bandingkan quotient oleh{0} dan seluruh Z6.",
+      "token_angka": [
+        "6",
+        "0",
+        "6"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-04F",
+      "contoh": "Tentukan ideal Z yang memuat6 dan10 sebagai2Z.",
+      "token_angka": [
+        "6",
+        "10",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "generator6 dan10"
+      ]
+    },
+    {
+      "id": "B18-05A",
+      "contoh": "Gunakan E11∈L, lalu uji E11E12 di luar L.",
+      "token_angka": [
+        "11",
+        "11",
+        "12"
+      ],
+      "fixture_terpilih": [
+        "ideal kiri gagal sisi kanan"
+      ]
+    },
+    {
+      "id": "B18-05B",
+      "contoh": "Bandingkan L pada unit sebelumnya dan J tanpa menukar istilah kiri/kanan.",
+      "token_angka": [],
+      "fixture_terpilih": [
+        "ideal kanan gagal sisi kiri"
+      ]
+    },
+    {
+      "id": "B18-05C",
+      "contoh": "Tulis tepat dua wakil0,E11 dan multiplier E12.",
+      "token_angka": [
+        "0",
+        "11",
+        "12"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-05D",
+      "contoh": "Latihan: uji E11E12 dan simpulkan kegagalan sisi lain.",
+      "token_angka": [
+        "11",
+        "12"
+      ],
+      "fixture_terpilih": [
+        "irisan sudut gagal absorpsi"
+      ]
+    },
+    {
+      "id": "B18-05E",
+      "contoh": "Ambil A=[0,2;0,0] sebagai ilustrasi proses sebelum proof umum.",
+      "token_angka": [
+        "0",
+        "2",
+        "0",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-06A",
+      "contoh": "Di Z12, hitung(8)={0,4,8}.",
+      "token_angka": [
+        "12",
+        "8",
+        "0",
+        "4",
+        "8"
+      ],
+      "fixture_terpilih": [
+        "ideal8 dalam Z12"
+      ]
+    },
+    {
+      "id": "B18-06B",
+      "contoh": "Di Z,(6,10)=(2), karena2=2·6−10 dan semua kombinasi genap.",
+      "token_angka": [
+        "6",
+        "10",
+        "2",
+        "2",
+        "2",
+        "6",
+        "10"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-06C",
+      "contoh": "Di M2(Q), ideal dua sisi dibangkitkan E12 ialah seluruh ring; temukan E11,E22.",
+      "token_angka": [
+        "2",
+        "12",
+        "11",
+        "22"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-06D",
+      "contoh": "Di F3[x], x³+2x∈(x), tetapi1+x∉(x).",
+      "token_angka": [
+        "3",
+        "2",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-06E",
+      "contoh": "Jelaskan mengapa menambahkan multiplier arbitrary Q mengubah hasil drastis.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-07A",
+      "contoh": "Di Z, (4)∩(6)=(12); periksa dua containment.",
+      "token_angka": [
+        "4",
+        "6",
+        "12"
+      ],
+      "fixture_terpilih": [
+        "intersection4 dan6 dalam Z pada truncation"
+      ]
+    },
+    {
+      "id": "B18-07B",
+      "contoh": "Di Z,(4)+(6)=(2), bukan(10); beri witness2=6−4.",
+      "token_angka": [
+        "4",
+        "6",
+        "2",
+        "10",
+        "2",
+        "6",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "jumlah4 dan6"
+      ]
+    },
+    {
+      "id": "B18-07C",
+      "contoh": "Di Z, union(2)∪(3) bukan ideal karena2+3=5 di luar keduanya.",
+      "token_angka": [
+        "2",
+        "3",
+        "2",
+        "3",
+        "5"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-07D",
+      "contoh": "Di Z,(4)(6)=(24); bandingkan dengan intersection(12).",
+      "token_angka": [
+        "4",
+        "6",
+        "24",
+        "12"
+      ],
+      "fixture_terpilih": [
+        "product principal4 dan6"
+      ]
+    },
+    {
+      "id": "B18-07E",
+      "contoh": "Di Z,(3)∩(5)=(15) tetapi(4)∩(6)≠(24).",
+      "token_angka": [
+        "3",
+        "5",
+        "15",
+        "4",
+        "6",
+        "24"
+      ],
+      "fixture_terpilih": [
+        "intersection3 dan5"
+      ]
+    },
+    {
+      "id": "B18-08A",
+      "contoh": "Di Z,(1+4Z)=(9+4Z), bukan2+4Z.",
+      "token_angka": [
+        "1",
+        "4",
+        "9",
+        "4",
+        "2",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "dua equality kelas"
+      ]
+    },
+    {
+      "id": "B18-08B",
+      "contoh": "Di Z12 dengan I={0,4,8}, tentukan seluruh wakil kelas nol.",
+      "token_angka": [
+        "12",
+        "0",
+        "4",
+        "8"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-08C",
+      "contoh": "Di Z, I=6Z, bandingkan1+2 dengan7+8 pada kelas.",
+      "token_angka": [
+        "6",
+        "1",
+        "2",
+        "7",
+        "8"
+      ],
+      "fixture_terpilih": [
+        "dua wakil jumlah Z6"
+      ]
+    },
+    {
+      "id": "B18-08D",
+      "contoh": "Di Z12,I={0,4,8}, quotient mempunyai4 kelas masing-masing3 unsur.",
+      "token_angka": [
+        "12",
+        "0",
+        "4",
+        "8",
+        "4",
+        "3"
+      ],
+      "fixture_terpilih": [
+        "ukuran Z12 quotient ideal size3"
+      ]
+    },
+    {
+      "id": "B18-08E",
+      "contoh": "Untuk Z3 tulis semua kelas dua quotient tersebut.",
+      "token_angka": [
+        "3"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-09A",
+      "contoh": "Di Z[x],I=(x²), bandingkan wakil1+x dengan1+x+x² saat dikali x.",
+      "token_angka": [
+        "1",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-09B",
+      "contoh": "Di Z,I=8Z, hitung(3+I)(5+I)=7+I.",
+      "token_angka": [
+        "8",
+        "3",
+        "5",
+        "7"
+      ],
+      "fixture_terpilih": [
+        "product quotient Z8"
+      ]
+    },
+    {
+      "id": "B18-09C",
+      "contoh": "Latihan: tulis proof distribusi kanan tanpa mengasumsikan ring komutatif.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-09D",
+      "contoh": "R=T2(Q),I=matriks segitiga ketat; quotient diagonal komutatif walau R tidak.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-09E",
+      "contoh": "Bandingkan Z/(1) dan Z/(5).",
+      "token_angka": [
+        "1",
+        "5"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-09F",
+      "contoh": "Bandingkan dengan ideal2Z dalam Z yang quotient ring sah.",
+      "token_angka": [
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-10A",
+      "contoh": "Gunakan Z→Z10, bukan hanya map sebagai fungsi himpunan.",
+      "token_angka": [
+        "10"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-10B",
+      "contoh": "Untuk R=Z12,I={0,3,6,9}, hitung kernel serta tiga kelas.",
+      "token_angka": [
+        "12",
+        "0",
+        "3",
+        "6",
+        "9"
+      ],
+      "fixture_terpilih": [
+        "kernel dan kelas quotient Z12"
+      ]
+    },
+    {
+      "id": "B18-10C",
+      "contoh": "Reduksi Z→Z4 turun dari Z/8Z tetapi tidak dari Z/6Z.",
+      "token_angka": [
+        "4",
+        "8",
+        "6"
+      ],
+      "fixture_terpilih": [
+        "turun mod4 dari8 tetapi bukan6"
+      ]
+    },
+    {
+      "id": "B18-10D",
+      "contoh": "Untuk Z/8Z→Z4,[k]8↦[k]4, periksa penjumlahan dan produk.",
+      "token_angka": [
+        "8",
+        "4",
+        "8",
+        "4"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-10E",
+      "contoh": "Map Z/8Z→Z4 punya kernel{[0],[4]}, jadi bukan injektif.",
+      "token_angka": [
+        "8",
+        "4",
+        "0",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "kernel Z8 ke Z4"
+      ]
+    },
+    {
+      "id": "B18-11A",
+      "contoh": "Inklusi Z→Q menghasilkan quotient Z/0 dengan target Z, bukan otomatis Q.",
+      "token_angka": [
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-11B",
+      "contoh": "Untuk φ:Z→Z6, bandingkan[2] dan[8] sebagai kelas modulo kernel6Z.",
+      "token_angka": [
+        "6",
+        "2",
+        "8",
+        "6"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-11C",
+      "contoh": "Gunakan φ:T2(Q)→Q², φ([a,b;0,c])=(a,c).",
+      "token_angka": [
+        "2",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-11D",
+      "contoh": "Untuk determinant tidak gunakan sebagai map ring; pilih constant evaluation Q[x]→Q.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-11E",
+      "contoh": "Tulis T2(Q)/(QE12)≅Q×Q dan jelaskan quotient komutatif bukan field.",
+      "token_angka": [
+        "2",
+        "12"
+      ],
+      "fixture_terpilih": [
+        "map diagonal product"
+      ]
+    },
+    {
+      "id": "B18-12A",
+      "contoh": "Di F5,a=2, hitung ev(x²+1)=0 dan ev(x+1)=3.",
+      "token_angka": [
+        "5",
+        "2",
+        "1",
+        "0",
+        "1",
+        "3"
+      ],
+      "fixture_terpilih": [
+        "evaluasi dua polinomial F5"
+      ]
+    },
+    {
+      "id": "B18-12B",
+      "contoh": "Di F5,a=2, faktorkan x²+1=(x−2)(x+2).",
+      "token_angka": [
+        "5",
+        "2",
+        "1",
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "factor x2plus1 F5"
+      ]
+    },
+    {
+      "id": "B18-12C",
+      "contoh": "Di Q[x]/(x−3), reduksi x²+2x menjadi15.",
+      "token_angka": [
+        "3",
+        "2",
+        "15"
+      ],
+      "fixture_terpilih": [
+        "reduction linear Q"
+      ]
+    },
+    {
+      "id": "B18-12D",
+      "contoh": "Di F5,a=0,b=1, target(2,4) diperoleh f=2+2x.",
+      "token_angka": [
+        "5",
+        "0",
+        "1",
+        "2",
+        "4",
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "interpolasi dua titik"
+      ]
+    },
+    {
+      "id": "B18-12E",
+      "contoh": "Bandingkan map ke F3² pada titik0,0 dan0,1.",
+      "token_angka": [
+        "3",
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-13A",
+      "contoh": "Mod x²+1 di Q[x], reduksi x³+2x²+3 menjadi−x+1.",
+      "token_angka": [
+        "1",
+        "2",
+        "3",
+        "1"
+      ],
+      "fixture_terpilih": [
+        "remainder mod x2plus1"
+      ]
+    },
+    {
+      "id": "B18-13B",
+      "contoh": "Di Q[x]/(x²+1), hitung(1+α)(2−α)=3+α.",
+      "token_angka": [
+        "1",
+        "1",
+        "2",
+        "3"
+      ],
+      "fixture_terpilih": [
+        "product modulo x2plus1"
+      ]
+    },
+    {
+      "id": "B18-13C",
+      "contoh": "Di F3[x]/(x²+1), ada9 kelas; bedakan ukuran ini dari irreducibility.",
+      "token_angka": [
+        "3",
+        "1",
+        "9"
+      ],
+      "fixture_terpilih": [
+        "cardinality coefficient tuples F3 degree2"
+      ]
+    },
+    {
+      "id": "B18-13D",
+      "contoh": "Di Q[x]/(x²−1), gunakan[x−1] dan[x+1].",
+      "token_angka": [
+        "1",
+        "1",
+        "1"
+      ],
+      "fixture_terpilih": [
+        "reducible product"
+      ]
+    },
+    {
+      "id": "B18-13E",
+      "contoh": "Tulis[x]²=0 tetapi[x]≠0 dan inverse[2+3x]=[1/2−3x/4].",
+      "token_angka": [
+        "0",
+        "0",
+        "2",
+        "3",
+        "1/2",
+        "3",
+        "4"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-13F",
+      "contoh": "Untuk f=x²+1,g=x+1 di Q[x], periksa1=(f−(x−1)g)/2.",
+      "token_angka": [
+        "1",
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "Bezout polynomial identity"
+      ]
+    },
+    {
+      "id": "B18-13G",
+      "contoh": "Di Q[x]/(x²+1), inverse[1+x]=[1−x]/2.",
+      "token_angka": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "inverse1+x modulo x2plus1"
+      ]
+    },
+    {
+      "id": "B18-14A",
+      "contoh": "Pada Z→Z12, lift ideal{0,4,8} ialah4Z.",
+      "token_angka": [
+        "12",
+        "0",
+        "4",
+        "8",
+        "4"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-14B",
+      "contoh": "Di Z,12Z⊆4Z;4Z/12Z ideal Z12.",
+      "token_angka": [
+        "12",
+        "4",
+        "4",
+        "12",
+        "12"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-14C",
+      "contoh": "Daftarkan ideal Z12 melalui divisor1,2,3,4,6,12 dari ideal Z di atas12Z.",
+      "token_angka": [
+        "12",
+        "1",
+        "2",
+        "3",
+        "4",
+        "6",
+        "12",
+        "12"
+      ],
+      "fixture_terpilih": [
+        "divisors12 generating all ideals"
+      ]
+    },
+    {
+      "id": "B18-14D",
+      "contoh": "Di Z12, ideal kelipatan2 dan3 maximal; lift ke2Z,3Z.",
+      "token_angka": [
+        "12",
+        "2",
+        "3",
+        "2",
+        "3"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-14E",
+      "contoh": "Di Z→Z6, lift subring{0,2,4} ialah2Z, subring umum bukan unital Z.",
+      "token_angka": [
+        "6",
+        "0",
+        "2",
+        "4",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-15A",
+      "contoh": "Dalam Z, S=4Z,I=6Z, maka S+I=2Z.",
+      "token_angka": [
+        "4",
+        "6",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-15B",
+      "contoh": "Untuk R=M2(Q),S=D2(Q),I=R, hasil S∩I=S bukan ideal R.",
+      "token_angka": [
+        "2",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-15C",
+      "contoh": "Untuk S=4Z,I=6Z, kernel12Z dan target2Z/6Z.",
+      "token_angka": [
+        "4",
+        "6",
+        "12",
+        "2",
+        "6"
+      ],
+      "fixture_terpilih": [
+        "second iso cardinalities integer examples"
+      ]
+    },
+    {
+      "id": "B18-15D",
+      "contoh": "Tulis4Z/12Z≅2Z/6Z dari contoh sebelumnya.",
+      "token_angka": [
+        "4",
+        "12",
+        "2",
+        "6"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-15E",
+      "contoh": "Jelaskan mengapa S=Z bukan ideal Z[x] walau theorem tetap berlaku.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-16A",
+      "contoh": "Di Z,12Z⊆4Z; map Z12→Z4 sah.",
+      "token_angka": [
+        "12",
+        "4",
+        "12",
+        "4"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-16B",
+      "contoh": "Untuk Z12→Z4, kernel{[0],[4],[8]}.",
+      "token_angka": [
+        "12",
+        "4",
+        "0",
+        "4",
+        "8"
+      ],
+      "fixture_terpilih": [
+        "kernel Z12 to Z4"
+      ]
+    },
+    {
+      "id": "B18-16C",
+      "contoh": "Tulis(Z/12Z)/{[0],[4],[8]}≅Z/4Z.",
+      "token_angka": [
+        "12",
+        "0",
+        "4",
+        "8",
+        "4"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-16D",
+      "contoh": "R=Z24,J={0,12},I={0,4,8,12,16,20}; hitung12,3,4.",
+      "token_angka": [
+        "24",
+        "0",
+        "12",
+        "0",
+        "4",
+        "8",
+        "12",
+        "16",
+        "20",
+        "12",
+        "3",
+        "4"
+      ],
+      "fixture_terpilih": [
+        "two quotient sizes Z24"
+      ]
+    },
+    {
+      "id": "B18-16E",
+      "contoh": "Latihan: perbaiki memakai J=12Z dan tulis map quotient yang sah.",
+      "token_angka": [
+        "12"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-17A",
+      "contoh": "Di Z, uji(5) dan tolak(6) dengan2·3∈(6).",
+      "token_angka": [
+        "5",
+        "6",
+        "2",
+        "3",
+        "6"
+      ],
+      "fixture_terpilih": [
+        "composite nonprime witness"
+      ]
+    },
+    {
+      "id": "B18-17B",
+      "contoh": "Bandingkan Z/(5) dengan Z/(6) dan tulis saksi kelas untuk kegagalan.",
+      "token_angka": [
+        "5",
+        "6"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-17C",
+      "contoh": "Di Q[x],(x²) tidak prima karena[x]≠0 tetapi[x]²=0.",
+      "token_angka": [
+        "0",
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-17D",
+      "contoh": "Latihan: bandingkan(0) di field Q yang justru maximal.",
+      "token_angka": [
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-17E",
+      "contoh": "Di Z12, ideal kelipatan2 dan3 prima karena lift2Z,3Z prima.",
+      "token_angka": [
+        "12",
+        "2",
+        "3",
+        "2",
+        "3"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-18A",
+      "contoh": "Di Z,(5) maximal; (4) bukan karena(4)⊊(2)⊊Z.",
+      "token_angka": [
+        "5",
+        "4",
+        "4",
+        "2"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-18B",
+      "contoh": "Di Z/(5), inverse[2]=[3] sesuai1=−5+3·2.",
+      "token_angka": [
+        "5",
+        "2",
+        "3",
+        "1",
+        "5",
+        "3",
+        "2"
+      ],
+      "fixture_terpilih": [
+        "inverse2 mod5"
+      ]
+    },
+    {
+      "id": "B18-18C",
+      "contoh": "Di Z, ideal nonzero prima maximal; ideal0 prima tetapi tidak maximal.",
+      "token_angka": [
+        "0"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-18D",
+      "contoh": "Di Q[x],(x²+1) maximal; di R[x], bukan karena faktor linear.",
+      "token_angka": [
+        "1"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-18E",
+      "contoh": "Jelaskan mengapa ini bukan contradiction theorem maximal-field yang mensyaratkan commutative.",
+      "token_angka": [],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-19A",
+      "contoh": "Di Z,(3)+(5)=Z karena2·3−5=1; (4)+(6) bukan.",
+      "token_angka": [
+        "3",
+        "5",
+        "2",
+        "3",
+        "5",
+        "1",
+        "4",
+        "6"
+      ],
+      "fixture_terpilih": [
+        "comaximal witness"
+      ]
+    },
+    {
+      "id": "B18-19B",
+      "contoh": "Untuk Z→Z3×Z5, kernel15Z.",
+      "token_angka": [
+        "3",
+        "5",
+        "15"
+      ],
+      "fixture_terpilih": []
+    },
+    {
+      "id": "B18-19C",
+      "contoh": "Untuk mod3,5, pilih u=6,v=−5 dan target(2,4); r=14 cocok.",
+      "token_angka": [
+        "3",
+        "5",
+        "6",
+        "5",
+        "2",
+        "4",
+        "14"
+      ],
+      "fixture_terpilih": [
+        "CRT preimage14"
+      ]
+    },
+    {
+      "id": "B18-19D",
+      "contoh": "Tulis Z/15Z≅Z3×Z5; tunjukkan kedua faktor field tetapi produknya bukan field.",
+      "token_angka": [
+        "15",
+        "3",
+        "5"
+      ],
+      "fixture_terpilih": [
+        "CRT bijection size",
+        "CRT both operations all pairs"
+      ]
+    },
+    {
+      "id": "B18-19E",
+      "contoh": "Target(0,1) tidak tercapai; image12 unsur, target24.",
+      "token_angka": [
+        "0",
+        "1",
+        "12",
+        "24"
+      ],
+      "fixture_terpilih": [
+        "noncomaximal image parity",
+        "sizes and absent target"
+      ]
+    },
+    {
+      "id": "B18-19F",
+      "contoh": "Hitung10²=10 dan6²=6 mod15; jelaskan product ring memiliki nol-pembagi.",
+      "token_angka": [
+        "10",
+        "10",
+        "6",
+        "6",
+        "15"
+      ],
+      "fixture_terpilih": [
+        "CRT idempotents"
+      ]
+    },
+    {
+      "id": "B18-19G",
+      "contoh": "Di F5[x], modulus x(x−1) memberi quotient≅F5×F5 melalui dua evaluasi.",
+      "token_angka": [
+        "5",
+        "1",
+        "5",
+        "5"
+      ],
+      "fixture_terpilih": []
+    }
+  ],
+  "fixture": [
+    {
+      "unit": "B17-02A",
+      "klaim": "pembatalan kali tidak sah Z6",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        2,
+        2
+      ],
+      "acuan": [
+        2,
+        2
+      ]
+    },
+    {
+      "unit": "B17-02E",
+      "klaim": "orde aditif2,3 dalam Z6",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        3,
+        2
+      ],
+      "acuan": [
+        3,
+        2
+      ]
+    },
+    {
+      "unit": "B17-03D",
+      "klaim": "ekspansi matriks",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "2",
+        "1",
+        "1",
+        "1"
+      ],
+      "acuan": [
+        "2",
+        "1",
+        "1",
+        "1"
+      ]
+    },
+    {
+      "unit": "B17-03E",
+      "klaim": "kuadrat jumlah units silang",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "0",
+        "0",
+        "1"
+      ],
+      "acuan": [
+        "1",
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "unit": "B17-03E",
+      "klaim": "dua silang bukan2ab",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": true,
+      "acuan": true
+    },
+    {
+      "unit": "B17-04D",
+      "klaim": "satuan subring sudut",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "3",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "3",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-05A",
+      "klaim": "dua inverse berbeda Z12",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        0
+      ],
+      "acuan": [
+        1,
+        0
+      ]
+    },
+    {
+      "unit": "B17-05C",
+      "klaim": "dua sisi solusi matriks",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "-1",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-1"
+        ]
+      ],
+      "acuan": [
+        [
+          "-1",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "1",
+          "-1"
+        ]
+      ]
+    },
+    {
+      "unit": "B17-05D",
+      "klaim": "invers satu sisi sample Z8",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 1,
+      "acuan": 1
+    },
+    {
+      "unit": "B17-06A",
+      "klaim": "pasangan nol-pembagi",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "acuan": [
+        0,
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "unit": "B17-06E",
+      "klaim": "saksi singular dua sisi",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "acuan": [
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "unit": "B17-07A",
+      "klaim": "indeks nilpotensi2 Z8",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        2,
+        4,
+        0
+      ],
+      "acuan": [
+        2,
+        4,
+        0
+      ]
+    },
+    {
+      "unit": "B17-07B",
+      "klaim": "inverse geometric finite Z8",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 1,
+      "acuan": 1
+    },
+    {
+      "unit": "B17-07C",
+      "klaim": "idempoten Z12",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "acuan": [
+        0,
+        1,
+        4,
+        9
+      ]
+    },
+    {
+      "unit": "B17-07D",
+      "klaim": "idempoten komplementer Z12",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        0
+      ],
+      "acuan": [
+        1,
+        0
+      ]
+    },
+    {
+      "unit": "B17-07E",
+      "klaim": "tiga sifat Z12",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "acuan": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "unit": "B17-08C",
+      "klaim": "periode I2 mod5",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        -10,
+        -5,
+        0,
+        5,
+        10
+      ],
+      "acuan": [
+        -10,
+        -5,
+        0,
+        5,
+        10
+      ]
+    },
+    {
+      "unit": "B17-08D",
+      "klaim": "karakteristik Z4xZ6",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 12,
+      "acuan": 12
+    },
+    {
+      "unit": "B17-09B",
+      "klaim": "product dua wakil Z10",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        2,
+        2
+      ],
+      "acuan": [
+        2,
+        2
+      ]
+    },
+    {
+      "unit": "B17-09D",
+      "klaim": "unit Z10",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        3,
+        7,
+        9
+      ],
+      "acuan": [
+        1,
+        3,
+        7,
+        9
+      ]
+    },
+    {
+      "unit": "B17-09D",
+      "klaim": "invers3 dan7 Z10",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        1
+      ],
+      "acuan": [
+        1,
+        1
+      ]
+    },
+    {
+      "unit": "B17-09E",
+      "klaim": "unit3 Z8",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 1,
+      "acuan": 1
+    },
+    {
+      "unit": "B17-09F",
+      "klaim": "unit Z18",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        5,
+        7,
+        11,
+        13,
+        17
+      ],
+      "acuan": [
+        1,
+        5,
+        7,
+        11,
+        13,
+        17
+      ]
+    },
+    {
+      "unit": "B17-09F",
+      "klaim": "nilpoten Z18",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        6,
+        12
+      ],
+      "acuan": [
+        0,
+        6,
+        12
+      ]
+    },
+    {
+      "unit": "B17-09F",
+      "klaim": "idempoten Z18",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        1,
+        9,
+        10
+      ],
+      "acuan": [
+        0,
+        1,
+        9,
+        10
+      ]
+    },
+    {
+      "unit": "B17-10B",
+      "klaim": "matrix units triple",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ],
+      "acuan": [
+        [
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "unit": "B17-10C",
+      "klaim": "selisih product trace nol nonzero",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "1",
+          "0",
+          "0",
+          "-1"
+        ],
+        "0"
+      ],
+      "acuan": [
+        [
+          "1",
+          "0",
+          "0",
+          "-1"
+        ],
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-10D",
+      "klaim": "dua determinant",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "0"
+      ],
+      "acuan": [
+        "1",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-10D",
+      "klaim": "dua product inverse matriks",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "acuan": [
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "unit": "B17-11A",
+      "klaim": "product segitiga sample",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "4",
+        "17",
+        "0",
+        "18"
+      ],
+      "acuan": [
+        "4",
+        "17",
+        "0",
+        "18"
+      ]
+    },
+    {
+      "unit": "B17-11B",
+      "klaim": "diagonal tak sentral",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "0"
+        ]
+      ],
+      "acuan": [
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "2",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "unit": "B17-11C",
+      "klaim": "inverse segitiga dua sisi",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "acuan": [
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "1",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    {
+      "unit": "B17-11D",
+      "klaim": "produk subring segitiga ketat",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-11E",
+      "klaim": "trace product keluar",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": "1",
+      "acuan": "1"
+    },
+    {
+      "unit": "B17-12D",
+      "klaim": "ukuran diagonal dan product Z3",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        3,
+        9
+      ],
+      "acuan": [
+        3,
+        9
+      ]
+    },
+    {
+      "unit": "B17-13A",
+      "klaim": "product fungsi dua titik",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        3,
+        8
+      ],
+      "acuan": [
+        3,
+        8
+      ]
+    },
+    {
+      "unit": "B17-13D",
+      "klaim": "indikator intersection",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        1,
+        0
+      ],
+      "acuan": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "unit": "B17-13E",
+      "klaim": "komposisi gagal distribusi",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        4,
+        2
+      ],
+      "acuan": [
+        4,
+        2
+      ]
+    },
+    {
+      "unit": "B17-14A",
+      "klaim": "nonzero formal tetapi fungsi nol F2",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        0
+      ],
+      "acuan": [
+        0,
+        0
+      ]
+    },
+    {
+      "unit": "B17-14B",
+      "klaim": "jumlah beda panjang",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        3,
+        0,
+        0
+      ],
+      "acuan": [
+        1,
+        3,
+        0,
+        0
+      ]
+    },
+    {
+      "unit": "B17-14C",
+      "klaim": "konvolusi Z",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ],
+      "acuan": [
+        "3",
+        "6",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "unit": "B17-14C",
+      "klaim": "konvolusi F3",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        0,
+        1,
+        2
+      ],
+      "acuan": [
+        0,
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "unit": "B17-14D",
+      "klaim": "koefisien triple x2",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": "11",
+      "acuan": "11"
+    },
+    {
+      "unit": "B17-14E",
+      "klaim": "derajat jatuh mod4",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1
+      ],
+      "acuan": [
+        1
+      ]
+    },
+    {
+      "unit": "B17-14F",
+      "klaim": "fungsi x3 dan x F2",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "acuan": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "unit": "B17-15C",
+      "klaim": "product Zsqrt2",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        -1,
+        1
+      ],
+      "acuan": [
+        -1,
+        1
+      ]
+    },
+    {
+      "unit": "B17-15C",
+      "klaim": "inverse1+sqrt2",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        0
+      ],
+      "acuan": [
+        1,
+        0
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 0, 0, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 0, 0, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 0, 1, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 0, 1, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 1, 0, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 1, 0, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 1, 1, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "1",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (0, 1, 1, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 0, 0, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 0, 0, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 0, 1, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 0, 1, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 1, 0, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 1, 0, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 1, 1, 0)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-16D",
+      "klaim": "formula matrix units (1, 1, 1, 1)",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "unit": "B17-17B",
+      "klaim": "center equality on finite grid",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": true,
+      "acuan": true
+    },
+    {
+      "unit": "B17-17C",
+      "klaim": "centralizer E12 finite grid",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": true,
+      "acuan": true
+    },
+    {
+      "unit": "B17-17E",
+      "klaim": "beda kuadrat gagal tanpa commute",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "0",
+        "0",
+        "-1"
+      ],
+      "acuan": [
+        "1",
+        "0",
+        "0",
+        "-1"
+      ]
+    },
+    {
+      "unit": "B17-18A",
+      "klaim": "product pasangan",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "8",
+        "22"
+      ],
+      "acuan": [
+        "8",
+        "22"
+      ]
+    },
+    {
+      "unit": "B17-18D",
+      "klaim": "inverse dual numbers",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "0"
+      ],
+      "acuan": [
+        "1",
+        "0"
+      ]
+    },
+    {
+      "unit": "B17-18E",
+      "klaim": "idempoten D pada grid kecil",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ],
+      "acuan": [
+        [
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0"
+        ]
+      ]
+    },
+    {
+      "unit": "B18-01E",
+      "klaim": "map2k gagal multiplicative",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        2,
+        4
+      ],
+      "acuan": [
+        2,
+        4
+      ]
+    },
+    {
+      "unit": "B18-02A",
+      "klaim": "kernel integer mod8 pada truncation",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        -16,
+        -8,
+        0,
+        8,
+        16
+      ],
+      "acuan": [
+        -16,
+        -8,
+        0,
+        8,
+        16
+      ]
+    },
+    {
+      "unit": "B18-03B",
+      "klaim": "preimage subring residu",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        4,
+        8
+      ],
+      "acuan": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "unit": "B18-04B",
+      "klaim": "Z bukan ideal Q",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": "1/2",
+      "acuan": "1/2"
+    },
+    {
+      "unit": "B18-04F",
+      "klaim": "generator6 dan10",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        2,
+        2
+      ],
+      "acuan": [
+        2,
+        2
+      ]
+    },
+    {
+      "unit": "B18-05A",
+      "klaim": "ideal kiri gagal sisi kanan",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B18-05B",
+      "klaim": "ideal kanan gagal sisi kiri",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ],
+      "acuan": [
+        "0",
+        "0",
+        "1",
+        "0"
+      ]
+    },
+    {
+      "unit": "B18-05D",
+      "klaim": "irisan sudut gagal absorpsi",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ],
+      "acuan": [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "0",
+          "0"
+        ]
+      ]
+    },
+    {
+      "unit": "B18-06A",
+      "klaim": "ideal8 dalam Z12",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        4,
+        8
+      ],
+      "acuan": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "unit": "B18-07A",
+      "klaim": "intersection4 dan6 dalam Z pada truncation",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        12,
+        24
+      ],
+      "acuan": [
+        0,
+        12,
+        24
+      ]
+    },
+    {
+      "unit": "B18-07B",
+      "klaim": "jumlah4 dan6",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 2,
+      "acuan": 2
+    },
+    {
+      "unit": "B18-07D",
+      "klaim": "product principal4 dan6",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 24,
+      "acuan": 24
+    },
+    {
+      "unit": "B18-07E",
+      "klaim": "intersection3 dan5",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 15,
+      "acuan": 15
+    },
+    {
+      "unit": "B18-08A",
+      "klaim": "dua equality kelas",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        1,
+        2
+      ],
+      "acuan": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "unit": "B18-08C",
+      "klaim": "dua wakil jumlah Z6",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        3,
+        3
+      ],
+      "acuan": [
+        3,
+        3
+      ]
+    },
+    {
+      "unit": "B18-08D",
+      "klaim": "ukuran Z12 quotient ideal size3",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 4,
+      "acuan": 4
+    },
+    {
+      "unit": "B18-09B",
+      "klaim": "product quotient Z8",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 7,
+      "acuan": 7
+    },
+    {
+      "unit": "B18-10B",
+      "klaim": "kernel dan kelas quotient Z12",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        4,
+        3
+      ],
+      "acuan": [
+        4,
+        3
+      ]
+    },
+    {
+      "unit": "B18-10C",
+      "klaim": "turun mod4 dari8 tetapi bukan6",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        2
+      ],
+      "acuan": [
+        0,
+        2
+      ]
+    },
+    {
+      "unit": "B18-10E",
+      "klaim": "kernel Z8 ke Z4",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        4
+      ],
+      "acuan": [
+        0,
+        4
+      ]
+    },
+    {
+      "unit": "B18-11E",
+      "klaim": "map diagonal product",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "14",
+        "65"
+      ],
+      "acuan": [
+        "14",
+        "65"
+      ]
+    },
+    {
+      "unit": "B18-12A",
+      "klaim": "evaluasi dua polinomial F5",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        3
+      ],
+      "acuan": [
+        0,
+        3
+      ]
+    },
+    {
+      "unit": "B18-12B",
+      "klaim": "factor x2plus1 F5",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        0,
+        1
+      ],
+      "acuan": [
+        1,
+        0,
+        1
+      ]
+    },
+    {
+      "unit": "B18-12C",
+      "klaim": "reduction linear Q",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 15,
+      "acuan": 15
+    },
+    {
+      "unit": "B18-12D",
+      "klaim": "interpolasi dua titik",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        2,
+        4
+      ],
+      "acuan": [
+        2,
+        4
+      ]
+    },
+    {
+      "unit": "B18-13A",
+      "klaim": "remainder mod x2plus1",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "-1"
+      ],
+      "acuan": [
+        "1",
+        "-1"
+      ]
+    },
+    {
+      "unit": "B18-13B",
+      "klaim": "product modulo x2plus1",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "3",
+        "1"
+      ],
+      "acuan": [
+        "3",
+        "1"
+      ]
+    },
+    {
+      "unit": "B18-13C",
+      "klaim": "cardinality coefficient tuples F3 degree2",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 9,
+      "acuan": 9
+    },
+    {
+      "unit": "B18-13D",
+      "klaim": "reducible product",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "-1",
+        "0",
+        "1"
+      ],
+      "acuan": [
+        "-1",
+        "0",
+        "1"
+      ]
+    },
+    {
+      "unit": "B18-13F",
+      "klaim": "Bezout polynomial identity",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1",
+        "0",
+        "0"
+      ],
+      "acuan": [
+        "1",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "unit": "B18-13G",
+      "klaim": "inverse1+x modulo x2plus1",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        "1"
+      ],
+      "acuan": [
+        "1"
+      ]
+    },
+    {
+      "unit": "B18-14C",
+      "klaim": "divisors12 generating all ideals",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        12
+      ],
+      "acuan": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        12
+      ]
+    },
+    {
+      "unit": "B18-15C",
+      "klaim": "second iso cardinalities integer examples",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        3,
+        3
+      ],
+      "acuan": [
+        3,
+        3
+      ]
+    },
+    {
+      "unit": "B18-16B",
+      "klaim": "kernel Z12 to Z4",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        0,
+        4,
+        8
+      ],
+      "acuan": [
+        0,
+        4,
+        8
+      ]
+    },
+    {
+      "unit": "B18-16D",
+      "klaim": "two quotient sizes Z24",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        12,
+        3,
+        4
+      ],
+      "acuan": [
+        12,
+        3,
+        4
+      ]
+    },
+    {
+      "unit": "B18-17A",
+      "klaim": "composite nonprime witness",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 0,
+      "acuan": 0
+    },
+    {
+      "unit": "B18-18B",
+      "klaim": "inverse2 mod5",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 1,
+      "acuan": 1
+    },
+    {
+      "unit": "B18-19A",
+      "klaim": "comaximal witness",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 1,
+      "acuan": 1
+    },
+    {
+      "unit": "B18-19C",
+      "klaim": "CRT preimage14",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        2,
+        4
+      ],
+      "acuan": [
+        2,
+        4
+      ]
+    },
+    {
+      "unit": "B18-19D",
+      "klaim": "CRT bijection size",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": 15,
+      "acuan": 15
+    },
+    {
+      "unit": "B18-19D",
+      "klaim": "CRT both operations all pairs",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": true,
+      "acuan": true
+    },
+    {
+      "unit": "B18-19E",
+      "klaim": "noncomaximal image parity",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": true,
+      "acuan": true
+    },
+    {
+      "unit": "B18-19E",
+      "klaim": "sizes and absent target",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        12,
+        24,
+        false
+      ],
+      "acuan": [
+        12,
+        24,
+        false
+      ]
+    },
+    {
+      "unit": "B18-19F",
+      "klaim": "CRT idempotents",
+      "metode": "Aritmetika exact / enumerasi finite; bukan bukti universal",
+      "aktual": [
+        1,
+        0,
+        0,
+        1,
+        10,
+        6,
+        1,
+        0
+      ],
+      "acuan": [
+        1,
+        0,
+        0,
+        1,
+        10,
+        6,
+        1,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS_PEMERIKSAAN_MANDIRI_BUKAN_AUDIT",
+  "ronde": [
+    17,
+    18
+  ],
+  "belum_dibangun": [
+    19,
+    20,
+    21,
+    22
+  ],
+  "bab": 37,
+  "brief": 195,
+  "per_buku": {
+    "17": {
+      "bab": 18,
+      "brief": 94,
+      "jumlah_subbab": [
+        5,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5,
+        7,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    "18": {
+      "bab": 19,
+      "brief": 101,
+      "jumlah_subbab": [
+        5,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        7
+      ]
+    }
+  },
+  "catatan_kosong": 0,
+  "fixture_lulus": 113,
+  "fixture_meleset": 0,
+  "mutasi_ditolak": [
+    "label hilang Tujuan",
+    "label hilang Batas & asumsi",
+    "tujuan sama",
+    "sumber palsu",
+    "poin kurang tiga",
+    "tanggal di target",
+    "batas asli hilang",
+    "toggle rusak"
+  ],
+  "idempotensi_enam_berkas": true,
+  "target_di_luar_lingkup_tetap": 502,
+  "sha256": {
+    "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 17.md": "8712b7f668444ecb1beee8c924af3fc56f818192e3e43a45f33271c7d9a88df9",
+    "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 18.md": "61e61cf9c74833279e5f04ee05f11b2afb0e171143b6f66d2dbde0209c7f97f0",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/spec_buku_17.json": "03da3c5cc07578f0178158f5c2b5815d0695f786b3577db0535862932a026d88",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/export_buku_17.json": "03da3c5cc07578f0178158f5c2b5815d0695f786b3577db0535862932a026d88",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/spec_buku_18.json": "41779c7d15b11116da7710453200740e7379a84e32ef8b0add3cca8c128863d8",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/export_buku_18.json": "41779c7d15b11116da7710453200740e7379a84e32ef8b0add3cca8c128863d8"
+  },
+  "batas_klaim": "Fixture terpilih dan pemeriksaan bentuk bukan audit independen seluruh proposisi. Registry seluruh contoh/token bukan klaim seluruh angka dibuktikan otomatis. Buku19–22 belum dibangun; R03 temuan sistemik tetap terbuka."
+}
