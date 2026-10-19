@@ -18,6 +18,12 @@ Aturan ini menjadi acuan alur kerja; bagian indeks/draf lama di bawah dipertahan
 6. **Gerbang berhenti wajib.** Selesai meriset dan mencatat, berhenti/istirahat dan tunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya. Selesai riset bukan otomatis izin membangun.
 7. **Tidak mengunci rancangan terlalu dini.** Catatan riset bukan Blueprint/Brief, bukan penetapan Bab/Sub Bab final, dan bukan audit independen. Saat pembangunan diizinkan, struktur dan batas buku tetap mengikuti pedoman produksi; tujuh label inti Brief wajib, Kesalahan umum opsional.
 
+### Penugasan Rumpun 05 — riset dicatat, menunggu keputusan
+
+Operator menugaskan riset materi berkualitas untuk Buku 23–27: module, Noetherian/dekomposisi primer, lokalisasi/Spec, homologi module dan geometri aljabar afin. Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_05_MODUL_KOMUTATIF_GEOMETRI_ALJABAR/indeks_riset_r05.md`.
+
+Pembacaan daring selektif menggunakan upstream The Stacks Project serta dokumentasi resmi Macaulay2; identitas karya/proyek diperiksa, bukan mengandalkan GitHub sebagai jaminan mutu. Tidak menjalankan M2. Catatan memisahkan level S1/pengayaan, prima versus primer, arah Ext yang benar dan embedded primes; bukti umum yang belum terbaca tetap celah. Blueprint/spec/pipeline produksi tidak diubah. Semua hasil wajib commit dan push ke branch sesi. **Berhenti setelah pencatatan; pembangunan dan riset lanjutan menunggu persetujuan.**
+
 ### Penugasan Rumpun 04 — riset dicatat, menunggu keputusan
 
 Operator menugaskan riset materi untuk Rumpun 04 Gelanggang, Lapangan & Galois (Buku 17–22). Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/indeks_riset_r04.md`; tersedia catatan per buku, JSON bekal, ledger lingkup baca serta cek contoh eksak terpilih. Sumber teori Judson dibaca selektif, ditambah dokumentasi resmi SageMath untuk pembanding finite fields; Sage tidak dijalankan.

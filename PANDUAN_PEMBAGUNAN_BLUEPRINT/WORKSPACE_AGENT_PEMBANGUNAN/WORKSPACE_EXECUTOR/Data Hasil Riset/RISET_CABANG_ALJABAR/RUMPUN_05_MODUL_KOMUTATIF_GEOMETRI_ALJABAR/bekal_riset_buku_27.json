@@ -1,0 +1,58 @@
+{
+  "buku": 27,
+  "judul_asli": "Geometri Aljabar: Himpunan Aljabar, Kurva, dan Cincin Koordinat",
+  "batas_asli": "Batas: himpunan aljabar afin, kurva, dan cincin koordinat. Fondasi komutatifnya dirujuk ke Buku 24–25; geometri bilangan menjadi milik cabang Teori Bilangan; kriptografi kurva di Buku 36.",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/05. Modul, Komutatif & Geometri Aljabar/Blueprint Buku 27.md",
+  "sha_target_sebelum": "09706c9e74895260fe78a04f325268528f16ed3d1ed52c7a77d0b8c3fcd5c17f",
+  "izin_membangun": false,
+  "topik": [
+    {
+      "id": "R05-B27-T01",
+      "topik": "Nullstellensatz butuh medan yang tepat",
+      "alasan_layak": "Syarat medan terlihat melalui tandingan sederhana.",
+      "fakta_metode_inti": "Untuk k algebraically closed, I(V(I))=radical I di k[x1,…,xn]; nilpotent thickening dan underlying set dibedakan.",
+      "syarat_batas": "Source theorem memberi finite residue fields dan radical intersection maximal ideals; versi klasik adalah penerapan atas k algebraically closed. Bukti penuh belum dibaca.",
+      "ide_contoh_lokal": "Di C: V(x²)=V(x)={0}, tetapi (x²)≠(x). Di R, V(x²+1)=∅ sehingga I(V)=R, bukan radical(x²+1).",
+      "miskonsepsi": "Nullstellensatz klasik berlaku atas sembarang medan; ideal dapat dipulihkan persis dari zero set.",
+      "keterkaitan_dan_pemilik": "Buku 24 pemilik radical/primer; di sini fungsi vanishing dan syarat medan.",
+      "sumber": [
+        "R05-S05",
+        "R05-S03"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R05-B27-T02",
+      "topik": "Parabola melalui ring koordinat",
+      "alasan_layak": "Parametrisasi memperoleh pembuktian aljabar tanpa teori skema.",
+      "fakta_metode_inti": "k[x,y]/(y−x²)≅k[t] melalui x↦t,y↦t²; division terhadap y memberi kernel tepat (y−x²).",
+      "syarat_batas": "Untuk menyebut coordinate ring klasik pakai k algebraically closed; isomorfisme quotient sebagai aljabar sah atas field umum.",
+      "ide_contoh_lokal": "Reduksi x²y+y² menjadi t⁴+t⁴=2t⁴ pada characteristic zero; inverse kelas t↦kelas x.",
+      "miskonsepsi": "Parametrisasi set saja selalu membuktikan isomorfisme ring.",
+      "keterkaitan_dan_pemilik": "Isomorfisme dasar Buku 18 dirujuk; geometri bilangan dan kriptografi kurva Buku 36 tidak dibuka.",
+      "sumber": [
+        "R05-S05",
+        "R05-S03"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R05-B27-T03",
+      "topik": "Kurva reducible dan nol-pembagi",
+      "alasan_layak": "Membaca dua komponen dari satu persamaan.",
+      "fakta_metode_inti": "Pada k algebraically closed, V(xy)=V(x)∪V(y), (xy)=(x)∩(y); k[x,y]/(xy) reduced tetapi bukan domain.",
+      "syarat_batas": "Bedakan reduced dengan integral/domain. Pernyataan umum irreducible↔coordinate ring domain memerlukan ideal vanishing/radical, bukan ideal sembarang.",
+      "ide_contoh_lokal": "Kelas x dan y keduanya tak nol tetapi produknya nol; bandingkan ring parabola yang domain.",
+      "miskonsepsi": "Setiap reduced ring domain; crossing axes satu komponen irreducible karena hanya satu persamaan.",
+      "keterkaitan_dan_pemilik": "Primary decomposition embedded Buku 24 berbeda dari dua komponen minimal di sini; Gröbner tetap Buku 38.",
+      "sumber": [
+        "R05-S03",
+        "R05-S05"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    }
+  ]
+}
