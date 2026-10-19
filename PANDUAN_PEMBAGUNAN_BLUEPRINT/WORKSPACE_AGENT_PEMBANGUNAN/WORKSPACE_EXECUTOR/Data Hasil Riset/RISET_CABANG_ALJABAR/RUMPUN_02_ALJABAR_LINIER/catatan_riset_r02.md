@@ -2,7 +2,7 @@
 
 ## Cakupan dan metode
 
-Target aktual: `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/02. Aljabar Linier/Blueprint Buku 07.md` sampai `Blueprint Buku 11.md`. Kelima file awal hanya memuat judul dan batas, belum Bab/Sub Bab/Brief. Nomor dan judul buku dipertahankan. Tahap pembangunan dalam putaran ini: Buku 07. Buku 08–11 masih antre, bukan dinyatakan selesai.
+Target aktual: `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/02. Aljabar Linier/Blueprint Buku 07.md` sampai `Blueprint Buku 11.md`. Kelima file awal hanya memuat judul dan batas, belum Bab/Sub Bab/Brief. Nomor dan judul buku dipertahankan. Catatan ini merekam putaran awal Buku 07 saat Buku 08–11 masih antre. Buku 08 kini dibangun pada putaran tersendiri; lihat `catatan_riset_buku_08.md` dan README status untuk keadaan terkini.
 
 Riset dilakukan melalui pencarian internet spesifik dan pembacaan halaman yang dicatat di `sumber_riset.json`. Ringkasan pencarian, pembacaan bagian halaman, dan pemeriksaan contoh lokal dibedakan. Tidak ada klaim bahwa seluruh buku sumber sudah dibaca. Ringkasan merupakan parafrasa; contoh latihan disusun sendiri dan diperiksa terpisah, bukan disalin dari sumber.
 

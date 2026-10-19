@@ -1,10 +1,11 @@
 {
   "status": "PASS",
+  "target_uji_buku": 7,
   "buku_dibangun": [
-    7
+    7,
+    8
   ],
   "buku_belum_dibangun": [
-    8,
     9,
     10,
     11
@@ -45,6 +46,6 @@
     "Tidak mengklaim semua pembuktian atau semua kalimat matematika telah diverifikasi otomatis.",
     "Cabang parameter diuji pada nilai acuan; argumen umum ada dalam reduksi simbolik Brief.",
     "Audit substantif independen dan pratinjau EPUB/Logseq belum dilakukan.",
-    "Variasi jumlah Bab antar buku baru dapat diuji setelah lebih dari satu buku selesai."
+    "Variasi jumlah Bab seluruh rumpun belum dapat diuji sampai Buku 09–11 dibangun."
   ]
 }

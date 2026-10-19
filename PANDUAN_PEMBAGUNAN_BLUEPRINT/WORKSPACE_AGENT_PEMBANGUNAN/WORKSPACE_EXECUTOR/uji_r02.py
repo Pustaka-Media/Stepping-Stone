@@ -55,11 +55,18 @@ def main():
     for c in spec['chapters']:
         for sub in c['subchapters']:
             assert set(sub['research_ids']) <= source_ids
-    # Identity of all untargeted books: 08–11 remain honest stubs, not silently generated.
+    # Later books may now be built: require exact render/spec synchronization,
+    # otherwise preserve their untouched original stubs. This does not relax schema validation.
     for n in range(8,12):
         path = ROOT / TARGET / f'Blueprint Buku {n:02}.md'
-        original = subprocess.check_output(['git','show','ce04c38:'+str(path.relative_to(ROOT))],cwd=ROOT)
-        assert path.read_bytes() == original
+        later_spec=DATA / f'spec_buku_{n:02}.json'
+        if later_spec.exists():
+            later=json.loads(later_spec.read_text())
+            check_spec(later)
+            assert path.read_text()==render(later)
+        else:
+            original = subprocess.check_output(['git','show','ce04c38:'+str(path.relative_to(ROOT))],cwd=ROOT)
+            assert path.read_bytes() == original
     # Export parses visible target content and preserves hidden source metadata.
     exported = DATA / 'export_buku_07.json'
     subprocess.run([sys.executable, '-m', 'blueprint_tools', 'export', str(target),
@@ -133,7 +140,9 @@ def main():
         assert (t>=0 and 10-t>=0)==(0<=t<=10); checks+=1
     # Parameter-reparameterization identity is linear; check coefficient and constant terms.
     assert (3-2*1, -2*2)==(1,-4) and (1+1,2)==(2,2); checks+=1
-    report = {'status':'PASS','buku_dibangun':[7], 'buku_belum_dibangun':[8,9,10,11],
+    report = {'status':'PASS','target_uji_buku':7,
+              'buku_dibangun':[n for n in range(7,12) if (DATA/f'spec_buku_{n:02}.json').exists()],
+              'buku_belum_dibangun':[n for n in range(7,12) if not (DATA/f'spec_buku_{n:02}.json').exists()],
               'jumlah_bab':len(spec['chapters']), 'jumlah_subbab_dan_brief':count,
               'sebaran_subbab':[len(c['subchapters']) for c in spec['chapters']],
               'catatan_kosong':sum(not c['note'].strip() for c in spec['chapters']) +
@@ -145,7 +154,7 @@ def main():
               'batas_uji':['Tidak mengklaim semua pembuktian atau semua kalimat matematika telah diverifikasi otomatis.',
                           'Cabang parameter diuji pada nilai acuan; argumen umum ada dalam reduksi simbolik Brief.',
                           'Audit substantif independen dan pratinjau EPUB/Logseq belum dilakukan.',
-                          'Variasi jumlah Bab antar buku baru dapat diuji setelah lebih dari satu buku selesai.']}
+                          'Variasi jumlah Bab seluruh rumpun belum dapat diuji sampai Buku 09–11 dibangun.']}
     (DATA/'hasil_validasi_07.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(json.dumps(report, ensure_ascii=False, indent=2))
 

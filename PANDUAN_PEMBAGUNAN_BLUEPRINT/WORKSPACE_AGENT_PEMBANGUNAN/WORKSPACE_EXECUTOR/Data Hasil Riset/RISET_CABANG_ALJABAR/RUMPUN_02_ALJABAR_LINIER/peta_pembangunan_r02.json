@@ -4,7 +4,7 @@
       "nomor": 7,
       "judul": "Sistem Persamaan Linear: Eliminasi Gauss, Ruang Solusi, dan Konsistensi",
       "batas_asli": "Batas: sistem persamaan linear — eliminasi Gauss, ruang solusi, dan konsistensi. Teori matriks dan determinan sebagai objek di Buku 08; pertidaksamaan linear di Buku 04.",
-      "status": "dibangun_pada_putaran_ini",
+      "status": "dibangun_dan_lulus_uji_lokal",
       "sumber_peta": [
         "R02-S1",
         "R02-S5"
@@ -15,12 +15,17 @@
       "nomor": 8,
       "judul": "Matriks dan Determinan: Operasi, Invers, dan Penyelesaian Sistem",
       "batas_asli": "Batas: operasi, determinan, dan invers matriks beserta penyelesaian sistem dengannya. Ruang vektor abstrak dan transformasi linear menjadi milik Buku 09; perhitungan matriks numerik menjadi milik cabang Ilmu Komputer.",
-      "status": "belum_dibangun",
+      "status": "dibangun_dan_lulus_uji_lokal",
       "sumber_peta": [
-        "R02-S1",
-        "R02-S5"
+        "R02-S8",
+        "R02-S9",
+        "R02-S10",
+        "R02-S11",
+        "R02-S12",
+        "R02-S13",
+        "R02-S14"
       ],
-      "prasyarat_khusus": "Aljabar Elementer dan buku terdahulu yang relevan"
+      "prasyarat_khusus": "Aljabar Elementer dan eliminasi, Gauss–Jordan, rank, parameterisasi SPL Buku 07; tanpa kalkulus."
     },
     {
       "nomor": 9,
@@ -56,5 +61,5 @@
       "prasyarat_khusus": "Aljabar Elementer dan buku terdahulu yang relevan"
     }
   ],
-  "keputusan": "Pertahankan lima judul existing. Buku 10 tetap kompleks, bukan diganti ruang hasil kali dalam. Produksi bertahap dimulai dari 07; jangan menandai 08–11 selesai."
+  "keputusan": "Lima judul dan batas dipertahankan. Buku 07–08 telah dibangun dan diuji lokal, belum audit independen; Buku 09–11 belum dibangun. Buku 10 tetap memuat analisis kompleks dan Möbius."
 }

@@ -2,18 +2,18 @@
 
 ## Pembangunan selanjutnya
 
-1. Buku 08 — Matriks dan Determinan: riset spesifik operasi/invers/determinan; bangun Bab/Sub Bab/Brief tanpa mengulang eliminasi Buku 07. Tetapkan jumlah Bab berbeda dari 19.
-2. Buku 09 — Ruang Vektor dan Transformasi Linear: riset aksioma, basis/koordinat, kernel/image dan isomorfisme; petakan bekal hasil kali dalam tanpa mengambil eigen Buku 11.
-3. Buku 10 — Bilangan Kompleks: riset lebih dalam polar/de Moivre/akar persatuan, cabang fungsi, holomorfi, kontur dan Möbius. Pastikan prasyarat Calculus untuk bagian analitik; jangan mereduksi batas aktual menjadi aljabar kompleks saja.
-4. Buku 11 — Nilai Eigen dan Diagonalisasi: riset syarat medan, multiplisitas, eigenbasis, teorema spektral, bentuk Jordan. Hindari perluasan ke SVD numerik yang berada di cabang lain.
+1. Buku 09 — Ruang Vektor dan Transformasi Linear: riset aksioma, basis/koordinat, kernel/image dan isomorfisme. Petakan bekal hasil kali dalam tanpa mengambil eigen Buku 11; jangan mengulang aljabar matriks Buku 08.
+2. Buku 10 — Bilangan Kompleks: riset polar, de Moivre, akar persatuan, cabang fungsi, holomorfi, kontur dan Möbius. Nyatakan prasyarat Calculus untuk bagian analitik; jangan memangkas batas aktual menjadi aljabar kompleks saja.
+3. Buku 11 — Nilai Eigen dan Diagonalisasi: riset syarat medan, multiplisitas, eigenbasis, teorema spektral dan Jordan. Hindari perluasan SVD numerik ke buku ini.
 
-Keempat buku di atas belum dibangun. Judul lengkap dan batas aslinya ada pada `peta_pembangunan_r02.json`.
+Buku 07–08 telah dibangun dan diuji lokal. Buku 09–11 belum dibangun; identitas dan batasnya tetap di `peta_pembangunan_r02.json`.
 
-## Pemeriksaan yang belum selesai
+## Pemeriksaan yang masih menunggu
 
-- Audit substantif independen Buku 07, khususnya urutan pembuktian dan potensi pengulangan pedagogis Bab diagnosis/tugas.
-- Pratinjau hasil toggle di Logseq serta keterbacaan notasi ketika diterbitkan ke EPUB.
-- Uji variasi jumlah Bab antar kelima buku setelah pembangunan berlanjut.
-- Pembacaan penuh sumber yang kini hanya berstatus hasil pencarian sebelum dipakai untuk klaim teorema baru.
+- Audit substantif independen Buku 07 dan 08; untuk Buku 08 gunakan `instruksi_audit_08.md`.
+- Cek manual korespondensi setiap angka prosa terhadap fixture; cakupan numeric_ref tidak sama dengan parser otomatis semua digit naskah.
+- Pratinjau Logseq/EPUB dan keterbacaan notasi matriks, termasuk rumus blok.
+- Uji variasi jumlah Bab seluruh rumpun setelah Buku 09–11 selesai; dua buku yang sudah dibangun memiliki jumlah berbeda.
+- Pembacaan lebih dalam sumber yang masih berstatus pencarian atau sebagian sebelum digunakan untuk klaim teorema baru.
 
-Tidak ada kegagalan uji lokal yang disembunyikan sebagai lulus. Keterbatasan di atas tidak disamakan dengan temuan matematika yang sudah terbukti salah.
+Tidak ada kegagalan uji lokal yang ditinggalkan sebagai PASS. Batas audit di atas belum disamakan dengan temuan yang sudah terbukti salah.

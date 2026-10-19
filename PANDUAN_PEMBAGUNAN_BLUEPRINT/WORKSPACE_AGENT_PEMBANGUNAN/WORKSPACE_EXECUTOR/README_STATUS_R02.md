@@ -2,13 +2,13 @@
 
 ## Cakupan pekerjaan
 
-Branch sesi: `arena/b05be8bf-panduan-kerja-arena-agent`. Baseline sebelum pembangunan: `ce04c38`. PR terkait: https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/pull/17 ; tetap terbuka dan tidak digabungkan.
+Branch sesi: `arena/b05be8bf-panduan-kerja-arena-agent`. Baseline pembangunan Buku 07: `ce04c38`; baseline sebelum Buku 08: `9526434`. PR terkait: https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/pull/17 ; tetap terbuka dan tidak digabungkan.
 
-Instruksi aktif adalah mulai membangun Blueprint/Brief Rumpun 02 dengan riset internet spesifik. Putaran awal membangun Buku 07; Buku 08–11 belum dibangun. Jangan menafsirkan hasil lokal ini sebagai penyelesaian seluruh rumpun.
+Instruksi aktif adalah mulai membangun Blueprint/Brief Rumpun 02 dengan riset internet spesifik. Putaran awal membangun Buku 07, dilanjutkan Buku 08 atas instruksi pengguna. Keduanya lulus pengujian lokal; Buku 09–11 belum dibangun. Jangan menafsirkan hasil lokal ini sebagai penyelesaian seluruh rumpun.
 
 ## Sumber kebenaran
 
-Semua artefak riset baru ada di `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/`:
+Semua artefak riset dan pembangunan ada di `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/`:
 
 - `sumber_riset.json` dan `catatan_riset_r02.md`: ledger URL, tingkat verifikasi, fakta, koreksi sumber dan keputusan batas.
 - `peta_pembangunan_r02.json`: lima identitas/batas buku dan statusnya.
@@ -34,4 +34,22 @@ git diff --check
 
 Pipeline stdlib lokal dibuat karena paket tidak ada dalam checkout awal. Tidak ada validator/auditor lama yang diubah. Renderer adalah satu-satunya penulis target. Parser ekspor membaca format kanonik dan mempertahankan metadata tersembunyi dari seed spec; keterbatasannya dijelaskan dalam laporan. Cache Python dan hasil sementara tidak menjadi artefak Git.
 
-Target berikutnya Buku 08, dilanjutkan 09–11 dengan gerbang validasi dan audit yang sama. Jangan merge/auto-merge PR tanpa instruksi pengguna.
+## Kelanjutan Buku 08
+
+Rujukan utama pada folder riset yang sama: `catatan_riset_buku_08.md`, `field_brief_buku_08.txt`, `brief_buku_08.json`, `spec_buku_08.json`, `export_buku_08.json`, `contoh_angka_08.json`, `hasil_validasi_08.json`, `laporan_pembangunan_08.md` dan `instruksi_audit_08.md`. Laporan pembangunan 07 merupakan snapshot putaran awal; status rumpun terkini mengikuti README ini dan peta pembangunan.
+
+Reproduksi Buku 08 dari folder kerja ini:
+
+```bash
+python3 angka_buku_08.py
+python3 bangun_buku_08.py
+python3 -m blueprint_tools run 'Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/spec_buku_08.json'
+python3 -m blueprint_tools validate 'Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/spec_buku_08.json'
+python3 uji_buku_08.py
+python3 uji_r02.py
+git diff --check
+```
+
+`matriks_eksak.py` menggunakan Fraction, dua rute determinan independen dan Gauss–Jordan untuk invers. Fixture harapan eksplisit ditulis terpisah pada `angka_buku_08.py`; tidak digenerasikan dari hasil mesin uji. Hasil dan metode hitung ada dalam laporan/JSON validasi, bukan angka perkiraan. Skema/renderer/validator pipeline tetap; guard regresi lama diperbarui untuk mewajibkan sinkronisasi spec buku lanjutan yang kini dibangun, bukan selamanya mengharuskan Buku 08 stub.
+
+Target berikutnya Buku 09, dilanjutkan 10–11 dengan gerbang validasi dan audit yang sama. Jangan merge/auto-merge PR tanpa instruksi pengguna.

@@ -56,6 +56,70 @@
       "status": "hasil_pencarian",
       "bagian_dibaca": "Cuplikan log, branch cuts, Cauchy–Riemann dan residu",
       "ambilan": "Log multivalued memerlukan cabang; log 0 tidak terdefinisi; syarat Cauchy–Riemann perlu diperjelas sebelum produksi Buku 10."
+    },
+    {
+      "id": "R02-S8",
+      "judul": "Margalit–Rabinoff, ILA §3.4 Matrix Multiplication",
+      "url": "https://textbooks.math.gatech.edu/ila/matrix-multiplication.html",
+      "status": "halaman_dibaca",
+      "bagian_dibaca": "Chunk 0–2, penuh",
+      "ambilan": "Ukuran m×n kali n×p; produk melalui kolom dan baris-kolom; asosiatif/distributif; nonkomutatif, hasil kali nol dan gagal pembatalan; penjumlahan/skalar."
+    },
+    {
+      "id": "R02-S9",
+      "judul": "Margalit–Rabinoff, ILA §3.5 Matrix Inverses",
+      "url": "https://textbooks.math.gatech.edu/ila/matrix-inverses.html",
+      "status": "halaman_dibaca_sebagian",
+      "bagian_dibaca": "Chunk 0–1 dari 3",
+      "ambilan": "Invers dua sisi persegi, keunikan dan urutan invers produk; rumus 2×2; [A|I] ke [I|B]; Ax=b melalui A⁻¹b; contoh persegi panjang satu sisi."
+    },
+    {
+      "id": "R02-S10",
+      "judul": "Margalit–Rabinoff, ILA §4.1 Determinants: Definition",
+      "url": "https://textbooks.math.gatech.edu/ila/determinants-definitions-properties.html",
+      "status": "halaman_dibaca_sebagian",
+      "bagian_dibaca": "Chunk 0–3 dari 5",
+      "ambilan": "Empat sifat dasar, eksistensi versus keunikan, buku besar faktor operasi, segitiga, invertibilitas, matriks elementer, multiplicativity dengan kasus singular terpisah, transpose dan operasi kolom."
+    },
+    {
+      "id": "R02-S11",
+      "judul": "Margalit–Rabinoff, ILA §4.2 Cofactor Expansions",
+      "url": "https://textbooks.math.gatech.edu/ila/determinants-cofactors.html",
+      "status": "halaman_dibaca_sebagian",
+      "bagian_dibaca": "Chunk 0,2,3 dari 4; chunk 1 belum dibaca",
+      "ambilan": "Minor sebagai matriks terhapus pada sumber; kofaktor bertanda, ekspansi baris/kolom, Sarrus 3×3 saja, adjugat adalah transpose kofaktor, Cramer dengan det≠0, identitas adjugat juga singular."
+    },
+    {
+      "id": "R02-S12",
+      "judul": "Margalit–Rabinoff, ILA §4.3 Determinants and Volumes",
+      "url": "https://textbooks.math.gatech.edu/ila/determinants-volumes.html",
+      "status": "halaman_dibaca_sebagian",
+      "bagian_dibaca": "Chunk 0 dari 3",
+      "ambilan": "Mutlak determinan memberi volume paralelipiped; pada dua dimensi luas paralelogram, segitiga separuh. Dipakai hanya sebagai interpretasi singkat."
+    },
+    {
+      "id": "R02-S13",
+      "judul": "MIT 18.06, Determinants, Spring 2017 notes",
+      "url": "https://web.mit.edu/18.06/www/Spring17/Determinants.pdf",
+      "status": "pdf_dibaca",
+      "bagian_dibaca": "Chunk 0–2, penuh; ekstraksi sejumlah rumus rusak",
+      "ambilan": "Definisi multilinear-alternating-normalized; det bukan linear global; eliminasi/pivot dan tanda permutasi; PA=LU; singular iff det nol; batas Cramer/kofaktor untuk komputasi besar. Pembuktian multiplicativity perlu melengkapi kasus penyebut nol."
+    },
+    {
+      "id": "R02-S14",
+      "judul": "John A. Gubner, Block Matrix Formulas, Wisconsin–Madison",
+      "url": "https://gubner.ece.wisc.edu/notes/BlockMatrixFormulas.pdf",
+      "status": "pdf_dibaca_sebagian",
+      "bagian_dibaca": "Chunk 0 dari 2; fokus §1 persamaan (1)–(5), bukan seluruh PDF",
+      "ambilan": "Faktorisasi blok A atau D invertibel; S=D−CA⁻¹B; det(M)=det(A)det(S); inverse M memerlukan S juga invertibel. Beberapa tampilan inverse rusak; dipakai identitas faktor yang diperiksa perkalian langsung."
+    },
+    {
+      "id": "R02-S15",
+      "judul": "Laman personal MIT, Schur complement and some cool applications",
+      "url": "https://www.mit.edu/~vishwaks/schur-comp-with-puzzles.html",
+      "status": "halaman_dibaca_dengan_peringatan",
+      "bagian_dibaca": "Halaman penuh; sumber pembanding, bukan dasar rumus tanpa cek",
+      "ambilan": "Terdapat persoalan pada teks/ekstraksi: eliminasi berbasis D menampilkan ruas kanan tanpa B; syarat invers Schur perlu eksplisit. Dipakai sebagai peringatan, rumus diputuskan lewat Gubner dan derivasi ukuran langsung, bukan menyalin puzzle/PSD."
     }
   ],
   "batas_klaim": "Pembacaan sumber tidak otomatis memverifikasi seluruh Brief; contoh aritmetika diuji lokal dan audit substantif lanjutan tetap diperlukan."
