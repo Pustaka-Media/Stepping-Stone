@@ -1,0 +1,57 @@
+{
+  "buku": 37,
+  "judul_asli": "Kriptografi Pasca-Kuantum Berbasis Kisi: SIS, LWE, dan Kandidat Modern",
+  "batas_asli": "Batas: kandidat kriptografi berbasis kisi dan modul — SIS, LWE, dan alasan ketahanannya. Teori kisi murni di Buku 33; RSA serta kurva elips konvensional di Buku 35–36; analisis implementasi menjadi milik cabang Ilmu Komputer.",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 37.md",
+  "sha_target_sebelum": "afba7aa73335d041a7129bc9c63f2ec170b5aec872773aca05b321c7752bd04d",
+  "izin_membangun": false,
+  "topik": [
+    {
+      "id": "R07-B37-T01",
+      "topik": "SIS mencari integer kernel yang pendek, bukan sekadar solusi kongruensi",
+      "alasan_layak": "Syarat norm dan nonzero adalah inti problem, bukan dekorasi parameter.",
+      "fakta_metode_inti": "Model lokal SIS: A∈(Z/qZ)^(n×m), cari x∈Z^m nonzero dengan Ax=0 mod q dan ||x||≤β. Set integer-kernel adalah Euclidean lattice; q e_i selalu ada, sehingga β≥q memberi solusi trivial dalam norm2/infinity.",
+      "syarat_batas": "Norm wajib eksplisit. Tiny instance bukan hardness evidence; rumusan teori SIS dan reduksi worst-case/average-case perlu buku/paper independen [PERLU VERIFIKASI]. Estimator source mendukung model norm/q-vectors, bukan semua theorem.",
+      "ide_contoh_lokal": "q=7,A=(1,2,3),x=(1,1,−1) memenuhi Ax=0 dan ||x||²=3. Bandingkan 7e1 norm7. Integer span/norm berbeda dari order-lattice meet/join Buku33.",
+      "miskonsepsi": "Gaussian elimination modulo q otomatis memberi short integer vector; kisi kriptografi sama dengan kisi terurut Buku33.",
+      "keterkaitan_dan_pemilik": "Definisi minimum Euclidean lattice diperlukan sebagai konteks Buku37; tidak mengubah scope kanonik Buku33 atau membuka general lattice-reduction course.",
+      "sumber": [
+        "R07-S08"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R07-B37-T02",
+      "topik": "LWE berbeda dari sistem linear tanpa noise",
+      "alasan_layak": "Contoh kecil menampakkan mengapa eliminasi biasa tidak menyelesaikan model noisy.",
+      "fakta_metode_inti": "Sampel b_i=<a_i,s>+e_i mod q; noise mengikuti distribusi tertentu. Sage oracle mengimplementasikan a·s+D. Error dibaca sebagai small centered residue, bukan integer representatif selalu kecil 0..q−1.",
+      "syarat_batas": "Tentukan q, dimensi, distribusi secret/noise dan jumlah sampel. Contoh fixed error hanya ilustrasi, bukan sampling secure. Reduksi hardness klasik/quantum dan module-LWE [PERLU VERIFIKASI].",
+      "ide_contoh_lokal": "q=17,s=(3,5),A rows (1,2),(4,1),(2,3),e=(1,−1,0) memberi b=(14,16,4). Solusi exact dua baris pertama (5,13) tidak memenuhi baris ketiga.",
+      "miskonsepsi": "Tambahkan noise sembarang lalu sistem otomatis aman; residual16 mod17 selalu error besar; semua varian LWE/Ring/Module identik.",
+      "keterkaitan_dan_pemilik": "LWE algebra model milik Buku37; quantum algorithms dan implementasi polynomial arithmetic kripto lanjut tidak dibuka otomatis.",
+      "sumber": [
+        "R07-S07"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R07-B37-T03",
+      "topik": "ML-KEM/FIPS203: standar KEM, bukan semua masih kandidat",
+      "alasan_layak": "Mencegah naskah mewariskan tahap kompetisi sebagai status permanen.",
+      "fakta_metode_inti": "README upstream menunjuk FIPS203 /final; NIST ACVP registration menyebut ML-KEM, revision FIPS203, sets512/768/1024. Alur contoh keypair→Encaps(pk)=(ct,ss)→Decaps(sk,ct)=ss membedakan KEM dari signature atau enkripsi file langsung.",
+      "syarat_batas": "Pembacaan metadata/README/source example, bukan PDF standar final/errata atau proof keamanan. Tidak menjamin aman selamanya/terhadap semua quantum attacks. Tidak menyamakan indeks512/768/1024 dengan bit panjang secret key.",
+      "ide_contoh_lokal": "Buat diagram tipe pk/sk/ct/shared secret dari example, soroti test-only RNG yang tidak boleh disalin untuk produksi. Tidak menjalankan KAT atau mengganti kode contoh menjadi implementasi sendiri.",
+      "miskonsepsi": "Semua kandidat belum standardized; KEM adalah digital signature; lolos test vector membuktikan seluruh keamanan; formal verification library mengaudit seluruh sistem.",
+      "keterkaitan_dan_pemilik": "Judul/batas Blueprint tetap. Aljabar/role dan batas asumsi di Buku37; integrasi hybrid, networking dan side-channel implementation milik CS.",
+      "sumber": [
+        "R07-S09",
+        "R07-S10",
+        "R07-S11"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    }
+  ]
+}

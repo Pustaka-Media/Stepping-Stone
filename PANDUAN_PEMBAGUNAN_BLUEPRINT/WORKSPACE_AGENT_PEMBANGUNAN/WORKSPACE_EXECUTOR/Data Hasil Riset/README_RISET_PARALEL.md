@@ -18,6 +18,12 @@ Aturan ini menjadi acuan alur kerja; bagian indeks/draf lama di bawah dipertahan
 6. **Gerbang berhenti wajib.** Selesai meriset dan mencatat, berhenti/istirahat dan tunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya. Selesai riset bukan otomatis izin membangun.
 7. **Tidak mengunci rancangan terlalu dini.** Catatan riset bukan Blueprint/Brief, bukan penetapan Bab/Sub Bab final, dan bukan audit independen. Saat pembangunan diizinkan, struktur dan batas buku tetap mengikuti pedoman produksi; tujuh label inti Brief wajib, Kesalahan umum opsional.
 
+### Penugasan Rumpun 07 — riset dicatat, menunggu keputusan
+
+Operator menugaskan riset materi berkualitas untuk Buku 34–38: kode aljabar, RSA, kurva elips, kriptografi berbasis kisi dan algoritma simbolik. Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_07_TERAPAN_KOMPUTASI/indeks_riset_r07.md`. Tersedia 15 kartu dalam catatan/JSON per buku, ledger 13 entri berkas dari enam proyek/karya dan 37 cek lokal terpilih.
+
+Pembacaan selektif melalui GitHub API memakai Judson, SageMath, pyca/cryptography, lattice-estimator, mlkem-native dan metadata validasi NIST ACVP; bukan pencarian web umum. Riset memisahkan matematika toy dari keamanan produksi, raw RSA dari OAEP/PSS, ECDH dari autentikasi, Euclidean lattice dari kisi terurut Buku33, serta ML-KEM/FIPS203 dari label kandidat umum. Dokumen standar final/RFC dan bukti umum yang belum terbaca tetap `[PERLU VERIFIKASI]`. Tidak menjalankan Sage/pyca/ML-KEM/KAT/estimator atau audit keamanan. Blueprint/spec/pipeline produksi tidak diubah. Semua hasil wajib commit dan push ke branch sesi. **Berhenti setelah pencatatan; pembangunan dan riset lanjutan menunggu persetujuan.**
+
 ### Penugasan Rumpun 06 — riset dicatat, menunggu keputusan
 
 Operator menugaskan riset materi berkualitas untuk Buku 28–33: semigrup/monoid, multilinear/tensor, Lie, representasi grup finite, Boolean dan kisi. Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/indeks_riset_r06.md`. Tersedia 18 kartu topik dalam catatan per buku dan JSON, ledger 9 entri sumber dari empat proyek/karya serta 27 cek lokal terpilih.
