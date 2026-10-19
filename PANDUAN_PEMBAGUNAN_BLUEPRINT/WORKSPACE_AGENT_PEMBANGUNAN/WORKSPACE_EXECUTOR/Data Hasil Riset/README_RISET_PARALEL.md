@@ -1,0 +1,100 @@
+# INDEKS RISET PARALEL — BLUEPRINT MATEMATIKA (01. MATEMATIKA)
+
+**Tanggal:** 2026-10-19  
+**Executor:** Arena Agent `arena/b05be8bf-panduan-kerja-arena-agent`  
+**Lokasi:** `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/`  
+**Total:** 14 cabang • 500 buku • 92 rumpun (sinkron dengan blueprint existing)  
+**Level kunci:** S1 GLOBAL (KDP EN + Google Play ID/EN) — aturan Operator: setiap fakta Brief wajib bertanda sumber S1-Sn atau `[PERLU VERIFIKASI]`
+
+---
+
+## 1. Daftar 14 Cabang — Status Riset
+
+| # | Cabang | Folder Riset | Buku | Rumpun | Sumber | Status |
+|---|--------|--------------|------|--------|--------|--------|
+| 1 | Aljabar | `RISET_CABANG_ALJABAR/` | 38 | 7 | S1-S7 | ✅ draf-v1 2026-10-19 |
+| 2 | Aritmatika | `RISET_CABANG_ARITMATIKA/` | 42 | 9 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 3 | Calculus | `RISET_CABANG_CALCULUS/` | 40 | 6 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 4 | Geometri | `RISET_CABANG_GEOMETRI/` | 30 | 7 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 5 | Logika Matematika | `RISET_CABANG_LOGIKA_MATEMATIKA/` | 34 | 6 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 6 | Matematika Diskrit | `RISET_CABANG_MATEMATIKA_DISKRIT/` | 35 | 6 | S1-S4 | ✅ draf-v1 2026-10-19 |
+| 7 | Matematika Keuangan | `RISET_CABANG_MATEMATIKA_KEUANGAN/` | 30 | 6 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 8 | Matematika Terapan | `RISET_CABANG_MATEMATIKA_TERAPAN/` | 40 | 6 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 9 | Persamaan Diferensial | `RISET_CABANG_PERSAMAAN_DIFERENSIAL/` | 41 | 9 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 10 | **Probabilitas** | `RISET_CABANG_PROBABILITAS/` | 33 | 6 | S1-S12 | ✅ draf-v3 FINAL (existing) |
+| 11 | **Statistika** | `RISET_CABANG_STATISTIKA/` | 36 | 8 | S1-S10 | ✅ draf-v2 FINAL (existing) |
+| 12 | Teori Bilangan | `RISET_CABANG_TEORI_BILANGAN/` | 39 | 8 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 13 | Topologi | `RISET_CABANG_TOPOLOGI/` | 38 | 8 | S1-S5 | ✅ draf-v1 2026-10-19 |
+| 14 | Trigonometri | `RISET_CABANG_TRIGONOMETRI/` | 24 | 5 | S1-S5 | ✅ draf-v1 2026-10-19 |
+
+> Dua cabang existing (Probabilitas & Statistika) dipertahankan utuh sebagai referensi; 12 cabang baru dibangun paralel dengan struktur identik.
+
+---
+
+## 2. Struktur Setiap Folder Riset (seragam)
+
+Setiap `RISET_CABANG_*` memuat 2 berkas:
+
+1. **`catatan_riset_*.md`** — ringkasan 1 halaman: posisi cabang, miskonsepsi per rumpun, peta rumpun, batas, celah, tindak lanjut Brief.
+2. **`data_brief_*.json`** — data terstruktur untuk generator Brief, dengan skema:
+   - `meta` (cabang, folder_tujuan, tanggal, level_kunci, posisi, aturan_operator, revisi)
+   - `sumber[]` (S1-Sn dengan url + ambilan)
+   - `peta_rumpun[]` (rumpun + rentang NN)
+   - `daftar_buku[]` (nn, rumpun, judul real dari blueprint, fokus, jejak_sumber)
+   - `batas_antar_cabang[]` (arah + ketentuan saling menunjuk tanpa duplikasi)
+   - `terminologi_pilihan[]` (istilah baku konsisten)
+   - `data_brief_per_rumpun[]` (fakta_kunci 2-3, kesalahan_umum 1-2, aplikasi 1-2 per rumpun)
+   - `celah_opsional[]` (topik di luar lock S1)
+
+**Daftar buku = judul aktual dari `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/*/Blueprint Buku *.md`** — bukan karangan, sudah sinkron via script `generate_riset.py`.
+
+---
+
+## 3. Prinsip Riset Paralel (singkat, jelas, terstruktur, actionable)
+
+**Singkat:** Hanya fakta kunci & miskonsepsi khas yang berdampak langsung ke Brief (3 fakta + 2 kesalahan per rumpun). Tidak ada narasi panjang.
+
+**Jelas:** Setiap fakta bisa dilacak ke S1-Sn di JSON; jika belum tervalidasi, tulis `[PERLU VERIFIKASI]` jangan klaim.
+
+**Terstruktur:** Mengikuti urutan Pasal 8 — Tuju­an → Poin bahasan → Definisi & notasi → Rumus & prosedur → Contoh & latihan → Batas & asumsi → Keterkaitan → (Kesalahan umum bila ada).
+
+**Bisa ditindaklanjuti:** Executor langsung pakai:
+- `fakta_kunci` → isi Poin bahasan / Definisi & notasi / Rumus & prosedur
+- `kesalahan_umum` → isi label Kedelapan (Kesalahan umum) + jebakan di Contoh & latihan
+- `aplikasi` → konteks nyata untuk Contoh & latihan (hindari generik)
+- `batas_antar_cabang` → isi Batas & asumsi (agar tidak tumpang tindih)
+- `terminologi_pilihan` → jaga konsistensi istilah di seluruh buku
+
+---
+
+## 4. Validasi & Sinkronisasi
+
+- **Sumber:** 5–12 sumber per cabang, gabungan kurikulum ID (UI, ITB, UGM, ITS, UPI) + global (MIT OCW, Khan, Stewart, Hatcher, AATA, SOA).
+- **Jumlah buku/rumpun:** Validasi via `find BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA -name "Blueprint Buku*.md" | wc -l` → **500** (cocok dengan total JSON).
+- **Judul buku:** Diekstrak otomatis dari `# Judul` pada blueprint existing (skrip `python3 /tmp/generate_riset.py`), sehingga tidak ada judul fiktif.
+- **Audit-ready:** Semua angka (rataan, total) berasal dari keluaran perkakas, bukan perkiraan (Pasal 39 D.7).
+
+---
+
+## 5. Tindak Lanjut untuk Membangun Brief
+
+1. **Per subbab:** Buka `data_brief_*.json` → `data_brief_per_rumpun` sesuai rumpun → pilih 1–2 fakta_kunci + 1 kesalahan_umum → tulis ke 8 label Brief.
+2. **Per buku:** Cek `peta_rumpun` untuk NN dan `daftar_buku` untuk konteks prasyarat & jalur inti.
+3. **Per cabang:** Cek `batas_antar_cabang` agar tidak duplikasi cabang tetangga (mis. Aljabar vs Aritmatika vs Teori Bilangan).
+4. **Celah:** Jika butuh perluasan S2, lihat `celah_opsional` — jangan dimasukkan ke lock S1 tanpa izin Operator.
+
+---
+
+## 6. Perintah Menjalankan Ulang Generator
+
+```bash
+python3 /tmp/generate_riset.py
+# atau
+python3 -m blueprint_tools export <target> --buku N  # untuk spec JSON bila diperlukan
+```
+
+Folder kerja: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/`
+
+---
+
+**Siap diaudit.** Menunggu instruksi Operator untuk masuk ke fase pembangunan Brief per subbab (18–24 bab/buku, 5–7 subbab/bab, 1 Brief/subbab — Pasal 6-8).

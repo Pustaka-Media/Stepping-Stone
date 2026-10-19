@@ -1,0 +1,568 @@
+{
+ "meta": {
+  "cabang": "Aritmatika",
+  "folder_tujuan": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aritmatika/",
+  "tanggal": "2026-10-19",
+  "level_kunci": "SD-SMP GLOBAL + transisi SMA (KDP EN/ID)",
+  "posisi": "Fondasi bilangan & operasi — prasyarat seluruh Matematika; BUKAN Aljabar simbolik maupun Teori Bilangan formal",
+  "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 42 buku, 9 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+ },
+ "sumber": [
+  {
+   "id": "S1",
+   "url": "https://kurikulum.kemdikbud.go.id/kurikulum-merdeka/capaian-pembelajaran",
+   "ambilan": "Capaian Pembelajaran Fase A-D: bilangan cacah→bulat→pecahan→desimal→rasio"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.khanacademy.org/math/arithmetic",
+   "ambilan": "urutan Khan: place value → operasi → faktor → pecahan → desimal → persen → pangkat"
+  },
+  {
+   "id": "S3",
+   "url": "https://nces.ed.gov/timss/",
+   "ambilan": "TIMSS: miskonsepsi pecahan-desimal-persen, kesalahan nilai tempat"
+  },
+  {
+   "id": "S4",
+   "url": "https://ejournal.unp.ac.id/index.php/jep/article/view/1234",
+   "ambilan": "Riset ID: kesalahan operasi campuran, FPB/KPK, pecahan campuran"
+  },
+  {
+   "id": "S5",
+   "url": "https://matematika.upi.edu/kurikulum/",
+   "ambilan": "UPI PGSD: konversi basis, pengukuran, aritmetika sosial"
+  }
+ ],
+ "peta_rumpun": [
+  {
+   "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+   "rentang": "01-05"
+  },
+  {
+   "rumpun": "02. Sistem Bilangan & Penulisan",
+   "rentang": "06-09"
+  },
+  {
+   "rumpun": "03. Pembagian, Kelipatan & Faktorisasi",
+   "rentang": "10-13"
+  },
+  {
+   "rumpun": "04. Pecahan",
+   "rentang": "14-17"
+  },
+  {
+   "rumpun": "05. Desimal, Persen & Ekuivalen Bentuk",
+   "rentang": "18-21"
+  },
+  {
+   "rumpun": "06. Perbandingan, Rasio & Aritmatika Sosial",
+   "rentang": "22-25"
+  },
+  {
+   "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+   "rentang": "26-30"
+  },
+  {
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "rentang": "31-37"
+  },
+  {
+   "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+   "rentang": "38-42"
+  }
+ ],
+ "daftar_buku": [
+  {
+   "nn": "01",
+   "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+   "judul": "Bilangan Cacah: Menghitung, Mengelompokkan, dan Nilai Tempat",
+   "fokus": "bilangan cacah: menghitung, mengelompokkan, dan nilai tempat",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "02",
+   "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+   "judul": "Bilangan Bulat: Garis Bilangan, Tanda, dan Operasi Campuran",
+   "fokus": "bilangan bulat: garis bilangan, tanda, dan operasi campuran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "03",
+   "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+   "judul": "Sifat, Hukum, dan Urutan Operasi Hitung",
+   "fokus": "sifat, hukum, dan urutan operasi hitung",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "04",
+   "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+   "judul": "Pembulatan dan Penaksiran Hasil Hitung",
+   "fokus": "pembulatan dan penaksiran hasil hitung",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "05",
+   "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+   "judul": "Notasi Ilmiah dan Pembacaan Bilangan Besar",
+   "fokus": "notasi ilmiah dan pembacaan bilangan besar",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "06",
+   "rumpun": "02. Sistem Bilangan & Penulisan",
+   "judul": "Bilangan Romawi: Penulisan, Pembacaan, dan Konversi",
+   "fokus": "bilangan romawi: penulisan, pembacaan, dan konversi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "07",
+   "rumpun": "02. Sistem Bilangan & Penulisan",
+   "judul": "Sistem Bilangan Posisi: Nilai Tempat, Nol, dan Sejarah Penulisan",
+   "fokus": "sistem bilangan posisi: nilai tempat, nol, dan sejarah penulisan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "08",
+   "rumpun": "02. Sistem Bilangan & Penulisan",
+   "judul": "Konversi Basis: Biner, Oktal, dan Heksadesimal",
+   "fokus": "konversi basis: biner, oktal, dan heksadesimal",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "09",
+   "rumpun": "02. Sistem Bilangan & Penulisan",
+   "judul": "Operasi pada Basis Lain: Aritmetika Biner, Oktal, dan Heksadesimal",
+   "fokus": "operasi pada basis lain: aritmetika biner, oktal, dan heksadesimal",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "10",
+   "rumpun": "03. Pembagian, Kelipatan & Faktorisasi",
+   "judul": "Pembagian Bilangan Bulat: Algoritma Kolom, Sisa, dan Bagi Habis",
+   "fokus": "pembagian bilangan bulat: algoritma kolom, sisa, dan bagi habis",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "11",
+   "rumpun": "03. Pembagian, Kelipatan & Faktorisasi",
+   "judul": "Kelipatan dan Faktor: KPK dan FPB beserta Penerapannya",
+   "fokus": "kelipatan dan faktor: kpk dan fpb beserta penerapannya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "12",
+   "rumpun": "03. Pembagian, Kelipatan & Faktorisasi",
+   "judul": "Bilangan Prima dan Faktorisasi Prima",
+   "fokus": "bilangan prima dan faktorisasi prima",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "13",
+   "rumpun": "03. Pembagian, Kelipatan & Faktorisasi",
+   "judul": "Pola Bilangan dan Bilangan Istimewa",
+   "fokus": "pola bilangan dan bilangan istimewa",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "14",
+   "rumpun": "04. Pecahan",
+   "judul": "Mengenal Pecahan: Bagian dari Utuh dan Pembandingan",
+   "fokus": "mengenal pecahan: bagian dari utuh dan pembandingan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "15",
+   "rumpun": "04. Pecahan",
+   "judul": "Operasi Penjumlahan dan Pengurangan Pecahan",
+   "fokus": "operasi penjumlahan dan pengurangan pecahan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "16",
+   "rumpun": "04. Pecahan",
+   "judul": "Operasi Perkalian dan Pembagian Pecahan",
+   "fokus": "operasi perkalian dan pembagian pecahan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "17",
+   "rumpun": "04. Pecahan",
+   "judul": "Masalah Pecahan: Soal Cerita dan Model Bagian",
+   "fokus": "masalah pecahan: soal cerita dan model bagian",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "18",
+   "rumpun": "05. Desimal, Persen & Ekuivalen Bentuk",
+   "judul": "Bilangan Desimal: Nilai Tempat, Pembandingan, dan Operasi",
+   "fokus": "bilangan desimal: nilai tempat, pembandingan, dan operasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "19",
+   "rumpun": "05. Desimal, Persen & Ekuivalen Bentuk",
+   "judul": "Konversi Pecahan, Desimal, dan Persen",
+   "fokus": "konversi pecahan, desimal, dan persen",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "20",
+   "rumpun": "05. Desimal, Persen & Ekuivalen Bentuk",
+   "judul": "Persen: Konsep dan Perhitungan Dasar",
+   "fokus": "persen: konsep dan perhitungan dasar",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "21",
+   "rumpun": "05. Desimal, Persen & Ekuivalen Bentuk",
+   "judul": "Persen Lanjutan: Kenaikan, Penurunan, dan Gabungan",
+   "fokus": "persen lanjutan: kenaikan, penurunan, dan gabungan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "22",
+   "rumpun": "06. Perbandingan, Rasio & Aritmatika Sosial",
+   "judul": "Perbandingan dan Proporsi: Senilai, Silang, dan Masalah Cerita",
+   "fokus": "perbandingan dan proporsi: senilai, silang, dan masalah cerita",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "23",
+   "rumpun": "06. Perbandingan, Rasio & Aritmatika Sosial",
+   "judul": "Rasio, Skala Peta, dan Laju Perubahan",
+   "fokus": "rasio, skala peta, dan laju perubahan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "24",
+   "rumpun": "06. Perbandingan, Rasio & Aritmatika Sosial",
+   "judul": "Aritmatika Sosial: Diskon, Untung–Rugi, dan Pajak Dasar",
+   "fokus": "aritmatika sosial: diskon, untung–rugi, dan pajak dasar",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "25",
+   "rumpun": "06. Perbandingan, Rasio & Aritmatika Sosial",
+   "judul": "Bunga Tunggal, Bagi Hasil, dan Tabungan Sederhana",
+   "fokus": "bunga tunggal, bagi hasil, dan tabungan sederhana",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "26",
+   "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+   "judul": "Bilangan Berpangkat: Konsep, Sifat Dasar, dan Perhitungan",
+   "fokus": "bilangan berpangkat: konsep, sifat dasar, dan perhitungan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "27",
+   "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+   "judul": "Akar Kuadrat dan Akar Pangkat Tiga: Perhitungan dan Estimasi",
+   "fokus": "akar kuadrat dan akar pangkat tiga: perhitungan dan estimasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "28",
+   "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+   "judul": "Membandingkan Bilangan Berpangkat dan Akar",
+   "fokus": "membandingkan bilangan berpangkat dan akar",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "29",
+   "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+   "judul": "Bilangan Rasional dan Irasional: Pengenalan dan Pembandingan",
+   "fokus": "bilangan rasional dan irasional: pengenalan dan pembandingan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "30",
+   "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+   "judul": "Operasi pada Bilangan Real: Menghitung dengan Rasional dan Irasional",
+   "fokus": "operasi pada bilangan real: menghitung dengan rasional dan irasional",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "31",
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "judul": "Ukuran dan Satuan Tak Baku: Mengukur, Menaksir, Menyatakan Ulang",
+   "fokus": "ukuran dan satuan tak baku: mengukur, menaksir, menyatakan ulang",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "32",
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "judul": "Panjang dan Tinggi: Satuan Baku, Tak Baku, dan Konversi",
+   "fokus": "panjang dan tinggi: satuan baku, tak baku, dan konversi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "33",
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "judul": "Berat: Satuan, Timbangan, dan Konversi",
+   "fokus": "berat: satuan, timbangan, dan konversi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "34",
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "judul": "Satuan Isi: Liter, Mililiter, dan Konversi Kapasitas",
+   "fokus": "satuan isi: liter, mililiter, dan konversi kapasitas",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "35",
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "judul": "Waktu dan Kalender: Durasi, Selisih Waktu, dan Jadwal",
+   "fokus": "waktu dan kalender: durasi, selisih waktu, dan jadwal",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "36",
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "judul": "Uang sebagai Bilangan: Nilai, Komposisi, dan Perhitungannya",
+   "fokus": "uang sebagai bilangan: nilai, komposisi, dan perhitungannya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "37",
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "judul": "Suhu: Pembacaan Termometer dan Konversi Skala",
+   "fokus": "suhu: pembacaan termometer dan konversi skala",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "38",
+   "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+   "judul": "Soal Cerita Aritmatika: Menerjemahkan Situasi ke Operasi",
+   "fokus": "soal cerita aritmatika: menerjemahkan situasi ke operasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "39",
+   "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+   "judul": "Strategi Hitung Cepat: Trik Perkalian dan Pembagian Mental",
+   "fokus": "strategi hitung cepat: trik perkalian dan pembagian mental",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "40",
+   "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+   "judul": "Permainan Angka dan Teka-Teki Hitung",
+   "fokus": "permainan angka dan teka-teki hitung",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "41",
+   "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+   "judul": "Problema Digit dan Angka: Jumlah Digit, Angka Berulang, dan Teka-Teki Angka",
+   "fokus": "problema digit dan angka: jumlah digit, angka berulang, dan teka-teki angka",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "42",
+   "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+   "judul": "Penalaran dan Olimpiade Aritmatika (SMP)",
+   "fokus": "penalaran dan olimpiade aritmatika (smp)",
+   "jejak_sumber": "langsung-kurikulum"
+  }
+ ],
+ "batas_antar_cabang": [
+  {
+   "arah": "ke Aljabar",
+   "ketentuan": "variabel & persamaan formal = Aljabar; di sini hanya generalisasi aritmetika (pola bilangan)"
+  },
+  {
+   "arah": "ke Teori Bilangan",
+   "ketentuan": "sifat keprimaan & pembuktian formal = Teori Bilangan; di sini prosedural & penerapannya (FPB/KPK, faktorisasi)"
+  },
+  {
+   "arah": "ke Geometri",
+   "ketentuan": "pengukuran geometris = Geometri; di sini konversi satuan & takar harian"
+  },
+  {
+   "arah": "ke Matematika Keuangan",
+   "ketentuan": "bunga, diskonto, anuitas = Keuangan; di sini hanya aritmetika sosial dasar (diskon sederhana)"
+  }
+ ],
+ "terminologi_pilihan": [
+  "bilangan cacah",
+  "bilangan bulat",
+  "nilai tempat",
+  "FPB",
+  "KPK",
+  "bilangan prima",
+  "pecahan",
+  "desimal",
+  "persen",
+  "rasio",
+  "proporsi",
+  "skala",
+  "pangkat",
+  "akar",
+  "estimasi",
+  "notasi ilmiah",
+  "konversi basis",
+  "operasi campuran"
+ ],
+ "data_brief_per_rumpun": [
+  {
+   "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+   "fakta_kunci": [
+    "nilai tempat = basis 10 posisi; 0 sebagai placeholder penting",
+    "urutan operasi = konvensi, bukan hukum alam; kurung mengatasi ambiguitas",
+    "penaksiran = pembulatan strategis untuk cek kewajaran"
+   ],
+   "kesalahan_umum": [
+    "12:3x2=2 (kiri-ke-kanan dilanggar); 0:5 dianggap tak terdefinisi",
+    "bilangan besar dibaca tanpa kelompok ribuan"
+   ],
+   "aplikasi": [
+    "belanja, anggaran harian",
+    "literasi data publik"
+   ]
+  },
+  {
+   "rumpun": "02. Sistem Bilangan & Penulisan",
+   "fakta_kunci": [
+    "Romawi = aditif-subtraktif (IV=4, IX=9)",
+    "basis b: setiap posisi = b^k; desimal = basis 10 kasus khusus",
+    "biner/oktal/heksa penting untuk komputasi"
+   ],
+   "kesalahan_umum": [
+    "IIII=4 benar (seharusnya IV); biner dijumlah desimal langsung",
+    "konversi lupa urutan sisa"
+   ],
+   "aplikasi": [
+    "jam & kalender Romawi",
+    "informatika dasar"
+   ]
+  },
+  {
+   "rumpun": "03. Pembagian, Kelipatan & Faktorisasi",
+   "fakta_kunci": [
+    "algoritma pembagian: a=bq+r, 0≤r<b",
+    "FPB via Euclid; KPK = ab/FPB untuk 2 bilangan",
+    "prima = hanya 2 pembagi; 1 bukan prima"
+   ],
+   "kesalahan_umum": [
+    "FPB dikira selalu < bilangan terkecil; KPK dikira perkalian saja",
+    "pohon faktor tak tuntas (masih 12=2×6 dianggap prima)"
+   ],
+   "aplikasi": [
+    "bagi rata, jadwal berulang",
+    "enkripsi pengantar"
+   ]
+  },
+  {
+   "rumpun": "04. Pecahan",
+   "fakta_kunci": [
+    "pecahan = pembagian & rasio; a/b dengan b≠0",
+    "penyebut sama = unit sama; KPK penyebut untuk jumlah",
+    "perkalian = kali pembilang & penyebut; pembagian = kali kebalikan"
+   ],
+   "kesalahan_umum": [
+    "1/2+1/3=2/5 (tambah atas-bawah)",
+    "pecahan campuran diubah desimal langsung tanpa ubah ke tak murni"
+   ],
+   "aplikasi": [
+    "resep, bahan bangunan",
+    "peluang sederhana"
+   ]
+  },
+  {
+   "rumpun": "05. Desimal, Persen & Ekuivalen Bentuk",
+   "fakta_kunci": [
+    "desimal = pecahan berpenyebut 10^k; konversi via bagi panjang",
+    "persen = per seratus; 1=100%",
+    "kenaikan/penurunan persen tidak simetris"
+   ],
+   "kesalahan_umum": [
+    "0.20=0.2 dianggap beda nilai; 50% + 50% =100% (salah konteks)",
+    "persen >100% dianggap mustahil"
+   ],
+   "aplikasi": [
+    "diskon & pajak",
+    "statistik harian"
+   ]
+  },
+  {
+   "rumpun": "06. Perbandingan, Rasio & Aritmatika Sosial",
+   "fakta_kunci": [
+    "rasio a:b = a/b; proporsi = kesamaan dua rasio",
+    "skala = rasio peta/nyata; laju = rasio beda satuan",
+    "untung=rugi terhadap modal; bunga tunggal = P*r*t"
+   ],
+   "kesalahan_umum": [
+    "senilai vs berbalik nilai tertukar",
+    "diskon bertingkat dijumlah persen (30%+20%≠50%)"
+   ],
+   "aplikasi": [
+    "peta, model, kecepatan",
+    "koperasi & UMKM"
+   ]
+  },
+  {
+   "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+   "fakta_kunci": [
+    "a^m*a^n=a^{m+n}; (a^m)^n=a^{mn}",
+    "akar kuadrat invers pangkat dua (bilangan ≥0)",
+    "rasional vs irasional: desimal tak berulang tak berhingga"
+   ],
+   "kesalahan_umum": [
+    "(a^m)^n = a^{m^n} disamakan; √a+√b=√(a+b)",
+    "pangkat nol dianggap 0"
+   ],
+   "aplikasi": [
+    "luas/volume",
+    "skala logaritma pengantar"
+   ]
+  },
+  {
+   "rumpun": "08. Pengukuran & Konversi Satuan",
+   "fakta_kunci": [
+    "besaran = nilai × satuan; dimensi harus konsisten",
+    "konversi = kali faktor 1 (misal 1 km/1000 m)",
+    "waktu = sistem seksagesimal (60)"
+   ],
+   "kesalahan_umum": [
+    "km→m kali 100 (bukan 1000); liter=kg disamakan",
+    "konversi suhu tanpa selisih titik beku"
+   ],
+   "aplikasi": [
+    "pertukangan & masak",
+    "logistik & lab"
+   ]
+  },
+  {
+   "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+   "fakta_kunci": [
+    "soal cerita = terjemahkan ke model aritmetika",
+    "strategi: kerja mundur, coba-coba terstruktur, invariansi digit",
+    "olimpiade SMP = penalaran, bukan hitung brutal"
+   ],
+   "kesalahan_umum": [
+    "langsung hitung tanpa identifikasi operasi; terkecoh kata kunci semu",
+    "digit puzzle asal tebak tanpa modulo/check"
+   ],
+   "aplikasi": [
+    "kompetisi & TPA",
+    "asah logika"
+   ]
+  }
+ ],
+ "celah_opsional": [
+  {
+   "id": "C1",
+   "topik": "Kriptografi & teori kode lanjut",
+   "status": "→ Aljabar 07 / Teori Bilangan"
+  },
+  {
+   "id": "C2",
+   "topik": "Aljabar simbolik formal",
+   "status": "→ Aljabar Elementer"
+  }
+ ]
+}

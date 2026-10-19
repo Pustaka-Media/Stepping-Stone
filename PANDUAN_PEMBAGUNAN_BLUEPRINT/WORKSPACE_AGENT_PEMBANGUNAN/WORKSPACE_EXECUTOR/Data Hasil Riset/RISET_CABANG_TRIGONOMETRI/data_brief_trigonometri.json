@@ -1,0 +1,360 @@
+{
+ "meta": {
+  "cabang": "Trigonometri",
+  "folder_tujuan": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Trigonometri/",
+  "tanggal": "2026-10-19",
+  "level_kunci": "S1 awal GLOBAL (KDP EN/ID) — pendahulu Calculus & Geometri",
+  "posisi": "Sudut & periodisitas — dari segitiga ke fungsi → identitas → persamaan → segitiga umum → vektor → aplikasi → sferis; jembatan Geometri-Calculus-Fisika",
+  "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 24 buku, 5 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+ },
+ "sumber": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus/",
+   "ambilan": "MIT 18.01 prasyarat: review trigonometri, identitas, grafik"
+  },
+  {
+   "id": "S2",
+   "url": "https://www.khanacademy.org/math/trigonometry",
+   "ambilan": "Khan: segitiga siku, lingkaran satuan, grafik, identitas, hukum sinus/kosinus"
+  },
+  {
+   "id": "S3",
+   "url": "https://math.ui.ac.id/trigonometri/",
+   "ambilan": "UI pengantar: persamaan trigonometri, vektor, aplikasi"
+  },
+  {
+   "id": "S4",
+   "url": "https://www.math.ugm.ac.id/trigonometri-sferis/",
+   "ambilan": "UGM sferis: segitiga bola, Napier, navigasi lingkaran besar"
+  },
+  {
+   "id": "S5",
+   "url": "https://maa.org/press/books/trigonometry-textbook",
+   "ambilan": "MMA: miskonsepsi radian vs derajat, identitas (S5)"
+  }
+ ],
+ "peta_rumpun": [
+  {
+   "rumpun": "01. Dasar Sudut dan Nilai Trigonometri",
+   "rentang": "01-04"
+  },
+  {
+   "rumpun": "02. Fungsi dan Grafik Trigonometri",
+   "rentang": "05-09"
+  },
+  {
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "rentang": "10-15"
+  },
+  {
+   "rumpun": "04. Segitiga dan Aplikasi Bidang",
+   "rentang": "16-19"
+  },
+  {
+   "rumpun": "05. Trigonometri Sferis",
+   "rentang": "20-24"
+  }
+ ],
+ "daftar_buku": [
+  {
+   "nn": "01",
+   "rumpun": "01. Dasar Sudut dan Nilai Trigonometri",
+   "judul": "Sudut, Ukuran Sudut, dan Busur Lingkaran",
+   "fokus": "sudut, ukuran sudut, dan busur lingkaran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "02",
+   "rumpun": "01. Dasar Sudut dan Nilai Trigonometri",
+   "judul": "Perbandingan Trigonometri dan Segitiga Siku-Siku",
+   "fokus": "perbandingan trigonometri dan segitiga siku-siku",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "03",
+   "rumpun": "01. Dasar Sudut dan Nilai Trigonometri",
+   "judul": "Lingkaran Satuan dan Nilai Sudut Istimewa",
+   "fokus": "lingkaran satuan dan nilai sudut istimewa",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "04",
+   "rumpun": "01. Dasar Sudut dan Nilai Trigonometri",
+   "judul": "Sudut Berelasi, Kuadran, dan Sudut Referensi",
+   "fokus": "sudut berelasi, kuadran, dan sudut referensi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "05",
+   "rumpun": "02. Fungsi dan Grafik Trigonometri",
+   "judul": "Definisi dan Sifat Fungsi Trigonometri",
+   "fokus": "definisi dan sifat fungsi trigonometri",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "06",
+   "rumpun": "02. Fungsi dan Grafik Trigonometri",
+   "judul": "Grafik Sinus dan Cosinus: Amplitudo, Periode, dan Pergeseran",
+   "fokus": "grafik sinus dan cosinus: amplitudo, periode, dan pergeseran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "07",
+   "rumpun": "02. Fungsi dan Grafik Trigonometri",
+   "judul": "Grafik Tangen dan Fungsi Trigonometri Lainnya",
+   "fokus": "grafik tangen dan fungsi trigonometri lainnya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "08",
+   "rumpun": "02. Fungsi dan Grafik Trigonometri",
+   "judul": "Transformasi Gelombang dan Model Periodik",
+   "fokus": "transformasi gelombang dan model periodik",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "09",
+   "rumpun": "02. Fungsi dan Grafik Trigonometri",
+   "judul": "Fungsi Invers Trigonometri",
+   "fokus": "fungsi invers trigonometri",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "10",
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "judul": "Identitas Fundamenal dan Teknik Verifikasi",
+   "fokus": "identitas fundamenal dan teknik verifikasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "11",
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "judul": "Identitas Jumlah dan Selisih Sudut",
+   "fokus": "identitas jumlah dan selisih sudut",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "12",
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "judul": "Identitas Sudut Ganda dan Turun Pangkat",
+   "fokus": "identitas sudut ganda dan turun pangkat",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "13",
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "judul": "Identitas Hasil Kali dan Rumus Produktif",
+   "fokus": "identitas hasil kali dan rumus produktif",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "14",
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "judul": "Persamaan Trigonometri",
+   "fokus": "persamaan trigonometri",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "15",
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "judul": "Pertidaksamaan Trigonometri",
+   "fokus": "pertidaksamaan trigonometri",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "16",
+   "rumpun": "04. Segitiga dan Aplikasi Bidang",
+   "judul": "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga",
+   "fokus": "hukum sinus: kasus ambigu dan penyelesaian segitiga",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "17",
+   "rumpun": "04. Segitiga dan Aplikasi Bidang",
+   "judul": "Hukum Kosinus dan Luas Segitiga",
+   "fokus": "hukum kosinus dan luas segitiga",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "18",
+   "rumpun": "04. Segitiga dan Aplikasi Bidang",
+   "judul": "Vektor Bidang dan Produk Titik dalam Aplikasi",
+   "fokus": "vektor bidang dan produk titik dalam aplikasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "19",
+   "rumpun": "04. Segitiga dan Aplikasi Bidang",
+   "judul": "Aplikasi Trigonometri: Fisika, Teknik, dan Astronomi",
+   "fokus": "aplikasi trigonometri: fisika, teknik, dan astronomi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "20",
+   "rumpun": "05. Trigonometri Sferis",
+   "judul": "Geometri Sferis dan Segitiga Sferis",
+   "fokus": "geometri sferis dan segitiga sferis",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "21",
+   "rumpun": "05. Trigonometri Sferis",
+   "judul": "Aturan Napier dan Segitiga Siku-Siku Sferis",
+   "fokus": "aturan napier dan segitiga siku-siku sferis",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "22",
+   "rumpun": "05. Trigonometri Sferis",
+   "judul": "Hukum Trigonometri Sferis dan Penyelesaian Segitiga",
+   "fokus": "hukum trigonometri sferis dan penyelesaian segitiga",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "23",
+   "rumpun": "05. Trigonometri Sferis",
+   "judul": "Navigasi Lingkaran Besar: Jarak dan Jalur Pelayaran",
+   "fokus": "navigasi lingkaran besar: jarak dan jalur pelayaran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "24",
+   "rumpun": "05. Trigonometri Sferis",
+   "judul": "Astronomi Sferis: Koordinat Langit dan Posisi Benda Langit",
+   "fokus": "astronomi sferis: koordinat langit dan posisi benda langit",
+   "jejak_sumber": "langsung-kurikulum"
+  }
+ ],
+ "batas_antar_cabang": [
+  {
+   "arah": "ke Geometri",
+   "ketentuan": "bukti Euclid segitiga = Geometri; Trigonometri memakai rasio untuk hitung"
+  },
+  {
+   "arah": "ke Calculus",
+   "ketentuan": "limit & turunan fungsi trig = Calculus; di sini hanya definisi & identitas"
+  },
+  {
+   "arah": "ke Geografi/Astronomi",
+   "ketentuan": "navigasi & astronomi pengantar; detail geodesi bukan di S1 murni"
+  }
+ ],
+ "terminologi_pilihan": [
+  "radian",
+  "derajat",
+  "busur",
+  "lingkaran satuan",
+  "sinus",
+  "kosinus",
+  "tangen",
+  "kotangen",
+  "sekan",
+  "kosekan",
+  "identitas",
+  "persamaan trigonometri",
+  "pertidaksamaan",
+  "hukum sinus",
+  "hukum kosinus",
+  "vektor",
+  "sferis",
+  "Napier",
+  "lingkaran besar",
+  "azimuth"
+ ],
+ "data_brief_per_rumpun": [
+  {
+   "rumpun": "01. Dasar Sudut dan Nilai Trigonometri",
+   "fakta_kunci": [
+    "radian = panjang busur/jari; 360°=2π rad; konversi kunci",
+    "lingkaran satuan: sin= y, cos= x, tan= y/x; nilai istimewa 0°,30°,45°,60°,90° via segitiga",
+    "kuadran tentukan tanda (ASTC)"
+   ],
+   "kesalahan_umum": [
+    "radian = derajat (salah skala); sin 30°=√3/2 tertukar cos",
+    "sudut negatif dianggap tak terdefinisi"
+   ],
+   "aplikasi": [
+    "roda & jam",
+    "gelombang dasar"
+   ]
+  },
+  {
+   "rumpun": "02. Fungsi dan Grafik Trigonometri",
+   "fakta_kunci": [
+    "grafik sin/cos = gelombang; amplitudo, periode 2π/|b|, fase, midline",
+    "tan/cot/sec/csc = transformasi sin/cos",
+    "invers = restriksi domain (Arcsin, Arccos, Arctan)"
+   ],
+   "kesalahan_umum": [
+    "periode tan =2π (seharusnya π); grafik sin(x) vs sin(2x) salah skala",
+    "invers = 1/sin"
+   ],
+   "aplikasi": [
+    "suara & cahaya",
+    "kontrol periodik"
+   ]
+  },
+  {
+   "rumpun": "03. Identitas dan Persamaan Trigonometri",
+   "fakta_kunci": [
+    "Pythagoras: sin²+cos²=1; jumlah-selisih, ganda, setengah, produktif",
+    "verifikasi identitas via manipulasi satu ruas & substitusi",
+    "persamaan: solusi umum +2kπ & khusus"
+   ],
+   "kesalahan_umum": [
+    "batalkan sin kedua ruas tanpa nol; solusi 0-360° lupa periodisitas",
+    "identitas dibuktikan dengan yang akan dibuktikan (circular)"
+   ],
+   "aplikasi": [
+    "penyederhanaan sinyal",
+    "persamaan getaran"
+   ]
+  },
+  {
+   "rumpun": "04. Segitiga dan Aplikasi Bidang",
+   "fakta_kunci": [
+    "hukum sinus: a/sinA =2R; kasus ambigu SSA; hukum kosinus: c²=a²+b²-2ab cosC",
+    "luas: ½ ab sinC; vektor = arah+besar; dot untuk sudut",
+    "aplikasi: triangulasi & resultante gaya"
+   ],
+   "kesalahan_umum": [
+    "hukum sinus untuk semua kasus (SSA bisa 0/1/2 solusi); kosinus = Pythagoras biasa",
+    "vektor disamakan skalar"
+   ],
+   "aplikasi": [
+    "survei & navigasi darat",
+    "teknik & fisika"
+   ]
+  },
+  {
+   "rumpun": "05. Trigonometri Sferis",
+   "fakta_kunci": [
+    "sferis: sisi = sudut pusat; Napier untuk segitiga siku bola; hukum kosinus sferis",
+    "jarak lingkaran besar via haversine; azimuth & rute pelayaran",
+    "koordinat langit: altitude-azimuth vs RA-deklinasi"
+   ],
+   "kesalahan_umum": [
+    "hukum bidang dipakai di bola; jarak = garis lurus melalui bumi",
+    "kutub dianggap singularitas bukan artefak koordinat"
+   ],
+   "aplikasi": [
+    "penerbangan & pelayaran",
+    "astronomi & GIS"
+   ]
+  }
+ ],
+ "celah_opsional": [
+  {
+   "id": "C1",
+   "topik": "Analisis Fourier lanjut",
+   "status": "→ Calculus 06"
+  },
+  {
+   "id": "C2",
+   "topik": "Geodesi & kartografi matematis",
+   "status": "→ Geometri Modern / Ilmu Lingkungan"
+  }
+ ]
+}

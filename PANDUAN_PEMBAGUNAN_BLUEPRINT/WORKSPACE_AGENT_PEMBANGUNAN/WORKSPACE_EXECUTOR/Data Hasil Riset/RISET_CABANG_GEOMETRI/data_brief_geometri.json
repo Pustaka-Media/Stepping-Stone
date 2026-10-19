@@ -1,0 +1,446 @@
+{
+ "meta": {
+  "cabang": "Geometri",
+  "folder_tujuan": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Geometri/",
+  "tanggal": "2026-10-19",
+  "level_kunci": "S1 GLOBAL (KDP EN/ID) — dari Euclid ke modern",
+  "posisi": "Bahasa bentuk & ruang — aksiomatis → datar → analitik → ruang → transformasi → modern → olimpiade; penghubung ke Topologi & Aljabar",
+  "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 30 buku, 7 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+ },
+ "sumber": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-02-multivariable-calculus/",
+   "ambilan": "geometri analitik & vektor sebagai prasyarat kalkulus"
+  },
+  {
+   "id": "S2",
+   "url": "https://math.ui.ac.id/kurikulum/",
+   "ambilan": "UI Geometri I-II: Euclid, analitik, transformasi, bola"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.maa.org/press/books/geometry-revisited-coxeter",
+   "ambilan": "Coxeter: geometri datar klasik, inversi, proyeksi"
+  },
+  {
+   "id": "S4",
+   "url": "https://www.math.ugm.ac.id/geometri/",
+   "ambilan": "UGM: geometri Euclid, non-Euclid, diferensial pengantar"
+  },
+  {
+   "id": "S5",
+   "url": "https://artofproblemsolving.com/wiki/index.php/Geometry",
+   "ambilan": "AoPS: teknik olimpiade — power of point, homothety, barycentric"
+  }
+ ],
+ "peta_rumpun": [
+  {
+   "rumpun": "01. Fondasi & Aksioma",
+   "rentang": "01-03"
+  },
+  {
+   "rumpun": "02. Geometri Datar Klasik",
+   "rentang": "04-09"
+  },
+  {
+   "rumpun": "03. Geometri Analitik",
+   "rentang": "10-13"
+  },
+  {
+   "rumpun": "04. Geometri Ruang",
+   "rentang": "14-17"
+  },
+  {
+   "rumpun": "05. Transformasi, Inversi & Proyeksi",
+   "rentang": "18-21"
+  },
+  {
+   "rumpun": "06. Geometri Modern",
+   "rentang": "22-26"
+  },
+  {
+   "rumpun": "07. Terapan & Olimpiade",
+   "rentang": "27-30"
+  }
+ ],
+ "daftar_buku": [
+  {
+   "nn": "01",
+   "rumpun": "01. Fondasi & Aksioma",
+   "judul": "Bahasa dan Logika Geometri: Unsur Tak Terdefinisi, Definisi, Aksioma, dan Seni Pembuktian",
+   "fokus": "bahasa dan logika geometri: unsur tak terdefinisi, definisi, aksioma, dan seni pembuktian",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "02",
+   "rumpun": "01. Fondasi & Aksioma",
+   "judul": "Fondasi Aksiomatis Geometri Datar: Sistem Euclid–Hilbert dan Keabsahan Postulatnya",
+   "fokus": "fondasi aksiomatis geometri datar: sistem euclid–hilbert dan keabsahan postulatnya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "03",
+   "rumpun": "01. Fondasi & Aksioma",
+   "judul": "Geometri Netral dan Non-Euclid: Postulat Paralel serta Geometri Hiperbolik dan Elips",
+   "fokus": "geometri netral dan non-euclid: postulat paralel serta geometri hiperbolik dan elips",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "04",
+   "rumpun": "02. Geometri Datar Klasik",
+   "judul": "Garis, Sudut, dan Segi Banyak: Kesejajaran, Kepersisian, dan Struktur Poligon Euklides",
+   "fokus": "garis, sudut, dan segi banyak: kesejajaran, kepersisian, dan struktur poligon euklides",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "05",
+   "rumpun": "02. Geometri Datar Klasik",
+   "judul": "Segitiga Euklides: Kekongruenan, Kesebangunan, dan Garis-Garis Istimewa",
+   "fokus": "segitiga euklides: kekongruenan, kesebangunan, dan garis-garis istimewa",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "06",
+   "rumpun": "02. Geometri Datar Klasik",
+   "judul": "Lingkaran: Busur, Sudut Keliling, Tangen Bersama, dan Kuasa Lingkaran",
+   "fokus": "lingkaran: busur, sudut keliling, tangen bersama, dan kuasa lingkaran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "07",
+   "rumpun": "02. Geometri Datar Klasik",
+   "judul": "Teorema Klasik Geometri Murni: Menelaus, Ceva, Lingkaran Sembilan Titik, dan Garis Euler",
+   "fokus": "teorema klasik geometri murni: menelaus, ceva, lingkaran sembilan titik, dan garis euler",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "08",
+   "rumpun": "02. Geometri Datar Klasik",
+   "judul": "Konstruksi Klasik dan Lokus Geometris: Jangka-Penggaris, Masalah Apollonius, dan Lintasan Titik",
+   "fokus": "konstruksi klasik dan lokus geometris: jangka-penggaris, masalah apollonius, dan lintasan titik",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "09",
+   "rumpun": "02. Geometri Datar Klasik",
+   "judul": "Ukuran Geometri: Teorema Pythagoras–Heron, Prinsip Cavalieri, dan Metode Pengukuran Archimedes",
+   "fokus": "ukuran geometri: teorema pythagoras–heron, prinsip cavalieri, dan metode pengukuran archimedes",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "10",
+   "rumpun": "03. Geometri Analitik",
+   "judul": "Geometri Analitik Bidang: Garis, Lingkaran, dan Sistem Koordinat Kartesius",
+   "fokus": "geometri analitik bidang: garis, lingkaran, dan sistem koordinat kartesius",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "11",
+   "rumpun": "03. Geometri Analitik",
+   "judul": "Teori Konik: Parabola, Elips, dan Hiperbola dari Fokus hingga Asimtot",
+   "fokus": "teori konik: parabola, elips, dan hiperbola dari fokus hingga asimtot",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "12",
+   "rumpun": "03. Geometri Analitik",
+   "judul": "Kurva dalam Berbagai Sistem Koordinat: Polar, Parametrik, dan Konversi Kurva",
+   "fokus": "kurva dalam berbagai sistem koordinat: polar, parametrik, dan konversi kurva",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "13",
+   "rumpun": "03. Geometri Analitik",
+   "judul": "Koordinat Barycentrik dan Trilinear: Perangkat Lanjutan Analisis Geometri Segitiga",
+   "fokus": "koordinat barycentrik dan trilinear: perangkat lanjutan analisis geometri segitiga",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "14",
+   "rumpun": "04. Geometri Ruang",
+   "judul": "Geometri Ruang Tiga Dimensi: Garis, Bidang, dan Sudut Dihedral",
+   "fokus": "geometri ruang tiga dimensi: garis, bidang, dan sudut dihedral",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "15",
+   "rumpun": "04. Geometri Ruang",
+   "judul": "Pengukuran Bangun Ruang: Volume dan Luas Permukaan dari Prisma hingga Bola",
+   "fokus": "pengukuran bangun ruang: volume dan luas permukaan dari prisma hingga bola",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "16",
+   "rumpun": "04. Geometri Ruang",
+   "judul": "Bangun Ruang Reguler: Poliedron Platonik, Arkimedes, dan Kekongruenan Wajahnya",
+   "fokus": "bangun ruang reguler: poliedron platonik, arkimedes, dan kekongruenan wajahnya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "17",
+   "rumpun": "04. Geometri Ruang",
+   "judul": "Geometri Koordinat Ruang dan Vektor: Titik, Garis, Bidang, dan Jarak dalam Koordinat XYZ",
+   "fokus": "geometri koordinat ruang dan vektor: titik, garis, bidang, dan jarak dalam koordinat xyz",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "18",
+   "rumpun": "05. Transformasi, Inversi & Proyeksi",
+   "judul": "Transformasi Geometri Datar: Translasi, Refleksi, Rotasi, dan Dilatasi",
+   "fokus": "transformasi geometri datar: translasi, refleksi, rotasi, dan dilatasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "19",
+   "rumpun": "05. Transformasi, Inversi & Proyeksi",
+   "judul": "Simetri Bangun Datar: Grup Dihedral, Pengubinan Bidang, dan Kombinatorika Poligon",
+   "fokus": "simetri bangun datar: grup dihedral, pengubinan bidang, dan kombinatorika poligon",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "20",
+   "rumpun": "05. Transformasi, Inversi & Proyeksi",
+   "judul": "Geometri Afin dan Proyektif: Invarian, Perpotongan di Tak Hingga, dan Proyeksi Paralel",
+   "fokus": "geometri afin dan proyektif: invarian, perpotongan di tak hingga, dan proyeksi paralel",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "21",
+   "rumpun": "05. Transformasi, Inversi & Proyeksi",
+   "judul": "Inversi Lingkaran dan Geometri Möbius: Pengawetan Sudut, Lingkaran Ortogon, dan Penerapannya",
+   "fokus": "inversi lingkaran dan geometri möbius: pengawetan sudut, lingkaran ortogon, dan penerapannya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "22",
+   "rumpun": "06. Geometri Modern",
+   "judul": "Pengantar Geometri Diferensial: Kelengkungan Kurva, Kelengkungan Permukaan, dan Geodesik",
+   "fokus": "pengantar geometri diferensial: kelengkungan kurva, kelengkungan permukaan, dan geodesik",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "23",
+   "rumpun": "06. Geometri Modern",
+   "judul": "Geometri Diskrit dan Kombinatorial: Konfigurasi Titik-Garis, Packing Lingkaran, dan Triangulasi",
+   "fokus": "geometri diskrit dan kombinatorial: konfigurasi titik-garis, packing lingkaran, dan triangulasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "24",
+   "rumpun": "06. Geometri Modern",
+   "judul": "Geometri Cembung: Himpunan Konveks, Masalah Isoperimetrik, dan Geometri Ruang Euklides Modern",
+   "fokus": "geometri cembung: himpunan konveks, masalah isoperimetrik, dan geometri ruang euklides modern",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "25",
+   "rumpun": "06. Geometri Modern",
+   "judul": "Geometri Komputasi: Algoritma Jarak dan Interseksi, Segitigasi, dan Bentuk Konveks",
+   "fokus": "geometri komputasi: algoritma jarak dan interseksi, segitigasi, dan bentuk konveks",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "26",
+   "rumpun": "06. Geometri Modern",
+   "judul": "Geometri Fraktal: Dimensi Pecahan, Konstruksi Cantor–Sierpinski, dan Geometri Keserupaan Diri",
+   "fokus": "geometri fraktal: dimensi pecahan, konstruksi cantor–sierpinski, dan geometri keserupaan diri",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "27",
+   "rumpun": "07. Terapan & Olimpiade",
+   "judul": "Strategi Geometri Olimpiade: Kaidah Pembuktian dan Teorema Kunci untuk Soal Tingkat Lanjut",
+   "fokus": "strategi geometri olimpiade: kaidah pembuktian dan teorema kunci untuk soal tingkat lanjut",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "28",
+   "rumpun": "07. Terapan & Olimpiade",
+   "judul": "Geometri Perspektif dan Seni Rupa: Titik Hilang, Kedalaman Gambar, dan Estetika Visual",
+   "fokus": "geometri perspektif dan seni rupa: titik hilang, kedalaman gambar, dan estetika visual",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "29",
+   "rumpun": "07. Terapan & Olimpiade",
+   "judul": "Geometri Arsitektur dan Bangun Terapan: Proporsi, Struktur, dan Estetika Ruang",
+   "fokus": "geometri arsitektur dan bangun terapan: proporsi, struktur, dan estetika ruang",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "30",
+   "rumpun": "07. Terapan & Olimpiade",
+   "judul": "Simetri dan Pola Alam: Pengubinan, Rasio Emas, dan Geometri Fenomena Fisik",
+   "fokus": "simetri dan pola alam: pengubinan, rasio emas, dan geometri fenomena fisik",
+   "jejak_sumber": "langsung-kurikulum"
+  }
+ ],
+ "batas_antar_cabang": [
+  {
+   "arah": "ke Topologi",
+   "ketentuan": "sifat kontinu/homotopi → Topologi; Geometri fokus metrik & bentuk"
+  },
+  {
+   "arah": "ke Trigonometri",
+   "ketentuan": "ukur sudut & segitiga analitik = Trigonometri; Geometri memakai hasilnya"
+  },
+  {
+   "arah": "ke Calculus",
+   "ketentuan": "kurva diferensiabel & kelengkungan → Geometri diferensial (Rumpun 06), bukan kalkulus elementer"
+  },
+  {
+   "arah": "ke Aljabar",
+   "ketentuan": "grup transformasi sebagai penjelas simetri; bukti aljabar murni tetap di Aljabar"
+  }
+ ],
+ "terminologi_pilihan": [
+  "aksioma",
+  "definisi",
+  "teorema",
+  "garis",
+  "sudut",
+  "segitiga",
+  "lingkaran",
+  "segi banyak",
+  "transformasi",
+  "isometri",
+  "homoteti",
+  "inversi",
+  "proyeksi",
+  "koordinat",
+  "vektor",
+  "bola",
+  "hiperbolik",
+  "elips",
+  "proyektif",
+  "diferensial",
+  "olimpiade"
+ ],
+ "data_brief_per_rumpun": [
+  {
+   "rumpun": "01. Fondasi & Aksioma",
+   "fakta_kunci": [
+    "Euclid-Hilbert: unsur tak definisi (titik/garis/bidang) + aksioma insidensi-urutan-kongruensi",
+    "netral = tanpa postulat paralel; Euclid = netral + paralel; hiperbolik/elips = alternatif",
+    "bukti deduktif: dari aksioma ke teorema via logika"
+   ],
+   "kesalahan_umum": [
+    "aksioma dikira teorema yang perlu dibuktikan; paralel didalilkan tanpa cek independensi",
+    "bukti mengandalkan gambar, bukan argumen"
+   ],
+   "aplikasi": [
+    "fondasi berpikir deduktif",
+    "arsitektur & desain"
+   ]
+  },
+  {
+   "rumpun": "02. Geometri Datar Klasik",
+   "fakta_kunci": [
+    "kriteria kongruensi SSS/SAS/ASA; kemiripan AA; Pythagoras & kebalikannya",
+    "lingkaran: sudut pusat-keliling, kuasa titik, segiempat tali busur",
+    "luas via dekomposisi & postulat area"
+   ],
+   "kesalahan_umum": [
+    "sisi-sudut-sisi tertukar SSA (ambigu); kuasa titik = jarak ke pusat",
+    "luas dianggap selalu alas×tinggi tanpa cek alas"
+   ],
+   "aplikasi": [
+    "konstruksi & pertukangan",
+    "navigasi datar"
+   ]
+  },
+  {
+   "rumpun": "03. Geometri Analitik",
+   "fakta_kunci": [
+    "koordinat = jembatan aljabar-geometri; jarak = Pythagoras",
+    "irisan kerucut = potong kerucut ganda; persamaan umum Ax^2+...",
+    "vektor = arah+besar; dot/cross untuk sudut/luas"
+   ],
+   "kesalahan_umum": [
+    "persamaan garis y=mx+c selalu (lupa vertikal x=k)",
+    "dot = cross (skalar vs vektor)"
+   ],
+   "aplikasi": [
+    "grafika komputer",
+    "robot path"
+   ]
+  },
+  {
+   "rumpun": "04. Geometri Ruang",
+   "fakta_kunci": [
+    "kedudukan garis-bidang di ruang: sejajar, potong, bersilangan; sudut dihedral",
+    "bangun ruang: prisma, limas, tabung, kerucut, bola — volume via Cavalieri",
+    "koordinat ruang & persamaan bidang"
+   ],
+   "kesalahan_umum": [
+    "volume bola = luas lingkaran × tinggi",
+    "garis bersilangan dikira sejajar karena tak potong di gambar"
+   ],
+   "aplikasi": [
+    "arsitektur & 3D modeling",
+    "geodesi"
+   ]
+  },
+  {
+   "rumpun": "05. Transformasi, Inversi & Proyeksi",
+   "fakta_kunci": [
+    "isometri: translasi, rotasi, refleksi, glide; similaritas tambah dilatasi",
+    "inversi = refleksi terhadap lingkaran; proyeksi = bayangan sentral/sejajar",
+    "klasifikasi transformasi via matriks & invarian"
+   ],
+   "kesalahan_umum": [
+    "inversi = refleksi biasa; komposisi komutatif selalu",
+    "proyeksi mempertahankan jarak"
+   ],
+   "aplikasi": [
+    "animasi & vision",
+    "pemetaan"
+   ]
+  },
+  {
+   "rumpun": "06. Geometri Modern",
+   "fakta_kunci": [
+    "hiperbolik: jumlah sudut <180°; model Poincaré/Klein",
+    "proyektif: titik di tak hingga; dualitas titik-garis",
+    "diferensial: kelengkungan = laju belok; geodesik = lurus di permukaan"
+   ],
+   "kesalahan_umum": [
+    "non-Euclid = salah; proyektif = perspektif seni saja",
+    "kelengkungan dianggap turunan kedua biasa"
+   ],
+   "aplikasi": [
+    "relativitas & kosmologi",
+    "computer vision"
+   ]
+  },
+  {
+   "rumpun": "07. Terapan & Olimpiade",
+   "fakta_kunci": [
+    "power of point, homothety, spiral similarity = toolkit olimpiade",
+    "geometri komputasi: convex hull, nearest neighbor",
+    "geometri diskrit untuk optimasi"
+   ],
+   "kesalahan_umum": [
+    "pakai koordinat berat tanpa cek degenerasi; overkill trigonometri untuk sintetik murni"
+   ],
+   "aplikasi": [
+    "kompetisi IMO/OSN",
+    "GIS & game dev"
+   ]
+  }
+ ],
+ "celah_opsional": [
+  {
+   "id": "C1",
+   "topik": "Topologi aljabar lanjut",
+   "status": "→ Topologi 06-07"
+  },
+  {
+   "id": "C2",
+   "topik": "Geometri aljabar skema",
+   "status": "S2"
+  }
+ ]
+}

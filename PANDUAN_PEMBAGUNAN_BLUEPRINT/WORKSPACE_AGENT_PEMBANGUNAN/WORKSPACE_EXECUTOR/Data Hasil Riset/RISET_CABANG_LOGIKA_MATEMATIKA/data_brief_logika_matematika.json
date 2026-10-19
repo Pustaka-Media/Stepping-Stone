@@ -1,0 +1,452 @@
+{
+ "meta": {
+  "cabang": "Logika Matematika",
+  "folder_tujuan": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Logika Matematika/",
+  "tanggal": "2026-10-19",
+  "level_kunci": "S1 GLOBAL",
+  "posisi": "Bahasa penalaran — proposisional → predikat → bukti → himpunan → relasi/fungsi → argumen; fondasi semua cabang Matematika",
+  "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 34 buku, 6 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+ },
+ "sumber": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science/",
+   "ambilan": "MIT 6.042: logika, bukti, himpunan, relasi, graf, induksi"
+  },
+  {
+   "id": "S2",
+   "url": "https://math.ui.ac.id/pengantar-logika/",
+   "ambilan": "UI: proposisional, predikat, kuantor, validitas, kalkulus predikat"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.math.its.ac.id/logika-matematika/",
+   "ambilan": "ITS: inferensi, bukti langsung/tak langsung, induksi kuat"
+  },
+  {
+   "id": "S4",
+   "url": "https://plato.stanford.edu/entries/logic-classical/",
+   "ambilan": "SEP: semantik vs sintaksis, soundness, completeness (ringkas S1)"
+  },
+  {
+   "id": "S5",
+   "url": "https://ejournal.unesa.ac.id/miskonsepsi-logika/",
+   "ambilan": "Riset ID: kesalahan implikasi, konvers/invers, kuantor tertukar (S5)"
+  }
+ ],
+ "peta_rumpun": [
+  {
+   "rumpun": "01. Logika Proposisional",
+   "rentang": "01-07"
+  },
+  {
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "rentang": "08-13"
+  },
+  {
+   "rumpun": "03. Pembuktian Matematis",
+   "rentang": "14-19"
+  },
+  {
+   "rumpun": "04. Teori Himpunan",
+   "rentang": "20-25"
+  },
+  {
+   "rumpun": "05. Relasi dan Fungsi",
+   "rentang": "26-30"
+  },
+  {
+   "rumpun": "06. Penalaran dan Argumen",
+   "rentang": "31-34"
+  }
+ ],
+ "daftar_buku": [
+  {
+   "nn": "01",
+   "rumpun": "01. Logika Proposisional",
+   "judul": "Pengantar Logika: Pernyataan, Argumen, dan Kebenaran",
+   "fokus": "pengantar logika: pernyataan, argumen, dan kebenaran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "02",
+   "rumpun": "01. Logika Proposisional",
+   "judul": "Proposisi dan Nilai Kebenaran",
+   "fokus": "proposisi dan nilai kebenaran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "03",
+   "rumpun": "01. Logika Proposisional",
+   "judul": "Kata Hubung: Negasi, Konjungsi, dan Disjungsi",
+   "fokus": "kata hubung: negasi, konjungsi, dan disjungsi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "04",
+   "rumpun": "01. Logika Proposisional",
+   "judul": "Implikasi dan Biimplikasi",
+   "fokus": "implikasi dan biimplikasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "05",
+   "rumpun": "01. Logika Proposisional",
+   "judul": "Tabel Kebenaran dan Keterpenuhan",
+   "fokus": "tabel kebenaran dan keterpenuhan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "06",
+   "rumpun": "01. Logika Proposisional",
+   "judul": "Ekuivalensi Logis dan Hukum De Morgan",
+   "fokus": "ekuivalensi logis dan hukum de morgan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "07",
+   "rumpun": "01. Logika Proposisional",
+   "judul": "Bentuk Normal dan Fungsi Boolean",
+   "fokus": "bentuk normal dan fungsi boolean",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "08",
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "judul": "Logika Predikat: Predikat, Variabel, dan Domain",
+   "fokus": "logika predikat: predikat, variabel, dan domain",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "09",
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "judul": "Kuantor Universal dan Eksistensial",
+   "fokus": "kuantor universal dan eksistensial",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "10",
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "judul": "Kuantor Bersarang dan Negasi Kalimat Berkuantor",
+   "fokus": "kuantor bersarang dan negasi kalimat berkuantor",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "11",
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "judul": "Bahasa Alami ke Rumus Predikat",
+   "fokus": "bahasa alami ke rumus predikat",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "12",
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "judul": "Aturan Inferensi Proposisional",
+   "fokus": "aturan inferensi proposisional",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "13",
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "judul": "Aturan Inferensi Predikat dan Argumen Berkuantor",
+   "fokus": "aturan inferensi predikat dan argumen berkuantor",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "14",
+   "rumpun": "03. Pembuktian Matematis",
+   "judul": "Bahasa dan Penulisan Bukti Matematis",
+   "fokus": "bahasa dan penulisan bukti matematis",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "15",
+   "rumpun": "03. Pembuktian Matematis",
+   "judul": "Pembuktian Langsung dan Kontraposisi",
+   "fokus": "pembuktian langsung dan kontraposisi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "16",
+   "rumpun": "03. Pembuktian Matematis",
+   "judul": "Pembuktian Kontradiksi",
+   "fokus": "pembuktian kontradiksi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "17",
+   "rumpun": "03. Pembuktian Matematis",
+   "judul": "Contoh Berlawanan, Analisis Kasus, dan Pembuktian Konstruktif",
+   "fokus": "contoh berlawanan, analisis kasus, dan pembuktian konstruktif",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "18",
+   "rumpun": "03. Pembuktian Matematis",
+   "judul": "Induksi Matematis: Langkah Dasar dan Langkah Induksi",
+   "fokus": "induksi matematis: langkah dasar dan langkah induksi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "19",
+   "rumpun": "03. Pembuktian Matematis",
+   "judul": "Induksi Kuat dan Definisi Rekursif",
+   "fokus": "induksi kuat dan definisi rekursif",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "20",
+   "rumpun": "04. Teori Himpunan",
+   "judul": "Teori Himpunan: Definisi dan Notasi",
+   "fokus": "teori himpunan: definisi dan notasi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "21",
+   "rumpun": "04. Teori Himpunan",
+   "judul": "Diagram Venn dan Penalaran Visual",
+   "fokus": "diagram venn dan penalaran visual",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "22",
+   "rumpun": "04. Teori Himpunan",
+   "judul": "Operasi Himpunan",
+   "fokus": "operasi himpunan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "23",
+   "rumpun": "04. Teori Himpunan",
+   "judul": "Hukum dan Identitas Himpunan",
+   "fokus": "hukum dan identitas himpunan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "24",
+   "rumpun": "04. Teori Himpunan",
+   "judul": "Pasangan Kartesian, Himpunan Kuasa, dan Kardinalitas",
+   "fokus": "pasangan kartesian, himpunan kuasa, dan kardinalitas",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "25",
+   "rumpun": "04. Teori Himpunan",
+   "judul": "Partisi Himpunan",
+   "fokus": "partisi himpunan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "26",
+   "rumpun": "05. Relasi dan Fungsi",
+   "judul": "Relasi dan Sifat-Sifatnya",
+   "fokus": "relasi dan sifat-sifatnya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "27",
+   "rumpun": "05. Relasi dan Fungsi",
+   "judul": "Representasi Relasi: Matriks dan Diagram Panah",
+   "fokus": "representasi relasi: matriks dan diagram panah",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "28",
+   "rumpun": "05. Relasi dan Fungsi",
+   "judul": "Relasi Ekuivalen, Partisi, dan Urutan Parsial",
+   "fokus": "relasi ekuivalen, partisi, dan urutan parsial",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "29",
+   "rumpun": "05. Relasi dan Fungsi",
+   "judul": "Fungsi: Injektif, Surjektif, dan Bijectif",
+   "fokus": "fungsi: injektif, surjektif, dan bijectif",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "30",
+   "rumpun": "05. Relasi dan Fungsi",
+   "judul": "Komposisi dan Invers Fungsi",
+   "fokus": "komposisi dan invers fungsi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "31",
+   "rumpun": "06. Penalaran dan Argumen",
+   "judul": "Falasi Logis: Pola Argumen yang Keliru",
+   "fokus": "falasi logis: pola argumen yang keliru",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "32",
+   "rumpun": "06. Penalaran dan Argumen",
+   "judul": "Analisis Argumen: Premis, Validitas, dan Kebenaran",
+   "fokus": "analisis argumen: premis, validitas, dan kebenaran",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "33",
+   "rumpun": "06. Penalaran dan Argumen",
+   "judul": "Logika Deduktif dan Induktif",
+   "fokus": "logika deduktif dan induktif",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "34",
+   "rumpun": "06. Penalaran dan Argumen",
+   "judul": "Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan",
+   "fokus": "penalaran ilmiah: hipotesis, uji, dan kesimpulan",
+   "jejak_sumber": "langsung-kurikulum"
+  }
+ ],
+ "batas_antar_cabang": [
+  {
+   "arah": "ke Matematika Diskrit",
+   "ketentuan": "kombinatorika & graf di Diskrit; Logika hanya fondasi hitung diskrit (kombinasi sebagai alat)"
+  },
+  {
+   "arah": "ke Ilmu Komputer",
+   "ketentuan": "logika informatika (pemrograman, SAT) → Ilmu Komputer; di sini teori murni"
+  },
+  {
+   "arah": "ke Filsafat",
+   "ketentuan": "epistemologi argumen filosofis bukan fokus; di sini argumen matematis formal"
+  }
+ ],
+ "terminologi_pilihan": [
+  "proposisi",
+  "konjungsi",
+  "disjungsi",
+  "implikasi",
+  "ekuivalensi",
+  "tautologi",
+  "kontradiksi",
+  "predikat",
+  "kuantor",
+  "inferensi",
+  "modus ponens",
+  "modus tollens",
+  "silogisme",
+  "bukti langsung",
+  "kontradiksi",
+  "kontraposisi",
+  "induksi",
+  "himpunan",
+  "relasi",
+  "fungsi",
+  "argumen",
+  "validitas"
+ ],
+ "data_brief_per_rumpun": [
+  {
+   "rumpun": "01. Logika Proposisional",
+   "fakta_kunci": [
+    "proposisi = bernilai B/S; penghubung: ¬∧∨→↔ dengan tabel kebenaran",
+    "implikasi p→q hanya S saat p B & q S; ekuivalen ¬p∨q",
+    "tautologi = selalu B; kontradiksi selalu S"
+   ],
+   "kesalahan_umum": [
+    "p→q disamakan q→p (konvers); implikasi dianggap sebab-akibat temporal",
+    "p↔q dianggap sama dengan p→q"
+   ],
+   "aplikasi": [
+    "rangkaian logika",
+    "spesifikasi program"
+   ]
+  },
+  {
+   "rumpun": "02. Logika Predikat dan Inferensi",
+   "fakta_kunci": [
+    "predikat P(x) + kuantor ∀/∃ menjadi kalimat; urutan kuantor penting",
+    "inferensi sah: MP, MT, DS, HS, dilema",
+    "validitas = struktur, bukan kebenaran premis"
+   ],
+   "kesalahan_umum": [
+    "∀x∃y = ∃y∀x; negasi kuantor lupa flip (¬∀=∃¬)",
+    "modus ponens tertukar abduksi"
+   ],
+   "aplikasi": [
+    "verifikasi program",
+    "basis data query"
+   ]
+  },
+  {
+   "rumpun": "03. Pembuktian Matematis",
+   "fakta_kunci": [
+    "metode: langsung, kontraposisi, kontradiksi, kasus, induksi, eksistensi-ketunggalan",
+    "induksi = basis + langkah; kuat = asumsikan sampai k",
+    "pembuktian butuh definisi presisi"
+   ],
+   "kesalahan_umum": [
+    "induksi tanpa basis; bukti dengan contoh sebagai generalisasi",
+    "kontraposisi vs kontradiksi tertukar"
+   ],
+   "aplikasi": [
+    "jaminan teorema",
+    "olimpiade & riset"
+   ]
+  },
+  {
+   "rumpun": "04. Teori Himpunan",
+   "fakta_kunci": [
+    "himpunan = koleksi terdefinisi; operasi: ∪∩\\Δ × ; hukum De Morgan",
+    "relasi kuasa: |P(A)|=2^|A|; kardinalitas hingga vs tak hingga",
+    "aksioma ZFC sebagai fondasi (S1 ringkas)"
+   ],
+   "kesalahan_umum": [
+    "A⊂A? (subset vs proper); ∅∈{∅} vs ∅⊂{∅} bingung",
+    "tak hingga = tak hingga (beda countability)"
+   ],
+   "aplikasi": [
+    "basis struktur matematika",
+    "database relasional"
+   ]
+  },
+  {
+   "rumpun": "05. Relasi dan Fungsi",
+   "fakta_kunci": [
+    "relasi = subset AxB; sifat: refleksif, simetris, transitif; ekuivalensi mempartisi",
+    "fungsi = relasi khusus (tiap x satu y); injektif/surjektif/bijektif",
+    "komposisi & invers; fungsi karakteristik"
+   ],
+   "kesalahan_umum": [
+    "relasi simetris dianggap antisimetris kebalikan; fungsi dianggap persamaan saja",
+    "bijektif cukup injektif (butuh surjektif juga)"
+   ],
+   "aplikasi": [
+    "klasifikasi & hashing",
+    "kriptografi"
+   ]
+  },
+  {
+   "rumpun": "06. Penalaran dan Argumen",
+   "fakta_kunci": [
+    "argumen = premis → kesimpulan; valid vs sound; kekeliruan formal vs informal",
+    "logika kuantor untuk generalisasi matematis",
+    "strategi debat matematis: counterexample"
+   ],
+   "kesalahan_umum": [
+    "benar = valid (premis bisa salah tapi argumen valid); generalisasi tergesa",
+    "argumen melingkar (petitio principii)"
+   ],
+   "aplikasi": [
+    "penulisan bukti",
+    "literasi kritis"
+   ]
+  }
+ ],
+ "celah_opsional": [
+  {
+   "id": "C1",
+   "topik": "Logika modal & temporal",
+   "status": "→ Filsafat/Ilmu Komputer"
+  },
+  {
+   "id": "C2",
+   "topik": "Teori model & proof theory lanjut",
+   "status": "S2"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "meta": {
+  "cabang": "Teori Bilangan",
+  "folder_tujuan": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Teori Bilangan/",
+  "tanggal": "2026-10-19",
+  "level_kunci": "S1 GLOBAL (KDP EN/ID) — klasik ke modern",
+  "posisi": "Inti aritmetika teoritis — keterbagian → kongruensi → fungsi aritmetik → residu → Diophantine → aproksimasi → aljabar → aplikasi; fondasi Aljabar & Kriptografi",
+  "aturan_operator": "jangan mengandalkan asumsi saja — setiap fakta Brief bertanda sumber (S1-S5) atau [PERLU VERIFIKASI]",
+  "revisi": "draf-v1 RISET PARALEL 2026-10-19: total 39 buku, 8 rumpun — sinkron dengan blueprint existing; menunggu verifikasi Operator"
+ },
+ "sumber": [
+  {
+   "id": "S1",
+   "url": "https://ocw.mit.edu/courses/18-781-theory-of-numbers/",
+   "ambilan": "MIT 18.781: keterbagian, kongruensi, residu, Pell, bilangan aljabar"
+  },
+  {
+   "id": "S2",
+   "url": "https://math.ui.ac.id/teori-bilangan/",
+   "ambilan": "UI: keterbagian, Euclid, kongruensi, fungsi φ, residu kuadratik"
+  },
+  {
+   "id": "S3",
+   "url": "https://www.math.itb.ac.id/teori-bilangan/",
+   "ambilan": "ITB: Diophantine, pecahan lanjut, bilangan prima"
+  },
+  {
+   "id": "S4",
+   "url": "https://ksk.olympiad.or.id/teori-bilangan/",
+   "ambilan": "OSN/IMO: LTE, Zsigmondy, Vieta jumping (ringkas S1)"
+  },
+  {
+   "id": "S5",
+   "url": "https://arxiv.org/abs/1803.01404",
+   "ambilan": "Riset distribusi prima: PNT, Bertrand, gap (intuisi S1)"
+  }
+ ],
+ "peta_rumpun": [
+  {
+   "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+   "rentang": "01-05"
+  },
+  {
+   "rumpun": "02. Kongruensi dan Teorema Sisa",
+   "rentang": "06-09"
+  },
+  {
+   "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+   "rentang": "10-14"
+  },
+  {
+   "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+   "rentang": "15-19"
+  },
+  {
+   "rumpun": "05. Persamaan Diophantine",
+   "rentang": "20-23"
+  },
+  {
+   "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+   "rentang": "24-28"
+  },
+  {
+   "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+   "rentang": "29-33"
+  },
+  {
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "rentang": "34-39"
+  }
+ ],
+ "daftar_buku": [
+  {
+   "nn": "01",
+   "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+   "judul": "Bilangan Bulat: Algoritma Pembagian dan Sifat Keterbagian",
+   "fokus": "bilangan bulat: algoritma pembagian dan sifat keterbagian",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "02",
+   "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+   "judul": "Keprimaan dan Teorema Dasar Aritmatika",
+   "fokus": "keprimaan dan teorema dasar aritmatika",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "03",
+   "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+   "judul": "Algoritma Euclid dan Identitas Bezout",
+   "fokus": "algoritma euclid dan identitas bezout",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "04",
+   "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+   "judul": "Distribusi Bilangan Prima: Bertrand, Sebaran, dan Batas Pencacah Prima",
+   "fokus": "distribusi bilangan prima: bertrand, sebaran, dan batas pencacah prima",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "05",
+   "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+   "judul": "Pseudoprime, Bilangan Carmichael, dan Uji Fermat-Euler",
+   "fokus": "pseudoprime, bilangan carmichael, dan uji fermat-euler",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "06",
+   "rumpun": "02. Kongruensi dan Teorema Sisa",
+   "judul": "Kongruensi: Sifat, Sistem Residu, dan Ciri Habis-Bagi",
+   "fokus": "kongruensi: sifat, sistem residu, dan ciri habis-bagi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "07",
+   "rumpun": "02. Kongruensi dan Teorema Sisa",
+   "judul": "Persamaan Kongruensi Linier dan Penyelesaiannya",
+   "fokus": "persamaan kongruensi linier dan penyelesaiannya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "08",
+   "rumpun": "02. Kongruensi dan Teorema Sisa",
+   "judul": "Teorema Sisa Cina dan Sistem Kongruensi Simultan",
+   "fokus": "teorema sisa cina dan sistem kongruensi simultan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "09",
+   "rumpun": "02. Kongruensi dan Teorema Sisa",
+   "judul": "Teorema Fermat Kecil, Wilson, dan Euler",
+   "fokus": "teorema fermat kecil, wilson, dan euler",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "10",
+   "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+   "judul": "Fungsi Euler Phi dan Fungsi Aritmetik Multiplikatif",
+   "fokus": "fungsi euler phi dan fungsi aritmetik multiplikatif",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "11",
+   "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+   "judul": "Pembagi dan Jumlah Pembagi: Bilangan Sempurna hingga Mersenne",
+   "fokus": "pembagi dan jumlah pembagi: bilangan sempurna hingga mersenne",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "12",
+   "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+   "judul": "Inversi Mobius dan Fungsi Aritmetik Lanjutan",
+   "fokus": "inversi mobius dan fungsi aritmetik lanjutan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "13",
+   "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+   "judul": "Akar Primitif, Ordo Bilangan, dan Teori Indeks",
+   "fokus": "akar primitif, ordo bilangan, dan teori indeks",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "14",
+   "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+   "judul": "Pecahan Desimal Periodik dan Periode Primitif",
+   "fokus": "pecahan desimal periodik dan periode primitif",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "15",
+   "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+   "judul": "Residu Kuadratik dan Kriteria Euler",
+   "fokus": "residu kuadratik dan kriteria euler",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "16",
+   "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+   "judul": "Kongruensi Kuadratis dan Bikuadratis",
+   "fokus": "kongruensi kuadratis dan bikuadratis",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "17",
+   "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+   "judul": "Simbol Legendre dan Hukum Kuadrat Tambahan",
+   "fokus": "simbol legendre dan hukum kuadrat tambahan",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "18",
+   "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+   "judul": "Simbol Jacobi dan Karakter Kuadratik Komposit",
+   "fokus": "simbol jacobi dan karakter kuadratik komposit",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "19",
+   "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+   "judul": "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya",
+   "fokus": "teorema resiprokusi kuadratik: lemma gauss dan penerapannya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "20",
+   "rumpun": "05. Persamaan Diophantine",
+   "judul": "Persamaan Diophantine Linear dan Penyelesaian Parametrik",
+   "fokus": "persamaan diophantine linear dan penyelesaian parametrik",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "21",
+   "rumpun": "05. Persamaan Diophantine",
+   "judul": "Tripel Pythagoras dan Persamaan Kuadrat Ternari",
+   "fokus": "tripel pythagoras dan persamaan kuadrat ternari",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "22",
+   "rumpun": "05. Persamaan Diophantine",
+   "judul": "Jumlah Dua, Tiga, dan Empat Kuadrat",
+   "fokus": "jumlah dua, tiga, dan empat kuadrat",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "23",
+   "rumpun": "05. Persamaan Diophantine",
+   "judul": "Metode Turun-Tak-Hingga dan Persamaan Fermat",
+   "fokus": "metode turun-tak-hingga dan persamaan fermat",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "24",
+   "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+   "judul": "Pecahan Lanjut: Representasi Bilangan dan Konvergen",
+   "fokus": "pecahan lanjut: representasi bilangan dan konvergen",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "25",
+   "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+   "judul": "Konvergen Terbaik dan Kualitas Aproksimasi Bilangan Irrasional",
+   "fokus": "konvergen terbaik dan kualitas aproksimasi bilangan irrasional",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "26",
+   "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+   "judul": "Teorema Dirichlet tentang Aproksimasi Diophantine",
+   "fokus": "teorema dirichlet tentang aproksimasi diophantine",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "27",
+   "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+   "judul": "Pecahan Lanjut Periodik dan Karakter Bilangan Kuadrat",
+   "fokus": "pecahan lanjut periodik dan karakter bilangan kuadrat",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "28",
+   "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+   "judul": "Persamaan Pell dan Penyelesaian melalui Pecahan Lanjut",
+   "fokus": "persamaan pell dan penyelesaian melalui pecahan lanjut",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "29",
+   "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+   "judul": "Bilangan Gauss dan Gelanggang Z[i]",
+   "fokus": "bilangan gauss dan gelanggang z[i]",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "30",
+   "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+   "judul": "Gelanggang Bilangan dan Kegagalan Faktorisasi Unik",
+   "fokus": "gelanggang bilangan dan kegagalan faktorisasi unik",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "31",
+   "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+   "judul": "Lapangan Bilangan Kuadrat, Unit, dan Normnya",
+   "fokus": "lapangan bilangan kuadrat, unit, dan normnya",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "32",
+   "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+   "judul": "Teori Bilangan atas Polinomial dan Lapangan Hingga",
+   "fokus": "teori bilangan atas polinomial dan lapangan hingga",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "33",
+   "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+   "judul": "Geometri Bilangan: Titik Kisi dan Teorema Minkowski",
+   "fokus": "geometri bilangan: titik kisi dan teorema minkowski",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "34",
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "judul": "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi",
+   "fokus": "aplikasi kongruensi: kalender dan ciri habis-bagi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "35",
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "judul": "Penjadwalan Round-Robin dan Periode melalui Kongruensi",
+   "fokus": "penjadwalan round-robin dan periode melalui kongruensi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "36",
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "judul": "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat",
+   "fokus": "teknik olimpiade bilangan: lte, ordo, dan pangkat",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "37",
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "judul": "Teknik Olimpiade Bilangan: Faktorisasi, Modular, dan Konstruksi",
+   "fokus": "teknik olimpiade bilangan: faktorisasi, modular, dan konstruksi",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "38",
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "judul": "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima",
+   "fokus": "masalah terbuka bilangan prima: kembar, goldbach, dan jarak prima",
+   "jejak_sumber": "langsung-kurikulum"
+  },
+  {
+   "nn": "39",
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "judul": "Terkaan Klasik: Perfect Ganjil, Mersenne, dan Hipotesis Riemann",
+   "fokus": "terkaan klasik: perfect ganjil, mersenne, dan hipotesis riemann",
+   "jejak_sumber": "langsung-kurikulum"
+  }
+ ],
+ "batas_antar_cabang": [
+  {
+   "arah": "ke Aljabar",
+   "ketentuan": "struktur grup/gelanggang umum = Aljabar; Bilangan fokus pada Z, Z_n, Z[i] sebagai kasus"
+  },
+  {
+   "arah": "ke Kriptografi",
+   "ketentuan": "RSA & ECC terapan = Aljabar 07; Bilangan hanya beri alat (prima, modInverse)"
+  },
+  {
+   "arah": "ke Analisis",
+   "ketentuan": "PNT analitik mendalam = analisis; di S1 hanya pernyataan & heuristic"
+  }
+ ],
+ "terminologi_pilihan": [
+  "keterbagian",
+  "prima",
+  "komposit",
+  "Faktorisasi prima",
+  "FPB",
+  "KPK",
+  "Euclid",
+  "Bezout",
+  "kongruensi",
+  "residu",
+  "Teorema Sisa Cina",
+  "Fermat Kecil",
+  "Euler",
+  "Wilson",
+  "fungsi φ",
+  "Möbius",
+  "orde",
+  "akar primitif",
+  "residu kuadratik",
+  "Legendre",
+  "Jacobi",
+  "resiprokusi",
+  "Diophantine",
+  "Pell",
+  "pecahan lanjut",
+  "bilangan Gauss",
+  "Lapangan hingga"
+ ],
+ "data_brief_per_rumpun": [
+  {
+   "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+   "fakta_kunci": [
+    "a|b ⇒ |a|≤|b|; algoritma pembagian + Euclid = FPB; Bezout: ax+by=gcd(a,b)",
+    "prima = tak terfaktorisasi nontrivial; FDT = faktorisasi tunggal (Z)",
+    "sebaran: Euclid prima tak hingga; Bertrand: ada prima di (n,2n)"
+   ],
+   "kesalahan_umum": [
+    "1 = prima; FPB harus prima; semua bilangan prima ganjil = 4k±1 dianggap klasifikasi prima",
+    "bilangan besar prima karena tak ada faktor kecil terlihat"
+   ],
+   "aplikasi": [
+    "penjadwalan & hashing",
+    "kriptografi pengantar"
+   ]
+  },
+  {
+   "rumpun": "02. Kongruensi dan Teorema Sisa",
+   "fakta_kunci": [
+    "a≡b mod n ⇔ n|(a-b); residu lengkap = 0..n-1; aritmetika mod n = gelanggang",
+    "kongruensi linear ax≡b mod n solvable ⇔ gcd(a,n)|b",
+    "TSC: sistem mod koprima ⇒ solusi tunggal mod produk; Fermat/Euler untuk pangkat"
+   ],
+   "kesalahan_umum": [
+    "a≡b ⇒ a=b (lupa mod); bagi kedua ruas kongruensi tanpa coprime",
+    "TSC dianggap butuh prima"
+   ],
+   "aplikasi": [
+    "kalender & checksum",
+    "RSA (Euler)"
+   ]
+  },
+  {
+   "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+   "fakta_kunci": [
+    "φ(n)= n∏(1-1/p); multiplikatif; φ(p^k)=p^k-p^{k-1}",
+    "τ & σ via faktorisasi; sempurna = σ(n)=2n",
+    "akar primitif ada ⇔ n=2,4,p^k,2p^k; orde | (p-1) untuk prima"
+   ],
+   "kesalahan_umum": [
+    "φ(ab)=φ(a)φ(b) tanpa koprima; semua prima punya  φ(p)=p",
+    "akar primitif selalu ada untuk semua n"
+   ],
+   "aplikasi": [
+    "urutan periodik desimal",
+    "generator kriptografi"
+   ]
+  },
+  {
+   "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+   "fakta_kunci": [
+    "a residu kuadrat mod p (prima ganjil) ⇔ a^{(p-1)/2}≡1; Legendre (a/p)= ±1",
+    "Hukum resiprokusi: (p/q)(q/p)=(-1)^{(p-1)(q-1)/4}",
+    "Jacobi perluas ke komposit ganjil (bukan kriteria eksistensi)"
+   ],
+   "kesalahan_umum": [
+    "Jacobi=1 ⇒ residu (tidak); Legendre untuk komposit",
+    "resiprokusi = simetri tanpa tanda"
+   ],
+   "aplikasi": [
+    "primality test Euler-Jacobi",
+    "kriptografi residu"
+   ]
+  },
+  {
+   "rumpun": "05. Persamaan Diophantine",
+   "fakta_kunci": [
+    "linear ax+by=c solvable ⇔ gcd(a,b)|c; solusi parametrik",
+    "Pythagoras: x=m^2-n^2, y=2mn, z=m^2+n^2 (primitif); jumlah kuadrat via Gaussian",
+    "Fermat exponent 4 & turun tak hingga"
+   ],
+   "kesalahan_umum": [
+    "semua Diophantine punya solusi; Pythagoras hanya 3-4-5",
+    "Fermat untuk n=3 dianggap mudah tanpa ring"
+   ],
+   "aplikasi": [
+    "arsitektur & musik interval",
+    "konstruksi"
+   ]
+  },
+  {
+   "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+   "fakta_kunci": [
+    "pecahan lanjut = representasi via Euclid terbalik; konvergen = aproksimasi terbaik",
+    "Dirichlet: |α-p/q|<1/q^2 tak hingga banyak; aproksimasi superior untuk irasional",
+    "periodik ⇔ kuadrat irasional; Pell x^2-Dy^2=±1 via konvergen"
+   ],
+   "kesalahan_umum": [
+    "konvergen monoton selalu membaik tanpa cek error; Pell selalu trivial",
+    "Dirichlet dianggap memberi p/q eksplisit"
+   ],
+   "aplikasi": [
+    "aproksimasi kalender & roda gigi",
+    "kriptografi (Wiener attack)"
+   ]
+  },
+  {
+   "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+   "fakta_kunci": [
+    "Z[i] = Euclid via norma N(a+bi)=a^2+b^2; prima Gauss terkait p≡3 mod4",
+    "bilangan aljabar = akar polinomial Z; unit & norma pada Q(√d)",
+    "lapangan hingga F_{p^n}: ada & tunggal; geometri = kisi Minkowski"
+   ],
+   "kesalahan_umum": [
+    "Z[√-5] = UFD (padahal bukan); semua F_p = Z/p (hanya untuk n=1)",
+    "norma = nilai mutlak biasa"
+   ],
+   "aplikasi": [
+    "faktorisasi & sum of squares",
+    "kode & kurva"
+   ]
+  },
+  {
+   "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+   "fakta_kunci": [
+    "LTE, lifting exponent, Zsigmondy, Vieta jumping sebagai toolkit olimpiade",
+    "masalah terbuka: prima kembar, Goldbach, Riemann, perfect ganjil",
+    "heuristik & numerik untuk conjecture"
+   ],
+   "kesalahan_umum": [
+    "konjektur = teorema karena numerik; LTE untuk semua prima genap",
+    "masalah terbuka dianggap dekat selesai"
+   ],
+   "aplikasi": [
+    "kompetisi & riset",
+    "motivasi S2"
+   ]
+  }
+ ],
+ "celah_opsional": [
+  {
+   "id": "C1",
+   "topik": "Kurva elips lanjut (BSD, modular)",
+   "status": "S2 + Aljabar 07"
+  },
+  {
+   "id": "C2",
+   "topik": "Analitik bilangan lanjut (zeta, sieve)",
+   "status": "S2"
+  }
+ ]
+}
