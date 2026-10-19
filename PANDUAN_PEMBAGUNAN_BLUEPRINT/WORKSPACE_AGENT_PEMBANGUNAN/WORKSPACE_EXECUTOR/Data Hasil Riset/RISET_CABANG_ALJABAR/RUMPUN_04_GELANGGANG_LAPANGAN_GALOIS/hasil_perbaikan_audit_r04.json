@@ -1,0 +1,36 @@
+{
+  "status": "PASS_LOKAL_MENUNGGU_AUDITOR",
+  "temuan": [
+    "R04-L1-01",
+    "R04-L1-02",
+    "R04-L2-01",
+    "R04-L2-02",
+    "R04-L2-03",
+    "R04-L2-04",
+    "R04-L2-05"
+  ],
+  "nilai_historis_lama_tetap": true,
+  "pola_poin": {
+    "4": 20,
+    "3": 171,
+    "5": 4
+  },
+  "terminal_tanpa_rujukan_masuk": [
+    "B17-06E",
+    "B17-08E",
+    "B17-09A",
+    "B17-13C",
+    "B17-13D",
+    "B17-17E",
+    "B18-01E",
+    "B18-06C",
+    "B18-06E",
+    "B18-07C",
+    "B18-14E",
+    "B18-16E",
+    "B18-17C",
+    "B18-17E",
+    "B18-19E"
+  ],
+  "batas": "Graf menghitung semua ID eksplisit, termasuk yang menyatakan perbandingan atau bukan prasyarat; bukan bukti dependensi semantik. Terminal diperiksa peran mandirinya; penilaian ulang Auditor tetap diperlukan. Pembuka Tujuan tetap seragam. Export identik dengan spec menggunakan metadata seed; hanya idempotensi, bukan jalur independen. Buku19–22 tetap belum dibangun."
+}

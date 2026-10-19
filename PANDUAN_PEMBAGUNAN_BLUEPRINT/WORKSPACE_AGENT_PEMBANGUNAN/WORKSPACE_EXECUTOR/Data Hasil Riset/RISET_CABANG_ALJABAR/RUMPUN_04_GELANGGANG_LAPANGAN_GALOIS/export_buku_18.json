@@ -311,7 +311,7 @@
             "Rumus & prosedur": "Hitung satu pasangan pembeda pada setiap map.",
             "Contoh & latihan": "Untuk transpose M2(Q), gunakan E12,E21 dan bandingkan E11 dengan E22.",
             "Batas & asumsi": "Tidak membahas opposite ring; cukup diagnosis homomorfisme biasa.",
-            "Keterkaitan": "Alat: B18-01A dan B17-10B; dipakai verifikasi first iso B18-11C."
+            "Keterkaitan": "Menutup Bab homomorfisme sebagai uji mandiri dua pelestarian, memakai B18-01A dan B17-10B. Tidak menjadi lemma pembuktian first iso."
           }
         }
       ]
@@ -346,7 +346,7 @@
             "Rumus & prosedur": "Tuliskan domain tiap variabel sebelum menyelesaikan persamaan φ(r)=0.",
             "Contoh & latihan": "Untuk Z→Z8,k↦[k], ker=8Z; image berupa kelas residu.",
             "Batas & asumsi": "Homomorfisme umum; tidak mencari preimage1_S.",
-            "Keterkaitan": "Alat: B18-01B; dipakai B18-02B–D."
+            "Keterkaitan": "Alat: B18-01B; dipakai B18-02B, B18-02C, B18-02D."
           }
         },
         {
@@ -400,7 +400,7 @@
             "Rumus & prosedur": "Jika φ(a)=φ(b), petakan a−b; jika kernel trivial maka a=b.",
             "Contoh & latihan": "Bandingkan inklusi Z→Q dengan reduksi Z→Z8.",
             "Batas & asumsi": "Tidak perlu ring finite atau φ unital.",
-            "Keterkaitan": "Alat: B18-02A/B dan B17-02B; dipakai B18-11D."
+            "Keterkaitan": "Alat: B18-02A, B18-02B dan B17-02B; dipakai B18-11D."
           }
         },
         {
@@ -413,12 +413,12 @@
           "source_line": 12,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan φ(a)=φ(b) iff a−b∈kerφ dan menyatakan fiber nonempty sebagai coset.",
-            "Poin bahasan": "• Equality image; • Selisih kernel; • Bentuk fiber. Rujukan: R04-S01.",
+            "Poin bahasan": "• Equality image; • Selisih kernel; • Bentuk fiber; • Kasus fiber kosong di luar image. Rujukan: R04-S01.",
             "Definisi & notasi": "Jika φ(r)=s, φ⁻¹({s})=r+kerφ; fiber kosong bila s di luar image.",
             "Rumus & prosedur": "Buktikan dua inclusion dengan memetakan selisih.",
             "Contoh & latihan": "Untuk Z→Z8, fiber kelas3 ialah3+8Z; bandingkan fiber(1,0) untuk map diagonal k↦(k,k) ke Z².",
             "Batas & asumsi": "Notasi inverse-image bukan invers peta; ring target image proper boleh terjadi.",
-            "Keterkaitan": "Alat: B18-02B/D dan koset Buku12; dipakai quotient B18-08B."
+            "Keterkaitan": "Alat: B18-02B, B18-02D dan koset Buku12; dipakai quotient B18-08B."
           }
         }
       ]
@@ -453,7 +453,7 @@
             "Rumus & prosedur": "Ambil u=φ(a),v=φ(b); u−v=φ(a−b),uv=φ(ab).",
             "Contoh & latihan": "Inklusi Z→Q mempunyai image Z yang proper di Q.",
             "Batas & asumsi": "Tidak menganggap φ surjektif; satuan image mengikuti B18-01C.",
-            "Keterkaitan": "Alat: B18-01A/B dan B17-15A; dipakai B18-11A."
+            "Keterkaitan": "Alat: B18-01A, B18-01B dan B17-15A; dipakai B18-11A."
           }
         },
         {
@@ -502,12 +502,12 @@
           "source_line": 17,
           "brief": {
             "Tujuan": "Pembaca mampu memberikan tandingan image ideal di codomain lalu membuktikan hasil ketika peta surjektif.",
-            "Poin bahasan": "• Tandingan inklusi; • Mengangkat multiplier; • Dua absorpsi. Rujukan: R04-S01.",
+            "Poin bahasan": "• Tandingan inklusi; • Mengangkat multiplier; • Dua absorpsi; • Ideal image relatif subring imφ. Rujukan: R04-S01.",
             "Definisi & notasi": "Jika I ideal R dan φ onto S, φ(I) ideal S; tanpa onto hanya dijamin ideal imφ.",
             "Rumus & prosedur": "Untuk s∈S pilih r dengan φ(r)=s; sφ(i)=φ(ri) dan sebaliknya.",
             "Contoh & latihan": "Inklusi Z→Q membawa ideal2Z ke2Z yang bukan ideal Q sebab(1/2)·2=1∉2Z.",
             "Batas & asumsi": "Ring umum; surjektivitas disebut tepat pada pemilihan preimage multiplier.",
-            "Keterkaitan": "Alat: B18-02C dan B18-03A; dipakai B18-14C."
+            "Keterkaitan": "Gunakan B18-02C untuk pola dua absorpsi dan B18-01A untuk memetakan product. Surjektivitas menyediakan preimage multiplier codomain; hasil ini dipakai B18-14C ketika projection onto."
           }
         },
         {
@@ -740,7 +740,7 @@
             "Rumus & prosedur": "Hitung bentuk intersection lalu uji kedua sisi secara mandiri.",
             "Contoh & latihan": "Latihan: uji E11E12 dan simpulkan kegagalan sisi lain.",
             "Batas & asumsi": "Irisan dua ideal dua sisi tetap ideal, tetapi L,J di sini bukan dua sisi.",
-            "Keterkaitan": "Alat: B18-05A/B dan B17-04D; dipakai operasi ideal B18-07A."
+            "Keterkaitan": "Alat: B18-05A, B18-05B dan B17-04D; dipakai operasi ideal B18-07A."
           }
         },
         {
@@ -753,7 +753,7 @@
           "source_line": 31,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan ideal nonzero M2(Q) harus seluruh ring memakai matrix units dan koefisien nonzero.",
-            "Poin bahasan": "• Memilih entri; • Mengisolasi matrix unit; • Menghasilkan satuan. Rujukan: R04-S01.",
+            "Poin bahasan": "• Memilih entri; • Mengisolasi matrix unit; • Menghasilkan satuan; • Normalisasi entri dengan scalar inverse; • Kontras dengan ideal satu sisi proper. Rujukan: R04-S01.",
             "Definisi & notasi": "Jika A∈I mempunyai aij≠0, Eki A Ejl=aij Ekl∈I untuk semua k,l.",
             "Rumus & prosedur": "Kalikan oleh scalar aij⁻¹I2 agar Ekl∈I; jumlah E11+E22=I2.",
             "Contoh & latihan": "Ambil A=[0,2;0,0] sebagai ilustrasi proses sebelum proof umum.",
@@ -832,7 +832,7 @@
             "Rumus & prosedur": "Absorpsi kiri/kanan terserap koefisien; gunakan a=1a1.",
             "Contoh & latihan": "Di M2(Q), ideal dua sisi dibangkitkan E12 ialah seluruh ring; temukan E11,E22.",
             "Batas & asumsi": "Ring ber-1 diperlukan untuk formula ini memuat a langsung.",
-            "Keterkaitan": "Alat: B18-05E dan B18-04A; dipakai sum/product B18-07D."
+            "Keterkaitan": "Latihan mandiri formula generator dua sisi memakai B18-05E dan B18-04A; operasi product ideal B18-07D mempunyai proof closure sendiri, bukan memakai formula principal ini."
           }
         },
         {
@@ -851,7 +851,7 @@
             "Rumus & prosedur": "Jika f=xg konstanta nol; sebaliknya geser koefisien f yang a0=0.",
             "Contoh & latihan": "Di F3[x], x³+2x∈(x), tetapi1+x∉(x).",
             "Batas & asumsi": "Tidak memakai theorem isomorfisme dulu; bukti koefisien langsung.",
-            "Keterkaitan": "Alat: B17-14A/C dan B18-06A; dipakai B18-12A."
+            "Keterkaitan": "Alat: B17-14A, B17-14C dan B18-06A; dipakai B18-12A."
           }
         },
         {
@@ -870,7 +870,7 @@
             "Rumus & prosedur": "Untuk ideal gunakan(1/2)·2=1; untuk subring gunakan kombinasi kata integer.",
             "Contoh & latihan": "Jelaskan mengapa menambahkan multiplier arbitrary Q mengubah hasil drastis.",
             "Batas & asumsi": "Konvensi pembangkitan subring umum B17 tetap; versi unital berbeda lagi.",
-            "Keterkaitan": "Alat: B17-16C/D dan B18-04D; dipakai quotient B18-09F."
+            "Keterkaitan": "Menutup Bab pembangkitan dengan perbandingan mandiri subring dan ideal, memakai B17-16C, B17-16D dan B18-04D. Kegagalan quotient B18-09F memiliki saksi tersendiri."
           }
         }
       ]
@@ -941,7 +941,7 @@
             "Rumus & prosedur": "Dua unsur berada dalam satu anggota lebih besar; absorpsi memakai anggota pemilik.",
             "Contoh & latihan": "Di Z, union(2)∪(3) bukan ideal karena2+3=5 di luar keduanya.",
             "Batas & asumsi": "Tidak memakai Zorn atau existence maximal di sini.",
-            "Keterkaitan": "Alat: B18-04A dan B17-16B; dipakai batas theorem maximal B18-18E."
+            "Keterkaitan": "Uji mandiri syarat berantai memakai B18-04A dan B17-16B. Tidak menjadi lemma existence maximal; theorem tersebut tidak dibuktikan pada ronde ini."
           }
         },
         {
@@ -972,7 +972,7 @@
           "source_line": 43,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan IJ⊆I∩J dan memperoleh equality pada kasus komutatif comaximal.",
-            "Poin bahasan": "• Absorpsi tiap faktor; • Jumlah finite; • Dekomposisi satuan. Rujukan: R04-S01.",
+            "Poin bahasan": "• Absorpsi tiap faktor; • Jumlah finite; • Dekomposisi satuan; • Syarat tambahan equality product dan intersection. Rujukan: R04-S01.",
             "Definisi & notasi": "Selalu IJ⊆I∩J; jika R komutatif ber-1 dan I+J=R maka IJ=I∩J.",
             "Rumus & prosedur": "Untuk x∈I∩J pilih u∈I,v∈J,u+v=1; x=xu+xv∈IJ.",
             "Contoh & latihan": "Di Z,(3)∩(5)=(15) tetapi(4)∩(6)≠(24).",
@@ -1115,12 +1115,12 @@
           "source_line": 51,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan perubahan dua wakil menambah elemen I pada hasil product.",
-            "Poin bahasan": "• Ekspansi dua perubahan; • Tiga suku koreksi; • Dua absorpsi. Rujukan: R04-S01.",
+            "Poin bahasan": "• Ekspansi dua perubahan; • Tiga suku koreksi; • Dua absorpsi; • Kegagalan bila hanya satu absorpsi tersedia. Rujukan: R04-S01.",
             "Definisi & notasi": "Jika I ideal dua sisi dan r′=r+i,s′=s+j, r′s′−rs=rj+is+ij∈I.",
             "Rumus & prosedur": "Identifikasi absorpsi untuk tiap suku; simpulkan kelas product sama.",
             "Contoh & latihan": "Di Z[x],I=(x²), bandingkan wakil1+x dengan1+x+x² saat dikali x.",
             "Batas & asumsi": "R ring umum; I subring saja tidak cukup.",
-            "Keterkaitan": "Alat: B18-04A dan B17-03D; dipakai B18-09B."
+            "Keterkaitan": "Syarat dua absorpsi berasal B18-04A, sedangkan ekspansi pergantian wakil memakai B17-03D. Setelah setiap suku koreksi masuk ideal, operasi kelas B18-09B dapat didefinisikan."
           }
         },
         {
@@ -1156,7 +1156,7 @@
             "Rumus & prosedur": "Tulis kedua sisi sebagai kelas wakil; gunakan equality universal di R.",
             "Contoh & latihan": "Latihan: tulis proof distribusi kanan tanpa mengasumsikan ring komutatif.",
             "Batas & asumsi": "R ring dan I dua sisi; grup tambah berasal B18-08C.",
-            "Keterkaitan": "Alat: B17-01C/D dan B18-09B; melengkapi sertifikat quotient."
+            "Keterkaitan": "Grup tambah quotient sudah dibuktikan B18-08C; asosiativitas dan distribusi di ambient memakai B17-01C dan B17-01D. Operasi kali B18-09B memungkinkan semua hukum diterjemahkan ke kelas."
           }
         },
         {
@@ -1174,7 +1174,7 @@
             "Rumus & prosedur": "Kalikan[1][r] dan[r][1]; petakan rs=sr.",
             "Contoh & latihan": "R=T2(Q),I=matriks segitiga ketat; quotient diagonal komutatif walau R tidak.",
             "Batas & asumsi": "I dua sisi; tidak menyimpulkan ambient komutatif dari quotient komutatif.",
-            "Keterkaitan": "Alat: B18-09C dan B17-11A/D; dipakai B18-11E."
+            "Keterkaitan": "Alat: B18-09C dan B17-11A, B17-11D; dipakai B18-11E."
           }
         },
         {
@@ -1245,7 +1245,7 @@
             "Rumus & prosedur": "Hitung π(r+s),π(rs); jika ber-1,π1=[1].",
             "Contoh & latihan": "Gunakan Z→Z10, bukan hanya map sebagai fungsi himpunan.",
             "Batas & asumsi": "I ideal dua sisi; φ unital tidak diwajibkan untuk R tanpa1.",
-            "Keterkaitan": "Alat: B18-09B/C dan B18-01D; dipakai B18-10B."
+            "Keterkaitan": "Alat: B18-09B, B18-09C dan B18-01D; dipakai B18-10B."
           }
         },
         {
@@ -1294,12 +1294,12 @@
           "source_line": 61,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan map turun menjaga tambah/kali dan merupakan satu-satunya peta dengan f=bar f∘π.",
-            "Poin bahasan": "• Dua operasi kelas; • Diagram komutatif; • Onto π. Rujukan: R04-S01.",
+            "Poin bahasan": "• Dua operasi kelas; • Diagram komutatif; • Onto π; • Peran onto projection pada uniqueness. Rujukan: R04-S01.",
             "Definisi & notasi": "Jika I⊆ker f, bar f([r])=f(r) dan f=bar fπ; keunikan mengikuti π onto.",
             "Rumus & prosedur": "Hitung pada dua kelas; untuk uniqueness pilih wakil tiap kelas.",
             "Contoh & latihan": "Untuk Z/8Z→Z4,[k]8↦[k]4, periksa penjumlahan dan produk.",
             "Batas & asumsi": "Bukan klaim bar f injektif; kernel lebih besar dari I mungkin.",
-            "Keterkaitan": "Alat: B18-10A/C dan B18-01A; dipakai theorem B18-11B."
+            "Keterkaitan": "Alat: B18-10A, B18-10C dan B18-01A; dipakai theorem B18-11B."
           }
         },
         {
@@ -1317,7 +1317,7 @@
             "Rumus & prosedur": "Hitung preimage nol lalu gunakan B18-02D.",
             "Contoh & latihan": "Map Z/8Z→Z4 punya kernel{[0],[4]}, jadi bukan injektif.",
             "Batas & asumsi": "R umum, I dua sisi; image bar f sama dengan image f.",
-            "Keterkaitan": "Alat: B18-10C/D dan B18-02D; menyiapkan first iso B18-11D."
+            "Keterkaitan": "Alat: B18-10C, B18-10D dan B18-02D; menyiapkan first iso B18-11D."
           }
         }
       ]
@@ -1352,7 +1352,7 @@
             "Rumus & prosedur": "Buktikan kerφ dua sisi, lalu pastikan setiap output berada pada target.",
             "Contoh & latihan": "Inklusi Z→Q menghasilkan quotient Z/0 dengan target Z, bukan otomatis Q.",
             "Batas & asumsi": "Tidak mengasumsikan φ onto S atau unital.",
-            "Keterkaitan": "Alat: B18-02C dan B18-03A; dipakai B18-11B."
+            "Keterkaitan": "Kernel dua sisi dari B18-02C menjamin quotient sah menurut B18-09A; B18-03A menyediakan subring image sebagai target efektif. Ketiga objek ini disatukan sebelum formula kelas B18-11B."
           }
         },
         {
@@ -1388,7 +1388,7 @@
             "Rumus & prosedur": "Tulis rantai equality untuk dua operasi; jika R ber-1, η([1])=φ1 identitas image.",
             "Contoh & latihan": "Gunakan φ:T2(Q)→Q², φ([a,b;0,c])=(a,c).",
             "Batas & asumsi": "φ:R→S homomorfisme umum dan K=kerφ dua sisi; Q² pada contoh memakai product koordinat, bukan matriks ambient.",
-            "Keterkaitan": "Alat: B18-09B dan B18-01A/C; dipakai B18-11D."
+            "Keterkaitan": "Alat: B18-09B dan B18-01A, B18-01C; dipakai B18-11D."
           }
         },
         {
@@ -1401,12 +1401,12 @@
           "source_line": 67,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan injektif lewat kernel dan onto lewat definisi image, tanpa argumen ukuran.",
-            "Poin bahasan": "• Kernel tepat; • Preimage target; • Dua sifat terpisah. Rujukan: R04-S01.",
+            "Poin bahasan": "• Kernel tepat; • Preimage target; • Dua sifat terpisah; • Menolak perbandingan ukuran sebagai pengganti proof. Rujukan: R04-S01.",
             "Definisi & notasi": "η([r])=η([s]) iff r−s∈kerφ iff[r]=[s]; semua φ(r) tercapai.",
             "Rumus & prosedur": "Buktikan dua sifat lalu simpulkan R/kerφ≅imφ.",
             "Contoh & latihan": "Untuk determinant tidak gunakan sebagai map ring; pilih constant evaluation Q[x]→Q.",
             "Batas & asumsi": "Ukuran ring boleh infinite; determinant bukan homomorfisme tambah umum.",
-            "Keterkaitan": "Alat: B18-02D dan B18-11B/C; dipakai contoh B18-11E."
+            "Keterkaitan": "B18-10E memberi criterion injektif saat ideal quotient tepat kernel; B18-11B dan B18-11C telah memeriksa wakil dan dua operasi. Onto diperoleh dari definisi image; hasil diterapkan B18-11E."
           }
         },
         {
@@ -1424,7 +1424,7 @@
             "Rumus & prosedur": "Periksa product formula T2; pilih diag(a,c) sebagai preimage.",
             "Contoh & latihan": "Tulis T2(Q)/(QE12)≅Q×Q dan jelaskan quotient komutatif bukan field.",
             "Batas & asumsi": "Ker dua sisi di T2(Q), bukan di seluruh M2(Q).",
-            "Keterkaitan": "Alat: B17-11A/D dan B18-11A–D; dipakai quotient examples B18-13E."
+            "Keterkaitan": "Product segitiga B17-11A dan kernel segitiga ketat B17-11D memasok map konkret untuk B18-11A, B18-11B, B18-11C, B18-11D. B18-09D menjelaskan komutativitas quotient meski ambient tidak; hasil menjadi contoh quotient terhitung."
           }
         }
       ]
@@ -1460,7 +1460,7 @@
             "Rumus & prosedur": "Distribusikan finite dan pakai commute koefisien dengan a.",
             "Contoh & latihan": "Di F5,a=2, hitung ev(x²+1)=0 dan ev(x+1)=3.",
             "Batas & asumsi": "F komutatif; evaluasi matriks noncommuting tidak dianggap otomatis map ring.",
-            "Keterkaitan": "Alat: B17-14C/D dan B18-01A; dipakai B18-12B."
+            "Keterkaitan": "Alat: B17-14C, B17-14D dan B18-01A; dipakai B18-12B."
           }
         },
         {
@@ -1536,7 +1536,7 @@
             "Rumus & prosedur": "Ambil target(0,1) yang tak tercapai; hitung kernel masih(x−a).",
             "Contoh & latihan": "Bandingkan map ke F3² pada titik0,0 dan0,1.",
             "Batas & asumsi": "Tidak membagi oleh a−b ketika nol; multiplicity derivative bukan topik ini.",
-            "Keterkaitan": "Alat: B17-12D dan B18-12B/D; menguji hipotesis CRT B18-19G."
+            "Keterkaitan": "Menutup Bab evaluasi dengan tandingan titik berimpit, memakai B17-12D dan B18-12B, B18-12D. Perbandingan kasus berbeda dan berimpit dirujuk eksplisit B18-19G."
           }
         }
       ]
@@ -1650,7 +1650,7 @@
             "Rumus & prosedur": "Periksa dua operasi dengan koefisien; semua a+bε tercapai; pakai first iso.",
             "Contoh & latihan": "Tulis[x]²=0 tetapi[x]≠0 dan inverse[2+3x]=[1/2−3x/4].",
             "Batas & asumsi": "D dibangun B17-18; bukan proof semua local ring atau nilradical.",
-            "Keterkaitan": "Alat: B17-18A/D dan B18-11D; dipakai contrast prime B18-17C."
+            "Keterkaitan": "Gunakan konstruksi B17-18A dan invers B17-18D untuk map ke D, lalu B18-11D untuk identifikasi quotient. Bandingkan unit nonkonstan B17-14G; ini bukan pengulangan konstruksi pasangan."
           }
         },
         {
@@ -1664,9 +1664,9 @@
           "source_line": 81,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan1∈(f,g) ketika f irreducible dan g bukan kelipatannya tanpa menunggu teori PID umum.",
-            "Poin bahasan": "• Kombinasi nonzero minimum; • Normalisasi monik; • Sisa lebih kecil. Rujukan: R04-S01, R04-S03.",
+            "Poin bahasan": "• Kombinasi nonzero minimum; • Normalisasi monik; • Sisa lebih kecil; • Closure kombinasi saat mengambil remainder; • Normalisasi remainder nonzero untuk kontradiksi minimum. Rujukan: R04-S01, R04-S03.",
             "Definisi & notasi": "F field, f irreducible,g∉(f); pilih d monik berderajat minimum di antara kombinasi uf+vg nonzero.",
-            "Rumus & prosedur": "Bagi f dan g oleh d; remainder tetap kombinasi sehingga nol. Karena d membagi f tetapi g bukan kelipatan f, irreducibility memaksa d=1.",
+            "Rumus & prosedur": "Tuliskan d=uf+vg dan bagi f=qd+r; maka r=f−qd=(1−qu)f−qvg tetap kombinasi, dengan r=0 atau deg r<deg d. Jika r≠0, kalikan r oleh invers leading coefficient agar monik tanpa mengubah derajat atau sifat kombinasi; ini menyalahi pilihan d minimum, jadi r=0, dan argumen sama untuk g menunjukkan d membagi keduanya. Karena f irreducible dan g∉(f), d tidak associate f sehingga d monik harus1.",
             "Contoh & latihan": "Untuk f=x²+1,g=x+1 di Q[x], periksa1=(f−(x−1)g)/2.",
             "Batas & asumsi": "Hanya lemma khusus polynomial di atas field; jangan klaim gcd unik tanpa normalisasi monik. ED/PID/UFD umum tetap Buku19.",
             "Keterkaitan": "Alat: division algorithm polynomial dan B18-06B; dipakai B18-13G agar proof invers tidak sirkular."
@@ -1759,7 +1759,7 @@
             "Rumus & prosedur": "Untuk equality pertama gunakan r−j∈I⊆J; kedua gunakan onto.",
             "Contoh & latihan": "Daftarkan ideal Z12 melalui divisor1,2,3,4,6,12 dari ideal Z di atas12Z.",
             "Batas & asumsi": "Tidak mengklaim arbitrary image/preimage invers tanpa hipotesis onto/containment.",
-            "Keterkaitan": "Alat: B18-14A/B dan B18-08A; dipakai B18-14D."
+            "Keterkaitan": "Alat: B18-14A, B18-14B dan B18-08A; dipakai B18-14D."
           }
         },
         {
@@ -1795,7 +1795,7 @@
             "Rumus & prosedur": "Ulangi dua equality set memakai closure selisih; satuan ambient bukan syarat.",
             "Contoh & latihan": "Di Z→Z6, lift subring{0,2,4} ialah2Z, subring umum bukan unital Z.",
             "Batas & asumsi": "Tidak memaksakan semua subring unital; jika memilih unital harus dibatasi kedua sisi.",
-            "Keterkaitan": "Alat: B18-03A/B dan B17-04F; dipakai theorem kedua B18-15A."
+            "Keterkaitan": "Menutup Bab correspondence dengan versi subring umum, memakai B18-03A, B18-03B dan B17-04F. Proof theorem kedua berikutnya dibangun langsung dari projection, bukan mengasumsikan versi ini sebagai lemma wajib."
           }
         }
       ]
@@ -1831,7 +1831,7 @@
             "Rumus & prosedur": "Gunakan st∈S dan tiga suku lain∈I.",
             "Contoh & latihan": "Dalam Z, S=4Z,I=6Z, maka S+I=2Z.",
             "Batas & asumsi": "S tidak perlu ideal untuk proof umum; tidak menuntut satuan bersama.",
-            "Keterkaitan": "Alat: B18-04A dan B17-03D; dipakai B18-15C."
+            "Keterkaitan": "Closure internal S memakai criterion B17-15A; absorpsi I dari B18-04A menangani tiga suku silang. Hasil S+I menyediakan domain target pembatasan projection B18-15C."
           }
         },
         {
@@ -1864,12 +1864,12 @@
           "source_line": 92,
           "brief": {
             "Tujuan": "Pembaca mampu menghitung kernel serta image θ:S→(S+I)/I,s↦s+I.",
-            "Poin bahasan": "• Well-defined target; • Kernel intersection; • Onto. Rujukan: R04-S01, R04-S03.",
+            "Poin bahasan": "• Well-defined target; • Kernel intersection; • Onto; • Menghapus komponen ideal pada target kelas. Rujukan: R04-S01, R04-S03.",
             "Definisi & notasi": "kerθ=S∩I; setiap(s+i)+I=s+I, jadi θ onto.",
             "Rumus & prosedur": "Periksa operasi dengan restriction π; hitung kernel dan wakil target.",
             "Contoh & latihan": "Untuk S=4Z,I=6Z, kernel12Z dan target2Z/6Z.",
             "Batas & asumsi": "I ideal S+I; S ring umum, mungkin tanpa1.",
-            "Keterkaitan": "Alat: B18-10A/B dan B18-15A/B; dipakai B18-15D."
+            "Keterkaitan": "Alat: B18-10A, B18-10B dan B18-15A, B18-15B; dipakai B18-15D."
           }
         },
         {
@@ -1978,7 +1978,7 @@
             "Rumus & prosedur": "Pilih wakil target untuk onto; gunakan first iso dan kernel B.",
             "Contoh & latihan": "Tulis(Z/12Z)/{[0],[4],[8]}≅Z/4Z.",
             "Batas & asumsi": "R ring umum; notasi kelas ganda dijaga, tidak diganti dengan r begitu saja.",
-            "Keterkaitan": "Alat: B18-16A/B dan B18-11D; dipakai B18-16D."
+            "Keterkaitan": "Alat: B18-16A, B18-16B dan B18-11D; dipakai B18-16D."
           }
         },
         {
@@ -1991,7 +1991,7 @@
           "source_line": 99,
           "brief": {
             "Tujuan": "Pembaca mampu memeriksa hasil theorem ketiga pada ring finite dengan dua cara menghitung kelas.",
-            "Poin bahasan": "• Ukuran tahap pertama; • Ukuran ideal quotient; • Ukuran akhir. Rujukan: R04-S01.",
+            "Poin bahasan": "• Ukuran tahap pertama; • Ukuran ideal quotient; • Ukuran akhir; • Batas bahwa equality ukuran bukan isomorfisme. Rujukan: R04-S01.",
             "Definisi & notasi": "Untuk R finite, card((R/J)/(I/J))=card R/card I.",
             "Rumus & prosedur": "Gunakan card(R/J)=card R/card J dan card(I/J)=card I/card J.",
             "Contoh & latihan": "R=Z24,J={0,12},I={0,4,8,12,16,20}; hitung12,3,4.",
@@ -2014,7 +2014,7 @@
             "Rumus & prosedur": "Ambil R=Z,I=6Z,J=4Z;4∈J tetapi4∉I.",
             "Contoh & latihan": "Latihan: perbaiki memakai J=12Z dan tulis map quotient yang sah.",
             "Batas & asumsi": "Tidak menganggap semua ideal otomatis terbanding; inclusion perlu dibuktikan.",
-            "Keterkaitan": "Alat: B18-16A dan B18-08A; menyiapkan lattice ideal Buku24 tanpa membukanya."
+            "Keterkaitan": "Menutup Bab quotient bertingkat melalui latihan mandiri arah containment, memakai B18-16A dan B18-08A; teori kisi ideal lanjut tetap di Buku24."
           }
         }
       ]
@@ -2049,7 +2049,7 @@
             "Rumus & prosedur": "Pisahkan gerbang ideal, proper, lalu implication product.",
             "Contoh & latihan": "Di Z, uji(5) dan tolak(6) dengan2·3∈(6).",
             "Batas & asumsi": "Definisi prime noncommutative tidak dibuka; P=R selalu dikeluarkan.",
-            "Keterkaitan": "Alat: B18-04A/C dan B17-06A; dipakai B18-17B."
+            "Keterkaitan": "Alat: B18-04A, B18-04C dan B17-06A; dipakai B18-17B."
           }
         },
         {
@@ -2066,7 +2066,7 @@
             "Definisi & notasi": "Untuk R komutatif ber-1,P proper, P prima iff R/P integral domain.",
             "Rumus & prosedur": "[a][b]=0 iff ab∈P; [a]=0 iff a∈P; gunakan kedua definisi.",
             "Contoh & latihan": "Bandingkan Z/(5) dengan Z/(6) dan tulis saksi kelas untuk kegagalan.",
-            "Batas & asumsi": "Domain berarti komutatif ber-1 nonnol tanpa nol-pembagi; teori faktorisasi Buku19.",
+            "Batas & asumsi": "R komutatif ber-1 nonnol dan P ideal proper; domain berarti komutatif ber-1 nonnol tanpa nol-pembagi. Definisi ini mengikat Buku19; pengembangan ED/PID/UFD dan teori faktorisasi tetap milik Buku19.",
             "Keterkaitan": "Alat: B18-09E dan B18-17A; dipakai B18-18C."
           }
         },
@@ -2085,7 +2085,7 @@
             "Rumus & prosedur": "Jika a^n=0 dan n minimum>1, a·a^(n−1)=0 memberi dua nonzero.",
             "Contoh & latihan": "Di Q[x],(x²) tidak prima karena[x]≠0 tetapi[x]²=0.",
             "Batas & asumsi": "Ring komutatif ber-1; tidak membahas radical ideal atau nilradical.",
-            "Keterkaitan": "Alat: B17-07A dan B18-13E; dipakai contrast maximal B18-18D."
+            "Keterkaitan": "Latihan mandiri mengenali nilpoten quotient sebagai saksi gagal prima, memakai B17-07A dan B18-13E. Criterion maksimal polynomial berikutnya mempunyai proof field sendiri."
           }
         },
         {
@@ -2121,7 +2121,7 @@
             "Rumus & prosedur": "Terjemahkan product dua kelas masuk P/I lalu gunakan correspondence.",
             "Contoh & latihan": "Di Z12, ideal kelipatan2 dan3 prima karena lift2Z,3Z prima.",
             "Batas & asumsi": "Tidak mengganti prime dengan maximal sebelum theorem berikut; R/I bisa punya nol-pembagi.",
-            "Keterkaitan": "Alat: B18-14C dan B18-17A; dipakai daftar maximal B18-18D."
+            "Keterkaitan": "Menutup Bab prima melalui latihan mandiri lift dan turun, memakai B18-14C dan B18-17A. Contoh maksimal polynomial B18-18D memakai criterion field, bukan hasil lift ini."
           }
         }
       ]
@@ -2156,7 +2156,7 @@
             "Rumus & prosedur": "Tuliskan semua kemungkinan J pada contoh kecil; jelaskan inclusion bukan urutan bilangan.",
             "Contoh & latihan": "Di Z,(5) maximal; (4) bukan karena(4)⊊(2)⊊Z.",
             "Batas & asumsi": "R komutatif ber-1 nonnol untuk rangkaian theorem ini.",
-            "Keterkaitan": "Alat: B18-04C/F dan inclusion himpunan; dipakai B18-18B."
+            "Keterkaitan": "Alat: B18-04C, B18-04F dan inclusion himpunan; dipakai B18-18B."
           }
         },
         {
@@ -2169,12 +2169,12 @@
           "source_line": 109,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan dua arah dengan ideal M+(a) dan invers kelas nonzero.",
-            "Poin bahasan": "• Menambah elemen luar; • Menghasilkan satuan; • Menarik ideal antara. Rujukan: R04-S01.",
+            "Poin bahasan": "• Menambah elemen luar; • Menghasilkan satuan; • Menarik ideal antara; • Properness menjamin kelas nonzero berbeda. Rujukan: R04-S01.",
             "Definisi & notasi": "R komutatif ber-1 nonnol; M maximal iff R/M field.",
             "Rumus & prosedur": "Jika a∉M, M+(a)=R memberi1=m+ba. Baliknya inverse[a] memaksa ideal antara memuat1.",
             "Contoh & latihan": "Di Z/(5), inverse[2]=[3] sesuai1=−5+3·2.",
             "Batas & asumsi": "M proper; tidak menggunakan theorem existence maximal ideal umum.",
-            "Keterkaitan": "Alat: B18-06A, B18-04C dan B18-09E; dipakai B18-18C/D."
+            "Keterkaitan": "Alat: B18-06A, B18-04C dan B18-09E; dipakai B18-18C, B18-18D."
           }
         },
         {
@@ -2192,7 +2192,7 @@
             "Rumus & prosedur": "Rangkai karakterisasi; finite domain proof melalui peta perkalian dirujuk Buku19 atau B17-09E.",
             "Contoh & latihan": "Di Z, ideal nonzero prima maximal; ideal0 prima tetapi tidak maximal.",
             "Batas & asumsi": "Comm R ber-1; untuk finite converse wajib quotient finite, bukan hanya P finite.",
-            "Keterkaitan": "Alat: B18-17B dan B18-18B serta B17-09E; dipakai example B18-18D."
+            "Keterkaitan": "Rangkai B18-17B dan B18-18B; B17-09E memberi langkah finite domain menjadi field. Tandingan B18-17D membatasi converse tanpa syarat finite, sebelum contoh polynomial B18-18D."
           }
         },
         {
@@ -2228,7 +2228,7 @@
             "Rumus & prosedur": "Gunakan proof B18-05E lalu unsur singular untuk menolak field.",
             "Contoh & latihan": "Jelaskan mengapa ini bukan contradiction theorem maximal-field yang mensyaratkan commutative.",
             "Batas & asumsi": "Tidak membahas simple Artinian classification; tidak menyamakan maximal subring dengan maximal ideal.",
-            "Keterkaitan": "Alat: B18-05E dan B17-10E; menguji scope B18-18B."
+            "Keterkaitan": "Bandingkan B18-05B tentang ideal kanan dengan B18-05E tentang ideal dua sisi M2(Q); keduanya menunjukkan jenis ideal tidak dapat dipertukarkan. B17-10E menolak quotient sebagai field dan menguji hipotesis commutative B18-18B."
           }
         }
       ]
@@ -2304,7 +2304,7 @@
             "Rumus & prosedur": "Kurangkan a dan b secara terpisah, gunakan v−1=−u dan u−1=−v.",
             "Contoh & latihan": "Untuk mod3,5, pilih u=6,v=−5 dan target(2,4); r=14 cocok.",
             "Batas & asumsi": "R komutatif ber-1; r tidak unik literal, hanya kelas modulo kernel.",
-            "Keterkaitan": "Alat: B18-19A/B dan B17-03B; dipakai B18-19D."
+            "Keterkaitan": "Alat: B18-19A, B18-19B dan B17-03B; dipakai B18-19D."
           }
         },
         {
@@ -2342,7 +2342,7 @@
             "Rumus & prosedur": "Kebutuhan dari parity; cukup selesaikan congruence atau enumerasi12 kelas.",
             "Contoh & latihan": "Target(0,1) tidak tercapai; image12 unsur, target24.",
             "Batas & asumsi": "Tidak mengklaim Z24≅Z4×Z6; pasangan modulus tidak coprime.",
-            "Keterkaitan": "Alat: B18-19B dan congruence; menguji syarat B18-19D."
+            "Keterkaitan": "Uji mandiri kegagalan onto memakai B18-19B dan congruence integer. Bandingkan dengan syarat theorem B18-19D; tidak diklaim sebagai lemma theorem yang sudah mendahuluinya."
           }
         },
         {
@@ -2375,12 +2375,12 @@
           "source_line": 120,
           "brief": {
             "Tujuan": "Pembaca mampu merumuskan CRT finite untuk ideal pairwise comaximal dan mengilustrasikannya pada faktor linear berbeda.",
-            "Poin bahasan": "• Pairwise condition; • Induksi; • Evaluasi polynomial. Rujukan: R04-S01, R04-S03.",
+            "Poin bahasan": "• Pairwise condition; • Induksi; • Evaluasi polynomial; • Witness dari comaximalitas berpasangan; • Intersection comaximal sebagai gerbang induksi. Rujukan: R04-S01, R04-S03.",
             "Definisi & notasi": "Jika I1,…,In pairwise comaximal di comm R ber-1, R/∩I_k≅∏R/I_k.",
-            "Rumus & prosedur": "Untuk induksi pilih u_k∈I_k dengan u_k≡1 mod I_n; produk u_k ada di ∩_(k<n)I_k dan kongruen1 mod I_n, jadi keduanya comaximal. Untuk ideal linear berbeda, gunakan selisih konstanta nonzero sebagai witness.",
+            "Rumus & prosedur": "Untuk setiap k<n, comaximalitas I_k+I_n=R memberi u_k∈I_k dan v_k∈I_n dengan u_k+v_k=1, sehingga u_k≡1 mod I_n. Produk e=∏_(k<n)u_k berada di ∩_(k<n)I_k dan kongruen1 mod I_n; maka e+(1−e)=1 membuktikan intersection itu comaximal dengan I_n dan mengesahkan langkah induksi dari dua faktor. Untuk ideal linear berbeda, selisih konstanta nonzero memberi witness setelah dinormalisasi oleh inversnya.",
             "Contoh & latihan": "Di F5[x], modulus x(x−1) memberi quotient≅F5×F5 melalui dua evaluasi.",
             "Batas & asumsi": "Cukup proof induksi finite dan dua titik; tidak mengajar kode interpolasi/aplikasi kripto.",
-            "Keterkaitan": "Alat: B18-12D dan B18-19D; konstruksi field irreducible tetap Buku20/22."
+            "Keterkaitan": "Prasyarat: B18-12D untuk evaluasi pada titik berbeda dan B18-19D untuk CRT dua faktor. B18-12E memberi tandingan bila titik berimpit; konstruksi field irreducible tetap Buku20/22."
           }
         }
       ]

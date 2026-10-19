@@ -19,3 +19,7 @@ Baca kembali catatan/bekal Buku21–22 dan sumber aktual. Converse solvable⇒ra
 Belum ada triangulasi karya teori independen: bab rings/poly Judson satu karya. Jangan mengaku Sage dijalankan. Pemilihan konvensi ring nol ber-1 berbeda dari istilah with unity sumber sudah dicatat dan harus diteruskan secara konsisten.
 
 Empat temuan sistemik R03 tetap terbuka pada status R03; pembangunan R04 tidak menyelesaikannya. Target R02/R03, penelitian historis dan workspace Auditor tidak diubah. Tidak merge/close PR17, tidak membangun rumpun lain.
+
+## 5. Pengikat definisi untuk ronde lanjutan
+
+Buku19 wajib memakai definisi domain B18-17B: komutatif ber-1 nonnol tanpa nol-pembagi. Gcd polynomial dinormalisasi monik sesuai B18-13F; gcd umum hanya unik sampai unit. Jangan mengganti konvensi ini ketika mengembangkan ED/PID/UFD.

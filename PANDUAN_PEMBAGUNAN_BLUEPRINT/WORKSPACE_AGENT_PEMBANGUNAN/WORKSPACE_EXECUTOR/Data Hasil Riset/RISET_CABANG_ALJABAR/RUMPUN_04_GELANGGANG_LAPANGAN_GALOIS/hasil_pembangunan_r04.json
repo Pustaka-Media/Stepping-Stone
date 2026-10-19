@@ -79,12 +79,12 @@
   "idempotensi_enam_berkas": true,
   "target_di_luar_lingkup_tetap": 502,
   "sha256": {
-    "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 17.md": "8712b7f668444ecb1beee8c924af3fc56f818192e3e43a45f33271c7d9a88df9",
-    "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 18.md": "61e61cf9c74833279e5f04ee05f11b2afb0e171143b6f66d2dbde0209c7f97f0",
-    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/spec_buku_17.json": "03da3c5cc07578f0178158f5c2b5815d0695f786b3577db0535862932a026d88",
-    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/export_buku_17.json": "03da3c5cc07578f0178158f5c2b5815d0695f786b3577db0535862932a026d88",
-    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/spec_buku_18.json": "41779c7d15b11116da7710453200740e7379a84e32ef8b0add3cca8c128863d8",
-    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/export_buku_18.json": "41779c7d15b11116da7710453200740e7379a84e32ef8b0add3cca8c128863d8"
+    "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 17.md": "8247278a9c5d5dbd128257cbf3a979ade1fc552068725ba9d3a634904dee304c",
+    "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 18.md": "83cd77da3f5a0367fa0b5b386ba0164af66c4b92371400aa3d1d49c57c496402",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/spec_buku_17.json": "664fc0f7eda6ff7670f66e50aaa6edea1e04a55bbd77b6013051949ad50c3466",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/export_buku_17.json": "664fc0f7eda6ff7670f66e50aaa6edea1e04a55bbd77b6013051949ad50c3466",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/spec_buku_18.json": "73a6b38ab561bc216ffa98ca476eb1050848836643a6c262c2085b9804de8079",
+    "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/export_buku_18.json": "73a6b38ab561bc216ffa98ca476eb1050848836643a6c262c2085b9804de8079"
   },
-  "batas_klaim": "Fixture terpilih dan pemeriksaan bentuk bukan audit independen seluruh proposisi. Registry seluruh contoh/token bukan klaim seluruh angka dibuktikan otomatis. Buku19–22 belum dibangun; R03 temuan sistemik tetap terbuka."
+  "batas_klaim": "Fixture terpilih dan pemeriksaan bentuk bukan audit independen seluruh proposisi. Registry seluruh contoh/token bukan klaim seluruh angka dibuktikan otomatis. Buku19–22 belum dibangun; R03 temuan sistemik tetap terbuka. Export adalah hasil parse target dengan metadata seed; pada snapshot ini byte-identik dengan spec, bukan jalur renderer atau export independen. Enam berkas byte-identical menguji idempotensi saja."
 }

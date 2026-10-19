@@ -330,5 +330,10 @@
   },
   "blueprint_tidak_diubah": true,
   "izin_membangun": false,
-  "batas": "Cek hanya contoh terpilih, bukan semua fakta/bukti. Tidak menjalankan Sage. Bukti klosur, arah converse solvabilitas dan generalisasi Galois tetap celah."
+  "batas": "Cek hanya contoh terpilih, bukan semua fakta/bukti. Tidak menjalankan Sage. Bukti klosur, arah converse solvabilitas dan generalisasi Galois tetap celah.",
+  "konteks_snapshot": {
+    "fase": "PRA_PEMBANGUNAN",
+    "commit_berlaku": "63ae16a95ee40f0e0763d22830d0cbe4637118c9",
+    "arti_field_historis": "sha_target_tetap dan blueprint_tidak_diubah hanya memeriksa kerangka sebelum pembangunan, bukan target produk sekarang. Nilai historis dipertahankan; hasil produksi ada di hasil_pembangunan_r04.json."
+  }
 }

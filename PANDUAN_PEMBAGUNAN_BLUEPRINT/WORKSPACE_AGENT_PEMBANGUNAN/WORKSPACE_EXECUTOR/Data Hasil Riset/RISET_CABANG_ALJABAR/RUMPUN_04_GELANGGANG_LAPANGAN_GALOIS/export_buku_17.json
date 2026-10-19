@@ -223,7 +223,7 @@
           "source_line": 2,
           "brief": {
             "Tujuan": "Pembaca mampu memilah aturan tambah dan kali pada Z serta menguji ketertutupan keduanya sebelum menilai hukum lain.",
-            "Poin bahasan": "• Domain bersama; • Dua fungsi total; • Urutan pemeriksaan. Rujukan: R04-S01.",
+            "Poin bahasan": "• Domain bersama; • Dua fungsi total; • Urutan pemeriksaan; • Saksi operasi yang keluar domain. Rujukan: R04-S01.",
             "Definisi & notasi": "Operasi +,· masing-masing fungsi R×R→R; R nonempty.",
             "Rumus & prosedur": "Tulis pasangan masukan, hasil, lalu keanggotaan untuk kedua operasi.",
             "Contoh & latihan": "Uji Z dengan tambah/kali dan integer ganjil dengan aturan sama; sediakan saksi kegagalan.",
@@ -282,7 +282,7 @@
             "Rumus & prosedur": "Perluas masing-masing sisi dengan posisi faktor tetap.",
             "Contoh & latihan": "Ambil A=E12,B=E21,C=I2 dan hitung A(B+C) serta (A+B)C.",
             "Batas & asumsi": "Tidak menukar AB dengan BA; hukum berlaku tanpa satuan.",
-            "Keterkaitan": "Alat: B17-01B–C; dipakai B17-03A dan B17-03D."
+            "Keterkaitan": "Alat: B17-01B, B17-01C; dipakai B17-03A dan B17-03D."
           }
         },
         {
@@ -300,7 +300,7 @@
             "Rumus & prosedur": "Turunkan hukum warisan dari Z, lalu uji netral perkalian terpisah.",
             "Contoh & latihan": "Buktikan 2Z ring; dari e·2=2 dapatkan e=1∉2Z.",
             "Batas & asumsi": "Ideal dan kernel belum dibahas; konvensi sumber R04-S01 dipakai.",
-            "Keterkaitan": "Memakai B17-01B–D; menyiapkan perbedaan subring unital B17-04F."
+            "Keterkaitan": "Memakai B17-01B, B17-01C, B17-01D; menyiapkan perbedaan subring unital B17-04F."
           }
         }
       ]
@@ -437,7 +437,7 @@
           "source_line": 14,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan a0=0a=0 dengan distributivitas dan pembatalan aditif tanpa membagi a.",
-            "Poin bahasan": "• Menulis 0+0; • Membatalkan jumlah; • Menangani kedua sisi. Rujukan: R04-S01.",
+            "Poin bahasan": "• Menulis 0+0; • Membatalkan jumlah; • Menangani kedua sisi; • Peran pembatalan aditif, bukan invers kali. Rujukan: R04-S01.",
             "Definisi & notasi": "Untuk setiap a∈R, a0=0 dan 0a=0.",
             "Rumus & prosedur": "a0=a(0+0)=a0+a0; batalkan a0. Ulangi dari sisi kanan.",
             "Contoh & latihan": "Terapkan pada E12 di M2(Q); jelaskan mengapa a boleh nol-pembagi.",
@@ -604,7 +604,7 @@
             "Rumus & prosedur": "Kalikan aE11 dengan bE11 lalu uji E11 di dua sisi pada S.",
             "Contoh & latihan": "Hitung E11I2=E11; jelaskan mengapa ini tidak menjadikan E11 satuan ambient.",
             "Batas & asumsi": "Subring umum tidak diwajibkan berbagi1; tidak menyebut inklusi ini unital.",
-            "Keterkaitan": "Alat: B17-04A–B dan matrix units Buku08; dipakai B17-15E."
+            "Keterkaitan": "Alat: B17-04A, B17-04B dan matrix units Buku08; dipakai B17-15E."
           }
         },
         {
@@ -635,12 +635,12 @@
           "source_line": 25,
           "brief": {
             "Tujuan": "Pembaca mampu memisahkan syarat subring biasa dari syarat tambahan1_R∈S pada contoh konkret.",
-            "Poin bahasan": "• Definisi unital; • Satuan warisan; • Dua tandingan. Rujukan: R04-S01.",
+            "Poin bahasan": "• Definisi unital; • Satuan warisan; • Dua tandingan; • Membedakan satuan sendiri dari satuan ambient. Rujukan: R04-S01.",
             "Definisi & notasi": "Subring unital S⊆R dengan R ber-1 berarti S subring dan1_R∈S; akibatnya1_S=1_R.",
             "Rumus & prosedur": "Uji closure dahulu, lalu membership1_R; bedakan kegagalan dua tahap.",
             "Contoh & latihan": "Q⊆R unital, 2Z⊆Z tidak; subring sudut sebelumnya punya1 sendiri tetapi bukan unital ambient.",
             "Batas & asumsi": "Pilih istilah ini konsisten; homomorfisme Buku18 akan membedakan peta unital.",
-            "Keterkaitan": "Alat: B17-04D–E dan B17-01E; dipakai B17-15E dan Buku18 konvensi peta."
+            "Keterkaitan": "Alat: B17-04D, B17-04E dan B17-01E; dipakai B17-15E dan Buku18 konvensi peta."
           }
         }
       ]
@@ -724,7 +724,7 @@
           "source_line": 30,
           "brief": {
             "Tujuan": "Pembaca mampu menjelaskan mengapa ring finite mengubah invers satu sisi menjadi dua sisi melalui injeksi dan surjeksi.",
-            "Poin bahasan": "• Peta perkalian; • Pembatalan lewat pasangan; • Peran finite. Rujukan: R04-S01.",
+            "Poin bahasan": "• Peta perkalian; • Pembatalan lewat pasangan; • Peran finite; • Mengisolasi langkah injektif menjadi onto. Rujukan: R04-S01.",
             "Definisi & notasi": "Jika R finite ber-1 dan ab=1, maka ba=1; klaim tidak digeneralisasi ke ring infinite.",
             "Rumus & prosedur": "ab=1 membuat L_b injektif: bx=by dikalikan a dari kiri memberi x=y; finite memberi bc=1, lalu a=a(bc)=(ab)c=c.",
             "Contoh & latihan": "Latihan: jalankan argumen pada Z8 dengan a=3,b=3.",
@@ -836,7 +836,7 @@
             "Rumus & prosedur": "Kalikan oleh u⁻¹ pada sisi tepat; gunakan absorpsi nol.",
             "Contoh & latihan": "Di Z,2 bukan nol-pembagi tetapi bukan unit; ini menolak converse.",
             "Batas & asumsi": "R ber-1 nonnol; tidak menyatakan semua nonunit nol-pembagi.",
-            "Keterkaitan": "Alat: B17-05A–C dan B17-03A; dipakai B17-09D."
+            "Keterkaitan": "Alat: B17-05A, B17-05B, B17-05C dan B17-03A; dipakai B17-09D."
           }
         },
         {
@@ -854,7 +854,7 @@
             "Rumus & prosedur": "Hitung entri lalu bandingkan dengan A yang determinant nonzero.",
             "Contoh & latihan": "Latihan: cari B≠0 dengan E12B=0 dan C≠0 dengan CE12=0.",
             "Batas & asumsi": "Hanya contoh2×2 atas Q; theorem semua matriks singular dirujuk aljabar linear.",
-            "Keterkaitan": "Alat: B17-06A dan Buku08; digunakan subring matriks B17-11D."
+            "Keterkaitan": "Latihan mandiri diagnosis singular memakai B17-06A dan perkalian matriks Buku08; unit ini tidak dijadikan prasyarat wajib subring segitiga."
           }
         }
       ]
@@ -902,7 +902,7 @@
           "source_line": 40,
           "brief": {
             "Tujuan": "Pembaca mampu membangun invers1−a memakai deret geometric finite ketika a nilpoten.",
-            "Poin bahasan": "• Jumlah pangkat; • Teleskop produk; • Dua sisi invers. Rujukan: R04-S01.",
+            "Poin bahasan": "• Jumlah pangkat; • Teleskop produk; • Dua sisi invers; • Menolak kebutuhan konvergensi deret infinite. Rujukan: R04-S01.",
             "Definisi & notasi": "Jika a^n=0 dalam ring ber-1, (1−a)(1+a+⋯+a^(n−1))=1 dan produk balik sama.",
             "Rumus & prosedur": "Perluas secara berurutan; semua suku tengah saling hapus.",
             "Contoh & latihan": "Di Z8, invers1−2=7 ialah1+2+4=7.",
@@ -961,7 +961,7 @@
             "Rumus & prosedur": "Gunakan perkalian invers pada a^n=0 atau e²=e; periksa nol terpisah.",
             "Contoh & latihan": "Di Z12, bandingkan5,6,4,0:5 unit,6 nilpoten,4 idempoten.",
             "Batas & asumsi": "Tidak menganggap tiga himpunan membentuk partisi;0 nilpoten sekaligus idempoten.",
-            "Keterkaitan": "Alat: B17-05A dan B17-07A/C; digunakan diagnosis B17-18E."
+            "Keterkaitan": "Alat: B17-05A dan B17-07A, B17-07C; digunakan diagnosis B17-18E."
           }
         }
       ]
@@ -996,7 +996,7 @@
             "Rumus & prosedur": "Tulis kelipatan satuan, cari periode minimum atau buktikan seluruhnya nonnol.",
             "Contoh & latihan": "Bandingkan char Z=0, char Z6=6 dan char {0}=1.",
             "Batas & asumsi": "Definisi buku dibatasi ring ber-1; ring tanpa1 tidak diberi definisi baru.",
-            "Keterkaitan": "Alat: B17-02C/E dan B17-04C; dipakai B17-08B."
+            "Keterkaitan": "Alat: B17-02C, B17-02E dan B17-04C; dipakai B17-08B."
           }
         },
         {
@@ -1068,7 +1068,7 @@
             "Rumus & prosedur": "Gunakan minimalitas untuk nonzero; distribusi memberi (ab)1=0.",
             "Contoh & latihan": "Di Z6, gunakan2·1 dan3·1; bandingkan char matriks M2(F5).",
             "Batas & asumsi": "Hanya hambatan ini; theorem karakteristik domain0/prima dimiliki Buku19.",
-            "Keterkaitan": "Alat: B17-08A–B dan B17-06A; menyiapkan Buku19 domain."
+            "Keterkaitan": "Menutup Bab karakteristik dengan hambatan komposit, memakai B17-08A, B17-08B dan B17-06A. Pengembangan domain adalah ownership Buku19 yang belum dibangun."
           }
         }
       ]
@@ -1104,7 +1104,7 @@
             "Rumus & prosedur": "Buktikan unit Z dari uv=1; bandingkan invers2 di Q.",
             "Contoh & latihan": "Latihan: tentukan status −1,2,0 di masing-masing ring.",
             "Batas & asumsi": "Field of fractions umum ditunda Buku19; arithmetic dipakai sebagai prasyarat.",
-            "Keterkaitan": "Alat: B17-05A/E dan bilangan dasar; dipakai B17-09D."
+            "Keterkaitan": "Contoh pembanding mandiri unit Z dan Q memakai B17-05A, B17-05E serta bilangan dasar; criterion modular berikutnya memiliki proof tersendiri, bukan bergantung klasifikasi dua ambient ini."
           }
         },
         {
@@ -1122,7 +1122,7 @@
             "Rumus & prosedur": "Jika a′=a+kn,b′=b+ln, perluas a′b′−ab=n(kb+la+kln).",
             "Contoh & latihan": "Gunakan n=10,a=3,a′=13,b=4,b′=14.",
             "Batas & asumsi": "Kongruensi prasyarat; quotient ring abstrak baru Buku18.",
-            "Keterkaitan": "Alat: B17-01D dan congruence; dipakai B17-09C–F."
+            "Keterkaitan": "Alat: B17-01D dan congruence; dipakai B17-09C, B17-09D, B17-09E, B17-09F."
           }
         },
         {
@@ -1140,7 +1140,7 @@
             "Rumus & prosedur": "Terjemahkan masing-masing hukum Z ke persamaan kelas setelah bebas wakil.",
             "Contoh & latihan": "Bandingkan Z1,Z2,Z4; cari hukum ring yang tetap sah pada ketiganya.",
             "Batas & asumsi": "Tidak memakai maximal ideal untuk membuktikan field prima di sini.",
-            "Keterkaitan": "Alat: B17-09B dan B17-01B–D; dipakai contoh Buku18."
+            "Keterkaitan": "Alat: B17-09B dan B17-01B, B17-01C, B17-01D; dipakai contoh Buku18."
           }
         },
         {
@@ -1189,12 +1189,12 @@
           "source_line": 56,
           "brief": {
             "Tujuan": "Pembaca mampu menyusun sertifikat lengkap yang memisahkan empat sifat unsur dalam Z18.",
-            "Poin bahasan": "• Unit; • Nilpoten; • Idempoten dan nol-pembagi. Rujukan: R04-S01.",
+            "Poin bahasan": "• Unit; • Nilpoten; • Idempoten dan nol-pembagi; • Bukti kelengkapan daftar seluruh18 kelas; • Overlap unsur nol antar sifat. Rujukan: R04-S01.",
             "Definisi & notasi": "Pada Z18, gunakan definisi unit, nilpoten dan idempoten, bukan hanya gcd untuk semua sifat.",
             "Rumus & prosedur": "Daftarkan18 kelas; hitung pangkat sampai pola berulang; buktikan daftar lengkap.",
             "Contoh & latihan": "Unit={1,5,7,11,13,17}; nilpoten={0,6,12}; idempoten={0,1,9,10}.",
             "Batas & asumsi": "Enumerasi finite bukan theorem klasifikasi semua Z_n; tidak memasukkan0 sebagai nonzero nol-pembagi.",
-            "Keterkaitan": "Alat: B17-07E dan B17-09D; latihan persiapan CRT Buku18."
+            "Keterkaitan": "Menutup Bab residu sebagai latihan mandiri klasifikasi sifat unsur, memakai B17-07E dan B17-09D. Tidak menjadi prasyarat theorem CRT Buku18."
           }
         }
       ]
@@ -1229,7 +1229,7 @@
             "Rumus & prosedur": "Wariskan hukum Buku08 dan tuliskan distributivitas pada entri (i,j).",
             "Contoh & latihan": "Bandingkan M2(Q) dengan gabungan semua ukuran yang tidak punya tambah total.",
             "Batas & asumsi": "Tidak mengulang algoritme eliminasi; ukuran campuran bukan ring ini.",
-            "Keterkaitan": "Alat: Buku08 dan B17-01A–D; dipakai B17-10B."
+            "Keterkaitan": "Alat: Buku08 dan B17-01A, B17-01B, B17-01C, B17-01D; dipakai B17-10B."
           }
         },
         {
@@ -1242,7 +1242,7 @@
           "source_line": 59,
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan EijEkl=δjk Eil serta menggunakan satu rumus untuk beberapa produk.",
-            "Poin bahasan": "• Basis entri; • Delta Kronecker; • Produk terarah. Rujukan: R04-S01.",
+            "Poin bahasan": "• Basis entri; • Delta Kronecker; • Produk terarah; • Saksi indeks tengah tidak cocok. Rujukan: R04-S01.",
             "Definisi & notasi": "Eij mempunyai1 di(i,j) dan0 lainnya; δjk=1 bila j=k, selain itu0.",
             "Rumus & prosedur": "Hitung entri (r,s) melalui jumlah indeks; identifikasi satu suku mungkin nonnol.",
             "Contoh & latihan": "Di M2(Q), hitung E12E21,E21E12,E12².",
@@ -1301,7 +1301,7 @@
             "Rumus & prosedur": "Gunakan E11E22=0 dan E12²=0; hubungkan dengan B17-06D.",
             "Contoh & latihan": "Jelaskan mengapa Q field tetapi M2(Q) bukan field maupun division ring.",
             "Batas & asumsi": "Tidak membuktikan Wedderburn atau klasifikasi division algebra.",
-            "Keterkaitan": "Alat: B17-10B/D dan B17-07A; dipakai diagnosis B17-18E."
+            "Keterkaitan": "Alat: B17-10B, B17-10D dan B17-07A; dipakai diagnosis B17-18E."
           }
         }
       ]
@@ -1367,7 +1367,7 @@
           "source_line": 66,
           "brief": {
             "Tujuan": "Pembaca mampu menentukan criterion invers dalam T2(Q) dan menuliskan formula yang mempertahankan bentuk.",
-            "Poin bahasan": "• Diagonal nonzero; • Formula inverse; • Dua produk. Rujukan: R04-S01.",
+            "Poin bahasan": "• Diagonal nonzero; • Formula inverse; • Dua produk; • Keanggotaan inverse dalam subring segitiga. Rujukan: R04-S01.",
             "Definisi & notasi": "[a,b;0,c] unit T2(Q) iff a,c≠0; inverse=[a⁻¹,−a⁻¹bc⁻¹;0,c⁻¹].",
             "Rumus & prosedur": "Turunkan dari persamaan AX=XA=I2; periksa entri kanan atas.",
             "Contoh & latihan": "Cari inverse [2,3;0,5] dan uji entri0 di kiri bawah.",
@@ -1443,7 +1443,7 @@
             "Rumus & prosedur": "Uji grup tambah dan distribusi per koordinat; jika faktor ber-1, satuan=(1_R,1_S).",
             "Contoh & latihan": "Konstruksikan Z×Z2 dan nyatakan nol serta satuan.",
             "Batas & asumsi": "Kedua faktor ring; bukan penjumlahan komponen silang.",
-            "Keterkaitan": "Alat: B17-01B–D dan pasangan Kartesius; dipakai B17-12B–E."
+            "Keterkaitan": "Alat: B17-01B, B17-01C, B17-01D dan pasangan Kartesius; dipakai B17-12B, B17-12C, B17-12D, B17-12E."
           }
         },
         {
@@ -1515,7 +1515,7 @@
             "Rumus & prosedur": "Kalikan pasangan umum pada sumbu; bandingkan kedua identitas.",
             "Contoh & latihan": "Uji Z2×{0}⊂Z2×Z3 dan hitung seluruh produknya.",
             "Batas & asumsi": "S nonnol ber-1; tidak menghilangkan konvensi subring umum.",
-            "Keterkaitan": "Alat: B17-04D/F dan B17-12A; dipakai ideal proper Buku18."
+            "Keterkaitan": "Alat: B17-04D, B17-04F dan B17-12A; dipakai ideal proper Buku18."
           }
         }
       ]
@@ -1550,7 +1550,7 @@
             "Rumus & prosedur": "Verifikasi hukum di x arbitrary lalu simpulkan kesamaan fungsi.",
             "Contoh & latihan": "Untuk X={p,q},R=Z, hitung produk f=(1,2),g=(3,4).",
             "Batas & asumsi": "X nonempty untuk perbandingan sifat nonnol; tidak memakai komposisi.",
-            "Keterkaitan": "Alat: B17-01A–D dan kesamaan fungsi; dipakai B17-13B."
+            "Keterkaitan": "Alat: B17-01A, B17-01B, B17-01C, B17-01D dan kesamaan fungsi; dipakai B17-13B."
           }
         },
         {
@@ -1586,7 +1586,7 @@
             "Rumus & prosedur": "Definisikan g(x)=f(x)⁻¹; tunjukkan fg=gf=c_1.",
             "Contoh & latihan": "R=Q,X={p,q}: f=(2,3) unit; g=(1,0) bukan.",
             "Batas & asumsi": "Operasi pointwise; tidak menyamakan fungsi bijektif dengan unit.",
-            "Keterkaitan": "Alat: B17-05A dan B17-13A; dipakai diagnosis B17-13E."
+            "Keterkaitan": "Latihan mandiri unit pointwise memakai B17-05A dan B17-13A; diagnosis komposisi B17-13E menguji operasi berbeda, bukan memakai hasil ini sebagai lemma."
           }
         },
         {
@@ -1604,7 +1604,7 @@
             "Rumus & prosedur": "Periksa tiap titik dalam atau luar A; buktikan1_A1_B=1_(A∩B).",
             "Contoh & latihan": "X={p,q,r},A={p,q},B={q,r}; cari produk dan komplemen indikator.",
             "Batas & asumsi": "Koefisien Q; hubungan ke Boolean algebra tidak dikembangkan di sini.",
-            "Keterkaitan": "Alat: B17-07C/D dan B17-13A; dipakai perbandingan product B17-12C."
+            "Keterkaitan": "Latihan mandiri indikator memakai B17-07C, B17-07D dan B17-13A. Bandingkan idempoten koordinat B17-12C sebagai analogi, bukan pemakai hasil yang sudah diajarkan sebelumnya."
           }
         },
         {
@@ -1698,7 +1698,7 @@
             "Rumus & prosedur": "Distribusikan finite lalu kelompokkan menurut k; periksa setiap pasangan tercakup.",
             "Contoh & latihan": "Kalikan(1+2x)(3+x²) di Z[x] dan ulangi mod3.",
             "Batas & asumsi": "R komutatif ber-1; faktor koefisien tidak boleh kehilangan modulus.",
-            "Keterkaitan": "Alat: B17-03D dan B17-14A/B; dipakai B17-14D."
+            "Keterkaitan": "Alat: B17-03D dan B17-14A, B17-14B; dipakai B17-14D."
           }
         },
         {
@@ -1712,12 +1712,12 @@
           "source_line": 85,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan kesamaan (fg)h=f(gh) dengan menyamakan jumlah koefisien triple.",
-            "Poin bahasan": "• Jumlah triple; • Reindex finite; • Warisan distribusi. Rujukan: R04-S01, R04-S03.",
+            "Poin bahasan": "• Jumlah triple; • Reindex finite; • Warisan distribusi; • Keabsahan reindex karena jumlah finite. Rujukan: R04-S01, R04-S03.",
             "Definisi & notasi": "Koefisien x^k kedua sisi ialah Σ_(i+j+l=k) a_i b_j c_l.",
             "Rumus & prosedur": "Turunkan dari konvolusi dua kali; pakai asosiativitas R dan reindex finite.",
             "Contoh & latihan": "Periksa koefisien x² pada f=1+x,g=1+2x,h=1+3x.",
             "Batas & asumsi": "Bukti seluruh koefisien, bukan satu contoh; tidak memakai infinite power series.",
-            "Keterkaitan": "Alat: B17-14C dan B17-01C/D; memberi sertifikat ring polynomial Buku18."
+            "Keterkaitan": "Alat: B17-14C dan B17-01C, B17-01D; memberi sertifikat ring polynomial Buku18."
           }
         },
         {
@@ -1804,12 +1804,12 @@
           "source_line": 90,
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan S⊆R subring iff nonempty serta tertutup a−b dan ab.",
-            "Poin bahasan": "• Memperoleh nol; • Memperoleh invers tambah; • Warisan hukum. Rujukan: R04-S01.",
+            "Poin bahasan": "• Memperoleh nol; • Memperoleh invers tambah; • Warisan hukum; • Nonempty sebagai gerbang memperoleh identitas aditif. Rujukan: R04-S01.",
             "Definisi & notasi": "S subring umum iff S≠∅ dan untuk semua a,b∈S, a−b,ab∈S.",
             "Rumus & prosedur": "Dari a−a dapat0; dari0−a inverse; dari a−(−b) closure tambah.",
             "Contoh & latihan": "Buktikan Z[i]⊆C subring melalui bentuk a+bi dengan a,b∈Z.",
             "Batas & asumsi": "R ring dan S⊆R; tidak mewajibkan1_R∈S; unital diuji terpisah.",
-            "Keterkaitan": "Alat: subgroup criterion Buku12 dan B17-01C/D; dipakai B17-16A."
+            "Keterkaitan": "Alat: subgroup criterion Buku12 dan B17-01C, B17-01D; dipakai B17-16A."
           }
         },
         {
@@ -1845,7 +1845,7 @@
             "Rumus & prosedur": "Terapkan criterion lalu tunjukkan1 termasuk himpunan.",
             "Contoh & latihan": "Hitung(1+√2)(3−2√2)=−1+√2; latihan cari inverse1+√2 dalam subring.",
             "Batas & asumsi": "Tidak mengklasifikasi unit ring kuadratik; ekstensi field Buku20.",
-            "Keterkaitan": "Alat: B17-15A dan B17-03D; dipakai pembandingan ring/field Buku20."
+            "Keterkaitan": "Latihan mandiri sertifikat bentuk a+b√2 memakai B17-15A dan B17-03D. Ekstensi field adalah ownership Buku20 yang belum dibangun, bukan klaim pemakai hasil ini."
           }
         },
         {
@@ -1863,7 +1863,7 @@
             "Rumus & prosedur": "Ambil s=√2; hitung s−s dan uji syarat koefisien kedua.",
             "Contoh & latihan": "Bandingkan dengan b genap yang justru stabil terhadap produk; buktikan versi genap.",
             "Batas & asumsi": "Koefisien integer dan ambient R; tidak memakai ideal atau modulus quotient.",
-            "Keterkaitan": "Alat: B17-15A/C dan B17-02B; menyiapkan pembangkitan B17-16D."
+            "Keterkaitan": "Alat: B17-15A, B17-15C dan B17-02B; menyiapkan pembangkitan B17-16D."
           }
         },
         {
@@ -1881,7 +1881,7 @@
             "Rumus & prosedur": "Gunakan hasil closure lalu periksa satuan, bukan sebaliknya.",
             "Contoh & latihan": "Bandingkan Z[√2]⊂R,2Z⊂Z dan QE11⊂M2(Q).",
             "Batas & asumsi": "Tidak menyebut semua subring tanpa1_R sebagai ring tanpa satuan internal.",
-            "Keterkaitan": "Alat: B17-04D–F dan B17-15A; diperlukan konvensi homomorphism Buku18."
+            "Keterkaitan": "Alat: B17-04D, B17-04E, B17-04F dan B17-15A; diperlukan konvensi homomorphism Buku18."
           }
         }
       ]
@@ -1965,7 +1965,7 @@
           "source_line": 99,
           "brief": {
             "Tujuan": "Pembaca mampu menyamakan pembangkitan umum dengan kombinasi integer finite kata perkalian panjang positif dari generator.",
-            "Poin bahasan": "• Kata berurutan; • Kombinasi aditif; • Dua containment. Rujukan: R04-S01.",
+            "Poin bahasan": "• Kata berurutan; • Kombinasi aditif; • Dua containment; • Perbedaan koefisien integer dan koefisien Q. Rujukan: R04-S01.",
             "Definisi & notasi": "Kata adalah a1⋯ak,k≥1,ai∈A; jumlah integer finite kata termasuk jumlah kosong0.",
             "Rumus & prosedur": "Buktikan kumpulan kata tertutup selisih dan produk; semua subring pemuat A harus memuatnya.",
             "Contoh & latihan": "Untuk A={E12,E21}, dapatkan E11,E22 dan semua matriks integer2×2.",
@@ -1988,7 +1988,7 @@
             "Rumus & prosedur": "Tunjukkan kedua minimalitas; kata kosong menyediakan1.",
             "Contoh & latihan": "Dalam Z,⟨2⟩_ring=2Z tetapi⟨2⟩_unital=Z.",
             "Batas & asumsi": "Tidak mengasumsikan semua subring sejak awal unital; istilah harus tampil.",
-            "Keterkaitan": "Alat: B17-04F dan B17-16C/D; menyiapkan subring prima Buku20."
+            "Keterkaitan": "Alat: B17-04F dan B17-16C, B17-16D; menyiapkan subring prima Buku20."
           }
         }
       ]
@@ -2023,7 +2023,7 @@
             "Rumus & prosedur": "Untuk z,w sentral, hitung(z−w)r=r(z−w), lalu(zw)r=r(zw).",
             "Contoh & latihan": "Jelaskan mengapa ring komutatif iff C(R)=R.",
             "Batas & asumsi": "R ring umum; tidak memakai notasi Z(R) agar tidak rancu dengan integer contoh.",
-            "Keterkaitan": "Alat: B17-03B/D dan B17-15A; dipakai B17-17B."
+            "Keterkaitan": "Alat: B17-03B, B17-03D dan B17-15A; dipakai B17-17B."
           }
         },
         {
@@ -2077,7 +2077,7 @@
             "Rumus & prosedur": "Uji selisih dan produk untuk a arbitrary menggunakan dua persamaan commute.",
             "Contoh & latihan": "Untuk A={E11,E12} dalam M2(Q), bandingkan dengan pusat yang sudah dihitung.",
             "Batas & asumsi": "R ring; bila ber-1, centralizer unital. Tidak membahas double centralizer theorem.",
-            "Keterkaitan": "Alat: B17-15A dan B17-17A/C; memberi syarat koefisien commute untuk evaluasi polynomial Buku18."
+            "Keterkaitan": "Alat: B17-15A dan B17-17A, B17-17C; memberi syarat koefisien commute untuk evaluasi polynomial Buku18."
           }
         },
         {
@@ -2095,7 +2095,7 @@
             "Rumus & prosedur": "Perluas menjadi a²+ab−ba−b², lalu jelaskan kapan silang hilang.",
             "Contoh & latihan": "Ambil a=E12,b=E21 untuk menunjukkan formula gagal jika syarat dihapus.",
             "Batas & asumsi": "Tidak menyatakan a atau b harus sentral; commute pasangan sudah cukup.",
-            "Keterkaitan": "Alat: B17-03B/D dan B17-17A; dipakai polynomial koefisien commute Buku18."
+            "Keterkaitan": "Menutup Bab pusat dengan uji formula beda kuadrat, memakai B17-03B, B17-03D dan B17-17A; ini latihan mandiri komutasi, bukan lemma wajib evaluasi di Buku18."
           }
         }
       ]
@@ -2166,7 +2166,7 @@
             "Rumus & prosedur": "Baca ac=0 lalu ad+bc=0; pisahkan a=0.",
             "Contoh & latihan": "Bandingkan2+ε dengan3ε dan0; jelaskan mengapa0 tidak disebut nonzero nol-pembagi.",
             "Batas & asumsi": "Q field, D infinite; tidak memakai klasifikasi finite ring.",
-            "Keterkaitan": "Alat: B17-06A/C dan B17-18A; dipakai B17-18D."
+            "Keterkaitan": "Alat: B17-06A, B17-06C dan B17-18A; dipakai B17-18D."
           }
         },
         {
@@ -2179,12 +2179,12 @@
           "source_line": 111,
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan(a+bε)⁻¹=a⁻¹−ba⁻²ε untuk a≠0 dan membuktikan converse.",
-            "Poin bahasan": "• Menyelesaikan dua koordinat; • Dua sisi produk; • Syarat nonzero konstanta. Rujukan: R04-S01.",
+            "Poin bahasan": "• Menyelesaikan dua koordinat; • Dua sisi produk; • Syarat nonzero konstanta; • Converse dari persamaan koefisien konstan. Rujukan: R04-S01.",
             "Definisi & notasi": "U(D)={a+bε:a≠0}; formula inverse memakai ε²=0.",
             "Rumus & prosedur": "Dari ac=1 dapat c=a⁻¹; dari ad+bc=0 dapat d=−ba⁻².",
             "Contoh & latihan": "Inverse2+3ε ialah1/2−3ε/4; verifikasi perkalian.",
             "Batas & asumsi": "Q field; tidak menganggap b harus nonzero atau ε punya inverse.",
-            "Keterkaitan": "Alat: B17-05A dan B17-18A/C; dipakai contoh quotient Buku18."
+            "Keterkaitan": "Identitas internal D ditetapkan B17-18B; formula product B17-18A dan criterion nol-pembagi B17-18C mendukung solusi dua koordinat. Verifikasi inverse memakai B17-05A; contoh quotient terkait ada di Buku18."
           }
         },
         {
@@ -2202,7 +2202,7 @@
             "Rumus & prosedur": "Selesaikan a(a−1)=0 di Q lalu persamaan b; tunjukkan ε²=0 dengan ε≠0.",
             "Contoh & latihan": "Bandingkan D dengan Q×Q yang punya idempoten nontrivial.",
             "Batas & asumsi": "Hanya ring ini; tidak menyimpulkan ketiadaan idempoten nontrivial⇒domain.",
-            "Keterkaitan": "Alat: B17-07C/E dan B17-18A; menyiapkan quotient nilpoten Buku18."
+            "Keterkaitan": "Alat: B17-07C, B17-07E dan B17-18A; menyiapkan quotient nilpoten Buku18."
           }
         }
       ]

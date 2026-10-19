@@ -98,6 +98,7 @@ def main():
     check('B22-Frobenius',len({power(a,2,f) for a in range(16)})==16 and all(power(a,16,f)==a for a in range(16)),True)
     assert not subprocess.check_output(['git','diff','--name-only','HEAD','--','BLUEPRINT_PRODUKSI_EBOOK'],cwd=ROOT).strip()
     report=dict(status='PASS_BEKAL_DAN_CONTOH_TERPILIH_BUKAN_AUDIT',jumlah_buku=6,jumlah_topik=len(ids),jumlah_entri_sumber=len(ledger),karya_utama=1,dokumentasi_independen=1,jumlah_cek_lokal=len(cases),contoh=cases,sha_target_tetap=hashes,blueprint_tidak_diubah=True,izin_membangun=False,batas='Cek hanya contoh terpilih, bukan semua fakta/bukti. Tidak menjalankan Sage. Bukti klosur, arah converse solvabilitas dan generalisasi Galois tetap celah.')
+    report['konteks_snapshot'] = {'fase': 'PRA_PEMBANGUNAN', 'commit_berlaku': '63ae16a95ee40f0e0763d22830d0cbe4637118c9', 'arti_field_historis': 'sha_target_tetap dan blueprint_tidak_diubah hanya memeriksa kerangka sebelum pembangunan, bukan target produk sekarang. Nilai historis dipertahankan; hasil produksi ada di hasil_pembangunan_r04.json.'}
     (D/'hasil_validasi_riset_r04.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
     print(report['status'])
 

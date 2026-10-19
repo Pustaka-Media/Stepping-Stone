@@ -45,7 +45,7 @@ Dua bab Judson tetap satu karya, bukan triangulasi teori independen. GitHub hany
 
 ## 6. Perkakas dan bukti pengujian
 
-Pipeline `bangun_r04.py` terpisah dari R02/R03. Renderer satu-satunya penulis target. Ia membaca field→spec→target→parse/export dan memeriksa equality struktur. Metadata warisan tidak hilang, disimpan pada baseline; metadata buku/Bab baru memuat capaian aktual dan batas asli. Parser memeriksa nesting, posisi, nomor serta render balik exact.
+Pipeline `bangun_r04.py` terpisah dari R02/R03. Renderer satu-satunya penulis target. Ia membaca field→spec→target→parse/export dan memeriksa equality struktur. Metadata warisan tidak hilang, disimpan pada baseline; metadata buku/Bab baru memuat capaian aktual dan batas asli. Parser memeriksa nesting, posisi, nomor serta render balik exact. Export adalah hasil parse target dengan metadata seed dan byte-identik dengan spec pada snapshot ini; bukan jalur export/renderer independen. Klaim enam berkas byte-identical hanya menguji idempotensi, bukan dua implementasi independen.
 
 Dari workspace Executor:
 
@@ -69,3 +69,7 @@ Mandat audit: `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANG
 Buku19–22 tetap berstatus **belum dibangun**, bukan selesai tanpa Brief. Data risetnya masih tersedia dan wajib dibaca lagi sebelum masing-masing tahap authoring; celah proof ED/PID/UFD, klosur, converse radikal dan generalisasi korespondensi yang tercatat harus diselesaikan atau dibatasi jujur. Tidak menyalin template dua buku ini ke seluruh buku berikutnya.
 
 Seluruh hasil ronde wajib commit dan push branch sesi serta verifikasi remote. Commit penyerahan dirujuk di chat agar tidak membuat self-reference hash dalam berkas. Tidak ada kewenangan merge/close PR atau menyatakan audit lulus.
+
+## 8. Tindak lanjut audit dua lensa
+
+Tujuh temuan Operator ditangani melalui sumber field, pelabelan fase riset historis serta penjelasan batas verifikasi. Lihat `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/tanggapan_audit_r04.md`, bagian1–4. Status ditangani lokal, bukan keputusan penutupan temuan oleh Auditor. Poin kini bervariasi3–5 sesuai gerbang proof/tugas; pembuka Tujuan tetap seragam sebagai gaya instruksional, tidak diklaim seluruh gaya bahasa sudah divariasikan. Buku19–22 tetap belum dibangun.

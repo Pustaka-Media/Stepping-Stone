@@ -7,8 +7,8 @@
   },
   "batas": "Empat label dalam sampel ditinjau manual setelah authoring. Definisi/prosedur/contoh mendapat pemeriksaan terarah dan fixture subset; bukan klaim audit penuh semua theorem. Catatan spesifik menyimpan alasan, bukan hasil regex sebagai penilaian semantik.",
   "sha_authoring": {
-    "17": "1f0b7d1a3366bcc62d0498fdcfa80b5c5f17a2cc77b95edb6843d80ea1b1abf9",
-    "18": "f33be80c23c013dfdb87752bc1f194cdeb497e07e89bf325f851174f44c90168"
+    "17": "f1657c14d4c24235716e2c4954f7b6147002c6762cbe32c091f55dcc246ae9f1",
+    "18": "41918a96fc76dc348b80c5e4ca2dbaa48dd06dbe9ca8060ccc260b7b3bf32e6a"
   },
   "sampel": [
     {
@@ -456,5 +456,10 @@
     "Audit independen seluruh195 Brief tetap dibutuhkan.",
     "Koreksi review: link B17-17D ke B17-18A diganti hubungan evaluasi; batas13B menunjuk13F–G; hipotesis lokal2B/15A/11C diperjelas.",
     "Di luar sampel, preview nonkomutatif1C dan tugas10C dipisahkan agar tidak mengulang dua product yang sama tanpa nilai tambah."
-  ]
+  ],
+  "sha_authoring_sebelum_koreksi_audit": {
+    "17": "1f0b7d1a3366bcc62d0498fdcfa80b5c5f17a2cc77b95edb6843d80ea1b1abf9",
+    "18": "f33be80c23c013dfdb87752bc1f194cdeb497e07e89bf325f851174f44c90168"
+  },
+  "review_tindak_lanjut_audit": "Sampel awal tidak dipilih ulang. Koreksi field proof13F/19G, binding definisi17B, variasi cakupan terarah, klausa dependensi serta penandaan terminal ditinjau dari sumber patch perbaiki_audit_r04.py; semua shorthand ID kaitan diperluas. Hash lama dipertahankan agar review awal tidak diperlakukan berlaku tanpa penjelasan pada teks baru."
 }
