@@ -1,0 +1,62 @@
+{
+  "metode": "Riset langsung pada putaran pembangunan, bukan sekadar sumber warisan. Status pembacaan dicatat per sumber. Contoh dan penerapan lokal adalah rancangan Executor, tidak diatribusikan sebagai kutipan sumber.",
+  "sumber": [
+    {
+      "id": "R02-S1",
+      "judul": "MIT 18.06, Spring 2025, Lecture 1–11",
+      "url": "https://github.com/mitmath/1806",
+      "status": "halaman_dibaca_sebagian",
+      "bagian_dibaca": "Lecture 1–11; dua chunk pertama, bukan keseluruhan repository",
+      "ambilan": "REF/RREF; x_p+N(A); pivot, rank–nullity; Col(A) dan N(A). Lecture 5 memuat dimensi tertukar, diperbaiki melalui Lecture 4 dan 8 serta uji ukuran Ax."
+    },
+    {
+      "id": "R02-S2",
+      "judul": "Margalit–Rabinoff, Interactive Linear Algebra, Solution Sets",
+      "url": "https://textbooks.math.gatech.edu/ila/solution-sets.html",
+      "status": "halaman_dibaca_sebagian",
+      "bagian_dibaca": "Objectives, homogeneous systems dan parametric vector form pada chunk 0",
+      "ambilan": "Solusi trivial/nontrivial; ruang masukan berbeda dari span kolom; parameterisasi semua koordinat."
+    },
+    {
+      "id": "R02-S3",
+      "judul": "Purdue MA262, Gaussian Elimination §2.5",
+      "url": "https://www.math.purdue.edu/files/academic/courses/2010spring/MA26200/2_5.pdf",
+      "status": "pdf_dibaca_sebagian_dan_pencarian",
+      "bagian_dibaca": "Chunk 0 untuk contoh awal dan Lemma 2.5.3; Lemma 2.5.5–2.5.9 melalui pencarian",
+      "ambilan": "Gauss + substitusi balik vs Gauss–Jordan; kriteria rank. OCR merusak beberapa matriks: contoh lokal tidak menyalin OCR."
+    },
+    {
+      "id": "R02-S4",
+      "judul": "Nicholson, Gaussian Elimination, LibreTexts",
+      "url": "https://math.libretexts.org/Courses/Mount_Royal_University/Linear_Algebra_with_Applications_(Nicholson)/1:_Systems_of_Linear_Equations/1.2:_Gaussian_Elimination",
+      "status": "hasil_pencarian",
+      "bagian_dibaca": "Cuplikan algoritme dan teorema solusi",
+      "ambilan": "Untuk sistem konsisten, n−r parameter; rank n memberi unik. Belum pembacaan penuh halaman."
+    },
+    {
+      "id": "R02-S5",
+      "judul": "Axler, laman resmi Linear Algebra Done Right",
+      "url": "https://linear.axler.net/",
+      "status": "halaman_dibaca",
+      "bagian_dibaca": "Laman utama penuh; bukan buku PDF",
+      "ambilan": "Urutan ruang vektor, linear maps, eigen, inner product, spectral, generalized eigenvectors; dipakai sebagai peta, bukan audit seluruh teorema."
+    },
+    {
+      "id": "R02-S6",
+      "judul": "MIT 18.04 Spring 2018, Lecture Notes",
+      "url": "https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/lecture-notes/",
+      "status": "halaman_dibaca",
+      "bagian_dibaca": "Indeks topik penuh; belum seluruh PDF terkait",
+      "ambilan": "Peta bilangan kompleks, fungsi analitik, integral kontur, Cauchy, Taylor/Laurent, residu dan conformal transformations."
+    },
+    {
+      "id": "R02-S7",
+      "judul": "MIT Dunkel 18.04, catatan kuliah",
+      "url": "https://math.mit.edu/~dunkel/Teach/18.04_2019S/notes/1804_Main.pdf",
+      "status": "hasil_pencarian",
+      "bagian_dibaca": "Cuplikan log, branch cuts, Cauchy–Riemann dan residu",
+      "ambilan": "Log multivalued memerlukan cabang; log 0 tidak terdefinisi; syarat Cauchy–Riemann perlu diperjelas sebelum produksi Buku 10."
+    }
+  ],
+  "batas_klaim": "Pembacaan sumber tidak otomatis memverifikasi seluruh Brief; contoh aritmetika diuji lokal dan audit substantif lanjutan tetap diperlukan."
+}

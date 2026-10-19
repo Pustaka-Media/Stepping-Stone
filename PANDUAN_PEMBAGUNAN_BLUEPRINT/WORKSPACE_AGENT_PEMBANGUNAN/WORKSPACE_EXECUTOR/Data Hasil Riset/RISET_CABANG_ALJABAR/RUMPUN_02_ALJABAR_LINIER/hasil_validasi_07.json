@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "buku_dibangun": [
+    7
+  ],
+  "buku_belum_dibangun": [
+    8,
+    9,
+    10,
+    11
+  ],
+  "jumlah_bab": 19,
+  "jumlah_subbab_dan_brief": 104,
+  "sebaran_subbab": [
+    5,
+    5,
+    6,
+    5,
+    6,
+    5,
+    6,
+    5,
+    6,
+    5,
+    6,
+    6,
+    5,
+    6,
+    5,
+    5,
+    5,
+    6,
+    6
+  ],
+  "catatan_kosong": 0,
+  "label_wajib_kosong": 0,
+  "kasus_sistem_rasional": 70,
+  "pemeriksaan_numerik": 482,
+  "meleset": 0,
+  "spec_rusak_ditolak": 8,
+  "export_roundtrip_identik": true,
+  "export_membaca_isi_target": true,
+  "target_sha256": "cf6e4b78da73c97cf7289ba97b74eb83d3b449c6411b85cf529511498496038d",
+  "batas_uji": [
+    "Tidak mengklaim semua pembuktian atau semua kalimat matematika telah diverifikasi otomatis.",
+    "Cabang parameter diuji pada nilai acuan; argumen umum ada dalam reduksi simbolik Brief.",
+    "Audit substantif independen dan pratinjau EPUB/Logseq belum dilakukan.",
+    "Variasi jumlah Bab antar buku baru dapat diuji setelah lebih dari satu buku selesai."
+  ]
+}

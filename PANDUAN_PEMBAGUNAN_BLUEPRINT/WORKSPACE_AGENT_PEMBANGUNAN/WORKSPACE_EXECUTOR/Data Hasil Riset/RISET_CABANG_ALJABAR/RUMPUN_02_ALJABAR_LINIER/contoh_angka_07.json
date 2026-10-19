@@ -1,0 +1,2325 @@
+{
+  "metode": "Semua pecahan disimpan sebagai string rasional, dihitung dengan fractions.Fraction; tanpa pembulatan. Registry ini mencakup sistem acuan dan cabang contoh yang diuji, bukan klaim seluruh pembuktian matematika sudah otomatis diverifikasi.",
+  "kasus": [
+    {
+      "id": "07-N001",
+      "nama": "dua variabel unik",
+      "lokasi": [
+        "1C",
+        "2A",
+        "3A–F",
+        "5A–B",
+        "5F",
+        "6A–E"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ]
+      ],
+      "b": [
+        3,
+        3
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": [
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    {
+      "id": "07-N002",
+      "nama": "redundan",
+      "lokasi": [
+        "1D–E"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "b": [
+        2,
+        4
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        2,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N003",
+      "nama": "konflik satu ruas kanan",
+      "lokasi": [
+        "1E",
+        "10B",
+        "18C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "b": [
+        2,
+        5
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N004",
+      "nama": "garis berhimpit",
+      "lokasi": [
+        "2B"
+      ],
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "b": [
+        4,
+        8
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        4,
+        0
+      ],
+      "arah": [
+        [
+          -2,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N005",
+      "nama": "garis sejajar",
+      "lokasi": [
+        "2B"
+      ],
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "b": [
+        4,
+        9
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N006",
+      "nama": "dua bidang",
+      "lokasi": [
+        "2C"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          0
+        ]
+      ],
+      "b": [
+        3,
+        1
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        1,
+        0
+      ],
+      "arah": [
+        [
+          "-1/2",
+          "-1/2",
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N007",
+      "nama": "bidang ketiga redundan",
+      "lokasi": [
+        "2D"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          2,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        3,
+        1,
+        4
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        1,
+        0
+      ],
+      "arah": [
+        [
+          "-1/2",
+          "-1/2",
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N008",
+      "nama": "identitas tanpa tambahan",
+      "lokasi": [
+        "2E"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "b": [
+        2,
+        0
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        2,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N009",
+      "nama": "kontradiksi degenerat",
+      "lokasi": [
+        "2E",
+        "4E"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "b": [
+        2,
+        1
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N010",
+      "nama": "pertukaran kolom",
+      "lokasi": [
+        "3F"
+      ],
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "b": [
+        5,
+        1
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        1,
+        2
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N011",
+      "nama": "pivot melewati kolom pertama",
+      "lokasi": [
+        "4D"
+      ],
+      "A": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        3,
+        1
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        0,
+        1,
+        1
+      ],
+      "arah": [
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N012",
+      "nama": "eliminasi tiga variabel",
+      "lokasi": [
+        "5C–E"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          -1,
+          1
+        ],
+        [
+          1,
+          2,
+          -1
+        ]
+      ],
+      "b": [
+        6,
+        3,
+        2
+      ],
+      "rank_A": 3,
+      "konsisten": true,
+      "partikular": [
+        1,
+        2,
+        3
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N013",
+      "nama": "RREF parametrik",
+      "lokasi": [
+        "6D",
+        "7A–B",
+        "7D",
+        "7F",
+        "9A–B"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          2
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "b": [
+        3,
+        1
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        3,
+        1,
+        0
+      ],
+      "arah": [
+        [
+          -2,
+          1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N014",
+      "nama": "satu kendala dua parameter",
+      "lokasi": [
+        "7C",
+        "7E",
+        "9F"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        2
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        2,
+        0,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N015",
+      "nama": "homogen dua variabel",
+      "lokasi": [
+        "8B"
+      ],
+      "A": [
+        [
+          1,
+          2
+        ]
+      ],
+      "b": [
+        0
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        0,
+        0
+      ],
+      "arah": [
+        [
+          -2,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N016",
+      "nama": "homogen tiga variabel",
+      "lokasi": [
+        "8C–E"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        0
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        0,
+        0,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N017",
+      "nama": "afin sederhana",
+      "lokasi": [
+        "9C–E",
+        "18B",
+        "18F"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        2
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        2,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N018",
+      "nama": "sistem tinggi konsisten",
+      "lokasi": [
+        "10C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "b": [
+        3,
+        1,
+        4
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N019",
+      "nama": "persamaan kolom",
+      "lokasi": [
+        "11A–C"
+      ],
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        4,
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N020",
+      "nama": "dua representasi kolom",
+      "lokasi": [
+        "11D–F",
+        "13C",
+        "13E",
+        "18E"
+      ],
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "b": [
+        3,
+        6
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        3,
+        0
+      ],
+      "arah": [
+        [
+          -2,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N021",
+      "nama": "b tidak tercapai",
+      "lokasi": [
+        "13C"
+      ],
+      "A": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "b": [
+        3,
+        7
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N022",
+      "nama": "ruas kanan kedua",
+      "lokasi": [
+        "13A–B"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "b": [
+        1,
+        3
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        -1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N023",
+      "nama": "superposisi",
+      "lokasi": [
+        "13D"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "b": [
+        4,
+        4
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        4,
+        0
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N024",
+      "nama": "campuran massa",
+      "lokasi": [
+        "14A–B",
+        "14F"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          "1/5",
+          "1/2"
+        ]
+      ],
+      "b": [
+        10,
+        "16/5"
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        6,
+        4
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N025",
+      "nama": "campuran tidak layak",
+      "lokasi": [
+        "14C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          "1/5",
+          "1/2"
+        ]
+      ],
+      "b": [
+        10,
+        8
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        -10,
+        20
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N026",
+      "nama": "tiga produk",
+      "lokasi": [
+        "14D"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          2,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          1
+        ]
+      ],
+      "b": [
+        6,
+        7,
+        8
+      ],
+      "rank_A": 3,
+      "konsisten": true,
+      "partikular": [
+        1,
+        2,
+        3
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N027",
+      "nama": "pengukuran total konflik",
+      "lokasi": [
+        "14E"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          "1/5",
+          "1/2"
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "b": [
+        10,
+        "16/5",
+        21
+      ],
+      "rank_A": 2,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N028",
+      "nama": "dua aliran",
+      "lokasi": [
+        "15B"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        10
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        0,
+        10
+      ],
+      "arah": [
+        [
+          1,
+          -1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N029",
+      "nama": "suplai tidak seimbang",
+      "lokasi": [
+        "15D"
+      ],
+      "A": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "b": [
+        5,
+        6
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N030",
+      "nama": "sirkulasi segitiga",
+      "lokasi": [
+        "15E"
+      ],
+      "A": [
+        [
+          1,
+          -1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1
+        ],
+        [
+          -1,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        0,
+        0,
+        0
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        0,
+        0,
+        0
+      ],
+      "arah": [
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N031",
+      "nama": "koefisien interpolasi",
+      "lokasi": [
+        "16A–B"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4
+        ]
+      ],
+      "b": [
+        1,
+        3,
+        7
+      ],
+      "rank_A": 3,
+      "konsisten": true,
+      "partikular": [
+        1,
+        1,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N032",
+      "nama": "titik interpolasi konflik",
+      "lokasi": [
+        "16C"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        3,
+        4
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N033",
+      "nama": "keluarga interpolan",
+      "lokasi": [
+        "16D"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        3
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        1,
+        2,
+        0
+      ],
+      "arah": [
+        [
+          0,
+          -1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N034",
+      "nama": "pengukuran keempat cocok",
+      "lokasi": [
+        "16E"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          9
+        ]
+      ],
+      "b": [
+        1,
+        3,
+        7,
+        13
+      ],
+      "rank_A": 3,
+      "konsisten": true,
+      "partikular": [
+        1,
+        1,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N035",
+      "nama": "pengukuran keempat konflik",
+      "lokasi": [
+        "16E"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          9
+        ]
+      ],
+      "b": [
+        1,
+        3,
+        7,
+        14
+      ],
+      "rank_A": 3,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N036",
+      "nama": "pivot kecil bukan nol",
+      "lokasi": [
+        "17C"
+      ],
+      "A": [
+        [
+          "1/1000",
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "1000/999",
+        "998/999"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N037",
+      "nama": "hampir redundan",
+      "lokasi": [
+        "17D"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          "2001/1000"
+        ]
+      ],
+      "b": [
+        2,
+        "4001/1000"
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        1,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N038",
+      "nama": "data dua ukuran berbeda",
+      "lokasi": [
+        "17E"
+      ],
+      "A": [
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ],
+      "b": [
+        1,
+        "11/10"
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N039",
+      "nama": "tugas tinggi unik",
+      "lokasi": [
+        "19A"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "b": [
+        4,
+        2,
+        6
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        2
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N040",
+      "nama": "tugas tinggi konflik",
+      "lokasi": [
+        "19A"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          -1
+        ],
+        [
+          3,
+          0
+        ]
+      ],
+      "b": [
+        4,
+        2,
+        7
+      ],
+      "rank_A": 2,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N041",
+      "nama": "tugas lebar",
+      "lokasi": [
+        "19B"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "b": [
+        2,
+        3
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        3,
+        0,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N042",
+      "nama": "tugas aliran",
+      "lokasi": [
+        "19D"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          -1
+        ]
+      ],
+      "b": [
+        12,
+        5
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        7,
+        5,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N043",
+      "nama": "tugas interpolasi",
+      "lokasi": [
+        "19E"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          9
+        ]
+      ],
+      "b": [
+        2,
+        4,
+        8,
+        14
+      ],
+      "rank_A": 3,
+      "konsisten": true,
+      "partikular": [
+        2,
+        1,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N044",
+      "nama": "tugas interpolasi konflik",
+      "lokasi": [
+        "19E"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          9
+        ]
+      ],
+      "b": [
+        2,
+        4,
+        8,
+        15
+      ],
+      "rank_A": 3,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N045",
+      "nama": "sertifikat kombinasi",
+      "lokasi": [
+        "19F"
+      ],
+      "A": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          -1,
+          1
+        ],
+        [
+          2,
+          0,
+          2
+        ]
+      ],
+      "b": [
+        1,
+        2,
+        4
+      ],
+      "rank_A": 2,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N046",
+      "nama": "cek silang Purdue Example 2.5.1",
+      "lokasi": [
+        "R02-S3"
+      ],
+      "A": [
+        [
+          3,
+          -2,
+          2
+        ],
+        [
+          1,
+          -2,
+          1
+        ],
+        [
+          2,
+          -1,
+          -2
+        ]
+      ],
+      "b": [
+        9,
+        5,
+        -1
+      ],
+      "rank_A": 3,
+      "konsisten": true,
+      "partikular": [
+        1,
+        -1,
+        2
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N047",
+      "nama": "cek silang Purdue Example 2.5.2",
+      "lokasi": [
+        "R02-S3"
+      ],
+      "A": [
+        [
+          1,
+          2,
+          -1
+        ],
+        [
+          2,
+          5,
+          -1
+        ],
+        [
+          1,
+          3,
+          2
+        ]
+      ],
+      "b": [
+        1,
+        3,
+        6
+      ],
+      "rank_A": 3,
+      "konsisten": true,
+      "partikular": [
+        5,
+        -1,
+        2
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N048",
+      "nama": "cek silang Gatech bentuk vektor homogen",
+      "lokasi": [
+        "R02-S2"
+      ],
+      "A": [
+        [
+          1,
+          0,
+          -8,
+          -7
+        ],
+        [
+          0,
+          1,
+          4,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "b": [
+        0,
+        0,
+        0
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "arah": [
+        [
+          8,
+          -4,
+          1,
+          0
+        ],
+        [
+          7,
+          -3,
+          0,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N049",
+      "nama": "parameter ruas 2 a=-2",
+      "lokasi": [
+        "12A–B",
+        "12F"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "4/3",
+        "-1/3"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N050",
+      "nama": "pivot ditukar a=-2",
+      "lokasi": [
+        "12E"
+      ],
+      "A": [
+        [
+          -2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        5
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N051",
+      "nama": "parameter ruas a a=-2",
+      "lokasi": [
+        "12C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -2
+        ]
+      ],
+      "b": [
+        1,
+        -2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        0,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N052",
+      "nama": "parameter ruas 2 a=0",
+      "lokasi": [
+        "12A–B",
+        "12F"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "2",
+        "-1"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N053",
+      "nama": "pivot ditukar a=0",
+      "lokasi": [
+        "12E"
+      ],
+      "A": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N054",
+      "nama": "parameter ruas a a=0",
+      "lokasi": [
+        "12C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        0
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        0,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N055",
+      "nama": "parameter ruas 2 singular",
+      "lokasi": [
+        "12B"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N056",
+      "nama": "pivot ditukar a=1",
+      "lokasi": [
+        "12E"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        -1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N057",
+      "nama": "parameter ruas a singular",
+      "lokasi": [
+        "12C",
+        "18D"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        1,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N058",
+      "nama": "parameter ruas 2 a=2",
+      "lokasi": [
+        "12A–B",
+        "12F"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "0",
+        "1"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N059",
+      "nama": "pivot ditukar a=2",
+      "lokasi": [
+        "12E"
+      ],
+      "A": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        -3
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N060",
+      "nama": "parameter ruas a a=2",
+      "lokasi": [
+        "12C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        0,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N061",
+      "nama": "parameter ruas 2 a=3",
+      "lokasi": [
+        "12A–B",
+        "12F"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "1/2",
+        "1/2"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N062",
+      "nama": "pivot ditukar a=3",
+      "lokasi": [
+        "12E"
+      ],
+      "A": [
+        [
+          3,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        2,
+        -5
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N063",
+      "nama": "parameter ruas a a=3",
+      "lokasi": [
+        "12C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "b": [
+        1,
+        3
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        0,
+        1
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N064",
+      "nama": "dua parameter 2,3",
+      "lokasi": [
+        "12D"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "b": [
+        1,
+        3
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "-1",
+        "2"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N065",
+      "nama": "dua parameter tak hingga",
+      "lokasi": [
+        "12D"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        1,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N066",
+      "nama": "dua parameter kosong",
+      "lokasi": [
+        "12D"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        1,
+        2
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N067",
+      "nama": "tugas parameter 1,3",
+      "lokasi": [
+        "19C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "b": [
+        2,
+        3
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "1",
+        "1"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N068",
+      "nama": "tugas parameter tak hingga",
+      "lokasi": [
+        "19C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        2,
+        2
+      ],
+      "rank_A": 1,
+      "konsisten": true,
+      "partikular": [
+        2,
+        0
+      ],
+      "arah": [
+        [
+          -1,
+          1
+        ]
+      ],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N069",
+      "nama": "tugas parameter kosong",
+      "lokasi": [
+        "19C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        2,
+        3
+      ],
+      "rank_A": 1,
+      "konsisten": false,
+      "partikular": null,
+      "arah": [],
+      "kandidat_ditolak": []
+    },
+    {
+      "id": "07-N070",
+      "nama": "tugas parameter -2,6",
+      "lokasi": [
+        "19C"
+      ],
+      "A": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "b": [
+        2,
+        6
+      ],
+      "rank_A": 2,
+      "konsisten": true,
+      "partikular": [
+        "4",
+        "-2"
+      ],
+      "arah": [],
+      "kandidat_ditolak": []
+    }
+  ]
+}

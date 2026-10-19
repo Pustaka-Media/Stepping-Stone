@@ -1,0 +1,124 @@
+# Catatan ~ Keterkaitan; urutan mengikuti field_brief_buku_07.txt. Catatan tidak disalin dari Poin atau Batas.
+@ 1
+Kata linear selalu dibaca relatif terhadap daftar besaran yang sedang dicari, bukan tampilan huruf semata. ~ Perbedaan parameter dan variabel dipakai kembali saat klasifikasi koefisien berparameter pada Bab 12.
+Kesalahan penempatan satu nol akan mengubah sistem sebelum metode eliminasi sempat dijalankan. ~ Urutan koordinat ini menjadi acuan kolom matriks diperbesar pada Bab 4 dan pembacaan jawaban Bab 6D.
+Pemeriksaan kandidat harus berjalan sampai persamaan terakhir meskipun persamaan awal sudah cocok. ~ Substitusi digunakan sebagai pemeriksa independen bagi keluaran eliminasi Bab 5 dan audit Bab 18F.
+Keberadaan satu saksi cukup untuk konsistensi, tetapi klaim ketidakadaan memerlukan alasan yang menutup semua kandidat. ~ Bahasa eksistensi ini diterjemahkan menjadi baris kontradiksi pada Bab 4E dan kriteria rank Bab 10B.
+Dua soal berukuran sama sengaja dipasangkan agar pembaca mencari isi kendala, bukan menghitung baris. ~ Redundansi mendapat gambaran geometris pada Bab 2D dan ukuran aljabarnya pada Bab 10A.
+@ 2
+Ilustrasi titik potong membantu memaknai solusi, bukan menggantikan pemeriksaan koordinat eksak. ~ Titik potong ini menjadi kasus nol parameter dalam klasifikasi rank pada Bab 10C.
+Membandingkan seluruh persamaan membuat kasus garis vertikal tidak memerlukan aturan terpisah. ~ Kelipatan yang sama pada dua ruas menjelaskan munculnya identitas atau kontradiksi pada Bab 4E.
+Satu huruf bebas harus menggerakkan titik di ruang tiga, bukan sekadar memberi nilai satu koordinat. ~ Penulisan tiga koordinat diperluas menjadi bentuk vektor parametrik pada Bab 7D.
+Persamaan tambahan dapat benar-benar hadir di soal tanpa menyusutkan irisan yang sudah ada. ~ Ide kendala turunan mendahului operasi penjumlahan baris Bab 3C dan pembacaan rank Bab 10A.
+Sebelum menggambar, pembaca harus memastikan persamaan memang mendefinisikan objek geometris yang disebut. ~ Pembedaan seluruh ruang dan himpunan kosong menjadi penafsiran baris nol di Bab 4E.
+@ 3
+Pembuktian dimulai dari perubahan urutan yang paling sederhana agar arti ekuivalensi terlihat langsung. ~ Pertukaran yang aman ini dipakai ketika calon pivot pertama nol pada Bab 5A.
+Contoh pengali nol memperlihatkan informasi yang hilang dan mengapa operasi balik menjadi syarat. ~ Larangan pembagian oleh nol mendasari percabangan parameter pada Bab 12B.
+Baris sumber dipertahankan agar pembaca dapat menuliskan operasi invers secara eksplisit. ~ Pemilihan kelipatan untuk meniadakan entri dihitung secara sistematis pada Bab 5B.
+Kolom konstanta diperlakukan sebagai bagian persamaan, bukan catatan di luar perhitungan. ~ Kekeliruan yang sama muncul sebagai jejak salah yang harus diperbaiki pada Bab 18A.
+Argumen maju dan balik mengangkat pengamatan numerik menjadi jaminan bagi semua solusi. ~ Jaminan dua arah dipakai untuk membuktikan kelengkapan parameterisasi pada Bab 7E.
+Perubahan posisi koefisien dapat mengubah arti koordinat meskipun angka jawaban tampak masuk akal. ~ Pelabelan kolom mengikuti urutan variabel Bab 1B; operasi matriks yang lebih umum ditangani Buku 08.
+@ 4
+Pencocokan jumlah kolom dengan daftar variabel menjadi pemeriksaan awal sebelum aritmetika. ~ Ukuran yang sama menentukan ruang masukan dan keluaran pada Bab 11A.
+Pemindaian harus mencakup konstanta agar kontradiksi tidak tertutup oleh nol di bagian koefisien. ~ Pivot konstanta menjelaskan perbedaan dua rank pada Bab 10B.
+Bentuk eselon diperkenalkan sebagai sekumpulan syarat yang bisa diuji, bukan rupa diagonal tertentu. ~ REF merupakan keluaran tahap maju Bab 5 dan masukan normalisasi Gauss–Jordan Bab 6A.
+Kemajuan algoritme diukur lewat posisi aktif, bukan tuntutan pivot pada setiap diagonal. ~ Kolom terlewati menjadi variabel bebas yang didaftarkan pada Bab 7A.
+Dua baris dengan koefisien nol dapat memiliki akibat logis yang berlawanan. ~ Pembacaan ini harus dilakukan sebelum menghitung parameter pada Bab 10D dan audit Bab 18C.
+@ 5
+Pertukaran baris menyelamatkan pilihan pivot tanpa perlu mengubah nama variabel. ~ Menggunakan operasi Bab 3A; kasus parameter yang sekadar memerlukan pertukaran diuji pada Bab 12E.
+Pengali eliminasi diturunkan dari tuntutan nol pada satu posisi agar rumus tidak dihafal tanpa alasan. ~ Reversibilitas berasal dari Bab 3C dan pengulangan pada blok sisanya dibahas Bab 5C.
+Sistem tiga variabel memperlihatkan bahwa eliminasi adalah pengulangan lokal dengan bagian yang sudah selesai tetap terjaga. ~ Menggabungkan syarat REF Bab 4C dengan substitusi balik pada Bab 5D.
+Membaca persamaan dari bawah memastikan setiap nilai yang digunakan sudah tersedia. ~ Sesudah substitusi balik, pemeriksaan terhadap seluruh persamaan asal dilakukan pada Bab 5E.
+Pemeriksaan dilakukan terhadap input awal agar kesalahan yang konsisten di baris antara tetap dapat terdeteksi. ~ Menerapkan uji tupel Bab 1C dan menjadi kebiasaan pada tugas integratif Bab 19A.
+Dua jejak yang sah dapat memiliki pecahan antara berbeda tanpa menandakan salah satu metode keliru. ~ Perbedaan REF ini dikontraskan dengan keunikan RREF pada Bab 6E.
+@ 6
+Normalisasi dipisahkan dari eliminasi agar pembaca tahu tambahan yang diminta oleh bentuk tereduksi. ~ Memakai perkalian baris tak nol Bab 3B dan menyediakan pivot satu untuk Bab 6B.
+Penghapusan ke arah atas menyelesaikan kolom pivot, bukan mengharuskan semua kolom berisi pivot. ~ Setelah kolom pivot bersih, variabel bebas tetap harus diperiksa pada Bab 7A.
+Contoh diagonal satu yang gagal mencegah pemberian nama RREF berdasarkan satu ciri visual. ~ Pemeriksaan seluruh syarat diperlukan sebelum menggunakan teorema keunikan Bab 6E.
+Matriks yang telah rapi tetap harus diterjemahkan kembali ke bahasa variabel semula. ~ Relasi yang dibaca di sini menjadi input penetapan parameter pada Bab 7B.
+Keunikan menyangkut matriks tereduksi, bukan keunikan solusi sistem yang diwakilinya. ~ Jaminan kombinasi baris berasal dari Bab 3E; jumlah solusi tetap ditentukan secara terpisah pada Bab 10.
+@ 7
+Variabel bebas dibaca dari bagian koefisien setelah konsistensi diperiksa terlebih dahulu. ~ Memakai pivot Bab 4D dan menyiapkan perhitungan nullitas pada Bab 9F.
+Koordinat yang dipilih bebas tetap dituliskan dalam tupel akhir agar jawaban tidak kehilangan dimensi. ~ Pengelompokan tupel menjadi pangkal dan arah dilakukan pada Bab 7D.
+Pembaca membandingkan keluarga dua parameter dengan keluarga satu parameter yang keliru untuk melihat solusi yang terbuang. ~ Independensi arah yang menjamin parameter tidak berlebihan dibuktikan pada Bab 8E.
+Memisahkan konstanta dari koefisien parameter membuat struktur keluarga dapat diperiksa dengan substitusi. ~ Arah homogen dibangun pada Bab 8C dan pangkal partikular dijelaskan pada Bab 9A.
+Dua arah pembuktian harus ditulis terpisah agar rumus yang hanya menghasilkan sebagian solusi tidak diterima. ~ Teknik ini menjadi dasar pembuktian S=x_p+N(A) pada Bab 9C.
+Kesamaan keluarga ditentukan oleh himpunan yang tercapai, bukan kesamaan nama atau skala parameter. ~ Pergeseran pangkal dipelajari kembali pada Bab 9E; domain parameter layak berbeda pada Bab 15C.
+@ 8
+Solusi nol adalah titik awal pembuktian konsistensi homogen, bukan jawaban lengkap secara otomatis. ~ Setelah eksistensi terjamin, Bab 8B menentukan apakah ada solusi nonnol.
+Satu koordinat bebas yang dapat diaktifkan menghubungkan hasil eliminasi dengan keberadaan solusi nontrivial. ~ Konstruksi satu per satu ini disistematisasi menjadi solusi khusus pada Bab 8C.
+Pola satu parameter aktif membuat tiap vektor memiliki jejak yang jelas pada koordinat bebas. ~ Pola koordinat ini digunakan untuk membuktikan independensi pada Bab 8E.
+Distributivitas menunjukkan mengapa kombinasi solusi homogen tetap sah untuk setiap skalar. ~ Sifat homogen ini menjadi bagian arah dari keluarga nonhomogen pada Bab 9C.
+Koordinat bebas berfungsi sebagai pembaca koefisien kombinasi, sehingga bukti tidak membutuhkan determinan. ~ Jumlah arah independen menghasilkan nullitas pada Bab 9F; teori basis umum dilanjutkan Buku 09.
+@ 9
+Menolkan parameter adalah pilihan praktis untuk pangkal, bukan kewajiban yang menentukan jawaban tunggal. ~ Pangkal baru yang juga sah dibandingkan pada Bab 9E.
+Pengurangan dua persamaan menghilangkan ruas kanan dan menjelaskan asal arah homogen. ~ Menggunakan linearitas konkret Bab 8D dan memasok arah kelengkapan pada Bab 9C.
+Pembuktian keluarga lengkap memadukan satu pangkal yang diketahui dan seluruh perpindahan yang diperbolehkan. ~ Menggabungkan parameterisasi Bab 7E, ruang nol Bab 8, dan selisih solusi Bab 9B.
+Ketiadaan nol menjadi penyangkal cepat sebelum mencoba membuktikan aksioma penutupan. ~ Gagasan subruang diperdalam di Buku 09; di sini perbandingan cukup memakai solusi homogen Bab 8A.
+Pangkal dapat berganti sementara himpunan perpindahannya tetap, sehingga jawaban tidak perlu seragam bentuknya. ~ Mengembangkan penggantian parameter Bab 7F menggunakan selisih homogen Bab 9B.
+Derajat kebebasan menghitung arah, bukan jumlah persamaan yang tercetak atau jumlah titik sampel. ~ Kriteria rank pada Bab 10 memisahkan kapan hitungan ini sah dan kapan himpunan solusi kosong.
+@ 10
+Menghitung baris asal yang tidak nol dapat melebihkan banyak kendala yang sungguh independen. ~ Menggunakan REF Bab 4C dan memberi ukuran aljabar bagi redundansi Bab 1E.
+Satu kolom tambahan cukup mendeteksi ruas kanan yang bertentangan dengan kendala koefisien. ~ Baris kontradiksi Bab 4E diterjemahkan ke syarat konsistensi sebelum Bab 10C–D.
+Contoh sistem tinggi sengaja dipakai untuk mematahkan dugaan bahwa unik selalu berarti matriks persegi. ~ Kasus m>n diuji lagi melalui data tambahan pada Bab 16E dan tugas Bab 19A.
+Parameter baru dihitung setelah pemeriksaan keberadaan selesai agar sistem konflik tidak diberi keluarga palsu. ~ Menggunakan bukti kelengkapan Bab 7E dan jumlah arah homogen Bab 8E.
+Pohon keputusan harus sekaligus menolak pasangan angka rank yang melanggar ukuran matriks. ~ Mengonsolidasikan Bab 10A–D dan menjadi pemeriksa akhir pada Bab 18F.
+@ 11
+Perkalian Ax diperkenalkan dari persamaan komponen sehingga ukuran hasil tidak sekadar dihafal. ~ Menggunakan tata letak koefisien Bab 1B; perkalian matriks umum tetap menjadi materi Buku 08.
+Membaca secara kolom memberi sudut pandang baru terhadap variabel sebagai bobot yang dicari. ~ Penafsiran ini membuat konsistensi menjadi masalah keanggotaan pada Bab 11C.
+Syarat pada b menggambarkan keluaran yang mungkin, sedangkan x tetap merupakan masukan yang dicari. ~ Membantu membedakan Col(A) dari N(A) Bab 8D dan menangani banyak ruas kanan pada Bab 13C.
+Reduksi dipakai sebagai penunjuk indeks; vektor jawaban diambil kembali dari data asli. ~ Alasan larangan mengambil kolom RREF dijelaskan pada Bab 11F dan didiagnosis pada Bab 18E.
+Dua bobot berbeda menghasilkan keluaran sama tepat karena selisihnya memberi kombinasi kolom nol. ~ Ini adalah penafsiran kolom dari selisih solusi Bab 9B dan nullspace Bab 8D.
+Contoh garis yang berubah menunjukkan bahwa mempertahankan rank lebih lemah daripada mempertahankan ruang kolom. ~ Menjelaskan aturan Bab 11D; matriks elementer formal baru dibangun di Buku 08.
+@ 12
+Parameter ditempatkan sebagai data tetap untuk setiap anggota keluarga agar ukuran sistem tidak berubah diam-diam. ~ Mengembangkan pembedaan linearitas Bab 1A dan mempersiapkan percabangan pivot pada Bab 12B.
+Kasus nol diperiksa sebelum pembagian agar informasi yang hilang dapat ditangani pada sistem asal. ~ Dasarnya operasi reversibel Bab 3B; kelalaian cabang menjadi bahan audit Bab 18D.
+Hilangnya pivot dapat membebaskan variabel bila ruas kanannya menghilang bersama koefisien. ~ Dibandingkan dengan kontradiksi Bab 12B; klasifikasi umumnya memakai Bab 10D.
+Wilayah parameter dipisah berdasarkan koefisien dan kompatibilitas, bukan sekadar daftar contoh nilai. ~ Kasus dua parameter yang lebih integratif diberikan pada Bab 19C.
+Pilihan baris yang buruk tidak boleh ditafsirkan sebagai sifat singular dari seluruh sistem. ~ Menggunakan pertukaran aman Bab 5A dan membedakan pivot nol dari pivot kecil pada Bab 17C.
+Contoh numerik berfungsi sebagai alarm tambahan setelah identitas simbolik dan cakupan cabang diperiksa. ~ Memakai pemeriksaan substitusi Bab 5E dan pembuktian semua kasus dari Bab 12B–D.
+@ 13
+Dua ruas kanan menandai dua tugas yang berbagi koefisien, bukan tambahan persamaan untuk satu tupel. ~ Menggunakan pemisahan A dan b Bab 4A dan menyiapkan pencatatan paralel Bab 13B.
+Penghematan terjadi pada jejak operasi, sementara tiap kolom keluaran tetap dibaca sendiri. ~ Menerapkan pembaruan konstanta Bab 3D; kaitan dengan invers dipelajari kelak di Buku 08.
+A yang sama dapat menerima satu data keluaran dan menolak data keluaran lainnya. ~ Memakai keanggotaan Col(A) Bab 11C serta perbandingan dua rank Bab 10B.
+Kombinasi solusi mengubah ruas kanan dengan kombinasi yang sama; ini bukan penutupan pada satu b tetap. ~ Memperluas linearitas homogen Bab 8D dan menjelaskan peringatan penjumlahan solusi Bab 9B.
+Arah solusi dapat dipakai ulang, tetapi pangkal tetap bergantung pada data keluaran yang sedang diminta. ~ Menggabungkan S=x_p+N(A) Bab 9C dengan uji kompatibilitas Bab 13C.
+@ 14
+Definisi besaran dan unit ditulis sebelum koefisien supaya hasil hitung dapat dikembalikan ke situasi asal. ~ Menggunakan linearitas terhadap variabel Bab 1A dan memasok model massa pada Bab 14B.
+Persamaan total dan persamaan zat terlarut memiliki makna berbeda meskipun memakai variabel yang sama. ~ Penyelesaian memakai Gauss Bab 5; hasilnya masih harus disaring secara fisik pada Bab 14C.
+Nilai negatif dapat menunjukkan target model mustahil tanpa membuat perhitungan SPL menjadi salah. ~ Pemisahan solusi aljabar dan kelayakan dipakai kembali pada aliran Bab 15C serta tugas Bab 19D.
+Lebih banyak komponen menguji disiplin satuan dan urutan variabel, bukan memperkenalkan metode baru. ~ Mengembangkan model Bab 14A–B dengan eliminasi tiga variabel Bab 5C.
+Pengukuran ekstra berfungsi sebagai pemeriksa kompatibilitas, bukan persamaan yang boleh dibuang ketika mengganggu. ~ Memakai kriteria rank Bab 10B dan mendahului pemeriksaan titik tambahan Bab 16E.
+Menyampaikan status model adalah bagian jawaban agar angka yang benar tidak diberi makna fisik yang keliru. ~ Menggabungkan verifikasi Bab 5E, kelayakan Bab 14C, dan audit kelengkapan Bab 18F.
+@ 15
+Konvensi tanda dibuat eksplisit sehingga kesalahan orientasi tidak tersamarkan sebagai kesalahan eliminasi. ~ Melanjutkan neraca besaran Bab 14A dan menyediakan persamaan bagi Bab 15B.
+Satu simpul percabangan dapat menyisakan pilihan aliran; conservation tidak selalu menentukan satu angka. ~ Menggunakan parameterisasi Bab 7B dan menyiapkan pembatasan nonnegatif pada Bab 15C.
+Rentang parameter diperoleh dari arti fisik setiap komponen, bukan ditambahkan sebagai tebakan masuk akal. ~ Memperluas penyaringan Bab 14C dan dipadukan dengan dua neraca pada Bab 19D.
+Menjumlahkan neraca dapat memberi pemeriksaan global yang lebih cepat daripada menyelesaikan semua variabel. ~ Ini penerapan kombinasi persamaan Bab 3C dan pendahulu sertifikat konflik Bab 19F.
+Aliran yang beredar dalam siklus mengubah nilai sisi tanpa menambah suplai dari luar. ~ Sirkulasi dibaca sebagai arah homogen Bab 8D; keseluruhan aliran menjadi translasi seperti Bab 9C.
+@ 16
+Titik input dianggap data tetap sehingga kuadrat pada t tidak menghilangkan linearitas terhadap koefisien. ~ Menggunakan definisi linear relatif terhadap variabel Bab 1A dan materi polinomial Buku 05.
+Pemeriksaan pada titik input asal memastikan koefisien hasil eliminasi benar-benar membangun fungsi yang diminta. ~ Menggunakan eliminasi Bab 5C dan verifikasi substitusi Bab 5E.
+Mengulang input tidak memberi informasi baru kecuali nilainya justru menimbulkan konflik. ~ Menerapkan redundansi Bab 1E dan baris identitas/kontradiksi Bab 4E dalam bahasa fungsi.
+Keluarga fungsi muncul karena datanya kurang, bukan karena koefisien tidak dapat diperlakukan secara linear. ~ Menggunakan dua arah parameterisasi Bab 7E dan jumlah parameter Bab 10D.
+Titik pemeriksa menguji batas model derajat yang telah dipilih, bukan mengizinkan penggantian model diam-diam. ~ Sejalan dengan pengukuran ekstra Bab 14E dan menjadi tugas mandiri pada Bab 19E.
+@ 17
+Pembaca diminta menyatakan mana angka yang dianggap eksak sebelum menilai kecocokan hasil. ~ Menggunakan aritmetika pecahan Buku 01 dan pemeriksaan kandidat Bab 1C.
+Dua besaran ini hidup pada ruang yang dapat berbeda ukuran; kesamaan kecil angkanya tidak menyamakan maknanya. ~ Ukuran mengikuti Ax pada Bab 11A; pembahasan kondisi numerik diarahkan ke cabang Ilmu Komputer.
+Pertukaran pada data hampiran memiliki alasan praktis tambahan meskipun semua langkah sah secara eksak. ~ Menggunakan pilihan pivot Bab 5A dan membedakannya dari hilangnya pivot pada Bab 12E.
+Selisih kecil tetap nonnol dalam masalah eksak; keputusan toleransi memerlukan konteks data yang terpisah. ~ Memperjelas perbedaan redundansi Bab 1E dan parameter yang tepat menolkan pivot Bab 12B.
+Mengganti tujuan menjadi pendekatan merupakan perubahan masalah yang harus disebut, bukan langkah eliminasi tersembunyi. ~ Kriteria konflik tetap Bab 10B; proyeksi dan least squares memerlukan bekal ruang hasil kali dalam Buku 09.
+@ 18
+Audit dimulai dari langkah pertama yang tidak ekuivalen agar koreksi tidak menutupi sumber kesalahan. ~ Memakai operasi seluruh baris Bab 3D dan verifikasi akhir Bab 5E.
+Satu jawaban yang benar dapat tetap gagal memenuhi tuntutan seluruh solusi. ~ Prosedur pemulihan keluarga berasal dari Bab 7B–E dan pangkal partikular Bab 9A.
+Baris yang tampak mengganggu justru dapat menjadi bukti penolakan semua kandidat. ~ Menggunakan pembacaan kontradiksi Bab 4E sebelum aturan jumlah parameter Bab 10D.
+Rumus yang benar pada satu cabang belum mengklasifikasi seluruh keluarga parameter. ~ Mengembalikan disiplin pembagian kasus Bab 12B–D dan pemeriksaan cakupan Bab 12F.
+Kesalahan pembangkit dapat ditemukan dengan menguji satu vektor terhadap garis ruang kolom asal. ~ Memakai aturan kolom asli Bab 11D dan contoh perubahan ruang kolom Bab 11F.
+Kartu pemeriksaan memisahkan kebenaran anggota, kelengkapan keluarga, dan kelengkapan kasus parameter. ~ Menggabungkan Bab 1C, Bab 7E, Bab 10D, dan Bab 12F sebelum tugas integratif Bab 19.
+@ 19
+Dua versi data tambahan menuntut pembaca memeriksa konsistensi sebelum menyebut jawaban unik. ~ Mengintegrasikan sistem tinggi Bab 10C, pemeriksaan persamaan ekstra Bab 14E, dan verifikasi Bab 5E.
+Keluaran harus menyertakan kedua arah bebas agar kelengkapan tidak disembunyikan di balik beberapa titik contoh. ~ Menggabungkan dua parameter Bab 7C, independensi arah Bab 8E, dan hitungan nullitas Bab 9F.
+Klasifikasi harus membagi seluruh bidang parameter menjadi wilayah saling lepas dengan status yang jelas. ~ Menggunakan eliminasi bersyarat Bab 12B–D dan audit cakupan Bab 12F.
+Tugas memiliki dua jawaban berbeda yang sama-sama perlu ditulis: keluarga aljabar dan bagian yang layak. ~ Menggabungkan neraca Bab 15A–B, pembatasan parameter Bab 15C, dan kelayakan Bab 14C.
+Prediksi pada titik baru menjadi alat menolak model tanpa mengulang penyusunan koefisien dari awal. ~ Memadukan interpolasi Bab 16A–B dan pemeriksaan batas derajat Bab 16E.
+Kontradiksi disajikan sebagai sertifikat singkat yang dapat diperiksa tanpa mempercayai seluruh jejak eliminasi. ~ Menggunakan kombinasi reversibel Bab 3C dan makna baris kontradiksi Bab 4E; berbeda dari pencarian solusi Bab 5.
