@@ -598,7 +598,7 @@
 **Brief:**
 - **Tujuan:** Pembaca menentukan akar sebuah polinomial melalui substitusi dan menautkannya dengan persamaan.
 - **Poin bahasan:** definisi: c akar P ⇔ P(c) = 0; mengapa akar = penyelesaian P(x) = 0 (kaitkan dengan persamaan Buku 03 — objeknya sama, sudut pandangnya kini objek); menghitung P(c) substitusi (Buku 05 Bab 1A); akar nyata vs akar yang butuh bilangan lebih luas (Bab 15); menulis daftar akar dengan notasi {…}; akar 0: terjadi saat suku konstanta nol.
-- **Definisi & notasi:** nol polinomial (akar); daftar akar; domain awal: bilangan real.
+- **Definisi & notasi:** akar (nol polinomial) — nilai c dengan P(c) = 0; himpunan akar mencatat setiap nilai berbeda sekali. Multiplicitas akar (pangkat faktor) m berarti P(x) = (x − c)^m Q(x), Q(c) ≠ 0, untuk polinomial P tak nol; m bilangan bulat positif. Penghitungan dengan multiplicitas mengulang c sebanyak m kali; pembahasan rinci pada Bab 7C. Awal pembahasan memakai bilangan real.
 - **Rumus & prosedur:** prosedur cari akar: bentuk rapi → substitusikan kandidat → cocokkan nol → daftarkan; atau faktorkan lalu baca dari hasil kali.
 - **Contoh & latihan:** tentukan semua akar nyata: P(x) = x² − 9; P(x) = x(x − 2)(x + 5); P(x) = x² + 4 (tanpa akar nyata — tandai dulu, putuskan penuh setelah Bab 17); hitung P(−1) untuk P(x) = 2x³ − x lalu simpulkan akar atau bukan.
 - **Batas & asumsi:** nyata lebih dulu; keberadaan akar non-real → Bab 15–17.
@@ -613,10 +613,10 @@
 
 **Brief:**
 - **Tujuan:** Pembaca berpindah bebas antara daftar akar dan bentuk hasil kali faktor linear.
-- **Poin bahasan:** c akar ⇔ (x − c) faktor (teorema faktor Bab 6C); dari akar a, b, c → P = k(x − a)(x − b)(x − c) dengan k parameter pimpinan; dari bentuk terfaktor → akar dibaca langsung termasuk akar berulang; kapan k ≠ 1 (infiniti polinomial dengan akar sama); membaca akar dari faktor berpangkat: (x − 3)² memberi akar 3 dengan kelipatan (Bab 7C); pemeriksaan: derajat hasil kali = jumlah pangkat = derajat.
+- **Poin bahasan:** c akar ⇔ (x − c) faktor (teorema faktor Bab 6C); dari akar a, b, c → P = k(x − a)(x − b)(x − c) dengan k parameter pimpinan; dari bentuk terfaktor → akar dibaca langsung termasuk akar berulang; kapan k ≠ 1 (infiniti polinomial dengan akar sama); membaca akar dari faktor berpangkat: (x − 3)² memberi akar 3 dengan multiplicitas 2 (Bab 7C); pemeriksaan: derajat hasil kali = jumlah pangkat = derajat.
 - **Definisi & notasi:** parameter pimpinan k; translasi akar ⇔ faktor.
 - **Rumus & prosedur:** rumus: akar {r₁…rₙ} → P(x) = aₙ(x − r₁)…(x − rₙ); prosedur: pilih arah → tulis → periksa derajat.
-- **Contoh & latihan:** tulis polinomial pimpinan 1 dengan akar 2, −1, 5; baca seluruh akar dari P(x) = −2(x + 4)²(x − 1); tentukan k bila k(x − 3)(x + 3) harus berkoefisien x sebesar 6.
+- **Contoh & latihan:** tulis polinomial pimpinan 1 dengan akar 2, −1, 5; baca seluruh akar dari P(x) = −2(x + 4)²(x − 1); tentukan k bila k(x − 3)(x + 3) harus berkoefisien x² sebesar 6.
 - **Batas & asumsi:** daftar akar lengkap (real dulu); daftar parsial → faktor parsial Bab 6D.
 - **Keterkaitan:** memakai Bab 6C–E.
 
@@ -630,9 +630,9 @@
 **Brief:**
 - **Tujuan:** Pembaca menentukan multiplicitas suatu akar dari bentuk terfaktor maupun dari pembagian berulang.
 - **Poin bahasan:** definisi: akar c berpangkat m bila (x − c)ᵐ membagi P tetapi (x − c)ᵐ⁺¹ tidak; membaca dari bentuk: (x − 2)³ → akar 2 multiplicitas 3; menentukan lewat pembagian bertahap: bagi sekali → hasil bagi masih 0 di c? → bagi lagi (Bab 6D dengan uji ulang); mengapa akar berpangkat genap dan ganjil berbeda perilaku grafiknya (rujuk Buku 06); menjumlahkan akar: tiap akar dihitung sebanyak multiplicitasnya.
-- **Definisi & notasi:** multiplicitas (kelipatan) akar; akar kembar/ganda — multiplicitas ≥ 2.
+- **Definisi & notasi:** multiplicitas akar m — pangkat faktor linear (x − c) setelah seluruh faktor itu dikeluarkan; akar sederhana memiliki m = 1, akar berulang memiliki m ≥ 2, dan akar kembar memiliki m = 2.
 - **Rumus & prosedur:** prosedur: baca bentuk terfaktor → ekstrak pangkat faktor → multiplicitas; atau bagi berulang sampai hasil bagi tak lagi nol di c.
-- **Contoh & latihan:** sebutkan seluruh akar beserta multiplicitasnya: (x − 1)²(x + 6); x³ − 3x² + 3x − 1 (faktorkan dulu, kenali bentuk hasil kali tiga faktor identik); dari hasil sintetis dua kali nol di c = −1, tulis faktor dan multiplicitasnya.
+- **Contoh & latihan:** sebutkan seluruh akar beserta multiplicitasnya: (x − 1)²(x + 6); x³ − 3x² + 3x − 1 (faktorkan dulu, kenali bentuk hasil kali tiga faktor identik); dari dua pembagian sintetis bersisa nol di c = −1, simpulkan faktor (x + 1)² dan multiplicitas sedikitnya 2; jika hasil bagi terakhir tidak nol di −1, simpulkan multiplicitas tepat 2.
 - **Batas & asumsi:** multiplicitas dihitung pada faktor linear polinomial nyata; pembacaan bentuk lain → Bab 11.
 - **Keterkaitan:** menyiapkan penghitungan akar Bab 7D dan faktorisasi Bab 12.
 
@@ -1224,8 +1224,8 @@
 **Catatan:** Data "x = 2 adalah akar" tidak menyatakan pangkatnya — dan kesimpulan pangkat ganda hanya sah setelah pembagian ganda membuktikannya; subbab memisahkan tiga lapis pengetahuan: akar ada (satu uji), pangkat berapa (uji ulang pada hasil bagi), dan sisa akar tersisa (slot total dikurangi seluruh pengulangan).
 
 **Brief:**
-- **Tujuan:** Pembaca menentukan pangkat akar dari data parsial dan menghitung sisa akar konsisten.
-- **Poin bahasan:** satu uji sukses hanya menjamin pangkat ≥ 1; pembagian ganda menentukan pangkat tepat (Bab 11B); perhitungan slot: derajat = Σ pangkat akar nyata + akar sisa; kesalahan menghitung akar berpangkat sebagai satu; menutup dengan daftar lengkap beserta multiplicities; kasus pangkat maksimal: derajat k dengan k akar sama → bentuk a(x − c)ᵏ (cocokkan dengan Vieta bila perlu).
+- **Tujuan:** Pembaca menentukan multiplicitas akar dari data parsial dan menghitung sisa akar konsisten.
+- **Poin bahasan:** satu uji sukses hanya menjamin pangkat ≥ 1; pembagian ganda menentukan pangkat tepat (Bab 11B); perhitungan slot: derajat = Σ multiplicitas akar real + akar sisa; kesalahan menghitung akar berpangkat sebagai satu; menutup dengan daftar lengkap beserta multiplicitasnya; kasus pangkat maksimal: derajat k dengan k akar sama → bentuk a(x − c)ᵏ (cocokkan dengan Vieta bila perlu).
 - **Definisi & notasi:** pangkat terbukti vs pangkat dugaan; rekap akhir berpengulangan.
 - **Rumus & prosedur:** prosedur: uji akar → bagi → uji hasil bagi → ulangi sampai gagal → hitung pangkat → sisakan slot → tutup sisa.
 - **Contoh & latihan:** dari data "x = 2 akar" pada x⁴ − 6x³ + 12x² − 8x: buktikan pangkatnya dan tulis faktorisasi penuh; derajat 5 dengan akar −1 berpangkat 2 dan akar 4 → berapa slot tersisa dan apa bentuk faktor terakhir.

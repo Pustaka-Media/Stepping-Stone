@@ -47,7 +47,7 @@
 **Brief:**
 - **Tujuan:** Pembaca melukiskan penyelesaian pada garis bilangan dan menuliskan ulang antara tiga wujud: lukisan, rentang, kalimat.
 - **Poin bahasan:** garis bilangan dan arah positif; titik bolong (ketat: <, >) vs titik bulat (tidak ketat: ≤, ≥); panah untuk rentang tak terbatas; segmen tertutup/terbuka; menukar wujud: lukisan → penulisan → kalimat.
-- **Definisi & notasi:** titik bolong — penanda nilai termasuk… tidak termasuk solusi; titik bulat — penanda nilai termasuk; lukisan garis bilangan sebagai alat bantu, bukan jawaban akhir.
+- **Definisi & notasi:** titik bolong (lingkaran kosong) — penanda nilai tidak termasuk solusi; titik bulat (lingkaran terisi) — penanda nilai termasuk solusi. Garis bilangan hanya alat bantu; jawaban akhir ditulis sebagai himpunan atau interval.
 - **Rumus & prosedur:** prosedur: tentukan batas nilai → tandai titik (bolong/bulat) → arahkan ke wilayah pemenuhi → tulis ulang sebagai rentang.
 - **Contoh & latihan:** lukiskan: x ≤ 3; x > −2; −1 < x ≤ 5; tulis ulang lukisan "titik bulat di 0, panah ke kanan" menjadi pertidaksamaan.
 - **Batas & asumsi:** garis bilangan satu variabel saja; dua variabel tidak diangkat di buku ini.

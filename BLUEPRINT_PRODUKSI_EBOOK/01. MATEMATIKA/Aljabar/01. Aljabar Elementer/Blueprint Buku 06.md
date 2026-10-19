@@ -31,7 +31,7 @@
 **Brief:**
 - **Tujuan:** Pembaca menyebutkan ketiga himpunan dengan tepat dan menentukan rentang dari sebuah fungsi.
 - **Poin bahasan:** domain (D) vs kodomain (K) vs rentang (R): R ⊆ K; kesalahan menyebut kodomain sebagai rentang padahal sebagian nilai tidak pernah tercapai; menemukan rentang: daftar hasil semua x (fungsi terhingga), atau amati nilai yang mungkin dicapai aturan (fungsi real luas); kasus rentang ≠ kodomain: f(x) = x² dengan K = seluruh real → R = bilangan ≥ 0; rentang pada diagram panah: himpunan ujung anak panah yang kena; menulis ketiganya dalam notasi himpunan.
-- **Definisi & notasi:** domain; kodomain; rentang; f: A → B.
+- **Definisi & notasi:** f : D → K menyatakan fungsi dengan domain D (masukan yang sah), kodomain K (himpunan sasaran), dan rentang R_f = {f(x) : x ∈ D} ⊆ K. Gunakan D_f untuk domain f; ℝ adalah himpunan bilangan real; A ⊆ B berarti setiap anggota A juga anggota B.
 - **Rumus & prosedur:** rumus: R = { f(x) : x ∈ D }; prosedur: tentukan D → substitusi seluruh x → kumpulkan hasil unik → bandingkan dengan K.
 - **Contoh & latihan:** tentukan ketiganya: f(x) = 2x + 1 dengan D = {0, 1, 2}; f(x) = x² dengan D = seluruh real dan K = seluruh real; pada gambar anak panah {a→3, b→3, c→5}: sebutkan rentang (3, 5 — bukan {3, 5, 5}).
 - **Batas & asumsi:** real; kodomain dinyatakan dalam soal atau disebut "seluruh real" bila tidak ada.
@@ -150,8 +150,8 @@
 **Brief:**
 - **Tujuan:** Pembaca menentukan domain fungsi akar dan menggabungkan beberapa pembatasan.
 - **Poin bahasan:** aturan: √u terdefinisi ⇔ u ≥ 0 (indeks ganjil: tanpa pembatasan signifikan); menyelesaikan ketidaksamaan satu variabel (Buku 04); gabungan: √u / (v) → irisankan {u ≥ 0} ∩ {v ≠ 0} — LIHAT INTERSEKSI; kesalahan umum: menjumlahkan kedua syarat sebagai keadaan terpisah tanpa memotong; kasus lebih dari satu akar: tiap akar menyumbang syaratnya sendiri; domain akar kuadrat negatif di luar real → keluar himpunan; menulis hasil akhir dalam satu kalimat himpunan.
-- **Definisi & notasi:** radikand; indeks genap; irisan pembatas.
-- **Rumus & prosedur:** rumus: D = ℝ ∩ {f(x) ≥ 0} ∩ {g(x) ≠ 0}; prosedur: daftar syarat → selesaikan satu per satu → iris → tulis himpunan.
+- **Definisi & notasi:** radikand — ekspresi di dalam tanda akar; n genap berarti n = 2k untuk k bulat positif. Untuk h(x) = √u(x)/v(x), D_h = {x ∈ D_u ∩ D_v : u(x) ≥ 0 dan v(x) ≠ 0}; ∩ berarti irisan, yaitu nilai yang memenuhi semua syarat. Akar berindeks ganjil tidak menambah syarat tanda radikand, tetapi syarat keterdefinisian u tetap berlaku.
+- **Rumus & prosedur:** untuk √u(x)/v(x), tentukan D_u dan D_v → ambil irisan → tambahkan u(x) ≥ 0 dan v(x) ≠ 0 → selesaikan syarat → tulis domain. Untuk 1/√u(x), gunakan u(x) > 0 pada D_u, karena penyebut tidak boleh nol.
 - **Contoh & latihan:** tentukan domain: √(3x + 6); √(x − 1)/(x − 4); 1/√(x + 2) (dua syarat — irisannya); √(x² + 1) (isinya selalu ≥ 0 — domainnya alami).
 - **Batas & asumsi:** real; akar indeks ganjil terdefinisi pada semua real (cukup disebut, tidak dipakai berulang).
 - **Keterkaitan:** memakai ketidaksamaan Buku 04 sebagai alat.
@@ -166,7 +166,7 @@
 **Brief:**
 - **Tujuan:** Pembaca menentukan domain ekspresi gabungan multi-pembatas.
 - **Poin bahasan:** prosedur tiga langkah: identifikasi semua bentuk bermasalah → daftar syarat masing-masing → iriskan; kasus akar di penyebut: syarat radikand > 0 (tidak pernah nol — penyebut juga menolak 0); irisan yang menyusut sampai satu titik atau habis (kotak-kotak antar titik); kasus irisan habis: domain kosong — dinyatakan sebagai ∅, bukan "salah"; mengecek dua nilai contoh (satu lulus, satu gagal) setiap kali; jangan menuliskan syarat sebagian sebagai jawaban.
-- **Definisi & notasi:** ekspresi gabungan; irisan multi-syarat; himpunan kosong.
+- **Definisi & notasi:** ekspresi gabungan — ekspresi yang memuat beberapa operasi dengan syarat masing-masing; D = ∩ᵢ Dᵢ adalah himpunan masukan yang lolos seluruh pembatas Dᵢ. ∅ berarti himpunan kosong; ℝ \ A berarti semua bilangan real yang tidak berada di A. Interval (a, b) mengecualikan kedua ujung, [a, b] memasukkan keduanya; [a, b) dan (a, b] memasukkan hanya ujung bertanda kurung siku. ±∞ selalu memakai kurung biasa.
 - **Rumus & prosedur:** rumus: D = ∩_i D_i; prosedur: syarat 1 → syarat 2 → … → plot singkat di garis bilangan → iris → simpulkan.
 - **Contoh & latihan:** tentukan domain: (√x)/(x − 4); √(x − 1) + 1/(x − 3), dengan irisan x ≥ 1 dan x ≠ 3; 1/(x² + 1) + √(x − 1); putuskan apakah himpunan {1, 4} memenuhi seluruh syarat pada butir pertama (uji cepat).
 - **Batas & asumsi:** seluruh syarat real; ∅ sah sebagai jawaban.
@@ -1384,7 +1384,7 @@
 **Brief:**
 - **Tujuan:** Pembaca membentuk f+g dan f−g serta menentukan domain hasilnya.
 - **Poin bahasan:** definisi titik demi titik: (f+g)(x)=f(x)+g(x), (f−g)(x)=f(x)−g(x); domain keduanya D_f∩D_g; urutan kerja: tentukan irisan domain → operasikan aturan → sederhanakan hasil; selisih tidak komutatif secara umum; bila salah satu fungsi tidak terdefinisi, hasil operasi juga tidak terdefinisi; rentang hasil tidak otomatis menjadi jumlah atau selisih rentang—pasangan nilai pada x yang sama harus diperhitungkan.
-- **Definisi & notasi:** jumlah fungsi; selisih fungsi; irisan domain.
+- **Definisi & notasi:** jumlah fungsi (f + g)(x) = f(x) + g(x) dan selisih fungsi (f − g)(x) = f(x) − g(x), keduanya pada D_{f±g} = D_f ∩ D_g. D_f ∩ D_g adalah irisan domain, yakni masukan yang sah untuk kedua fungsi.
 - **Rumus & prosedur:** D_{f±g}=D_f∩D_g; prosedur: tulis kedua domain → iris → hitung f(x)±g(x) pada irisan.
 - **Contoh & latihan:** f(x)=√x dan g(x)=x−2: bentuk f+g dan sebutkan domainnya; p(x)=1/(x−1) dan q(x)=√(x+2): tentukan domain (p+q)(x) sebelum menyederhanakan; tunjukkan pada f(x)=x dan g(x)=2x bahwa f−g tidak sama dengan g−f.
 - **Batas & asumsi:** fungsi real; domain asal dianggap sudah dinyatakan atau ditentukan menurut Bab 2.
@@ -1400,7 +1400,7 @@
 **Brief:**
 - **Tujuan:** Pembaca membentuk hasil kali fungsi dan mengidentifikasi domain serta nol hasilnya.
 - **Poin bahasan:** definisi (fg)(x)=f(x)g(x); D_{fg}=D_f∩D_g—tidak ada larangan tambahan khusus dari perkalian; jika f(x)=0 atau g(x)=0 di irisan, hasil kali bernilai nol; akar faktor di luar domain irisan tidak menjadi akar fungsi hasil; perkalian komutatif untuk nilai pada domain bersama; distribusi terhadap jumlah berlaku titik demi titik pada domain yang sama; jangan menyamakan rentang hasil kali dengan hasil kali rentang tanpa memeriksa pasangan masukan.
-- **Definisi & notasi:** hasil kali fungsi; akar fungsi hasil.
+- **Definisi & notasi:** hasil kali fungsi (fg)(x) = f(x)g(x) pada D_{fg} = D_f ∩ D_g; fg bukan komposisi f∘g. Akar fungsi hasil adalah x pada irisan domain dengan f(x)g(x) = 0.
 - **Rumus & prosedur:** (fg)(x)=f(x)g(x), D_{fg}=D_f∩D_g; prosedur: iris domain → kalikan aturan → cari nol faktor → saring terhadap irisan.
 - **Contoh & latihan:** f(x)=√x dan g(x)=x−1: tentukan domain dan akar (fg)(x); p(x)=1/(x−2) dan q(x)=x²−4: tentukan domain hasil kali dan jelaskan status x=2; kembangkan (x+1)(x−3) sebagai hasil kali dua fungsi dan tentukan nolnya.
 - **Batas & asumsi:** kedua fungsi harus terdefinisi pada masukan yang dipakai.
@@ -1573,7 +1573,7 @@
 **Brief:**
 - **Tujuan:** Pembaca membaca interval positif/negatif dan menyusun sketsa konsisten dari data tanda yang diberikan.
 - **Poin bahasan:** di atas sumbu-x berarti f > 0; di bawah berarti f < 0; akar memberi nol; sentuhan dan perpotongan harus cocok dengan tanda di kedua sisi.
-- **Definisi & notasi:** nol fungsi; interval positif; sketsa konsisten tetapi tidak unik.
+- **Definisi & notasi:** nol fungsi — r pada domain dengan f(r) = 0; interval positif — selang tempat f(x) > 0. Untuk polinomial tak nol, multiplicitas m pada faktor (x − r)^m mensyaratkan faktor sisa tidak nol di r. Notasi ∪ menyatakan gabungan himpunan; sketsa konsisten memenuhi data tanda dan akar, tetapi tidak harus unik.
 - **Rumus & prosedur:** baca senarai tanda yang diberikan → tulis interval → tandai akar → sketsa posisi relatif terhadap sumbu-x.
 - **Contoh & latihan:** diberikan f nol pada −2 dan 1, negatif pada (−∞, −2), positif pada (−2, 1) dan (1, ∞). Tulis {x : f(x) ≤ 0} = (−∞, −2] ∪ {1}; sketsa yang memotong pada −2 dan menyentuh pada 1, tanpa mengarang ordinat atau puncak.
 - **Batas & asumsi:** tidak menyusun ulang senarai tanda dari faktor; aturan paritas pangkat: Buku 04 Bab 7D. Data tanda tidak menentukan lokasi ekstrem atau satu grafik unik.
@@ -1659,7 +1659,7 @@
 **Brief:**
 - **Tujuan:** Pembaca memprediksi perilaku grafik pada akar polinomial berdasarkan multiplicitasnya.
 - **Poin bahasan:** tulis polinomial dalam faktor di sekitar r; m ganjil → tanda berbeda di kedua sisi, grafik memotong sumbu-x; m genap → tanda sama di kedua sisi, grafik menyentuh atau menyinggung lalu berbalik; besar pangkat memengaruhi kerataan lokal tetapi tidak memberi koordinat puncak tepat; faktor lain bernilai tak nol di sekitar r sehingga tanda lokalnya tetap; akar berulang dihitung satu titik potong, bukan beberapa titik.
-- **Definisi & notasi:** akar real; multiplicitas; perilaku potong dan sentuh.
+- **Definisi & notasi:** akar real r memenuhi f(r) = 0; multiplicitas m berarti f(x) = (x − r)^m q(x) dengan q(r) ≠ 0. Potong berarti grafik berpindah sisi sumbu-x; sentuh berarti grafik tetap pada sisi yang sama di kedua sisi r.
 - **Rumus & prosedur:** f(x)=(x−r)^m q(x), q(r)≠0; paritas m menentukan perubahan tanda di r; prosedur: baca m → uji tanda di kiri/kanan → tandai potong atau sentuh.
 - **Contoh & latihan:** klasifikasikan akar untuk f(x)=(x−1)²(x+2); klasifikasikan g(x)=−(x+1)³(x−2)²; dari f(x)=(x−3)^4(x+1), tentukan akar yang grafiknya memotong dan yang menyentuh sumbu-x.
 - **Batas & asumsi:** akar dibahas pada faktor linear real; bentuk kurva dekat akar digambar kualitatif tanpa turunan.
@@ -1675,7 +1675,7 @@
 **Brief:**
 - **Tujuan:** Pembaca menyusun sketsa kualitatif yang konsisten dengan akar, tanda, dan arah ujung yang diberikan.
 - **Poin bahasan:** tanda menentukan atas/bawah sumbu; paritas multiplicitas menentukan potong/sentuh; arah ujung dari derajat dan koefisien utama; informasi tidak cukup untuk menentukan ekstrem.
-- **Definisi & notasi:** sketsa kualitatif; akar bermultiplicitas ganjil/genap; arah ujung.
+- **Definisi & notasi:** sketsa kualitatif — gambar yang menunjukkan fitur yang dijamin data, bukan koordinat ekstrem rekaan; multiplicitas m adalah pangkat faktor (x − r) dengan faktor sisa tak nol di r; arah ujung menyatakan arah grafik saat x menuju kiri/kanan jauh.
 - **Rumus & prosedur:** baca data tanda → tandai akar → pilih potong/sentuh → pasang arah ujung → audit terhadap setiap selang.
 - **Contoh & latihan:** untuk f(x) = −(x + 1)³(x − 2)² diberikan f > 0 pada (−∞, −1), f < 0 pada (−1, 2) dan (2, ∞), nol pada −1 dan 2. Sketsa dengan potong pada −1, sentuh pada 2, ujung kiri ke atas dan ujung kanan ke bawah; jangan menetapkan koordinat ekstrem tanpa data tambahan.
 - **Batas & asumsi:** senarai tanda telah diberikan; aturan paritas: Buku 04 Bab 7D. Tanpa konstruksi ulang tanda, turunan, atau klaim sketsa unik.
