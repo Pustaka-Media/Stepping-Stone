@@ -18,6 +18,12 @@ Aturan ini menjadi acuan alur kerja; bagian indeks/draf lama di bawah dipertahan
 6. **Gerbang berhenti wajib.** Selesai meriset dan mencatat, berhenti/istirahat dan tunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya. Selesai riset bukan otomatis izin membangun.
 7. **Tidak mengunci rancangan terlalu dini.** Catatan riset bukan Blueprint/Brief, bukan penetapan Bab/Sub Bab final, dan bukan audit independen. Saat pembangunan diizinkan, struktur dan batas buku tetap mengikuti pedoman produksi; tujuh label inti Brief wajib, Kesalahan umum opsional.
 
+### Penugasan Rumpun 04 — riset dicatat, menunggu keputusan
+
+Operator menugaskan riset materi untuk Rumpun 04 Gelanggang, Lapangan & Galois (Buku 17–22). Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_04_GELANGGANG_LAPANGAN_GALOIS/indeks_riset_r04.md`; tersedia catatan per buku, JSON bekal, ledger lingkup baca serta cek contoh eksak terpilih. Sumber teori Judson dibaca selektif, ditambah dokumentasi resmi SageMath untuk pembanding finite fields; Sage tidak dijalankan.
+
+Tidak ada Blueprint/spec/pipeline produksi yang diubah. Konvensi identitas/subring, normalisasi gcd, syarat Galois dan batas implikasi solvabilitas dicatat untuk mencegah klaim terlalu kuat. Celah bukti dan triangulasi ditulis eksplisit, bukan dianggap selesai karena contoh lolos. Semua catatan wajib commit dan push ke branch sesi. **Berhenti setelah pencatatan; pembangunan maupun riset lanjutan menunggu persetujuan Operator.**
+
 ### Penugasan Rumpun 03 — riset dicatat, menunggu keputusan
 
 Operator menugaskan riset beberapa materi berkualitas untuk Rumpun 03 Teori Grup (Buku 12–16). Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_03_TEORI_GRUP/indeks_riset_r03.md`; catatan dipisah per buku, disertai JSON terstruktur, ledger URL/lingkup baca serta validator contoh lokal.

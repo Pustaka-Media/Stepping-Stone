@@ -1,0 +1,86 @@
+{
+  "sumber": [
+    {
+      "id": "R04-S01",
+      "karya": "Thomas W. Judson, Abstract Algebra: Theory and Applications",
+      "jenis": "Buku ajar S1; sumber PreTeXt upstream",
+      "url": "https://github.com/twjudson/aata/blob/3069910e3ded72ff5e18837a97a0e810c92790e2/src/rings.xml",
+      "jalur_akses": "https://api.github.com/repos/twjudson/aata/contents/src/rings.xml?ref=3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "commit_sumber": "3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "sha256": "857c93085832770e966b02cf3e91559c6a3c7d36f7fa454e3f44382acec68615",
+      "status": "DIBACA_SELEKTIF",
+      "bagian_dibaca": "Rings: definisi, contoh Z_n, matriks, kuaternion dan subring sampai rings-prop-subring; konvensi subring tidak wajib memuat 1. Pernyataan finite domain is field. Ring Homomorphisms and Ideals: pernyataan kernel, isomorfisme pertama; rings-theorem-factor-ring termasuk bukti bebas wakil (asosiatif/distributif ditinggalkan sumber sebagai latihan). rings-theorem-maximal-ideal-field termasuk bukti; prime quotient dan CRT hanya pernyataan.",
+      "pagar_konvensi": "Sumber mengizinkan gelanggang tanpa 1 dan subring tidak berbagi 1; sumber baru memberi ring with unity dengan 1≠0. Pilihan konvensi wajib dinyatakan, termasuk apakah homomorfisme melestarikan 1. Jangan menambah syarat 1∈S lalu tetap memakai 2Z⊂Z sebagai unital subring."
+    },
+    {
+      "id": "R04-S02",
+      "karya": "Thomas W. Judson, Abstract Algebra: Theory and Applications",
+      "jenis": "Buku ajar S1; sumber PreTeXt upstream",
+      "url": "https://github.com/twjudson/aata/blob/3069910e3ded72ff5e18837a97a0e810c92790e2/src/domains.xml",
+      "jalur_akses": "https://api.github.com/repos/twjudson/aata/contents/src/domains.xml?ref=3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "commit_sumber": "3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "sha256": "cdadd1a266f58008c8ae025c76cf8dfcdeaa821f985253d348c58114715fdd04",
+      "status": "DIBACA_SELEKTIF",
+      "bagian_dibaca": "Fields of Fractions dan Factorization: pernyataan domains-theorem-field-of-quotients, lemma-principal-ideal, irreducible in PID, ED=>PID=>UFD, Gauss, D[x] UFD; bukan seluruh bukti. Bagian teori Noetherian tidak dipakai sebagai materi baru."
+    },
+    {
+      "id": "R04-S03",
+      "karya": "Thomas W. Judson, Abstract Algebra: Theory and Applications",
+      "jenis": "Buku ajar S1; sumber PreTeXt upstream",
+      "url": "https://github.com/twjudson/aata/blob/3069910e3ded72ff5e18837a97a0e810c92790e2/src/poly.xml",
+      "jalur_akses": "https://api.github.com/repos/twjudson/aata/contents/src/poly.xml?ref=3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "commit_sumber": "3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "sha256": "ac0972f1a14b0f61cc2d8e0ce6dc28264841e17d4f2b03ab87f7522686395201",
+      "status": "DIBACA_SELEKTIF",
+      "bagian_dibaca": "Polynomial Rings dan Division Algorithm: pernyataan poly-theorem-1/3, poly-proposition-integral-domain, algoritme bagi, factor/zeros, poly-proposition-gcd termasuk bukti monic. Tidak seluruh latihan atau bukti irreducibility.",
+      "pagar_konvensi": "GCD unik setelah normalisasi monik; tanpa normalisasi hanya sampai faktor unit. Bukti yang tampil memilih monic, sehingga jangan menyalin kata unique tanpa pagar ini."
+    },
+    {
+      "id": "R04-S04",
+      "karya": "Thomas W. Judson, Abstract Algebra: Theory and Applications",
+      "jenis": "Buku ajar S1; sumber PreTeXt upstream",
+      "url": "https://github.com/twjudson/aata/blob/3069910e3ded72ff5e18837a97a0e810c92790e2/src/fields.xml",
+      "jalur_akses": "https://api.github.com/repos/twjudson/aata/contents/src/fields.xml?ref=3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "commit_sumber": "3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "sha256": "d257dd1ad0879d5d22fa8a675f01382d7b7b0f0cc284bad2ea18376d8500f273",
+      "status": "DIBACA_SELEKTIF",
+      "bagian_dibaca": "Pernyataan fundamental-of-field-theory, minimal polynomial, simple_extension, finite-extension. fields-proposition-minimal-poly dan fields-theorem-tower-indices termasuk bukti yang tampil. Definisi relative algebraic closure/algebraically closed serta pernyataan existence/uniqueness splitting field dan algebraic closure. Tidak membaca seluruh bukti klosur atau bagian konstruksi Geometri.",
+      "pagar_konvensi": "Algebraic closure unik hingga F-isomorfisme, bukan satu himpunan unik atau isomorfisme kanonik. Relative algebraic closure of F in E tidak otomatis algebraically closed jika E sembarang. Argumen image evaluasi=F(α) perlu irreducibility/quotient field, bukan sekadar image mengandung F dan α."
+    },
+    {
+      "id": "R04-S05",
+      "karya": "Thomas W. Judson, Abstract Algebra: Theory and Applications",
+      "jenis": "Buku ajar S1; sumber PreTeXt upstream",
+      "url": "https://github.com/twjudson/aata/blob/3069910e3ded72ff5e18837a97a0e810c92790e2/src/galois.xml",
+      "jalur_akses": "https://api.github.com/repos/twjudson/aata/contents/src/galois.xml?ref=3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "commit_sumber": "3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "sha256": "c3193750be0e9c4fa8f88a59d4bb824a24fb9331c3d6b226dd879ef408173827",
+      "status": "DIBACA_SELEKTIF",
+      "bagian_dibaca": "Pernyataan automorphism roots-permute, extension-order, primitive-element, fixed-field; definisi normal dan pernyataan finite normal separable iff separable splitting field. Fundamental-galois hanya pernyataan (sumber membatasi base finite atau characteristic zero). theorem-solvable-by-radicals termasuk bukti arah perlu yang ditampilkan; tidak mengklaim seluruh lemma pendukung dan converse terbaca.",
+      "pagar_konvensi": "Tidak memperkuat theorem-solvable-by-radicals dari implikasi perlu menjadi iff. Untuk korespondensi gunakan base Q agar memenuhi batas sumber. Generalisasi arbitrary finite Galois belum dibaca buktinya."
+    },
+    {
+      "id": "R04-S06",
+      "karya": "Thomas W. Judson, Abstract Algebra: Theory and Applications",
+      "jenis": "Buku ajar S1; sumber PreTeXt upstream",
+      "url": "https://github.com/twjudson/aata/blob/3069910e3ded72ff5e18837a97a0e810c92790e2/src/finite.xml",
+      "jalur_akses": "https://api.github.com/repos/twjudson/aata/contents/src/finite.xml?ref=3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "commit_sumber": "3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "sha256": "1a66232e0917f2373a096736bc96c068d9fbdf52a598879f9d7fe64520aafd60",
+      "status": "DIBACA_SELEKTIF",
+      "bagian_dibaca": "Structure of a Finite Field: pernyataan cardinality p^n, splitting-field, subfields, freshmans-dream; finite-theorem-mult-group-finite-field dan finite-lemma-separable-derivative termasuk bukti node. Bagian Polynomial Codes dan implementasi Sage tidak dipakai sebagai sumber teori kode."
+    },
+    {
+      "id": "R04-S07",
+      "karya": "SageMath — Finite field constructor documentation",
+      "jenis": "Dokumentasi perangkat lunak resmi; pembanding komputasi, bukan pengganti bukti",
+      "url": "https://github.com/sagemath/sage/blob/93682d1f51a6a0568dae1f75e25bd05e4af02dff/src/sage/rings/finite_rings/finite_field_constructor.py",
+      "jalur_akses": "https://api.github.com/repos/sagemath/sage/contents/src/sage/rings/finite_rings/finite_field_constructor.py?ref=93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "commit_sumber": "93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "sha256": "6b00402203af3ea1978071aa373353091658342d08ffef90340e2760c89b7d44",
+      "status": "DIBACA_SELEKTIF_TIDAK_DIEKSEKUSI",
+      "bagian_dibaca": "Pendahuluan Conway/pseudo-Conway dan contoh dokumentasi sekitar not guaranteed to be primitive, modulus=primitive, pengujian irreducibility/degree; bukan seluruh modul. Tidak menjalankan Sage atau mengadopsi rincian kinerja/embedding sebagai fakta matematika."
+    }
+  ],
+  "catatan": "Enam bab AATA adalah satu karya, ditambah satu dokumentasi independen SageMath; tujuh entri bukan tujuh buku independen. Isi dibaca online lewat API GitHub pada commit tetap; source penuh tidak disalin ke repository."
+}

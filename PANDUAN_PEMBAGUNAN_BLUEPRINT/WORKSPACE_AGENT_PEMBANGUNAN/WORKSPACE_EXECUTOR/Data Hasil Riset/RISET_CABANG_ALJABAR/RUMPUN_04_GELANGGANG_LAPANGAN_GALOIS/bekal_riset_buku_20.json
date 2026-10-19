@@ -1,0 +1,57 @@
+{
+  "buku": 20,
+  "judul_asli": "Ekstensi Lapangan: Konstruksi, Kedalaman, dan Normalitas",
+  "batas_asli": "Batas: konstruksi ekstensi lapangan, kedalaman, klosur aljabar, dan sifat normal. Korespondensi Galois serta solvabilitas di Buku 21; lapangan hingga khusus di Buku 22.",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 20.md",
+  "sha_target_sebelum": "d6c5ab8f3368ba73628a8f89aa51333b1ea2331ddb1c1595fb1541d3f99509ef",
+  "izin_membangun": false,
+  "topik": [
+    {
+      "id": "R04-B20-T01",
+      "topik": "Adjoin akar sebagai quotient, bukan simbol bebas",
+      "alasan_layak": "Menghubungkan ekstensi ke struktur field yang benar-benar dibangun.",
+      "fakta_metode_inti": "Jika p monik irreducible di F[x], F[x]/(p) field, kelas α memenuhi p(α)=0 dan basis 1,α,…,α^(n−1).",
+      "syarat_batas": "Harus irreducible; untuk α algebraic, gunakan minimal polynomial. F[α]=F(α) perlu alasan quotient field.",
+      "ide_contoh_lokal": "Ide lokal Q(√2): (1+α)^−1=α−1 sebab α²=2; x²−2 irreducible atas Q.",
+      "miskonsepsi": "Quotient oleh polinomial sembarang selalu field.",
+      "keterkaitan_dan_pemilik": "Buku 18 pemilik quotient/isomorfisme; Buku 22 konstruksi finite fields khusus.",
+      "sumber": [
+        "R04-S01",
+        "R04-S04"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "IDE_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R04-B20-T02",
+      "topik": "Tower law dan basis produk",
+      "alasan_layak": "Dimensi di Buku 09 mendapat aplikasi aljabar yang nyata.",
+      "fakta_metode_inti": "Jika F⊂E⊂K berderajat hingga, [K:F]=[K:E][E:F]; basis produk membuktikan spanning serta independensi.",
+      "syarat_batas": "Tak cukup mengalikan derajat masing-masing generator atas F; elemen kedua bisa sudah ada di E.",
+      "ide_contoh_lokal": "Ide lokal Q(√2,√3) berderajat 4 dengan basis 1,√2,√3,√6; bandingkan Q(√2,√8)=Q(√2) berderajat 2.",
+      "miskonsepsi": "Dua generator berderajat 2 selalu menghasilkan derajat 4.",
+      "keterkaitan_dan_pemilik": "Buku 20 pemilik derajat; korespondensi subfield/subgrup milik Buku 21.",
+      "sumber": [
+        "R04-S04"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "IDE_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R04-B20-T03",
+      "topik": "Normal, splitting field dan algebraic closure dibedakan",
+      "alasan_layak": "Mencegah penggunaan istilah tertutup untuk ekstensi yang hanya algebraic.",
+      "fakta_metode_inti": "Normal berarti setiap irreducible F[x] yang punya akar di E split di E. Splitting field serta algebraic closure unik hingga F-isomorfisme, tidak literal/canonical.",
+      "syarat_batas": "Definisi relative algebraic closure dalam E berbeda dari algebraic closure absolut. Keberadaan/keunikan klosur baru terbaca pernyataannya.",
+      "ide_contoh_lokal": "Ide lokal Q(∛2)⊂R tidak normal atas Q sebab dua akar lain x³−2 nonreal; Q(√2) normal.",
+      "miskonsepsi": "Algebraic⇒normal; algebraic closure of Q adalah C; isomorfisme unik karena field isomorfik.",
+      "keterkaitan_dan_pemilik": "Normalitas dipakai Buku 21; tidak membangun geometri penggaris-jangka.",
+      "sumber": [
+        "R04-S04",
+        "R04-S05"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "IDE_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    }
+  ]
+}

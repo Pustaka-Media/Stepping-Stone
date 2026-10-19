@@ -1,0 +1,334 @@
+{
+  "status": "PASS_BEKAL_DAN_CONTOH_TERPILIH_BUKAN_AUDIT",
+  "jumlah_buku": 6,
+  "jumlah_topik": 18,
+  "jumlah_entri_sumber": 7,
+  "karya_utama": 1,
+  "dokumentasi_independen": 1,
+  "jumlah_cek_lokal": 18,
+  "contoh": [
+    {
+      "id": "B17-unit-Z12",
+      "hasil": [
+        1,
+        5,
+        7,
+        11
+      ],
+      "harapan": [
+        1,
+        5,
+        7,
+        11
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B17-idempoten-Z12",
+      "hasil": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "harapan": [
+        0,
+        1,
+        4,
+        9
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B17-nilpoten",
+      "hasil": [
+        0,
+        0
+      ],
+      "harapan": [
+        0,
+        0
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B17-matrix-units",
+      "hasil": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "harapan": [
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B18-evaluasi-F5",
+      "hasil": 0,
+      "harapan": 0,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B18-CRT-bijeksi",
+      "hasil": 15,
+      "harapan": 15,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B18-CRT-operasi",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B19-Gaussian-sisa",
+      "hasil": [
+        -1,
+        -1,
+        2,
+        10
+      ],
+      "harapan": [
+        -1,
+        -1,
+        2,
+        10
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B19-Bezout-koefisien",
+      "hasil": [
+        2,
+        0,
+        0
+      ],
+      "harapan": [
+        2,
+        0,
+        0
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B19-perubahan-F2",
+      "hasil": [
+        1,
+        0,
+        1
+      ],
+      "harapan": [
+        1,
+        0,
+        1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B20-inverse",
+      "hasil": [
+        1,
+        0
+      ],
+      "harapan": [
+        1,
+        0
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B20-generator-dependen",
+      "hasil": [
+        8,
+        0
+      ],
+      "harapan": [
+        8,
+        0
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B21-fixed-basis",
+      "hasil": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "harapan": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          3
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B21-quintic-reduction",
+      "hasil": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "harapan": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B22-F4",
+      "hasil": [
+        true,
+        3,
+        3
+      ],
+      "harapan": [
+        true,
+        3,
+        3
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B22-primitif-atau-bukan",
+      "hasil": [
+        true,
+        5,
+        true,
+        15
+      ],
+      "harapan": [
+        true,
+        5,
+        true,
+        15
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B22-subfields-fixed",
+      "hasil": [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "harapan": [
+        [
+          0,
+          1,
+          6,
+          7
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B22-Frobenius",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    }
+  ],
+  "sha_target_tetap": {
+    "17": "11bf5dfcc4130fa8eebd1d64055abdc2c78200e1de7a529c69dbb6bfb0a94ba7",
+    "18": "0e18225ceaa04e002b047e03f230c8590a2540c991d475d5a00f22a2fbaa39ca",
+    "19": "ab3c40e70c3b0b6e342ea229cc2496f8bccea507339e7e061b504a9a2c4acd8f",
+    "20": "d6c5ab8f3368ba73628a8f89aa51333b1ea2331ddb1c1595fb1541d3f99509ef",
+    "21": "d66a38f198eebc558869242a4b3fa5a1f569f30ce97a39205c9a551c20c432de",
+    "22": "e174ac8625f05b6ec40dd65b552f151563ff639e10867caaaecfbb5333a44166"
+  },
+  "blueprint_tidak_diubah": true,
+  "izin_membangun": false,
+  "batas": "Cek hanya contoh terpilih, bukan semua fakta/bukti. Tidak menjalankan Sage. Bukti klosur, arah converse solvabilitas dan generalisasi Galois tetap celah."
+}
