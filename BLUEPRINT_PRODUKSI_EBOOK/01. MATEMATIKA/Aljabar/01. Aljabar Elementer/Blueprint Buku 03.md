@@ -1113,7 +1113,7 @@
 - **Poin bahasan:** identitas x² + y² = (x + y)² − 2xy; bentuk x² + xy + y² = (x + y)² − xy; membaca persamaan tak tersusun menjadi sum/prod; substitusi nilai sekaligus menghitung bentuk turunan; kapan bentuk tidak bisa dipecah jadi sum/prod.
 - **Definisi & notasi:** bentuk simetris turunan — bentuk dari x dan y yang tidak berubah saat variabel tertukar; identitas memakai Bab 17 Buku 02.
 - **Rumus & prosedur:** rumus: x² + y² = (x+y)² − 2xy; prosedur: cocokkan bentuk dengan identitas → keluarkan (x+y) dan xy → hitung nilainya → lanjutkan sesuai yang ditanya (bentuk turunan selesai di sini; pasangan dibutuhkan → Bab 12A).
-- **Contoh & latihan:** jika x + y = 6 dan xy = 4: hitung x² + y² dan x² + xy + y²; ubah x² − 3xy + y² = 10 bersama data di atas menjadi bentuk sum/prod lalu selesaikan sistem penuh bila memungkinkan.
+- **Contoh & latihan:** jika x + y = 6 dan xy = 4, hitung x² + y² = 28 dan x² + xy + y² = 32. Ubah x² − 3xy + y² = 16 menjadi (x + y)² − 5xy = 16 dan tunjukkan data tadi memenuhinya. Selesaikan sistem x + y = 6, xy = 4: pasangan (3 + √5, 3 − √5) dan kebalikannya; verifikasi persamaan tambahan bernilai 16.
 - **Batas & asumsi:** hanya bentuk yang benar-benar bisa diekspresikan dari (x + y) dan xy; bentuk asimetris → teknik substitusi biasa (Bab 10–11).
 - **Keterkaitan:** memakai identitas Buku 02 Bab 17C dan Bab 12A.
 
@@ -1572,7 +1572,7 @@
 - **Poin bahasan:** alur tetap: kanonik → baca struktur → substitusi/buka → selesaikan kuadrat → saring (u ≥ 0, syarat lain) → kembali ke x → uji akhir; kasus kandidat ditolak semua; kasus akar berganda muncul; semua akar tercatat.
 - **Definisi & notasi:** seluruh perangkat Bab 16; kriteria selesai: seluruh akar real teruji.
 - **Rumus & prosedur:** prosedur per butir: susun → peta teknik → kerjakan → saring → uji → himpunan.
-- **Contoh & latihan:** lima butir: x⁴ − 9x² + 20 = 0; (x² − x)² − 2(x² − x) = 0; (x + 3)²(x − 1) = 4; x⁴ − 7x² + 1 = 0 (akar tidak bulat — tulis apa adanya); (1 − x²)² = 16 (perhatikan urutan pembukaannya).
+- **Contoh & latihan:** lima butir: x⁴ − 9x² + 20 = 0; (x² − x)² − 2(x² − x) = 0; (x² + 3x)² − 2(x² + 3x) − 8 = 0 (u = x² + 3x, R_u = [−9/4, ∞); u = 4 atau −2, keduanya tercapai; akar x = 1, −4, −1, −2); x⁴ − 7x² + 1 = 0 (akar tidak bulat — tulis apa adanya); (1 − x²)² = 16 (perhatikan urutan pembukaannya).
 - **Batas & asumsi:** real saja; seluruh akar wajib lolos uji ke persamaan awal.
 - **Keterkaitan:** menutup Bab 16; Bab 17 memakai identitas buku sebelumnya sebagai pintu faktorisasi.
 

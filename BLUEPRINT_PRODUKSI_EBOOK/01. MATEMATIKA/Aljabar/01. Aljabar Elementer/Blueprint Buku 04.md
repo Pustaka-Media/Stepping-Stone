@@ -596,12 +596,12 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menyiapkan pertidaksamaan pangkat-n sampai siap senarai, lengkap dengan catatan pangkat faktor.
-- **Poin bahasan:** kanonik tetap wajib; faktorisasi derajat 3–4 (Buku 03 Bab 6–8) sebagai alat; menulis daftar akar berurut dengan multiplicities (x − p)ᵏ; mengabaikan sementara faktor tanpa akar real; status ketat dicatat dari tanda awal; mengapa akar kembar tetap masuk daftar (tapi perilakunya khusus — Bab 7D).
+- **Poin bahasan:** kanonik tetap wajib; pola faktorisasi derajat 3–4 dari Buku 05 Bab 9–10 dan faktorisasi dasar Buku 03 Bab 6 sebagai alat; berikan bentuk faktor bila pembaca belum menempuh Buku 05; menulis daftar akar berurut dengan multiplicities (x − p)ᵏ; mengabaikan sementara faktor tanpa akar real; status ketat dicatat dari tanda awal; mengapa akar kembar tetap masuk daftar (tapi perilakunya khusus — Bab 7D).
 - **Definisi & notasi:** pangkat faktor (multiplicitas) — eksponen pada faktor (x − p)ᵏ; daftar akar berurut berpangkat.
 - **Rumus & prosedur:** prosedur: kanonik → faktorkan lengkap → tulis akar + pangkat → siapkan senarai rentang.
 - **Contoh & latihan:** siapkan: x⁴ − 5x² + 4 < 0 (faktorkan sebagai bentuk kuadratik); x³ − 4x² + 4x ≤ 0 (keluarkan x dulu); (x + 1)²(x − 3) > 0 tanpa menyusun ulang (sudah kanonik).
 - **Batas & asumsi:** hanya bentuk yang dapat difaktorkan real; sisanya → subbab E.
-- **Keterkaitan:** memakai faktorisasi Buku 03 Bab 6–8.
+- **Keterkaitan:** memakai faktorisasi dasar Buku 03 Bab 6; pola derajat lebih tinggi dari Buku 05 Bab 9–10 atau bentuk faktor yang diberikan.
 
 </details>
 
@@ -789,7 +789,7 @@
 - **Rumus & prosedur:** rujuk definisi Buku 01 Bab 10A–10C; untuk r > 0 terjemahkan |x − a| < r menjadi a − r < x < a + r dan |x − a| > r menjadi x < a − r atau x > a + r.
 - **Contoh & latihan:** tafsirkan |x − 2| < 3 sebagai jarak dari 2 kurang dari 3, sehingga −1 < x < 5; bedakan dengan |x − 2| > 3.
 - **Batas & asumsi:** tinjauan dasar maksimal satu paragraf; fokus pertidaksamaan, bukan daftar ulang sifat mutlak Buku 01.
-- **Keterkaitan:** menyegarkan mutlak dari Buku 03 Bab 12D sebelum dipakai pada pertidaksamaan.
+- **Keterkaitan:** memakai definisi dan dua kasus nilai mutlak dari Buku 01 Bab 10A–10C; pemecahan definisi untuk menyelesaikan soal dilanjutkan pada Buku 04 Bab 10C.
 
 </details>
 
@@ -971,7 +971,7 @@
 - **Definisi & notasi:** seluruh perangkat Bab 9–10; peta metode sebagai ringkasan keputusan.
 - **Rumus & prosedur:** prosedur per butir: identifikasi bentuk → pilih metode → kerjakan → saring → uji → tulis.
 - **Contoh & latihan:** lima butir: |x − 2| < |x + 4|; |4x + 8| > 12; |2 − x| ≤ |3x + 1|; ||x + 1| − 3| < 2; |x − 6| < −2 (putuskan dulu).
-- **Batas & asumsi:** dua mutlak berhadapan hanya bentuk polos; mutlak berjumlah lebih dari dua di luar cakupan buku.
+- **Batas & asumsi:** dua mutlak berhadapan pada latihan ini hanya bentuk polos; cakupan resmi paling banyak dua kemunculan nilai mutlak, termasuk dua yang berhadapan, dijumlahkan, atau bertumpuk. Tiga atau lebih di luar latihan wajib dan peta metode Bab 18A; perluasan mandiri cukup disebut memakai segmentasi serupa, tanpa contoh atau pembahasan wajib.
 - **Keterkaitan:** menutup mutlak murni; Bab 11 merangkainya dengan linear.
 
 </details>
@@ -1005,11 +1005,11 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan pertidaksamaan jumlah dua nilai mutlak melalui segmentasi di titik belah.
-- **Poin bahasan:** titik belah a dan b sebagai pemotong segmen; di tiap segmen, tanda tiap mutlak sudah pasti → mutlak dibongkar jadi linear biasa; membaca geometri: total jarak ke dua titik minimal 2|a − b| (kapan tercapai); menyelesaikan tiap segmen lalu MENGIRISKAN dengan rentang segmennya; menyatukan hasil segmen yang lolos.
+- **Poin bahasan:** titik belah a dan b sebagai pemotong segmen; di tiap segmen, tanda tiap mutlak sudah pasti → mutlak dibongkar jadi linear biasa; membaca geometri: total jarak ke dua titik minimal |a − b|, tercapai untuk setiap x ∈ [min(a, b), max(a, b)]; di luar interval itu jarak total lebih besar; menyelesaikan tiap segmen lalu MENGIRISKAN dengan rentang segmennya; menyatukan hasil segmen yang lolos.
 - **Definisi & notasi:** titik belah (titik pecah) — nilai yang mengubah tanda isi mutlak; segmentasi — pembacaan per rentang.
 - **Rumus & prosedur:** prosedur: tulis titik belah urut → buat segmen → bongkar mutlak tiap segmen (pakai tanda pasti) → selesaikan → irisan segmen → gabung hasil lolos.
-- **Contoh & latihan:** selesaikan: |x − 1| + |x − 4| < 5 (titik belah 1 dan 4: tiga segmen); |x + 2| + |x − 3| ≥ 7; perhatikan: |x − 1| + |x − 4| < 1 (mengapa hampa bila dibaca dari geometri).
-- **Batas & asumsi:** tepat dua mutlak; tiga atau lebih → segmentasi serupa tetapi lebih panjang (latihan mandiri).
+- **Contoh & latihan:** selesaikan: |x − 1| + |x − 4| < 5 (titik belah 1 dan 4: tiga segmen); |x + 2| + |x − 3| ≥ 7; perhatikan: |x − 1| + |x − 4| < 1 (mengapa hampa bila dibaca dari geometri). Bandingkan |x − 1| + |x − 4| = 3, yang bersolusi seluruh [1, 4]; untuk versi < 5 hasilnya (0, 5), sedangkan versi < 1 tidak memiliki solusi.
+- **Batas & asumsi:** subbab ini membahas tepat dua nilai mutlak yang dijumlahkan; cakupan resmi paling banyak dua kemunculan nilai mutlak, termasuk dua yang berhadapan, dijumlahkan, atau bertumpuk. Tiga atau lebih di luar latihan wajib dan peta metode Bab 18A; perluasan mandiri cukup disebut memakai segmentasi serupa, tanpa contoh atau pembahasan wajib.
 - **Keterkaitan:** konsep jarak Bab 10A dipakai dua kali sekaligus.
 
 </details>
@@ -1112,21 +1112,21 @@
 - **Rumus & prosedur:** prosedur: tulis syarat non-negatif → pastikan terpenuhi pada domain → kuadratkan (tanda tetap) → selesaikan hasilnya → iriskan dengan syarat.
 - **Contoh & latihan:** selesaikan dengan kuadrat ber-syarat: √(2x + 3) < x (siapkan syarat dulu); √(x − 1) ≥ 2; √(3x − 5) > √(x + 1) (kedua sisi sudah ≥ 0 — syarat apa lagi yang perlu).
 - **Batas & asumsi:** kuadrat hanya setelah syarat non-negatif terpasang; tanpa syarat = langkah tidak setara.
-- **Keterkaitan:** aturan kuadrat Buku 03 Bab 12C diuji ulang pada konteks ketidaksetaraan.
+- **Keterkaitan:** operasi mengkuadratkan dan pemeriksaan kandidat dari Buku 03 Bab 14B–14C menjadi bekal; pada pertidaksamaan, kedua ruas nonnegatif menjamin tanda urutan terjaga, lalu hasil diiris dengan semua syarat awal.
 
 </details>
 
 <details>
 <summary><strong>D. Bentuk akar: dari radikal ke pangkat</strong></summary>
 
-**Catatan:** Akar berindeks ganjil terdefinisi dan naik ketat pada seluruh bilangan real. Akar berindeks genap memerlukan radikan nonnegatif; jika pembanding negatif, putuskan langsung dari tanda sebelum mempangkatkan.
+**Catatan:** Akar berindeks ganjil terdefinisi dan naik ketat pada seluruh bilangan real. Akar berindeks genap memerlukan radikan nonnegatif; jika pembanding negatif, putuskan langsung dari tanda sebelum mempangkatkan. Khusus akar kuadrat, (√u)² = u untuk u ≥ 0; nilai mutlak muncul pada arah sebaliknya, √(u²) = |u|.
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan pertidaksamaan bentuk akar dengan konversi ke pangkat dan syarat lengkap.
 - **Poin bahasan:** n ganjil: pemangkatan n menjaga urutan untuk semua real, tanpa syarat tanda u atau v; n genap: u ≥ 0 untuk domain, dan untuk v ≥ 0 kedua sisi dapat dipangkatkan dengan tetap menjaga urutan. Jika v < 0, akar genap selalu > v dan ≥ v pada domain, sedangkan < v, ≤ v, dan = v tidak mempunyai solusi.
 - **Definisi & notasi:** √[n]{u} — akar real ke-n; n bulat ≥ 2. Untuk n genap dipilih akar nonnegatif; untuk n ganjil akar boleh negatif.
 - **Rumus & prosedur:** n ganjil: √[n]{u} ⋛ v ⇔ u ⋛ v^n untuk u, v real. n genap: jika u ≥ 0 dan v ≥ 0, √[n]{u} ⋛ v ⇔ u ⋛ v^n; jika v < 0 gunakan keputusan tanda pada Poin bahasan. Bila v bergantung x, pisahkan daerah v ≥ 0 dan v < 0 lalu gabungkan hasil sah.
-- **Contoh & latihan:** selesaikan √(5x − 4) ≤ 3 menjadi 4/5 ≤ x ≤ 13/5; √[3]{x + 1} > 2 menjadi x > 7 tanpa menambahkan syarat x ≥ −1; √[3]{x + 1} < −2 menjadi x < −9 untuk menguji radikan negatif. Untuk √x ≥ √(3x − 8), domain x ≥ 8/3 dan hasil 8/3 ≤ x ≤ 4. Bandingkan √x > −1 (x ≥ 0) dengan √x < −1 (∅).
+- **Contoh & latihan:** selesaikan √(5x − 4) ≤ 3 dengan syarat 5x − 4 ≥ 0 dan 5x − 4 ≤ 9, sehingga 4/5 ≤ x ≤ 13/5; √[3]{x + 1} > 2 menjadi x > 7 tanpa menambahkan syarat x ≥ −1; √[3]{x + 1} < −2 menjadi x < −9 untuk menguji radikan negatif. Untuk √x ≥ √(3x − 8), domain x ≥ 8/3 dan hasil 8/3 ≤ x ≤ 4. Bandingkan √x > −1 (x ≥ 0) dengan √x < −1 (∅).
 - **Batas & asumsi:** latihan berindeks 2 dan 3; setiap radikal genap membawa syarat domain sendiri. Tidak menambah nilai mutlak tanpa dasar; (√u)² = u untuk u ≥ 0, sedangkan √(u²) = |u|.
 - **Keterkaitan:** menyambungkan bentuk akar Buku 02 dengan mesin ketidaksetaraan.
 
@@ -1574,7 +1574,7 @@
 - **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** status titik — ikut / tidak / dilarang; daftar periksa empat aturan.
 - **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
-- **Contoh & latihan:** periksa solusi: x ≥ 4 untuk soal x − 1 > 3 (titik 4 ikut atau tidak — alasannya); solusi x ≤ 2 untuk soal (x − 2)/(x + 5) ≤ 0 (x = 2 wajar? cek penyebutnya); |x + 1| ≥ 0 ditulis x ≠ −1 (apa yang keliru).
+- **Contoh & latihan:** periksa jawaban x ≥ 4 untuk x − 1 > 3: titik 4 tidak ikut, hasil benar x > 4. Audit jawaban x ≤ 2 untuk (x − 2)/(x + 5) ≤ 0: x = −5 harus dibuang karena penyebut nol, dan seluruh x < −5 tidak termasuk karena pecahan positif (uji x = −6 memberi 8 > 0). Jawaban benar −5 < x ≤ 2; x = 2 tetap ikut karena pembilang nol dan penyebut 7. Audit |x + 1| ≥ 0 yang ditulis x ≠ −1: jawaban benar seluruh ℝ.
 - **Batas & asumsi:** pemeriksaan berlaku untuk semua bentuk; status ditentukan tanda ASLI soal, bukan tanda langkah terakhir. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** merangkum Bab 2C, 5E, 8A, dan 9E.
 - **Kesalahan umum:** menyeragamkan tanda ketat dan tidak ketat — "> 4" dan "≥ 4" memiliki isi yang sama di hampir semua titik, tetapi status titik 4-nya berbeda, dan di titik itulah jawaban diuji.
@@ -1646,7 +1646,7 @@
 - **Definisi & notasi:** peta keputusan bentuk–teknik; pembacaan berlapis.
 - **Rumus & prosedur:** prosedur: identifikasi fitur (pangkat, penyebut, mutlak, jumlah syarat) → cocokkan ke peta → jalankan tekniknya → tutup dengan daftar periksa Bab 19.
 - **Contoh & latihan:** tentukan teknik (belum menyelesaikan): 2x − 5 > 3x; x² − 4x + 4 ≤ 0; (x − 1)/(x + 2) < 0; |2x − 6| ≥ 4; (x − 1)³(x + 4) > 0; sistem dua linear; bentuk campuran |x − 1| < 3 dan x > 0.
-- **Batas & asumsi:** peta hanya untuk bentuk yang diajarkan di sini; di luar peta → subbab B.
+- **Batas & asumsi:** peta hanya untuk bentuk yang diajarkan di sini; di luar peta → subbab B. Metode mutlak dalam peta ini mencakup paling banyak dua kemunculan, sesuai Bab 10E dan Bab 11B; tiga atau lebih tidak menjadi latihan wajib.
 - **Keterkaitan:** merangkum keputusan Bab 1–16.
 
 </details>
@@ -1662,7 +1662,7 @@
 - **Definisi & notasi:** interval real; pasangan terurut; pembatas bilangan bulat.
 - **Rumus & prosedur:** baca variabel dan domain → tentukan jenis keluaran → uji satu kandidat → nyatakan jika soal memerlukan perangkat di luar buku.
 - **Contoh & latihan:** bandingkan x > 2 dengan x + y > 2: x = 3 cukup menentukan kasus pertama, sedangkan kasus kedua masih memerlukan y. Untuk 2 ≤ x ≤ 6 dan x bulat kecuali 4, tulis {2, 3, 5, 6}.
-- **Batas & asumsi:** pertidaksamaan multivariabel dan optimasi tidak diselesaikan di sini; optimasi dirujuk ke Matematika Terapan; peta rumpun: Buku 01 Bab 19E.
+- **Batas & asumsi:** pertidaksamaan multivariabel dan optimasi tidak diselesaikan di sini; optimasi dirujuk ke Matematika Terapan; peta rumpun: Buku 01 Bab 19E. Nilai mutlak mengikuti batas Bab 10E dan Bab 11B: paling banyak dua kemunculan dalam latihan wajib; tiga atau lebih hanya arah perluasan, bukan materi yang diuji.
 - **Keterkaitan:** memakai interval, sistem, dan pembatas konteks pada bab sebelumnya.
 
 </details>

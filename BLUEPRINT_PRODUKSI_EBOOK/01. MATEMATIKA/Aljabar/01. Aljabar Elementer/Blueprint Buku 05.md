@@ -797,17 +797,17 @@
 <details>
 <summary><strong>B. Tarik faktor bersama</strong></summary>
 
-**Catatan:** Langkah pertama yang paling sering dijalankan sekaligus paling sering setengah-setengah: satu suku yang tersisa setelah penarikan menjadikan hasil tidak sempurna — subbab menegaskan syarat penarikan: setiap suku hasil KURANGAN harus ditinggalkan benar-benar kosong, dan faktor yang ditarik adalah yang terbesar yang benar-benar dimiliki semua suku.
+**Catatan:** Faktor bersama dikeluarkan dengan membagi setiap suku, bukan menghapus suku. Untuk koefisien bulat, gunakan FPB nilai mutlak koefisien dan pangkat variabel terkecil di antara suku tak nol; hasil diverifikasi dengan distributif.
 
 **Brief:**
-- **Tujuan:** Pembaca menarik faktor bersama derajat tertinggi dan memeriksa keutuhan hasilnya.
-- **Poin bahasan:** tarik koefisien bersama + pangkat variabel terkecil (x yang benar-benar dimiliki semua suku); pengecekan: hasil dalam kurung tidak boleh menyisakan suku yang masih memuat faktor yang ditarik; penarikan bertahap: 6x² − 9x → 3x(2x − 3); tarik seluruh bentuk (bila semua suku negatif → tarik −1); setelah menarik → cek lagi pola di dalam (bisa faktorkan lagi!).
-- **Definisi & notasi:** faktor bersama; penarikan berlapis.
-- **Rumus & prosedur:** rumus: aₖxᵏ + aₘxᵐ = xᵐ·min(...)(sisa); prosedur: tentukan gcd koefisien + pangkat minimum → tulis di luar → sisakan hasil bagi per suku → lanjut ke pola.
-- **Contoh & latihan:** faktorkan: 4x³ − 6x²; x⁴ − 2x³ + x²; −x² + 5x − 7 (arah tanda); 6x²y… tetap satu variabel: 6x² + 9x − 15 → tarik apa dulu.
-- **Batas & asumsi:** tarik dulu sebelum pola lain; bila tak ada faktor bersama, lanjut pola (subbab C–D).
+- **Tujuan:** Pembaca mengeluarkan faktor bersama koefisien dan variabel dari polinomial berkoefisien bulat, lalu memverifikasinya.
+- **Poin bahasan:** gabungkan suku sejenis lebih dulu; pilih g sebagai FPB nilai mutlak semua koefisien tak nol dan m sebagai pangkat terkecil pada suku tak nol; setiap suku harus dibagi g·x^m; suku yang sama dengan faktor menyisakan 1, bukan hilang. Setelah faktor bersama maksimal dikeluarkan, tidak ada faktor koefisien bulat > 1 atau faktor x yang membagi semua suku sisa; faktor polinomial lain masih mungkin ada.
+- **Definisi & notasi:** P(x) = Σᵢ aᵢx^{kᵢ} tak nol, aᵢ bulat tak nol dan kᵢ bulat nonnegatif; g = FPB(|a₁|, …, |aₙ|) > 0; m = minᵢ kᵢ; aᵢ′ = aᵢ/g.
+- **Rumus & prosedur:** P(x) = g·x^m Σᵢ aᵢ′x^{kᵢ−m}. Gabungkan suku sejenis → tentukan g dan m → bagi setiap suku → tulis faktor di luar kurung → kembangkan balik. Contoh 4x³ − 6x² = 2x²(2x − 3). Menarik −g·x^m juga sah jika semua tanda di dalam dibalik.
+- **Contoh & latihan:** faktorkan 4x³ − 6x² = 2x²(2x − 3); x⁴ − 2x³ + x² = x²(x² − 2x + 1), lalu periksa pola sisa; −8x³ + 12x² − 4x = −4x(2x² − 3x + 1); 6x² + 9x − 15 = 3(2x² + 3x − 5). Untuk −x² + 5x − 7, jelaskan pilihan menarik −1 tanpa mengklaim faktor variabel bersama.
+- **Batas & asumsi:** polinomial satu variabel berkoefisien bulat, bukan polinomial nol; FPB diterapkan pada koefisien tak nol. Faktor bersama dikeluarkan sebelum pola lain; koefisien rasional dapat dibawa ke bulat dengan penyebut bersama.
 - **Keterkaitan:** gerbang seluruh faktorisasi buku.
-- **Kesalahan umum:** menarik sebagian suku (mis. hanya 3x dari 6x² − 9x + 4x) dan mengabaikan suku yang tersisa — faktor bersama harus benar-benar meninggalkan semua suku di dalam kurung bersih dari unsur itu.
+- **Kesalahan umum:** menarik faktor yang tidak membagi semua suku atau menghilangkan suku yang habis dibagi. Pada 6x² − 9x + 4x, gabungkan dulu menjadi 6x² − 5x = x(6x − 5); faktor koefisien 3 tidak membagi seluruh koefisien.
 
 </details>
 
@@ -818,10 +818,10 @@
 
 **Brief:**
 - **Tujuan:** Pembaca memfaktorkan trinomial x² + px + q melalui pasangan konstanta bertanda.
-- **Poin bahasan:** pola: x² + (a + b)x + ab = (x + a)(x + b); tanda q menentukan: q > 0 → se-tanda (sama dengan tanda p); q < 0 → berlawanan (yang lebih besar mengikuti tanda p); kasus p = 0 (kuadrat nol-tengah); trinomial pimpinan ≠ 1 → keluarkan pimpinan dulu ATAU pakai pencarian dua suku (Bab 9D tinjau); verifikasi kembangkan.
+- **Poin bahasan:** pola monik x² + (a + b)x + ab = (x + a)(x + b); tanda konstanta menentukan kemungkinan tanda pasangan. Untuk Ax² + Bx + C, A ≠ 0, cari r + s = B dan rs = AC, lalu pecah suku tengah dan kelompokkan; verifikasi dengan pengembangan. Bila pasangan rasional belum ditemukan, jangan menyimpulkan tak terfaktor real.
 - **Definisi & notasi:** pasangan konstanta; pola trinomial pimpinan-1.
-- **Rumus & prosedur:** rumus: x² + px + q = (x + a)(x + b), a + b = p, ab = q; prosedur: baca p dan q → cari pasangan bertanda → tulis faktornya → kembangkan verifikasi.
-- **Contoh & latihan:** faktorkan: x² + 7x + 12; x² − 5x + 6; x² − 9 (struktur beda — subbab D); x² − 4x + 4 (kasus pasangan sama); 2x² + 7x + 3 (pimpinan 2 — tiru langkah pola yang cocok).
+- **Rumus & prosedur:** monik: x² + px + q = (x + a)(x + b) jika a + b = p dan ab = q. Nonmonik: cari r + s = B, rs = AC → Ax² + rx + sx + C → kelompokkan faktor. Contoh 2x² + 7x + 3: AC = 6, r = 6, s = 1 → 2x² + 6x + x + 3 → 2x(x + 3) + (x + 3) → (2x + 1)(x + 3).
+- **Contoh & latihan:** faktorkan x² + 7x + 12; x² − 5x + 6; x² − 9 (pola selisih kuadrat, subbab D); x² − 4x + 4; 2x² + 7x + 3 (gunakan prosedur AC di atas).
 - **Batas & asumsi:** akar rasional dulu; tak ketemu pasangan → tandai (Bab 12 menyediakan kandidat sistematis). Tempat utama pemfaktoran polinomial umum dan latihan pemilihan faktor; Buku 02 Bab 19 hanya pola identitas, Buku 03 Bab 6 memakai faktor untuk mencari akar, bukan mengulang katalog faktor.
 - **Keterkaitan:** memakai pola Buku 02 dan pengalaman Buku 03 Bab 6.
 
@@ -955,8 +955,8 @@
 - **Poin bahasan:** mengenali pola: pangkat 4-2-0 atau kelipatannya; substitusi y = x² (atau y = x³ bila pangkat 6-3-0) → faktorkan sebagai trinomial → kembalikan ke x → lanjutkan (faktor kuadrat mungkin pecah lagi / D < 0); kasus pangkat tengah tidak eksplisit → menulis x⁴ − 5x² + 4; setelah kembali: pangkat y² → x⁴ harus dibaca ulang; verifikasi derajat.
 - **Definisi & notasi:** bentuk kuadratik-berpangkat (bentuk dalam y = xᵐ).
 - **Rumus & prosedur:** prosedur: tulis ax²ᵐ + bxᵐ + c → y = xᵐ → faktorkan → y-substitusi balik → cek D tiap faktor → verifikasi.
-- **Contoh & latihan:** faktorkan: x⁴ − 13x² + 36; x⁴ − 5x² + 4 (bandingkan contoh E sebelumnya); x⁶ − 7x³ + 10; 16x⁴ − 81 (dua jalur: beda kuadrat dua kali ATAU bentuk y — pilih & jelaskan).
-- **Batas & asumsi:** hanya pangkat genap berselang; pangkat ganjil 3-… → teknik lain.
+- **Contoh & latihan:** faktorkan: x⁴ − 13x² + 36; x⁴ − 5x² + 4 (butir yang sama pada Bab 9E; sekarang gunakan y = x² dan bandingkan kedua jalan); x⁶ − 7x³ + 10; 16x⁴ − 81 (dua jalur: beda kuadrat dua kali ATAU bentuk y — pilih & jelaskan).
+- **Batas & asumsi:** bentuk Ax^{2m} + Bx^m + C untuk m bulat positif; m dapat genap atau ganjil, misalnya m = 2 atau 3. Ini faktorisasi identitas, bukan penyelesaian y yang bebas dari batas rentang saat dikembalikan menjadi x.
 - **Keterkaitan:** memakai pola Bab 9C pada bentuk berpangkat.
 
 </details>
@@ -1585,10 +1585,10 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menyatakan teorema pasangan konjugat beserta syarat sahnya dan menemukan pasangan akar.
-- **Poin bahasan:** pernyataan: P berkoefisien real, z akar ⇒ z̄ akar (pangkat sama); SYARAT: koefisien real — bila ada satu koefisien pun yang kompleks, teorema tidak otomatis (kontraproduk ringan: P = x − (1 + i) punya akar 1 + i tanpa konjugatnya); memakai Vieta kompleks: penjumlahan semua akar real (koefisien real) → akar non-real harus saling meniadakan imajiner → berpasangan; jumlah akar genap untuk non-real; contoh cepat: akar 2 + 3i pada kubik real → langsung ada 2 − 3i.
+- **Poin bahasan:** pernyataan: P berkoefisien real, z akar ⇒ z̄ akar (pangkat sama); SYARAT: koefisien real — bila ada satu koefisien pun yang kompleks, teorema tidak otomatis (kontracontoh singkat: P = x − (1 + i) punya akar 1 + i tanpa konjugatnya); alasan teorema: untuk koefisien real, P(z̄) = overline{P(z)}, sehingga P(z) = 0 mengakibatkan P(z̄) = 0; jumlah akar yang real dari Vieta hanya pemeriksaan konsistensi, bukan bukti pasangan konjugat; jumlah akar genap untuk non-real; contoh cepat: akar 2 + 3i pada kubik real → langsung ada 2 − 3i.
 - **Definisi & notasi:** teorema pasangan konjugat; pasangan akar non-real.
 - **Rumus & prosedur:** rumus: P(x) ∈ ℝ[x], P(z) = 0 ⇒ P(z̄) = 0; prosedur temukan pasangan: ambil bagian imaginer akar → balik tandanya → daftarkan sebagai akar berikutnya.
-- **Contoh & latihan:** untuk polinomial real, tulis pasangan dari akar: −5i; 1 − i√2; 3 + 0i (apa pasangannya); nyatakan akar ketiga kubik real bila dua akarnya 4 + i dan 4 − i.
+- **Contoh & latihan:** untuk polinomial real, tulis pasangan dari akar: −5i; 1 − i√2; 3 + 0i (apa pasangannya); untuk kubik berkoefisien real dengan dua akar 4 + i dan 4 − i, simpulkan akar ketiga real; jelaskan bahwa nilainya belum dapat ditentukan tanpa data tambahan seperti jumlah akar.
 - **Batas & asumsi:** koefisien real (tanpa kecuali); pangkat pasangan sama; akar real berpasangan dengan dirinya sendiri (tidak dihitung ganda).
 - **Keterkaitan:** menyelesaikan teka-teki anggaran Bab 16C.
 - **Kesalahan umum:** menerapkan pasangan konjugat tanpa memeriksa koefisien polinomial — teorema hanya sah untuk koefisien real; pada x − (1 + i), akar 1 + i tidak memiliki pasangan konjugat — satu-satunya akar tetap 1 + i, tanpa memaksa kehadiran 1 − i.
