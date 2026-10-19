@@ -590,7 +590,7 @@
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan pangkat matriks persegi secara konsisten.",
             "Poin bahasan": "A⁰=Iₙ; Aᵏ produk k faktor; eksponen bulat nonnegatif.",
-            "Definisi & notasi": "AᵖAᵠ=Aᵖ⁺ᑫ untuk p,q≥0.",
+            "Definisi & notasi": "AᵖAᵠ=Aᵖ⁺ᵠ untuk p,q≥0.",
             "Rumus & prosedur": "gunakan asosiativitas → hitung pangkat bertahap → cek bentuk.",
             "Contoh & latihan": "untuk A=[2,1;1,1], A²=[5,3;3,2].",
             "Batas & asumsi": "Pangkat nol didefinisikan sebagai identitas juga untuk matriks nol; pangkat negatif memerlukan invers.",

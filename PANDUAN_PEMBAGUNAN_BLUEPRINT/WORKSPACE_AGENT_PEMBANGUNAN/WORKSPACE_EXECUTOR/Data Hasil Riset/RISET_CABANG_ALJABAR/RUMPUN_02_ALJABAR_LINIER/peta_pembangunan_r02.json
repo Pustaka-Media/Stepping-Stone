@@ -83,5 +83,6 @@
       "status_audit": "menunggu_audit_seluruh_rumpun_dua_lensa"
     }
   ],
-  "keputusan": "Seluruh Blueprint Buku 07–11 Rumpun 02 telah dibangun dan lulus uji lokal. Belum audit independen. Instruksi audit seluruh Brief melalui lensa kebenaran dan generik/overlap disiapkan; bukan pengesahan rumpun. Semua judul/batas dipertahankan."
+  "keputusan": "Seluruh Blueprint Buku 07–11 Rumpun 02 telah dibangun dan lulus uji lokal. Belum audit independen. Instruksi audit seluruh Brief melalui lensa kebenaran dan generik/overlap disiapkan; bukan pengesahan rumpun. Semua judul/batas dipertahankan.",
+  "pemetaan_judul_buku_10": "Judul asli dipertahankan. Cakupan sah: aljabar Bab 1–10; analisis fungsi kompleks Bab 11–19; transformasi Möbius Bab 20–21; integrasi Bab 22. Judul bukan pembatas cakupan pada polar/De Moivre/akar persatuan saja."
 }

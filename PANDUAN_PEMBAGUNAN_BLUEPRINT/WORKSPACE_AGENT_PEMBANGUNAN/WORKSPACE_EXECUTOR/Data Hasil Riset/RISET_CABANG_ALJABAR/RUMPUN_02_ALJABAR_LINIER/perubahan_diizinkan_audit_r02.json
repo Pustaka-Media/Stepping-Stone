@@ -1,0 +1,142 @@
+{
+  "baseline": "64e52fcd20141ce367ab08377c097439d9a0ee3b",
+  "laporan_auditor": "63bde29",
+  "perubahan": [
+    {
+      "temuan": "F-01",
+      "buku": 7,
+      "ref": "3C",
+      "field": "Batas & asumsi",
+      "sebelum": "- **Batas & asumsi:** c boleh nol; jangan menganggap Rᵢ←Rᵢ+cRᵢ selalu reversibel.",
+      "sesudah": "- **Batas & asumsi:** Untuk i≠j, c boleh nol dan operasi selalu reversibel dengan Rᵢ←Rᵢ−cRⱼ. Memakai baris sendiri menghasilkan (1+c)Rᵢ, yang tidak reversibel saat c=−1. Penskalaan Rᵢ←cRᵢ memerlukan c≠0."
+    },
+    {
+      "temuan": "F-02",
+      "buku": 8,
+      "ref": "6C",
+      "field": "Definisi & notasi",
+      "sebelum": "- **Definisi & notasi:** AᵖAᵠ=Aᵖ⁺ᑫ untuk p,q≥0.",
+      "sesudah": "- **Definisi & notasi:** AᵖAᵠ=Aᵖ⁺ᵠ untuk p,q≥0."
+    },
+    {
+      "temuan": "F-03",
+      "buku": 9,
+      "ref": "3C",
+      "field": "Keterkaitan",
+      "sebelum": "- **Keterkaitan:** Konsistensi Ax=b ditafsirkan sebagai keanggotaan image pada Bab 11F.",
+      "sesudah": "- **Keterkaitan:** Konsistensi Ax=b ditafsirkan sebagai keanggotaan image pada Bab 11B."
+    },
+    {
+      "temuan": "F-04",
+      "buku": 10,
+      "ref": "22A",
+      "field": "Definisi & notasi",
+      "sebelum": "- **Definisi & notasi:** p(z)=1+2z+3z²+4z³+5z⁴.",
+      "sesudah": "- **Definisi & notasi:** ζ=e^(2πi/3), p(z)=1+2z+3z²+4z³+5z⁴; Sᵣ=Σ(j≡r mod 3)aⱼ untuk r=0,1,2."
+    },
+    {
+      "temuan": "F-04",
+      "buku": 10,
+      "ref": "22A",
+      "field": "Rumus & prosedur",
+      "sebelum": "- **Rumus & prosedur:** evaluasi pada 1,i,−1,−i → rata-ratakan → cek filter.",
+      "sesudah": "- **Rumus & prosedur:** gunakan filter Bab 7E: Sᵣ=(1/3)Σ(k=0..2)ζ^(−rk)p(ζ^k) → hitung ketiga kelas → cek jumlahnya p(1)."
+    },
+    {
+      "temuan": "F-04",
+      "buku": 10,
+      "ref": "22A",
+      "field": "Contoh & latihan",
+      "sebelum": "- **Contoh & latihan:** rata-rata p pada empat akar persatuan adalah 6.",
+      "sesudah": "- **Contoh & latihan:** (S₀,S₁,S₂)=(5,7,3) dan S₀+S₁+S₂=15=p(1)."
+    },
+    {
+      "temuan": "F-04",
+      "buku": 10,
+      "ref": "22A",
+      "field": "Batas & asumsi",
+      "sebelum": "- **Batas & asumsi:** Jangan menyimpulkan hanya konstanta saat derajat mencapai n.",
+      "sesudah": "- **Batas & asumsi:** Jumlah berhingga; faktor ζ^(−rk) diperlukan untuk kelas r≠0."
+    },
+    {
+      "temuan": "F-04",
+      "buku": 10,
+      "ref": "22A",
+      "field": "Keterkaitan",
+      "sebelum": "- **Keterkaitan:** Mengintegrasikan Bab 3, Bab 5E dan Bab 7E.",
+      "sesudah": "- **Keterkaitan:** Identitas dan contoh awal dimiliki Bab 7E; tugas ini mengintegrasikan Bab 3 dan Bab 5E untuk tiga kelas modulo 3."
+    },
+    {
+      "temuan": "F-08",
+      "buku": 11,
+      "ref": "5A",
+      "field": "Keterkaitan",
+      "sebelum": "- **Keterkaitan:** Membawa pertanyaan basis khusus menuju Bab 6.",
+      "sesudah": "- **Keterkaitan:** Memakai pergantian basis Buku 09 Bab 14C–D untuk endomorfisme (R=S=P), lalu memilih eigenbasis pada Bab 6."
+    },
+    {
+      "temuan": "F-06",
+      "buku": 11,
+      "ref": "12A",
+      "field": "Batas & asumsi",
+      "sebelum": "- **Batas & asumsi:** Teorema dipakai dari sumber S35; tidak mengasumsikan diagonalizable.",
+      "sesudah": "- **Batas & asumsi:** Medan split; tidak mengasumsikan diagonalizable. S35 dibaca pada chunk 0–1; sambungan bukti Theorem 8 tidak tampil penuh, bukan klaim seluruh buktinya telah terbaca."
+    },
+    {
+      "temuan": "F-09",
+      "buku": 11,
+      "ref": "13D",
+      "field": "Definisi & notasi",
+      "sebelum": "- **Definisi & notasi:** chain dapat diperpanjang iff kepala langkah berikut punya prapeta di ruang yang dituju.",
+      "sesudah": "- **Definisi & notasi:** K=(A−λI)|G_λ; rantai Kv₁=0, Kvⱼ=vⱼ₋₁ dengan v₁≠0 dapat diperpanjang iff vₛ∈im K."
+    },
+    {
+      "temuan": "F-09",
+      "buku": 11,
+      "ref": "13D",
+      "field": "Rumus & prosedur",
+      "sebelum": "- **Rumus & prosedur:** pilih kandidat → selesaikan sistem → cek K^(s−1)v_s≠0.",
+      "sesudah": "- **Rumus & prosedur:** selesaikan Kw=vₛ di G_λ → bila konsisten ambil vₛ₊₁=w → cek K^s w=v₁≠0; bila tidak konsisten rantai berhenti."
+    },
+    {
+      "temuan": "F-09",
+      "buku": 11,
+      "ref": "13D",
+      "field": "Batas & asumsi",
+      "sebelum": "- **Batas & asumsi:** Tidak semua eigenvector pilihan dapat diperpanjang panjang sama pada banyak blok.",
+      "sesudah": "- **Batas & asumsi:** Keanggotaan ker K saja tidak menentukan berhenti; pada J₂(0), e₁∈ker K∩im K dapat diperpanjang menjadi e₂. Tidak semua eigenvector pilihan memiliki panjang maksimum sama."
+    },
+    {
+      "temuan": "F-07",
+      "buku": 11,
+      "ref": "18B",
+      "field": "Keterkaitan",
+      "sebelum": "- **Keterkaitan:** Menggunakan S36 dan dasar karakteristik Bab 2D.",
+      "sesudah": "- **Keterkaitan:** Menggunakan dasar karakteristik Bab 2D dan argumen lokal melalui Jordan di atas; bekal S36 terbatas pada chunk 0 dan 2 dari 4, bukan verifikasi seluruh bukti sumber."
+    },
+    {
+      "temuan": "F-07",
+      "buku": 11,
+      "ref": "20C",
+      "field": "Batas & asumsi",
+      "sebelum": "- **Batas & asumsi:** Teorema S36 memberikan basis orthonormal; tidak menyalin orientasi U yang berbeda tanpa mengganti arti kolom.",
+      "sesudah": "- **Batas & asumsi:** S36 dibaca terbatas pada chunk 0 dan 2 dari 4; bukan klaim seluruh bukti teorema spektral sumber telah terbaca. Q memakai kolom eigenvector; orientasi U sumber tidak disalin tanpa mengganti arti kolom."
+    },
+    {
+      "temuan": "F-07",
+      "buku": 11,
+      "ref": "21C",
+      "field": "Keterkaitan",
+      "sebelum": "- **Keterkaitan:** Menggunakan Bab 19D dan hasil S36.",
+      "sesudah": "- **Keterkaitan:** Menggunakan Bab 19D dan argumen Hermitian Bab 21D; bekal S36 terbatas pada chunk 0 dan 2 dari 4, bukan verifikasi seluruh bukti sumber."
+    },
+    {
+      "temuan": "F-05",
+      "buku": 11,
+      "ref": "23B",
+      "field": "Definisi & notasi",
+      "sebelum": "- **Definisi & notasi:** T(a+bt+ct²)=a+2bt+3ct².",
+      "sesudah": "- **Definisi & notasi:** Gunakan operator T pada P₂ yang didefinisikan Bab 3E; k∈ℤ≥0."
+    }
+  ]
+}

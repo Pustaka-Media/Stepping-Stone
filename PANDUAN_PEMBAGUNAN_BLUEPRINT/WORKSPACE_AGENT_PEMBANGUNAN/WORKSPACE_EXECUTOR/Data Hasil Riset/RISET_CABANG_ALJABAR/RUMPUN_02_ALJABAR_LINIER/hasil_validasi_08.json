@@ -40,11 +40,11 @@
   "export_roundtrip_identik": true,
   "injector_idempoten": true,
   "render_deterministik": true,
-  "buku_07_tidak_berubah": true,
+  "buku_07_hanya_perbaikan_audit_diizinkan": true,
   "buku_10_11_sinkron_spec_aktif_atau_stub": true,
   "buku_09_sinkron_spec_aktif_atau_stub": true,
   "jumlah_bab_07_08_berbeda": true,
-  "target_sha256": "357a01ebfa1c956bce876f14cfe9c3621715e376737a8aa5444acddf7fc3fa68",
+  "target_sha256": "85570e6074cd0b6b6ca480f6b9dfff2ee6200e86cc39c398eb7b2bb7de190e9c",
   "batas_uji": [
     "Tidak mengklaim seluruh bukti umum otomatis diverifikasi; yang diuji fixture, identitas tertentu, dan kasus batas.",
     "Pemeriksaan numerik mencakup setiap numeric_ref Sub Bab; sebagian fixture dipakai pada lebih dari satu Sub Bab.",

@@ -106,3 +106,9 @@ git diff --check
 Guard 08/09 untuk Buku 10–11 kini memeriksa spec aktif valid dan exact render, atau stub asli bila belum dibangun. Uji matematika dan validator inti tidak dikurangi. Uji target 07–09 terhadap baseline sebelum pembangunan 10–11 tetap diwajibkan. Validator riset membedakan snapshot izin historis dari status spec aktif yang kini sah dibangun.
 
 **Berikutnya audit, bukan pembangunan/riset otomatis.** Tidak ada klaim Auditor sudah bekerja atau rumpun disahkan. PR tetap tidak digabungkan.
+
+## Status aktif setelah penerapan temuan Auditor
+
+Temuan F-01–F-10 dari laporan Auditor commit `63bde29` telah diterapkan dengan otorisasi Operator. Status ini adalah tindak lanjut Executor, bukan penutupan substantif Auditor. Rujukan aktif: `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/laporan_tindak_lanjut_audit_r02.md` bagian Acuan, Daftar tindak lanjut, Jalur dan gerbang reproduksi, serta Jejak snapshot.
+
+Inventaris dan ledger sumber tetap snapshot baseline `64e52fc`, tidak diubah statusnya. Untuk target sesudah perbaikan gunakan SHA pada `hasil_perbaikan_audit_r02.json`. Instruksi regenerasi inventaris lama di atas adalah riwayat pembangunan; jangan menimpa snapshot audit lama untuk putaran tindak lanjut ini. Menunggu pemeriksaan ulang Auditor. PR #17 tetap tidak digabungkan.

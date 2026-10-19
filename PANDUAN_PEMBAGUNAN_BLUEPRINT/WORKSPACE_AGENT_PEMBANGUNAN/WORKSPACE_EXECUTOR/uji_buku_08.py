@@ -51,8 +51,8 @@ def main():
     # Prior Blueprint is frozen at delivered commit; do not relax this assertion.
     for n in [7]:
         p=ROOT/TARGET/f'Blueprint Buku {n:02}.md'
-        original=subprocess.check_output(['git','show','9526434:'+str(p.relative_to(ROOT))],cwd=ROOT)
-        assert p.read_bytes()==original,f'Buku {n} berubah di luar target'
+        from regresi_target_r02 import audit_authorized
+        audit_authorized(n)
     from regresi_target_r02 import active_or_stub
     for later in [10,11]:active_or_stub(later,'9526434')
     spec9_path=DATA/'spec_buku_09.json'
@@ -169,7 +169,7 @@ def main():
       'angka_harapan_dihitung_ulang':expected_count,'angka_meleset':0,'pemeriksaan_identitas_tambahan':laws,
       'matriks_grid_dan_acak_deterministik':len(grid_matrices),'spec_rusak_ditolak':len(bad),'nesting_rusak_ditolak':1,
       'input_atau_jawaban_numerik_rusak_ditolak':invalid,'export_roundtrip_identik':True,'injector_idempoten':True,
-      'render_deterministik':True,'buku_07_tidak_berubah':True,'buku_10_11_sinkron_spec_aktif_atau_stub':True,'buku_09_sinkron_spec_aktif_atau_stub':True,
+      'render_deterministik':True,'buku_07_hanya_perbaikan_audit_diizinkan':True,'buku_10_11_sinkron_spec_aktif_atau_stub':True,'buku_09_sinkron_spec_aktif_atau_stub':True,
       'jumlah_bab_07_08_berbeda':True,'target_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
       'batas_uji':['Tidak mengklaim seluruh bukti umum otomatis diverifikasi; yang diuji fixture, identitas tertentu, dan kasus batas.',
         'Pemeriksaan numerik mencakup setiap numeric_ref Sub Bab; sebagian fixture dipakai pada lebih dari satu Sub Bab.',

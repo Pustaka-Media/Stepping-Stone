@@ -40,7 +40,7 @@
   "spec_rusak_ditolak": 8,
   "export_roundtrip_identik": true,
   "export_membaca_isi_target": true,
-  "target_sha256": "cf6e4b78da73c97cf7289ba97b74eb83d3b449c6411b85cf529511498496038d",
+  "target_sha256": "a0a152a292d77faad35d71b5f9b7086a18fc3acb5f488958fd39bc8c886a178c",
   "batas_uji": [
     "Tidak mengklaim semua pembuktian atau semua kalimat matematika telah diverifikasi otomatis.",
     "Cabang parameter diuji pada nilai acuan; argumen umum ada dalam reduksi simbolik Brief.",

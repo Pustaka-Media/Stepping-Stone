@@ -268,7 +268,7 @@
             "Definisi & notasi": "Rᵢ ← Rᵢ+cRⱼ dengan i ≠ j.",
             "Rumus & prosedur": "pilih c agar koefisien sasaran nol → ubah seluruh baris sasaran → catat sumber.",
             "Contoh & latihan": "dari x+y=3 dan 2x−y=3, lakukan R₂←R₂−2R₁ sehingga −3y=−3.",
-            "Batas & asumsi": "c boleh nol; jangan menganggap Rᵢ←Rᵢ+cRᵢ selalu reversibel.",
+            "Batas & asumsi": "Untuk i≠j, c boleh nol dan operasi selalu reversibel dengan Rᵢ←Rᵢ−cRⱼ. Memakai baris sendiri menghasilkan (1+c)Rᵢ, yang tidak reversibel saat c=−1. Penskalaan Rᵢ←cRᵢ memerlukan c≠0.",
             "Keterkaitan": "Pemilihan kelipatan untuk meniadakan entri dihitung secara sistematis pada Bab 5B."
           },
           "research_ids": [

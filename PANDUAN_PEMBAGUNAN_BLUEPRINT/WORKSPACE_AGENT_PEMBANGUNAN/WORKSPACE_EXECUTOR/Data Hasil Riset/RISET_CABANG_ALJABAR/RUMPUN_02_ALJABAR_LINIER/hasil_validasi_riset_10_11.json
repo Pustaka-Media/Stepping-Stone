@@ -24,7 +24,7 @@
     "10": "d039893ee706de2e195708500915701aed233f7d38615fb015b84c52bbac801f",
     "11": "9a918e86eea0422484bd2adac6ba9a808722abbf3b7dc007ac456b75245fe1d8"
   },
-  "buku_07_08_09_tetap": true,
+  "buku_07_08_09_hanya_perbaikan_audit_diizinkan": true,
   "buku_10_11_spec_aktif_atau_stub_valid": true,
   "referensi_sumber_dan_field_lengkap": true,
   "izin_pembangunan_snapshot_riset": false,

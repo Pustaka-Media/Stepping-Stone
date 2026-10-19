@@ -305,7 +305,7 @@
             "Rumus & prosedur": "cocokkan komponen → selesaikan a,b → cek komponen tersisa.",
             "Contoh & latihan": "(2,3,5) lolos, (2,3,6) tidak.",
             "Batas & asumsi": "Eliminasi hanya alat dari Buku 07; pembaca tetap menyatakan alasan keanggotaan.",
-            "Keterkaitan": "Konsistensi Ax=b ditafsirkan sebagai keanggotaan image pada Bab 11F."
+            "Keterkaitan": "Konsistensi Ax=b ditafsirkan sebagai keanggotaan image pada Bab 11B."
           },
           "research_ids": [
             "R02-S16",

@@ -176,13 +176,13 @@ def main():
     reports={n:structure(n) for n in [10,11]}
     for n in [7,8,9]:
         p=ROOT/TARGET/f'Blueprint Buku {n:02}.md'
-        old=subprocess.check_output(['git','show','dbfc82d:'+str(p.relative_to(ROOT))],cwd=ROOT)
-        assert p.read_bytes()==old,f'Buku {n} berubah di luar target'
+        from regresi_target_r02 import audit_authorized
+        audit_authorized(n)
     counts=[len(json.loads((DATA/f'spec_buku_{n:02}.json').read_text())['chapters']) for n in range(7,12)]
     assert len(set(counts))==5
     for n,(laws,invalid) in [(10,laws10()),(11,laws11())]:
         r=reports[n];r.update(pemeriksaan_identitas_tambahan=laws,input_atau_jawaban_rusak_ditolak=invalid,
-            buku_07_08_09_tidak_berubah=True,jumlah_bab_seluruh_rumpun_berbeda=True,
+            buku_07_08_09_hanya_perbaikan_audit_diizinkan=True,jumlah_bab_seluruh_rumpun_berbeda=True,
             batas_uji=['Fixture hanya contoh terpilih; numeric_ref tidak mengesahkan seluruh digit atau semua klaim Sub Bab.',
             'Aritmetika memakai Fraction; fase simbolik dalam satuan pi, bukan pembulatan trig. Tidak ada CAS pembukti teorema analitik umum.',
             'Bukti umum, generik dan overlap memerlukan audit Auditor seluruh Brief; tidak disahkan oleh hasil lokal.',

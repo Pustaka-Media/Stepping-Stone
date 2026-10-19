@@ -529,7 +529,7 @@
             "Rumus & prosedur": "tulis diagram → substitusi → simpulkan AP=PB.",
             "Contoh & latihan": "A=[2,1;0,3], P=[1,1;0,1] memberi B=diag(2,3).",
             "Batas & asumsi": "P invertibel; domain dan kodomain operator sama.",
-            "Keterkaitan": "Membawa pertanyaan basis khusus menuju Bab 6."
+            "Keterkaitan": "Memakai pergantian basis Buku 09 Bab 14C–D untuk endomorfisme (R=S=P), lalu memilih eigenbasis pada Bab 6."
           },
           "research_ids": [
             "R02-S33",
@@ -1379,7 +1379,7 @@
             "Definisi & notasi": "V=⊕ker(A−λ_jI)^n untuk nilai berbeda λ_j.",
             "Rumus & prosedur": "tetapkan medan split → gunakan teorema dekomposisi → bedakan E dan G.",
             "Contoh & latihan": "diag(J₂(2),3) mempunyai G₂=span(e₁,e₂),G₃=span(e₃).",
-            "Batas & asumsi": "Teorema dipakai dari sumber S35; tidak mengasumsikan diagonalizable.",
+            "Batas & asumsi": "Medan split; tidak mengasumsikan diagonalizable. S35 dibaca pada chunk 0–1; sambungan bukti Theorem 8 tidak tampil penuh, bukan klaim seluruh buktinya telah terbaca.",
             "Keterkaitan": "Menggunakan invariant Bab 11D dan menyiapkan Jordan Bab 14."
           },
           "research_ids": [
@@ -1553,10 +1553,10 @@
           "brief": {
             "Tujuan": "Pembaca mampu membangun chain dengan persamaan linear yang konsisten.",
             "Poin bahasan": "K v₂=v₁; v₁ in image; extension possible.",
-            "Definisi & notasi": "chain dapat diperpanjang iff kepala langkah berikut punya prapeta di ruang yang dituju.",
-            "Rumus & prosedur": "pilih kandidat → selesaikan sistem → cek K^(s−1)v_s≠0.",
+            "Definisi & notasi": "K=(A−λI)|G_λ; rantai Kv₁=0, Kvⱼ=vⱼ₋₁ dengan v₁≠0 dapat diperpanjang iff vₛ∈im K.",
+            "Rumus & prosedur": "selesaikan Kw=vₛ di G_λ → bila konsisten ambil vₛ₊₁=w → cek K^s w=v₁≠0; bila tidak konsisten rantai berhenti.",
             "Contoh & latihan": "untuk J₂(2), K e₂=e₁ tetapi tidak ada v₃ dengan K v₃=e₂.",
-            "Batas & asumsi": "Tidak semua eigenvector pilihan dapat diperpanjang panjang sama pada banyak blok.",
+            "Batas & asumsi": "Keanggotaan ker K saja tidak menentukan berhenti; pada J₂(0), e₁∈ker K∩im K dapat diperpanjang menjadi e₂. Tidak semua eigenvector pilihan memiliki panjang maksimum sama.",
             "Keterkaitan": "Memakai sistem Buku 07 dan data nullitas Bab 15."
           },
           "research_ids": [
@@ -2130,7 +2130,7 @@
             "Rumus & prosedur": "pindah Jordan → p(J) triangular dengan diagonal p(λ) → baca χ.",
             "Contoh & latihan": "A eigen 2,3; p=t²−5t memberi p(2)=p(3)=−6.",
             "Batas & asumsi": "Nilai berbeda dapat bergabung; eigenvectors lama tetap tetapi bentuk blok baru bisa berubah.",
-            "Keterkaitan": "Menggunakan S36 dan dasar karakteristik Bab 2D."
+            "Keterkaitan": "Menggunakan dasar karakteristik Bab 2D dan argumen lokal melalui Jordan di atas; bekal S36 terbatas pada chunk 0 dan 2 dari 4, bukan verifikasi seluruh bukti sumber."
           },
           "research_ids": [
             "R02-S36",
@@ -2414,7 +2414,7 @@
             "Definisi & notasi": "A simetris real iff ada Q orthogonal,D real diagonal dengan A=QDQᵀ.",
             "Rumus & prosedur": "arah maju dari teorema spektral; arah balik transpose produk → Aᵀ=A.",
             "Contoh & latihan": "A=[2,1;1,2],Q=(1/√2)[1,1;1,−1],D=diag(3,1).",
-            "Batas & asumsi": "Teorema S36 memberikan basis orthonormal; tidak menyalin orientasi U yang berbeda tanpa mengganti arti kolom.",
+            "Batas & asumsi": "S36 dibaca terbatas pada chunk 0 dan 2 dari 4; bukan klaim seluruh bukti teorema spektral sumber telah terbaca. Q memakai kolom eigenvector; orientasi U sumber tidak disalin tanpa mengganti arti kolom.",
             "Keterkaitan": "Memakai orthogonal Bab 19E dan eigenbasis Bab 6."
           },
           "research_ids": [
@@ -2529,7 +2529,7 @@
             "Rumus & prosedur": "cari eigenvalues → eigenvectors → normalisasi → cek HU=UD dan U*U=I.",
             "Contoh & latihan": "U=(1/√2)[i,−i;1,1],D=diag(3,1) merekonstruksi [2,i;−i,2].",
             "Batas & asumsi": "Semua matriks persegi; bukan Uᵀ sebagai inverse bila ada entri imajiner.",
-            "Keterkaitan": "Menggunakan Bab 19D dan hasil S36."
+            "Keterkaitan": "Menggunakan Bab 19D dan argumen Hermitian Bab 21D; bekal S36 terbatas pada chunk 0 dan 2 dari 4, bukan verifikasi seluruh bukti sumber."
           },
           "research_ids": [
             "R02-S36"
@@ -2743,7 +2743,7 @@
           "brief": {
             "Tujuan": "Pembaca mampu menyelesaikan spektrum operator dari citra basis.",
             "Poin bahasan": "P₂; operator; characteristic; diagonalization.",
-            "Definisi & notasi": "T(a+bt+ct²)=a+2bt+3ct².",
+            "Definisi & notasi": "Gunakan operator T pada P₂ yang didefinisikan Bab 3E; k∈ℤ≥0.",
             "Rumus & prosedur": "bentuk representasi → χ=(t−1)(t−2)(t−3) → basis eigen → hitung T^k.",
             "Contoh & latihan": "T^k(1+t+t²)=1+2^k t+3^k t².",
             "Batas & asumsi": "Tidak memakai turunan atau integral polinomial.",

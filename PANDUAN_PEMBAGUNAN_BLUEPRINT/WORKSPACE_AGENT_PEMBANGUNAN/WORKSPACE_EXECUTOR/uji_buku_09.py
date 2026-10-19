@@ -85,8 +85,8 @@ def main():
     assert changed!=text and render(parse_target(changed,spec))==changed
     for n in [7,8]:
         p=ROOT/TARGET/f'Blueprint Buku {n:02}.md'
-        old=subprocess.check_output(['git','show','a7ce3bf:'+str(p.relative_to(ROOT))],cwd=ROOT)
-        assert old==p.read_bytes(),f'Target {n} berubah'
+        from regresi_target_r02 import audit_authorized
+        audit_authorized(n)
     from regresi_target_r02 import active_or_stub
     for later in [10,11]:active_or_stub(later,'a7ce3bf')
     assert len({len(json.loads((DATA/f'spec_buku_{n:02}.json').read_text())['chapters']) for n in [7,8,9]})==3
@@ -158,7 +158,7 @@ def main():
       'kasus_numerik':len(cases),'referensi_subbab_tercakup':len(covered),'angka_harapan_dihitung_ulang':numeric,'angka_meleset':0,
       'pemeriksaan_identitas_tambahan':laws,'spec_rusak_ditolak':len(bad),'nesting_rusak_ditolak':1,'input_atau_hasil_rusak_ditolak':invalid,
       'export_roundtrip_identik':True,'edit_target_terbaca_parser':True,'injector_idempoten':True,'render_deterministik':True,
-      'buku_07_08_tidak_berubah':True,'buku_10_11_sinkron_spec_aktif_atau_stub':True,'jumlah_bab_07_08_09_berbeda':True,'target_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
+      'buku_07_08_hanya_perbaikan_audit_diizinkan':True,'buku_10_11_sinkron_spec_aktif_atau_stub':True,'jumlah_bab_07_08_09_berbeda':True,'target_sha256':hashlib.sha256(target.read_bytes()).hexdigest(),
       'batas_uji':['Fixture memeriksa contoh terpilih, tidak semua digit atau setiap Sub Bab; lokasi eksplisit pada registry.',
         'Bukti umum dan hipotesis substantif membutuhkan audit independen, bukan otomatis disahkan oleh fixture.',
         'Pratinjau Logseq/EPUB serta audit independen belum dilakukan; Buku 10–11 mengikuti spec aktif atau stub asli.']}

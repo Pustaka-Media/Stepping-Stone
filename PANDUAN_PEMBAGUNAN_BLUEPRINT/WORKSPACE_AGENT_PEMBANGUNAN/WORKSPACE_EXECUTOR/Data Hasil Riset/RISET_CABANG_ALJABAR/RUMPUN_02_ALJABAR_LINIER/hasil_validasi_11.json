@@ -42,10 +42,10 @@
   "injector_idempoten": true,
   "render_deterministik": true,
   "riset_dari_catatan_lokal": true,
-  "target_sha256": "750bd9bd9dbe6c57ebb29bc228fde9766ae46ae56550f2e3de64675f4e86f141",
+  "target_sha256": "d5d746c7c0f082e25fa5020d1c940aa7c8a13b1d1bebc0101991ffe67bbdd5df",
   "pemeriksaan_identitas_tambahan": 996,
   "input_atau_jawaban_rusak_ditolak": 6,
-  "buku_07_08_09_tidak_berubah": true,
+  "buku_07_08_09_hanya_perbaikan_audit_diizinkan": true,
   "jumlah_bab_seluruh_rumpun_berbeda": true,
   "batas_uji": [
     "Fixture hanya contoh terpilih; numeric_ref tidak mengesahkan seluruh digit atau semua klaim Sub Bab.",

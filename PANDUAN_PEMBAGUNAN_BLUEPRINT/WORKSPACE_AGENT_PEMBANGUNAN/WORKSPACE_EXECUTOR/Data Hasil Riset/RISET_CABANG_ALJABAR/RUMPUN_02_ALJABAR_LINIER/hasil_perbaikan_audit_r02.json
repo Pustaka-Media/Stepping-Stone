@@ -1,0 +1,34 @@
+{
+  "status": "PASS_LOKAL_EXECUTOR_BUKAN_PENGESAHAN_AUDITOR",
+  "laporan_auditor": "63bde29",
+  "baseline": "64e52fc",
+  "temuan_diterapkan": [
+    "F-01",
+    "F-02",
+    "F-03",
+    "F-04",
+    "F-05",
+    "F-06",
+    "F-07",
+    "F-08",
+    "F-09",
+    "F-10"
+  ],
+  "jumlah_field_berubah": 17,
+  "cek_operasi_baris": 125,
+  "filter_modulo_3": [
+    5,
+    7,
+    3
+  ],
+  "inventaris_dan_ledger_tidak_diubah": true,
+  "guard_menolak_drift": true,
+  "target_sha256": {
+    "7": "a0a152a292d77faad35d71b5f9b7086a18fc3acb5f488958fd39bc8c886a178c",
+    "8": "85570e6074cd0b6b6ca480f6b9dfff2ee6200e86cc39c398eb7b2bb7de190e9c",
+    "9": "158bb9a99d5bb523d0710d0f74665ba6eb24bf2a2467ec46f06e48811fddb0eb",
+    "10": "c06fa3c6c3f470565898b35d3380c312e9f910eafaf44265b5bab06b88e49df0",
+    "11": "d5d746c7c0f082e25fa5020d1c940aa7c8a13b1d1bebc0101991ffe67bbdd5df"
+  },
+  "batas": "Semua temuan diterapkan sebagai tindak lanjut Executor; penutupan substantif menunggu pemeriksaan ulang Auditor."
+}

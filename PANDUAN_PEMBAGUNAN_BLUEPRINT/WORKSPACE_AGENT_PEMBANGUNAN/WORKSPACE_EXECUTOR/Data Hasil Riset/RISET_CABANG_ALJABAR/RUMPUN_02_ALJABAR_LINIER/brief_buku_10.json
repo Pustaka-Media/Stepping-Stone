@@ -2484,11 +2484,11 @@
           "brief": {
             "Tujuan": "Pembaca mampu mengekstrak jumlah koefisien kelas eksponen secara eksak.",
             "Poin bahasan": "evaluasi; average; modulo.",
-            "Definisi & notasi": "p(z)=1+2z+3z²+4z³+5z⁴.",
-            "Rumus & prosedur": "evaluasi pada 1,i,−1,−i → rata-ratakan → cek filter.",
-            "Contoh & latihan": "rata-rata p pada empat akar persatuan adalah 6.",
-            "Batas & asumsi": "Jangan menyimpulkan hanya konstanta saat derajat mencapai n.",
-            "Keterkaitan": "Mengintegrasikan Bab 3, Bab 5E dan Bab 7E."
+            "Definisi & notasi": "ζ=e^(2πi/3), p(z)=1+2z+3z²+4z³+5z⁴; Sᵣ=Σ(j≡r mod 3)aⱼ untuk r=0,1,2.",
+            "Rumus & prosedur": "gunakan filter Bab 7E: Sᵣ=(1/3)Σ(k=0..2)ζ^(−rk)p(ζ^k) → hitung ketiga kelas → cek jumlahnya p(1).",
+            "Contoh & latihan": "(S₀,S₁,S₂)=(5,7,3) dan S₀+S₁+S₂=15=p(1).",
+            "Batas & asumsi": "Jumlah berhingga; faktor ζ^(−rk) diperlukan untuk kelas r≠0.",
+            "Keterkaitan": "Identitas dan contoh awal dimiliki Bab 7E; tugas ini mengintegrasikan Bab 3 dan Bab 5E untuk tiga kelas modulo 3."
           },
           "research_ids": [
             "R02-S27",

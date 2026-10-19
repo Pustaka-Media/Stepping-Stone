@@ -73,6 +73,9 @@ def evaluate(op,args):
         phi,n=args;assert isinstance(n,int) and n>0
         return [(F(phi)+2*k)/n for k in range(n)] # angle units pi; modulus tested separately
     if op=='principal':return principal(*args)
+    if op=='coefficient_classes':
+        coeff,n=args;assert isinstance(n,int) and n>0
+        return [sum((F(a) for j,a in enumerate(coeff) if j%n==r),F(0)) for r in range(n)]
     if op=='phase_filter':
         n,m=args;assert isinstance(n,int) and n>0 and isinstance(m,int)
         return n if m%n==0 else 0

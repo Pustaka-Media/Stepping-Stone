@@ -40,10 +40,10 @@
   "edit_target_terbaca_parser": true,
   "injector_idempoten": true,
   "render_deterministik": true,
-  "buku_07_08_tidak_berubah": true,
+  "buku_07_08_hanya_perbaikan_audit_diizinkan": true,
   "buku_10_11_sinkron_spec_aktif_atau_stub": true,
   "jumlah_bab_07_08_09_berbeda": true,
-  "target_sha256": "2c5324cb01f9b836a7a1c8b499aa5ad9fc2261dad6896a774900f6e566946e9a",
+  "target_sha256": "158bb9a99d5bb523d0710d0f74665ba6eb24bf2a2467ec46f06e48811fddb0eb",
   "batas_uji": [
     "Fixture memeriksa contoh terpilih, tidak semua digit atau setiap Sub Bab; lokasi eksplisit pada registry.",
     "Bukti umum dan hipotesis substantif membutuhkan audit independen, bukan otomatis disahkan oleh fixture.",
