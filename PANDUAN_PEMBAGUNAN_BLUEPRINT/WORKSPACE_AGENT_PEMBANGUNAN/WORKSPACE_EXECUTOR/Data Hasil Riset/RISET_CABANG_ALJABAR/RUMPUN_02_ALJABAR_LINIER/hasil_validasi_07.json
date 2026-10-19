@@ -4,12 +4,11 @@
   "buku_dibangun": [
     7,
     8,
-    9
-  ],
-  "buku_belum_dibangun": [
+    9,
     10,
     11
   ],
+  "buku_belum_dibangun": [],
   "jumlah_bab": 19,
   "jumlah_subbab_dan_brief": 104,
   "sebaran_subbab": [

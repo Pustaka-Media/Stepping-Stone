@@ -2,7 +2,7 @@
 
 ## Status dan izin
 
-**Riset dicatat; berhenti/istirahat, menunggu persetujuan Operator.** Tidak ada pembangunan Blueprint, Brief, authoring produksi atau spec Buku 10–11 pada putaran ini. Tidak memulai rumpun/topik berikutnya. PR tetap tidak digabungkan.
+**Riwayat putaran riset: dicatat lalu berhenti menunggu persetujuan.** Persetujuan pembangunan berikutnya kini telah diberikan; Buku 10–11 sudah dibangun dari catatan ini. Status aktif mengikuti `peta_pembangunan_r02.json` dan serah-terima `instruksi_audit_seluruh_r02.md`. Pernyataan tidak membangun di bawah menjelaskan putaran riset saat itu, bukan status target saat ini. Tidak ada pembangunan Blueprint, Brief, authoring produksi atau spec Buku 10–11 pada putaran ini. Tidak memulai rumpun/topik berikutnya. PR tetap tidak digabungkan.
 
 Aturan kerja aktif: `../../README_RISET_PARALEL.md`, bagian “Aturan aktif Operator”. Indeks cabang lama tetap arsip, bukan bukti pembacaan penuh.
 
@@ -43,4 +43,4 @@ URL ILA `symmetric-matrices.html` menghasilkan 404; tidak dijadikan rujukan. S36
 
 `validasi_riset_10_11.py` memeriksa kelengkapan kartu, referensi sumber, contoh terpilih dan target Blueprint tetap sama dengan commit sebelum riset. Hasil di `hasil_validasi_riset_10_11.json`. Ini validasi catatan, bukan gerbang produksi buku atau audit independen.
 
-**Tindakan berikutnya hanya setelah persetujuan Operator:** membangun Buku 10/11 dari catatan, atau meriset topik selanjutnya sesuai penugasan. Tidak ada proses latar atau pembangunan otomatis yang dijadwalkan.
+**Riwayat gerbang:** pembangunan Buku 10/11 menunggu persetujuan, yang kemudian telah diberikan. **Tindakan aktif berikutnya:** audit seluruh rumpun; riset topik selanjutnya tetap memerlukan penugasan. Tidak ada proses latar atau pembangunan otomatis yang dijadwalkan.

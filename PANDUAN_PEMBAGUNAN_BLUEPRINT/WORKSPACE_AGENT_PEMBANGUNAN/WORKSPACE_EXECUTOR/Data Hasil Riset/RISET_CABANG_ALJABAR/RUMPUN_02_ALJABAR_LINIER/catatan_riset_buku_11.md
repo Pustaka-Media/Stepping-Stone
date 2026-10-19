@@ -1,6 +1,6 @@
 # Catatan riset terarah Buku 11
 
-**Status: riset dicatat; berhenti dan menunggu persetujuan pembangunan.** Tidak ada Bab/Sub Bab final, Brief, spec produksi, atau target Blueprint yang dibangun pada putaran ini.
+**Snapshot putaran riset: dicatat lalu berhenti menunggu persetujuan.** Pembangunan selanjutnya kini telah diotorisasi dan memakai bekal ini; status aktif pada `peta_pembangunan_r02.json`. Tidak ada Bab/Sub Bab final, Brief, spec produksi, atau target Blueprint yang dibangun pada putaran ini.
 
 Setiap ID di bawah dapat dicari pada `bekal_riset_buku_11.json`. URL/bagian pembacaan/koreksi sumber ada pada `sumber_riset.json`. Contoh merupakan bekal lokal, belum fixture produksi.
 

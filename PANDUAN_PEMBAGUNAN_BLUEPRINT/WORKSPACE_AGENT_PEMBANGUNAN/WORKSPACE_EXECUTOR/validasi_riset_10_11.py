@@ -29,14 +29,15 @@ def main():
             assert row['sumber'] and set(row['sumber'])<=set(ids)
             assert row['status']=='layak_diusulkan_bukan_bab_final'
         all_topics+=obj['topik']
-        for prefix,suffix in [('spec','json'),('brief','json'),('field_brief','txt')]:
-            assert not (D/f'{prefix}_buku_{n}.{suffix}').exists(),'Authoring/produksi tanpa persetujuan'
+        from regresi_target_r02 import active_or_stub
+        active_or_stub(n,BASE)
     assert len({t['id'] for t in all_topics})==len(all_topics)
     preserved={}
     for n in range(7,12):
         p=TARGET/f'Blueprint Buku {n:02}.md'
         before=subprocess.check_output(['git','show',BASE+':'+str(p.relative_to(ROOT))],cwd=ROOT)
-        assert p.read_bytes()==before,f'Target Buku {n} berubah'
+        if n in [7,8,9]:assert p.read_bytes()==before,f'Target Buku {n} berubah'
+        else:active_or_stub(n,BASE)
         preserved[str(n)]=hashlib.sha256(before).hexdigest()
     rules=(W/'Data Hasil Riset/README_RISET_PARALEL.md').read_text()
     assert 'Gerbang berhenti wajib' in rules and 'Bangun dari catatan lokal setelah izin' in rules
@@ -65,11 +66,12 @@ def main():
     assert 1+F(-1,2)+F(-1,2)==0;checks+=1
     report=dict(status='PASS',jenis='validasi_catatan_riset_bukan_produksi',baseline_target=BASE,
       jumlah_topik=len(all_topics),sumber_baru=[x['id'] for x in ledger if int(x['id'].split('S')[-1])>=26],
-      pemeriksaan_contoh_terpilih=checks,target_07_sampai_11_tetap=preserved,
-      referensi_sumber_dan_field_lengkap=True,izin_pembangunan=False,
+      pemeriksaan_contoh_terpilih=checks,sha_snapshot_riset_07_sampai_11=preserved,
+      buku_07_08_09_tetap=True,buku_10_11_spec_aktif_atau_stub_valid=True,
+      referensi_sumber_dan_field_lengkap=True,izin_pembangunan_snapshot_riset=False,izin_pembangunan_aktif=True,
       batas='Contoh kompleks Cayley memakai toleransi float untuk rekonstruksi; matriks/koefisien rasional memakai Fraction. Tidak mengaudit seluruh bukti atau semua digit; belum fixture produksi.',
-      tindak_lanjut='Berhenti dan menunggu persetujuan Operator; tidak membangun Blueprint atau memulai riset berikutnya.')
+      tindak_lanjut='Izin pembangunan terbaru telah diberikan; snapshot riset tetap historis, status aktif mengikuti peta pembangunan.')
     out.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-    print('PASS: catatan riset valid; target terjaga; pembangunan menunggu persetujuan.')
+    print('PASS: bekal riset valid; target aktif/stub sinkron sesuai fase.')
 
 if __name__=='__main__':main()

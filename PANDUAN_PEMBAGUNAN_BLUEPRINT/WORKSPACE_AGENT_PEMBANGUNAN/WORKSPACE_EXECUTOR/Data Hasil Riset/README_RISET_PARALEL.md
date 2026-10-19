@@ -20,7 +20,7 @@ Aturan ini menjadi acuan alur kerja; bagian indeks/draf lama di bawah dipertahan
 
 ### Penugasan aktif Rumpun 02
 
-Riset Buku 10 dan Buku 11 dalam satu putaran. Simpan pada `RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/`; pintu masuk `indeks_riset_buku_10_11.md`. Jangan membangun keduanya atau memulai riset rumpun lain sebelum persetujuan berikutnya. Target Blueprint yang sudah ada tidak diubah oleh putaran riset ini.
+Riset Buku 10 dan Buku 11 dalam satu putaran. Simpan pada `RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/`; pintu masuk `indeks_riset_buku_10_11.md`. Putaran riset tersebut tidak mengubah target. Operator kemudian menyetujui pembangunan Buku 10–11 untuk melengkapi Rumpun 02; pembangunan kini selesai diuji lokal. Tindak lanjut aktif: `RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/instruksi_audit_seluruh_r02.md`. Jangan memulai riset rumpun lain tanpa instruksi. Aturan riset dahulu tetap berlaku bagi penugasan berikutnya.
 
 ---
 

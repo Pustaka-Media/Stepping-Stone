@@ -17,15 +17,18 @@
     "R02-S36"
   ],
   "pemeriksaan_contoh_terpilih": 22,
-  "target_07_sampai_11_tetap": {
+  "sha_snapshot_riset_07_sampai_11": {
     "7": "cf6e4b78da73c97cf7289ba97b74eb83d3b449c6411b85cf529511498496038d",
     "8": "357a01ebfa1c956bce876f14cfe9c3621715e376737a8aa5444acddf7fc3fa68",
     "9": "2c5324cb01f9b836a7a1c8b499aa5ad9fc2261dad6896a774900f6e566946e9a",
     "10": "d039893ee706de2e195708500915701aed233f7d38615fb015b84c52bbac801f",
     "11": "9a918e86eea0422484bd2adac6ba9a808722abbf3b7dc007ac456b75245fe1d8"
   },
+  "buku_07_08_09_tetap": true,
+  "buku_10_11_spec_aktif_atau_stub_valid": true,
   "referensi_sumber_dan_field_lengkap": true,
-  "izin_pembangunan": false,
+  "izin_pembangunan_snapshot_riset": false,
+  "izin_pembangunan_aktif": true,
   "batas": "Contoh kompleks Cayley memakai toleransi float untuk rekonstruksi; matriks/koefisien rasional memakai Fraction. Tidak mengaudit seluruh bukti atau semua digit; belum fixture produksi.",
-  "tindak_lanjut": "Berhenti dan menunggu persetujuan Operator; tidak membangun Blueprint atau memulai riset berikutnya."
+  "tindak_lanjut": "Izin pembangunan terbaru telah diberikan; snapshot riset tetap historis, status aktif mengikuti peta pembangunan."
 }

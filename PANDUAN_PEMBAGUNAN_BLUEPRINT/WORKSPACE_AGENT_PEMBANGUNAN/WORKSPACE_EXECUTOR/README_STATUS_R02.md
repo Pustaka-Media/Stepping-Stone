@@ -4,7 +4,7 @@
 
 Branch sesi: `arena/b05be8bf-panduan-kerja-arena-agent`. Baseline pembangunan Buku 07: `ce04c38`; baseline sebelum Buku 08: `9526434`. PR terkait: https://github.com/pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT/pull/17 ; tetap terbuka dan tidak digabungkan.
 
-Instruksi aktif adalah mulai membangun Blueprint/Brief Rumpun 02 dengan riset internet spesifik. Putaran awal membangun Buku 07, dilanjutkan Buku 08 atas instruksi pengguna. Buku 07–09 kini lulus pengujian lokal; Buku 10–11 belum dibangun. Jangan menafsirkan hasil lokal ini sebagai penyelesaian seluruh rumpun.
+Instruksi aktif adalah mulai membangun Blueprint/Brief Rumpun 02 dengan riset internet spesifik. Putaran awal membangun Buku 07, dilanjutkan Buku 08 atas instruksi pengguna. Seluruh Buku 07–11 kini dibangun dan lulus pengujian lokal; audit independen seluruh rumpun masih menunggu. Jangan menafsirkan hasil lokal ini sebagai penyelesaian seluruh rumpun.
 
 ## Sumber kebenaran
 
@@ -52,7 +52,7 @@ git diff --check
 
 `matriks_eksak.py` menggunakan Fraction, dua rute determinan independen dan Gauss–Jordan untuk invers. Fixture harapan eksplisit ditulis terpisah pada `angka_buku_08.py`; tidak digenerasikan dari hasil mesin uji. Hasil dan metode hitung ada dalam laporan/JSON validasi, bukan angka perkiraan. Skema/renderer/validator pipeline tetap; guard regresi lama diperbarui untuk mewajibkan sinkronisasi spec buku lanjutan yang kini dibangun, bukan selamanya mengharuskan Buku 08 stub.
 
-Target berikutnya Buku 10, dilanjutkan Buku 11 dengan gerbang validasi dan audit yang sama. Jangan merge/auto-merge PR tanpa instruksi pengguna.
+Buku 10–11 kini selesai dibangun; tindak lanjut aktif adalah audit seluruh Brief melalui dua lensa yang diminta Operator. Jangan merge/auto-merge PR tanpa instruksi pengguna.
 
 ## Kelanjutan Buku 09
 
@@ -72,10 +72,37 @@ git diff --check
 
 Fixture Buku 09 sengaja melaporkan contoh terpilih, bukan menjanjikan semua digit atau seluruh pembuktian telah diuji otomatis. Target Buku 07–08 dan stub Buku 10–11 dipertahankan terhadap baseline sebelum pembangunan Buku 09. PR tetap tidak digabungkan.
 
-## Instruksi aktif setelah pembangunan Buku 09
+## Riwayat instruksi setelah pembangunan Buku 09
 
 Operator mengubah alur menjadi riset rumpun dahulu, catat bekal penting terstruktur, lalu berhenti menunggu persetujuan. Aturan tercatat pada `Data Hasil Riset/README_RISET_PARALEL.md` bagian Aturan aktif Operator.
 
 Riset Buku 10–11 telah dicatat bersama; pintu masuk `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/indeks_riset_buku_10_11.md`. Catatan utama per buku dan JSON bekal memakai ID topik yang dapat dicari; ledger memuat bagian terbaca dan koreksi sumber. Tidak ada target/Brief/spec produksi 10–11 yang dibuat. Antrean lama bukan instruksi otomatis memulai pembangunan.
 
-**Berhenti/istirahat. Menunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya.** PR tetap terbuka, tidak digabungkan. Untuk memeriksa catatan tanpa internet, jalankan `python3 validasi_riset_10_11.py` dari folder ini. Hasilnya khusus validasi riset, bukan pengesahan produksi atau audit independen.
+**Riwayat gerbang riset: menunggu persetujuan. Persetujuan pembangunan Buku 10–11 kini telah diberikan dan dilaksanakan; tidak menjadi izin untuk riset rumpun lain.** PR tetap terbuka, tidak digabungkan. Untuk memeriksa catatan tanpa internet, jalankan `python3 validasi_riset_10_11.py` dari folder ini. Hasilnya khusus validasi riset, bukan pengesahan produksi atau audit independen.
+
+## Status aktif: pembangunan Rumpun 02 lengkap, serah-terima audit
+
+Buku 10–11 dibangun dari catatan riset lokal, tanpa pencarian internet ulang per Brief. Authoring: `field_brief_buku_10.txt` dan `field_brief_buku_11.txt`; builder: `bangun_buku_10_11.py`. Judul dan batas asli dipertahankan, metadata/jejak riset tetap pada spec. Target hanya ditulis pipeline. Laporan: `laporan_pembangunan_10_11.md` pada folder riset Rumpun 02.
+
+Instruksi Auditor: `instruksi_audit_seluruh_r02.md`. Cakupan seluruh Brief Buku 07–11, dua lensa: kebenaran matematika/pembahasan dan generik/overlap/pengulangan. `inventaris_audit_r02.json` berisi posisi/SHA dan status BELUM_DIAUDIT; `kandidat_overlap_r02.json` hanya alat bantu teks, bukan hasil audit.
+
+Reproduksi dari folder ini, Python biasa tanpa `-O`:
+
+```bash
+python3 angka_buku_10_11.py
+python3 bangun_buku_10_11.py 10
+python3 bangun_buku_10_11.py 11
+python3 -m blueprint_tools run 'Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/spec_buku_10.json'
+python3 -m blueprint_tools run 'Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/spec_buku_11.json'
+python3 uji_buku_10_11.py
+python3 uji_buku_09.py
+python3 uji_buku_08.py
+python3 uji_r02.py
+python3 validasi_riset_10_11.py
+python3 siapkan_audit_r02.py
+git diff --check
+```
+
+Guard 08/09 untuk Buku 10–11 kini memeriksa spec aktif valid dan exact render, atau stub asli bila belum dibangun. Uji matematika dan validator inti tidak dikurangi. Uji target 07–09 terhadap baseline sebelum pembangunan 10–11 tetap diwajibkan. Validator riset membedakan snapshot izin historis dari status spec aktif yang kini sah dibangun.
+
+**Berikutnya audit, bukan pembangunan/riset otomatis.** Tidak ada klaim Auditor sudah bekerja atau rumpun disahkan. PR tetap tidak digabungkan.

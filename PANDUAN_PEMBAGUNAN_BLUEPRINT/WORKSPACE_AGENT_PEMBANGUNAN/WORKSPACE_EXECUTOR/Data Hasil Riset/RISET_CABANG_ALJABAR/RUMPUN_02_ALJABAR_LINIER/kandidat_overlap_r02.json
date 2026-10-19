@@ -1,0 +1,59 @@
+{
+  "status": "ALAT_BANTU_BUKAN_HASIL_AUDIT",
+  "metode": "Field identik casefold atau Jaccard token judul+tujuan+poin ≥0.35, stopword dasar dibuang.",
+  "batas": "Tidak mendeteksi semua overlap semantik atau generik. Kandidat dapat merupakan pengulangan prasyarat/integrasi yang sah. Auditor wajib membaca seluruh inventaris, bukan hanya pasangan ini.",
+  "pasangan": [
+    {
+      "a": "B11-3E",
+      "b": "B11-23B",
+      "lintas_buku": false,
+      "jaccard": 0.2381,
+      "field_identik": [
+        "Definisi & notasi"
+      ],
+      "status": "KANDIDAT_BUKAN_VONIS"
+    },
+    {
+      "a": "B07-16A",
+      "b": "B07-19E",
+      "lintas_buku": false,
+      "jaccard": 0.0345,
+      "field_identik": [
+        "Definisi & notasi"
+      ],
+      "status": "KANDIDAT_BUKAN_VONIS"
+    },
+    {
+      "a": "B09-10E",
+      "b": "B09-18A",
+      "lintas_buku": false,
+      "jaccard": 0.3913,
+      "field_identik": [],
+      "status": "KANDIDAT_BUKAN_VONIS"
+    },
+    {
+      "a": "B09-11A",
+      "b": "B09-12C",
+      "lintas_buku": false,
+      "jaccard": 0.3684,
+      "field_identik": [],
+      "status": "KANDIDAT_BUKAN_VONIS"
+    },
+    {
+      "a": "B09-4F",
+      "b": "B09-9B",
+      "lintas_buku": false,
+      "jaccard": 0.3684,
+      "field_identik": [],
+      "status": "KANDIDAT_BUKAN_VONIS"
+    },
+    {
+      "a": "B10-7E",
+      "b": "B10-22A",
+      "lintas_buku": false,
+      "jaccard": 0.3684,
+      "field_identik": [],
+      "status": "KANDIDAT_BUKAN_VONIS"
+    }
+  ]
+}
