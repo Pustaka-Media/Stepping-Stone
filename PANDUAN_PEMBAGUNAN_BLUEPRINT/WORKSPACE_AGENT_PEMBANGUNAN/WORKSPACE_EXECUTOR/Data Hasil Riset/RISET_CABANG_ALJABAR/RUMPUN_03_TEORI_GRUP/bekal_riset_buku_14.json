@@ -1,0 +1,55 @@
+{
+  "buku": 14,
+  "judul_asli": "Homomorfisme Grup: Subgrup Normal, Hasil Bagi, dan Teorema Isomorfisme",
+  "batas_asli": "Batas: homomorfisme, subgrup normal, hasil bagi grup, dan teorema isomorfisme. Konstruksi grup khusus serta klasifikasi di Buku 16; teori kategori belum memiliki buku pemilik dalam cabang ini.",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/03. Teori Grup/Blueprint Buku 14.md",
+  "sha_target_sebelum": "30a4d3bdca4abbc918a62390e3a242f4921f4318311b1508b0603fd6b7676359",
+  "izin_membangun": false,
+  "topik": [
+    {
+      "id": "R03-B14-T01",
+      "topik": "Mengapa normalitas diperlukan untuk perkalian koset",
+      "alasan_layak": "Pembaca melihat kegagalan well-defined, bukan hanya definisi normal.",
+      "fakta_metode_inti": "N normal iff gNg^−1=N untuk semua g. Perkalian (aN)(bN)=abN bebas wakil bila N normal; tunjukkan letak normalitas dalam pemindahan faktor.",
+      "syarat_batas": "N subgrup; pada grup nonabelian tidak cukup hanya memiliki koset.",
+      "ide_contoh_lokal": "Ide lokal S3, H=< (12) >, b=(13): wakil e dan (12) dari H menghasilkan bH dan (12)bH yang berbeda.",
+      "miskonsepsi": "Semua subgrup dapat dijadikan grup hasil bagi.",
+      "keterkaitan_dan_pemilik": "Buku 12 pemilik koset; Buku 13 menyediakan komposisi permutasi.",
+      "sumber": [
+        "R03-S05"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "IDE_LOKAL_DENGAN_CEK_TERBATAS_DI_REGISTRY"
+    },
+    {
+      "id": "R03-B14-T02",
+      "topik": "Teorema isomorfisme pertama dengan kodomain yang tepat",
+      "alasan_layak": "Menghindari penggantian image oleh seluruh kodomain.",
+      "fakta_metode_inti": "Untuk φ:G→K, G/kerφ≅imφ melalui g kerφ↦φ(g); periksa bebas wakil, homomorfisme, injektif, surjektif ke image.",
+      "syarat_batas": "Tidak mengasumsikan φ surjektif ke K. Ker normal; peta isomorfisme harus ditulis, bukan sekadar kesamaan orde.",
+      "ide_contoh_lokal": "Ide lokal φ:Z12→Z4, [x]12↦[x]4; kernel={0,4,8}, image Z4. Bandingkan map nol ke Z4 yang tidak onto.",
+      "miskonsepsi": "G/kerφ selalu isomorfik ke kodomain.",
+      "keterkaitan_dan_pemilik": "Analogi kernel/image Buku 09 hanya pengingat, bukan mengulang teori ruang vektor.",
+      "sumber": [
+        "R03-S06"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "IDE_LOKAL_DENGAN_CEK_TERBATAS_DI_REGISTRY"
+    },
+    {
+      "id": "R03-B14-T03",
+      "topik": "Hasil bagi bertingkat dan syarat rantai normal",
+      "alasan_layak": "Tugas diagram yang konkret tanpa mengambil teori kategori.",
+      "fakta_metode_inti": "N⊆H, keduanya normal di G, memberi (G/N)/(H/N)≅G/H; korespondensi subgrup mensyaratkan subgrup atas mengandung N.",
+      "syarat_batas": "Hasil yang dibaca berupa pernyataan; bukti umum masih [PERLU VERIFIKASI] bila hendak diklaim bersumber penuh.",
+      "ide_contoh_lokal": "Ide lokal G=Z24, N=<12>, H=<4>: orde G/N=12, H/N=3, hasil akhir Z4.",
+      "miskonsepsi": "N normal di H dan H normal di G otomatis N normal di G.",
+      "keterkaitan_dan_pemilik": "Konstruksi/klasifikasi grup khusus milik Buku 16; teori kategori di luar penugasan.",
+      "sumber": [
+        "R03-S06"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "IDE_LOKAL_DENGAN_CEK_TERBATAS_DI_REGISTRY"
+    }
+  ]
+}

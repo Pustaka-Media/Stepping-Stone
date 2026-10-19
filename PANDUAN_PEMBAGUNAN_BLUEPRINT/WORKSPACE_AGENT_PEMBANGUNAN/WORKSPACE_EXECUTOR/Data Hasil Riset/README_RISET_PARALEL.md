@@ -18,7 +18,13 @@ Aturan ini menjadi acuan alur kerja; bagian indeks/draf lama di bawah dipertahan
 6. **Gerbang berhenti wajib.** Selesai meriset dan mencatat, berhenti/istirahat dan tunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya. Selesai riset bukan otomatis izin membangun.
 7. **Tidak mengunci rancangan terlalu dini.** Catatan riset bukan Blueprint/Brief, bukan penetapan Bab/Sub Bab final, dan bukan audit independen. Saat pembangunan diizinkan, struktur dan batas buku tetap mengikuti pedoman produksi; tujuh label inti Brief wajib, Kesalahan umum opsional.
 
-### Penugasan aktif Rumpun 02
+### Penugasan Rumpun 03 — riset dicatat, menunggu keputusan
+
+Operator menugaskan riset beberapa materi berkualitas untuk Rumpun 03 Teori Grup (Buku 12–16). Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_03_TEORI_GRUP/indeks_riset_r03.md`; catatan dipisah per buku, disertai JSON terstruktur, ledger URL/lingkup baca serta validator contoh lokal.
+
+Riset ini tidak mengubah Blueprint atau mengotorisasi pembangunan. Sumber primer upstream buku ajar Judson dibaca selektif lewat GitHub setelah akses HTML gagal; beberapa bab dari satu karya tidak dipresentasikan sebagai sumber independen. Celah CFSG menyeluruh, bukti dekomposisi/keunikan dan triangulasi sumber dicatat eksplisit. Semua catatan wajib commit dan push ke branch sesi, tidak hanya tersimpan lokal. **Berhenti setelah pencatatan; tunggu keputusan Operator.**
+
+### Riwayat penugasan Rumpun 02
 
 Riset Buku 10 dan Buku 11 dalam satu putaran. Simpan pada `RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/`; pintu masuk `indeks_riset_buku_10_11.md`. Putaran riset tersebut tidak mengubah target. Operator kemudian menyetujui pembangunan Buku 10–11 untuk melengkapi Rumpun 02; pembangunan kini selesai diuji lokal. Tindak lanjut aktif: `RISET_CABANG_ALJABAR/RUMPUN_02_ALJABAR_LINIER/instruksi_audit_seluruh_r02.md`. Jangan memulai riset rumpun lain tanpa instruksi. Aturan riset dahulu tetap berlaku bagi penugasan berikutnya.
 

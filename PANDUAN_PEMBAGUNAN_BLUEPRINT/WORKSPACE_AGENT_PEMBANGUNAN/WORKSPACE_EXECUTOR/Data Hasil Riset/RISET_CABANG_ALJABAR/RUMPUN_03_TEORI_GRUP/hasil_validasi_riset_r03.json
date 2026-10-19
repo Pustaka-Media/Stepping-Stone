@@ -1,0 +1,242 @@
+{
+  "status": "PASS_BEKAL_DAN_CONTOH_TERPILIH_BUKAN_AUDIT",
+  "jumlah_buku": 5,
+  "jumlah_topik": 15,
+  "jumlah_bab_sumber": 9,
+  "karya_utama_independen": 1,
+  "jumlah_cek_lokal": 15,
+  "contoh": [
+    {
+      "id": "B12-nonkomutatif",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B12-invers-balik",
+      "hasil": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "harapan": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B12-uji-subgrup",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B12-koset",
+      "hasil": [
+        4,
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "harapan": [
+        4,
+        [
+          3,
+          3,
+          3,
+          3
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B13-gcd",
+      "hasil": [
+        3,
+        [
+          1,
+          5,
+          7,
+          11,
+          13,
+          17
+        ]
+      ],
+      "harapan": [
+        3,
+        [
+          1,
+          5,
+          7,
+          11,
+          13,
+          17
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B13-siklus-tanda",
+      "hasil": [
+        12,
+        -1
+      ],
+      "harapan": [
+        12,
+        -1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B14-gagal-bebas-wakil",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B14-kernel-map-mod4",
+      "hasil": [
+        0,
+        4,
+        8
+      ],
+      "harapan": [
+        0,
+        4,
+        8
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B14-rantai-quotient",
+      "hasil": [
+        12,
+        3,
+        4
+      ],
+      "harapan": [
+        12,
+        3,
+        4
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B15-orbit-stabilizer",
+      "hasil": [
+        3,
+        2
+      ],
+      "harapan": [
+        3,
+        2
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B15-kelas-S3",
+      "hasil": [
+        1,
+        2,
+        3
+      ],
+      "harapan": [
+        1,
+        2,
+        3
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B15-Burnside",
+      "hasil": [
+        [
+          64,
+          2,
+          4,
+          8,
+          4,
+          2
+        ],
+        14,
+        14
+      ],
+      "harapan": [
+        [
+          64,
+          2,
+          4,
+          8,
+          4,
+          2
+        ],
+        14,
+        14
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B16-abelian-orde2",
+      "hasil": [
+        1,
+        3,
+        7
+      ],
+      "harapan": [
+        1,
+        3,
+        7
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B16-Sylow20",
+      "hasil": [
+        1
+      ],
+      "harapan": [
+        1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B16-A4-V4",
+      "hasil": [
+        12,
+        4,
+        true
+      ],
+      "harapan": [
+        12,
+        4,
+        true
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    }
+  ],
+  "sha_target_tetap": {
+    "12": "d0313bb217c5d21b2cddeddaaea457ad923408bd77a7536329e410416c4dc89b",
+    "13": "bc1b154ea85d4196421c1551592728fb3760c85c81eca25c245ca6bc1430043f",
+    "14": "30a4d3bdca4abbc918a62390e3a242f4921f4318311b1508b0603fd6b7676359",
+    "15": "41f8b9b4985f9cf4a7c91a747b891a4b88bf805185be2fec19d5f5e10accf0e6",
+    "16": "978354e23e5fa0ec4ebe97d0a16b47373ef0bb7a78b8f99faeca60a71c763658"
+  },
+  "blueprint_tidak_diubah": true,
+  "izin_membangun": false,
+  "batas": "Tidak memverifikasi seluruh bukti/semua fakta sumber. CFSG lengkap dan bukti dekomposisi/keunikan masih celah. Bukan izin membangun."
+}
