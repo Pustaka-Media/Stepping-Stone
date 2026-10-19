@@ -118,10 +118,10 @@
         "Pembaca mampu menyusun operasi peta yang diperlukan pada pembahasan relasi isomorfik."
       ],
       [
-        "Pembaca mampu menulis peta dengan tipe tepat pada pembahasan mendefinisikan map faktor.",
-        "Pembaca mampu membuktikan definisi sah pada pembahasan bebas wakil map faktor.",
-        "Pembaca mampu memverifikasi operasi kelas pada pembahasan homomorfisme faktor.",
-        "Pembaca mampu membuktikan kedua arah pada pembahasan bijektivitas ke image.",
+        "Pembaca mampu mendefinisikan isomorfisme Z/6Z→Z6 dari proyeksi integer dan memastikan inputnya kelas, bukan wakil tunggal.",
+        "Pembaca mampu membuktikan nilai peta faktor pada (Z2×Z4)/(0×{0,2}) tidak berubah ketika wakil diganti.",
+        "Pembaca mampu membuktikan peta faktor sgn:S4/A4→C2 mempertahankan produk dengan menguji kelas, bukan hanya wakil.",
+        "Pembaca mampu membuktikan GL2(Q)/SL2(Q)→Q* bijektif melalui kernel determinant dan matriks preimage tiap rational nonzero.",
         "Pembaca mampu menguji batas teorema pada pembahasan contoh codomain terlalu besar."
       ],
       [
@@ -168,7 +168,7 @@
       ],
       [
         "Pembaca mampu mengaudit well-definedness pada pembahasan rumus fungsi yang ambigu.",
-        "Pembaca mampu mengoreksi tipe objek pada pembahasan kernel dan codomain tertukar.",
+        "Pembaca mampu menemukan salah tipe ketika kernel φ:Z→{1,−1} ditempatkan di codomain dan memperbaikinya menjadi 2Z⊆Z.",
         "Pembaca mampu menyusun counterexample pada pembahasan normalitas image tanpa onto.",
         "Pembaca mampu menguji klaim ≅ melalui invariant pada pembahasan isomorfisme tanpa peta.",
         "Pembaca mampu memilih theorem sesuai data pada pembahasan pilihan teorema isomorfisme."
@@ -1185,10 +1185,10 @@
       "metadata": {
         "fokus": "Teorema isomorfisme pertama",
         "capaian": [
-          "Pembaca mampu menulis peta dengan tipe tepat pada pembahasan mendefinisikan map faktor.",
-          "Pembaca mampu membuktikan definisi sah pada pembahasan bebas wakil map faktor.",
-          "Pembaca mampu memverifikasi operasi kelas pada pembahasan homomorfisme faktor.",
-          "Pembaca mampu membuktikan kedua arah pada pembahasan bijektivitas ke image.",
+          "Pembaca mampu mendefinisikan isomorfisme Z/6Z→Z6 dari proyeksi integer dan memastikan inputnya kelas, bukan wakil tunggal.",
+          "Pembaca mampu membuktikan nilai peta faktor pada (Z2×Z4)/(0×{0,2}) tidak berubah ketika wakil diganti.",
+          "Pembaca mampu membuktikan peta faktor sgn:S4/A4→C2 mempertahankan produk dengan menguji kelas, bukan hanya wakil.",
+          "Pembaca mampu membuktikan GL2(Q)/SL2(Q)→Q* bijektif melalui kernel determinant dan matriks preimage tiap rational nonzero.",
           "Pembaca mampu menguji batas teorema pada pembahasan contoh codomain terlalu besar."
         ],
         "batas": "φ:G→K homomorfisme; bukti lengkap map quotient diwajibkan."
@@ -1202,13 +1202,13 @@
           ],
           "source_line": 57,
           "brief": {
-            "Tujuan": "Pembaca mampu menulis peta dengan tipe tepat pada pembahasan mendefinisikan map faktor.",
-            "Poin bahasan": "• Mendefinisikan map faktor; • g kerφ↦φ(g). Rujukan: R03-S06.",
-            "Definisi & notasi": "g kerφ↦φ(g).",
-            "Rumus & prosedur": "Nyatakan domain quotient dan codomain imφ.",
-            "Contoh & latihan": "Gunakan Z12→Z4.",
-            "Batas & asumsi": "φ:G→K homomorfisme; bukti lengkap map quotient diwajibkan.",
-            "Keterkaitan": "Memakai Bab 9 (Isomorfisme dan informasi yang dipertahankan); hasil mendefinisikan map faktor menyiapkan Bab 10B (Bebas wakil map faktor)."
+            "Tujuan": "Pembaca mampu mendefinisikan isomorfisme Z/6Z→Z6 dari proyeksi integer dan memastikan inputnya kelas, bukan wakil tunggal.",
+            "Poin bahasan": "• Menentukan kernel proyeksi integer; • Menetapkan domain kelas dan target image; • Membedakan infinite domain asal dari quotient finite. Rujukan: R03-S06.",
+            "Definisi & notasi": "Untuk φ:Z→Z6, φ(x)=[x]6 bagi semua x∈Z; kerφ=6Z dan barφ(x+6Z)=[x]6.",
+            "Rumus & prosedur": "Hitung kernel φ; nyatakan input x+6Z dan output [x]6; pisahkan ukuran domain asal dari jumlah kelas.",
+            "Contoh & latihan": "Tulis φ:Z→Z6, kerφ=6Z dan barφ:Z/6Z→Z6; periksa x=1 dan x=7 mewakili kelas sama.",
+            "Batas & asumsi": "Z dan Z6 memakai tambah; 6Z normal karena Z abelian; Z infinite sehingga tidak menggunakan rasio ukuran dua grup finite.",
+            "Keterkaitan": "Memakai B14-03A Definisi & notasi tentang kernel dan B14-08A proyeksi alami. Menyiapkan B14-10B bebas wakil; arithmetic congruence tetap prasyarat Teori Bilangan."
           }
         },
         {
@@ -1219,13 +1219,13 @@
           ],
           "source_line": 58,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan definisi sah pada pembahasan bebas wakil map faktor.",
-            "Poin bahasan": "• Bebas wakil map faktor; • a kerφ=b kerφ ⇒ φ(a)=φ(b). Rujukan: R03-S06.",
-            "Definisi & notasi": "a kerφ=b kerφ ⇒ φ(a)=φ(b).",
-            "Rumus & prosedur": "Gunakan a⁻¹b∈kerφ.",
-            "Contoh & latihan": "Bandingkan wakil 1 dan 5 pada map Z12→Z4.",
-            "Batas & asumsi": "φ:G→K homomorfisme; bukti lengkap map quotient diwajibkan.",
-            "Keterkaitan": "Memakai Bab 10A (Mendefinisikan map faktor); hasil bebas wakil map faktor menyiapkan Bab 10C (Homomorfisme faktor)."
+            "Tujuan": "Pembaca mampu membuktikan nilai peta faktor pada (Z2×Z4)/(0×{0,2}) tidak berubah ketika wakil diganti.",
+            "Poin bahasan": "• Menghitung kernel pada produk koordinat; • Menyatakan equality kelas dengan selisih kernel; • Membuktikan konsistensi dua wakil berbeda. Rujukan: R03-S06.",
+            "Definisi & notasi": "Bagi semua a∈Z2,b∈Z4, φ(a,b)=(a,[b]2)∈Z2×Z2; N=kerφ={(0,0),(0,2)}, dan barφ((a,b)+N)=(a,[b]2).",
+            "Rumus & prosedur": "Jika u+N=v+N, maka u−v∈N; petakan selisih dan dapatkan φ(u)=φ(v). Uji eksplisit perubahan koordinat kedua sebesar2.",
+            "Contoh & latihan": "Bandingkan (1,1)+N dan (1,3)+N: keduanya menuju (1,1). Untuk onto, cari preimage setiap pasangan target.",
+            "Batas & asumsi": "Produk memakai tambah koordinat dan N normal; codomain Z2×Z2 adalah image penuh, bukan image proper. Tiap koordinat harus direduksi pada modulusnya.",
+            "Keterkaitan": "Memakai B14-04B syarat bebas wakil dan B14-03D Definisi & notasi tentang fiber. Hasil menyiapkan uji homomorfisme faktor B14-10C; klasifikasi produk abelian tetap Buku16."
           }
         },
         {
@@ -1236,13 +1236,13 @@
           ],
           "source_line": 59,
           "brief": {
-            "Tujuan": "Pembaca mampu memverifikasi operasi kelas pada pembahasan homomorfisme faktor.",
-            "Poin bahasan": "• Homomorfisme faktor; • φ(ab)=φ(a)φ(b). Rujukan: R03-S06.",
-            "Definisi & notasi": "φ(ab)=φ(a)φ(b).",
-            "Rumus & prosedur": "Bandingkan citra produk dengan produk citra.",
-            "Contoh & latihan": "Tuliskan diagram perhitungan dua kelas.",
-            "Batas & asumsi": "φ:G→K homomorfisme; bukti lengkap map quotient diwajibkan.",
-            "Keterkaitan": "Memakai Bab 10B (Bebas wakil map faktor); hasil homomorfisme faktor menyiapkan Bab 10D (Bijektivitas ke image)."
+            "Tujuan": "Pembaca mampu membuktikan peta faktor sgn:S4/A4→C2 mempertahankan produk dengan menguji kelas, bukan hanya wakil.",
+            "Poin bahasan": "• Memakai multiplicativity tanda; • Menerjemahkan produk coset normal; • Membedakan well-defined dan pelestarian operasi. Rujukan: R03-S06.",
+            "Definisi & notasi": "C2 di sini ditulis multiplicative {1,−1}. Untuk semua σ∈S4, barφ(σA4)=sgn(σ); A4=ker sgn.",
+            "Rumus & prosedur": "Tulis barφ((σA4)(τA4))=sgn(στ)=sgnσ sgnτ; sebutkan normalitas yang menjamin produk kelas sah.",
+            "Contoh & latihan": "Ambil σ=(12),τ=(123). Bandingkan barφ((σA4)(τA4)) dengan barφ(σA4)barφ(τA4).",
+            "Batas & asumsi": "Komposisi kanan dahulu; A4 normal di S4; sign dibaca dari theorem parity, bukan didefinisikan ulang sebagai formula yang belum dibuktikan.",
+            "Keterkaitan": "Alat: B13-14E Rumus & prosedur tanda produk dan B14-07D operasi quotient. Menyiapkan B14-10D pembuktian bijeksi ke image; representasi linear bukan topik unit."
           }
         },
         {
@@ -1253,13 +1253,13 @@
           ],
           "source_line": 60,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan kedua arah pada pembahasan bijektivitas ke image.",
-            "Poin bahasan": "• Bijektivitas ke image; • Kernel faktor trivial dan onto imφ. Rujukan: R03-S06.",
-            "Definisi & notasi": "Kernel faktor trivial dan onto imφ.",
-            "Rumus & prosedur": "Gunakan definisi image dan fiber kernel.",
-            "Contoh & latihan": "Quotient Z12/{0,4,8} isomorfik Z4.",
-            "Batas & asumsi": "φ:G→K homomorfisme; bukti lengkap map quotient diwajibkan.",
-            "Keterkaitan": "Memakai Bab 10C (Homomorfisme faktor); hasil bijektivitas ke image menyiapkan Bab 10E (Contoh codomain terlalu besar)."
+            "Tujuan": "Pembaca mampu membuktikan GL2(Q)/SL2(Q)→Q* bijektif melalui kernel determinant dan matriks preimage tiap rational nonzero.",
+            "Poin bahasan": "• Mengidentifikasi kernel determinant; • Membuktikan injektif pada coset; • Membangun witness surjektivitas untuk semua q nonzero. Rujukan: R03-S06.",
+            "Definisi & notasi": "Untuk semua A∈GL2(Q), φ(A)=det A∈Q*=Q\\{0}; kerφ=SL2(Q) dan barφ(A SL2(Q))=det A.",
+            "Rumus & prosedur": "Untuk injektif gunakan det(B⁻¹A)=1; untuk onto, bagi setiap q∈Q* pilih diag(q,1). Jangan mengganti dua bukti itu dengan perbandingan kardinalitas.",
+            "Contoh & latihan": "Untuk q=3/2, diag(3/2,1) memberi preimage. Buktikan det A=det B iff B⁻¹A∈SL2(Q).",
+            "Batas & asumsi": "Matriks2×2 atas Q harus invertibel; SL2(Q) normal sebagai kernel. Domain dan target infinite sehingga equality ukuran finite bukan argumen bijeksi.",
+            "Keterkaitan": "Memakai B14-03C Rumus & prosedur kernel trivial dan Buku08 multiplicativity determinant. Menyiapkan contoh matrix homomorphism B14-15B–C; teori representasi Buku31 tidak dibuka."
           }
         },
         {
@@ -1574,7 +1574,7 @@
             "Rumus & prosedur": "Tulis h(H∩N)↦hN dan buktikan tipe.",
             "Contoh & latihan": "S3/A3 berorde2 dan diperoleh dari H.",
             "Batas & asumsi": "N◁G dan H≤G; H tidak harus normal di G.",
-            "Keterkaitan": "Memakai Bab 13C (Kernel H∩N); hasil isomorfisme kedua eksplisit menyiapkan Bab 13E (Contoh aditif dengan intersection besar)."
+            "Keterkaitan": "Alat: B14-10D Rumus & prosedur isomorfisme pertama dan B14-06B tentang HN≤G. Kernel pembatasan pada B14-13C memberi H∩N; hasil diuji pada contoh baru B14-13E. Klasifikasi grup tetap Buku16."
           }
         },
         {
@@ -1847,7 +1847,7 @@
             "Definisi & notasi": "[a,b]=e iff ab=ba.",
             "Rumus & prosedur": "Kalikan faktor pada sisi yang tepat.",
             "Contoh & latihan": "Hitung komutator (12),(23) di S3.",
-            "Batas & asumsi": "Konvensi [a,b]=aba⁻¹b⁻¹; grup komutator berbeda dari aljabar Lie Buku 30.",
+            "Batas & asumsi": "G grup; a,b∈G arbitrary dan tidak diasumsikan commute. Konvensi [a,b]=aba⁻¹b⁻¹ tetap; tidak membahas bracket Lie.",
             "Keterkaitan": "Memakai Bab 15 (Homomorfisme tanda dan determinan); hasil ukuran kegagalan commute menyiapkan Bab 16B (Subgroup komutator)."
           }
         },
@@ -1866,7 +1866,7 @@
             "Definisi & notasi": "[G,G]=⟨[a,b]:a,b∈G⟩.",
             "Rumus & prosedur": "Bedakan set komutator dan subgroup yang dibangkitkannya.",
             "Contoh & latihan": "Dalam grup abelian semua komutator identitas.",
-            "Batas & asumsi": "Konvensi [a,b]=aba⁻¹b⁻¹; grup komutator berbeda dari aljabar Lie Buku 30.",
+            "Batas & asumsi": "G grup dan [G,G] berarti subgroup yang dibangkitkan seluruh komutator, bukan set komutator tunggal; produk kata selalu finite.",
             "Keterkaitan": "Memakai Bab 16A (Ukuran kegagalan commute); hasil subgroup komutator menyiapkan Bab 16C (Normalitas subgroup komutator)."
           }
         },
@@ -1885,7 +1885,7 @@
             "Definisi & notasi": "g[a,b]g⁻¹=[gag⁻¹,gbg⁻¹].",
             "Rumus & prosedur": "Konjugasi membawa komutator ke komutator.",
             "Contoh & latihan": "Gunakan formula tanpa tabel enumerasi.",
-            "Batas & asumsi": "Konvensi [a,b]=aba⁻¹b⁻¹; grup komutator berbeda dari aljabar Lie Buku 30.",
+            "Batas & asumsi": "Untuk semua g,a,b∈G, konjugasi g[a,b]g⁻¹ adalah komutator. Gunakan invariansi semua generator untuk normalitas [G,G] di G.",
             "Keterkaitan": "Memakai Bab 16B (Subgroup komutator); hasil normalitas subgroup komutator menyiapkan Bab 16D (Quotient abelian iff komutator masuk N)."
           }
         },
@@ -1904,7 +1904,7 @@
             "Definisi & notasi": "[G,G]⊆N.",
             "Rumus & prosedur": "Terjemahkan kesamaan aNbN=bNaN.",
             "Contoh & latihan": "Untuk S3, quotient oleh A3 abelian.",
-            "Batas & asumsi": "Konvensi [a,b]=aba⁻¹b⁻¹; grup komutator berbeda dari aljabar Lie Buku 30.",
+            "Batas & asumsi": "G grup dan N◁G, sehingga G/N sah sebagai grup. [G,G] subgroup dibangkitkan seluruh [a,b]=aba⁻¹b⁻¹ untuk a,b∈G; tidak perlu G finite.",
             "Keterkaitan": "Memakai Bab 16C (Normalitas subgroup komutator); hasil quotient abelian iff komutator masuk n menyiapkan Bab 16E (Faktor peta ke grup abelian)."
           }
         },
@@ -1923,7 +1923,7 @@
             "Definisi & notasi": "[G,G]⊆kerφ.",
             "Rumus & prosedur": "Petakan komutator dan gunakan bab pemfaktoran.",
             "Contoh & latihan": "Tunjukkan setiap peta S3 ke grup abelian mematikan 3-siklus.",
-            "Batas & asumsi": "Konvensi [a,b]=aba⁻¹b⁻¹; grup komutator berbeda dari aljabar Lie Buku 30.",
+            "Batas & asumsi": "φ:G→K homomorfisme dengan K abelian; karena [G,G]◁G dan [G,G]⊆kerφ, peta turun ke quotient. Bukan asumsi G sendiri abelian.",
             "Keterkaitan": "Memakai Bab 16D (Quotient abelian iff komutator masuk N); hasil faktor peta ke grup abelian menyiapkan Bab 17 (Menentukan kesalahan peta dan quotient)."
           }
         }
@@ -1940,7 +1940,7 @@
         "fokus": "Menentukan kesalahan peta dan quotient",
         "capaian": [
           "Pembaca mampu mengaudit well-definedness pada pembahasan rumus fungsi yang ambigu.",
-          "Pembaca mampu mengoreksi tipe objek pada pembahasan kernel dan codomain tertukar.",
+          "Pembaca mampu menemukan salah tipe ketika kernel φ:Z→{1,−1} ditempatkan di codomain dan memperbaikinya menjadi 2Z⊆Z.",
           "Pembaca mampu menyusun counterexample pada pembahasan normalitas image tanpa onto.",
           "Pembaca mampu menguji klaim ≅ melalui invariant pada pembahasan isomorfisme tanpa peta.",
           "Pembaca mampu memilih theorem sesuai data pada pembahasan pilihan teorema isomorfisme."
@@ -1975,13 +1975,13 @@
           ],
           "source_line": 100,
           "brief": {
-            "Tujuan": "Pembaca mampu mengoreksi tipe objek pada pembahasan kernel dan codomain tertukar.",
-            "Poin bahasan": "• Kernel dan codomain tertukar; • kerφ⊆G, imφ⊆K. Rujukan: R03-S05, R03-S06.",
-            "Definisi & notasi": "kerφ⊆G, imφ⊆K.",
+            "Tujuan": "Pembaca mampu menemukan salah tipe ketika kernel φ:Z→{1,−1} ditempatkan di codomain dan memperbaikinya menjadi 2Z⊆Z.",
+            "Poin bahasan": "• Mencatat domain tiap himpunan; • Menghitung kernel infinite; • Membedakan kernel dan image dua unsur. Rujukan: R03-S05, R03-S06.",
+            "Definisi & notasi": "Untuk semua k∈Z, φ(k)=(−1)^k dengan domain aditif Z dan target perkalian {1,−1}; kerφ=2Z⊆Z dan imφ={1,−1}.",
             "Rumus & prosedur": "Tulis domain tiap persamaan dan set.",
-            "Contoh & latihan": "Pada Z12→Z4, kernel punya tiga unsur domain.",
-            "Batas & asumsi": "Tidak mengklaim semua relasi ekuivalensi kompatibel dengan operasi.",
-            "Keterkaitan": "Memakai Bab 17A (Rumus fungsi yang ambigu); hasil kernel dan codomain tertukar menyiapkan Bab 17C (Normalitas image tanpa onto)."
+            "Contoh & latihan": "Koreksi klaim kerφ={1}: nilai1 adalah identitas target, sedangkan kernel terdiri atas semua integer genap.",
+            "Batas & asumsi": "Notasi inverse-image tidak mengasumsikan φ bijektif; unsur kernel adalah integer genap, bukan tanda positif.",
+            "Keterkaitan": "Memakai B14-03A Definisi & notasi dan B14-02E arah image/preimage. Menguji ketepatan tipe sebelum B14-17E memilih theorem; tidak mengulang map residu pada definisi kernel."
           }
         },
         {

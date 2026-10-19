@@ -366,7 +366,7 @@
 - **Definisi & notasi:** p^jA={p^j a:a∈A}.
 - **Rumus & prosedur:** Gunakan abelian agar map perkalian scalar homomorfisme.
 - **Contoh & latihan:** C8×C2 mempunyai ukuran pA=4 untuk p=2.
-- **Batas & asumsi:** Derivasi lokal uniqueness; bukan klaim seluruh bukti sudah dibaca dalam ledger awal.
+- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Himpunan p^jA adalah image perkalian scalar; bedakan dari kernel A[p^j].
 - **Keterkaitan:** Memakai Bab 4 (Teorema dasar abelian hingga); hasil subgroup p^ja menyiapkan Bab 5B (Kernel scalar p^j).
 
 </details>
@@ -382,7 +382,7 @@
 - **Definisi & notasi:** A[p^j]={a:p^j a=0}.
 - **Rumus & prosedur:** Dalam faktor C_(p^α), jumlah kernel p^min(j,α).
 - **Contoh & latihan:** Pada C8×C2, A[2] berukuran4.
-- **Batas & asumsi:** Derivasi lokal uniqueness; bukan klaim seluruh bukti sudah dibaca dalam ledger awal.
+- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Untuk kernel gunakan persamaan p^j a=0; identitas termasuk hitungan dan hanya dibuang bila menghitung orde tepat.
 - **Keterkaitan:** Memakai Bab 5A (Subgroup p^jA); hasil kernel scalar p^j menyiapkan Bab 5C (Selisih log ukuran).
 
 </details>
@@ -398,7 +398,7 @@
 - **Definisi & notasi:** t_j=log_p card A[p^j].
 - **Rumus & prosedur:** t_j−t_(j−1) sama banyak α_i≥j.
 - **Contoh & latihan:** C8×C2 memberi t1=2,t2=3,t3=4.
-- **Batas & asumsi:** Derivasi lokal uniqueness; bukan klaim seluruh bukti sudah dibaca dalam ledger awal.
+- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. j≥0 dan t0=0; log_p yang dipakai adalah integer exact karena menghitung subgroup p-primer.
 - **Keterkaitan:** Memakai Bab 5B (Kernel scalar p^j); hasil selisih log ukuran menyiapkan Bab 5D (Rekonstruksi partisi eksponen).
 
 </details>
@@ -414,7 +414,7 @@
 - **Definisi & notasi:** r_j=t_j−t_(j−1).
 - **Rumus & prosedur:** Jumlah α_i=j ialah r_j−r_(j+1).
 - **Contoh & latihan:** Untuk C4×C4, r1=r2=2,r3=0.
-- **Batas & asumsi:** Derivasi lokal uniqueness; bukan klaim seluruh bukti sudah dibaca dalam ledger awal.
+- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Data r_j akhirnya nol; multiplicity eksponen j diperoleh dari r_j−r_(j+1), bukan dari satu nilai eksponen grup.
 - **Keterkaitan:** Memakai Bab 5C (Selisih log ukuran); hasil rekonstruksi partisi eksponen menyiapkan Bab 5E (Keunikan elementary divisors).
 
 </details>
@@ -430,7 +430,7 @@
 - **Definisi & notasi:** Isomorfisme menjaga A[p^j].
 - **Rumus & prosedur:** Samakan t_j setiap prima lalu pulihkan faktor.
 - **Contoh & latihan:** Jelaskan mengapa decomposition berbeda urutan tetap tipe sama.
-- **Batas & asumsi:** Derivasi lokal uniqueness; bukan klaim seluruh bukti sudah dibaca dalam ledger awal.
+- **Batas & asumsi:** A grup abelian hingga; p prima. Untuk rumus log dan filtrasi ambil komponen p-primer A_p dan tulis sementara A=A_p. Perbandingan dua grup dilakukan untuk setiap prima p pada komponen primernya; subgroup faktor konkret tidak harus unik.
 - **Keterkaitan:** Memakai Bab 5D (Rekonstruksi partisi eksponen); hasil keunikan elementary divisors menyiapkan Bab 6 (Bentuk faktor invariant).
 
 </details>
@@ -453,7 +453,7 @@
 - **Definisi & notasi:** d1 membagi d2 membagi … membagi dr.
 - **Rumus & prosedur:** Tulis faktor nontrivial saja.
 - **Contoh & latihan:** C2×C12 memenuhi rantai divisibility.
-- **Batas & asumsi:** Gunakan cyclic product coprime dari Buku 13; tidak mengulang CRT.
+- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Faktor berorde1 diabaikan dan diurutkan d1 membagi d2 hingga dr.
 - **Keterkaitan:** Memakai Bab 5 (Invariant filtrasi dan uniqueness); hasil faktor invariant menyiapkan Bab 6B (Menyelaraskan eksponen tiap prima).
 
 </details>
@@ -469,7 +469,7 @@
 - **Definisi & notasi:** Padding nol di kiri daftar eksponen menaik.
 - **Rumus & prosedur:** Kalikan pangkat prima per kolom.
 - **Contoh & latihan:** C4×C2×C9 menjadi C2×C36.
-- **Batas & asumsi:** Gunakan cyclic product coprime dari Buku 13; tidak mengulang CRT.
+- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Eksponen tiap prima diurutkan menaik dan dipad nol di kiri, lalu faktor prime-power berbeda prima digabung.
 - **Keterkaitan:** Memakai Bab 6A (Faktor invariant); hasil menyelaraskan eksponen tiap prima menyiapkan Bab 6C (Memecah faktor invariant).
 
 </details>
@@ -485,7 +485,7 @@
 - **Definisi & notasi:** Faktorisasi setiap d_i ke prime powers.
 - **Rumus & prosedur:** Pisahkan faktor coprime dengan theorem cyclic.
 - **Contoh & latihan:** C6×C12 menghasilkan komponen2: C2×C4, komponen3:C3×C3.
-- **Batas & asumsi:** Gunakan cyclic product coprime dari Buku 13; tidak mengulang CRT.
+- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Setiap d_i difaktorkan ke prime powers dan faktor coprime dipisahkan; repeated primes tidak diperlakukan coprime.
 - **Keterkaitan:** Memakai Bab 6B (Menyelaraskan eksponen tiap prima); hasil memecah faktor invariant menyiapkan Bab 6D (Menghindari duplikasi bentuk).
 
 </details>
@@ -501,7 +501,7 @@
 - **Definisi & notasi:** Normalisasi sebelum menghitung tipe.
 - **Rumus & prosedur:** Konversi keduanya ke satu bentuk normal.
 - **Contoh & latihan:** C3×C4 dan C12 bukan dua tipe berbeda.
-- **Batas & asumsi:** Gunakan cyclic product coprime dari Buku 13; tidak mengulang CRT.
+- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Kedua daftar harus dinormalisasi ke konvensi sama sebelum dibandingkan; kesamaan orde total saja tidak cukup.
 - **Keterkaitan:** Memakai Bab 6C (Memecah faktor invariant); hasil menghindari duplikasi bentuk menyiapkan Bab 6E (Siklik dalam bentuk invariant).
 
 </details>
@@ -517,7 +517,7 @@
 - **Definisi & notasi:** Hanya satu faktor nontrivial.
 - **Rumus & prosedur:** Bandingkan eksponen dengan kardinalitas.
 - **Contoh & latihan:** C2×C36 tidak cyclic walau orde72.
-- **Batas & asumsi:** Gunakan cyclic product coprime dari Buku 13; tidak mengulang CRT.
+- **Batas & asumsi:** A grup abelian hingga, ditulis sebagai produk finite faktor cyclic. Pembahasan bukan khusus satu p-group dan bukan grup abelian infinite. Criterion cyclic memakai tepat satu faktor nontrivial dalam bentuk invariant; jangan menghitung faktor satu.
 - **Keterkaitan:** Memakai Bab 6D (Menghindari duplikasi bentuk); hasil siklik dalam bentuk invariant menyiapkan Bab 7 (Menghitung tipe abelian orde tertentu).
 
 </details>
@@ -773,13 +773,13 @@
 **Catatan:** Kejujuran kedalaman lebih penting daripada klaim bukti lengkap.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menentukan ketergantungan authoring pada pembahasan batas pembuktian rank decomposition.
-- **Poin bahasan:** • Batas pembuktian rank decomposition; • Theorem statement versus lemma finite. Rujukan: R03-S08.
-- **Definisi & notasi:** Theorem statement versus lemma finite.
-- **Rumus & prosedur:** Rujuk statement finite-generated di struct.xml; jangan menyalin proof finite ke infinite.
-- **Contoh & latihan:** Tandai pembuktian existence/uniqueness rank penuh sebagai pengayaan bersumber tambahan.
-- **Batas & asumsi:** Pernyataan finite-generated dari sumber; tidak mengembangkan tensor atau modul.
-- **Keterkaitan:** Memakai Bab 9D (Mengapa Q bukan finite-generated abelian); hasil batas pembuktian rank decomposition menyiapkan Bab 10 (Cauchy dan unsur berorde prima).
+- **Tujuan:** Pembaca mampu menentukan apakah teorema A≅Z^r×T dapat diterapkan dengan memeriksa sifat abelian dan finite generation, tanpa menyamakan generated finite dengan finite cardinality.
+- **Poin bahasan:** • Menguji generation oleh daftar finite; • Memisahkan rank dari subgroup torsion; • Membatasi penggunaan theorem pada hipotesisnya. Rujukan: R03-S08.
+- **Definisi & notasi:** A abelian dibangkitkan hingga berarti terdapat n≥0 dan a1,…,an∈A sehingga untuk setiap a∈A ada integer k1,…,kn dengan a=Σ ki ai; ditulis A=⟨a1,…,an⟩.
+- **Rumus & prosedur:** Tuliskan daftar generator finite atau buktikan tidak ada; baru gunakan pernyataan A≅Z^r×T dengan T finite. Bedakan keputusan hipotesis dari pembuktian theorem.
+- **Contoh & latihan:** A=Z×C6 memenuhi hipotesis dengan dua generator, sedangkan Q aditif tidak. Jelaskan di mana penerapan theorem pada Q akan gagal.
+- **Batas & asumsi:** Theorem struktur dinyatakan hanya untuk A abelian finitely generated. Bukti struktur umum infinite dan alat modul tidak dibuka; sifat finite generation tidak berarti card A finite.
+- **Keterkaitan:** Alat: B16-08D Definisi &amp; notasi torsion dan B16-09D tandingan Q. Menyiapkan perbandingan invariant rank/torsion; theorem finite B16-04 tidak dipakai sebagai proof kasus infinite.
 
 </details>
 
@@ -796,13 +796,13 @@
 **Catatan:** Tidak menyimpulkan ada subgroup setiap pembagi komposit.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membedakan theorem dari converse Lagrange umum pada pembahasan pernyataan cauchy.
-- **Poin bahasan:** • Pernyataan Cauchy; • p membagi card G ⇒ ada unsur orde p. Rujukan: R03-S09.
-- **Definisi & notasi:** p membagi card G ⇒ ada unsur orde p.
-- **Rumus & prosedur:** Nyatakan prime condition.
-- **Contoh & latihan:** Grup orde30 memiliki unsur orde2,3,5.
-- **Batas & asumsi:** G finite, p prime membagi card(G); gunakan aksi Buku 15.
-- **Keterkaitan:** Memakai Bab 9 (Abelian dibangkitkan hingga dan rank); hasil pernyataan cauchy menyiapkan Bab 10B (Tuple berproduk identitas).
+- **Tujuan:** Pembaca mampu membuktikan keberadaan unsur orde p ketika p membagi orde grup finite melalui alur Cauchy yang tidak menggunakan klasifikasi abelian atau converse Lagrange.
+- **Poin bahasan:** • Menyatakan hipotesis prima dan finite; • Memilih proof tuple-rotation; • Menjelaskan tidak adanya ketergantungan sirkular. Rujukan: R03-S09.
+- **Definisi & notasi:** Teorema Cauchy: untuk setiap grup finite G dan setiap prima p yang membagi card G, terdapat g∈G dengan ord(g)=p.
+- **Rumus & prosedur:** Nyatakan theorem; bangun set tuple di unit berikut; gunakan aksi Cp dan congruence fixed-points untuk memperoleh akar nonidentitas, lalu prima p memaksa orde tepat p.
+- **Contoh & latihan:** Untuk card G=30, rangkai bukti untuk p=2,3,5; jelaskan mengapa p=6 bukan input theorem meski6 membagi30.
+- **Batas & asumsi:** p prima dan p membagi card G; tidak menyimpulkan existence subgroup setiap pembagi komposit. Proof dirangkai dari B16-10B–D, tanpa memakai hasil klasifikasi abelian.
+- **Keterkaitan:** Bandingkan batas theorem di B12-17E satu kali saja. Alat: B15-12B Rumus &amp; prosedur congruence fixed-points; menyiapkan B16-10B–E dan existence Sylow, bukan mengambil alih Lagrange.
 
 </details>
 
@@ -850,7 +850,7 @@
 - **Rumus & prosedur:** Jumlah fixed points kelipatan p dan memuat tuple identitas.
 - **Contoh & latihan:** Harus ada setidaknya satu g nonidentitas dengan g^p=e.
 - **Batas & asumsi:** G finite, p prime membagi card(G); gunakan aksi Buku 15.
-- **Keterkaitan:** Memakai Bab 10C (Rotasi tuple mempertahankan X); hasil titik tetap rotasi menyiapkan Bab 10E (Subgroup dari Cauchy).
+- **Keterkaitan:** Memakai B15-12B Rumus &amp; prosedur congruence fixed-points untuk aksi Cp serta B16-10B–C yang membangun set tuple dan aksinya. Hasil akar nonidentitas menyiapkan B16-10E subgroup orde p; tidak bergantung klasifikasi abelian.
 
 </details>
 
@@ -1313,18 +1313,18 @@
 **Catatan:** Batas n≥5 pada alternating sederhana harus diuji dengan contoh rendah.
 
 <details>
-<summary><strong>A. V4 normal dalam A4</strong></summary>
+<summary><strong>A. A4 tanpa subgrup orde enam</strong></summary>
 
 **Catatan:** Normal proper menggugurkan simplicity A4.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan normal proper pada pembahasan v4 normal dalam a4.
-- **Poin bahasan:** • V4 normal dalam A4; • e,(12)(34),(13)(24),(14)(23). Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** e,(12)(34),(13)(24),(14)(23).
-- **Rumus & prosedur:** Cek closure dan relabeling mempertahankan tipe double transpositions.
-- **Contoh & latihan:** card V4=4 dan card A4=12.
-- **Batas & asumsi:** Aksi konjugasi dan class equation Buku 15 prasyarat.
-- **Keterkaitan:** Memakai Bab 15 (Kesederhanaan dan normal subgroup); hasil v4 normal dalam a4 menyiapkan Bab 16B (Tipe unsur A5).
+- **Tujuan:** Pembaca mampu membuktikan A4 tidak mempunyai subgroup berorde6 dengan memadukan indeks dua dan citra unsur berorde3.
+- **Poin bahasan:** • Mengubah subgroup indeks dua menjadi kernel; • Membatasi orde citra tiap3-siklus; • Memperoleh kontradiksi lewat jumlah anggota kernel. Rujukan: R03-S04, R03-S05.
+- **Definisi & notasi:** A4={σ∈S4:sgnσ=1} berorde12. Jika H≤A4 berorde6, [A4:H]=2 dan π:A4→A4/H mempunyai kernel H; setiap3-siklus berorde3.
+- **Rumus & prosedur:** Andaikan H orde6; buktikan H normal; untuk3-siklus c, ord π(c) membagi3 dan2 sehingga π(c)=e; hitung delapan3-siklus berbeda dan identitas dalam H.
+- **Contoh & latihan:** Ada delapan3-siklus dalam A4. Semuanya dipetakan ke identitas quotient orde2, sehingga H harus memuat setidaknya sembilan unsur bersama e, bertentangan card H=6.
+- **Batas & asumsi:** A4 finite dan H diasumsikan ada hanya untuk kontradiksi. Orde citra membagi orde asal; quotient A4/H berorde2 karena H indeks dua sehingga normal.
+- **Keterkaitan:** Memakai B14-05D normalitas indeks dua, B14-08E orde citra dan B13-16B pencacahan3-siklus. Menuntaskan janji B12-17E; V4 normal cukup dirujuk B14-05E, tidak dibuktikan ulang.
 
 </details>
 
@@ -1340,7 +1340,7 @@
 - **Rumus & prosedur:** Gunakan rumus tipe siklus.
 - **Contoh & latihan:** Ukuran tipe1,15,20,24 menjumlah60.
 - **Batas & asumsi:** Aksi konjugasi dan class equation Buku 15 prasyarat.
-- **Keterkaitan:** Memakai Bab 16A (V4 normal dalam A4); hasil tipe unsur a5 menyiapkan Bab 16C (Pemisahan kelas 5-siklus).
+- **Keterkaitan:** Memakai B13-16D Rumus &amp; prosedur pencacahan cycle type dan B16-15D normal subgroup sebagai union kelas. Setelah hambatan subgroup pada B16-16A, hitungan tipe menyiapkan pemisahan kelas B16-16C; parity tetap milik Buku13.
 
 </details>
 
@@ -1372,7 +1372,7 @@
 - **Rumus & prosedur:** Enumerasi subset multiset15,20,12,12 dan syarat membagi60.
 - **Contoh & latihan:** Hanya ukuran1 dan60 memenuhi syarat.
 - **Batas & asumsi:** Aksi konjugasi dan class equation Buku 15 prasyarat.
-- **Keterkaitan:** Memakai Bab 16C (Pemisahan kelas 5-siklus); hasil uji normal dengan ukuran kelas menyiapkan Bab 16E (Rangkuman batas alternating).
+- **Keterkaitan:** Memakai B15-11C Rumus &amp; prosedur persamaan kelas dan B12-17A divisibility orde subgroup. Gabungkan kelas dari B16-16C untuk uji normal subgroup A5; proof umum An tetap B16-17.
 
 </details>
 
@@ -1409,8 +1409,8 @@
 - **Poin bahasan:** • An dibangkitkan 3-siklus; • Produk genap transposisi dikelompokkan berpasangan. Rujukan: R03-S04, R03-S05.
 - **Definisi & notasi:** Produk genap transposisi dikelompokkan berpasangan.
 - **Rumus & prosedur:** Dua transposisi beririsan atau disjoint ditulis sebagai produk 3-siklus.
-- **Contoh & latihan:** Verifikasi (ab)(cd)=(acb)(acd) untuk label berbeda.
-- **Batas & asumsi:** An sederhana untuk n≥5; source awal memuat statement dan lemma, bukan seluruh proof terbaca.
+- **Contoh & latihan:** Dengan komposisi kanan dahulu verifikasi (12)(34)=(132)(134); lalu ubah pasangan transposisi beririsan menjadi satu3-siklus.
+- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Generator3-siklus diturunkan dari pasangan transposisi, memakai komposisi kanan dahulu.
 - **Keterkaitan:** Memakai Bab 16 (A4 dan A5 sebagai studi kesederhanaan); hasil an dibangkitkan 3-siklus menyiapkan Bab 17B (Normal subgroup berisi satu 3-siklus).
 
 </details>
@@ -1426,7 +1426,7 @@
 - **Definisi & notasi:** Semua 3-siklus conjugate dalam An untuk n≥5.
 - **Rumus & prosedur:** Bangun konjugator lalu koreksi paritas dengan dua label di luar support bila perlu.
 - **Contoh & latihan:** Mengapa dua label tambahan memberi syarat n≥5?
-- **Batas & asumsi:** An sederhana untuk n≥5; source awal memuat statement dan lemma, bukan seluruh proof terbaca.
+- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Ambil N◁An yang memuat satu3-siklus; dua label di luar support memberi koreksi paritas konjugator.
 - **Keterkaitan:** Memakai Bab 17A (An dibangkitkan 3-siklus); hasil normal subgroup berisi satu 3-siklus menyiapkan Bab 17C (Lemma normal nontrivial memuat 3-siklus).
 
 </details>
@@ -1437,13 +1437,13 @@
 **Catatan:** Kerangka proof tidak boleh dipasarkan sebagai proof lengkap.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memetakan beban pembuktian pada pembahasan lemma normal nontrivial memuat 3-siklus.
-- **Poin bahasan:** • Lemma normal nontrivial memuat 3-siklus; • Lemma utama theorem alternating simple. Rujukan: R03-S04, R03-S05.
-- **Definisi & notasi:** Lemma utama theorem alternating simple.
-- **Rumus & prosedur:** Verifikasi kasus cycle panjang&gt;3, dua 3-siklus, satu 3-siklus bersama transposisi dan hanya double transpositions melalui komutator, lalu pakai label kelima.
-- **Contoh & latihan:** Gunakan normal-lemma-3-normal-3cycle dan cek urutan setiap produk pada kasus berlabel.
-- **Batas & asumsi:** An sederhana untuk n≥5; source awal memuat statement dan lemma, bukan seluruh proof terbaca.
-- **Keterkaitan:** Memakai Bab 17B (Normal subgroup berisi satu 3-siklus); hasil lemma normal nontrivial memuat 3-siklus menyiapkan Bab 17D (Theorem alternating sederhana).
+- **Tujuan:** Pembaca mampu menurunkan3-siklus di dalam normal subgroup nontrivial An dengan memisahkan tipe siklus dan menggunakan label kelima pada kasus double transpositions.
+- **Poin bahasan:** • Memilih σ nonidentitas dalam N; • Menurunkan dukungan komutator lewat kasus siklus; • Menguji langkah label kelima secara eksplisit. Rujukan: R03-S04, R03-S05.
+- **Definisi & notasi:** Untuk n≥5 dan {e}≠N◁An, normalitas memastikan σ⁻¹τσ τ⁻¹∈N bagi setiap σ∈N dan τ∈An. Dukungan permutasi ialah set label yang tidak tetap.
+- **Rumus & prosedur:** Pisahkan empat kasus tipe siklus; reduksi lewat komutator ke siklus panjang atau double transposition; untuk dukungan empat gunakan label kelima dan hitung produk kanan dahulu.
+- **Contoh & latihan:** Untuk σ=(12)(34),τ=(123), periksa δ=σ⁻¹τσ τ⁻¹=(13)(24); dengan μ=(135), periksa μ⁻¹δμδ=(135). Jelaskan pemakaian label kelima.
+- **Batas & asumsi:** n≥5; σ dipilih nonidentitas dan τ genap. Kasus siklus panjang, dua3-siklus, satu3-siklus bersama transposisi dan hanya transposisi ditangani terpisah; satu contoh tidak membuktikan seluruh lemma.
+- **Keterkaitan:** Memakai B13-17A Rumus &amp; prosedur relabeling dan B14-05A normalitas. Menyiapkan B16-17D bersama B16-17B; proof CFSG tidak termasuk.
 
 </details>
 
@@ -1458,7 +1458,7 @@
 - **Definisi & notasi:** n≥5 ⇒ An simple.
 - **Rumus & prosedur:** Normal nontrivial memuat 3-siklus lalu memuat seluruh generator.
 - **Contoh & latihan:** A6 berada dalam cakupan theorem walau orde berbeda A5.
-- **Batas & asumsi:** An sederhana untuk n≥5; source awal memuat statement dan lemma, bukan seluruh proof terbaca.
+- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Setelah lemma N mengandung3-siklus dan lemma pembangkitan dibuktikan, simpulkan N=An; jangan memakai simplicity sebagai asumsi.
 - **Keterkaitan:** Memakai Bab 17C (Lemma normal nontrivial memuat 3-siklus); hasil theorem alternating sederhana menyiapkan Bab 17E (Alternating dan klasifikasi finite simple).
 
 </details>
@@ -1474,7 +1474,7 @@
 - **Definisi & notasi:** Satu keluarga bukan semua keluarga.
 - **Rumus & prosedur:** Pisahkan An dari cyclic prime dan keluarga lain dalam referensi GAP.
 - **Contoh & latihan:** Tidak semua simple nonabelian adalah alternating.
-- **Batas & asumsi:** An sederhana untuk n≥5; source awal memuat statement dan lemma, bukan seluruh proof terbaca.
+- **Batas & asumsi:** n≥5 dan An grup permutasi genap pada n label. Simplicity An hanya satu keluarga finite simple; tidak memberi proof klasifikasi seluruh finite simple groups.
 - **Keterkaitan:** Memakai Bab 17D (Theorem alternating sederhana); hasil alternating dan klasifikasi finite simple menyiapkan Bab 18 (Peta klasifikasi grup sederhana hingga).
 
 </details>

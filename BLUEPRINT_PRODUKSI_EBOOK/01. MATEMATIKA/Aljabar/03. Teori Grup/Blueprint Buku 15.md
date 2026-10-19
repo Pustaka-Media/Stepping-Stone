@@ -512,13 +512,13 @@
 **Catatan:** Contoh tunggal menguji tiga istilah sekaligus.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menyusun pembeda dua sifat pada pembahasan aksi faithful tetapi tidak bebas.
-- **Poin bahasan:** • Aksi faithful tetapi tidak bebas; • Natural S3 pada tiga label. Rujukan: R03-S07.
-- **Definisi & notasi:** Natural S3 pada tiga label.
-- **Rumus & prosedur:** Hitung kernel trivial dan stabilizer orde2.
-- **Contoh & latihan:** Jelaskan mengapa transitif juga tidak memaksa reguler.
-- **Batas & asumsi:** G finite untuk pernyataan ukuran orbit penuh.
-- **Keterkaitan:** Memakai Bab 6D (Titik tetap suatu unsur); hasil aksi faithful tetapi tidak bebas menyiapkan Bab 6F (Orbit singleton dan stabilizer penuh).
+- **Tujuan:** Pembaca mampu memisahkan faithful dan bebas pada aksi natural S4 dengan menghitung kernel trivial, stabilizer enam unsur dan orbit empat titik.
+- **Poin bahasan:** • Menggunakan penetapan semua label untuk kernel; • Mencacah stabilizer satu label; • Membandingkan rasio24/6 dengan ukuran orbit. Rujukan: R03-S07.
+- **Definisi & notasi:** Untuk semua σ∈S4 dan i∈X={1,2,3,4}, σ·i=σ(i). G1={σ:σ(1)=1}≅S3, sedangkan kerρ={σ:σ(i)=i untuk semua i∈X}.
+- **Rumus & prosedur:** Jika σ menetapkan semua empat label, σ=id. Jika hanya label1 dikunci, tiga label lain dapat dipermutasi dalam3!=6 cara; lalu hitung24/6=4.
+- **Contoh & latihan:** Tunjukkan card G=24, card G1=6, orbit1=X dan kerρ={e}; aksi faithful dan transitif, tetapi tidak bebas atau reguler.
+- **Batas & asumsi:** G=S4 finite, X empat label abstrak; stabilizer titik tidak harus normal. Faithful bukan syarat stabilizer tiap titik trivial; tidak memakai geometri sudut.
+- **Keterkaitan:** Alat: B15-02D kernel aksi dan B15-05D Rumus &amp; prosedur orbit–stabilizer. Bandingkan hasil lokal dengan B15-03E tanpa menghitung ulang S3; menyiapkan B15-06F.
 
 </details>
 

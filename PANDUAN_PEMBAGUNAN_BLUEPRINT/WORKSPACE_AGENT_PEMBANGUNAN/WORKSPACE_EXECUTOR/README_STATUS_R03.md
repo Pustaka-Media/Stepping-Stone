@@ -1,8 +1,8 @@
 # Status Executor — pembangunan Rumpun 03 Teori Grup
 
-## Status akhir pekerjaan
+## Status pekerjaan setelah audit R03
 
-**Seluruh Buku 12–16 sudah dibangun, diperiksa mandiri, dan disiapkan untuk audit independen.** Ini penyelesaian pembangunan Brief, bukan penulisan naskah ebook atau pengesahan Auditor. Tidak ada kewenangan merge/menutup PR #17.
+**Audit R03 menemukan sembilan masalah wajib. Koreksi terarah telah diterapkan pada 124 Brief; empat temuan sistemik masih TERBUKA.** Lihat `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_03_TEORI_GRUP/tanggapan_audit_r03.md` untuk cakupan, sisa pekerjaan dan batas pemeriksaan. Pernyataan pembangunan berikut merekam hasil konstruksi, bukan kelulusan audit. Ini penyelesaian pembangunan Brief, bukan penulisan naskah ebook atau pengesahan Auditor. Tidak ada kewenangan merge/menutup PR #17.
 
 Repository: `pusakamediaid-dotcom/PANDUAN_KERJA_ARENA_AGENT`.
 Branch: `arena/b05be8bf-panduan-kerja-arena-agent`.
@@ -21,7 +21,8 @@ Lima target berikut ditulis hanya melalui renderer `bangun_r03.py`:
 
 Data pembangunan berada di `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_03_TEORI_GRUP/`, relatif terhadap workspace Executor ini:
 
-- `field_brief_buku_12.txt` sampai `field_brief_buku_16.txt`: sumber authoring terarah, bukan Markdown target tangan.
+- `field_brief_buku_12.txt` sampai `field_brief_buku_16.txt`: seed konstruksi awal.
+- `koreksi_authoring_buku_12.txt` dan `siapkan_koreksi_audit_r03.py`: sumber koreksi yang menghasilkan `koreksi_audit_r03.json`; override diperiksa terhadap isi baseline sebelum diterapkan, lalu metadata capaian dihitung ulang.
 - `spec_buku_12.json` sampai `spec_buku_16.json`: metadata asli yang dipertahankan, Bab/Subbab, Brief dan mapping sumber.
 - `export_buku_12.json` sampai `export_buku_16.json`: hasil pembacaan ulang target; metadata tersembunyi dipertahankan dari seed spec, bukan diklaim dapat ditemukan dari Markdown.
 - `sumber_pembangunan_r03.json`: jejak baca tambahan pada frozen commit, pembeda source statement/proof/derivasi lokal, serta taksonomi finite simple groups GAP.
@@ -64,10 +65,12 @@ Pembuktian tuple-rotation Cauchy, uniqueness primary factors dan beberapa map qu
 Jalankan dari workspace Executor, tanpa Python `-O`:
 
 ```bash
+python3 siapkan_koreksi_audit_r03.py
 python3 bangun_r03.py build
 python3 bangun_r03.py validate
 python3 bangun_r03.py export
 python3 uji_pembangunan_r03.py
+python3 uji_koreksi_audit_r03.py
 git diff --check
 ```
 
@@ -81,4 +84,4 @@ Pemeriksaan ini bukan audit independen dan tidak mengesahkan seluruh proof theor
 
 Sebelum penyerahan, seluruh perubahan wajib commit dan push branch sesi; HEAD harus cocok remote dan blob perubahan diverifikasi. Hash commit penyerahan disebut pada rujukan chat agar tidak menciptakan self-reference commit di berkas ini.
 
-**Pembangunan selesai; tahap berikutnya audit independen atas lima buku. Jangan otomatis membangun rumpun lain atau merge PR.**
+**Koreksi belum selesai: lanjutkan penulisan ulang sistemik Buku13–16 dan review sampel sesuai audit. Lima kasus khusus menunggu penilaian ulang Auditor. Jangan membangun rumpun lain atau merge PR.**

@@ -54,131 +54,131 @@
     "batas_cakupan": "Batas: definisi, sifat dasar, subgrup, dan teorema Lagrange. Homomorfisme serta hasil bagi di Buku 14; simetri konkret bangun datar seperti poligon dan pengubinan tetap milik cabang Geometri.",
     "hasil_belajar": [
       [
-        "Pembaca mampu menguji ketertutupan pada pembahasan domain dan kodomain operasi.",
-        "Pembaca mampu menerjemahkan konvensi pada pembahasan operasi aditif dan multiplikatif.",
-        "Pembaca mampu membedakan struktur pada pembahasan kesamaan operasi dan kesamaan objek.",
-        "Pembaca mampu menemukan hambatan domain pada pembahasan operasi yang tidak total.",
-        "Pembaca mampu membaca data operasi pada pembahasan tabel operasi hingga."
+        "Pembaca mampu menolak penjumlahan sebagai operasi pada bilangan ganjil dengan menunjukkan pasangan yang hasilnya keluar domain.",
+        "Pembaca mampu menuliskan identitas dan invers untuk operasi tambah serta kali tanpa menyamakan −a dengan a⁻¹.",
+        "Pembaca mampu menjelaskan dua hambatan berbeda pada (Z,×) yang tidak muncul pada (Z,+), yakni invers dan unsur nol.",
+        "Pembaca mampu membedakan kegagalan pembagian pada pasangan berpenyebut nol dari kegagalan menghasilkan integer.",
+        "Pembaca mampu memeriksa ketertutupan tambah modulo 3 dengan mencakup kesembilan pasangan masukan, bukan sampel."
       ],
       [
-        "Pembaca mampu menguji asosiativitas pada pembahasan tiga unsur dalam hukum asosiatif.",
-        "Pembaca mampu memisahkan dua hukum pada pembahasan asosiatif tanpa komutatif.",
-        "Pembaca mampu menyusun tandingan pada pembahasan komutatif tanpa asosiatif.",
-        "Pembaca mampu menjelaskan penghilangan kurung pada pembahasan produk panjang.",
-        "Pembaca mampu menyusun bukti universal kecil pada pembahasan asosiativitas pada domain terbatas."
+        "Pembaca mampu menggugurkan asosiativitas pengurangan pada Z melalui triple (5,2,1), dengan menghitung dua pengelompokan.",
+        "Pembaca mampu mempertahankan asosiativitas perkalian matriks sambil memperlihatkan AB≠BA pada dua matriks shear.",
+        "Pembaca mampu membuktikan rata-rata a*b=(a+b)/2 simetris tetapi gagal asosiatif pada (0,0,4).",
+        "Pembaca mampu menjelaskan mengapa seluruh pengelompokan empat faktor memberi hasil sama tanpa menukar satu pun posisi faktor.",
+        "Pembaca mampu membuktikan asosiativitas min pada {0,1,2} dengan mereduksi kedua sisi ke minimum tiga unsur."
       ],
       [
-        "Pembaca mampu membedakan syarat sisi pada pembahasan identitas kiri dan kanan.",
-        "Pembaca mampu membuktikan keunikan pada pembahasan identitas unik.",
-        "Pembaca mampu menentukan unsur netral pada pembahasan identitas dalam notasi aditif.",
-        "Pembaca mampu memverifikasi identitas matriks pada pembahasan identitas dalam perkalian matriks.",
-        "Pembaca mampu mendiagnosis aksioma hilang pada pembahasan domain tanpa identitas."
+        "Pembaca mampu menunjukkan bahwa operasi xy=x pada dua unsur mempunyai identitas kanan tetapi tidak mempunyai identitas dua sisi.",
+        "Pembaca mampu membuktikan dua identitas dua sisi e,f harus sama hanya dengan mengevaluasi ef.",
+        "Pembaca mampu memilih kelas 0 sebagai identitas tambah modulo 5 dan membedakannya dari identitas kali.",
+        "Pembaca mampu memverifikasi I2A=AI2=A pada A=[2,1;0,3] serta menyatakan syarat ukuran yang diperlukan.",
+        "Pembaca mampu menolak adanya identitas tambah dalam bilangan positif karena kandidat nol tidak berada pada domain."
       ],
       [
-        "Pembaca mampu menguji kandidat invers pada pembahasan invers dua sisi.",
-        "Pembaca mampu membuktikan invers tunggal pada pembahasan keunikan invers.",
-        "Pembaca mampu mengidentifikasi invers berulang pada pembahasan invers dari invers.",
-        "Pembaca mampu menurunkan urutan balik pada pembahasan invers produk dua faktor.",
-        "Pembaca mampu menggeneralisasi pembalikan pada pembahasan invers produk panjang."
+        "Pembaca mampu memeriksa dua persamaan invers serta memastikan kandidat invers tetap berada di domain.",
+        "Pembaca mampu membuktikan dua invers b,c dari a harus sama melalui b=b(ac)=(ba)c=c.",
+        "Pembaca mampu menyimpulkan (a⁻¹)⁻¹=a dengan membuktikan a memenuhi kedua persamaan kandidat invers.",
+        "Pembaca mampu membuktikan (ab)⁻¹=b⁻¹a⁻¹ dengan memeriksa kedua produk dan menolak urutan lama pada matriks shear.",
+        "Pembaca mampu menurunkan invers abc sebagai c⁻¹b⁻¹a⁻¹ dan memperluasnya melalui induksi pada panjang kata."
       ],
       [
-        "Pembaca mampu menyusun verifikasi berurutan pada pembahasan definisi grup lengkap.",
-        "Pembaca mampu menolak implikasi keliru pada pembahasan monoid cancellative tanpa invers.",
-        "Pembaca mampu menjelaskan pengecualian domain pada pembahasan unsur nol dalam perkalian.",
-        "Pembaca mampu menguji tambahan komutatif pada pembahasan grup abelian.",
-        "Pembaca mampu menangani kasus paling kecil pada pembahasan grup trivial.",
-        "Pembaca mampu membedakan jenis argumen pada pembahasan grup hingga dan tak hingga."
+        "Pembaca mampu memberikan sertifikat (Z,+) sebagai grup dengan memeriksa operasi total, asosiativitas, identitas dan invers secara terpisah.",
+        "Pembaca mampu menunjukkan pembatalan tambah di N0 tetap tidak menyediakan solusi 1+x=0 dalam domain.",
+        "Pembaca mampu menolak 0 sebagai unsur yang dapat dibalik dalam perkalian R dan menjelaskan alasan beralih ke R*.",
+        "Pembaca mampu membedakan kewajiban aksioma grup dari tambahan ab=ba dengan membandingkan (Z,+) dan GL2(Q).",
+        "Pembaca mampu memverifikasi semua aksioma pada grup satu unsur dan menjelaskan mengapa orde identitas adalah satu.",
+        "Pembaca mampu memilih enumerasi untuk Z3 dan argumen berkuantor untuk Z sehingga tidak menyamakan sampel dengan bukti infinite."
       ],
       [
-        "Pembaca mampu membuktikan hukum kiri pada pembahasan pembatalan kiri.",
-        "Pembaca mampu membuktikan hukum kanan pada pembahasan pembatalan kanan.",
-        "Pembaca mampu menentukan solusi kiri pada pembahasan persamaan ax=b.",
-        "Pembaca mampu menentukan solusi kanan pada pembahasan persamaan xa=b.",
-        "Pembaca mampu mengisolasi faktor tengah pada pembahasan persamaan axb=c."
+        "Pembaca mampu menurunkan b=c dari ab=ac dengan perkalian a⁻¹ dari kiri dan tanpa memindahkan faktor.",
+        "Pembaca mampu menurunkan b=c dari ba=ca dengan perkalian kanan oleh a⁻¹ serta menjelaskan perbedaannya dari pembatalan kiri.",
+        "Pembaca mampu memperoleh x=a⁻¹b sebagai satu-satunya solusi ax=b dan memverifikasinya melalui substitusi.",
+        "Pembaca mampu memperoleh x=ba⁻¹ untuk xa=b dan menguji formula itu dalam XA=B pada matriks shear.",
+        "Pembaca mampu menurunkan dan memeriksa x=a⁻¹cb⁻¹ sebagai satu-satunya solusi axb=c."
       ],
       [
-        "Pembaca mampu mendefinisikan pengulangan pada pembahasan pangkat nonnegatif.",
-        "Pembaca mampu memperluas notasi pada pembahasan pangkat negatif.",
-        "Pembaca mampu membuktikan hukum satu unsur pada pembahasan penjumlahan eksponen.",
-        "Pembaca mampu menurunkan hukum iterasi pada pembahasan pangkat dari pangkat.",
-        "Pembaca mampu mengenali syarat komutatif pada pembahasan pangkat produk dua unsur."
+        "Pembaca mampu membangun a^n secara rekursif serta menyatakan mengapa identitas dibutuhkan pada n=0.",
+        "Pembaca mampu menafsirkan a^(−n) sebagai pangkat invers dan menerjemahkannya menjadi kelipatan negatif pada grup aditif.",
+        "Pembaca mampu membuktikan a^r a^s=a^(r+s) untuk eksponen integer dengan membedakan kasus tanda dan pembatalan.",
+        "Pembaca mampu membuktikan (a^r)^s=a^(rs) untuk r,s∈Z melalui induksi dan kasus invers.",
+        "Pembaca mampu menunjukkan langkah pertukaran yang diperlukan untuk mengubah abab menjadi a²b² serta menggugurkannya dengan matriks noncommute."
       ],
       [
-        "Pembaca mampu menentukan periode terkecil pada pembahasan orde hingga.",
-        "Pembaca mampu membuktikan ketakhinggaan orde pada pembahasan orde tak hingga.",
-        "Pembaca mampu menurunkan kriteria pembagian pada pembahasan pembagian eksponen.",
-        "Pembaca mampu membuktikan perbedaan unsur pada pembahasan pangkat berbeda sebelum periode.",
-        "Pembaca mampu mengidentifikasi involusi pada pembahasan unsur berorde dua."
+        "Pembaca mampu menentukan orde 2 dalam Z6 aditif dengan menemukan periode positif minimum, bukan hanya suatu pangkat identitas.",
+        "Pembaca mampu membuktikan unsur 1 pada Z aditif mempunyai orde infinite dengan menolak seluruh kelipatan positif yang nol.",
+        "Pembaca mampu membuktikan a^m=e iff n membagi m untuk ord(a)=n dengan memaksa sisa pembagian nol.",
+        "Pembaca mampu membuktikan e,a,…,a^(n−1) berbeda dengan mengubah kesamaan dua pangkat menjadi periode yang terlalu kecil.",
+        "Pembaca mampu membedakan identitas dari involusi ketika keduanya memenuhi a²=e dengan memakai syarat a≠e."
       ],
       [
-        "Pembaca mampu memastikan kesamaan kelas pada pembahasan kelas residu.",
-        "Pembaca mampu membuktikan operasi terdefinisi pada pembahasan tambah bebas wakil.",
-        "Pembaca mampu memverifikasi aksioma Z_n pada pembahasan identitas dan invers modular.",
-        "Pembaca mampu memeriksa contoh tertutup pada pembahasan subhimpunan residu.",
-        "Pembaca mampu menormalkan hasil operasi pada pembahasan representatif dan reduksi."
+        "Pembaca mampu menunjukkan −1 dan4 menyatakan kelas sama modulo5 dengan memeriksa kelipatan modulus pada selisihnya.",
+        "Pembaca mampu membuktikan penjumlahan kelas bebas wakil dengan menunjukkan selisih dua jumlah tetap kelipatan n.",
+        "Pembaca mampu memberi identitas, invers setiap kelas dan bukti asosiativitas untuk Z_n aditif.",
+        "Pembaca mampu membuktikan {0,4,8} tertutup terhadap tambah dan invers modulo12 serta memberi saksi gagalnya {0,1,2}.",
+        "Pembaca mampu mereduksi 9+8 modulo12 menjadi wakil5 dan membedakan prosedur memilih wakil dari definisi kelas."
       ],
       [
-        "Pembaca mampu menentukan domain unit pada pembahasan unit modulo n.",
-        "Pembaca mampu membuktikan ketertutupan unit pada pembahasan produk unit.",
-        "Pembaca mampu membaca sertifikat invers pada pembahasan invers unit melalui sertifikat.",
-        "Pembaca mampu menggugurkan grup nonzero pada pembahasan residu pembagi nol.",
-        "Pembaca mampu membedakan pola orde pada pembahasan verifikasi grup unit kecil."
+        "Pembaca mampu menentukan unit modulo8 sebagai {1,3,5,7} dan menolak kriteria sekadar nonzero.",
+        "Pembaca mampu membuktikan produk dua unit tetap unit melalui kandidat invers urutan balik.",
+        "Pembaca mampu membaca invers3 modulo7 dari 3·5−7·2=1 serta memverifikasinya dengan reduksi produk.",
+        "Pembaca mampu menggugurkan perkalian kelas nonzero modulo6 dengan saksi 2·3=0.",
+        "Pembaca mampu membedakan pola orde unsur U(5) dan U(8) meski keduanya memiliki empat anggota."
       ],
       [
-        "Pembaca mampu menentukan anggota GL2 pada pembahasan matriks invertibel.",
-        "Pembaca mampu membuktikan ketertutupan matriks pada pembahasan ketertutupan gl2.",
-        "Pembaca mampu memeriksa aksioma matriks pada pembahasan identitas dan invers eksplisit.",
-        "Pembaca mampu menyediakan saksi nonabelian pada pembahasan pasangan tidak komutatif.",
-        "Pembaca mampu mengidentifikasi contoh subgroup pada pembahasan subkeluarga determinan satu."
+        "Pembaca mampu memilih anggota GL2(Q) dengan determinan nonzero dan menolak matriks singular yang diberikan.",
+        "Pembaca mampu membuktikan produk dua matriks GL2(Q) tetap invertibel memakai determinan atau invers produk.",
+        "Pembaca mampu memeriksa dua hasil kali invers [2,1;1,1] dan menjelaskan syarat determinan formula 2×2.",
+        "Pembaca mampu menyatakan GL2(Q) nonabelian setelah memperoleh dua produk berbeda dari matriks shear A dan B.",
+        "Pembaca mampu membuktikan matriks determinan satu membentuk subkeluarga tertutup yang memuat identitas dan invers."
       ],
       [
-        "Pembaca mampu memisahkan sifat warisan pada pembahasan definisi subgrup.",
-        "Pembaca mampu membuktikan kriteria subgrup pada pembahasan uji dua unsur.",
-        "Pembaca mampu menjelaskan peran eksistensi pada pembahasan kegagalan himpunan kosong.",
-        "Pembaca mampu menurunkan uji hingga pada pembahasan subgrup hingga tertutup produk.",
-        "Pembaca mampu membangun tandingan uji lemah pada pembahasan tertutup produk pada himpunan tak hingga."
+        "Pembaca mampu menguji H sebagai grup dengan operasi yang diwarisi dari G serta memisahkan sifat yang perlu diperiksa ulang.",
+        "Pembaca mampu membuktikan H≤G iff H nonempty dan xy⁻¹∈H untuk semua x,y∈H, termasuk langkah memperoleh identitas.",
+        "Pembaca mampu menunjukkan kondisi universal pada pasangan unsur kosong benar secara vakum tetapi gagal menyediakan identitas.",
+        "Pembaca mampu menurunkan keberadaan identitas dan invers dari kehinggaan H nonempty yang tertutup produk.",
+        "Pembaca mampu menolak bilangan positif sebagai subgroup Z dengan menunjukkan invers atau identitas yang hilang meski tambah tertutup."
       ],
       [
-        "Pembaca mampu membuktikan pelestarian uji pada pembahasan irisan dua subgrup.",
-        "Pembaca mampu memperluas argumen irisan pada pembahasan irisan keluarga subgrup.",
-        "Pembaca mampu menemukan pelanggaran closure pada pembahasan gabungan dapat gagal.",
-        "Pembaca mampu menurunkan sifat minimal pada pembahasan subgrup dibangkitkan himpunan.",
-        "Pembaca mampu mendeskripsikan anggota pembangkitan pada pembahasan kata dalam generator dan invers."
+        "Pembaca mampu membuktikan H∩K subgroup melalui uji dua unsur dan menjelaskan mengapa intersection nonempty.",
+        "Pembaca mampu memperluas bukti intersection ke keluarga nonempty subgroup dengan memakai identitas induk yang sama.",
+        "Pembaca mampu menggugurkan closure 2Z∪3Z dengan pasangan2 dan3 yang jumlahnya5.",
+        "Pembaca mampu membuktikan intersection semua subgroup pemuat S memberi subgroup terkecil yang memuat S.",
+        "Pembaca mampu menyamakan definisi intersection dengan seluruh kata berhingga pada anggota S beserta inversnya."
       ],
       [
-        "Pembaca mampu menghitung translasi kiri pada pembahasan definisi koset kiri.",
-        "Pembaca mampu menghitung translasi kanan pada pembahasan definisi koset kanan.",
-        "Pembaca mampu membuktikan kriteria anggota pada pembahasan kapan koset sama dengan subgrup.",
-        "Pembaca mampu menguji identitas koset pada pembahasan koset bukan subgrup pada umumnya.",
-        "Pembaca mampu menurunkan uji kesamaan pada pembahasan kesamaan koset lewat selisih."
+        "Pembaca mampu menghitung gH dengan mengalikan g dari kiri pada setiap anggota H serta membedakannya dari subgroup baru.",
+        "Pembaca mampu membedakan Hg dari gH melalui sisi faktor dan tidak menyimpulkan kesamaan tanpa syarat.",
+        "Pembaca mampu membuktikan gH=H iff g∈H dengan menangani dua arah containment.",
+        "Pembaca mampu menolak 1+2Z sebagai subgroup Z karena tidak mengandung0 dan membuktikan criterion umum e∈gH.",
+        "Pembaca mampu membuktikan gH=kH iff g⁻¹k∈H dan memakai criterion itu pada 1+H=5+H modulo12."
       ],
       [
-        "Pembaca mampu membuktikan penutupan union koset pada pembahasan setiap unsur masuk koset.",
-        "Pembaca mampu membuktikan disjointness pada pembahasan koset beririsan berarti sama.",
-        "Pembaca mampu memverifikasi tiga sifat pada pembahasan relasi ekuivalensi koset.",
-        "Pembaca mampu membuktikan kesamaan ukuran pada pembahasan bijeksi h ke gh.",
-        "Pembaca mampu menyusun seluruh kelas berbeda pada pembahasan daftar partisi hingga."
+        "Pembaca mampu membuktikan union koset kiri mencakup G dengan memakai g=ge untuk setiap anggota.",
+        "Pembaca mampu membuktikan dua koset yang beririsan harus identik dengan menuliskan satu anggota bersama.",
+        "Pembaca mampu memverifikasi refleksif, simetris dan transitif untuk g∼k iff g⁻¹k∈H tanpa memakai komutativitas.",
+        "Pembaca mampu membuktikan h↦gh adalah bijeksi H→gH dengan memberikan inverse x↦g⁻¹x.",
+        "Pembaca mampu menyusun empat koset H={0,4,8} di Z12 dan membuktikan tidak ada anggota terlewat atau terhitung dua kali."
       ],
       [
-        "Pembaca mampu menghitung indeks dari partisi pada pembahasan indeks subgrup.",
-        "Pembaca mampu membuktikan bijeksi sisi pada pembahasan koset kiri dan kanan sama banyak.",
-        "Pembaca mampu menurunkan rumus indeks pada pembahasan rantai finite k≤h≤g.",
-        "Pembaca mampu membedakan jumlah koset dan rasio integer pada pembahasan indeks tak hingga.",
-        "Pembaca mampu menyelesaikan data ukuran konsisten pada pembahasan rekonstruksi ukuran dari indeks."
+        "Pembaca mampu memperoleh indeks4 dari empat kelas Z12/H dan menjelaskan mengapa mengganti wakil tidak mengubah indeks.",
+        "Pembaca mampu membuktikan koset kiri dan kanan sama banyak melalui gH↦Hg⁻¹ serta memeriksa bebas wakil.",
+        "Pembaca mampu menurunkan [G:K]=[G:H][H:K] pada rantai finite dan menghitung indeks4,3,12 pada contoh Z24.",
+        "Pembaca mampu membuktikan [Z:{0}] infinite melalui koset singleton sambil membedakannya dari [Z:2Z]=2.",
+        "Pembaca mampu menyimpulkan card(G)=30 dari subgroup finite berukuran6 dan lima koset, dengan menyebut dua alasan penghitungan."
       ],
       [
-        "Pembaca mampu menyusun bukti partisi pada pembahasan bukti lagrange.",
-        "Pembaca mampu menerapkan Lagrange pada satu unsur pada pembahasan orde unsur membagi orde grup.",
-        "Pembaca mampu menurunkan akibat eksponen pada pembahasan pangkat universal grup hingga.",
-        "Pembaca mampu membuktikan sifat prime-order pada pembahasan grup berorde prima.",
-        "Pembaca mampu menilai kekuatan teorema pada pembahasan syarat perlu bukan cukup."
+        "Pembaca mampu membuktikan Lagrange dengan menyatukan partisi koset dan bijeksi ukuran, sehingga card(H) membagi card(G).",
+        "Pembaca mampu menerapkan Lagrange pada ⟨a⟩ dan menolak kemungkinan unsur orde4 dalam grup orde15.",
+        "Pembaca mampu menurunkan a^card(G)=e bagi setiap a dalam grup finite tanpa menganggap card(G) sebagai orde minimum.",
+        "Pembaca mampu membuktikan setiap unsur nonidentitas pada grup orde prima p membangkitkan seluruh grup.",
+        "Pembaca mampu membedakan kesimpulan divisibility dari klaim existence subgroup dan mengenali A4 sebagai kandidat penguji converse."
       ],
       [
-        "Pembaca mampu mengoreksi solusi keliru pada pembahasan mendeteksi invers yang salah urutan.",
-        "Pembaca mampu menolak ukuran mustahil pada pembahasan menyaring data subgrup.",
-        "Pembaca mampu menyusun bukti ringkas lengkap pada pembahasan sertifikat subgrup dari selisih.",
-        "Pembaca mampu membuktikan batas gabungan pada pembahasan gabungan subgrup bersyarat.",
-        "Pembaca mampu menghasilkan sertifikat struktur pada pembahasan rangkai aksioma sampai indeks."
+        "Pembaca mampu menemukan baris pertukaran faktor tidak sah pada invers a⁻¹b⁻¹ dan memverifikasi perbaikan b⁻¹a⁻¹.",
+        "Pembaca mampu menolak data subgroup orde4 pada grup orde18 sebelum mencoba mencari generator.",
+        "Pembaca mampu memberikan sertifikat lengkap {0,3,6,9}≤Z12 dan saksi gagalnya {0,3,6}.",
+        "Pembaca mampu membuktikan H∪K subgroup iff salah satu terkandung pada yang lain dengan kontradiksi memakai unsur silang.",
+        "Pembaca mampu menghasilkan rangkaian alasan operasi→subgroup→koset→indeks pada H={0,4,8} tanpa memakai kesimpulan sebagai asumsi."
       ]
     ],
     "pola_evaluasi": "Pembuktian terarah, tandingan, sertifikat peta/operasi dan hitungan exact; contoh finite bukan proof theorem umum."
@@ -198,11 +198,11 @@
       "metadata": {
         "fokus": "Operasi biner dan himpunan yang menyertainya",
         "capaian": [
-          "Pembaca mampu menguji ketertutupan pada pembahasan domain dan kodomain operasi.",
-          "Pembaca mampu menerjemahkan konvensi pada pembahasan operasi aditif dan multiplikatif.",
-          "Pembaca mampu membedakan struktur pada pembahasan kesamaan operasi dan kesamaan objek.",
-          "Pembaca mampu menemukan hambatan domain pada pembahasan operasi yang tidak total.",
-          "Pembaca mampu membaca data operasi pada pembahasan tabel operasi hingga."
+          "Pembaca mampu menolak penjumlahan sebagai operasi pada bilangan ganjil dengan menunjukkan pasangan yang hasilnya keluar domain.",
+          "Pembaca mampu menuliskan identitas dan invers untuk operasi tambah serta kali tanpa menyamakan −a dengan a⁻¹.",
+          "Pembaca mampu menjelaskan dua hambatan berbeda pada (Z,×) yang tidak muncul pada (Z,+), yakni invers dan unsur nol.",
+          "Pembaca mampu membedakan kegagalan pembagian pada pasangan berpenyebut nol dari kegagalan menghasilkan integer.",
+          "Pembaca mampu memeriksa ketertutupan tambah modulo 3 dengan mencakup kesembilan pasangan masukan, bukan sampel."
         ],
         "batas": "Belum homomorfisme; operasi selalu total pada domain yang disebut."
       },
@@ -215,13 +215,13 @@
           ],
           "source_line": 2,
           "brief": {
-            "Tujuan": "Pembaca mampu menguji ketertutupan pada pembahasan domain dan kodomain operasi.",
-            "Poin bahasan": "• Domain dan kodomain operasi; • *:G×G→G. Rujukan: R03-S01.",
-            "Definisi & notasi": "*:G×G→G.",
+            "Tujuan": "Pembaca mampu menolak penjumlahan sebagai operasi pada bilangan ganjil dengan menunjukkan pasangan yang hasilnya keluar domain.",
+            "Poin bahasan": "• Memilih himpunan masukan dan keluaran; • Membedakan operasi total dari aturan parsial; • Menemukan saksi kegagalan ketertutupan. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk himpunan G, operasi biner total ialah fungsi *:G×G→G: setiap pasangan (a,b)∈G×G mempunyai tepat satu hasil dalam G.",
             "Rumus & prosedur": "Tuliskan domain, hitung hasil pasangan, cari hasil di luar G.",
             "Contoh & latihan": "Bandingkan penjumlahan pada Z dan pada bilangan ganjil.",
-            "Batas & asumsi": "Belum homomorfisme; operasi selalu total pada domain yang disebut.",
-            "Keterkaitan": "Memakai Bilangan, himpunan, fungsi dan pembuktian dasar; matriks Buku 08 hanya contoh; hasil domain dan kodomain operasi menyiapkan Bab 1B (Operasi aditif dan multiplikatif)."
+            "Batas & asumsi": "G ditetapkan lebih dahulu; belum mengasumsikan asosiativitas, identitas atau invers.",
+            "Keterkaitan": "Alat: fungsi total dan keanggotaan himpunan. Hasil dipakai B12-02A Rumus & prosedur serta B12-05A untuk gerbang pertama verifikasi grup; teori semigrup tetap Buku 28."
           }
         },
         {
@@ -232,13 +232,13 @@
           ],
           "source_line": 3,
           "brief": {
-            "Tujuan": "Pembaca mampu menerjemahkan konvensi pada pembahasan operasi aditif dan multiplikatif.",
-            "Poin bahasan": "• Operasi aditif dan multiplikatif; • a+b versus ab. Rujukan: R03-S01.",
-            "Definisi & notasi": "a+b versus ab.",
+            "Tujuan": "Pembaca mampu menuliskan identitas dan invers untuk operasi tambah serta kali tanpa menyamakan −a dengan a⁻¹.",
+            "Poin bahasan": "• Menerjemahkan lambang operasi; • Memilih unsur netral yang sesuai; • Membandingkan invers aditif dan multiplikatif. Rujukan: R03-S01.",
+            "Definisi & notasi": "Dalam notasi aditif a+b adalah hasil operasi dan 0 identitasnya bila ada; dalam notasi multiplikatif ab dan e dipakai. Invers ditentukan relatif operasi, untuk setiap a yang dapat dibalik.",
             "Rumus & prosedur": "Susun kamus simbol identitas dan invers tanpa menukar operasi.",
             "Contoh & latihan": "Pada Z, invers aditif 3 ialah −3; pada Q* invers perkaliannya 1/3.",
-            "Batas & asumsi": "Belum homomorfisme; operasi selalu total pada domain yang disebut.",
-            "Keterkaitan": "Memakai Bab 1A (Domain dan kodomain operasi); hasil operasi aditif dan multiplikatif menyiapkan Bab 1C (Kesamaan operasi dan kesamaan objek)."
+            "Batas & asumsi": "Kamus notasi tidak membuktikan suatu domain grup; invers perkalian hanya untuk unsur yang mempunyai invers.",
+            "Keterkaitan": "Alat: B12-01A Definisi & notasi tentang operasi yang dipilih. Menyiapkan B12-03C dan B12-04A; tidak mengulang aritmetika bilangan sebagai teori baru."
           }
         },
         {
@@ -249,13 +249,13 @@
           ],
           "source_line": 4,
           "brief": {
-            "Tujuan": "Pembaca mampu membedakan struktur pada pembahasan kesamaan operasi dan kesamaan objek.",
-            "Poin bahasan": "• Kesamaan operasi dan kesamaan objek; • Himpunan berpasangan dengan operasi. Rujukan: R03-S01.",
-            "Definisi & notasi": "Himpunan berpasangan dengan operasi.",
+            "Tujuan": "Pembaca mampu menjelaskan dua hambatan berbeda pada (Z,×) yang tidak muncul pada (Z,+), yakni invers dan unsur nol.",
+            "Poin bahasan": "• Memasangkan domain dengan aturan; • Menguji perubahan operasi pada domain tetap; • Menghubungkan hukum dengan pasangan struktur. Rujukan: R03-S01.",
+            "Definisi & notasi": "Struktur satu operasi ditulis (G,*), bukan G saja; untuk setiap a,b∈G hasil a*b ditentukan oleh operasi yang dinyatakan.",
             "Rumus & prosedur": "Bandingkan hukum operasi pada himpunan yang sama.",
             "Contoh & latihan": "Z dengan tambah dan Z dengan kali tidak mempunyai status grup sama.",
-            "Batas & asumsi": "Belum homomorfisme; operasi selalu total pada domain yang disebut.",
-            "Keterkaitan": "Memakai Bab 1B (Operasi aditif dan multiplikatif); hasil kesamaan operasi dan kesamaan objek menyiapkan Bab 1D (Operasi yang tidak total)."
+            "Batas & asumsi": "Perbandingan memakai Z; belum mengklasifikasi semua operasi yang mungkin pada Z.",
+            "Keterkaitan": "Alat: B12-01A dan B12-01B Definisi & notasi. Hasil dipakai B12-05A dan B12-05C ketika menilai aksioma; struktur dua operasi milik Buku 17."
           }
         },
         {
@@ -266,13 +266,13 @@
           ],
           "source_line": 5,
           "brief": {
-            "Tujuan": "Pembaca mampu menemukan hambatan domain pada pembahasan operasi yang tidak total.",
-            "Poin bahasan": "• Operasi yang tidak total; • Pembagian a/b. Rujukan: R03-S01.",
-            "Definisi & notasi": "Pembagian a/b.",
+            "Tujuan": "Pembaca mampu membedakan kegagalan pembagian pada pasangan berpenyebut nol dari kegagalan menghasilkan integer.",
+            "Poin bahasan": "• Menguji penyebut nol; • Memeriksa hasil di domain; • Membedakan tak terdefinisi dari keluar himpunan. Rujukan: R03-S01.",
+            "Definisi & notasi": "Aturan pembagian a/b pada pasangan integer memerlukan b≠0; operasi total pada Z seharusnya terdefinisi dan bernilai dalam Z untuk semua a,b∈Z.",
             "Rumus & prosedur": "Periksa pasangan dengan b=0 dan pasangan hasil noninteger.",
             "Contoh & latihan": "Mengapa pembagian pada Z bukan operasi biner total?",
-            "Batas & asumsi": "Belum homomorfisme; operasi selalu total pada domain yang disebut.",
-            "Keterkaitan": "Memakai Bab 1C (Kesamaan operasi dan kesamaan objek); hasil operasi yang tidak total menyiapkan Bab 1E (Tabel operasi hingga)."
+            "Batas & asumsi": "Pembagian diuji sebagai kandidat, bukan diasumsikan operasi total; 1/2∉Z dan 1/0 tak terdefinisi merupakan dua hambatan terpisah.",
+            "Keterkaitan": "Alat: B12-01A Definisi & notasi. Menyiapkan penolakan kandidat grup B12-05C; tidak mengembangkan teori fungsi parsial."
           }
         },
         {
@@ -283,13 +283,13 @@
           ],
           "source_line": 6,
           "brief": {
-            "Tujuan": "Pembaca mampu membaca data operasi pada pembahasan tabel operasi hingga.",
-            "Poin bahasan": "• Tabel operasi hingga; • Entri baris a kolom b ialah ab. Rujukan: R03-S01.",
-            "Definisi & notasi": "Entri baris a kolom b ialah ab.",
+            "Tujuan": "Pembaca mampu memeriksa ketertutupan tambah modulo 3 dengan mencakup kesembilan pasangan masukan, bukan sampel.",
+            "Poin bahasan": "• Menghasilkan seluruh pasangan berurutan; • Mengelompokkan hasil sebagai residu; • Membuktikan daftar pemeriksaan lengkap. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk set finite G={g1,…,gn}, data operasi mencatat nilai gi*gj bagi semua 1≤i,j≤n; posisi masukan berurutan tidak boleh ditukar.",
             "Rumus & prosedur": "Terjemahkan entri menjadi persamaan dan cek semua pasangan.",
             "Contoh & latihan": "Tulis penjumlahan modulo 3 sebagai senarai pasangan, bukan tabel naskah.",
-            "Batas & asumsi": "Belum homomorfisme; operasi selalu total pada domain yang disebut.",
-            "Keterkaitan": "Memakai Bab 1D (Operasi yang tidak total); hasil tabel operasi hingga menyiapkan Bab 2 (Asosiativitas dan urutan pengelompokan)."
+            "Batas & asumsi": "Contoh memakai tiga kelas residu dan sembilan pasangan; enumerasi finite tidak menjadi bukti untuk domain infinite.",
+            "Keterkaitan": "Alat: B12-01A totalitas fungsi. Menyiapkan B12-02E pemeriksaan hukum pada set finite dan B12-09C; teori kongruensi tetap prasyarat Teori Bilangan."
           }
         }
       ]
@@ -303,11 +303,11 @@
       "metadata": {
         "fokus": "Asosiativitas dan urutan pengelompokan",
         "capaian": [
-          "Pembaca mampu menguji asosiativitas pada pembahasan tiga unsur dalam hukum asosiatif.",
-          "Pembaca mampu memisahkan dua hukum pada pembahasan asosiatif tanpa komutatif.",
-          "Pembaca mampu menyusun tandingan pada pembahasan komutatif tanpa asosiatif.",
-          "Pembaca mampu menjelaskan penghilangan kurung pada pembahasan produk panjang.",
-          "Pembaca mampu menyusun bukti universal kecil pada pembahasan asosiativitas pada domain terbatas."
+          "Pembaca mampu menggugurkan asosiativitas pengurangan pada Z melalui triple (5,2,1), dengan menghitung dua pengelompokan.",
+          "Pembaca mampu mempertahankan asosiativitas perkalian matriks sambil memperlihatkan AB≠BA pada dua matriks shear.",
+          "Pembaca mampu membuktikan rata-rata a*b=(a+b)/2 simetris tetapi gagal asosiatif pada (0,0,4).",
+          "Pembaca mampu menjelaskan mengapa seluruh pengelompokan empat faktor memberi hasil sama tanpa menukar satu pun posisi faktor.",
+          "Pembaca mampu membuktikan asosiativitas min pada {0,1,2} dengan mereduksi kedua sisi ke minimum tiga unsur."
         ],
         "batas": "Tidak mengasumsikan komutativitas; operasi telah tertutup."
       },
@@ -320,13 +320,13 @@
           ],
           "source_line": 8,
           "brief": {
-            "Tujuan": "Pembaca mampu menguji asosiativitas pada pembahasan tiga unsur dalam hukum asosiatif.",
-            "Poin bahasan": "• Tiga unsur dalam hukum asosiatif; • (ab)c=a(bc). Rujukan: R03-S01.",
-            "Definisi & notasi": "(ab)c=a(bc).",
+            "Tujuan": "Pembaca mampu menggugurkan asosiativitas pengurangan pada Z melalui triple (5,2,1), dengan menghitung dua pengelompokan.",
+            "Poin bahasan": "• Menetapkan triple yang sama; • Menghitung kedua penempatan kurung; • Menarik penolakan hukum universal. Rujukan: R03-S01.",
+            "Definisi & notasi": "Operasi * pada G asosiatif iff untuk semua a,b,c∈G berlaku (a*b)*c=a*(b*c).",
             "Rumus & prosedur": "Bandingkan kedua pengelompokan pada triple yang sama.",
             "Contoh & latihan": "Pengurangan pada Z gagal untuk (5,2,1).",
-            "Batas & asumsi": "Tidak mengasumsikan komutativitas; operasi telah tertutup.",
-            "Keterkaitan": "Memakai Bab 1 (Operasi biner dan himpunan yang menyertainya); hasil tiga unsur dalam hukum asosiatif menyiapkan Bab 2B (Asosiatif tanpa komutatif)."
+            "Batas & asumsi": "Operasi harus total pada G; satu triple yang gagal cukup untuk penolakan, tetapi satu triple berhasil tidak membuktikan hukum.",
+            "Keterkaitan": "Alat: B12-01A Definisi & notasi. Hasil dipakai B12-02D dan B12-05A; pembuktian tidak boleh bertumpu pada contoh saja."
           }
         },
         {
@@ -337,13 +337,13 @@
           ],
           "source_line": 9,
           "brief": {
-            "Tujuan": "Pembaca mampu memisahkan dua hukum pada pembahasan asosiatif tanpa komutatif.",
-            "Poin bahasan": "• Asosiatif tanpa komutatif; • Perkalian matriks. Rujukan: R03-S01.",
-            "Definisi & notasi": "Perkalian matriks.",
+            "Tujuan": "Pembaca mampu mempertahankan asosiativitas perkalian matriks sambil memperlihatkan AB≠BA pada dua matriks shear.",
+            "Poin bahasan": "• Mewarisi hukum perkalian matriks; • Membandingkan pertukaran faktor; • Mengisolasi dua sifat independen. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk semua matriks persegi A,B,C berukuran sama, (AB)C=A(BC); komutatif berarti AB=BA untuk semua pasangan, bukan untuk satu triple.",
             "Rumus & prosedur": "Gunakan asosiativitas matriks lalu cari A,B dengan AB≠BA.",
             "Contoh & latihan": "A=[1,1;0,1], B=[1,0;1,1].",
-            "Batas & asumsi": "Tidak mengasumsikan komutativitas; operasi telah tertutup.",
-            "Keterkaitan": "Memakai Bab 2A (Tiga unsur dalam hukum asosiatif); hasil asosiatif tanpa komutatif menyiapkan Bab 2C (Komutatif tanpa asosiatif)."
+            "Batas & asumsi": "Matriks atas Q berukuran tetap; asosiativitas matriks dirujuk Buku 08, bukan dibuktikan ulang dari algoritma entri.",
+            "Keterkaitan": "Alat: B12-02A kuantor triple dan Buku 08 perkalian matriks. Menyiapkan B12-11D sebagai saksi nonabelian; bukan representasi grup."
           }
         },
         {
@@ -354,13 +354,13 @@
           ],
           "source_line": 10,
           "brief": {
-            "Tujuan": "Pembaca mampu menyusun tandingan pada pembahasan komutatif tanpa asosiatif.",
-            "Poin bahasan": "• Komutatif tanpa asosiatif; • a*b=(a+b)/2 pada Q. Rujukan: R03-S01.",
-            "Definisi & notasi": "a*b=(a+b)/2 pada Q.",
+            "Tujuan": "Pembaca mampu membuktikan rata-rata a*b=(a+b)/2 simetris tetapi gagal asosiatif pada (0,0,4).",
+            "Poin bahasan": "• Menguji pertukaran dua masukan; • Menghitung triple pembeda; • Menolak implikasi komutatif ke asosiatif. Rujukan: R03-S01.",
+            "Definisi & notasi": "Pada Q, a*b=(a+b)/2 untuk semua a,b; komutativitas menuntut a*b=b*a, sedangkan asosiativitas melibatkan semua triple.",
             "Rumus & prosedur": "Hitung dua pengelompokan tiga bilangan berbeda.",
             "Contoh & latihan": "Bandingkan (0*0)*4 dengan 0*(0*4).",
-            "Batas & asumsi": "Tidak mengasumsikan komutativitas; operasi telah tertutup.",
-            "Keterkaitan": "Memakai Bab 2B (Asosiatif tanpa komutatif); hasil komutatif tanpa asosiatif menyiapkan Bab 2D (Produk panjang)."
+            "Batas & asumsi": "Domain Q menjamin hasil tetap rasional; contoh ini bukan grup dan tidak dipakai untuk menyimpulkan aksioma lain.",
+            "Keterkaitan": "Alat: B12-01A dan B12-02A. Menyiapkan B12-05D pemisahan hukum abelian dari hukum grup; semigrup tidak dikembangkan."
           }
         },
         {
@@ -371,13 +371,13 @@
           ],
           "source_line": 11,
           "brief": {
-            "Tujuan": "Pembaca mampu menjelaskan penghilangan kurung pada pembahasan produk panjang.",
-            "Poin bahasan": "• Produk panjang; • a1a2…an. Rujukan: R03-S01.",
-            "Definisi & notasi": "a1a2…an.",
+            "Tujuan": "Pembaca mampu menjelaskan mengapa seluruh pengelompokan empat faktor memberi hasil sama tanpa menukar satu pun posisi faktor.",
+            "Poin bahasan": "• Memisahkan urutan dari kurung; • Menyusun langkah induksi; • Menormalisasi produk berhingga. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk operasi asosiatif pada G dan a1,…,an∈G dengan n≥1, produk a1…an mempunyai nilai bebas pengelompokan, dengan urutan indeks tetap.",
             "Rumus & prosedur": "Gunakan induksi dari asosiativitas untuk menghubungkan pengelompokan.",
             "Contoh & latihan": "Bandingkan lima pengelompokan empat faktor.",
-            "Batas & asumsi": "Tidak mengasumsikan komutativitas; operasi telah tertutup.",
-            "Keterkaitan": "Memakai Bab 2C (Komutatif tanpa asosiatif); hasil produk panjang menyiapkan Bab 2E (Asosiativitas pada domain terbatas)."
+            "Batas & asumsi": "Hanya produk berhingga; belum memberi makna produk infinite atau menganggap faktor commute.",
+            "Keterkaitan": "Alat: B12-02A Rumus & prosedur. Menyiapkan B12-04E dan B12-07A; bukan izin merotasi kata nonkomutatif."
           }
         },
         {
@@ -388,13 +388,13 @@
           ],
           "source_line": 12,
           "brief": {
-            "Tujuan": "Pembaca mampu menyusun bukti universal kecil pada pembahasan asosiativitas pada domain terbatas.",
-            "Poin bahasan": "• Asosiativitas pada domain terbatas; • Operasi min pada {0,1,2}. Rujukan: R03-S01.",
-            "Definisi & notasi": "Operasi min pada {0,1,2}.",
+            "Tujuan": "Pembaca mampu membuktikan asosiativitas min pada {0,1,2} dengan mereduksi kedua sisi ke minimum tiga unsur.",
+            "Poin bahasan": "• Mengidentifikasi minimum bersama; • Menghindari kesimpulan dari sampel; • Membandingkan bukti struktural dan enumerasi. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk semua a,b,c dalam set berurut total, min(min(a,b),c)=min(a,min(b,c)), masing-masing minimum dari {a,b,c}.",
             "Rumus & prosedur": "Reduksi kedua pengelompokan ke minimum tiga unsur.",
             "Contoh & latihan": "Buktikan min asosiatif tanpa memeriksa hanya satu contoh.",
-            "Batas & asumsi": "Tidak mengasumsikan komutativitas; operasi telah tertutup.",
-            "Keterkaitan": "Memakai Bab 2D (Produk panjang); hasil asosiativitas pada domain terbatas menyiapkan Bab 3 (Identitas dan keberadaannya)."
+            "Batas & asumsi": "Set {0,1,2} digunakan untuk contoh finite; tidak mengklaim operasi min mempunyai invers atau merupakan grup.",
+            "Keterkaitan": "Alat: B12-01E pemeriksaan finite dan B12-02A kuantor universal. Menyiapkan B12-05A; order theory umum tetap Buku 33."
           }
         }
       ]
@@ -408,11 +408,11 @@
       "metadata": {
         "fokus": "Identitas dan keberadaannya",
         "capaian": [
-          "Pembaca mampu membedakan syarat sisi pada pembahasan identitas kiri dan kanan.",
-          "Pembaca mampu membuktikan keunikan pada pembahasan identitas unik.",
-          "Pembaca mampu menentukan unsur netral pada pembahasan identitas dalam notasi aditif.",
-          "Pembaca mampu memverifikasi identitas matriks pada pembahasan identitas dalam perkalian matriks.",
-          "Pembaca mampu mendiagnosis aksioma hilang pada pembahasan domain tanpa identitas."
+          "Pembaca mampu menunjukkan bahwa operasi xy=x pada dua unsur mempunyai identitas kanan tetapi tidak mempunyai identitas dua sisi.",
+          "Pembaca mampu membuktikan dua identitas dua sisi e,f harus sama hanya dengan mengevaluasi ef.",
+          "Pembaca mampu memilih kelas 0 sebagai identitas tambah modulo 5 dan membedakannya dari identitas kali.",
+          "Pembaca mampu memverifikasi I2A=AI2=A pada A=[2,1;0,3] serta menyatakan syarat ukuran yang diperlukan.",
+          "Pembaca mampu menolak adanya identitas tambah dalam bilangan positif karena kandidat nol tidak berada pada domain."
         ],
         "batas": "Belum menggunakan invers untuk membuktikan keunikan identitas."
       },
@@ -425,13 +425,13 @@
           ],
           "source_line": 14,
           "brief": {
-            "Tujuan": "Pembaca mampu membedakan syarat sisi pada pembahasan identitas kiri dan kanan.",
-            "Poin bahasan": "• Identitas kiri dan kanan; • ea=a dan ae=a. Rujukan: R03-S01.",
-            "Definisi & notasi": "ea=a dan ae=a.",
+            "Tujuan": "Pembaca mampu menunjukkan bahwa operasi xy=x pada dua unsur mempunyai identitas kanan tetapi tidak mempunyai identitas dua sisi.",
+            "Poin bahasan": "• Menguji persamaan dari kiri; • Menguji persamaan dari kanan; • Menyusun kegagalan syarat ganda. Rujukan: R03-S01.",
+            "Definisi & notasi": "e∈G identitas kiri iff untuk semua a∈G, ea=a; identitas kanan iff untuk semua a∈G, ae=a. Identitas dua sisi memenuhi keduanya.",
             "Rumus & prosedur": "Periksa kedua persamaan untuk setiap unsur.",
             "Contoh & latihan": "Pada operasi xy=x di {a,b}, setiap unsur identitas kanan tetapi tidak kiri.",
-            "Batas & asumsi": "Belum menggunakan invers untuk membuktikan keunikan identitas.",
-            "Keterkaitan": "Memakai Bab 2 (Asosiativitas dan urutan pengelompokan); hasil identitas kiri dan kanan menyiapkan Bab 3B (Identitas unik)."
+            "Batas & asumsi": "G mempunyai setidaknya dua unsur pada tandingan xy=x; tidak menganggap identitas satu sisi sudah identitas grup.",
+            "Keterkaitan": "Alat: B12-01A dan B12-02A tentang operasi/hukum. Menyiapkan B12-03B dan B12-05A; contoh bukan pembahasan semigrup lengkap."
           }
         },
         {
@@ -442,13 +442,13 @@
           ],
           "source_line": 15,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan keunikan pada pembahasan identitas unik.",
-            "Poin bahasan": "• Identitas unik; • e dan f identitas dua sisi. Rujukan: R03-S01.",
-            "Definisi & notasi": "e dan f identitas dua sisi.",
+            "Tujuan": "Pembaca mampu membuktikan dua identitas dua sisi e,f harus sama hanya dengan mengevaluasi ef.",
+            "Poin bahasan": "• Memakai sifat kiri salah satu kandidat; • Memakai sifat kanan kandidat lain; • Menggabungkan dua evaluasi produk. Rujukan: R03-S01.",
+            "Definisi & notasi": "Bagi e,f∈G yang masing-masing identitas dua sisi untuk operasi yang sama, ef=f dan ef=e, sehingga e=f.",
             "Rumus & prosedur": "Evaluasi ef memakai kedua sifat identitas.",
             "Contoh & latihan": "Jelaskan mengapa tidak ada dua nol aditif berbeda.",
-            "Batas & asumsi": "Belum menggunakan invers untuk membuktikan keunikan identitas.",
-            "Keterkaitan": "Memakai Bab 3A (Identitas kiri dan kanan); hasil identitas unik menyiapkan Bab 3C (Identitas dalam notasi aditif)."
+            "Batas & asumsi": "Tidak menggunakan invers atau komutativitas; keberadaan dua kandidat diasumsikan hanya untuk membuktikan keunikan.",
+            "Keterkaitan": "Alat: B12-03A Definisi & notasi. Hasil dipakai B12-04B dan B12-05E; identitas dari dua operasi berbeda tidak dibandingkan."
           }
         },
         {
@@ -459,13 +459,13 @@
           ],
           "source_line": 16,
           "brief": {
-            "Tujuan": "Pembaca mampu menentukan unsur netral pada pembahasan identitas dalam notasi aditif.",
-            "Poin bahasan": "• Identitas dalam notasi aditif; • 0+a=a+0=a. Rujukan: R03-S01.",
-            "Definisi & notasi": "0+a=a+0=a.",
+            "Tujuan": "Pembaca mampu memilih kelas 0 sebagai identitas tambah modulo 5 dan membedakannya dari identitas kali.",
+            "Poin bahasan": "• Mengganti e dengan notasi aditif; • Menguji dua sisi penjumlahan; • Menolak pemilihan netral berdasar simbol saja. Rujukan: R03-S01.",
+            "Definisi & notasi": "Dalam operasi aditif pada G, 0∈G menyatakan unsur dengan 0+a=a+0=a untuk semua a∈G, bila unsur tersebut ada.",
             "Rumus & prosedur": "Pisahkan simbol nol dari nilai representatif operasi.",
             "Contoh & latihan": "Identitas tambah modulo 5 ialah kelas 0.",
-            "Batas & asumsi": "Belum menggunakan invers untuk membuktikan keunikan identitas.",
-            "Keterkaitan": "Memakai Bab 3B (Identitas unik); hasil identitas dalam notasi aditif menyiapkan Bab 3D (Identitas dalam perkalian matriks)."
+            "Batas & asumsi": "Contoh adalah penjumlahan kelas residu; 0 sebagai lambang tidak berarti setiap struktur mempunyai operasi bilangan biasa.",
+            "Keterkaitan": "Alat: B12-01B kamus notasi dan B12-03A. Menyiapkan B12-09C; tidak mengulang pembuktian kongruensi."
           }
         },
         {
@@ -476,13 +476,13 @@
           ],
           "source_line": 17,
           "brief": {
-            "Tujuan": "Pembaca mampu memverifikasi identitas matriks pada pembahasan identitas dalam perkalian matriks.",
-            "Poin bahasan": "• Identitas dalam perkalian matriks; • I_nA=AI_n=A. Rujukan: R03-S01.",
-            "Definisi & notasi": "I_nA=AI_n=A.",
+            "Tujuan": "Pembaca mampu memverifikasi I2A=AI2=A pada A=[2,1;0,3] serta menyatakan syarat ukuran yang diperlukan.",
+            "Poin bahasan": "• Menetapkan ukuran persegi; • Menghitung dua produk; • Menghubungkan identitas matriks dengan definisi umum. Rujukan: R03-S01.",
+            "Definisi & notasi": "I_n mempunyai entri 1 pada diagonal dan 0 di luarnya; bagi setiap A∈M_n(Q), I_nA=AI_n=A.",
             "Rumus & prosedur": "Kalikan dengan matriks umum berukuran tetap.",
             "Contoh & latihan": "Periksa I2 pada A=[2,1;0,3].",
-            "Batas & asumsi": "Belum menggunakan invers untuk membuktikan keunikan identitas.",
-            "Keterkaitan": "Memakai Bab 3C (Identitas dalam notasi aditif); hasil identitas dalam perkalian matriks menyiapkan Bab 3E (Domain tanpa identitas)."
+            "Batas & asumsi": "n positif dan ukuran kedua faktor cocok; matriks identitas persegi tidak dipakai sebagai netral untuk domain ukuran campuran.",
+            "Keterkaitan": "Alat: B12-03A dan Buku 08 operasi matriks. Menyiapkan B12-11B–C; tidak memperkenalkan teori representasi."
           }
         },
         {
@@ -493,13 +493,13 @@
           ],
           "source_line": 18,
           "brief": {
-            "Tujuan": "Pembaca mampu mendiagnosis aksioma hilang pada pembahasan domain tanpa identitas.",
-            "Poin bahasan": "• Domain tanpa identitas; • Z positif dengan tambah. Rujukan: R03-S01.",
-            "Definisi & notasi": "Z positif dengan tambah.",
+            "Tujuan": "Pembaca mampu menolak adanya identitas tambah dalam bilangan positif karena kandidat nol tidak berada pada domain.",
+            "Poin bahasan": "• Menentukan kandidat dari persamaan; • Memeriksa keanggotaan kandidat; • Membandingkan positif dan nonnegatif. Rujukan: R03-S01.",
+            "Definisi & notasi": "Identitas tambah e pada S harus merupakan anggota S dan memenuhi e+a=a+e=a untuk semua a∈S; pada integer kandidatnya e=0.",
             "Rumus & prosedur": "Cari kandidat lalu tunjukkan kandidat tidak berada di domain.",
             "Contoh & latihan": "Bandingkan bilangan positif dan bilangan nonnegatif.",
-            "Batas & asumsi": "Belum menggunakan invers untuk membuktikan keunikan identitas.",
-            "Keterkaitan": "Memakai Bab 3D (Identitas dalam perkalian matriks); hasil domain tanpa identitas menyiapkan Bab 4 (Invers dan pembalikan urutan)."
+            "Batas & asumsi": "S=Z positif untuk penolakan, N0 untuk perbandingan; tidak memakai invers sebagai alasan kegagalan pertama.",
+            "Keterkaitan": "Alat: B12-01A keanggotaan domain dan B12-03A. Menyiapkan B12-05B tentang monoid yang belum grup; tidak mengembangkan teori monoid."
           }
         }
       ]
@@ -513,11 +513,11 @@
       "metadata": {
         "fokus": "Invers dan pembalikan urutan",
         "capaian": [
-          "Pembaca mampu menguji kandidat invers pada pembahasan invers dua sisi.",
-          "Pembaca mampu membuktikan invers tunggal pada pembahasan keunikan invers.",
-          "Pembaca mampu mengidentifikasi invers berulang pada pembahasan invers dari invers.",
-          "Pembaca mampu menurunkan urutan balik pada pembahasan invers produk dua faktor.",
-          "Pembaca mampu menggeneralisasi pembalikan pada pembahasan invers produk panjang."
+          "Pembaca mampu memeriksa dua persamaan invers serta memastikan kandidat invers tetap berada di domain.",
+          "Pembaca mampu membuktikan dua invers b,c dari a harus sama melalui b=b(ac)=(ba)c=c.",
+          "Pembaca mampu menyimpulkan (a⁻¹)⁻¹=a dengan membuktikan a memenuhi kedua persamaan kandidat invers.",
+          "Pembaca mampu membuktikan (ab)⁻¹=b⁻¹a⁻¹ dengan memeriksa kedua produk dan menolak urutan lama pada matriks shear.",
+          "Pembaca mampu menurunkan invers abc sebagai c⁻¹b⁻¹a⁻¹ dan memperluasnya melalui induksi pada panjang kata."
         ],
         "batas": "Asosiativitas dan identitas tersedia; bukan teori matriks baru."
       },
@@ -530,13 +530,13 @@
           ],
           "source_line": 20,
           "brief": {
-            "Tujuan": "Pembaca mampu menguji kandidat invers pada pembahasan invers dua sisi.",
-            "Poin bahasan": "• Invers dua sisi; • aa⁻¹=a⁻¹a=e. Rujukan: R03-S01.",
-            "Definisi & notasi": "aa⁻¹=a⁻¹a=e.",
+            "Tujuan": "Pembaca mampu memeriksa dua persamaan invers serta memastikan kandidat invers tetap berada di domain.",
+            "Poin bahasan": "• Menguji hasil kali kiri; • Menguji hasil kali kanan; • Memeriksa keanggotaan kandidat. Rujukan: R03-S01.",
+            "Definisi & notasi": "Dengan identitas e pada G, b∈G adalah invers dua sisi a∈G iff ab=ba=e; bila unik ditulis a⁻¹.",
             "Rumus & prosedur": "Periksa dua produk dan keanggotaan kandidat di G.",
             "Contoh & latihan": "Untuk tambah Z, uji a+(−a)=0.",
-            "Batas & asumsi": "Asosiativitas dan identitas tersedia; bukan teori matriks baru.",
-            "Keterkaitan": "Memakai Bab 3 (Identitas dan keberadaannya); hasil invers dua sisi menyiapkan Bab 4B (Keunikan invers)."
+            "Batas & asumsi": "Operasi asosiatif dan identitas dua sisi tersedia; belum menyimpulkan semua unsur memiliki invers.",
+            "Keterkaitan": "Alat: B12-03A–B dan B12-02A. Menyiapkan B12-04B serta verifikasi grup B12-05A."
           }
         },
         {
@@ -547,13 +547,13 @@
           ],
           "source_line": 21,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan invers tunggal pada pembahasan keunikan invers.",
-            "Poin bahasan": "• Keunikan invers; • b=b(ac)=(ba)c=c. Rujukan: R03-S01.",
-            "Definisi & notasi": "b=b(ac)=(ba)c=c.",
+            "Tujuan": "Pembaca mampu membuktikan dua invers b,c dari a harus sama melalui b=b(ac)=(ba)c=c.",
+            "Poin bahasan": "• Memilih dua kandidat untuk unsur sama; • Mengelompokkan ulang tiga faktor; • Memakai identitas tanpa commute. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk a,b,c∈G dengan ab=ba=ac=ca=e dan operasi asosiatif, b dan c adalah invers dari a dan harus sama.",
             "Rumus & prosedur": "Ambil dua invers dan gunakan asosiativitas.",
             "Contoh & latihan": "Tuliskan bukti tanpa menganggap grup komutatif.",
-            "Batas & asumsi": "Asosiativitas dan identitas tersedia; bukan teori matriks baru.",
-            "Keterkaitan": "Memakai Bab 4A (Invers dua sisi); hasil keunikan invers menyiapkan Bab 4C (Invers dari invers)."
+            "Batas & asumsi": "Identitas dua sisi dan asosiativitas diperlukan; tidak menukar b dengan a atau c.",
+            "Keterkaitan": "Alat: B12-02A dan B12-03B. Menyiapkan B12-04C–D; pembuktian tidak menggunakan keunikan sebagai asumsi."
           }
         },
         {
@@ -564,13 +564,13 @@
           ],
           "source_line": 22,
           "brief": {
-            "Tujuan": "Pembaca mampu mengidentifikasi invers berulang pada pembahasan invers dari invers.",
-            "Poin bahasan": "• Invers dari invers; • (a⁻¹)⁻¹=a. Rujukan: R03-S01.",
-            "Definisi & notasi": "(a⁻¹)⁻¹=a.",
+            "Tujuan": "Pembaca mampu menyimpulkan (a⁻¹)⁻¹=a dengan membuktikan a memenuhi kedua persamaan kandidat invers.",
+            "Poin bahasan": "• Mengubah unsur acuan ke inversnya; • Memakai dua persamaan yang tersedia; • Menutup argumen dengan keunikan. Rujukan: R03-S01.",
+            "Definisi & notasi": "Dalam grup G, untuk semua a∈G terdapat invers a⁻¹; a adalah invers a⁻¹ karena a⁻¹a=aa⁻¹=e.",
             "Rumus & prosedur": "Tunjukkan a memenuhi dua persamaan invers a⁻¹.",
             "Contoh & latihan": "Terapkan pada 2 dalam Q*.",
-            "Batas & asumsi": "Asosiativitas dan identitas tersedia; bukan teori matriks baru.",
-            "Keterkaitan": "Memakai Bab 4B (Keunikan invers); hasil invers dari invers menyiapkan Bab 4D (Invers produk dua faktor)."
+            "Batas & asumsi": "G grup; kesimpulan tidak otomatis berlaku untuk kandidat invers satu sisi.",
+            "Keterkaitan": "Alat: B12-04A dan B12-04B. Menyiapkan eksponen negatif B12-07B; tidak menghitung ulang invers rasional sebagai teori baru."
           }
         },
         {
@@ -581,13 +581,13 @@
           ],
           "source_line": 23,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan urutan balik pada pembahasan invers produk dua faktor.",
-            "Poin bahasan": "• Invers produk dua faktor; • (ab)⁻¹=b⁻¹a⁻¹. Rujukan: R03-S01.",
-            "Definisi & notasi": "(ab)⁻¹=b⁻¹a⁻¹.",
+            "Tujuan": "Pembaca mampu membuktikan (ab)⁻¹=b⁻¹a⁻¹ dengan memeriksa kedua produk dan menolak urutan lama pada matriks shear.",
+            "Poin bahasan": "• Menyusun kandidat urutan balik; • Membatalkan faktor berdekatan; • Menyediakan tandingan urutan salah. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk semua a,b dalam grup G, invers ab adalah unsur b⁻¹a⁻¹; kuantor ini tidak mengasumsikan ab=ba.",
             "Rumus & prosedur": "Kalikan ab dengan kandidat pada kedua sisi.",
             "Contoh & latihan": "Gunakan matriks A,B dari Bab 2 untuk memeriksa urutan.",
-            "Batas & asumsi": "Asosiativitas dan identitas tersedia; bukan teori matriks baru.",
-            "Keterkaitan": "Memakai Bab 4C (Invers dari invers); hasil invers produk dua faktor menyiapkan Bab 4E (Invers produk panjang)."
+            "Batas & asumsi": "Asosiativitas dan invers dua sisi dipakai; urutan a⁻¹b⁻¹ hanya dapat dibenarkan dengan syarat tambahan.",
+            "Keterkaitan": "Alat: B12-04A–B dan B12-02B. Menyiapkan B12-04E serta persamaan dua sisi B12-06E."
           }
         },
         {
@@ -598,13 +598,13 @@
           ],
           "source_line": 24,
           "brief": {
-            "Tujuan": "Pembaca mampu menggeneralisasi pembalikan pada pembahasan invers produk panjang.",
-            "Poin bahasan": "• Invers produk panjang; • (abc)⁻¹=c⁻¹b⁻¹a⁻¹. Rujukan: R03-S01.",
-            "Definisi & notasi": "(abc)⁻¹=c⁻¹b⁻¹a⁻¹.",
+            "Tujuan": "Pembaca mampu menurunkan invers abc sebagai c⁻¹b⁻¹a⁻¹ dan memperluasnya melalui induksi pada panjang kata.",
+            "Poin bahasan": "• Memperluas kasus dua faktor; • Menentukan langkah induksi; • Mempertahankan urutan nonkomutatif. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk n≥1 dan a1,…,an∈G grup, (a1…an)⁻¹=an⁻¹…a1⁻¹.",
             "Rumus & prosedur": "Induksi atas jumlah faktor dan periksa produk identitas.",
             "Contoh & latihan": "Cari invers abc tanpa menukar faktor.",
-            "Batas & asumsi": "Asosiativitas dan identitas tersedia; bukan teori matriks baru.",
-            "Keterkaitan": "Memakai Bab 4D (Invers produk dua faktor); hasil invers produk panjang menyiapkan Bab 5 (Aksioma grup dan tandingan dekat)."
+            "Batas & asumsi": "Hanya kata berhingga; tidak menggunakan sifat abelian atau menyamakan pembalikan urutan dengan komutasi.",
+            "Keterkaitan": "Alat: B12-02D dan B12-04D. Menyiapkan B12-07E serta invers permutasi di Buku 13."
           }
         }
       ]
@@ -618,12 +618,12 @@
       "metadata": {
         "fokus": "Aksioma grup dan tandingan dekat",
         "capaian": [
-          "Pembaca mampu menyusun verifikasi berurutan pada pembahasan definisi grup lengkap.",
-          "Pembaca mampu menolak implikasi keliru pada pembahasan monoid cancellative tanpa invers.",
-          "Pembaca mampu menjelaskan pengecualian domain pada pembahasan unsur nol dalam perkalian.",
-          "Pembaca mampu menguji tambahan komutatif pada pembahasan grup abelian.",
-          "Pembaca mampu menangani kasus paling kecil pada pembahasan grup trivial.",
-          "Pembaca mampu membedakan jenis argumen pada pembahasan grup hingga dan tak hingga."
+          "Pembaca mampu memberikan sertifikat (Z,+) sebagai grup dengan memeriksa operasi total, asosiativitas, identitas dan invers secara terpisah.",
+          "Pembaca mampu menunjukkan pembatalan tambah di N0 tetap tidak menyediakan solusi 1+x=0 dalam domain.",
+          "Pembaca mampu menolak 0 sebagai unsur yang dapat dibalik dalam perkalian R dan menjelaskan alasan beralih ke R*.",
+          "Pembaca mampu membedakan kewajiban aksioma grup dari tambahan ab=ba dengan membandingkan (Z,+) dan GL2(Q).",
+          "Pembaca mampu memverifikasi semua aksioma pada grup satu unsur dan menjelaskan mengapa orde identitas adalah satu.",
+          "Pembaca mampu memilih enumerasi untuk Z3 dan argumen berkuantor untuk Z sehingga tidak menyamakan sampel dengan bukti infinite."
         ],
         "batas": "Tidak mengembangkan teori semigrup yang dimiliki Buku 28."
       },
@@ -636,13 +636,13 @@
           ],
           "source_line": 26,
           "brief": {
-            "Tujuan": "Pembaca mampu menyusun verifikasi berurutan pada pembahasan definisi grup lengkap.",
-            "Poin bahasan": "• Definisi grup lengkap; • (G,*) asosiatif, identitas, invers. Rujukan: R03-S01.",
-            "Definisi & notasi": "(G,*) asosiatif, identitas, invers.",
+            "Tujuan": "Pembaca mampu memberikan sertifikat (Z,+) sebagai grup dengan memeriksa operasi total, asosiativitas, identitas dan invers secara terpisah.",
+            "Poin bahasan": "• Menetapkan domain operasi; • Menguji ketiga aksioma grup; • Menuliskan alasan untuk setiap gerbang. Rujukan: R03-S01.",
+            "Definisi & notasi": "Grup ialah set nonempty G dengan operasi total asosiatif, e∈G sehingga ea=ae=a untuk semua a, dan untuk setiap a∈G ada b∈G dengan ab=ba=e.",
             "Rumus & prosedur": "Periksa operasi total lalu tiga aksioma.",
             "Contoh & latihan": "Buktikan (Z,+) grup dan sebutkan invers umum.",
-            "Batas & asumsi": "Tidak mengembangkan teori semigrup yang dimiliki Buku 28.",
-            "Keterkaitan": "Memakai Bab 4 (Invers dan pembalikan urutan); hasil definisi grup lengkap menyiapkan Bab 5B (Monoid cancellative tanpa invers)."
+            "Batas & asumsi": "Keempat unsur verifikasi wajib; komutativitas belum disyaratkan dan contoh tidak menggantikan bukti universal.",
+            "Keterkaitan": "Alat: B12-01A, B12-02A, B12-03A dan B12-04A. Menyiapkan B12-06A; semigrup Buku 28 hanya menjadi pembanding batas."
           }
         },
         {
@@ -653,13 +653,13 @@
           ],
           "source_line": 27,
           "brief": {
-            "Tujuan": "Pembaca mampu menolak implikasi keliru pada pembahasan monoid cancellative tanpa invers.",
-            "Poin bahasan": "• Monoid cancellative tanpa invers; • N0 dengan tambah. Rujukan: R03-S01.",
-            "Definisi & notasi": "N0 dengan tambah.",
+            "Tujuan": "Pembaca mampu menunjukkan pembatalan tambah di N0 tetap tidak menyediakan solusi 1+x=0 dalam domain.",
+            "Poin bahasan": "• Memeriksa identitas yang tersedia; • Menemukan unsur tanpa invers; • Menolak pembatalan sebagai syarat cukup. Rujukan: R03-S01.",
+            "Definisi & notasi": "N0={0,1,2,…}; untuk semua a,b,c∈N0, a+b=a+c mengimplikasikan b=c, tetapi invers aditif a harus memenuhi a+x=0 dengan x∈N0.",
             "Rumus & prosedur": "Cari solusi 1+x=0 di domain.",
             "Contoh & latihan": "Jelaskan mengapa pembatalan pada N0 tidak membuatnya grup.",
-            "Batas & asumsi": "Tidak mengembangkan teori semigrup yang dimiliki Buku 28.",
-            "Keterkaitan": "Memakai Bab 5A (Definisi grup lengkap); hasil monoid cancellative tanpa invers menyiapkan Bab 5C (Unsur nol dalam perkalian)."
+            "Batas & asumsi": "N0 dengan tambah saja; monoid cancellative disebut sebagai tandingan, bukan diklasifikasi.",
+            "Keterkaitan": "Alat: B12-03E dan B12-05A. Menyiapkan B12-06A–B dengan membedakan akibat grup dari kriteria cukup; teori monoid milik Buku 28."
           }
         },
         {
@@ -670,13 +670,13 @@
           ],
           "source_line": 28,
           "brief": {
-            "Tujuan": "Pembaca mampu menjelaskan pengecualian domain pada pembahasan unsur nol dalam perkalian.",
-            "Poin bahasan": "• Unsur nol dalam perkalian; • 0·x=0. Rujukan: R03-S01.",
-            "Definisi & notasi": "0·x=0.",
+            "Tujuan": "Pembaca mampu menolak 0 sebagai unsur yang dapat dibalik dalam perkalian R dan menjelaskan alasan beralih ke R*.",
+            "Poin bahasan": "• Memakai sifat penyerap nol; • Menguji persamaan invers nol; • Mengubah domain secara eksplisit. Rujukan: R03-S01.",
+            "Definisi & notasi": "R*=R\\{0}; untuk setiap x∈R berlaku 0x=0, sehingga tidak ada x dengan 0x=1.",
             "Rumus & prosedur": "Bandingkan R dan R* dengan perkalian.",
             "Contoh & latihan": "Mengapa 0 tidak memiliki invers multiplikatif?",
-            "Batas & asumsi": "Tidak mengembangkan teori semigrup yang dimiliki Buku 28.",
-            "Keterkaitan": "Memakai Bab 5B (Monoid cancellative tanpa invers); hasil unsur nol dalam perkalian menyiapkan Bab 5D (Grup abelian)."
+            "Batas & asumsi": "Operasi perkalian real dengan identitas 1; menghapus 0 belum merupakan bukti semua aksioma tanpa pemeriksaan lainnya.",
+            "Keterkaitan": "Alat: B12-01D dan B12-04A. Menyiapkan B12-10A unit; teori gelanggang tetap Buku 17."
           }
         },
         {
@@ -687,13 +687,13 @@
           ],
           "source_line": 29,
           "brief": {
-            "Tujuan": "Pembaca mampu menguji tambahan komutatif pada pembahasan grup abelian.",
-            "Poin bahasan": "• Grup abelian; • ab=ba untuk semua a,b. Rujukan: R03-S01.",
-            "Definisi & notasi": "ab=ba untuk semua a,b.",
+            "Tujuan": "Pembaca mampu membedakan kewajiban aksioma grup dari tambahan ab=ba dengan membandingkan (Z,+) dan GL2(Q).",
+            "Poin bahasan": "• Menguji grup terlebih dahulu; • Menambahkan kuantor semua pasangan; • Menemukan saksi nonabelian. Rujukan: R03-S01.",
+            "Definisi & notasi": "Grup G abelian iff untuk semua a,b∈G berlaku ab=ba; kata nonabelian berarti terdapat pasangan yang tidak commute.",
             "Rumus & prosedur": "Pisahkan pembuktian grup dari pemeriksaan abelian.",
             "Contoh & latihan": "Bandingkan (Z,+) dengan GL2(Q).",
-            "Batas & asumsi": "Tidak mengembangkan teori semigrup yang dimiliki Buku 28.",
-            "Keterkaitan": "Memakai Bab 5C (Unsur nol dalam perkalian); hasil grup abelian menyiapkan Bab 5E (Grup trivial)."
+            "Batas & asumsi": "Aksioma grup telah terpenuhi sebelum istilah abelian dipakai; satu pasangan cukup hanya untuk penolakan.",
+            "Keterkaitan": "Alat: B12-02B dan B12-05A. Menyiapkan B12-11D; klasifikasi grup abelian dimiliki Buku 16."
           }
         },
         {
@@ -704,13 +704,13 @@
           ],
           "source_line": 30,
           "brief": {
-            "Tujuan": "Pembaca mampu menangani kasus paling kecil pada pembahasan grup trivial.",
-            "Poin bahasan": "• Grup trivial; • G={e}. Rujukan: R03-S01.",
-            "Definisi & notasi": "G={e}.",
+            "Tujuan": "Pembaca mampu memverifikasi semua aksioma pada grup satu unsur dan menjelaskan mengapa orde identitas adalah satu.",
+            "Poin bahasan": "• Memeriksa paket aksioma minimal; • Menentukan invers identitas; • Menangani kasus ukuran satu. Rujukan: R03-S01.",
+            "Definisi & notasi": "Grup trivial G={e} mempunyai satu hasil operasi ee=e; e invers dirinya sendiri, dan card(G)=1.",
             "Rumus & prosedur": "Verifikasi aksioma dan catat kardinalitas.",
             "Contoh & latihan": "Apakah grup trivial abelian dan mempunyai invers?",
-            "Batas & asumsi": "Tidak mengembangkan teori semigrup yang dimiliki Buku 28.",
-            "Keterkaitan": "Memakai Bab 5D (Grup abelian); hasil grup trivial menyiapkan Bab 5F (Grup hingga dan tak hingga)."
+            "Batas & asumsi": "Set singleton, bukan set kosong; definisi simple group nontrivial baru menjadi topik Buku 16.",
+            "Keterkaitan": "Alat: B12-03B dan B12-04B. Menyiapkan B12-08E dan B12-12A; tidak menghapus kasus trivial dari teorema subgrup."
           }
         },
         {
@@ -721,13 +721,13 @@
           ],
           "source_line": 31,
           "brief": {
-            "Tujuan": "Pembaca mampu membedakan jenis argumen pada pembahasan grup hingga dan tak hingga.",
-            "Poin bahasan": "• Grup hingga dan tak hingga; • Kardinalitas card(G). Rujukan: R03-S01.",
-            "Definisi & notasi": "Kardinalitas card(G).",
+            "Tujuan": "Pembaca mampu memilih enumerasi untuk Z3 dan argumen berkuantor untuk Z sehingga tidak menyamakan sampel dengan bukti infinite.",
+            "Poin bahasan": "• Membedakan ukuran domain; • Menilai kelengkapan enumerasi; • Memilih bentuk pembuktian. Rujukan: R03-S01.",
+            "Definisi & notasi": "G finite iff terdapat n∈N0 dengan tepat n anggota; G infinite bila tidak ada n demikian. Grup selalu nonempty.",
             "Rumus & prosedur": "Bandingkan enumerasi seluruh unsur dengan bukti simbolik.",
             "Contoh & latihan": "Z3 hingga, Z tak hingga.",
-            "Batas & asumsi": "Tidak mengembangkan teori semigrup yang dimiliki Buku 28.",
-            "Keterkaitan": "Memakai Bab 5E (Grup trivial); hasil grup hingga dan tak hingga menyiapkan Bab 6 (Pembatalan dan persamaan linear grup)."
+            "Batas & asumsi": "Perbandingan hanya bentuk verifikasi; tidak memakai pembagian kardinal infinite dalam rumus indeks.",
+            "Keterkaitan": "Alat: B12-01E dan B12-05A. Menyiapkan uji hingga B12-12D dan batas Lagrange B12-17A."
           }
         }
       ]
@@ -741,11 +741,11 @@
       "metadata": {
         "fokus": "Pembatalan dan persamaan linear grup",
         "capaian": [
-          "Pembaca mampu membuktikan hukum kiri pada pembahasan pembatalan kiri.",
-          "Pembaca mampu membuktikan hukum kanan pada pembahasan pembatalan kanan.",
-          "Pembaca mampu menentukan solusi kiri pada pembahasan persamaan ax=b.",
-          "Pembaca mampu menentukan solusi kanan pada pembahasan persamaan xa=b.",
-          "Pembaca mampu mengisolasi faktor tengah pada pembahasan persamaan axb=c."
+          "Pembaca mampu menurunkan b=c dari ab=ac dengan perkalian a⁻¹ dari kiri dan tanpa memindahkan faktor.",
+          "Pembaca mampu menurunkan b=c dari ba=ca dengan perkalian kanan oleh a⁻¹ serta menjelaskan perbedaannya dari pembatalan kiri.",
+          "Pembaca mampu memperoleh x=a⁻¹b sebagai satu-satunya solusi ax=b dan memverifikasinya melalui substitusi.",
+          "Pembaca mampu memperoleh x=ba⁻¹ untuk xa=b dan menguji formula itu dalam XA=B pada matriks shear.",
+          "Pembaca mampu menurunkan dan memeriksa x=a⁻¹cb⁻¹ sebagai satu-satunya solusi axb=c."
         ],
         "batas": "G grup umum; tidak boleh menukar a dan b."
       },
@@ -758,13 +758,13 @@
           ],
           "source_line": 33,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan hukum kiri pada pembahasan pembatalan kiri.",
-            "Poin bahasan": "• Pembatalan kiri; • ab=ac ⇒ b=c. Rujukan: R03-S01.",
-            "Definisi & notasi": "ab=ac ⇒ b=c.",
+            "Tujuan": "Pembaca mampu menurunkan b=c dari ab=ac dengan perkalian a⁻¹ dari kiri dan tanpa memindahkan faktor.",
+            "Poin bahasan": "• Memilih sisi pembatalan; • Mengelompokkan ulang; • Menggunakan identitas. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk semua a,b,c∈G grup, ab=ac mengimplikasikan b=c karena a⁻¹(ab)=a⁻¹(ac).",
             "Rumus & prosedur": "Kalikan a⁻¹ dari kiri lalu gunakan asosiativitas.",
             "Contoh & latihan": "Uraikan alasan setiap kesamaan.",
-            "Batas & asumsi": "G grup umum; tidak boleh menukar a dan b.",
-            "Keterkaitan": "Memakai Bab 5 (Aksioma grup dan tandingan dekat); hasil pembatalan kiri menyiapkan Bab 6B (Pembatalan kanan)."
+            "Batas & asumsi": "G grup dan persamaan awal terdefinisi; tidak menggunakan pembagian skalar atau komutativitas.",
+            "Keterkaitan": "Alat: B12-04A dan B12-02A. Menyiapkan B12-06C serta bukti koset B12-15B."
           }
         },
         {
@@ -775,13 +775,13 @@
           ],
           "source_line": 34,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan hukum kanan pada pembahasan pembatalan kanan.",
-            "Poin bahasan": "• Pembatalan kanan; • ba=ca ⇒ b=c. Rujukan: R03-S01.",
-            "Definisi & notasi": "ba=ca ⇒ b=c.",
+            "Tujuan": "Pembaca mampu menurunkan b=c dari ba=ca dengan perkalian kanan oleh a⁻¹ serta menjelaskan perbedaannya dari pembatalan kiri.",
+            "Poin bahasan": "• Mengidentifikasi posisi faktor sama; • Mengalikan dari kanan; • Membuktikan keunikan hasil pembatalan. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk semua a,b,c∈G grup, ba=ca ⇒ (ba)a⁻¹=(ca)a⁻¹ ⇒ b=c.",
             "Rumus & prosedur": "Kalikan a⁻¹ dari kanan.",
             "Contoh & latihan": "Bandingkan dengan pembatalan kiri pada matriks.",
-            "Batas & asumsi": "G grup umum; tidak boleh menukar a dan b.",
-            "Keterkaitan": "Memakai Bab 6A (Pembatalan kiri); hasil pembatalan kanan menyiapkan Bab 6C (Persamaan ax=b)."
+            "Batas & asumsi": "Pembatalan kanan tidak memberi izin mengalikan a⁻¹ dari sisi sembarang.",
+            "Keterkaitan": "Alat: B12-04A dan B12-06A. Menyiapkan B12-06D; penggunaan pada matriks merujuk Buku 08."
           }
         },
         {
@@ -792,13 +792,13 @@
           ],
           "source_line": 35,
           "brief": {
-            "Tujuan": "Pembaca mampu menentukan solusi kiri pada pembahasan persamaan ax=b.",
-            "Poin bahasan": "• Persamaan ax=b; • x=a⁻¹b. Rujukan: R03-S01.",
-            "Definisi & notasi": "x=a⁻¹b.",
+            "Tujuan": "Pembaca mampu memperoleh x=a⁻¹b sebagai satu-satunya solusi ax=b dan memverifikasinya melalui substitusi.",
+            "Poin bahasan": "• Menurunkan kandidat dari sisi kiri; • Memeriksa eksistensi; • Memakai pembatalan untuk keunikan. Rujukan: R03-S01.",
+            "Definisi & notasi": "Bagi setiap a,b∈G grup, persamaan ax=b mempunyai tepat satu x∈G, yaitu a⁻¹b.",
             "Rumus & prosedur": "Turunkan kandidat lalu substitusikan untuk eksistensi dan keunikan.",
             "Contoh & latihan": "Selesaikan ax=b untuk a=3,b=8 dalam Q*.",
-            "Batas & asumsi": "G grup umum; tidak boleh menukar a dan b.",
-            "Keterkaitan": "Memakai Bab 6B (Pembatalan kanan); hasil persamaan ax=b menyiapkan Bab 6D (Persamaan xa=b)."
+            "Batas & asumsi": "G tidak harus abelian; membalik urutan solusi memerlukan syarat lain.",
+            "Keterkaitan": "Alat: B12-06A dan B12-04A. Menyiapkan B12-06E serta serat peta pada Buku 14."
           }
         },
         {
@@ -809,13 +809,13 @@
           ],
           "source_line": 36,
           "brief": {
-            "Tujuan": "Pembaca mampu menentukan solusi kanan pada pembahasan persamaan xa=b.",
-            "Poin bahasan": "• Persamaan xa=b; • x=ba⁻¹. Rujukan: R03-S01.",
-            "Definisi & notasi": "x=ba⁻¹.",
+            "Tujuan": "Pembaca mampu memperoleh x=ba⁻¹ untuk xa=b dan menguji formula itu dalam XA=B pada matriks shear.",
+            "Poin bahasan": "• Membatalkan dari kanan; • Mensubstitusikan solusi; • Membandingkan dua sisi persamaan. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk setiap a,b dalam grup G, xa=b mempunyai tepat satu solusi x=ba⁻¹.",
             "Rumus & prosedur": "Perkalian kanan diikuti pemeriksaan langsung.",
             "Contoh & latihan": "Gunakan A=[1,1;0,1], B=[1,0;1,1] dalam XA=B.",
-            "Batas & asumsi": "G grup umum; tidak boleh menukar a dan b.",
-            "Keterkaitan": "Memakai Bab 6C (Persamaan ax=b); hasil persamaan xa=b menyiapkan Bab 6E (Persamaan axb=c)."
+            "Batas & asumsi": "Pada contoh matriks, A invertibel dan semua matriks persegi berukuran sama.",
+            "Keterkaitan": "Alat: B12-06B dan B12-02B. Menyiapkan B12-06E; tidak mengulang metode invers matriks Buku 08."
           }
         },
         {
@@ -826,13 +826,13 @@
           ],
           "source_line": 37,
           "brief": {
-            "Tujuan": "Pembaca mampu mengisolasi faktor tengah pada pembahasan persamaan axb=c.",
-            "Poin bahasan": "• Persamaan axb=c; • x=a⁻¹cb⁻¹. Rujukan: R03-S01.",
-            "Definisi & notasi": "x=a⁻¹cb⁻¹.",
+            "Tujuan": "Pembaca mampu menurunkan dan memeriksa x=a⁻¹cb⁻¹ sebagai satu-satunya solusi axb=c.",
+            "Poin bahasan": "• Menghapus faktor kiri; • Menghapus faktor kanan; • Memeriksa urutan hasil. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk setiap a,b,c∈G grup, axb=c iff x=a⁻¹cb⁻¹.",
             "Rumus & prosedur": "Batalkan a dari kiri dan b dari kanan.",
             "Contoh & latihan": "Turunkan rumus umum sebelum menghitung contoh matriks.",
-            "Batas & asumsi": "G grup umum; tidak boleh menukar a dan b.",
-            "Keterkaitan": "Memakai Bab 6D (Persamaan xa=b); hasil persamaan axb=c menyiapkan Bab 7 (Pangkat unsur dan hukum yang sah)."
+            "Batas & asumsi": "Tidak mengasumsikan commute; a dan b dapat sama tetapi pembatalan tetap mengikuti sisi.",
+            "Keterkaitan": "Alat: B12-06C–D dan B12-04D. Menyiapkan diagnosis invers salah B12-18A; bukan manipulasi persamaan komutatif."
           }
         }
       ]
@@ -847,11 +847,11 @@
       "metadata": {
         "fokus": "Pangkat unsur dan hukum yang sah",
         "capaian": [
-          "Pembaca mampu mendefinisikan pengulangan pada pembahasan pangkat nonnegatif.",
-          "Pembaca mampu memperluas notasi pada pembahasan pangkat negatif.",
-          "Pembaca mampu membuktikan hukum satu unsur pada pembahasan penjumlahan eksponen.",
-          "Pembaca mampu menurunkan hukum iterasi pada pembahasan pangkat dari pangkat.",
-          "Pembaca mampu mengenali syarat komutatif pada pembahasan pangkat produk dua unsur."
+          "Pembaca mampu membangun a^n secara rekursif serta menyatakan mengapa identitas dibutuhkan pada n=0.",
+          "Pembaca mampu menafsirkan a^(−n) sebagai pangkat invers dan menerjemahkannya menjadi kelipatan negatif pada grup aditif.",
+          "Pembaca mampu membuktikan a^r a^s=a^(r+s) untuk eksponen integer dengan membedakan kasus tanda dan pembatalan.",
+          "Pembaca mampu membuktikan (a^r)^s=a^(rs) untuk r,s∈Z melalui induksi dan kasus invers.",
+          "Pembaca mampu menunjukkan langkah pertukaran yang diperlukan untuk mengubah abab menjadi a²b² serta menggugurkannya dengan matriks noncommute."
         ],
         "batas": "Rumus gcd dan klasifikasi subgrup siklik ditunda Buku 13."
       },
@@ -865,13 +865,13 @@
           ],
           "source_line": 39,
           "brief": {
-            "Tujuan": "Pembaca mampu mendefinisikan pengulangan pada pembahasan pangkat nonnegatif.",
-            "Poin bahasan": "• Pangkat nonnegatif; • a⁰=e; a^(n+1)=a^n a. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "a⁰=e; a^(n+1)=a^n a.",
+            "Tujuan": "Pembaca mampu membangun a^n secara rekursif serta menyatakan mengapa identitas dibutuhkan pada n=0.",
+            "Poin bahasan": "• Menentukan kasus awal; • Mengiterasi satu unsur; • Menghubungkan rekursi dan produk. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk a∈G grup, a⁰=e dan a^(n+1)=a^n a bagi setiap n∈N0.",
             "Rumus & prosedur": "Bangun rekursi dan gunakan asosiativitas.",
             "Contoh & latihan": "Tuliskan a³a² sebagai lima faktor.",
-            "Batas & asumsi": "Rumus gcd dan klasifikasi subgrup siklik ditunda Buku 13.",
-            "Keterkaitan": "Memakai Bab 6 (Pembatalan dan persamaan linear grup); hasil pangkat nonnegatif menyiapkan Bab 7B (Pangkat negatif)."
+            "Batas & asumsi": "Eksponen awal nonnegatif dan unsur a tetap; bukan pangkat dua unsur bergantian.",
+            "Keterkaitan": "Alat: B12-02D dan B12-03A. Menyiapkan B12-07B–C serta definisi orde B12-08A."
           }
         },
         {
@@ -883,13 +883,13 @@
           ],
           "source_line": 40,
           "brief": {
-            "Tujuan": "Pembaca mampu memperluas notasi pada pembahasan pangkat negatif.",
-            "Poin bahasan": "• Pangkat negatif; • a^(−n)=(a⁻¹)^n. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "a^(−n)=(a⁻¹)^n.",
+            "Tujuan": "Pembaca mampu menafsirkan a^(−n) sebagai pangkat invers dan menerjemahkannya menjadi kelipatan negatif pada grup aditif.",
+            "Poin bahasan": "• Menggunakan invers unsur; • Memisahkan tanda eksponen dari tanda bilangan; • Mengganti notasi secara konsisten. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk a∈G grup dan n>0, a^(−n)=(a⁻¹)^n; dalam notasi aditif n a berarti jumlah berulang, bukan eksponensiasi bilangan.",
             "Rumus & prosedur": "Hubungkan negatif dengan invers yang sudah unik.",
             "Contoh & latihan": "Pada Z aditif, n·a berbeda dari a^n multiplikatif.",
-            "Batas & asumsi": "Rumus gcd dan klasifikasi subgrup siklik ditunda Buku 13.",
-            "Keterkaitan": "Memakai Bab 7A (Pangkat nonnegatif); hasil pangkat negatif menyiapkan Bab 7C (Penjumlahan eksponen)."
+            "Batas & asumsi": "Invers harus tersedia; notasi aditif dan multiplikatif tidak dicampur dalam satu persamaan tanpa penjelasan.",
+            "Keterkaitan": "Alat: B12-04C dan B12-07A. Menyiapkan B12-07C–D serta eksponen integer Buku 13."
           }
         },
         {
@@ -901,13 +901,13 @@
           ],
           "source_line": 41,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan hukum satu unsur pada pembahasan penjumlahan eksponen.",
-            "Poin bahasan": "• Penjumlahan eksponen; • a^r a^s=a^(r+s). Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "a^r a^s=a^(r+s).",
+            "Tujuan": "Pembaca mampu membuktikan a^r a^s=a^(r+s) untuk eksponen integer dengan membedakan kasus tanda dan pembatalan.",
+            "Poin bahasan": "• Menggabungkan pengulangan positif; • Menangani eksponen negatif; • Menguji hasil pada a^(−3)a⁵. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Bagi setiap a∈G grup dan r,s∈Z berlaku a^r a^s=a^(r+s), karena seluruh faktor berasal dari a dan inversnya.",
             "Rumus & prosedur": "Tangani tanda eksponen dengan pembatalan.",
             "Contoh & latihan": "Tunjukkan a^(−3)a⁵=a².",
-            "Batas & asumsi": "Rumus gcd dan klasifikasi subgrup siklik ditunda Buku 13.",
-            "Keterkaitan": "Memakai Bab 7B (Pangkat negatif); hasil penjumlahan eksponen menyiapkan Bab 7D (Pangkat dari pangkat)."
+            "Batas & asumsi": "Tidak berlaku dengan mengganti salah satu basis oleh unsur b sembarang; kesamaan basis esensial.",
+            "Keterkaitan": "Alat: B12-07A–B dan B12-06A. Menyiapkan B12-07D dan bukti periode B12-08C."
           }
         },
         {
@@ -919,13 +919,13 @@
           ],
           "source_line": 42,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan hukum iterasi pada pembahasan pangkat dari pangkat.",
-            "Poin bahasan": "• Pangkat dari pangkat; • (a^r)^s=a^(rs). Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "(a^r)^s=a^(rs).",
+            "Tujuan": "Pembaca mampu membuktikan (a^r)^s=a^(rs) untuk r,s∈Z melalui induksi dan kasus invers.",
+            "Poin bahasan": "• Mengiterasi pangkat positif; • Menggunakan inverse untuk tanda negatif; • Membandingkan dua bentuk penghitungan. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk semua a∈G grup dan r,s∈Z, (a^r)^s=a^(rs). Pangkat luar berarti pengulangan unsur a^r.",
             "Rumus & prosedur": "Buktikan untuk s positif lalu gunakan invers.",
             "Contoh & latihan": "Hitung (a²)^3 dan (a³)⁻².",
-            "Batas & asumsi": "Rumus gcd dan klasifikasi subgrup siklik ditunda Buku 13.",
-            "Keterkaitan": "Memakai Bab 7C (Penjumlahan eksponen); hasil pangkat dari pangkat menyiapkan Bab 7E (Pangkat produk dua unsur)."
+            "Batas & asumsi": "Basis tunggal tetap; tidak menurunkan formula pangkat produk ab dari hasil ini.",
+            "Keterkaitan": "Alat: B12-07B–C dan B12-04C. Menyiapkan B12-08C serta rumus gcd orde pada Buku 13."
           }
         },
         {
@@ -937,13 +937,13 @@
           ],
           "source_line": 43,
           "brief": {
-            "Tujuan": "Pembaca mampu mengenali syarat komutatif pada pembahasan pangkat produk dua unsur.",
-            "Poin bahasan": "• Pangkat produk dua unsur; • (ab)²=abab. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "(ab)²=abab.",
+            "Tujuan": "Pembaca mampu menunjukkan langkah pertukaran yang diperlukan untuk mengubah abab menjadi a²b² serta menggugurkannya dengan matriks noncommute.",
+            "Poin bahasan": "• Memperluas kuadrat produk; • Mengidentifikasi pertukaran tersembunyi; • Menguji tandingan konkret. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk setiap a,b∈G, (ab)²=abab; syarat ab=ba menjamin abab=aabb=a²b².",
             "Rumus & prosedur": "Bandingkan dengan a²b² dan identifikasi pertukaran yang dibutuhkan.",
             "Contoh & latihan": "Cari kegagalan memakai matriks A,B.",
-            "Batas & asumsi": "Rumus gcd dan klasifikasi subgrup siklik ditunda Buku 13.",
-            "Keterkaitan": "Memakai Bab 7D (Pangkat dari pangkat); hasil pangkat produk dua unsur menyiapkan Bab 8 (Orde unsur sebagai waktu kembali ke identitas)."
+            "Batas & asumsi": "Tanpa komutativitas tidak ada hukum umum (ab)^n=a^n b^n; contoh hanya menolak generalisasi tersebut.",
+            "Keterkaitan": "Alat: B12-02B, B12-04D dan B12-07C. Menyiapkan B12-18A; teori grup abelian tidak diklasifikasi di sini."
           }
         }
       ]
@@ -958,11 +958,11 @@
       "metadata": {
         "fokus": "Orde unsur sebagai waktu kembali ke identitas",
         "capaian": [
-          "Pembaca mampu menentukan periode terkecil pada pembahasan orde hingga.",
-          "Pembaca mampu membuktikan ketakhinggaan orde pada pembahasan orde tak hingga.",
-          "Pembaca mampu menurunkan kriteria pembagian pada pembahasan pembagian eksponen.",
-          "Pembaca mampu membuktikan perbedaan unsur pada pembahasan pangkat berbeda sebelum periode.",
-          "Pembaca mampu mengidentifikasi involusi pada pembahasan unsur berorde dua."
+          "Pembaca mampu menentukan orde 2 dalam Z6 aditif dengan menemukan periode positif minimum, bukan hanya suatu pangkat identitas.",
+          "Pembaca mampu membuktikan unsur 1 pada Z aditif mempunyai orde infinite dengan menolak seluruh kelipatan positif yang nol.",
+          "Pembaca mampu membuktikan a^m=e iff n membagi m untuk ord(a)=n dengan memaksa sisa pembagian nol.",
+          "Pembaca mampu membuktikan e,a,…,a^(n−1) berbeda dengan mengubah kesamaan dua pangkat menjadi periode yang terlalu kecil.",
+          "Pembaca mampu membedakan identitas dari involusi ketika keduanya memenuhi a²=e dengan memakai syarat a≠e."
         ],
         "batas": "Belum rumus ord(a^k) melalui gcd; itu milik Buku 13."
       },
@@ -976,13 +976,13 @@
           ],
           "source_line": 45,
           "brief": {
-            "Tujuan": "Pembaca mampu menentukan periode terkecil pada pembahasan orde hingga.",
-            "Poin bahasan": "• Orde hingga; • ord(a)=min{n>0:a^n=e}. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "ord(a)=min{n>0:a^n=e}.",
+            "Tujuan": "Pembaca mampu menentukan orde 2 dalam Z6 aditif dengan menemukan periode positif minimum, bukan hanya suatu pangkat identitas.",
+            "Poin bahasan": "• Mencatat waktu kembali; • Membuktikan minimalitas; • Membedakan ukuran grup dan orde unsur. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk a∈G grup, ord(a)=min{n∈Z:n>0,a^n=e} bila set itu nonempty.",
             "Rumus & prosedur": "Susun pangkat hingga identitas pertama.",
             "Contoh & latihan": "Pada Z6 aditif, tentukan orde 2.",
-            "Batas & asumsi": "Belum rumus ord(a^k) melalui gcd; itu milik Buku 13.",
-            "Keterkaitan": "Memakai Bab 7 (Pangkat unsur dan hukum yang sah); hasil orde hingga menyiapkan Bab 8B (Orde tak hingga)."
+            "Batas & asumsi": "Definisi ini hanya menghasilkan integer ketika ada periode positif; orde infinite ditangani terpisah.",
+            "Keterkaitan": "Alat: B12-07A dan B12-05F. Menyiapkan B12-08C dan konsekuensi Lagrange B12-17B."
           }
         },
         {
@@ -994,13 +994,13 @@
           ],
           "source_line": 46,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan ketakhinggaan orde pada pembahasan orde tak hingga.",
-            "Poin bahasan": "• Orde tak hingga; • a^n≠e untuk n>0. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "a^n≠e untuk n>0.",
+            "Tujuan": "Pembaca mampu membuktikan unsur 1 pada Z aditif mempunyai orde infinite dengan menolak seluruh kelipatan positif yang nol.",
+            "Poin bahasan": "• Menguji kemungkinan periode positif; • Menggunakan sifat integer; • Menolak kesimpulan dari pengulangan sampel. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "a∈G berorde infinite iff untuk semua n>0 berlaku a^n≠e; simbol ∞ tidak diperlakukan sebagai integer periode.",
             "Rumus & prosedur": "Tunjukkan tidak ada n positif yang memenuhi.",
             "Contoh & latihan": "Unsur 1 pada Z aditif mempunyai orde tak hingga.",
-            "Batas & asumsi": "Belum rumus ord(a^k) melalui gcd; itu milik Buku 13.",
-            "Keterkaitan": "Memakai Bab 8A (Orde hingga); hasil orde tak hingga menyiapkan Bab 8C (Pembagian eksponen)."
+            "Batas & asumsi": "Grup induk boleh infinite dan memiliki unsur berorde finite; contoh tidak menyamakan kedua sifat itu.",
+            "Keterkaitan": "Alat: B12-07B dan B12-08A. Menyiapkan pemisahan siklik finite/infinite Buku 13 dan indeks infinite B12-16D."
           }
         },
         {
@@ -1012,13 +1012,13 @@
           ],
           "source_line": 47,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan kriteria pembagian pada pembahasan pembagian eksponen.",
-            "Poin bahasan": "• Pembagian eksponen; • a^m=e iff ord(a) membagi m. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "a^m=e iff ord(a) membagi m.",
+            "Tujuan": "Pembaca mampu membuktikan a^m=e iff n membagi m untuk ord(a)=n dengan memaksa sisa pembagian nol.",
+            "Poin bahasan": "• Membagi eksponen dengan n; • Memakai minimalitas orde; • Membuktikan kedua arah implikasi. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk a∈G dengan ord(a)=n<∞ dan m∈Z, a^m=e ekuivalen n membagi m.",
             "Rumus & prosedur": "Bagi m oleh n dan gunakan minimalitas sisa.",
             "Contoh & latihan": "Jika ord(a)=6, uji m=18 dan m=20.",
-            "Batas & asumsi": "Belum rumus ord(a^k) melalui gcd; itu milik Buku 13.",
-            "Keterkaitan": "Memakai Bab 8B (Orde tak hingga); hasil pembagian eksponen menyiapkan Bab 8D (Pangkat berbeda sebelum periode)."
+            "Batas & asumsi": "n positif; tidak mengaplikasikan pembagian oleh orde ∞ atau mengira m harus positif untuk arah ekuivalensi.",
+            "Keterkaitan": "Alat: B12-07C–D dan B12-08A. Menyiapkan B12-17C serta formula ord(a^k) Buku 13."
           }
         },
         {
@@ -1030,13 +1030,13 @@
           ],
           "source_line": 48,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan perbedaan unsur pada pembahasan pangkat berbeda sebelum periode.",
-            "Poin bahasan": "• Pangkat berbeda sebelum periode; • e,a,…,a^(n−1). Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "e,a,…,a^(n−1).",
+            "Tujuan": "Pembaca mampu membuktikan e,a,…,a^(n−1) berbeda dengan mengubah kesamaan dua pangkat menjadi periode yang terlalu kecil.",
+            "Poin bahasan": "• Memilih dua indeks berbeda; • Membatalkan pangkat; • Memakai minimalitas n. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Jika ord(a)=n<∞, maka untuk setiap 0≤r<s<n berlaku a^r≠a^s.",
             "Rumus & prosedur": "Asumsikan dua pangkat sama lalu batalkan.",
             "Contoh & latihan": "Mengapa orde 5 menjamin lima pangkat berbeda?",
-            "Batas & asumsi": "Belum rumus ord(a^k) melalui gcd; itu milik Buku 13.",
-            "Keterkaitan": "Memakai Bab 8C (Pembagian eksponen); hasil pangkat berbeda sebelum periode menyiapkan Bab 8E (Unsur berorde dua)."
+            "Batas & asumsi": "n adalah orde terkecil yang sudah ditentukan; sekadar a^n=e belum cukup untuk mengklaim n unsur berbeda.",
+            "Keterkaitan": "Alat: B12-06A dan B12-08C. Menyiapkan ukuran subgrup pangkat B12-17B; generator lengkap dikembangkan Buku 13."
           }
         },
         {
@@ -1048,13 +1048,13 @@
           ],
           "source_line": 49,
           "brief": {
-            "Tujuan": "Pembaca mampu mengidentifikasi involusi pada pembahasan unsur berorde dua.",
-            "Poin bahasan": "• Unsur berorde dua; • a²=e dan a≠e. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "a²=e dan a≠e.",
+            "Tujuan": "Pembaca mampu membedakan identitas dari involusi ketika keduanya memenuhi a²=e dengan memakai syarat a≠e.",
+            "Poin bahasan": "• Menghitung orde identitas; • Menguji invers diri sendiri; • Memilih unsur nonidentitas. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Involusi ialah a∈G dengan ord(a)=2, ekuivalen a²=e dan a≠e; identitas mempunyai orde1.",
             "Rumus & prosedur": "Bedakan identitas dari unsur yang inversnya dirinya sendiri.",
             "Contoh & latihan": "Pada Q*, −1 berorde dua dan 1 berorde satu.",
-            "Batas & asumsi": "Belum rumus ord(a^k) melalui gcd; itu milik Buku 13.",
-            "Keterkaitan": "Memakai Bab 8D (Pangkat berbeda sebelum periode); hasil unsur berorde dua menyiapkan Bab 9 (Grup residu aditif)."
+            "Batas & asumsi": "Grup umum; pada Q* contoh −1 adalah involusi sedangkan 1 bukan.",
+            "Keterkaitan": "Alat: B12-04C, B12-05E dan B12-08A. Menyiapkan pembeda kelompok orde8 di Buku 16; tidak mengklasifikasi semua involusi."
           }
         }
       ]
@@ -1069,11 +1069,11 @@
       "metadata": {
         "fokus": "Grup residu aditif",
         "capaian": [
-          "Pembaca mampu memastikan kesamaan kelas pada pembahasan kelas residu.",
-          "Pembaca mampu membuktikan operasi terdefinisi pada pembahasan tambah bebas wakil.",
-          "Pembaca mampu memverifikasi aksioma Z_n pada pembahasan identitas dan invers modular.",
-          "Pembaca mampu memeriksa contoh tertutup pada pembahasan subhimpunan residu.",
-          "Pembaca mampu menormalkan hasil operasi pada pembahasan representatif dan reduksi."
+          "Pembaca mampu menunjukkan −1 dan4 menyatakan kelas sama modulo5 dengan memeriksa kelipatan modulus pada selisihnya.",
+          "Pembaca mampu membuktikan penjumlahan kelas bebas wakil dengan menunjukkan selisih dua jumlah tetap kelipatan n.",
+          "Pembaca mampu memberi identitas, invers setiap kelas dan bukti asosiativitas untuk Z_n aditif.",
+          "Pembaca mampu membuktikan {0,4,8} tertutup terhadap tambah dan invers modulo12 serta memberi saksi gagalnya {0,1,2}.",
+          "Pembaca mampu mereduksi 9+8 modulo12 menjadi wakil5 dan membedakan prosedur memilih wakil dari definisi kelas."
         ],
         "batas": "Modulus n positif; kongruensi menjadi prasyarat Teori Bilangan."
       },
@@ -1087,13 +1087,13 @@
           ],
           "source_line": 51,
           "brief": {
-            "Tujuan": "Pembaca mampu memastikan kesamaan kelas pada pembahasan kelas residu.",
-            "Poin bahasan": "• Kelas residu; • [a]_n=[b]_n iff n membagi a−b. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "[a]_n=[b]_n iff n membagi a−b.",
+            "Tujuan": "Pembaca mampu menunjukkan −1 dan4 menyatakan kelas sama modulo5 dengan memeriksa kelipatan modulus pada selisihnya.",
+            "Poin bahasan": "• Memilih modulus; • Membedakan wakil dan kelas; • Memeriksa kesamaan kelas. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Untuk n>0 dan a,b∈Z, [a]_n=[b]_n iff n membagi a−b; Z_n adalah set semua kelas residu tersebut.",
             "Rumus & prosedur": "Bandingkan wakil berbeda dalam modulus tetap.",
             "Contoh & latihan": "[−1]_5=[4]_5.",
-            "Batas & asumsi": "Modulus n positif; kongruensi menjadi prasyarat Teori Bilangan.",
-            "Keterkaitan": "Memakai Bab 8 (Orde unsur sebagai waktu kembali ke identitas); hasil kelas residu menyiapkan Bab 9B (Tambah bebas wakil)."
+            "Batas & asumsi": "Teori kongruensi dipakai sebagai prasyarat; modulus tidak nol dan tidak berubah selama perbandingan.",
+            "Keterkaitan": "Alat: B12-01C tentang objek dan representasi. Menyiapkan B12-09B serta uji wakil kelas di Buku 14; dasar kongruensi milik Teori Bilangan."
           }
         },
         {
@@ -1105,13 +1105,13 @@
           ],
           "source_line": 52,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan operasi terdefinisi pada pembahasan tambah bebas wakil.",
-            "Poin bahasan": "• Tambah bebas wakil; • [a]+[b]=[a+b]. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "[a]+[b]=[a+b].",
+            "Tujuan": "Pembaca mampu membuktikan penjumlahan kelas bebas wakil dengan menunjukkan selisih dua jumlah tetap kelipatan n.",
+            "Poin bahasan": "• Mengganti kedua wakil; • Menghitung selisih hasil; • Menutup definisi operasi pada kelas. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Bagi semua a,a′,b,b′∈Z dengan n membagi a−a′ dan b−b′, n membagi (a+b)−(a′+b′); maka [a]+[b]=[a+b] terdefinisi.",
             "Rumus & prosedur": "Ganti a,b dengan wakil kongruen dan periksa selisih jumlah.",
             "Contoh & latihan": "Gunakan wakil 2 dan 7 modulo 5.",
-            "Batas & asumsi": "Modulus n positif; kongruensi menjadi prasyarat Teori Bilangan.",
-            "Keterkaitan": "Memakai Bab 9A (Kelas residu); hasil tambah bebas wakil menyiapkan Bab 9C (Identitas dan invers modular)."
+            "Batas & asumsi": "n>0 tetap; bebas wakil dibuktikan sebelum aksioma operasi pada Z_n.",
+            "Keterkaitan": "Alat: B12-09A dan B12-01A. Menyiapkan B12-09C dan gerbang well-defined peta pada Buku 14."
           }
         },
         {
@@ -1123,13 +1123,13 @@
           ],
           "source_line": 53,
           "brief": {
-            "Tujuan": "Pembaca mampu memverifikasi aksioma Z_n pada pembahasan identitas dan invers modular.",
-            "Poin bahasan": "• Identitas dan invers modular; • 0 dan −[a]. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "0 dan −[a].",
+            "Tujuan": "Pembaca mampu memberi identitas, invers setiap kelas dan bukti asosiativitas untuk Z_n aditif.",
+            "Poin bahasan": "• Mewarisi asosiativitas integer; • Menetapkan kelas identitas; • Memverifikasi inverse modular. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Untuk n>0, identitas Z_n aditif ialah [0]_n dan invers [a]_n ialah [−a]_n untuk semua a∈Z.",
             "Rumus & prosedur": "Turunkan sifat dari tambah integer dan bebas wakil.",
             "Contoh & latihan": "Tuliskan invers setiap kelas modulo 4.",
-            "Batas & asumsi": "Modulus n positif; kongruensi menjadi prasyarat Teori Bilangan.",
-            "Keterkaitan": "Memakai Bab 9B (Tambah bebas wakil); hasil identitas dan invers modular menyiapkan Bab 9D (Subhimpunan residu)."
+            "Batas & asumsi": "Operasi adalah tambah, bukan kali; Z_1 grup trivial tetap termasuk.",
+            "Keterkaitan": "Alat: B12-05A dan B12-09B. Menyiapkan B12-09D serta contoh koset B12-14A; tidak membangun grup unit di bagian ini."
           }
         },
         {
@@ -1141,13 +1141,13 @@
           ],
           "source_line": 54,
           "brief": {
-            "Tujuan": "Pembaca mampu memeriksa contoh tertutup pada pembahasan subhimpunan residu.",
-            "Poin bahasan": "• Subhimpunan residu; • H={0,4,8} dalam Z12. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "H={0,4,8} dalam Z12.",
+            "Tujuan": "Pembaca mampu membuktikan {0,4,8} tertutup terhadap tambah dan invers modulo12 serta memberi saksi gagalnya {0,1,2}.",
+            "Poin bahasan": "• Memeriksa semua bentuk anggota; • Menguji invers aditif; • Membandingkan kandidat yang gagal. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "H={ [4k]_12:k∈Z }={0,4,8}; operasi yang dibatasi berasal dari Z12 aditif dan invers kelas x adalah −x modulo12.",
             "Rumus & prosedur": "Hitung penjumlahan dan invers di H.",
             "Contoh & latihan": "Bandingkan dengan K={0,1,2}.",
-            "Batas & asumsi": "Modulus n positif; kongruensi menjadi prasyarat Teori Bilangan.",
-            "Keterkaitan": "Memakai Bab 9C (Identitas dan invers modular); hasil subhimpunan residu menyiapkan Bab 9E (Representatif dan reduksi)."
+            "Batas & asumsi": "Modulus12 tetap dan H nonempty; kriteria subgrup umum baru dibuktikan B12-12B.",
+            "Keterkaitan": "Alat: B12-09C dan B12-04A. Menyiapkan B12-12B serta partisi koset B12-15E; klasifikasi siklik di Buku 13."
           }
         },
         {
@@ -1159,13 +1159,13 @@
           ],
           "source_line": 55,
           "brief": {
-            "Tujuan": "Pembaca mampu menormalkan hasil operasi pada pembahasan representatif dan reduksi.",
-            "Poin bahasan": "• Representatif dan reduksi; • a=qn+r, 0≤r<n. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "a=qn+r, 0≤r<n.",
+            "Tujuan": "Pembaca mampu mereduksi 9+8 modulo12 menjadi wakil5 dan membedakan prosedur memilih wakil dari definisi kelas.",
+            "Poin bahasan": "• Memilih sisa baku; • Menghitung setelah operasi kelas sah; • Memeriksa congruence hasil. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Untuk n>0 dan setiap a∈Z, terdapat q,r∈Z unik dengan a=qn+r dan 0≤r<n; r dipilih sebagai wakil [a]_n.",
             "Rumus & prosedur": "Pilih wakil baku setelah menghitung, bukan sebelum mendefinisikan kelas.",
             "Contoh & latihan": "[9]+[8] di Z12 sama dengan [5].",
-            "Batas & asumsi": "Modulus n positif; kongruensi menjadi prasyarat Teori Bilangan.",
-            "Keterkaitan": "Memakai Bab 9D (Subhimpunan residu); hasil representatif dan reduksi menyiapkan Bab 10 (Grup unit dan operasi perkalian)."
+            "Batas & asumsi": "Reduksi wakil dilakukan dalam modulus tetap; integer r tidak menggantikan definisi kelas abstrak.",
+            "Keterkaitan": "Alat: B12-09A–B dan B12-07C aturan operasi. Menyiapkan enumerasi koset B12-15E; algoritma division integer tetap prasyarat."
           }
         }
       ]
@@ -1179,11 +1179,11 @@
       "metadata": {
         "fokus": "Grup unit dan operasi perkalian",
         "capaian": [
-          "Pembaca mampu menentukan domain unit pada pembahasan unit modulo n.",
-          "Pembaca mampu membuktikan ketertutupan unit pada pembahasan produk unit.",
-          "Pembaca mampu membaca sertifikat invers pada pembahasan invers unit melalui sertifikat.",
-          "Pembaca mampu menggugurkan grup nonzero pada pembahasan residu pembagi nol.",
-          "Pembaca mampu membedakan pola orde pada pembahasan verifikasi grup unit kecil."
+          "Pembaca mampu menentukan unit modulo8 sebagai {1,3,5,7} dan menolak kriteria sekadar nonzero.",
+          "Pembaca mampu membuktikan produk dua unit tetap unit melalui kandidat invers urutan balik.",
+          "Pembaca mampu membaca invers3 modulo7 dari 3·5−7·2=1 serta memverifikasinya dengan reduksi produk.",
+          "Pembaca mampu menggugurkan perkalian kelas nonzero modulo6 dengan saksi 2·3=0.",
+          "Pembaca mampu membedakan pola orde unsur U(5) dan U(8) meski keduanya memiliki empat anggota."
         ],
         "batas": "Gunakan identitas Bézout sebagai prasyarat, bukan pembuktian teori bilangan."
       },
@@ -1196,13 +1196,13 @@
           ],
           "source_line": 57,
           "brief": {
-            "Tujuan": "Pembaca mampu menentukan domain unit pada pembahasan unit modulo n.",
-            "Poin bahasan": "• Unit modulo n; • U(n)={[a]:gcd(a,n)=1}. Rujukan: R03-S01.",
-            "Definisi & notasi": "U(n)={[a]:gcd(a,n)=1}.",
+            "Tujuan": "Pembaca mampu menentukan unit modulo8 sebagai {1,3,5,7} dan menolak kriteria sekadar nonzero.",
+            "Poin bahasan": "• Menggunakan gcd dengan modulus; • Mencari sertifikat invers; • Membedakan nonzero dan unit. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk n>1, U(n)={ [a]_n:gcd(a,n)=1 }; suatu unit mempunyai b dengan ab≡1 mod n.",
             "Rumus & prosedur": "Gunakan Bézout untuk memperoleh kandidat invers.",
             "Contoh & latihan": "Daftar U(8)={1,3,5,7}.",
-            "Batas & asumsi": "Gunakan identitas Bézout sebagai prasyarat, bukan pembuktian teori bilangan.",
-            "Keterkaitan": "Memakai Bab 9 (Grup residu aditif); hasil unit modulo n menyiapkan Bab 10B (Produk unit)."
+            "Batas & asumsi": "Perkalian kelas menjadi operasi yang dipakai; Bézout adalah prasyarat, bukan bukti baru Teori Bilangan.",
+            "Keterkaitan": "Alat: B12-04A dan B12-09B bebas wakil. Menyiapkan B12-10B dan B12-10D; tidak mengembangkan gelanggang residu lengkap."
           }
         },
         {
@@ -1213,13 +1213,13 @@
           ],
           "source_line": 58,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan ketertutupan unit pada pembahasan produk unit.",
-            "Poin bahasan": "• Produk unit; • uv mempunyai invers v⁻¹u⁻¹. Rujukan: R03-S01.",
-            "Definisi & notasi": "uv mempunyai invers v⁻¹u⁻¹.",
+            "Tujuan": "Pembaca mampu membuktikan produk dua unit tetap unit melalui kandidat invers urutan balik.",
+            "Poin bahasan": "• Memilih dua invers tersedia; • Mengalikan untuk identitas; • Memeriksa domain produk. Rujukan: R03-S01.",
+            "Definisi & notasi": "Jika u,v∈U(n), maka ada u⁻¹,v⁻¹∈U(n) dan (uv)(v⁻¹u⁻¹)=1; ini berlaku bagi semua unit pada modulus n yang sama.",
             "Rumus & prosedur": "Periksa bahwa produk dan invers tetap kelas unit.",
             "Contoh & latihan": "Pada U(10), 3·7=1.",
-            "Batas & asumsi": "Gunakan identitas Bézout sebagai prasyarat, bukan pembuktian teori bilangan.",
-            "Keterkaitan": "Memakai Bab 10A (Unit modulo n); hasil produk unit menyiapkan Bab 10C (Invers unit melalui sertifikat)."
+            "Batas & asumsi": "n>1; asosiativitas perkalian kelas sudah diketahui dan invers tidak diasumsikan untuk kelas nonunit.",
+            "Keterkaitan": "Alat: B12-04D dan B12-10A. Menyiapkan verifikasi contoh unit B12-10E; struktur gelanggang milik Buku 17."
           }
         },
         {
@@ -1230,13 +1230,13 @@
           ],
           "source_line": 59,
           "brief": {
-            "Tujuan": "Pembaca mampu membaca sertifikat invers pada pembahasan invers unit melalui sertifikat.",
-            "Poin bahasan": "• Invers unit melalui sertifikat; • au+nv=1. Rujukan: R03-S01.",
-            "Definisi & notasi": "au+nv=1.",
+            "Tujuan": "Pembaca mampu membaca invers3 modulo7 dari 3·5−7·2=1 serta memverifikasinya dengan reduksi produk.",
+            "Poin bahasan": "• Membaca koefisien Bézout; • Mereduksi identitas; • Memastikan modulus yang benar. Rujukan: R03-S01.",
+            "Definisi & notasi": "Jika a,n,u,v∈Z, n>1 dan au+nv=1, maka [u]_n invers [a]_n sebab au≡1 mod n.",
             "Rumus & prosedur": "Reduksi identitas Bézout modulo n.",
             "Contoh & latihan": "3·5−7·2=1 memberi invers 3 modulo 7.",
-            "Batas & asumsi": "Gunakan identitas Bézout sebagai prasyarat, bukan pembuktian teori bilangan.",
-            "Keterkaitan": "Memakai Bab 10B (Produk unit); hasil invers unit melalui sertifikat menyiapkan Bab 10D (Residu pembagi nol)."
+            "Batas & asumsi": "Identitas Bézout diberikan atau diperoleh dari prasyarat; tidak menganggap sembarang solusi linear menghasilkan inverse pada modulus berbeda.",
+            "Keterkaitan": "Alat: B12-09A dan B12-10A. Menyiapkan perhitungan unit B12-10E; algoritma Euclid milik Teori Bilangan."
           }
         },
         {
@@ -1247,13 +1247,13 @@
           ],
           "source_line": 60,
           "brief": {
-            "Tujuan": "Pembaca mampu menggugurkan grup nonzero pada pembahasan residu pembagi nol.",
-            "Poin bahasan": "• Residu pembagi nol; • 2·3=0 modulo 6. Rujukan: R03-S01.",
-            "Definisi & notasi": "2·3=0 modulo 6.",
+            "Tujuan": "Pembaca mampu menggugurkan perkalian kelas nonzero modulo6 dengan saksi 2·3=0.",
+            "Poin bahasan": "• Menguji hasil produk nonzero; • Menemukan hasil di luar domain; • Menolak kandidat sebelum membahas invers. Rujukan: R03-S01.",
+            "Definisi & notasi": "Di Z6, [2][3]=[0] dengan [2],[3]≠[0]; domain semua kelas nonzero tidak tertutup terhadap perkalian.",
             "Rumus & prosedur": "Bandingkan dengan sifat invers dalam grup.",
             "Contoh & latihan": "{1,2,3,4,5} modulo 6 tidak tertutup terhadap perkalian.",
-            "Batas & asumsi": "Gunakan identitas Bézout sebagai prasyarat, bukan pembuktian teori bilangan.",
-            "Keterkaitan": "Memakai Bab 10C (Invers unit melalui sertifikat); hasil residu pembagi nol menyiapkan Bab 10E (Verifikasi grup unit kecil)."
+            "Batas & asumsi": "Contoh modulus komposit6; tidak menyimpulkan semua modulus mempunyai pembagi nol nonzero.",
+            "Keterkaitan": "Alat: B12-01A, B12-05C dan B12-10A. Menyiapkan batas contoh U(n); teori domain integral dimiliki Buku 19."
           }
         },
         {
@@ -1264,13 +1264,13 @@
           ],
           "source_line": 61,
           "brief": {
-            "Tujuan": "Pembaca mampu membedakan pola orde pada pembahasan verifikasi grup unit kecil.",
-            "Poin bahasan": "• Verifikasi grup unit kecil; • U(5) dan U(8). Rujukan: R03-S01.",
-            "Definisi & notasi": "U(5) dan U(8).",
+            "Tujuan": "Pembaca mampu membedakan pola orde unsur U(5) dan U(8) meski keduanya memiliki empat anggota.",
+            "Poin bahasan": "• Menyusun daftar unit; • Menghitung pangkat tiap kandidat; • Membandingkan pola periode. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk a∈U(n), ord(a) ialah periode perkalian modulo n; identitasnya [1], bukan [0].",
             "Rumus & prosedur": "Hitung pangkat unsur tanpa memakai klasifikasi.",
             "Contoh & latihan": "Pada U(8), semua unsur nonidentitas berorde dua.",
-            "Batas & asumsi": "Gunakan identitas Bézout sebagai prasyarat, bukan pembuktian teori bilangan.",
-            "Keterkaitan": "Memakai Bab 10D (Residu pembagi nol); hasil verifikasi grup unit kecil menyiapkan Bab 11 (Grup matriks sebagai model nonkomutatif)."
+            "Batas & asumsi": "Contoh n=5 dan8; tidak menganggap grup unit cyclic untuk setiap modulus.",
+            "Keterkaitan": "Alat: B12-08A dan B12-10B–C. Menyiapkan generator siklik Buku 13 serta pembeda isomorfisme Buku 14."
           }
         }
       ]
@@ -1284,11 +1284,11 @@
       "metadata": {
         "fokus": "Grup matriks sebagai model nonkomutatif",
         "capaian": [
-          "Pembaca mampu menentukan anggota GL2 pada pembahasan matriks invertibel.",
-          "Pembaca mampu membuktikan ketertutupan matriks pada pembahasan ketertutupan gl2.",
-          "Pembaca mampu memeriksa aksioma matriks pada pembahasan identitas dan invers eksplisit.",
-          "Pembaca mampu menyediakan saksi nonabelian pada pembahasan pasangan tidak komutatif.",
-          "Pembaca mampu mengidentifikasi contoh subgroup pada pembahasan subkeluarga determinan satu."
+          "Pembaca mampu memilih anggota GL2(Q) dengan determinan nonzero dan menolak matriks singular yang diberikan.",
+          "Pembaca mampu membuktikan produk dua matriks GL2(Q) tetap invertibel memakai determinan atau invers produk.",
+          "Pembaca mampu memeriksa dua hasil kali invers [2,1;1,1] dan menjelaskan syarat determinan formula 2×2.",
+          "Pembaca mampu menyatakan GL2(Q) nonabelian setelah memperoleh dua produk berbeda dari matriks shear A dan B.",
+          "Pembaca mampu membuktikan matriks determinan satu membentuk subkeluarga tertutup yang memuat identitas dan invers."
         ],
         "batas": "Matriks persegi berukuran tetap atas Q; tanpa teori representasi."
       },
@@ -1301,13 +1301,13 @@
           ],
           "source_line": 63,
           "brief": {
-            "Tujuan": "Pembaca mampu menentukan anggota GL2 pada pembahasan matriks invertibel.",
-            "Poin bahasan": "• Matriks invertibel; • GL2(Q)={A:det A≠0}. Rujukan: R03-S01.",
-            "Definisi & notasi": "GL2(Q)={A:det A≠0}.",
+            "Tujuan": "Pembaca mampu memilih anggota GL2(Q) dengan determinan nonzero dan menolak matriks singular yang diberikan.",
+            "Poin bahasan": "• Menetapkan domain persegi; • Menghitung determinan; • Menguji criterion invertibel. Rujukan: R03-S01.",
+            "Definisi & notasi": "GL2(Q)={A∈M2(Q):det A≠0}; untuk setiap A dalam domain tersebut tersedia invers matriks atas Q.",
             "Rumus & prosedur": "Gunakan determinan untuk menolak atau menerima kandidat.",
             "Contoh & latihan": "Bandingkan [1,2;2,4] dan [1,1;0,1].",
-            "Batas & asumsi": "Matriks persegi berukuran tetap atas Q; tanpa teori representasi.",
-            "Keterkaitan": "Memakai Bab 10 (Grup unit dan operasi perkalian); hasil matriks invertibel menyiapkan Bab 11B (Ketertutupan GL2)."
+            "Batas & asumsi": "Ukuran2×2 dan koefisien Q tetap; criterion determinan dipakai dari Buku 08.",
+            "Keterkaitan": "Alat: B12-04A dan Buku 08 determinan. Menyiapkan B12-11B–C; bukan representasi grup."
           }
         },
         {
@@ -1318,13 +1318,13 @@
           ],
           "source_line": 64,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan ketertutupan matriks pada pembahasan ketertutupan gl2.",
-            "Poin bahasan": "• Ketertutupan GL2; • det(AB)=det A det B. Rujukan: R03-S01.",
-            "Definisi & notasi": "det(AB)=det A det B.",
+            "Tujuan": "Pembaca mampu membuktikan produk dua matriks GL2(Q) tetap invertibel memakai determinan atau invers produk.",
+            "Poin bahasan": "• Memakai multiplicativity determinan; • Menolak kemungkinan hasil singular; • Menyusun invers sebagai pemeriksaan kedua. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk A,B∈GL2(Q), det(AB)=det A det B≠0 dan (AB)⁻¹=B⁻¹A⁻¹.",
             "Rumus & prosedur": "Gabungkan determinan nonzero dan invers produk.",
             "Contoh & latihan": "Tuliskan invers AB dengan urutan benar.",
-            "Batas & asumsi": "Matriks persegi berukuran tetap atas Q; tanpa teori representasi.",
-            "Keterkaitan": "Memakai Bab 11A (Matriks invertibel); hasil ketertutupan gl2 menyiapkan Bab 11C (Identitas dan invers eksplisit)."
+            "Batas & asumsi": "Matriks persegi sama ukuran atas field Q; tidak berlaku dengan mengizinkan faktor singular.",
+            "Keterkaitan": "Alat: B12-04D dan B12-11A. Menyiapkan paket grup matriks B12-11C; sifat determinan tidak dibuktikan ulang."
           }
         },
         {
@@ -1335,13 +1335,13 @@
           ],
           "source_line": 65,
           "brief": {
-            "Tujuan": "Pembaca mampu memeriksa aksioma matriks pada pembahasan identitas dan invers eksplisit.",
-            "Poin bahasan": "• Identitas dan invers eksplisit; • A⁻¹=(det A)⁻¹[d,−b;−c,a]. Rujukan: R03-S01.",
-            "Definisi & notasi": "A⁻¹=(det A)⁻¹[d,−b;−c,a].",
+            "Tujuan": "Pembaca mampu memeriksa dua hasil kali invers [2,1;1,1] dan menjelaskan syarat determinan formula 2×2.",
+            "Poin bahasan": "• Menghitung kandidat invers; • Menguji dua produk identitas; • Memisahkan formula dan syaratnya. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk A=[a,b;c,d] atas Q dengan ad−bc≠0, A⁻¹=(ad−bc)⁻¹[d,−b;−c,a]; identitasnya I2.",
             "Rumus & prosedur": "Hitung dua produk identitas pada contoh.",
             "Contoh & latihan": "A=[2,1;1,1] mempunyai invers [1,−1;−1,2].",
-            "Batas & asumsi": "Matriks persegi berukuran tetap atas Q; tanpa teori representasi.",
-            "Keterkaitan": "Memakai Bab 11B (Ketertutupan GL2); hasil identitas dan invers eksplisit menyiapkan Bab 11D (Pasangan tidak komutatif)."
+            "Batas & asumsi": "Determinannya harus nonzero; semua unsur hasil berada di Q dan berukuran2×2.",
+            "Keterkaitan": "Alat: B12-03D, B12-04A dan B12-11A. Menyiapkan contoh persamaan matriks B12-18A; metode matriks rinci milik Buku 08."
           }
         },
         {
@@ -1352,13 +1352,13 @@
           ],
           "source_line": 66,
           "brief": {
-            "Tujuan": "Pembaca mampu menyediakan saksi nonabelian pada pembahasan pasangan tidak komutatif.",
-            "Poin bahasan": "• Pasangan tidak komutatif; • AB≠BA. Rujukan: R03-S01.",
-            "Definisi & notasi": "AB≠BA.",
+            "Tujuan": "Pembaca mampu menyatakan GL2(Q) nonabelian setelah memperoleh dua produk berbeda dari matriks shear A dan B.",
+            "Poin bahasan": "• Memilih anggota yang sah; • Menghitung dua urutan; • Menggunakan satu saksi untuk penolakan universal. Rujukan: R03-S01.",
+            "Definisi & notasi": "Grup G nonabelian iff ada a,b∈G dengan ab≠ba; untuk matriks, ketidaksamaan satu entri cukup membedakan hasil.",
             "Rumus & prosedur": "Kalikan A=[1,1;0,1], B=[1,0;1,1] dalam dua urutan.",
             "Contoh & latihan": "Bandingkan entri diagonal hasil kedua produk.",
-            "Batas & asumsi": "Matriks persegi berukuran tetap atas Q; tanpa teori representasi.",
-            "Keterkaitan": "Memakai Bab 11C (Identitas dan invers eksplisit); hasil pasangan tidak komutatif menyiapkan Bab 11E (Subkeluarga determinan satu)."
+            "Batas & asumsi": "Kedua matriks harus invertibel; tidak memakai satu pasangan commute untuk menyimpulkan abelian.",
+            "Keterkaitan": "Alat: B12-02B, B12-05D dan B12-11A. Menyiapkan diagnosis pertukaran faktor B12-18A; tidak mengklasifikasi GL2."
           }
         },
         {
@@ -1369,13 +1369,13 @@
           ],
           "source_line": 67,
           "brief": {
-            "Tujuan": "Pembaca mampu mengidentifikasi contoh subgroup pada pembahasan subkeluarga determinan satu.",
-            "Poin bahasan": "• Subkeluarga determinan satu; • SL2(Q). Rujukan: R03-S01.",
-            "Definisi & notasi": "SL2(Q).",
+            "Tujuan": "Pembaca mampu membuktikan matriks determinan satu membentuk subkeluarga tertutup yang memuat identitas dan invers.",
+            "Poin bahasan": "• Menguji determinan produk; • Menghitung determinan inverse; • Menjaga ukuran domain. Rujukan: R03-S01.",
+            "Definisi & notasi": "SL2(Q)={A∈GL2(Q):det A=1}; bagi semua A,B di dalamnya, det(AB)=1 dan det(A⁻¹)=1.",
             "Rumus & prosedur": "Gunakan determinan produk dan invers tanpa peta homomorfisme.",
             "Contoh & latihan": "A=[1,1;0,1] berada dalam SL2(Q).",
-            "Batas & asumsi": "Matriks persegi berukuran tetap atas Q; tanpa teori representasi.",
-            "Keterkaitan": "Memakai Bab 11D (Pasangan tidak komutatif); hasil subkeluarga determinan satu menyiapkan Bab 12 (Uji subgrup dan syarat tak kosong)."
+            "Batas & asumsi": "Pada tahap ini bukti langsung; istilah kernel dan homomorfisme determinan ditunda Buku 14.",
+            "Keterkaitan": "Alat: B12-11B–C dan B12-05A. Menyiapkan B12-12A sebagai contoh subgroup; bukan teori linear representation."
           }
         }
       ]
@@ -1389,11 +1389,11 @@
       "metadata": {
         "fokus": "Uji subgrup dan syarat tak kosong",
         "capaian": [
-          "Pembaca mampu memisahkan sifat warisan pada pembahasan definisi subgrup.",
-          "Pembaca mampu membuktikan kriteria subgrup pada pembahasan uji dua unsur.",
-          "Pembaca mampu menjelaskan peran eksistensi pada pembahasan kegagalan himpunan kosong.",
-          "Pembaca mampu menurunkan uji hingga pada pembahasan subgrup hingga tertutup produk.",
-          "Pembaca mampu membangun tandingan uji lemah pada pembahasan tertutup produk pada himpunan tak hingga."
+          "Pembaca mampu menguji H sebagai grup dengan operasi yang diwarisi dari G serta memisahkan sifat yang perlu diperiksa ulang.",
+          "Pembaca mampu membuktikan H≤G iff H nonempty dan xy⁻¹∈H untuk semua x,y∈H, termasuk langkah memperoleh identitas.",
+          "Pembaca mampu menunjukkan kondisi universal pada pasangan unsur kosong benar secara vakum tetapi gagal menyediakan identitas.",
+          "Pembaca mampu menurunkan keberadaan identitas dan invers dari kehinggaan H nonempty yang tertutup produk.",
+          "Pembaca mampu menolak bilangan positif sebagai subgroup Z dengan menunjukkan invers atau identitas yang hilang meski tambah tertutup."
         ],
         "batas": "G sudah grup; teori normalitas ditunda Buku 14."
       },
@@ -1406,13 +1406,13 @@
           ],
           "source_line": 69,
           "brief": {
-            "Tujuan": "Pembaca mampu memisahkan sifat warisan pada pembahasan definisi subgrup.",
-            "Poin bahasan": "• Definisi subgrup; • H≤G. Rujukan: R03-S01.",
-            "Definisi & notasi": "H≤G.",
+            "Tujuan": "Pembaca mampu menguji H sebagai grup dengan operasi yang diwarisi dari G serta memisahkan sifat yang perlu diperiksa ulang.",
+            "Poin bahasan": "• Membatasi operasi induk; • Mengidentifikasi sifat warisan; • Memastikan identitas dan inverse di H. Rujukan: R03-S01.",
+            "Definisi & notasi": "H≤G berarti H⊆G dan H sendiri grup dengan operasi G yang dibatasi; G sudah grup dan H nonempty.",
             "Rumus & prosedur": "Tentukan operasi terbatas, identitas dan invers di H.",
             "Contoh & latihan": "2Z di Z dengan tambah.",
-            "Batas & asumsi": "G sudah grup; teori normalitas ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 11 (Grup matriks sebagai model nonkomutatif); hasil definisi subgrup menyiapkan Bab 12B (Uji dua unsur)."
+            "Batas & asumsi": "Asosiativitas diwarisi, tetapi ketertutupan dan inverse dalam H masih harus dibuktikan.",
+            "Keterkaitan": "Alat: B12-05A dan B12-09D. Menyiapkan B12-12B; normalitas dimiliki Buku 14."
           }
         },
         {
@@ -1423,13 +1423,13 @@
           ],
           "source_line": 70,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan kriteria subgrup pada pembahasan uji dua unsur.",
-            "Poin bahasan": "• Uji dua unsur; • H≠∅ dan xy⁻¹∈H. Rujukan: R03-S01.",
-            "Definisi & notasi": "H≠∅ dan xy⁻¹∈H.",
+            "Tujuan": "Pembaca mampu membuktikan H≤G iff H nonempty dan xy⁻¹∈H untuk semua x,y∈H, termasuk langkah memperoleh identitas.",
+            "Poin bahasan": "• Memperoleh e dari x=y; • Memperoleh inverse dari e dan y; • Memperoleh produk melalui inverse. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk G grup dan H⊆G, uji dua unsur ialah H≠∅ serta untuk semua x,y∈H, xy⁻¹∈H; dalam notasi aditif dipakai x−y.",
             "Rumus & prosedur": "Ambil x=y untuk identitas, lalu invers dan produk.",
             "Contoh & latihan": "Uji {0,4,8} dalam Z12 memakai selisih.",
-            "Batas & asumsi": "G sudah grup; teori normalitas ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 12A (Definisi subgrup); hasil uji dua unsur menyiapkan Bab 12C (Kegagalan himpunan kosong)."
+            "Batas & asumsi": "Tidak menghapus nonempty dan tidak mengganti uji dengan produk saja pada domain infinite.",
+            "Keterkaitan": "Alat: B12-04A dan B12-12A. Menyiapkan irisan B12-13A serta kernel di Buku 14."
           }
         },
         {
@@ -1440,13 +1440,13 @@
           ],
           "source_line": 71,
           "brief": {
-            "Tujuan": "Pembaca mampu menjelaskan peran eksistensi pada pembahasan kegagalan himpunan kosong.",
-            "Poin bahasan": "• Kegagalan himpunan kosong; • ∅ bukan subgrup. Rujukan: R03-S01.",
-            "Definisi & notasi": "∅ bukan subgrup.",
+            "Tujuan": "Pembaca mampu menunjukkan kondisi universal pada pasangan unsur kosong benar secara vakum tetapi gagal menyediakan identitas.",
+            "Poin bahasan": "• Membedakan universal dan eksistensi; • Menguji keanggotaan identitas; • Menolak uji tanpa nonempty. Rujukan: R03-S01.",
+            "Definisi & notasi": "Untuk H=∅ tidak ada pasangan x,y∈H, sehingga pernyataan universal tentang xy⁻¹ benar secara vakum; namun e∉H untuk identitas G.",
             "Rumus & prosedur": "Tunjukkan kondisi universal bisa benar tanpa identitas.",
             "Contoh & latihan": "Apakah setiap pasangan unsur ∅ memenuhi uji?",
-            "Batas & asumsi": "G sudah grup; teori normalitas ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 12B (Uji dua unsur); hasil kegagalan himpunan kosong menyiapkan Bab 12D (Subgrup hingga tertutup produk)."
+            "Batas & asumsi": "G grup nonempty; ∅ tidak diperlakukan grup trivial.",
+            "Keterkaitan": "Alat: B12-05E dan B12-12B. Menyiapkan penggunaan uji irisan B12-13B; logika kuantor hanya prasyarat, bukan kursus baru."
           }
         },
         {
@@ -1457,13 +1457,13 @@
           ],
           "source_line": 72,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan uji hingga pada pembahasan subgrup hingga tertutup produk.",
-            "Poin bahasan": "• Subgrup hingga tertutup produk; • H finite, nonempty, HH⊆H. Rujukan: R03-S01.",
-            "Definisi & notasi": "H finite, nonempty, HH⊆H.",
+            "Tujuan": "Pembaca mampu menurunkan keberadaan identitas dan invers dari kehinggaan H nonempty yang tertutup produk.",
+            "Poin bahasan": "• Mengulang pangkat unsur; • Menemukan dua pangkat sama; • Mendapatkan inverse melalui periode. Rujukan: R03-S01.",
+            "Definisi & notasi": "Jika H⊆G grup, H finite nonempty dan untuk semua x,y∈H, xy∈H, maka setiap h∈H mempunyai periode positif dan inverse di H.",
             "Rumus & prosedur": "Gunakan pengulangan pangkat untuk mendapatkan identitas dan invers.",
             "Contoh & latihan": "Periksa {1,3} dalam U(8).",
-            "Batas & asumsi": "G sudah grup; teori normalitas ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 12C (Kegagalan himpunan kosong); hasil subgrup hingga tertutup produk menyiapkan Bab 12E (Tertutup produk pada himpunan tak hingga)."
+            "Batas & asumsi": "Kehinggaan esensial; subgroup tidak disimpulkan dari closure produk saja pada set infinite.",
+            "Keterkaitan": "Alat: B12-05F, B12-08C dan B12-12A. Menyiapkan tandingan B12-12E; tidak memperluas criterion ke monoid arbitrary."
           }
         },
         {
@@ -1474,13 +1474,13 @@
           ],
           "source_line": 73,
           "brief": {
-            "Tujuan": "Pembaca mampu membangun tandingan uji lemah pada pembahasan tertutup produk pada himpunan tak hingga.",
-            "Poin bahasan": "• Tertutup produk pada himpunan tak hingga; • Z positif di Z. Rujukan: R03-S01.",
-            "Definisi & notasi": "Z positif di Z.",
+            "Tujuan": "Pembaca mampu menolak bilangan positif sebagai subgroup Z dengan menunjukkan invers atau identitas yang hilang meski tambah tertutup.",
+            "Poin bahasan": "• Memilih domain infinite; • Memeriksa closure produk aditif; • Menunjukkan aksioma yang tidak mengikuti. Rujukan: R03-S01.",
+            "Definisi & notasi": "Z positif tertutup terhadap tambah: untuk semua x,y>0 berlaku x+y>0; tetapi 0 dan −x bukan anggota.",
             "Rumus & prosedur": "Periksa tambah tertutup tetapi invers tidak tersedia.",
             "Contoh & latihan": "Mengapa bilangan positif bukan subgrup Z?",
-            "Batas & asumsi": "G sudah grup; teori normalitas ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 12D (Subgrup hingga tertutup produk); hasil tertutup produk pada himpunan tak hingga menyiapkan Bab 13 (Irisan dan subgrup yang dibangkitkan)."
+            "Batas & asumsi": "Induk (Z,+) grup; kehinggaan pada B12-12D tidak dipenuhi.",
+            "Keterkaitan": "Alat: B12-03E, B12-05B dan B12-12D. Menyiapkan kewaspadaan asumsi pada B12-17A; teori monoid tetap Buku 28."
           }
         }
       ]
@@ -1495,11 +1495,11 @@
       "metadata": {
         "fokus": "Irisan dan subgrup yang dibangkitkan",
         "capaian": [
-          "Pembaca mampu membuktikan pelestarian uji pada pembahasan irisan dua subgrup.",
-          "Pembaca mampu memperluas argumen irisan pada pembahasan irisan keluarga subgrup.",
-          "Pembaca mampu menemukan pelanggaran closure pada pembahasan gabungan dapat gagal.",
-          "Pembaca mampu menurunkan sifat minimal pada pembahasan subgrup dibangkitkan himpunan.",
-          "Pembaca mampu mendeskripsikan anggota pembangkitan pada pembahasan kata dalam generator dan invers."
+          "Pembaca mampu membuktikan H∩K subgroup melalui uji dua unsur dan menjelaskan mengapa intersection nonempty.",
+          "Pembaca mampu memperluas bukti intersection ke keluarga nonempty subgroup dengan memakai identitas induk yang sama.",
+          "Pembaca mampu menggugurkan closure 2Z∪3Z dengan pasangan2 dan3 yang jumlahnya5.",
+          "Pembaca mampu membuktikan intersection semua subgroup pemuat S memberi subgroup terkecil yang memuat S.",
+          "Pembaca mampu menyamakan definisi intersection dengan seluruh kata berhingga pada anggota S beserta inversnya."
         ],
         "batas": "Klasifikasi subgrup siklik terperinci tetap Buku 13."
       },
@@ -1513,13 +1513,13 @@
           ],
           "source_line": 75,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan pelestarian uji pada pembahasan irisan dua subgrup.",
-            "Poin bahasan": "• Irisan dua subgrup; • H∩K≤G. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "H∩K≤G.",
+            "Tujuan": "Pembaca mampu membuktikan H∩K subgroup melalui uji dua unsur dan menjelaskan mengapa intersection nonempty.",
+            "Poin bahasan": "• Memakai identitas bersama; • Membatasi uji ke dua set; • Membuktikan membership hasil di keduanya. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk H,K≤G, H∩K={g∈G:g∈H dan g∈K}; e berada dalamnya dan xy⁻¹ berada dalamnya bagi semua x,y di intersection.",
             "Rumus & prosedur": "Gunakan identitas bersama dan closure selisih/produk invers.",
             "Contoh & latihan": "2Z∩3Z=6Z.",
-            "Batas & asumsi": "Klasifikasi subgrup siklik terperinci tetap Buku 13.",
-            "Keterkaitan": "Memakai Bab 12 (Uji subgrup dan syarat tak kosong); hasil irisan dua subgrup menyiapkan Bab 13B (Irisan keluarga subgrup)."
+            "Batas & asumsi": "Kedua subgroup berasal dari grup induk yang sama; tidak perlu normal.",
+            "Keterkaitan": "Alat: B12-12B dan B12-03B. Menyiapkan B12-13B serta intersection kernel pada Buku 14."
           }
         },
         {
@@ -1531,13 +1531,13 @@
           ],
           "source_line": 76,
           "brief": {
-            "Tujuan": "Pembaca mampu memperluas argumen irisan pada pembahasan irisan keluarga subgrup.",
-            "Poin bahasan": "• Irisan keluarga subgrup; • ∩H_i. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "∩H_i.",
+            "Tujuan": "Pembaca mampu memperluas bukti intersection ke keluarga nonempty subgroup dengan memakai identitas induk yang sama.",
+            "Poin bahasan": "• Menetapkan indeks keluarga; • Menguji membership universal; • Memisahkan unsur dan indeks. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk keluarga nonempty (H_i)_(i∈I) dengan semua H_i≤G, intersection terdiri atas g yang memenuhi g∈H_i untuk semua i∈I.",
             "Rumus & prosedur": "Tetapkan keluarga nonempty dan pakai uji subgrup.",
             "Contoh & latihan": "Irisan subgrup yang semuanya memuat a juga memuat a.",
-            "Batas & asumsi": "Klasifikasi subgrup siklik terperinci tetap Buku 13.",
-            "Keterkaitan": "Memakai Bab 13A (Irisan dua subgrup); hasil irisan keluarga subgrup menyiapkan Bab 13C (Gabungan dapat gagal)."
+            "Batas & asumsi": "Keluarga diindeks dapat infinite; setiap H_i subgroup dari G yang sama dan e menjamin intersection nonempty.",
+            "Keterkaitan": "Alat: B12-12B dan B12-13A. Menyiapkan definisi pembangkitan B12-13D; tidak mengembangkan teori kisi umum."
           }
         },
         {
@@ -1549,13 +1549,13 @@
           ],
           "source_line": 77,
           "brief": {
-            "Tujuan": "Pembaca mampu menemukan pelanggaran closure pada pembahasan gabungan dapat gagal.",
-            "Poin bahasan": "• Gabungan dapat gagal; • H∪K. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "H∪K.",
+            "Tujuan": "Pembaca mampu menggugurkan closure 2Z∪3Z dengan pasangan2 dan3 yang jumlahnya5.",
+            "Poin bahasan": "• Memilih unsur dari dua bagian; • Menghitung operasi silang; • Menolak union sebagai subgroup umum. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Untuk H,K≤G, union H∪K memuat unsur yang berada minimal satu set, tetapi closure membutuhkan xy⁻¹∈H∪K untuk setiap pasangan dalam union.",
             "Rumus & prosedur": "Pilih satu unsur dari masing-masing subgrup.",
             "Contoh & latihan": "2Z∪3Z tidak memuat 2+3.",
-            "Batas & asumsi": "Klasifikasi subgrup siklik terperinci tetap Buku 13.",
-            "Keterkaitan": "Memakai Bab 13B (Irisan keluarga subgrup); hasil gabungan dapat gagal menyiapkan Bab 13D (Subgrup dibangkitkan himpunan)."
+            "Batas & asumsi": "Contoh di Z aditif; intersection dan union tidak dipertukarkan.",
+            "Keterkaitan": "Alat: B12-12B dan B12-13A. Menyiapkan B12-13D dan criterion union bersyarat B12-18D."
           }
         },
         {
@@ -1567,13 +1567,13 @@
           ],
           "source_line": 78,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan sifat minimal pada pembahasan subgrup dibangkitkan himpunan.",
-            "Poin bahasan": "• Subgrup dibangkitkan himpunan; • ⟨S⟩ sebagai irisan semua subgrup pemuat S. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "⟨S⟩ sebagai irisan semua subgrup pemuat S.",
+            "Tujuan": "Pembaca mampu membuktikan intersection semua subgroup pemuat S memberi subgroup terkecil yang memuat S.",
+            "Poin bahasan": "• Membuktikan keluarga pemuat tersedia; • Memeriksa containment S; • Menunjukkan sifat minimal. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Bagi S⊆G grup, ⟨S⟩=intersection semua H≤G dengan S⊆H; keluarga itu memuat G sehingga nonempty.",
             "Rumus & prosedur": "Buktikan mengandung S dan terkandung dalam setiap subgrup pemuat S.",
             "Contoh & latihan": "Pada Z, ⟨2,3⟩=Z melalui 3−2=1.",
-            "Batas & asumsi": "Klasifikasi subgrup siklik terperinci tetap Buku 13.",
-            "Keterkaitan": "Memakai Bab 13C (Gabungan dapat gagal); hasil subgrup dibangkitkan himpunan menyiapkan Bab 13E (Kata dalam generator dan invers)."
+            "Batas & asumsi": "Terkecil terhadap inklusi, bukan terhadap nilai unsur; S sendiri boleh kosong.",
+            "Keterkaitan": "Alat: B12-13B dan B12-12A. Menyiapkan B12-13E; klasifikasi subgroup cyclic milik Buku 13."
           }
         },
         {
@@ -1585,13 +1585,13 @@
           ],
           "source_line": 79,
           "brief": {
-            "Tujuan": "Pembaca mampu mendeskripsikan anggota pembangkitan pada pembahasan kata dalam generator dan invers.",
-            "Poin bahasan": "• Kata dalam generator dan invers; • s1^ε1…sr^εr. Rujukan: R03-S01, R03-S03.",
-            "Definisi & notasi": "s1^ε1…sr^εr.",
+            "Tujuan": "Pembaca mampu menyamakan definisi intersection dengan seluruh kata berhingga pada anggota S beserta inversnya.",
+            "Poin bahasan": "• Membangun kata yang tertutup produk; • Memasukkan inverse dan kata kosong; • Membuktikan dua containment. Rujukan: R03-S01, R03-S03.",
+            "Definisi & notasi": "Kata pada S berbentuk s1^ε1…sr^εr, r≥0, s_i∈S dan ε_i∈{1,−1}; r=0 menyatakan e.",
             "Rumus & prosedur": "Hubungkan kata berhingga dengan definisi irisan.",
             "Contoh & latihan": "Dalam grup, ⟨a,b⟩ harus mengandung aba⁻¹.",
-            "Batas & asumsi": "Klasifikasi subgrup siklik terperinci tetap Buku 13.",
-            "Keterkaitan": "Memakai Bab 13D (Subgrup dibangkitkan himpunan); hasil kata dalam generator dan invers menyiapkan Bab 14 (Koset kiri dan koset kanan)."
+            "Batas & asumsi": "G grup; kata berhingga dan urutan faktor tetap, tidak menganggap commute.",
+            "Keterkaitan": "Alat: B12-02D, B12-04E dan B12-13D. Menyiapkan penggunaan ⟨a⟩ pada B12-17B serta Buku 13."
           }
         }
       ]
@@ -1605,11 +1605,11 @@
       "metadata": {
         "fokus": "Koset kiri dan koset kanan",
         "capaian": [
-          "Pembaca mampu menghitung translasi kiri pada pembahasan definisi koset kiri.",
-          "Pembaca mampu menghitung translasi kanan pada pembahasan definisi koset kanan.",
-          "Pembaca mampu membuktikan kriteria anggota pada pembahasan kapan koset sama dengan subgrup.",
-          "Pembaca mampu menguji identitas koset pada pembahasan koset bukan subgrup pada umumnya.",
-          "Pembaca mampu menurunkan uji kesamaan pada pembahasan kesamaan koset lewat selisih."
+          "Pembaca mampu menghitung gH dengan mengalikan g dari kiri pada setiap anggota H serta membedakannya dari subgroup baru.",
+          "Pembaca mampu membedakan Hg dari gH melalui sisi faktor dan tidak menyimpulkan kesamaan tanpa syarat.",
+          "Pembaca mampu membuktikan gH=H iff g∈H dengan menangani dua arah containment.",
+          "Pembaca mampu menolak 1+2Z sebagai subgroup Z karena tidak mengandung0 dan membuktikan criterion umum e∈gH.",
+          "Pembaca mampu membuktikan gH=kH iff g⁻¹k∈H dan memakai criterion itu pada 1+H=5+H modulo12."
         ],
         "batas": "H≤G; normalitas tidak diperlukan untuk membentuk koset."
       },
@@ -1622,13 +1622,13 @@
           ],
           "source_line": 81,
           "brief": {
-            "Tujuan": "Pembaca mampu menghitung translasi kiri pada pembahasan definisi koset kiri.",
-            "Poin bahasan": "• Definisi koset kiri; • gH={gh:h∈H}. Rujukan: R03-S02.",
-            "Definisi & notasi": "gH={gh:h∈H}.",
+            "Tujuan": "Pembaca mampu menghitung gH dengan mengalikan g dari kiri pada setiap anggota H serta membedakannya dari subgroup baru.",
+            "Poin bahasan": "• Memilih sisi translasi; • Menyusun anggota koset; • Memeriksa bentuk wakil. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk H≤G dan g∈G, gH={gh:h∈H}; dalam notasi aditif ditulis g+H.",
             "Rumus & prosedur": "Kalikan semua anggota H oleh g pada sisi kiri.",
             "Contoh & latihan": "Di Z12, 1+{0,4,8}={1,5,9}.",
-            "Batas & asumsi": "H≤G; normalitas tidak diperlukan untuk membentuk koset.",
-            "Keterkaitan": "Memakai Bab 13 (Irisan dan subgrup yang dibangkitkan); hasil definisi koset kiri menyiapkan Bab 14B (Definisi koset kanan)."
+            "Batas & asumsi": "H subgroup dan g di induk; normalitas belum diperlukan dan belum ada operasi atas set koset.",
+            "Keterkaitan": "Alat: B12-12A dan B12-09D. Menyiapkan partisi B12-15A–B; quotient group dimiliki Buku 14."
           }
         },
         {
@@ -1639,13 +1639,13 @@
           ],
           "source_line": 82,
           "brief": {
-            "Tujuan": "Pembaca mampu menghitung translasi kanan pada pembahasan definisi koset kanan.",
-            "Poin bahasan": "• Definisi koset kanan; • Hg={hg:h∈H}. Rujukan: R03-S02.",
-            "Definisi & notasi": "Hg={hg:h∈H}.",
+            "Tujuan": "Pembaca mampu membedakan Hg dari gH melalui sisi faktor dan tidak menyimpulkan kesamaan tanpa syarat.",
+            "Poin bahasan": "• Menulis produk di sisi kanan; • Menjaga urutan nonkomutatif; • Membandingkan dua translasi. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk semua g∈G dan H≤G, Hg={hg:h∈H}; kesamaan Hg=gH adalah kondisi tambahan, bukan definisi koset.",
             "Rumus & prosedur": "Pertahankan urutan faktor pada tiap hasil.",
             "Contoh & latihan": "Tuliskan Hg dan gH secara simbolik tanpa menganggap sama.",
-            "Batas & asumsi": "H≤G; normalitas tidak diperlukan untuk membentuk koset.",
-            "Keterkaitan": "Memakai Bab 14A (Definisi koset kiri); hasil definisi koset kanan menyiapkan Bab 14C (Kapan koset sama dengan subgrup)."
+            "Batas & asumsi": "G tidak diasumsikan abelian; koset kanan tetap sah tanpa H normal.",
+            "Keterkaitan": "Alat: B12-02B, B12-12A dan B12-14A. Menyiapkan bijeksi sisi B12-16B; normalitas Buku 14."
           }
         },
         {
@@ -1656,13 +1656,13 @@
           ],
           "source_line": 83,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan kriteria anggota pada pembahasan kapan koset sama dengan subgrup.",
-            "Poin bahasan": "• Kapan koset sama dengan subgrup; • gH=H iff g∈H. Rujukan: R03-S02.",
-            "Definisi & notasi": "gH=H iff g∈H.",
+            "Tujuan": "Pembaca mampu membuktikan gH=H iff g∈H dengan menangani dua arah containment.",
+            "Poin bahasan": "• Menggunakan g=ge; • Memakai closure H; • Memakai inverse g ketika g anggota H. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk H≤G dan g∈G, gH=H ekuivalen g∈H; jika g∈H maka seluruh translasi tetap di H.",
             "Rumus & prosedur": "Gunakan g=ge dan closure H.",
             "Contoh & latihan": "Untuk H={0,4,8}, 4+H=H.",
-            "Batas & asumsi": "H≤G; normalitas tidak diperlukan untuk membentuk koset.",
-            "Keterkaitan": "Memakai Bab 14B (Definisi koset kanan); hasil kapan koset sama dengan subgrup menyiapkan Bab 14D (Koset bukan subgrup pada umumnya)."
+            "Batas & asumsi": "Tidak menganggap seluruh koset mengandung e; subgroup dan coset dibedakan.",
+            "Keterkaitan": "Alat: B12-03A, B12-12B dan B12-14A. Menyiapkan B12-14D serta kernel proyeksi Buku 14."
           }
         },
         {
@@ -1673,13 +1673,13 @@
           ],
           "source_line": 84,
           "brief": {
-            "Tujuan": "Pembaca mampu menguji identitas koset pada pembahasan koset bukan subgrup pada umumnya.",
-            "Poin bahasan": "• Koset bukan subgrup pada umumnya; • e∈gH iff g∈H. Rujukan: R03-S02.",
-            "Definisi & notasi": "e∈gH iff g∈H.",
+            "Tujuan": "Pembaca mampu menolak 1+2Z sebagai subgroup Z karena tidak mengandung0 dan membuktikan criterion umum e∈gH.",
+            "Poin bahasan": "• Menguji identitas pada koset; • Mengubah e=gh menjadi inverse; • Menyimpulkan kapan koset dapat menjadi subgroup. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk H≤G dan g∈G, e∈gH iff g∈H; koset yang merupakan subgroup harus sama H.",
             "Rumus & prosedur": "Jika e tidak berada di koset, hentikan uji subgrup.",
             "Contoh & latihan": "1+2Z tidak subgrup Z karena tidak memuat 0.",
-            "Batas & asumsi": "H≤G; normalitas tidak diperlukan untuk membentuk koset.",
-            "Keterkaitan": "Memakai Bab 14C (Kapan koset sama dengan subgrup); hasil koset bukan subgrup pada umumnya menyiapkan Bab 14E (Kesamaan koset lewat selisih)."
+            "Batas & asumsi": "Keanggotaan identitas adalah syarat perlu subgroup; contoh odd integers bukan subgroup meskipun merupakan kelas partisi.",
+            "Keterkaitan": "Alat: B12-12A dan B12-14C. Menyiapkan B12-15C serta batas quotient di Buku 14."
           }
         },
         {
@@ -1690,13 +1690,13 @@
           ],
           "source_line": 85,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan uji kesamaan pada pembahasan kesamaan koset lewat selisih.",
-            "Poin bahasan": "• Kesamaan koset lewat selisih; • gH=kH iff g⁻¹k∈H. Rujukan: R03-S02.",
-            "Definisi & notasi": "gH=kH iff g⁻¹k∈H.",
+            "Tujuan": "Pembaca mampu membuktikan gH=kH iff g⁻¹k∈H dan memakai criterion itu pada 1+H=5+H modulo12.",
+            "Poin bahasan": "• Menurunkan criterion dari wakil; • Membuktikan arah balik; • Mengganti enumerasi dengan uji membership. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk semua g,k∈G dan H≤G, gH=kH iff g⁻¹k∈H; criterion aditif memakai k−g∈H.",
             "Rumus & prosedur": "Buktikan kedua arah dengan representasi anggota H.",
             "Contoh & latihan": "Di Z12/H, 1+H=5+H.",
-            "Batas & asumsi": "H≤G; normalitas tidak diperlukan untuk membentuk koset.",
-            "Keterkaitan": "Memakai Bab 14D (Koset bukan subgrup pada umumnya); hasil kesamaan koset lewat selisih menyiapkan Bab 15 (Partisi koset dan bijeksi ukuran)."
+            "Batas & asumsi": "Urutan inverse harus konsisten; tidak mengasumsikan g⁻¹k=kg⁻¹.",
+            "Keterkaitan": "Alat: B12-06C dan B12-14C. Menyiapkan equivalence B12-15C dan fiber homomorfisme Buku 14."
           }
         }
       ]
@@ -1710,11 +1710,11 @@
       "metadata": {
         "fokus": "Partisi koset dan bijeksi ukuran",
         "capaian": [
-          "Pembaca mampu membuktikan penutupan union koset pada pembahasan setiap unsur masuk koset.",
-          "Pembaca mampu membuktikan disjointness pada pembahasan koset beririsan berarti sama.",
-          "Pembaca mampu memverifikasi tiga sifat pada pembahasan relasi ekuivalensi koset.",
-          "Pembaca mampu membuktikan kesamaan ukuran pada pembahasan bijeksi h ke gh.",
-          "Pembaca mampu menyusun seluruh kelas berbeda pada pembahasan daftar partisi hingga."
+          "Pembaca mampu membuktikan union koset kiri mencakup G dengan memakai g=ge untuk setiap anggota.",
+          "Pembaca mampu membuktikan dua koset yang beririsan harus identik dengan menuliskan satu anggota bersama.",
+          "Pembaca mampu memverifikasi refleksif, simetris dan transitif untuk g∼k iff g⁻¹k∈H tanpa memakai komutativitas.",
+          "Pembaca mampu membuktikan h↦gh adalah bijeksi H→gH dengan memberikan inverse x↦g⁻¹x.",
+          "Pembaca mampu menyusun empat koset H={0,4,8} di Z12 dan membuktikan tidak ada anggota terlewat atau terhitung dua kali."
         ],
         "batas": "H≤G; pernyataan kardinalitas numerik dibatasi grup hingga."
       },
@@ -1727,13 +1727,13 @@
           ],
           "source_line": 87,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan penutupan union koset pada pembahasan setiap unsur masuk koset.",
-            "Poin bahasan": "• Setiap unsur masuk koset; • g=ge∈gH. Rujukan: R03-S02.",
-            "Definisi & notasi": "g=ge∈gH.",
+            "Tujuan": "Pembaca mampu membuktikan union koset kiri mencakup G dengan memakai g=ge untuk setiap anggota.",
+            "Poin bahasan": "• Memilih koset bagi unsur arbitrary; • Menggunakan identitas H; • Membuktikan containment dua arah. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk H≤G, setiap g∈G berada dalam gH dan setiap anggota gH berada dalam G.",
             "Rumus & prosedur": "Gunakan identitas H untuk menemukan kelas tiap unsur.",
             "Contoh & latihan": "Tentukan koset pemuat 10 pada Z12 dengan H={0,4,8}.",
-            "Batas & asumsi": "H≤G; pernyataan kardinalitas numerik dibatasi grup hingga.",
-            "Keterkaitan": "Memakai Bab 14 (Koset kiri dan koset kanan); hasil setiap unsur masuk koset menyiapkan Bab 15B (Koset beririsan berarti sama)."
+            "Batas & asumsi": "Belum kehinggaan dan belum normalitas; cakupan union saja belum membuktikan partisi disjoint.",
+            "Keterkaitan": "Alat: B12-03A dan B12-14A. Menyiapkan B12-15B serta bukti Lagrange B12-17A."
           }
         },
         {
@@ -1744,13 +1744,13 @@
           ],
           "source_line": 88,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan disjointness pada pembahasan koset beririsan berarti sama.",
-            "Poin bahasan": "• Koset beririsan berarti sama; • gH∩kH≠∅ ⇒ gH=kH. Rujukan: R03-S02.",
-            "Definisi & notasi": "gH∩kH≠∅ ⇒ gH=kH.",
+            "Tujuan": "Pembaca mampu membuktikan dua koset yang beririsan harus identik dengan menuliskan satu anggota bersama.",
+            "Poin bahasan": "• Menyamakan dua wakil produk; • Menggunakan invers di H; • Membuktikan semua anggota saling termuat. Rujukan: R03-S02.",
+            "Definisi & notasi": "Bagi H≤G dan g,k∈G, jika ada x∈gH∩kH maka gH=kH; jika tidak ada maka intersection kosong.",
             "Rumus & prosedur": "Tulis x=gh1=kh2 dan eliminasi faktor H.",
             "Contoh & latihan": "Mengapa dua koset tidak bisa berbagi tepat satu anggota saja?",
-            "Batas & asumsi": "H≤G; pernyataan kardinalitas numerik dibatasi grup hingga.",
-            "Keterkaitan": "Memakai Bab 15A (Setiap unsur masuk koset); hasil koset beririsan berarti sama menyiapkan Bab 15C (Relasi ekuivalensi koset)."
+            "Batas & asumsi": "Tidak perlu H normal; satu saksi intersection cukup untuk equality seluruh koset.",
+            "Keterkaitan": "Alat: B12-04D, B12-14E dan B12-15A. Menyiapkan daftar partisi B12-15E dan Lagrange B12-17A."
           }
         },
         {
@@ -1761,13 +1761,13 @@
           ],
           "source_line": 89,
           "brief": {
-            "Tujuan": "Pembaca mampu memverifikasi tiga sifat pada pembahasan relasi ekuivalensi koset.",
-            "Poin bahasan": "• Relasi ekuivalensi koset; • g∼k iff g⁻¹k∈H. Rujukan: R03-S02.",
-            "Definisi & notasi": "g∼k iff g⁻¹k∈H.",
+            "Tujuan": "Pembaca mampu memverifikasi refleksif, simetris dan transitif untuk g∼k iff g⁻¹k∈H tanpa memakai komutativitas.",
+            "Poin bahasan": "• Memakai identitas untuk refleksif; • Membalik inverse untuk simetris; • Mengalikan dua hasil membership untuk transitif. Rujukan: R03-S02.",
+            "Definisi & notasi": "Pada G dengan H≤G, g∼k didefinisikan oleh g⁻¹k∈H untuk semua g,k∈G; kelas equivalence-nya adalah koset kiri.",
             "Rumus & prosedur": "Gunakan identitas, invers dan produk H.",
             "Contoh & latihan": "Buktikan transitivitas tanpa asumsi komutatif.",
-            "Batas & asumsi": "H≤G; pernyataan kardinalitas numerik dibatasi grup hingga.",
-            "Keterkaitan": "Memakai Bab 15B (Koset beririsan berarti sama); hasil relasi ekuivalensi koset menyiapkan Bab 15D (Bijeksi H ke gH)."
+            "Batas & asumsi": "H subgroup diperlukan untuk tiga sifat; relation tidak otomatis kompatibel dengan produk quotient.",
+            "Keterkaitan": "Alat: B12-12B dan B12-14E. Menyiapkan indeks B12-16A; kompatibilitas quotient Buku 14."
           }
         },
         {
@@ -1778,13 +1778,13 @@
           ],
           "source_line": 90,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan kesamaan ukuran pada pembahasan bijeksi h ke gh.",
-            "Poin bahasan": "• Bijeksi H ke gH; • h↦gh. Rujukan: R03-S02.",
-            "Definisi & notasi": "h↦gh.",
+            "Tujuan": "Pembaca mampu membuktikan h↦gh adalah bijeksi H→gH dengan memberikan inverse x↦g⁻¹x.",
+            "Poin bahasan": "• Menyatakan domain dan codomain; • Membuktikan dua komposisi identitas; • Memisahkan bijeksi dari homomorfisme. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk g∈G,H≤G, L_g:H→gH didefinisikan L_g(h)=gh dan L_g⁻¹(x)=g⁻¹x bagi semua x∈gH.",
             "Rumus & prosedur": "Tulis invers map x↦g⁻¹x dan buktikan dua komposisi.",
             "Contoh & latihan": "Jelaskan mengapa tiap koset H di Z12 berisi tiga unsur.",
-            "Batas & asumsi": "H≤G; pernyataan kardinalitas numerik dibatasi grup hingga.",
-            "Keterkaitan": "Memakai Bab 15C (Relasi ekuivalensi koset); hasil bijeksi h ke gh menyiapkan Bab 15E (Daftar partisi hingga)."
+            "Batas & asumsi": "Bijection berlaku tanpa finite atau normal; bukan klaim map ini homomorfisme antargrup.",
+            "Keterkaitan": "Alat: B12-06A dan B12-14A. Menyiapkan cardinality koset pada B12-17A; homomorfisme dimiliki Buku 14."
           }
         },
         {
@@ -1795,13 +1795,13 @@
           ],
           "source_line": 91,
           "brief": {
-            "Tujuan": "Pembaca mampu menyusun seluruh kelas berbeda pada pembahasan daftar partisi hingga.",
-            "Poin bahasan": "• Daftar partisi hingga; • Z12 dengan H={0,4,8}. Rujukan: R03-S02.",
-            "Definisi & notasi": "Z12 dengan H={0,4,8}.",
+            "Tujuan": "Pembaca mampu menyusun empat koset H={0,4,8} di Z12 dan membuktikan tidak ada anggota terlewat atau terhitung dua kali.",
+            "Poin bahasan": "• Memilih wakil belum terpakai; • Memeriksa ukuran tiap kelas; • Mencocokkan union dengan seluruh induk. Rujukan: R03-S02.",
+            "Definisi & notasi": "G=Z12 aditif,H={0,4,8}; koset r+H untuk r∈{0,1,2,3} merupakan seluruh kelas berbeda.",
             "Rumus & prosedur": "Pilih wakil terkecil yang belum terpakai.",
             "Contoh & latihan": "Empat koset dengan wakil 0,1,2,3 mencakup dua belas unsur.",
-            "Batas & asumsi": "H≤G; pernyataan kardinalitas numerik dibatasi grup hingga.",
-            "Keterkaitan": "Memakai Bab 15D (Bijeksi H ke gH); hasil daftar partisi hingga menyiapkan Bab 16 (Indeks dan rantai subgrup)."
+            "Batas & asumsi": "Enumeration finite pada modulus12; banyak wakil bukan banyak kelas dan operasi kelas belum diperkenalkan.",
+            "Keterkaitan": "Alat: B12-09D, B12-15B dan B12-15D. Menyiapkan B12-16A serta contoh theorem pertama Buku 14."
           }
         }
       ]
@@ -1815,11 +1815,11 @@
       "metadata": {
         "fokus": "Indeks dan rantai subgrup",
         "capaian": [
-          "Pembaca mampu menghitung indeks dari partisi pada pembahasan indeks subgrup.",
-          "Pembaca mampu membuktikan bijeksi sisi pada pembahasan koset kiri dan kanan sama banyak.",
-          "Pembaca mampu menurunkan rumus indeks pada pembahasan rantai finite k≤h≤g.",
-          "Pembaca mampu membedakan jumlah koset dan rasio integer pada pembahasan indeks tak hingga.",
-          "Pembaca mampu menyelesaikan data ukuran konsisten pada pembahasan rekonstruksi ukuran dari indeks."
+          "Pembaca mampu memperoleh indeks4 dari empat kelas Z12/H dan menjelaskan mengapa mengganti wakil tidak mengubah indeks.",
+          "Pembaca mampu membuktikan koset kiri dan kanan sama banyak melalui gH↦Hg⁻¹ serta memeriksa bebas wakil.",
+          "Pembaca mampu menurunkan [G:K]=[G:H][H:K] pada rantai finite dan menghitung indeks4,3,12 pada contoh Z24.",
+          "Pembaca mampu membuktikan [Z:{0}] infinite melalui koset singleton sambil membedakannya dari [Z:2Z]=2.",
+          "Pembaca mampu menyimpulkan card(G)=30 dari subgroup finite berukuran6 dan lima koset, dengan menyebut dua alasan penghitungan."
         ],
         "batas": "Tidak menafsirkan G/H sebagai grup hasil bagi."
       },
@@ -1832,13 +1832,13 @@
           ],
           "source_line": 93,
           "brief": {
-            "Tujuan": "Pembaca mampu menghitung indeks dari partisi pada pembahasan indeks subgrup.",
-            "Poin bahasan": "• Indeks subgrup; • [G:H]=jumlah koset kiri. Rujukan: R03-S02.",
-            "Definisi & notasi": "[G:H]=jumlah koset kiri.",
+            "Tujuan": "Pembaca mampu memperoleh indeks4 dari empat kelas Z12/H dan menjelaskan mengapa mengganti wakil tidak mengubah indeks.",
+            "Poin bahasan": "• Mencacah kelas berbeda; • Menghapus duplikasi wakil; • Membedakan ukuran subgroup dan indeks. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk H≤G, [G:H] adalah cardinality set koset kiri {gH:g∈G}; ia bisa finite atau infinite.",
             "Rumus & prosedur": "Baca jumlah kelas, bukan jumlah wakil yang mungkin.",
             "Contoh & latihan": "[Z12:{0,4,8}]=4.",
-            "Batas & asumsi": "Tidak menafsirkan G/H sebagai grup hasil bagi.",
-            "Keterkaitan": "Memakai Bab 15 (Partisi koset dan bijeksi ukuran); hasil indeks subgrup menyiapkan Bab 16B (Koset kiri dan kanan sama banyak)."
+            "Batas & asumsi": "Bentuk rasio integer belum dipakai sebelum kehinggaan dibuktikan; G/H dibaca set koset, bukan grup.",
+            "Keterkaitan": "Alat: B12-15C–E. Menyiapkan B12-17A dan orbit–stabilizer Buku 15."
           }
         },
         {
@@ -1849,13 +1849,13 @@
           ],
           "source_line": 94,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan bijeksi sisi pada pembahasan koset kiri dan kanan sama banyak.",
-            "Poin bahasan": "• Koset kiri dan kanan sama banyak; • gH↦Hg⁻¹. Rujukan: R03-S02.",
-            "Definisi & notasi": "gH↦Hg⁻¹.",
+            "Tujuan": "Pembaca mampu membuktikan koset kiri dan kanan sama banyak melalui gH↦Hg⁻¹ serta memeriksa bebas wakil.",
+            "Poin bahasan": "• Mengambil inverse seluruh koset; • Memverifikasi perubahan wakil; • Menulis inverse map. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk H≤G, inversion memberi bijeksi set koset kiri ke kanan karena (gH)⁻¹=Hg⁻¹ untuk setiap g∈G.",
             "Rumus & prosedur": "Periksa bebas wakil dan map invers.",
             "Contoh & latihan": "Jelaskan mengapa jumlah kedua jenis koset sama meski himpunannya berbeda.",
-            "Batas & asumsi": "Tidak menafsirkan G/H sebagai grup hasil bagi.",
-            "Keterkaitan": "Memakai Bab 16A (Indeks subgrup); hasil koset kiri dan kanan sama banyak menyiapkan Bab 16C (Rantai finite K≤H≤G)."
+            "Batas & asumsi": "Tidak mengklaim pasangan koset yang bersesuaian identik sebagai subset; H tidak perlu normal.",
+            "Keterkaitan": "Alat: B12-04D dan B12-14E. Menyiapkan pemakaian indeks tanpa pilihan sisi; quotient group tetap Buku 14."
           }
         },
         {
@@ -1866,13 +1866,13 @@
           ],
           "source_line": 95,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan rumus indeks pada pembahasan rantai finite k≤h≤g.",
-            "Poin bahasan": "• Rantai finite K≤H≤G; • [G:K]=[G:H][H:K]. Rujukan: R03-S02.",
-            "Definisi & notasi": "[G:K]=[G:H][H:K].",
+            "Tujuan": "Pembaca mampu menurunkan [G:K]=[G:H][H:K] pada rantai finite dan menghitung indeks4,3,12 pada contoh Z24.",
+            "Poin bahasan": "• Mempartisi coset H lebih lanjut; • Mengalikan banyak kelas; • Memeriksa arah rantai. Rujukan: R03-S02.",
+            "Definisi & notasi": "Jika K≤H≤G dan indeks yang dipakai finite, setiap koset H terurai menjadi [H:K] koset K; akibatnya indeks berlipat.",
             "Rumus & prosedur": "Partisi tiap koset H menjadi translasi koset K.",
             "Contoh & latihan": "G=Z24,H=⟨4⟩,K=⟨12⟩ memberi indeks 4,3,12.",
-            "Batas & asumsi": "Tidak menafsirkan G/H sebagai grup hasil bagi.",
-            "Keterkaitan": "Memakai Bab 16B (Koset kiri dan kanan sama banyak); hasil rantai finite k≤h≤g menyiapkan Bab 16D (Indeks tak hingga)."
+            "Batas & asumsi": "Rantai containment wajib; contoh G finite Z24,H=⟨4⟩,K=⟨12⟩.",
+            "Keterkaitan": "Alat: B12-15B–D dan B12-16A. Menyiapkan perbandingan ukuran B12-16E dan quotient bertingkat Buku 14."
           }
         },
         {
@@ -1883,13 +1883,13 @@
           ],
           "source_line": 96,
           "brief": {
-            "Tujuan": "Pembaca mampu membedakan jumlah koset dan rasio integer pada pembahasan indeks tak hingga.",
-            "Poin bahasan": "• Indeks tak hingga; • [Z:{0}]=∞. Rujukan: R03-S02.",
-            "Definisi & notasi": "[Z:{0}]=∞.",
+            "Tujuan": "Pembaca mampu membuktikan [Z:{0}] infinite melalui koset singleton sambil membedakannya dari [Z:2Z]=2.",
+            "Poin bahasan": "• Menyusun kelas singleton; • Membuktikan banyak kelas tak terbatas; • Menolak rasio infinity informal. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk subgroup {0} dalam Z aditif, g+{0}={g} bagi semua g∈Z; untuk 2Z hanya ada kelas genap dan ganjil.",
             "Rumus & prosedur": "Daftar kelas singleton untuk menunjukkan ketakhinggaan.",
             "Contoh & latihan": "Bandingkan [Z:2Z]=2 dan [Z:{0}].",
-            "Batas & asumsi": "Tidak menafsirkan G/H sebagai grup hasil bagi.",
-            "Keterkaitan": "Memakai Bab 16C (Rantai finite K≤H≤G); hasil indeks tak hingga menyiapkan Bab 16E (Rekonstruksi ukuran dari indeks)."
+            "Batas & asumsi": "Z infinite; simbol ∞ tidak dibagi atau dibatalkan seperti integer pada rumus Lagrange.",
+            "Keterkaitan": "Alat: B12-05F, B12-14A dan B12-16A. Menyiapkan batas finite B12-17A; bukan teori kardinal infinite."
           }
         },
         {
@@ -1900,13 +1900,13 @@
           ],
           "source_line": 97,
           "brief": {
-            "Tujuan": "Pembaca mampu menyelesaikan data ukuran konsisten pada pembahasan rekonstruksi ukuran dari indeks.",
-            "Poin bahasan": "• Rekonstruksi ukuran dari indeks; • Ukuran G=[G:H] kali ukuran H. Rujukan: R03-S02.",
-            "Definisi & notasi": "Ukuran G=[G:H] kali ukuran H.",
+            "Tujuan": "Pembaca mampu menyimpulkan card(G)=30 dari subgroup finite berukuran6 dan lima koset, dengan menyebut dua alasan penghitungan.",
+            "Poin bahasan": "• Memastikan kelas disjoint; • Memakai bijeksi ukuran; • Mengalikan banyak kelas dengan ukuran kelas. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk H≤G dengan H finite dan [G:H] finite, card(G)=[G:H]card(H).",
             "Rumus & prosedur": "Tetapkan finiteness lalu hitung besaran yang hilang.",
             "Contoh & latihan": "Jika card(H)=6 dan indeks 5, card(G)=30.",
-            "Batas & asumsi": "Tidak menafsirkan G/H sebagai grup hasil bagi.",
-            "Keterkaitan": "Memakai Bab 16D (Indeks tak hingga); hasil rekonstruksi ukuran dari indeks menyiapkan Bab 17 (Teorema Lagrange dan akibat langsung)."
+            "Batas & asumsi": "Keberadaan H dan data indeks diasumsikan sah; tidak membangun grup hanya dari dua angka.",
+            "Keterkaitan": "Alat: B12-15B–D dan B12-16A. Menyiapkan theorem B12-17A; klasifikasi grup orde30 Buku 16."
           }
         }
       ]
@@ -1920,11 +1920,11 @@
       "metadata": {
         "fokus": "Teorema Lagrange dan akibat langsung",
         "capaian": [
-          "Pembaca mampu menyusun bukti partisi pada pembahasan bukti lagrange.",
-          "Pembaca mampu menerapkan Lagrange pada satu unsur pada pembahasan orde unsur membagi orde grup.",
-          "Pembaca mampu menurunkan akibat eksponen pada pembahasan pangkat universal grup hingga.",
-          "Pembaca mampu membuktikan sifat prime-order pada pembahasan grup berorde prima.",
-          "Pembaca mampu menilai kekuatan teorema pada pembahasan syarat perlu bukan cukup."
+          "Pembaca mampu membuktikan Lagrange dengan menyatukan partisi koset dan bijeksi ukuran, sehingga card(H) membagi card(G).",
+          "Pembaca mampu menerapkan Lagrange pada ⟨a⟩ dan menolak kemungkinan unsur orde4 dalam grup orde15.",
+          "Pembaca mampu menurunkan a^card(G)=e bagi setiap a dalam grup finite tanpa menganggap card(G) sebagai orde minimum.",
+          "Pembaca mampu membuktikan setiap unsur nonidentitas pada grup orde prima p membangkitkan seluruh grup.",
+          "Pembaca mampu membedakan kesimpulan divisibility dari klaim existence subgroup dan mengenali A4 sebagai kandidat penguji converse."
         ],
         "batas": "G hingga; homomorfisme dan quotient ditunda Buku 14."
       },
@@ -1937,13 +1937,13 @@
           ],
           "source_line": 99,
           "brief": {
-            "Tujuan": "Pembaca mampu menyusun bukti partisi pada pembahasan bukti lagrange.",
-            "Poin bahasan": "• Bukti Lagrange; • card(G)=[G:H]card(H). Rujukan: R03-S02.",
-            "Definisi & notasi": "card(G)=[G:H]card(H).",
+            "Tujuan": "Pembaca mampu membuktikan Lagrange dengan menyatukan partisi koset dan bijeksi ukuran, sehingga card(H) membagi card(G).",
+            "Poin bahasan": "• Menggunakan union disjoint; • Membuktikan ukuran kelas seragam; • Menurunkan divisibility integer. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk G grup finite dan H≤G, card(G)=[G:H]card(H); karena indeks integer positif, card(H) membagi card(G).",
             "Rumus & prosedur": "Gabungkan koset disjoint dan bijeksi ukuran dari bab terdahulu.",
             "Contoh & latihan": "Tulis alasan card(H) membagi card(G) tanpa menghitung tiap unsur.",
-            "Batas & asumsi": "G hingga; homomorfisme dan quotient ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 16 (Indeks dan rantai subgrup); hasil bukti lagrange menyiapkan Bab 17B (Orde unsur membagi orde grup)."
+            "Batas & asumsi": "G finite dan H nonempty subgroup; normalitas tidak diperlukan.",
+            "Keterkaitan": "Alat: B12-15A–D dan B12-16A. Menyiapkan B12-17B–D; converse umum tidak termasuk theorem dan diuji B12-17E."
           }
         },
         {
@@ -1954,13 +1954,13 @@
           ],
           "source_line": 100,
           "brief": {
-            "Tujuan": "Pembaca mampu menerapkan Lagrange pada satu unsur pada pembahasan orde unsur membagi orde grup.",
-            "Poin bahasan": "• Orde unsur membagi orde grup; • ord(a)=card(⟨a⟩). Rujukan: R03-S02.",
-            "Definisi & notasi": "ord(a)=card(⟨a⟩).",
+            "Tujuan": "Pembaca mampu menerapkan Lagrange pada ⟨a⟩ dan menolak kemungkinan unsur orde4 dalam grup orde15.",
+            "Poin bahasan": "• Memverifikasi subgroup pangkat; • Menghitung ukurannya dari periode; • Memakai divisibility. Rujukan: R03-S02.",
+            "Definisi & notasi": "Jika G finite dan a∈G, maka ord(a)=card(⟨a⟩) dan ord(a) membagi card(G); ⟨a⟩={a^k:k∈Z}.",
             "Rumus & prosedur": "Buktikan pangkat membentuk subgrup lalu hitung kardinalitasnya.",
             "Contoh & latihan": "Grup orde 15 tidak mempunyai unsur orde 4.",
-            "Batas & asumsi": "G hingga; homomorfisme dan quotient ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 17A (Bukti Lagrange); hasil orde unsur membagi orde grup menyiapkan Bab 17C (Pangkat universal grup hingga)."
+            "Batas & asumsi": "Harus memakai periode minimum; tidak mengasumsikan setiap pembagi ukuran G terwujud sebagai orde unsur.",
+            "Keterkaitan": "Alat: B12-08C–D, B12-13E dan B12-17A. Menyiapkan B12-17C serta rumus gcd pada Buku 13."
           }
         },
         {
@@ -1971,13 +1971,13 @@
           ],
           "source_line": 101,
           "brief": {
-            "Tujuan": "Pembaca mampu menurunkan akibat eksponen pada pembahasan pangkat universal grup hingga.",
-            "Poin bahasan": "• Pangkat universal grup hingga; • a^card(G)=e. Rujukan: R03-S02.",
-            "Definisi & notasi": "a^card(G)=e.",
+            "Tujuan": "Pembaca mampu menurunkan a^card(G)=e bagi setiap a dalam grup finite tanpa menganggap card(G) sebagai orde minimum.",
+            "Poin bahasan": "• Memilih orde d unsur; • Memakai card(G)=kd; • Menyederhanakan pangkat bertingkat. Rujukan: R03-S02.",
+            "Definisi & notasi": "Untuk G finite dan semua a∈G, a^card(G)=e karena ord(a) membagi card(G).",
             "Rumus & prosedur": "Gunakan ord(a) membagi card(G).",
             "Contoh & latihan": "Pada grup orde 8, setiap a memenuhi a⁸=e.",
-            "Batas & asumsi": "G hingga; homomorfisme dan quotient ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 17B (Orde unsur membagi orde grup); hasil pangkat universal grup hingga menyiapkan Bab 17D (Grup berorde prima)."
+            "Batas & asumsi": "Tidak berlaku sebagai pernyataan eksponen integer ketika G infinite; pangkat tersebut dapat jauh lebih besar daripada ord(a).",
+            "Keterkaitan": "Alat: B12-07D, B12-08C dan B12-17B. Menyiapkan batas eksponen pada Buku 16; tidak membuktikan theorem aritmetika Fermat di sini."
           }
         },
         {
@@ -1988,13 +1988,13 @@
           ],
           "source_line": 102,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan sifat prime-order pada pembahasan grup berorde prima.",
-            "Poin bahasan": "• Grup berorde prima; • G=⟨a⟩ untuk a≠e. Rujukan: R03-S02.",
-            "Definisi & notasi": "G=⟨a⟩ untuk a≠e.",
+            "Tujuan": "Pembaca mampu membuktikan setiap unsur nonidentitas pada grup orde prima p membangkitkan seluruh grup.",
+            "Poin bahasan": "• Membatasi orde oleh pembagi p; • Menolak orde1; • Mencocokkan ukuran subgroup dan induk. Rujukan: R03-S02.",
+            "Definisi & notasi": "Jika card(G)=p prima dan a∈G\\{e}, maka ord(a)=p dan ⟨a⟩=G.",
             "Rumus & prosedur": "Lagrange membatasi orde a menjadi 1 atau p.",
             "Contoh & latihan": "Jelaskan mengapa grup orde 7 dibangkitkan unsur nonidentitas mana pun.",
-            "Batas & asumsi": "G hingga; homomorfisme dan quotient ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 17C (Pangkat universal grup hingga); hasil grup berorde prima menyiapkan Bab 17E (Syarat perlu bukan cukup)."
+            "Batas & asumsi": "p prime dan G finite; hasil tidak diperluas ke orde composite atau dipakai sebagai converse Lagrange umum.",
+            "Keterkaitan": "Alat: B12-05E, B12-08A dan B12-17B. Menyiapkan cyclic groups Buku 13; klasifikasi simple abelian Buku 16."
           }
         },
         {
@@ -2005,13 +2005,13 @@
           ],
           "source_line": 103,
           "brief": {
-            "Tujuan": "Pembaca mampu menilai kekuatan teorema pada pembahasan syarat perlu bukan cukup.",
-            "Poin bahasan": "• Syarat perlu bukan cukup; • d membagi card(G) belum menjamin subgrup orde d. Rujukan: R03-S02.",
-            "Definisi & notasi": "d membagi card(G) belum menjamin subgrup orde d.",
+            "Tujuan": "Pembaca mampu membedakan kesimpulan divisibility dari klaim existence subgroup dan mengenali A4 sebagai kandidat penguji converse.",
+            "Poin bahasan": "• Menuliskan arah theorem; • Merumuskan converse yang tidak dijamin; • Menetapkan tugas lanjutan pada A4. Rujukan: R03-S02.",
+            "Definisi & notasi": "Lagrange memberi implikasi H≤G finite ⇒ card(H) membagi card(G); converse akan menuntut subgroup untuk setiap pembagi.",
             "Rumus & prosedur": "Pisahkan pernyataan, kebalikan dan data yang belum cukup.",
-            "Contoh & latihan": "Lagrange saja tidak membuktikan ada subgrup orde 6 di grup orde 12; A4 dibahas setelah Buku 13–14.",
-            "Batas & asumsi": "G hingga; homomorfisme dan quotient ditunda Buku 14.",
-            "Keterkaitan": "Memakai Bab 17D (Grup berorde prima); hasil syarat perlu bukan cukup menyiapkan Bab 18 (Penyelesaian masalah struktur dasar)."
+            "Contoh & latihan": "Orde6 membagi12, tetapi pada A4 tidak ada subgroup orde6; pembuktiannya ditempatkan B16-16A setelah normalitas dan peta quotient tersedia.",
+            "Batas & asumsi": "Belum menggunakan permutasi/normalitas yang belum dipelajari; proof A4 tanpa subgroup orde6 ditempatkan B16-16A.",
+            "Keterkaitan": "Alat: B12-17A Rumus & prosedur. Menyiapkan Cauchy B16-10A sebagai hasil existence berbeda, bukan pembuktian ulang batas Lagrange."
           }
         }
       ]
@@ -2026,11 +2026,11 @@
       "metadata": {
         "fokus": "Penyelesaian masalah struktur dasar",
         "capaian": [
-          "Pembaca mampu mengoreksi solusi keliru pada pembahasan mendeteksi invers yang salah urutan.",
-          "Pembaca mampu menolak ukuran mustahil pada pembahasan menyaring data subgrup.",
-          "Pembaca mampu menyusun bukti ringkas lengkap pada pembahasan sertifikat subgrup dari selisih.",
-          "Pembaca mampu membuktikan batas gabungan pada pembahasan gabungan subgrup bersyarat.",
-          "Pembaca mampu menghasilkan sertifikat struktur pada pembahasan rangkai aksioma sampai indeks."
+          "Pembaca mampu menemukan baris pertukaran faktor tidak sah pada invers a⁻¹b⁻¹ dan memverifikasi perbaikan b⁻¹a⁻¹.",
+          "Pembaca mampu menolak data subgroup orde4 pada grup orde18 sebelum mencoba mencari generator.",
+          "Pembaca mampu memberikan sertifikat lengkap {0,3,6,9}≤Z12 dan saksi gagalnya {0,3,6}.",
+          "Pembaca mampu membuktikan H∪K subgroup iff salah satu terkandung pada yang lain dengan kontradiksi memakai unsur silang.",
+          "Pembaca mampu menghasilkan rangkaian alasan operasi→subgroup→koset→indeks pada H={0,4,8} tanpa memakai kesimpulan sebagai asumsi."
         ],
         "batas": "Tidak memakai Sylow, aksi, homomorfisme atau klasifikasi sebagai jalan pintas."
       },
@@ -2044,13 +2044,13 @@
           ],
           "source_line": 105,
           "brief": {
-            "Tujuan": "Pembaca mampu mengoreksi solusi keliru pada pembahasan mendeteksi invers yang salah urutan.",
-            "Poin bahasan": "• Mendeteksi invers yang salah urutan; • Invers produk nonkomutatif. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "Invers produk nonkomutatif.",
+            "Tujuan": "Pembaca mampu menemukan baris pertukaran faktor tidak sah pada invers a⁻¹b⁻¹ dan memverifikasi perbaikan b⁻¹a⁻¹.",
+            "Poin bahasan": "• Mengalikan kandidat salah; • Menandai pertukaran tersembunyi; • Menguji kandidat urutan balik. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Untuk grup umum dan semua a,b∈G, kandidat invers harus memenuhi dua produk identitas; rumus sah ialah (ab)⁻¹=b⁻¹a⁻¹.",
             "Rumus & prosedur": "Kalikan kandidat a⁻¹b⁻¹ dengan ab dan tunjukkan langkah tidak sah.",
             "Contoh & latihan": "Bandingkan dengan kandidat b⁻¹a⁻¹ pada matriks shear.",
-            "Batas & asumsi": "Tidak memakai Sylow, aksi, homomorfisme atau klasifikasi sebagai jalan pintas.",
-            "Keterkaitan": "Memakai Bab 17 (Teorema Lagrange dan akibat langsung); hasil mendeteksi invers yang salah urutan menyiapkan Bab 18B (Menyaring data subgrup)."
+            "Batas & asumsi": "Gunakan pasangan noncommute agar tandingan bermakna; jangan memilih hanya angka rasional perkalian yang commute.",
+            "Keterkaitan": "Alat: B12-02B, B12-04D dan B12-11D. Menyiapkan kecermatan urutan komposisi Buku 13; bukan pengulangan bukti inverse sebagai tujuan baru."
           }
         },
         {
@@ -2062,13 +2062,13 @@
           ],
           "source_line": 106,
           "brief": {
-            "Tujuan": "Pembaca mampu menolak ukuran mustahil pada pembahasan menyaring data subgrup.",
-            "Poin bahasan": "• Menyaring data subgrup; • Orde H harus membagi orde G. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "Orde H harus membagi orde G.",
+            "Tujuan": "Pembaca mampu menolak data subgroup orde4 pada grup orde18 sebelum mencoba mencari generator.",
+            "Poin bahasan": "• Memastikan data subgroup dan finite; • Menguji pembagian integer; • Memisahkan mustahil dari belum ditemukan. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Jika G finite dan H≤G, card(H) harus pembagi card(G); 4 tidak membagi18.",
             "Rumus & prosedur": "Gunakan Lagrange sebelum mencari generator.",
             "Contoh & latihan": "Jika card(G)=18, klaim card(H)=4 mustahil.",
-            "Batas & asumsi": "Tidak memakai Sylow, aksi, homomorfisme atau klasifikasi sebagai jalan pintas.",
-            "Keterkaitan": "Memakai Bab 18A (Mendeteksi invers yang salah urutan); hasil menyaring data subgrup menyiapkan Bab 18C (Sertifikat subgrup dari selisih)."
+            "Batas & asumsi": "Kriteria ini perlu, bukan cukup; subgroup ukuran pembagi tidak otomatis ada.",
+            "Keterkaitan": "Alat: B12-17A dan B12-17E. Menyiapkan penyaringan Sylow Buku 16 tanpa memakainya lebih awal."
           }
         },
         {
@@ -2080,13 +2080,13 @@
           ],
           "source_line": 107,
           "brief": {
-            "Tujuan": "Pembaca mampu menyusun bukti ringkas lengkap pada pembahasan sertifikat subgrup dari selisih.",
-            "Poin bahasan": "• Sertifikat subgrup dari selisih; • H={0,3,6,9}⊂Z12. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "H={0,3,6,9}⊂Z12.",
+            "Tujuan": "Pembaca mampu memberikan sertifikat lengkap {0,3,6,9}≤Z12 dan saksi gagalnya {0,3,6}.",
+            "Poin bahasan": "• Menyatakan nonempty; • Menguji semua bentuk selisih; • Menemukan satu hasil yang hilang. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Untuk H={3k mod12:k∈Z}, x−y tetap kelipatan3 modulo12 bagi semua x,y∈H.",
             "Rumus & prosedur": "Nyatakan tak kosong dan seluruh selisih kembali ke H.",
             "Contoh & latihan": "Bandingkan dengan {0,3,6} yang gagal untuk 0−3.",
-            "Batas & asumsi": "Tidak memakai Sylow, aksi, homomorfisme atau klasifikasi sebagai jalan pintas.",
-            "Keterkaitan": "Memakai Bab 18B (Menyaring data subgrup); hasil sertifikat subgrup dari selisih menyiapkan Bab 18D (Gabungan subgrup bersyarat)."
+            "Batas & asumsi": "Induk Z12 aditif; saksi0−3=9 menggugurkan kandidat yang tidak memuat9.",
+            "Keterkaitan": "Alat: B12-09C dan B12-12B. Menyiapkan pemeriksaan kernel Buku 14; bukan klasifikasi seluruh subgroup Z12."
           }
         },
         {
@@ -2098,13 +2098,13 @@
           ],
           "source_line": 108,
           "brief": {
-            "Tujuan": "Pembaca mampu membuktikan batas gabungan pada pembahasan gabungan subgrup bersyarat.",
-            "Poin bahasan": "• Gabungan subgrup bersyarat; • H∪K subgroup iff H⊆K atau K⊆H. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "H∪K subgroup iff H⊆K atau K⊆H.",
+            "Tujuan": "Pembaca mampu membuktikan H∪K subgroup iff salah satu terkandung pada yang lain dengan kontradiksi memakai unsur silang.",
+            "Poin bahasan": "• Memilih h∈H\\K dan k∈K\\H; • Menguji produk hk; • Membuktikan dua arah criterion. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Untuk H,K≤G, H∪K≤G ekuivalen H⊆K atau K⊆H; jika hk ada dalam H atau K maka salah satu pilihan unsur dipatahkan.",
             "Rumus & prosedur": "Ambil h di luar K dan k di luar H; uji hk.",
             "Contoh & latihan": "Terapkan pada 2Z dan 3Z.",
-            "Batas & asumsi": "Tidak memakai Sylow, aksi, homomorfisme atau klasifikasi sebagai jalan pintas.",
-            "Keterkaitan": "Memakai Bab 18C (Sertifikat subgrup dari selisih); hasil gabungan subgrup bersyarat menyiapkan Bab 18E (Rangkai aksioma sampai indeks)."
+            "Batas & asumsi": "Induk sama dan kedua set sudah subgroup; tidak menyimpulkan aturan untuk union arbitrary sets.",
+            "Keterkaitan": "Alat: B12-12B dan B12-13C. Menyiapkan pemisahan union dari pembangkitan Buku 13 dan lattice subgroups Buku 33."
           }
         },
         {
@@ -2116,13 +2116,13 @@
           ],
           "source_line": 109,
           "brief": {
-            "Tujuan": "Pembaca mampu menghasilkan sertifikat struktur pada pembahasan rangkai aksioma sampai indeks.",
-            "Poin bahasan": "• Rangkai aksioma sampai indeks; • Operasi→grup→subgrup→koset→Lagrange. Rujukan: R03-S01, R03-S02.",
-            "Definisi & notasi": "Operasi→grup→subgrup→koset→Lagrange.",
+            "Tujuan": "Pembaca mampu menghasilkan rangkaian alasan operasi→subgroup→koset→indeks pada H={0,4,8} tanpa memakai kesimpulan sebagai asumsi.",
+            "Poin bahasan": "• Memeriksa gerbang struktur; • Menuliskan bijeksi dan partisi; • Menilai konsistensi hasil indeks. Rujukan: R03-S01, R03-S02.",
+            "Definisi & notasi": "Pada G=Z12 aditif dan H={0,4,8}, indeks4 diperoleh dari empat kelas masing-masing berukuran3, bukan dari tebakan generator.",
             "Rumus & prosedur": "Periksa tiap gerbang sebelum memakai rumus ukuran.",
             "Contoh & latihan": "Susun bukti H={0,4,8}≤Z12 dan indeksnya 4 dari operasi awal.",
-            "Batas & asumsi": "Tidak memakai Sylow, aksi, homomorfisme atau klasifikasi sebagai jalan pintas.",
-            "Keterkaitan": "Memakai Bab 18D (Gabungan subgrup bersyarat); hasil rangkai aksioma sampai indeks menyiapkan Buku 13."
+            "Batas & asumsi": "Seluruh alasan memakai fondasi yang sudah dibuktikan; tidak menggunakan normalitas, homomorfisme, aksi atau Sylow sebagai jalan pintas.",
+            "Keterkaitan": "Alat: B12-12B, B12-15B–D dan B12-17A. Menyiapkan pemakaian siklik Buku 13; prosedur ini evaluasi sertifikat, bukan theorem baru."
           }
         }
       ]

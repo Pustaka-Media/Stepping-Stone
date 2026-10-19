@@ -1039,13 +1039,14 @@
     },
     {
       "lokasi": "B12-17E",
-      "contoh": "Lagrange saja tidak membuktikan ada subgrup orde 6 di grup orde 12; A4 dibahas setelah Buku 13–14.",
+      "contoh": "Orde6 membagi12, tetapi pada A4 tidak ada subgroup orde6; pembuktiannya ditempatkan B16-16A setelah normalitas dan peta quotient tersedia.",
       "token_angka": [
         "6",
         "12",
         "4",
-        "13",
-        "14"
+        "6",
+        "16",
+        "16"
       ],
       "sumber": [
         "R03-S02"
@@ -2920,10 +2921,14 @@
     },
     {
       "lokasi": "B14-10A",
-      "contoh": "Gunakan Z12→Z4.",
+      "contoh": "Tulis φ:Z→Z6, kerφ=6Z dan barφ:Z/6Z→Z6; periksa x=1 dan x=7 mewakili kelas sama.",
       "token_angka": [
-        "12",
-        "4"
+        "6",
+        "6",
+        "6",
+        "6",
+        "1",
+        "7"
       ],
       "sumber": [
         "R03-S06"
@@ -2932,12 +2937,14 @@
     },
     {
       "lokasi": "B14-10B",
-      "contoh": "Bandingkan wakil 1 dan 5 pada map Z12→Z4.",
+      "contoh": "Bandingkan (1,1)+N dan (1,3)+N: keduanya menuju (1,1). Untuk onto, cari preimage setiap pasangan target.",
       "token_angka": [
         "1",
-        "5",
-        "12",
-        "4"
+        "1",
+        "1",
+        "3",
+        "1",
+        "1"
       ],
       "sumber": [
         "R03-S06"
@@ -2946,8 +2953,15 @@
     },
     {
       "lokasi": "B14-10C",
-      "contoh": "Tuliskan diagram perhitungan dua kelas.",
-      "token_angka": [],
+      "contoh": "Ambil σ=(12),τ=(123). Bandingkan barφ((σA4)(τA4)) dengan barφ(σA4)barφ(τA4).",
+      "token_angka": [
+        "12",
+        "123",
+        "4",
+        "4",
+        "4",
+        "4"
+      ],
       "sumber": [
         "R03-S06"
       ],
@@ -2955,13 +2969,15 @@
     },
     {
       "lokasi": "B14-10D",
-      "contoh": "Quotient Z12/{0,4,8} isomorfik Z4.",
+      "contoh": "Untuk q=3/2, diag(3/2,1) memberi preimage. Buktikan det A=det B iff B⁻¹A∈SL2(Q).",
       "token_angka": [
-        "12",
-        "0",
-        "4",
-        "8",
-        "4"
+        "3",
+        "2",
+        "3",
+        "2",
+        "1",
+        "¹",
+        "2"
       ],
       "sumber": [
         "R03-S06"
@@ -3367,10 +3383,10 @@
     },
     {
       "lokasi": "B14-17B",
-      "contoh": "Pada Z12→Z4, kernel punya tiga unsur domain.",
+      "contoh": "Koreksi klaim kerφ={1}: nilai1 adalah identitas target, sedangkan kernel terdiri atas semua integer genap.",
       "token_angka": [
-        "12",
-        "4"
+        "1",
+        "1"
       ],
       "sumber": [
         "R03-S05",
@@ -3828,8 +3844,13 @@
     },
     {
       "lokasi": "B15-06E",
-      "contoh": "Jelaskan mengapa transitif juga tidak memaksa reguler.",
-      "token_angka": [],
+      "contoh": "Tunjukkan card G=24, card G1=6, orbit1=X dan kerρ={e}; aksi faithful dan transitif, tetapi tidak bebas atau reguler.",
+      "token_angka": [
+        "24",
+        "1",
+        "6",
+        "1"
+      ],
       "sumber": [
         "R03-S07"
       ],
@@ -5140,8 +5161,10 @@
     },
     {
       "lokasi": "B16-09E",
-      "contoh": "Tandai pembuktian existence/uniqueness rank penuh sebagai pengayaan bersumber tambahan.",
-      "token_angka": [],
+      "contoh": "A=Z×C6 memenuhi hipotesis dengan dua generator, sedangkan Q aditif tidak. Jelaskan di mana penerapan theorem pada Q akan gagal.",
+      "token_angka": [
+        "6"
+      ],
       "sumber": [
         "R03-S08"
       ],
@@ -5149,12 +5172,15 @@
     },
     {
       "lokasi": "B16-10A",
-      "contoh": "Grup orde30 memiliki unsur orde2,3,5.",
+      "contoh": "Untuk card G=30, rangkai bukti untuk p=2,3,5; jelaskan mengapa p=6 bukan input theorem meski6 membagi30.",
       "token_angka": [
         "30",
         "2",
         "3",
-        "5"
+        "5",
+        "6",
+        "6",
+        "30"
       ],
       "sumber": [
         "R03-S09"
@@ -5502,12 +5528,12 @@
     },
     {
       "lokasi": "B16-16A",
-      "contoh": "card V4=4 dan card A4=12.",
+      "contoh": "Ada delapan3-siklus dalam A4. Semuanya dipetakan ke identitas quotient orde2, sehingga H harus memuat setidaknya sembilan unsur bersama e, bertentangan card H=6.",
       "token_angka": [
+        "3",
         "4",
-        "4",
-        "4",
-        "12"
+        "2",
+        "6"
       ],
       "sumber": [
         "R03-S04",
@@ -5575,8 +5601,14 @@
     },
     {
       "lokasi": "B16-17A",
-      "contoh": "Verifikasi (ab)(cd)=(acb)(acd) untuk label berbeda.",
-      "token_angka": [],
+      "contoh": "Dengan komposisi kanan dahulu verifikasi (12)(34)=(132)(134); lalu ubah pasangan transposisi beririsan menjadi satu3-siklus.",
+      "token_angka": [
+        "12",
+        "34",
+        "132",
+        "134",
+        "3"
+      ],
       "sumber": [
         "R03-S04",
         "R03-S05"
@@ -5597,10 +5629,18 @@
     },
     {
       "lokasi": "B16-17C",
-      "contoh": "Gunakan normal-lemma-3-normal-3cycle dan cek urutan setiap produk pada kasus berlabel.",
+      "contoh": "Untuk σ=(12)(34),τ=(123), periksa δ=σ⁻¹τσ τ⁻¹=(13)(24); dengan μ=(135), periksa μ⁻¹δμδ=(135). Jelaskan pemakaian label kelima.",
       "token_angka": [
-        "3",
-        "3"
+        "12",
+        "34",
+        "123",
+        "¹",
+        "¹",
+        "13",
+        "24",
+        "135",
+        "¹",
+        "135"
       ],
       "sumber": [
         "R03-S04",

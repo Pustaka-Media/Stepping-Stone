@@ -55,6 +55,25 @@ def read_fields(n):
             prev = f'Bab {i+1}{chr(64+j)} ({c["subchapters"][j-1]["title"]})' if j else (f'Bab {i} ({chapters[i-1]["title"]})' if i else PREREQS[n].rstrip('.'))
             nxt = f'Bab {i+1}{chr(66+j)} ({c["subchapters"][j+1]["title"]})' if j+1 < len(c['subchapters']) else (f'Bab {i+2} ({chapters[i+1]["title"]})' if i+1 < len(chapters) else ('Buku '+str(n+1) if n < 16 else 'Buku 17 untuk struktur dua operasi; representasi tetap Buku 31'))
             sub['brief']['Keterkaitan'] = f'Memakai {prev}; hasil {sub["title"].lower()} menyiapkan {nxt}.'
+    corrections = json.loads((D/'koreksi_audit_r03.json').read_text())['perubahan']
+    matched = set()
+    for i, chapter in enumerate(chapters, 1):
+        for j, sub in enumerate(chapter['subchapters']):
+            ref = f'B{n}-{i:02}{chr(65+j)}'
+            if ref not in corrections:
+                continue
+            patch = corrections[ref]
+            assert sub['title'] == patch['title_before'], ref
+            assert sub['brief'] == patch['brief_before'], ('Sumber baseline berubah', ref)
+            assert set(patch['brief']) <= set(LABELS), ref
+            sub['brief'].update(patch['brief'])
+            if 'title' in patch:
+                sub['title'] = patch['title']
+            if 'note' in patch:
+                sub['note'] = patch['note']
+            matched.add(ref)
+        chapter['metadata']['capaian'] = [s['brief']['Tujuan'] for s in chapter['subchapters']]
+    assert matched == {k for k in corrections if k.startswith(f'B{n}-')}, 'ID koreksi tidak dikenal'
     return dict(number=n, title=original['judul_asli'], target=original['target'], baseline_target_sha256=original['sha_target_sebelum'], baseline_commit=BASELINE,
                 metadata=dict(fokus=original['judul_asli'], level='S1 GLOBAL', posisi=f'Rumpun 03 Teori Grup, Buku {n}', prasyarat=PREREQS[n], jalur_inti='Urutan Bab yang dirender; kasus dan bukti lokal mengikuti syarat di Brief.', pengayaan='Bukti penuh CFSG tidak dibuka; proof theorem yang ditandai belum terverifikasi tidak diekspansi sebagai fakta bersumber penuh.', tujuan=[c['note'] for c in chapters], cakupan=[c['title'] for c in chapters], batas_cakupan=original['batas_asli'], hasil_belajar=[c['metadata']['capaian'] for c in chapters], pola_evaluasi='Pembuktian terarah, tandingan, sertifikat peta/operasi dan hitungan exact; contoh finite bukan proof theorem umum.'),
                 kartu_riset_dasar=[t['id'] for t in original['topik']], chapters=chapters)
