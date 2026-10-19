@@ -18,6 +18,12 @@ Aturan ini menjadi acuan alur kerja; bagian indeks/draf lama di bawah dipertahan
 6. **Gerbang berhenti wajib.** Selesai meriset dan mencatat, berhenti/istirahat dan tunggu persetujuan Operator untuk membangun Blueprint atau melanjutkan riset topik berikutnya. Selesai riset bukan otomatis izin membangun.
 7. **Tidak mengunci rancangan terlalu dini.** Catatan riset bukan Blueprint/Brief, bukan penetapan Bab/Sub Bab final, dan bukan audit independen. Saat pembangunan diizinkan, struktur dan batas buku tetap mengikuti pedoman produksi; tujuh label inti Brief wajib, Kesalahan umum opsional.
 
+### Penugasan Rumpun 06 — riset dicatat, menunggu keputusan
+
+Operator menugaskan riset materi berkualitas untuk Buku 28–33: semigrup/monoid, multilinear/tensor, Lie, representasi grup finite, Boolean dan kisi. Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/indeks_riset_r06.md`. Tersedia 18 kartu topik dalam catatan per buku dan JSON, ledger 9 entri sumber dari empat proyek/karya serta 27 cek lokal terpilih.
+
+Pembacaan selektif melalui GitHub API menggunakan upstream SageMath/GAP, Judson dan Stacks; bukan penelusuran web umum atau jaminan mutu dari platform. Tidak menjalankan Sage/GAP/Lean. Catatan memisahkan bukti yang dibaca, derivasi lokal dan celah: terutama triangulasi teori Lie, Maschke serta orthogonality karakter umum. Kesalahan komposisi/map tensor dan baris join pada bukti Boolean sumber dicatat sempit, bukan audit seluruh karya. Blueprint/spec/pipeline produksi tidak diubah. Semua hasil wajib commit dan push ke branch sesi. **Berhenti setelah pencatatan; pembangunan dan riset lanjutan menunggu persetujuan.**
+
 ### Penugasan Rumpun 05 — riset dicatat, menunggu keputusan
 
 Operator menugaskan riset materi berkualitas untuk Buku 23–27: module, Noetherian/dekomposisi primer, lokalisasi/Spec, homologi module dan geometri aljabar afin. Pintu masuk: `RISET_CABANG_ALJABAR/RUMPUN_05_MODUL_KOMUTATIF_GEOMETRI_ALJABAR/indeks_riset_r05.md`.

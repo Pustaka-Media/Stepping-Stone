@@ -1,0 +1,55 @@
+{
+  "buku": 30,
+  "judul_asli": "Aljabar Lie: Komutator, Homomorfisme, dan Representasi Dasar",
+  "batas_asli": "Batas: aljabar Lie — komutator, turunan, homomorfisme, dan contoh klasik termasuk representasi dasar. Grup Lie beserta sisi manifoldnya menjadi milik cabang Geometri dan Topologi; teori grup abstrak di Buku 12–16.",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/06. Aljabar Khusus/Blueprint Buku 30.md",
+  "sha_target_sebelum": "66d50d9b2da28ce6cd45cb84183c259dbbc99931766a70e9f34d7da72c6fe868",
+  "izin_membangun": false,
+  "topik": [
+    {
+      "id": "R06-B30-T01",
+      "topik": "Komutator dari aljabar asosiatif memberi Jacobi",
+      "alasan_layak": "Satu konstruksi menghasilkan contoh klasik tanpa geometri Lie group.",
+      "fakta_metode_inti": "[X,Y]=XY−YX bilinear, alternating dan memenuhi Jacobi melalui ekspansi 12 suku yang saling hapus.",
+      "syarat_batas": "Field Q/char0 untuk contoh; bila char2 tetap definisikan alternating, bukan hanya skew. Ini derivasi lokal; tester Sage sampling bukan bukti umum.",
+      "ide_contoh_lokal": "E12,E21 memberi [E12,E21]=diag(1,−1); cek Jacobi pada basis matrix 2×2 serta tulis pembatalan simbolik.",
+      "miskonsepsi": "Bracket harus associative; beberapa tes numerik membuktikan Jacobi universal.",
+      "keterkaitan_dan_pemilik": "Buku 08 dipakai sebagai prasyarat; Lie group/manifold milik Geometri/Topologi.",
+      "sumber": [
+        "R06-S05"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R06-B30-T02",
+      "topik": "sl2 melalui tiga relasi terukur",
+      "alasan_layak": "Contoh structural ringkas yang cukup kaya untuk homomorfisme.",
+      "fakta_metode_inti": "Pada Q, e=E12,f=E21,h=diag(1,−1): [h,e]=2e,[h,f]=−2f,[e,f]=h. Trace commutator nol.",
+      "syarat_batas": "Contoh subalgebra matrices trace zero, char0; tidak mengklaim klasifikasi atau seluruh teori semisimple.",
+      "ide_contoh_lokal": "Periksa semua sembilan bracket pasangan basis dan closure span(e,f,h).",
+      "miskonsepsi": "Trace-zero matrices tertutup pada perkalian biasa; relasi char0 dapat dipindah ke char2 tanpa perubahan struktur.",
+      "keterkaitan_dan_pemilik": "Representasi grup finite Buku 31 berbeda dari representasi Lie.",
+      "sumber": [
+        "R06-S05"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R06-B30-T03",
+      "topik": "ad sebagai derivasi dan representasi dasar",
+      "alasan_layak": "Menghubungkan turunan aljabar dengan Jacobi secara eksplisit.",
+      "fakta_metode_inti": "ad_x(y)=[x,y]; Jacobi memberi ad_x([y,z])=[ad_x(y),z]+[y,ad_x(z)] serta [ad_x,ad_y]=ad_[x,y]. Kernel ad adalah center.",
+      "syarat_batas": "Derivasi lokal dari Jacobi, bukan bukti yang dibaca di dokumentasi. Derivasi aljabar bukan calculus derivative.",
+      "ide_contoh_lokal": "ad_h pada basis (e,f,h) berdiag(2,−2,0); ad tidak selalu injektif, misalnya Lie algebra abelian nonzero.",
+      "miskonsepsi": "Setiap derivasi inner; ad selalu faithful.",
+      "keterkaitan_dan_pemilik": "Buku 30 memiliki representasi Lie; module pendukung dirujuk Buku 23.",
+      "sumber": [
+        "R06-S05"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    }
+  ]
+}

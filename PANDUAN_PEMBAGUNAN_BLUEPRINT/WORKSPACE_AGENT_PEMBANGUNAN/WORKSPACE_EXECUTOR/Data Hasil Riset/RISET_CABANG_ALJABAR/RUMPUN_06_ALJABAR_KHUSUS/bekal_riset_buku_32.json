@@ -1,0 +1,55 @@
+{
+  "buku": 32,
+  "judul_asli": "Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital",
+  "batas_asli": "Batas: aljabar Boolean — operasi logika, sifatnya, dan penerapannya pada rangkaian digital. Logika pembuktian serta teori model menjadi milik cabang Logika Matematika, hukum ekuivalensi proposisi serta bentuk normal dan fungsi Boolean menjadi milik cabang Logika Matematika Buku 06–07; teori kisi umum di Buku 33.",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/06. Aljabar Khusus/Blueprint Buku 32.md",
+  "sha_target_sebelum": "142b4da807f173454750498c222d1e55996ce3cf65ee46249bad3c6b1e6efb84",
+  "izin_membangun": false,
+  "topik": [
+    {
+      "id": "R06-B32-T01",
+      "topik": "Complement unik memakai distributivitas",
+      "alasan_layak": "Aljabar Boolean menjadi struktur, bukan sekadar hafalan logika.",
+      "fakta_metode_inti": "Dalam bounded distributive lattice, complement bila ada unik: b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c, lalu simetri.",
+      "syarat_batas": "0≠1 untuk catatan ini; Boolean algebra↔bounded complemented distributive lattice dibahas di Buku 32 sesuai batas seri.",
+      "ide_contoh_lokal": "P({1,2}): complement {1} adalah {2}; bandingkan M3 yang punya multiple complements tetapi bukan Boolean.",
+      "miskonsepsi": "Complement unik pada setiap lattice hanya karena memiliki 0 dan 1.",
+      "keterkaitan_dan_pemilik": "Teori lattice umum pemilik Buku 33; equivalence Boolean algebra/lattice pemilik Buku 32.",
+      "sumber": [
+        "R06-S08"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R06-B32-T02",
+      "topik": "Atom finite Boolean algebra mengkode semua elemen",
+      "alasan_layak": "Hasil klasifikasi yang spesifik tanpa mengambil kursus fungsi Boolean.",
+      "fakta_metode_inti": "Finite Boolean algebra dipetakan ke powerset atom melalui a↦{atom p:p≤a}; join/meet menjadi union/intersection.",
+      "syarat_batas": "Finite, nontrivial; bukti node sumber dibaca, lemma atom pendukung belum penuh. Klasifikasi infinite/Stone duality tidak dibuka.",
+      "ide_contoh_lokal": "Tiga atom menghasilkan delapan elemen; top berkorespondensi dengan semua atom, bottom empty set.",
+      "miskonsepsi": "Finite Boolean algebra bisa berorde 6; atom sama dengan setiap nonzero element.",
+      "keterkaitan_dan_pemilik": "Tidak membangun normal forms dan Boolean functions yang dimiliki Logika Buku 06–07.",
+      "sumber": [
+        "R06-S08"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    },
+    {
+      "id": "R06-B32-T03",
+      "topik": "Rangkaian berbeda dapat menyatakan elemen Boolean yang sama",
+      "alasan_layak": "Membedakan sintaks kabel dari fungsi switching ideal.",
+      "fakta_metode_inti": "Dalam model saklar ideal, series=meet dan parallel=join; circuit quotient modulo kesamaan fungsi mendukung aljabar Boolean.",
+      "syarat_batas": "Bukan semua diagram literal identik; delay, hazards, tegangan/fisika dan optimasi implementasi di luar model ideal.",
+      "ide_contoh_lokal": "Rangkaian (a∨b)∧(a∨b′)∧(a∨b) dapat diganti switch a; verifikasi empat input, lalu jelaskan pengurangan sambungan.",
+      "miskonsepsi": "Aljabar Boolean menjamin timing/hazard fisik; jumlah gate minimum terbukti oleh satu penyederhanaan.",
+      "keterkaitan_dan_pemilik": "Aplikasi rangkaian sah Buku 32; ekuivalensi proposisi/normal forms sebagai teori tetap Logika.",
+      "sumber": [
+        "R06-S08"
+      ],
+      "status": "BEKAL_RISET_BUKAN_BRIEF_FINAL",
+      "status_contoh": "DERIVASI_LOKAL_BUKAN_KUTIPAN_SUMBER"
+    }
+  ]
+}

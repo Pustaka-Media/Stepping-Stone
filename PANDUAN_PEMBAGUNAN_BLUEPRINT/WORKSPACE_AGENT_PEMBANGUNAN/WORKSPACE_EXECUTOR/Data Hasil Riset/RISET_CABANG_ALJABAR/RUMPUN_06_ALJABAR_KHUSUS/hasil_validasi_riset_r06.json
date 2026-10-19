@@ -1,0 +1,432 @@
+{
+  "status": "PASS_BEKAL_DAN_CONTOH_TERPILIH_BUKAN_AUDIT",
+  "jumlah_buku": 6,
+  "jumlah_topik": 18,
+  "jumlah_entri_sumber": 9,
+  "jumlah_cek_lokal": 27,
+  "contoh": [
+    {
+      "id": "B28-left-zero-asosiatif",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B28-left-zero-tanpa-identitas",
+      "hasil": [],
+      "harapan": [],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B28-truncated-associative",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B28-partisi-bukan-kongruensi",
+      "hasil": [
+        true,
+        false
+      ],
+      "harapan": [
+        true,
+        false
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B28-mod3-kompatibel",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B29-tensor-rank2",
+      "hasil": 1,
+      "harapan": 1,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B29-kontraksi",
+      "hasil": [
+        11,
+        16
+      ],
+      "harapan": [
+        11,
+        16
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B29-wedge-minors",
+      "hasil": [
+        1,
+        1,
+        1
+      ],
+      "harapan": [
+        1,
+        1,
+        1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B29-exterior-dim",
+      "hasil": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "harapan": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B30-Jacobi-formal",
+      "hasil": {},
+      "harapan": {},
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B30-ad-derivasi-formal",
+      "hasil": {},
+      "harapan": {},
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B30-sl2",
+      "hasil": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      ],
+      "harapan": [
+        [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            0
+          ]
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          [
+            -2,
+            0
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B31-Gram-S3",
+      "hasil": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "harapan": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B31-multiplicities-permutation",
+      "hasil": [
+        1,
+        0,
+        1
+      ],
+      "harapan": [
+        1,
+        0,
+        1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B31-multiplicities-regular",
+      "hasil": [
+        1,
+        1,
+        2
+      ],
+      "harapan": [
+        1,
+        1,
+        2
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B31-modular-J2",
+      "hasil": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "harapan": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B31-tanpa-invariant-complement",
+      "hasil": [],
+      "harapan": [],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B31-averaging",
+      "hasil": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "harapan": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B31-averaging-idempoten",
+      "hasil": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "harapan": [
+        [
+          "1/2",
+          "1/2"
+        ],
+        [
+          "1/2",
+          "1/2"
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B32-komplemen-unik",
+      "hasil": [
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "harapan": [
+        [
+          3
+        ],
+        [
+          2
+        ],
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B32-three-atoms",
+      "hasil": 8,
+      "harapan": 8,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B32-switching-reduction",
+      "hasil": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "harapan": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B33-divisor-lattice",
+      "hasil": [
+        6,
+        2,
+        12
+      ],
+      "harapan": [
+        6,
+        2,
+        12
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B33-M3-witness",
+      "hasil": [
+        1,
+        0
+      ],
+      "harapan": [
+        1,
+        0
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B33-M3-complements",
+      "hasil": [
+        2,
+        3
+      ],
+      "harapan": [
+        2,
+        3
+      ],
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B33-chain-distributive",
+      "hasil": true,
+      "harapan": true,
+      "status": "PASS_CONTOH_TERPILIH"
+    },
+    {
+      "id": "B33-chain-no-complement",
+      "hasil": [],
+      "harapan": [],
+      "status": "PASS_CONTOH_TERPILIH"
+    }
+  ],
+  "sha_target_tetap": {
+    "28": "43c8613b095cbbc319fbff0581ff16748f685998b98ef59a60f0fc8d9adcc13a",
+    "29": "e10a1ae44a7700a7cf45a197632d7309bcfae0f459c41769fa3a79179c866e25",
+    "30": "66d50d9b2da28ce6cd45cb84183c259dbbc99931766a70e9f34d7da72c6fe868",
+    "31": "082f764ba40e065f1a08e864b7525d506decfb4bc30e98c6e3129f0824b24d3f",
+    "32": "142b4da807f173454750498c222d1e55996ce3cf65ee46249bad3c6b1e6efb84",
+    "33": "99fb615838fe80553387a4a82179569523ba120bc2109ae09d87a11dccc7edc4"
+  },
+  "blueprint_tidak_diubah": true,
+  "izin_membangun": false,
+  "batas": "Cek contoh/formal associative words, bukan verifikasi seluruh sumber/teorema. Sage/GAP/Lean tidak dijalankan. Orthogonality dan teori representasi umum belum dibaca buktinya penuh."
+}
