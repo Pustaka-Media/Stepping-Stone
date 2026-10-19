@@ -302,15 +302,15 @@
 <details>
 <summary><strong>B. Dua polinomial: tiap pasang suku</strong></summary>
 
-**Catatan:** Ketika dua polinomial berisi banyak suku bertemu, strateginya tetap satu: kalikan tiap suku kiri dengan SELURUH kanan, kumpulkan hasilnya — dan karena barisannya bisa panjang, subbab memperkenalkan penyusunan kolom sebagai alternatif yang mengurangi suku terlewat.
+**Catatan:** Ketika dua polinomial berisi banyak suku bertemu, strateginya tetap satu: kalikan tiap suku kiri dengan seluruh suku kanan lalu kumpulkan hasilnya; setiap hasil parsial ditulis sebagai persamaan berurutan agar tidak ada suku terlewat.
 
 **Brief:**
 - **Tujuan:** Pembaca mengalikan dua polinomial multi-suku lengkap dengan penyusunan rapi.
-- **Poin bahasan:** jalur baris: tiap suku kiri × kanan (hasil per suku ditulis berurutan lalu digabung); jalur kolom: sejajarkan menurut derajat lalu jumlahkan; mengapa suku terlewat jarang terjadi pada jalur kolom; pemeriksaan pre-hitung: derajat hasil dan pimpinan = perkalian masing-masing; kemungkinan beberapa pangkat nol di kanonik hasil.
+- **Poin bahasan:** jalur baris: tiap suku kiri × kanan (hasil per suku ditulis berurutan lalu digabung); jalur persamaan berurutan: tulis hasil parsial menurut derajat, lalu jumlahkan; audit setiap pasangan suku agar tidak ada yang terlewat; pemeriksaan pre-hitung: derajat hasil dan pimpinan = perkalian masing-masing; kemungkinan beberapa pangkat nol di kanonik hasil.
 - **Definisi & notasi:** perkalian dua polinomial — dua jalur penulisan; pemeriksaan awal derajat-pimpinan.
 - **Rumus & prosedur:** rumus: (Σaᵢxⁱ)(Σbⱼxʲ) = Σₖ (Σᵢ₊ⱼ₌ₖ aᵢbⱼ)xᵏ; prosedur: sebar → tulis per derajat → jumlahkan koefisien per pangkat → kanonik.
 - **Contoh & latihan:** kalikan: (x² + 2x + 3)(x − 1); (2x − 3)(x² + x + 4); (x² − x)(x³ + 2) — verifikasi tiap hasil dengan pemeriksaan derajat & pimpinan.
-- **Batas & asumsi:** koefisien real; hasil dibiarkan panjang sebentar sebelum dirapikan (jangan buru-buru menghitung silang).
+- **Batas & asumsi:** koefisien real; hasil dibiarkan panjang sebentar sebelum dirapikan (jangan buru-buru menghitung silang). Penyajian algoritme berupa langkah bernomor dan persamaan berurutan, bukan susunan kolom. Jika tata letak bersusun dibutuhkan, gunakan gambar dengan teks alternatif yang menjelaskan operasi dan hasilnya.
 - **Keterkaitan:** pendalaman Bab 2D dua arah.
 
 </details>
@@ -370,11 +370,11 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan rangkaian perkalian-pangkat kompleks dengan pemeriksaan terpasang.
-- **Poin bahasan:** urutan kerja per butir: prediksi derajat+pimpinan → jalankan distributif (baris/kolom) → tangani tanda → kanonik → cocokkan prediksi; kasus rangkaian tiga faktor bertanda; kasus pangkat kuadrat biner dan trinomial; kasus jawaban berupa identitas nol; pemeriksaan dua-jalur untuk butir tersulit.
+- **Poin bahasan:** urutan kerja per butir: prediksi derajat+pimpinan → jalankan distributif sebagai persamaan berurutan → tangani tanda → kanonik → cocokkan prediksi; kasus rangkaian tiga faktor bertanda; kasus pangkat kuadrat biner dan trinomial; kasus jawaban berupa identitas nol; pemeriksaan dua-jalur untuk butir tersulit.
 - **Definisi & notasi:** seluruh perangkat Bab 4; kriteria selesai: kanonik + prediksi derajat-pimpinan cocok.
 - **Rumus & prosedur:** prosedur per butir: prediksi → sebar → tanda → rapikan → verifikasi.
 - **Contoh & latihan:** enam butir: (x² − 1)(x² + 1); (3x + 2)(2x − 5); −(x − 1)(x + 1)x; (x − 2)³; (x² + 2x)(x − 1) + x³; tentukan s agar (x + s)(2x − 3) hasilnya berkoefisien x sebesar 1 (cocokkan koefisien).
-- **Batas & asumsi:** derajat ≤ 4 pada latihan; pembagian → Bab 5.
+- **Batas & asumsi:** derajat ≤ 4 pada latihan; pembagian → Bab 5. Penyajian algoritme berupa langkah bernomor dan persamaan berurutan, bukan susunan kolom. Jika tata letak bersusun dibutuhkan, gunakan gambar dengan teks alternatif yang menjelaskan operasi dan hasilnya.
 - **Keterkaitan:** menutup operasi; mempersiapkan pembagian (operasi balikan perkalian) di Bab 5.
 
 </details>
@@ -408,9 +408,9 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menjalankan pembagian panjang dua polinomial sampai sisa berderajat rendah.
-- **Poin bahasan:** penyusunan: kanonik kedua polinomial, ruang untuk baris pengurangan; siklus: bagi pangkat tertinggi → kalikan seluruh pembagi → kurangkan (buka tanda!) → turunkan suku berikutnya; pangkat 0 di tengah ditulis eksplisit agar kolom rapi; kapan berhenti: deg sisa < deg pembagi; sisa 0 = habis; hasil bagi dibaca dari suku-suku yang muncul di atas.
+- **Poin bahasan:** penyusunan: kanonik kedua polinomial, ruang untuk baris pengurangan; siklus: bagi pangkat tertinggi → kalikan seluruh pembagi → kurangkan (buka tanda!) → turunkan suku berikutnya; koefisien nol untuk pangkat yang absen ditulis eksplisit agar urutan derajat terjaga; kapan berhenti: deg sisa < deg pembagi; sisa 0 = habis; hasil bagi dibaca dari suku-suku yang muncul di atas.
 - **Definisi & notasi:** pembagian panjang — algoritma siklis; baris kurang — langkah pengurangan bertanda.
-- **Rumus & prosedur:** prosedur: tulis kolom per pangkat → bagi tertinggi → kali & kurang → turunkan → ulangi → baca Q dan R.
+- **Rumus & prosedur:** prosedur: tulis koefisien menurut pangkat dalam senarai → bagi tertinggi → kali & kurang → turunkan → ulangi → baca Q dan R.
 - **Contoh & latihan:** kerjakan pembagian panjang: (x² + 7x + 12) ÷ (x + 4); (2x³ − 3x² + x − 5) ÷ (x − 2); (x³ − 1) ÷ (x² + x + 1) (bandingkan dengan identitas beda kuadrat kubik — habis atau tidak).
 - **Batas & asumsi:** pembagi bukan 0 dan derajatnya ≥ 0; koefisien real.
 - **Keterkaitan:** struktur bersih Bab 1D dan tanda Bab 3B menopang tiap baris.
@@ -420,12 +420,12 @@
 <details>
 <summary><strong>C. Pembagian sintetis</strong></summary>
 
-**Catatan:** Untuk pembagi bentuk (x − c) — yang paling sering muncul — pembagian panjang bisa dipangkas menjadi tabel satu baris angka: tulis hanya koefisiennya, bawa turun, gandakan-simpan, jumlahkan; jalurnya setara dengan panjang tetapi jauh lebih ringkas, asalkan nilai c ditentukan dengan benar dari pembagi.
+**Catatan:** Untuk pembagi bentuk (x − c) — yang paling sering muncul — pembagian panjang bisa dipangkas menjadi senarai satu baris angka: tulis hanya koefisiennya, bawa turun, gandakan-simpan, jumlahkan; jalurnya setara dengan panjang tetapi jauh lebih ringkas, asalkan nilai c ditentukan dengan benar dari pembagi.
 
 **Brief:**
-- **Tujuan:** Pembaca menjalankan pembagian sintetis untuk pembagi (x − c) dengan penulisan tabel yang benar.
-- **Poin bahasan:** syarat: pembagi persis (x − c) → c ada di kiri tabel; koefisien ditulis lengkap termasuk yang nol; siklus: bawa turun → kali c → tulis di bawah berikutnya → jumlahkan; kolom terakhir = sisa; membaca Q dari baris hasil (derajat satu lebih rendah dari P); hubungan dengan pembagian panjang (hasil identik); kapan sintetis TIDAK langsung boleh: pembagi bukan bentuk (x − c) (mis. 2x − 1 → tulis ulang dulu atau pakai panjang).
-- **Definisi & notasi:** pembagian sintetis — tabel ringkas koefisien; c — nilai nol pembagi.
+- **Tujuan:** Pembaca menjalankan pembagian sintetis untuk pembagi (x − c) dengan penulisan senarai yang benar.
+- **Poin bahasan:** syarat: pembagi persis (x − c) → c dicatat sebelum senarai koefisien; koefisien ditulis lengkap termasuk yang nol; siklus: simpan koefisien pertama → kalikan hasil sementara dengan c → tambah koefisien berikutnya → ulangi; entri terakhir = sisa; membaca Q dari entri sebelumnya (derajat satu lebih rendah dari P); hubungan dengan pembagian panjang (hasil identik); kapan sintetis TIDAK langsung boleh: pembagi bukan bentuk (x − c) (mis. 2x − 1 → tulis ulang dulu atau pakai panjang).
+- **Definisi & notasi:** pembagian sintetis — senarai ringkas koefisien; c — nilai nol pembagi.
 - **Rumus & prosedur:** rumus: P(x) = (x − c)·Q(x) + R; prosedur: ekstrak c → tulis koefisien → siklus gandakan-jumlahkan → baca Q dan R.
 - **Contoh & latihan:** gunakan sintetis: bagi x³ + 2x² − 5x + 6 dengan (x − 3); bagi x⁴ − 16 dengan (x − 2) (ingat koefisien nol di tengah bila perlu); bagi 2x² − 7x + 3 dengan (x − ½) — apa c-nya.
 - **Batas & asumsi:** pembagi linear monik (koefisien x = 1); pembagi non-monik → tulis (ax − b) = a(x − b/a) lalu sintetis dengan c = b/a, atau pakai panjang.
@@ -440,7 +440,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menuliskan hasil bagi dan sisa dengan notasi benar serta memeriksanya lewat perhitungan balik.
-- **Poin bahasan:** penulisan: Q(x) dengan sisa R(x), atau notasi fraksi P/D = Q + R/D; membedakan baris hasil bagi dan baris sisa pada kedua teknik; pemeriksaan balik: (D × Q) + R → cocokkan tiap koefisien dengan P; mengapa pemeriksaan ini lebih andal daripada mengulang pembagian; pemeriksaan cepat: cocokkan derajat dan pimpinan; kesalahan umum: membaca baris bawah tabel sintetis sebagai hasil bagi (padahal baris bawah = Q + sisa di kolom akhir).
+- **Poin bahasan:** penulisan: Q(x) dengan sisa R(x), atau notasi fraksi P/D = Q + R/D; membedakan baris hasil bagi dan baris sisa pada kedua teknik; pemeriksaan balik: (D × Q) + R → cocokkan tiap koefisien dengan P; mengapa pemeriksaan ini lebih andal daripada mengulang pembagian; pemeriksaan cepat: cocokkan derajat dan pimpinan; kesalahan umum: membaca seluruh entri sintetis sebagai koefisien hasil bagi padahal entri terakhir adalah sisa.
 - **Definisi & notasi:** penulisan hasil pembagian; pemeriksaan balik (verifikasi balikan).
 - **Rumus & prosedur:** prosedur: baca Q dan R → hitung D·Q + R → cocokkan dengan P → cocokkan deg dan pimpinan sebagai skors cepat.
 - **Contoh & latihan:** dari hasil (x² + 3x + 2) ÷ (x + 1): tulis Q dan R, lalu periksa balik; dari hasil sintetis 4, 9, 23 dengan sisa 45 untuk pembagian oleh (x − 2): rekonstruksi P(x) lengkap lewat D·Q + R dan sebut derajat serta pimpinannya.
@@ -475,7 +475,7 @@
 - **Poin bahasan:** peta pemilihan: (x − c) → sintetis; pembagi panjang → panjang; monomial → bagi suku demi suku; derajat rendah → putuskan cepat; menangani pembagi non-monik; pemeriksaan balik wajib; menulis akhir: Q(x) + R(x)/D(x) bila diminta.
 - **Definisi & notasi:** seluruh perangkat Bab 5; kriteria selesai: Q dan R benar + verifikasi cocok.
 - **Rumus & prosedur:** prosedur per butir: putuskan teknik → jalankan → tulis hasil → verifikasi balik.
-- **Contoh & latihan:** enam butir: (x² − 7x + 10) ÷ (x − 2) [sintetis]; (3x³ + 5x − 1) ÷ (x + 2) [panjang; awas kolom kosong]; (x³ − 8) ÷ (x − 2) [cek habis?]; (4x² − 1) ÷ (2x + 1) [pembagi non-monik]; (x + 3) ÷ (x − 1) [derajat rendah]; hasil sintetis 1, −2, k dengan sisa 7 untuk (x + 1) → tentukan k dan tulis P(x).
+- **Contoh & latihan:** enam butir: (x² − 7x + 10) ÷ (x − 2) [sintetis]; (3x³ + 5x − 1) ÷ (x + 2) [panjang; sertakan koefisien nol untuk pangkat yang absen]; (x³ − 8) ÷ (x − 2) [cek habis?]; (4x² − 1) ÷ (2x + 1) [pembagi non-monik]; (x + 3) ÷ (x − 1) [derajat rendah]; hasil sintetis 1, −2, k dengan sisa 7 untuk (x + 1) → tentukan k dan tulis P(x).
 - **Batas & asumsi:** seluruh pembagian dengan pembagi linear/kuadrat nyata; parameter real.
 - **Keterkaitan:** Bab 6 mengubah angka sisa menjadi teorema.
 
@@ -814,7 +814,7 @@
 <details>
 <summary><strong>C. Pola tiga suku: (x + a)(x + b)</strong></summary>
 
-**Catatan:** Trinomial pimpinan-1 langsung terbaca dari pasangan konstanta: yang dijumlah = koefisien tengah, yang diperkalian = konstanta — dan karena tanda konstanta mengunci pilihan pasangan, subbab memasang tabel tanda kecil untuk empat kombinasi (+/−) agar pencarian pasangan tidak lagi trial-and-error tanpa arah.
+**Catatan:** Trinomial pimpinan-1 langsung terbaca dari pasangan konstanta: yang dijumlah = koefisien tengah, yang diperkalian = konstanta — dan karena tanda konstanta mengunci pilihan pasangan, subbab memasang senarai tanda per selang kecil untuk empat kombinasi (+/−) agar pencarian pasangan tidak lagi trial-and-error tanpa arah.
 
 **Brief:**
 - **Tujuan:** Pembaca memfaktorkan trinomial x² + px + q melalui pasangan konstanta bertanda.
@@ -822,7 +822,7 @@
 - **Definisi & notasi:** pasangan konstanta; pola trinomial pimpinan-1.
 - **Rumus & prosedur:** rumus: x² + px + q = (x + a)(x + b), a + b = p, ab = q; prosedur: baca p dan q → cari pasangan bertanda → tulis faktornya → kembangkan verifikasi.
 - **Contoh & latihan:** faktorkan: x² + 7x + 12; x² − 5x + 6; x² − 9 (struktur beda — subbab D); x² − 4x + 4 (kasus pasangan sama); 2x² + 7x + 3 (pimpinan 2 — tiru langkah pola yang cocok).
-- **Batas & asumsi:** akar rasional dulu; tak ketemu pasangan → tandai (Bab 12 menyediakan kandidat sistematis).
+- **Batas & asumsi:** akar rasional dulu; tak ketemu pasangan → tandai (Bab 12 menyediakan kandidat sistematis). Tempat utama pemfaktoran polinomial umum dan latihan pemilihan faktor; Buku 02 Bab 19 hanya pola identitas, Buku 03 Bab 6 memakai faktor untuk mencari akar, bukan mengulang katalog faktor.
 - **Keterkaitan:** memakai pola Buku 02 dan pengalaman Buku 03 Bab 6.
 
 </details>
@@ -838,7 +838,7 @@
 - **Definisi & notasi:** beda kuadrat (tinjau menyeluruh); kuadrat sempurna.
 - **Rumus & prosedur:** rumus: a² − b² = (a − b)(a + b); a² ± 2ab + b² = (a ± b)²; prosedur: tulis sebagai beda dua persegi → faktorkan → cek apakah tiap faktor bisa lagi.
 - **Contoh & latihan:** faktorkan: 9x² − 25; x⁴ − 16x² (tarik x² dulu, baru beda kuadrat); x² − 6x + 9; 4x² + 12x + 9; tunjukkan x² + 9 tidak terfaktor nyata dengan memeriksa D.
-- **Batas & asumsi:** hanya pola dua langkah; bentuk empat suku → Bab 10A.
+- **Batas & asumsi:** hanya pola dua langkah; bentuk empat suku → Bab 10A. Tempat utama pemfaktoran polinomial umum dan latihan pemilihan faktor; Buku 02 Bab 19 hanya pola identitas, Buku 03 Bab 6 memakai faktor untuk mencari akar, bukan mengulang katalog faktor.
 - **Keterkaitan:** menyempurnakan tinjau Buku 02–03.
 
 </details>
@@ -1324,16 +1324,16 @@
 <details>
 <summary><strong>D. Penjumlahan dan pengurangan</strong></summary>
 
-**Catatan:** Operasi pertama pada bilangan kompleks tidak menyentuh i sama sekali: bagian real dijumlah dengan bagian real, bagian imaginer dengan bagian imaginer — hukum dua-kolom ini membuat kompleks terasa persis seperti menata pasangan bilangan biasa, asalkan penulisan selalu berbentuk a + bi terlebih dulu.
+**Catatan:** Operasi pertama pada bilangan kompleks tidak menyentuh i sama sekali: bagian real dijumlah dengan bagian real, bagian imaginer dengan bagian imaginer — pengelompokan dua komponen ini membuat kompleks terasa persis seperti menata pasangan bilangan biasa, asalkan penulisan selalu berbentuk a + bi terlebih dulu.
 
 **Brief:**
 - **Tujuan:** Pembaca menjumlahkan dan mengurangkan bilangan kompleks dengan mengelompokkan per bagian.
 - **Poin bahasan:** (a + bi) ± (c + di) = (a ± c) + (b ± d)i; syarat: kedua suku sudah bentuk a + bi; pengurangan: sebar minus ke seluruh suku kanan (kaidah lama tetap!); kasus suku imaginer habis → hasil real; komutatif dan asosiatif tetap berlaku; menyederhanakan bentuk yang belum rapi lebih dulu.
-- **Definisi & notasi:** penjumlahan kompleks — dua kolom terpisah.
+- **Definisi & notasi:** penjumlahan kompleks — penjumlahan komponen real dan imajiner secara terpisah.
 - **Rumus & prosedur:** rumus: (a + bi) + (c + di) = (a + c) + (b + d)i; prosedur: tulis bentuk standar → kelompokkan real dan imaginer → susun hasil a + bi.
 - **Contoh & latihan:** hitung: (3 + 2i) + (5 − 7i); (4 − i) − (2 + 3i); (6 + i) − 6 − i (hasilnya apa — uji kelengkapan); (2 + i) + (3 − i) + (−5 + 4i).
 - **Batas & asumsi:** belum ada perkalian di sini; seluruh bentuk akhir a + bi.
-- **Keterkaitan:** operasi dasar Bab 3 dipetakan ulang ke dua kolom.
+- **Keterkaitan:** operasi dasar Bab 3 diterapkan terpisah pada komponen real dan imajiner.
 
 </details>
 
@@ -1684,79 +1684,79 @@
 <details>
 <summary><strong>A. Tertukar istilah: akar, faktor, derajat</strong></summary>
 
-**Catatan:** Tiga pasangan kata paling rawan tertukar dipisahkan di sini: akar vs faktor (x = 2 vs x − 2), penyelesaian persamaan vs kebenaran identitas, derajat vs koefisien pimpinan (5 vs 7 pada 7x⁵); masing-masing dilatih lewat kalimat yang sengaja dibuat "hampir benar" untuk diperbaiki.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca memperbaiki kalimat yang tertukar istilah dan memilih terminologi yang tepat.
-- **Poin bahasan:** akar = bilangan (x = c); faktor = polinomial ((x − c)); derajat = pangkat tertinggi; pimpinan = koefisiennya; persamaan: punya himpunan penyelesaian; identitas: benar untuk SEMUA substitusi; "P(2) = 0" dibaca benar sebagai pernyataan, bukan sebagai penyelesaian persamaan; penyunting kalimat: temukan kata yang salah pakai lalu ganti dengan istilah yang dimaksud; kesalahan menghitung derajat hasil kali = jumlah derajat (bukan yang tertinggi).
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** pasangan terminologi rawan; kalimat hampir-benar.
-- **Rumus & prosedur:** prosedur audit: tandai objek kalimat → cocokkan definisi → ganti istilah → baca ulang keseluruhannya.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** perbaiki kalimat: "faktor dari x³ − 8 adalah 2"; "derajat dari (x² + 1)³ adalah 2"; "persamaan x + 1 = x + 1 memiliki penyelesaian x = 3"; tulis sendiri satu kalimat benar yang memuat keempat istilah akar/faktor/derajat/pimpinan.
-- **Batas & asumsi:** kalimat diperbaiki tanpa mengubah angka soal aslinya.
+- **Batas & asumsi:** kalimat diperbaiki tanpa mengubah angka soal aslinya. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** mengaudit istilah seluruh Bab 1–17.
 
 </details>
 
 <details>
-<summary><strong>B. Cekcer tanda pada operasi bersarang</strong></summary>
+<summary><strong>B. Kesalahan tanda pada operasi bersarang</strong></summary>
 
-**Catatan:** Meski peraturannya sudah dua buku, tanda tetap menjadi mesin kesalahan nomor satu: minus yang tidak tersebar saat pengurangan, i² yang dilupakan, dan hasil bagi sintetis yang tertukar — subbab menyaringnya lewat lima baris kerja yang sengaja dibuat penuh perangkap.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca menemukan dan memperbaiki kesalahan tanda pada lima baris hitung bersarang.
-- **Poin bahasan:** daftar periksa tanda: (1) minus pengurangan tersebar ke semua suku kanan; (2) i² → −1; (3) hasil bagi sintetis: suku terakhir dibaca, jangan ditulis balik; (4) penjumlahan koefisien berlawanan tanda; (5) eksponen negatif pada pecahan: balik dan tandai; menulis ulang tiap baris eksplisit bila lebih dari dua operasi; verifikasi cepat: substitusi titik mudah (0, 1) pada keseluruhan.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** perangkap tanda bersarang; verifikasi titik mudah.
-- **Rumus & prosedur:** prosedur: hitung per langkah → tulis hasil tiap langkah → cocokkan tiap tanda → verifikasi titik.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** temukan kesalahan (perbaiki sendiri seluruhnya): (x² − (3x − 4)) disederhanakan jadi x² − 3x − 4; i⁶ = 1; (5 − 3i) − (2 − 5i) = 3 − 2i; 6x² + x − 12 ditulis (3x + 4)(2x − 3); −(x³ − 2x + 1) = −x³ − 2x + 1.
-- **Batas & asumsi:** kesalahan selalu berupa salah tanda, bukan salah konsep.
+- **Batas & asumsi:** kesalahan selalu berupa salah tanda, bukan salah konsep. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** mengaudit Bab 4, 5, 11, 14.
 
 </details>
 
 <details>
-<summary><strong>C. Turnamen ringkas: pilih metode yang tepat</strong></summary>
+<summary><strong>C. Latihan memilih metode: soal ringkas: pilih metode yang tepat</strong></summary>
 
-**Catatan:** Lima butir cepat meniru ujian berjalan: hanya diberi bentuk soal, tugas pertama memilih metode (grouping, kuadrat sempurna, identitas pangkat, daftar kandidat, rekonstruksi), dan pilihan yang salah membuat waktu terbuang walau hasil akhir mungkin tercapai — turnamen melatih kecepatan memilih, bukan sekadar kecepatan menghitung.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca memilih metode faktorisasi/penyelesaian paling ringkas dalam hitungan detik.
-- **Poin bahasan:** lima butir, dua menit: kenali bentuk → akses gudang metode (Bab 9–13) → pilih satu → kerjakan penuh; penilaian ganda: benar + metode paling pendek; alasan penolakan metode lain ditulis seperlunya; perangkap: soal yang tampak identitas tetapi sebenarnya butuh daftar kandidat; verifikasi singkat: derajat dan satu titik.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** katalog metode buku; turnamen ringkas.
-- **Rumus & prosedur:** prosedur: 10 detik kenali → 10 detik pilih → kerjakan → cek derajat.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** lima butir (pilih metode lalu selesaikan): x⁴ − 16; 2x³ − 18x; x³ − 4x² + x + 6 (tanpa keterangan akar); 6x² + x − 2 (bentuk umum); P(x) = (x + 1)(x² + 4) − 2x(x + 1) (struktur apa yang terlihat lebih dulu).
-- **Batas & asumsi:** seluruh bentuk sudah diajarkan; nilai penuh hanya untuk metode terpendek yang benar.
+- **Batas & asumsi:** seluruh bentuk sudah diajarkan; nilai penuh hanya untuk metode terpendek yang benar. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** merangkum Bab 9–13.
 
 </details>
 
 <details>
-<summary><strong>D. Turnamen mode putus: asumsi tersembunyi</strong></summary>
+<summary><strong>D. Latihan menilai keabsahan langkah: asumsi tersembunyi</strong></summary>
 
-**Catatan:** Turnamen berikutnya tidak menghitung, melainkan memutuskan: lima kalimat kerja dihentikan di tengah jalan dan tugasnya menilai apakah langkah terakhir SAH — boleh berhenti di sini, perlu syarat tambahan, atau melanggar aturan bab — latihan yang persis menguji pemahaman syarat, bukan hafalan rumus.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca menilai kesahuan sebuah langkah penyelesaian dan melengkapi syaratnya bila kurang.
-- **Poin bahasan:** lima kalimat putus: (1) "sisa kuadrat, saya berhenti" (real — perlu D < 0; ℂ — lanjut); (2) "semua kandidat gagal, maka tanpa akar" (perlu: lingkup nyata, khususnya rasional — koreksi bahasanya); (3) "x = 2 akar ganda" (perlu pembagian ganda membuktikan); (4) "jumlah akar = derajat" (perlu: di ℂ berpengulangan); (5) "polinomial ini tidak bisa dipecah lagi" (perlu sebut lingkup); menulis kalimat pengganti yang utuh.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** langkah terputus; syarat sah langkah; audit simpulan.
-- **Rumus & prosedur:** prosedur: baca sampai titik putus → sebut syarat sah → lengkapi atau tolak → tulis kalimat utuh pengganti.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** nilai tiap kalimat putus (lalu lengkapi): "Faktorisasi saya berhenti di (x² + 6x + 13) karena sudah kuadrat"; "Dari daftar kandidat habis, simpulannya: tanpa akar"; "Karena x³ ganjil, semua akarnya nyata"; tulis ulang satu kalimat agar sah.
-- **Batas & asumsi:** penilaian hanya memakai syarat yang tertulis di buku ini.
+- **Batas & asumsi:** penilaian hanya memakai syarat yang tertulis di buku ini. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** mengaudit Bab 11D, 12E, 16C, 17A.
 
 </details>
 
 <details>
-<summary><strong>E. Turnamen kombinasi: berpindah bentuk</strong></summary>
+<summary><strong>E. Latihan memilih metode: berpindah bentuk: berpindah bentuk</strong></summary>
 
-**Catatan:** Kesalahan terakhir yang paling halus muncul ketika sebuah soal meminta bentuk A tetapi data diberikan dalam bentuk B — daftar akar vs koefisien, kuadrat real vs pasangan kompleks, kandidat vs faktor — turnamen ini melatih empat kali berpindah bentuk tanpa kehilangan informasi di jembatannya.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca memindahkan data antar-bentuk (kanonik, Vieta, faktorisasi, daftar akar) tanpa kehilangan informasi.
-- **Poin bahasan:** peta perpindahan: daftar akar ⇄ bentuk kanonik (kalikan); kanonik ⇄ koefisien (kembangkan); koefisien ⇄ Vieta (jumlah/hasil kali); kuadrat D < 0 ⇄ pasangan (Bab 17B); kehilangan informasi paling sering: melupakan faktor pimpinan saat berpindah; verifikasi dua arah: pindahkan bolak-balik hasilnya identik; kecepatan: gunakan Vieta bila hanya jumlah/hasil kali yang ditanya (tanpa mengembangkan penuh).
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** peta perpindahan bentuk; faktor pimpinan sebagai kunci kehilangan.
-- **Rumus & prosedur:** prosedur: identifikasi bentuk awal + tujuan → ambil jembatan perpindahan → jalankan → verifikasi balik.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** empat kali berpindah: (1) kubik dengan akar 1, 2, 3 dan pimpinan 2 → tulis Σ dan hasil kali tanpa mengembangkan; (2) dari 2x² − 7x − 4 → daftar akar lengkap; (3) dari x² + 10x + 26 → dua faktor di ℂ; (4) dari (x − 1)⁴ → koefisien x³-nya.
-- **Batas & asumsi:** tiap perpindahan wajib mempertahankan pimpinan; informasi yang tidak ditanya tidak perlu dihitung.
+- **Batas & asumsi:** tiap perpindahan wajib mempertahankan pimpinan; informasi yang tidak ditanya tidak perlu dihitung. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** menghubungkan Bab 7, 12, 16, 17.
 
 </details>
@@ -1764,15 +1764,15 @@
 <details>
 <summary><strong>F. Studi kasus simpulan</strong></summary>
 
-**Catatan:** Tutup buku dengan audit kalimat penutup: enam simpulan penyelesaian diteliti bukan angkanya melainkan bahasanya — lingkup nyata-kompleks, keberadaan-kelengkapan, dan syarat koefisien — karena kesalahan di kalimat terakhir itulah yang paling sering mengubah jawaban benar menjadi salah di mata pemeriksa.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca mengaudit enam simpulan penyelesaian dan menuliskan versi yang utuh.
-- **Poin bahasan:** tiga komponen simpulan: lingkup (real/ℂ/rasional) + kelengkapan (sebagian/penuh) + syarat (koefisien real dkk); daftar kegagalan yang dicari: lingkup hilang, klaim melebihi bukti, syarat tidak disebut; memperbaiki tanpa menghitung ulang (angka hitungnya tidak diubah — hanya kalimatnya); menulis ulang dengan disiplin Bab 16D; checklist penutup buku: setelah tiap butir, tiga komponen sudah terpasang.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** audit simpulan; tiga komponen simpulan.
-- **Rumus & prosedur:** prosedur: baca simpulan → tiga komponen → coret yang hilang → tulis ulang utuh.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** audit: (1) "Maka persamaannya tidak memiliki penyelesaian" (tentukan lingkup yang hilang); (2) "Akarnya adalah 1 dan dua akar lainnya" (sebutkan komponen kelengkapan yang belum terpasang); (3) "Faktorisasi final adalah (x − 2)(x² + 8)" (pastikan lingkup tertulis di depan simpulan); (4) "Karena derajat 4, ada 4 akar" (lengkapi lingkup dan pengulangannya); tulis satu paragraf penutup butir latihan sendiri yang memuat tiga komponen lengkap.
-- **Batas & asumsi:** perbaikan hanya pada bahasa simpulan; angka hitungan tetap yang semula.
+- **Batas & asumsi:** perbaikan hanya pada bahasa simpulan; angka hitungan tetap yang semula. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** menutup buku; daftar periksa penutup → Bab 19.
 
 </details>
@@ -1793,7 +1793,7 @@
 - **Definisi & notasi:** peta cakupan buku; tanda-terima antar buku.
 - **Rumus & prosedur:** prosedur pemakaian peta: kenali tiga kata kunci soal (persamaan sistem, pangkat-n, atau objek polinomial) → bila objek polinomial → seluruh alat buku ini sah → bila tidak → rujuk buku sesuai peta.
 - **Contoh & latihan:** tentukan urusan buku untuk: faktorkan x⁴ − 10x² + 9 (objek polinomial — buku ini); selesaikan {2x + y = 5, x − y = 1} (ke mana peta); menentukan sisa pangkat besar x⁵⁰ bagi x² − 1 dengan gaya kongruen (ke mana peta); pertidaksamaan (x − 1)(x + 2) ≤ 0 (ke mana peta).
-- **Batas & asumsi:** peta mengikuti pembagian seri 01 Aljabar (data riset); keputusan isi tidak berubah karena ada di luar.
+- **Batas & asumsi:** peta mengikuti pembagian seri 01 Aljabar (data riset); keputusan isi tidak berubah karena ada di luar. Peta lengkap rumpun hanya pada Buku 01 Bab 19E; di sini cukup keputusan berbasis soal tentang capaian buku ini dan satu tujuan lanjutan yang langsung relevan, bukan pemetaan ulang seluruh buku.
 - **Keterkaitan:** penutup peta; Batas tiap bab sepanjang buku adalah versi rinci dari hal ini.
 
 </details>

@@ -829,7 +829,7 @@
 <details>
 <summary><strong>D. Menyusun langkah rapi operasi notasi ilmiah</strong></summary>
 
-**Catatan:** Latihan integratif menggabungkan kalikan, bagi, dan pangkat dalam satu ekspresi; langkah ditulis berurutan dengan dua kolom pemisah — bagian pendek dan bagian sepuluh — supaya kesalahan bisa ditelusuri per bagian ketika hasilnya tidak sesuai perkiraan.
+**Catatan:** Latihan integratif menggabungkan kalikan, bagi, dan pangkat dalam satu ekspresi; langkah ditulis sebagai senarai bernomor yang memisahkan perhitungan koefisien dan pangkat sepuluh — supaya kesalahan bisa ditelusuri per bagian ketika hasilnya tidak sesuai perkiraan.
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan operasi campuran notasi ilmiah dengan pencatatan langkah yang terpisah antara bagian pendek dan bagian sepuluh.
@@ -843,18 +843,18 @@
 </details>
 
 <details>
-<summary><strong>E. Batas: eksponen lanjut, fungsi eksponen, dan logaritma</strong></summary>
+<summary><strong>E. Membedakan operasi bilangan dan pangkat variabel</strong></summary>
 
-**Catatan:** Bab dan rangkaian eksponen praktis ditutup dengan pagar: aturan pangkat kini lengkap untuk keperluan manipulasi, tetapi pertanyaan tentang fungsi y = aˣ dan logaritma sebagai objek pembelajaran tidak dibahas di sini — keduanya menjadi prasyarat cabang Calculus sesuai pembagian seri, sementara persamaan dan pertidaksamaan bergantung pangkat tetap di Buku 03–04.
+**Catatan:** Latihan membedakan operasi notasi ilmiah yang sah dari persamaan dengan eksponen variabel; tidak ada daftar ulang cakupan rumpun.
 
 **Brief:**
-- **Tujuan:** Pembaca menyebut cakupan eksponen yang sudah dikuasai dan tiga rujukan keluar yang tidak dijawab di buku ini.
-- **Poin bahasan:** sudah dikuasai: seluruh aturan pangkat bulat + notasi ilmiah; ditunda: persamaan bergantung pangkat (Buku 03), pertidaksamaan pangkat (Buku 04), fungsi eksponen-logaritma (prasyarat Calculus); alasan pemisahan: satu fokus per buku.
-- **Definisi & notasi:** fungsi eksponen dan logaritma — hanya disebut sebagai nama rujukan, tanpa materi.
-- **Rumus & prosedur:** prosedur pilih bahan: aturan manipulasi → buku ini; objek fungsi/logaritma → rujukan Calculus; penyelesaian persamaan/pertidaksamaan → Buku 03–04.
-- **Contoh & latihan:** petakan enam persoalan: sederhanakan 2³·2⁻⁵; selesaikan 2ˣ = 8; gambar y = 2ˣ; cari x dari log₂ 8; bandingkan 3⁵⁰ dan 5³⁰; tulis (4×10³)².
-- **Batas & asumsi:** penunjuk arah, bukan materi rujukan; batas serupa tetap berlaku pada akar-akar lanjutan di luar cakupan buku.
-- **Keterkaitan:** menutup rangkaian eksponen; dua bagian berikut masuk ke dunia akar.
+- **Tujuan:** Pembaca menjalankan operasi notasi ilmiah dan mengenali perubahan jenis masalah ketika eksponen menjadi variabel.
+- **Poin bahasan:** perkalian dan pembagian notasi ilmiah; normalisasi hasil; posisi variabel sebagai basis atau eksponen.
+- **Definisi & notasi:** a × 10^n dengan 1 ≤ |a| < 10; n tetap pada perhitungan di sini.
+- **Rumus & prosedur:** identifikasi operasi → gunakan aturan Bab 9A–9C → normalkan → periksa perkiraan besar hasil.
+- **Contoh & latihan:** hitung (2 × 10³)(3 × 10⁴) = 6 × 10⁷ dan (8 × 10⁵)/(2 × 10²) = 4 × 10³; jelaskan mengapa 10^x = 200 bukan operasi dua bilangan yang sama jenisnya.
+- **Batas & asumsi:** tidak mengajarkan fungsi eksponen atau logaritma; peta rumpun dirujuk ke Buku 01 Bab 19E.
+- **Keterkaitan:** mengintegrasikan Bab 9A–9D sebelum bagian akar.
 
 </details>
 </details>
@@ -862,7 +862,7 @@
 <details>
 <summary><strong>Bab 10: Pengenalan akar kuadrat</strong></summary>
 
-**Catatan:** Bab ini membuka bagian akar: operasi kebalikan pemangkatan yang mencari bilangan jika kuadratnya diketahui. Definisi dibangun dari bilangan perseksi sempurna lebih dulu, lalu diperluas ke bilangan lain dengan penempatan antara dua bilangan — tanpa klaim berlebihan, karena pembuktian tuntas sifat irasionalnya menjadi milik rumpun Teori Bilangan.
+**Catatan:** Bab ini membuka bagian akar: operasi kebalikan pemangkatan yang mencari bilangan jika kuadratnya diketahui. Definisi dibangun dari bilangan kuadrat sempurna lebih dulu, lalu diperluas ke bilangan lain dengan penempatan antara dua bilangan — tanpa klaim berlebihan, karena pembuktian tuntas sifat irasionalnya menjadi milik rumpun Teori Bilangan.
 
 <details>
 <summary><strong>A. Akar sebagai operasi kebalikan kuadrat</strong></summary>
@@ -881,30 +881,30 @@
 </details>
 
 <details>
-<summary><strong>B. Bilangan perseksi sempurna dan tabel akarnya</strong></summary>
+<summary><strong>B. Bilangan kuadrat sempurna dan senarai pasangan bilangan–akar</strong></summary>
 
-**Catatan:** Kumpulan bilangan perseksi sempurna — 1, 4, 9, 16, … — diperkenalkan sebagai satu-satunya radikan yang akar bulatnya langsung tersedia; hafalan seperlunya atas kuadrat sampai 15² dibangun melalui pola, bukan daftar kaku.
+**Catatan:** Kumpulan bilangan kuadrat sempurna — 1, 4, 9, 16, … — diperkenalkan sebagai satu-satunya radikan yang akar bulatnya langsung tersedia; hafalan seperlunya atas kuadrat sampai 15² dibangun melalui pola, bukan daftar kaku.
 
 **Brief:**
-- **Tujuan:** Pembaca mengenali bilangan perseksi sempurna, menuliskan akar kuadratnya, dan menemukan kuadrat bilangan bulat berurutan lewat penambahan ganjil.
-- **Poin bahasan:** perseksi sempurna = kuadrat bilangan bulat nonnegatif; daftar kuadrat 1–15; pola selisih ganjil (4, 9, 16 = 1+3, 4+5, 9+7); bilangan di antara perseksi sempurna tidak berakar bulat.
-- **Definisi & notasi:** perseksi sempurna — bilangan yang merupakan kuadrat bilangan bulat nonnegatif; √(k²) = k untuk k ≥ 0.
-- **Rumus & prosedur:** pola: k² = Σ bilangan ganjil pertama k (sebagai alat bantu mengingat, bukan rumus wajib); prosedur: cari dua perseksi sempurna yang mengapit → tentukan apakah radikan persis salah satunya.
-- **Contoh & latihan:** hitung √144, √225, tentukan apakah 50 perseksi sempurna, dan lanjutkan deret kuadrat: 12², 13², 14².
-- **Batas & asumsi:** akar bulat hanya untuk perseksi sempurna; radikan lain ditangani pada Bab 10C.
+- **Tujuan:** Pembaca mengenali bilangan kuadrat sempurna, menuliskan akar kuadratnya, dan menemukan kuadrat bilangan bulat berurutan lewat penambahan ganjil.
+- **Poin bahasan:** kuadrat sempurna = kuadrat bilangan bulat nonnegatif; daftar kuadrat 1–15; pola selisih ganjil (4, 9, 16 = 1+3, 4+5, 9+7); bilangan di antara kuadrat sempurna tidak berakar bulat.
+- **Definisi & notasi:** kuadrat sempurna — bilangan yang merupakan kuadrat bilangan bulat nonnegatif; √(k²) = k untuk k ≥ 0.
+- **Rumus & prosedur:** pola: k² = Σ bilangan ganjil pertama k (sebagai alat bantu mengingat, bukan rumus wajib); prosedur: cari dua kuadrat sempurna yang mengapit → tentukan apakah radikan persis salah satunya.
+- **Contoh & latihan:** hitung √144, √225, tentukan apakah 50 kuadrat sempurna, dan lanjutkan deret kuadrat: 12², 13², 14².
+- **Batas & asumsi:** akar bulat hanya untuk kuadrat sempurna; radikan lain ditangani pada Bab 10C.
 - **Keterkaitan:** bekal menghitung cepat untuk seluruh bagian akar.
 
 </details>
 
 <details>
-<summary><strong>C. Akar bilangan bukan perseksi: ditempatkan, bukan ditebak</strong></summary>
+<summary><strong>C. Akar bilangan bukan kuadrat: ditempatkan, bukan ditebak</strong></summary>
 
-**Catatan:** Ketika radikan bukan perseksi sempurna, subbab mengajarkan menempatkan hasilnya di antara dua bilangan bulat berturut-turut — jawaban yang jujur dan cukup untuk sebagian besar kebutuhan, tanpa memalsukan nilai yang sebenarnya tidak bulat.
+**Catatan:** Ketika radikan bukan kuadrat sempurna, subbab mengajarkan menempatkan hasilnya di antara dua bilangan bulat berturut-turut — jawaban yang jujur dan cukup untuk sebagian besar kebutuhan, tanpa memalsukan nilai yang sebenarnya tidak bulat.
 
 **Brief:**
-- **Tujuan:** Pembaca menempatkan akar kuadrat bilangan bukan perseksi di antara dua bilangan bulat yang benar.
-- **Poin bahasan:** mencari perseksi sempurna pengapit; akar bertanda kurung; nilai akar tidak perlu ditulis bulat bila tidak bulat; memakai perkiraan pecahan bila perlu.
-- **Definisi & notasi:** apit — dua perseksi sempurna yang mengapit radikan; penulisan √50 untuk hasil yang tidak bulat.
+- **Tujuan:** Pembaca menempatkan akar kuadrat bilangan bukan kuadrat di antara dua bilangan bulat yang benar.
+- **Poin bahasan:** mencari kuadrat sempurna pengapit; akar bertanda kurung; nilai akar tidak perlu ditulis bulat bila tidak bulat; memakai perkiraan pecahan bila perlu.
+- **Definisi & notasi:** apit — dua kuadrat sempurna yang mengapit radikan; penulisan √50 untuk hasil yang tidak bulat.
 - **Rumus & prosedur:** prosedur: cari k² terbesar yang masih ≤ radikan dan (k+1)² yang sudah > radikan → tulis apitan k < √n < k+1 → simpulkan bilangan bulat pengapitnya.
 - **Contoh & latihan:** tentukan bilangan bulat pengapit √50 dan √80, lalu perkirakan nilai √70 lebih dekat ke 8 atau ke 9.
 - **Batas & asumsi:** apitan cukup untuk keperluan menimbang; pendekatan desimal ketat tidak diminta kecuali dengan alat hitung yang diizinkan soal.
@@ -930,7 +930,7 @@
 </details>
 
 <details>
-<summary><strong>E. (a)² = (√a)² dan syarat nonnegatif</strong></summary>
+<summary><strong>E. (√a)² = a dan syarat radikan nonnegatif</strong></summary>
 
 **Catatan:** Dua arah kebalikan dipasangkan: memangkatkan akar mengembalikan radikannya, sedangkan mengakarkan kuadrat menghasilkan nilai mutlak — dua fakta serupa yang berbeda syaratnya; subbab menegaskan syarat radikan nonnegatif sebagai pintu masuk seluruh materi akar.
 
@@ -940,7 +940,7 @@
 - **Definisi & notasi:** radikan nonnegatif — syarat wajib agar akar didefinisikan di bilangan real; perbandingan dua sifat berpasangan.
 - **Rumus & prosedur:** rumus: (√a)² = a, a ≥ 0; √(a²) = |a|; prosedur: tentukan urutan operasinya (akar dulu atau kuadrat dulu) → pilih sifat yang sesuai.
 - **Contoh & latihan:** hitung (√7)², √(7²), dan tentukan nilai x yang membuat √x terdefinisi.
-- **Batas & asumsi:** bila radikan negatif → tidak terdefinisi dalam bilangan real; penyelesaian ke bidang lain dirujuk ke Buku 10 (bilangan kompleks).
+- **Batas & asumsi:** bila radikan negatif → tidak terdefinisi dalam bilangan real; penyelesaian ke bidang lain dirujuk ke Buku 05 Bab 14–17 (bilangan kompleks).
 - **Keterkaitan:** melengkapi Bab 10A dan 10D.
 
 </details>
@@ -952,11 +952,11 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menolak hasil akar kuadrat bilangan negatif dalam konteks real dan menyebut tempat materinya.
-- **Poin bahasan:** kuadrat bilangan real selalu ≥ 0 sehingga akar negatif tak punya jawaban real; √(−9) bukan −3 karena (−3)² = 9 ≠ −9; penunjuk ke Buku 10 untuk bilangan kompleks; larangan memisahkan √(−a) menjadi −√a.
+- **Poin bahasan:** kuadrat bilangan real selalu ≥ 0 sehingga akar negatif tak punya jawaban real; √(−9) bukan −3 karena (−3)² = 9 ≠ −9; penunjuk ke Buku 05 Bab 14–17 untuk bilangan kompleks; larangan memisahkan √(−a) menjadi −√a.
 - **Definisi & notasi:** tidak terdefinisi dalam real — status hasil di luar himpunan jawaban; istilah bilangan kompleks hanya sebagai rujukan nama.
 - **Rumus & prosedur:** prosedur: periksa tanda radikan → nonnegatif → lanjutkan; negatif → hentikan dan catat sebagai di luar cakupan.
 - **Contoh & latihan:** nilai benar/salah: √(−16) = −4; √(−16) = 4; −√16 = −4 — mana yang sah dan mengapa.
-- **Batas & asumsi:** seluruh buku ini bekerja di dalam bilangan real; materi bilangan kompleks dirujuk ke Buku 10.
+- **Batas & asumsi:** seluruh buku ini bekerja di dalam bilangan real; materi bilangan kompleks dirujuk ke Buku 05 Bab 14–17.
 - **Keterkaitan:** pagar ini berlaku pada seluruh sisa bagian akar.
 - **Kesalahan umum:** membiarkan tanda negatif lolos dengan "mengeluarkan" −1 dari akar, menghasilkan jawaban negatif yang tidak sah.
 
@@ -965,11 +965,11 @@
 <details>
 <summary><strong>G. Latihan dasar akar kuadrat</strong></summary>
 
-**Catatan:** Bab ditutup dengan latihan padu: akar perseksi sempurna, penempatan akar nonsempurna, sifat √(a²), dan penolakan akar negatif — empat kompetensi inti yang menjadi gerbang ke operasi akar pada bab-bab berikutnya.
+**Catatan:** Bab ditutup dengan latihan padu: akar kuadrat sempurna, penempatan akar nonsempurna, sifat √(a²), dan penolakan akar negatif — empat kompetensi inti yang menjadi gerbang ke operasi akar pada bab-bab berikutnya.
 
 **Brief:**
 - **Tujuan:** Pembaca menyelesaikan latihan empat bentuk sekaligus dan menandai status hasil tiap butir dengan benar.
-- **Poin bahasan:** akar perseksi sempurna; apitan akar nonsempurna; √(a²) untuk a negatif; status √ negatif; mengecek hasil dengan mengkuadratkan balikan.
+- **Poin bahasan:** akar kuadrat sempurna; apitan akar nonsempurna; √(a²) untuk a negatif; status √ negatif; mengecek hasil dengan mengkuadratkan balikan.
 - **Definisi & notasi:** seluruh istilah Bab 10; pemeriksa balik: kuadratkan hasil untuk memastikan.
 - **Rumus & prosedur:** prosedur: kenali jenis butir → jalankan aturan masing-masing → cek balik dengan kuadrat → catat status.
 - **Contoh & latihan:** delapan butir: √81; √100; pengapit √45; √((−9)²); (√11)²; status √(−25); sebutkan syarat √(2x); nilai √0,36.
@@ -1019,13 +1019,13 @@
 <details>
 <summary><strong>C. Arah balik: memekatkan akar menjadi satu</strong></summary>
 
-**Catatan:** Sifat dipakai mundur sebagai alat menyederhanakan: dua akar terpisah disatukan agar isinya difaktorkan bersama — langkah yang membuka jalan menemukan perseksi sempurna tersembunyi pada radikan besar.
+**Catatan:** Sifat dipakai mundur sebagai alat menyederhanakan: dua akar terpisah disatukan agar isinya difaktorkan bersama — langkah yang membuka jalan menemukan kuadrat sempurna tersembunyi pada radikan besar.
 
 **Brief:**
 - **Tujuan:** Pembaca menyatukan dua akar perkalian/pembagian menjadi satu akar tunggal untuk langkah penyederhanaan berikutnya.
 - **Poin bahasan:** syarat eksponen akar sama (setara pangkat 1/2 nanti); memekatkan untuk menggabungkan faktor; memekatkan pecahan berakar; pemeriksaan balik.
 - **Definisi & notasi:** pemekatan akar — arah balik sifat Bab 11A–B.
-- **Rumus & prosedur:** rumus: √a · √b = √(ab); √a / √b = √(a/b); prosedur: pastikan syarat → satukan isinya → cari faktor perseksi di dalam (Bab 12).
+- **Rumus & prosedur:** rumus: √a · √b = √(ab); √a / √b = √(a/b); prosedur: pastikan syarat → satukan isinya → cari faktor kuadrat di dalam (Bab 12).
 - **Contoh & latihan:** satukan √3 · √12, dan √10 / √2, lalu tentukan apakah hasilnya bilangan bulat.
 - **Batas & asumsi:** hanya akar kuadrat yang disatukan; akar berindeks lain tidak ada di buku ini.
 - **Keterkaitan:** menjadi persiapan langsung Bab 12.
@@ -1067,23 +1067,23 @@
 </details>
 
 <details>
-<summary><strong>Bab 12: Menyederhanakan bentuk akar dengan faktor perseksi</strong></summary>
+<summary><strong>Bab 12: Menyederhanakan bentuk akar dengan faktor kuadrat</strong></summary>
 
-**Catatan:** Bab ini melatih satu keterampilan inti: menemukan perseksi sempurna tersembunyi di dalam radikan lalu mengeluarkannya sebagai bilangan bulat. Seluruh teknik berakar pada sifat √(ab) = √a·√b, dan hasil akhirnya adalah bentuk paling ringkas yang membuat penjumlahan maupun perbandingan berikutnya menjadi mungkin.
+**Catatan:** Bab ini melatih satu keterampilan inti: menemukan kuadrat sempurna tersembunyi di dalam radikan lalu mengeluarkannya sebagai bilangan bulat. Seluruh teknik berakar pada sifat √(ab) = √a·√b, dan hasil akhirnya adalah bentuk paling ringkas yang membuat penjumlahan maupun perbandingan berikutnya menjadi mungkin.
 
 <details>
-<summary><strong>A. Memfaktorkan radikan: mencari perseksi tersembunyi</strong></summary>
+<summary><strong>A. Memfaktorkan radikan: mencari kuadrat tersembunyi</strong></summary>
 
-**Catatan:** Langkah pertama penyederhanaan adalah memecah radikan menjadi faktor yang satu di antaranya perseksi sempurna; kebiasaan memeriksa faktor 4, 9, 16, 25 lebih dulu mempercepat pekerjaan tanpa perlu faktorisasi penuh.
+**Catatan:** Langkah pertama penyederhanaan adalah memecah radikan menjadi faktor yang satu di antaranya kuadrat sempurna; kebiasaan memeriksa faktor 4, 9, 16, 25 lebih dulu mempercepat pekerjaan tanpa perlu faktorisasi penuh.
 
 **Brief:**
-- **Tujuan:** Pembaca memecah radikan menjadi perkalian yang memuat perseksi sempurna sebagai faktornya.
-- **Poin bahasan:** memeriksa faktor perseksi kecil (4, 9, 16, 25, 36); memisahkan faktor kuadrat dari faktor sisa; memakai sifat memecah akar; hasil sisa boleh tetap di bawah akar.
-- **Definisi & notasi:** faktor perseksi — faktor yang merupakan kuadrat bilangan bulat; bentuk tersederhana — keluaran akhir tanpa faktor perseksi di dalam radikan.
-- **Rumus & prosedur:** prosedur: faktorkan radikan → kelompokkan faktor perseksi → pecah memakai √(ab) → keluarkan akar tiap perseksi → tulis hasil gabungan.
-- **Contoh & latihan:** pecah 50 dan 72 menjadi perkalian yang memuat perseksi sempurna, lalu keluarkan akarnya.
+- **Tujuan:** Pembaca memecah radikan menjadi perkalian yang memuat kuadrat sempurna sebagai faktornya.
+- **Poin bahasan:** memeriksa faktor kuadrat kecil (4, 9, 16, 25, 36); memisahkan faktor kuadrat dari faktor sisa; memakai sifat memecah akar; hasil sisa boleh tetap di bawah akar.
+- **Definisi & notasi:** faktor kuadrat — faktor yang merupakan kuadrat bilangan bulat; bentuk tersederhana — keluaran akhir tanpa faktor kuadrat di dalam radikan.
+- **Rumus & prosedur:** prosedur: faktorkan radikan → kelompokkan faktor kuadrat → pecah memakai √(ab) → keluarkan akar tiap kuadrat → tulis hasil gabungan.
+- **Contoh & latihan:** pecah 50 dan 72 menjadi perkalian yang memuat kuadrat sempurna, lalu keluarkan akarnya.
 - **Batas & asumsi:** semua bilangan nonnegatif; faktorisasi sampai faktor prima cukup untuk menemukan pasangan kuadrat.
-- **Keterkaitan:** memakai sifat Bab 11A dan daftar perseksi Bab 10B.
+- **Keterkaitan:** memakai sifat Bab 11A dan daftar kuadrat Bab 10B.
 
 </details>
 
@@ -1094,11 +1094,11 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menuliskan ulang √(a²·b) menjadi a√b dan memakainya pada bilangan konkret.
-- **Poin bahasan:** a² sebagai faktor keluar; b tidak punya faktor perseksi tersisa; mengapa a keluar tanpa akar; memeriksa hasil dengan mengkuadratkan balikan.
-- **Definisi & notasi:** bentuk a√b — a bilangan bulat di luar akar, b bilangan tanpa faktor perseksi tersisa; syarat a ≥ 0.
+- **Poin bahasan:** a² sebagai faktor keluar; b tidak punya faktor kuadrat tersisa; mengapa a keluar tanpa akar; memeriksa hasil dengan mengkuadratkan balikan.
+- **Definisi & notasi:** bentuk a√b — a bilangan bulat di luar akar, b bilangan tanpa faktor kuadrat tersisa; syarat a ≥ 0.
 - **Rumus & prosedur:** rumus: √(a²b) = a√b, a ≥ 0, b ≥ 0; prosedur: keluarkan akar faktor kuadrat → gabungkan sisa di bawah akar → cek balik.
 - **Contoh & latihan:** sederhanakan √36 dan √50 dalam bentuk a√b, lalu cek hasil dengan mengkuadratkan.
-- **Batas & asumsi:** bentuk akhir dianggap sederhana bila sudah tak ada faktor perseksi tersisa; kaidah kesamaan bentuk sederhana dibahas pada Bab 12E.
+- **Batas & asumsi:** bentuk akhir dianggap sederhana bila sudah tak ada faktor kuadrat tersisa; kaidah kesamaan bentuk sederhana dibahas pada Bab 12E.
 - **Keterkaitan:** konsekuensi langsung Bab 11A.
 
 </details>
@@ -1106,13 +1106,13 @@
 <details>
 <summary><strong>C. Langkah rapi menyederhanakan √n yang besar</strong></summary>
 
-**Catatan:** Untuk radikan besar, urutan langkah baku dipasang: cek dulu apakah radikan perseksi sempurna, baru pecah; setiap langkah ditulis berurutan supaya kesalahan memecah mudah ditelusuri dan hasil akhir bisa dicek balik.
+**Catatan:** Untuk radikan besar, urutan langkah baku dipasang: cek dulu apakah radikan kuadrat sempurna, baru pecah; setiap langkah ditulis berurutan supaya kesalahan memecah mudah ditelusuri dan hasil akhir bisa dicek balik.
 
 **Brief:**
 - **Tujuan:** Pembaca menyederhanakan radikan besar dengan urutan langkah tertulis yang rapi dan hasil terverifikasi.
-- **Poin bahasan:** cek perseksi sempurna lebih dulu; memecah bertahap; menuliskan satu langkah per baris; pemeriksaan balik dengan mengkuadratkan hasil.
+- **Poin bahasan:** cek kuadrat sempurna lebih dulu; memecah bertahap; menuliskan satu langkah per baris; pemeriksaan balik dengan mengkuadratkan hasil.
 - **Definisi & notasi:** bentuk campuran akar — gabungan bilangan bulat dan akar (misalnya 3√2); istilah dipakai hanya untuk menyebut bentuk hasil.
-- **Rumus & prosedur:** prosedur: (1) uji akar bulat? → (2) bila tidak, cari faktor perseksi → (3) pecah → (4) tulis bentuk a√b → (5) cek balik.
+- **Rumus & prosedur:** prosedur: (1) uji akar bulat? → (2) bila tidak, cari faktor kuadrat → (3) pecah → (4) tulis bentuk a√b → (5) cek balik.
 - **Contoh & latihan:** sederhanakan √72, √128, dan √150 dengan catatan langkah dan pemeriksaan.
 - **Batas & asumsi:** radikan bilangan bulat positif; radikan pecahan ditangani Bab 12D.
 - **Keterkaitan:** memakai seluruh teknik Bab 12A–B.
@@ -1127,7 +1127,7 @@
 **Brief:**
 - **Tujuan:** Pembaca menyederhanakan akar pecahan dengan salah satu dari dua jalan yang benar dan membandingkan keduanya.
 - **Poin bahasan:** memecah dulu ke √pembilang/√penyebut lalu menyederhanakan dua sisi; memfaktorkan isi pecahan lebih dulu; syarat penyebut > 0; hasil akhir: pecahan berakar tersederhana.
-- **Definisi & notasi:** pecahan berakar tersederhana — tiap radikan sudah tanpa faktor perseksi dan pecahannya sudah paling sederhana.
+- **Definisi & notasi:** pecahan berakar tersederhana — tiap radikan sudah tanpa faktor kuadrat dan pecahannya sudah paling sederhana.
 - **Rumus & prosedur:** rumus: √(a/b) = √a/√b; prosedur: pilih jalan → kerjakan dua sisi/isi → sederhanakan pecahan hasil → cek balik.
 - **Contoh & latihan:** sederhanakan √(50/9) dan √(72/25) dengan dua jalan berbeda, pastikan hasilnya sama.
 - **Batas & asumsi:** penyebut tidak nol dan hasil nyata; bila hasil masih memerlukan operasi pecahan di luar akar, biarkan sebagai bentuk berakar.
@@ -1138,13 +1138,13 @@
 <details>
 <summary><strong>E. Kapan bentuk sudah dianggap sederhana</strong></summary>
 
-**Catatan:** Subbab menetapkan kriteria bentuk akhir: tidak ada faktor perseksi di dalam radikan, radikan bukan pecahan, dan pecahan sudah paling sederhana — kriteria yang membuat hasil akhir setiap orang bisa dibandingkan apakah sama, sekaligus menjadi standar penilaian seluruh latihan akar.
+**Catatan:** Subbab menetapkan kriteria bentuk akhir: tidak ada faktor kuadrat di dalam radikan, radikan bukan pecahan, dan pecahan sudah paling sederhana — kriteria yang membuat hasil akhir setiap orang bisa dibandingkan apakah sama, sekaligus menjadi standar penilaian seluruh latihan akar.
 
 **Brief:**
 - **Tujuan:** Pembaca menilai apakah sebuah bentuk akar sudah tersederhana dan menyebut butir mana yang masih perlu dikerjakan.
 - **Poin bahasan:** tiga kriteria bentuk sederhana; membandingkan dua bentuk yang ternyata sama berbeda tulisan; menyelesaikan pekerjaan yang masih tersisa dari penilaian.
 - **Definisi & notasi:** kriteria bentuk sederhana — daftar tiga pemeriksaan di atas; kesamaan bentuk ≠ kesamaan penulisan.
-- **Rumus & prosedur:** prosedur: faktor perseksi di radikan? → radikan pecahan? → pecahan sudah paling sederhana? → bila semua tidak → bentuk sudah sederhana.
+- **Rumus & prosedur:** prosedur: faktor kuadrat di radikan? → radikan pecahan? → pecahan sudah paling sederhana? → bila semua tidak → bentuk sudah sederhana.
 - **Contoh & latihan:** nilai bentuk berikut: √18; 3√2; √(3/4); 7/√3 — tentukan mana yang sudah sederhana dan kerjakan yang belum.
 - **Batas & asumsi:** kriteria ini berlaku untuk keperluan buku ini dan dipakai konsisten di seluruh latihannya.
 - **Keterkaitan:** menjadi standar penutup sebelum operasi penjumlahan akar.
@@ -1160,7 +1160,7 @@
 - **Tujuan:** Pembaca mengenali tiga kesalahan mencabut faktor dan memperbaikinya dengan pemeriksaan balik.
 - **Poin bahasan:** √(4x) = 2√x, bukan 4√x; √(9 + 16) tidak boleh dicabut per suku (rujuk pagar Bab 11E); hasil keluar yang tidak dicek balik; perbaikan tiap butir.
 - **Definisi & notasi:** pemeriksa balik: kuadratkan hasil — bila tidak mengembalikan radikan awal, langkah salah; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur perbaikan: faktorkan ulang radikan → tentukan faktor perseksi sebenarnya → keluarkan akarnya → cek balik.
+- **Rumus & prosedur:** prosedur perbaikan: faktorkan ulang radikan → tentukan faktor kuadrat sebenarnya → keluarkan akarnya → cek balik.
 - **Contoh & latihan:** perbaiki klaim: √(4x) = 4√x; √75 = 5√3; √(25 · 6) = 5√6 — tentukan mana yang benar dan membetulkan yang salah.
 - **Batas & asumsi:** kesalahan dinilai dari ketepatan langkah; hasil akhir wajib memenuhi kriteria Bab 12E.
 - **Keterkaitan:** memakai pagar Bab 11D–E dan kriteria Bab 12E.
@@ -1266,7 +1266,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca menjelaskan kegunaan menyusun ulang pecahan berakar dan memilih faktor perkalian yang tepat.
-- **Poin bahasan:** kesulitan bentuk a/√b; menyamakan bentuk dengan perkalian bersamaan; faktor √b/√b yang hasilnya √(b²)/b; nilai yang tetap sama; memilih faktor dari penyebutnya.
+- **Poin bahasan:** rasionalisasi tidak mengubah nilai; faktor pengali 1 ditulis √b/√b dengan b > 0; penyebut √b·√b = b; contoh a/√b = a√b/b. Syarat b > 0 menjamin akar real dan penyebut tidak nol.
 - **Definisi & notasi:** penyusunan ulang — mengalih pembilang dan penyebut dengan bentuk yang sama; prinsip: nilai tak berubah.
 - **Rumus & prosedur:** rumus: a/√b = (a√b)/(√b·√b) = (a√b)/b; prosedur: kenali penyebut → kalikan dua sisi dengan √b → sederhanakan penyebut hasil.
 - **Contoh & latihan:** susun ulang 5/√3 ke bentuk tanpa akar di penyebut, lalu 7/√7 (perhatikan hasilnya).
@@ -1364,15 +1364,15 @@
 <details>
 <summary><strong>B. a^(m/n): dua bacaan — akar lalu pangkat</strong></summary>
 
-**Catatan:** Pangkat pecahan penuh diperkenalkan lewat dua bacaan yang setara: kerjakan akar dulu lalu pangkat, atau pangkat dulu lalu akar — keduanya menghasilkan nilai sama, dan pilihan hanya soal kepraktisan, sebagaimana dua jalan menyederhanakan radikan yang sudah dikuasai.
+**Catatan:** Dua urutan akar dan pangkat dibandingkan pada basis yang memenuhi syarat: a > 0 untuk m bulat, atau a = 0 hanya jika m > 0. Pembatasan ini memastikan tidak muncul pembagian dengan nol atau 0^0.
 
 **Brief:**
 - **Tujuan:** Pembaca menuliskan ulang a^(m/n) dengan dua cara benar dan memilih jalan yang lebih ringkas.
-- **Poin bahasan:** membaca penyebut sebagai indeks akar; membaca pembilang sebagai pangkat hasil akar; dua bentuk setara (a^(1/n))^m dan (a^m)^(1/n); memilih jalan dari bentuk a; keputusan tidak mengubah nilai.
+- **Poin bahasan:** penyebut n sebagai indeks akar, pembilang m sebagai pangkat; untuk a > 0 kedua urutan setara; untuk a = 0 wajib m > 0; eksponen negatif mengharuskan basis tidak nol.
 - **Definisi & notasi:** a^(m/n) — pangkat pecahan dengan pembilang pangkat dan penyebut indeks akar; pangkat pecahan negatif tetap mengikuti aturan Bab 3 (balikan).
-- **Rumus & prosedur:** rumus: a^(m/n) = (√[n]{a})^m = √[n]{a^m}; prosedur: baca eksponen → pilih urutan yang paling sedikit langkah → kerjakan → sederhanakan.
+- **Rumus & prosedur:** a^(m/n) = (√[n]{a})^m = √[n]{a^m} untuk n bulat ≥ 2, m bulat, a > 0; juga berlaku untuk a = 0 jika m > 0. Periksa syarat dahulu, lalu pilih urutan yang ringkas.
 - **Contoh & latihan:** tulis 27^(2/3) dengan dua jalan berbeda, pastikan hasilnya sama, lalu kerjakan 4^(3/2).
-- **Batas & asumsi:** pangkat pecahan hanya diterapkan pada bilangan nonnegatif pada buku ini; kasus negatif dirujuk ke Buku 10.
+- **Batas & asumsi:** basis nonnegatif; a > 0 bila m ≤ 0 agar 0^0 dan pembagian dengan nol tidak muncul. Basis negatif dengan pangkat rasional memerlukan pecahan paling sederhana berpenyebut ganjil untuk nilai real dan berada di luar cakupan subbab; tidak semua basis negatif memerlukan bilangan kompleks.
 - **Keterkaitan:** memakai sifat dari Bab 6 dan Bab 15A.
 
 </details>
@@ -1449,12 +1449,12 @@
 **Catatan:** Bab ini melatih dua keterampilan praktis: menimbang nilai akar tanpa menghitung pasti, dan memutuskan mana lebih besar antara dua bentuk akar. Keduanya berdiri pada prinsip aman: bilangan nonnegatif yang dipecahkan secara utuh, maka penambahan atau pengalian monoton mempertahankan urutannya.
 
 <details>
-<summary><strong>A. Estimasi akar dengan apitan bilangan perseksi</strong></summary>
+<summary><strong>A. Estimasi akar dengan apitan bilangan kuadrat</strong></summary>
 
-**Catatan:** Teknik apit dari Bab 10C diperdalam menjadi alat estimasi: radikan diapit dua perseksi sempurna, akar diapit dua bilangan, lalu diperkirakan lebih dekat ke yang mana — jawaban estimasi yang jujur dan cukup untuk menimbang ulang suatu bentuk tanpa pembulatan asal-asalan.
+**Catatan:** Teknik apit dari Bab 10C diperdalam menjadi alat estimasi: radikan diapit dua kuadrat sempurna, akar diapit dua bilangan, lalu diperkirakan lebih dekat ke yang mana — jawaban estimasi yang jujur dan cukup untuk menimbang ulang suatu bentuk tanpa pembulatan asal-asalan.
 
 **Brief:**
-- **Tujuan:** Pembaca mengestimasi nilai akar dengan apitan perseksi sempurna dan menyatakan kehalusan perkiraannya.
+- **Tujuan:** Pembaca mengestimasi nilai akar dengan apitan kuadrat sempurna dan menyatakan kehalusan perkiraannya.
 - **Poin bahasan:** apit bawah-atas dari radikan; akar dari dua ujung apitan; memperkirakan posisi relatif terhadap titik tengah; menulis perkiraan sebagai perbandingan (lebih dekat ke …); pemanfaatan dalam memvalidasi hasil hitung.
 - **Definisi & notasi:** apitan akar — ketikan dua bilangan bulat pengapit yang keduanya dikuadratkan; perkiraan bertanda "<" lebih aman daripada desimal keliru.
 - **Rumus & prosedur:** rumus: k² < n < (k+1)² → k < √n < k+1; prosedur: temukan k → bandingkan jarak n ke k² dan (k+1)² → simpulkan perkiraan.
@@ -1488,7 +1488,7 @@
 **Brief:**
 - **Tujuan:** Pembaca menentukan bentuk campuran mana yang lebih besar dengan salah satu dari dua jalan yang benar.
 - **Poin bahasan:** jalan pertama: samakan radikan lalu bandingkan koefisien; jalan kedua: kuadratkan keduanya; bentuk yang ternyata sama setelah disederhanakan; mengecek hasil dengan estimasi kasar.
-- **Definisi & notasi:** bentuk campuran — a√n dengan a > 0 dan n tanpa faktor perseksi; teknik dari Bab 13A dan 16B dipakai bergantian.
+- **Definisi & notasi:** bentuk campuran — a√n dengan a > 0 dan n tanpa faktor kuadrat; teknik dari Bab 13A dan 16B dipakai bergantian.
 - **Rumus & prosedur:** prosedur jalan 1: sederhanakan → samakan radikan → bandingkan koefisien; prosedur jalan 2: kuadratkan dua bentuk → bandingkan bilangan bulat → simpulkan.
 - **Contoh & latihan:** bandingkan 3√2 dengan 5, 2√7 dengan 3√3, dan putuskan mana yang lebih besar antara √50 dengan 7√2 setelah menyederhanakan bentuknya.
 - **Batas & asumsi:** koefisien positif; bila tanda bisa negatif → kembali ke nilai mutlak sebelum membandingkan.
@@ -1499,7 +1499,7 @@
 <details>
 <summary><strong>D. Estimasi penjumlahan akar dan pemagaran</strong></summary>
 
-**Catatan:** Subbab memakai estimasi sebagai alat menjawab cepat: menambahkan beberapa akar secara perkiraan, lalu menyimpulkan hasil berada di antara dua bilangan bulat — keahlian yang berguna memvalidasi jawaban sebelum dikirim, sekaligus menahan pembaca menghitung akar kuadrat bukan perseksi ke desimal yang tidak diminta.
+**Catatan:** Subbab memakai estimasi sebagai alat menjawab cepat: menambahkan beberapa akar secara perkiraan, lalu menyimpulkan hasil berada di antara dua bilangan bulat — keahlian yang berguna memvalidasi jawaban sebelum dikirim, sekaligus menahan pembaca menghitung akar kuadrat bukan kuadrat ke desimal yang tidak diminta.
 
 **Brief:**
 - **Tujuan:** Pembaca mengestimasi jumlah beberapa akar dan menyimpulkan batas hasil dengan pemagaran.
@@ -1583,7 +1583,7 @@
 </details>
 
 <details>
-<summary><strong>D. Hitung cepat kuadrat di sekitar bulat pangbulat</strong></summary>
+<summary><strong>D. Hitung cepat kuadrat di sekitar bulat bilangan bulat</strong></summary>
 
 **Catatan:** Aplikasi langsung: bilangan seperti 99 atau 101 ditulis ulang sebagai (100 − 1) atau (100 + 1), lalu rumus pangkat dua mengerjakan sisanya — menunjukkan identitas bukan sekadar hafalan latihan tetapi alat mempersingkat perhitungan yang dilakukan orang matematis lama.
 
@@ -1599,14 +1599,14 @@
 </details>
 
 <details>
-<summary><strong>E. Mengenali persegi lengkap: dari tiga suku balik ke satu kuadrat</strong></summary>
+<summary><strong>E. Mengenali kuadrat sempurna: dari tiga suku balik ke satu kuadrat</strong></summary>
 
-**Catatan:** Arah berbalik rumus dilatih: memeriksa apakah tiga suku memenuhi pola a², 2ab, b² lalu menyatukannya kembali menjadi (a ± b)² — keterampilan yang menjadi gerbang pemfaktoran bentuk persegi lengkap dan kunci mengevaluasi akar dari kuadrat penjumlahan.
+**Catatan:** Arah berbalik rumus dilatih: memeriksa apakah tiga suku memenuhi pola a², 2ab, b² lalu menyatukannya kembali menjadi (a ± b)² — keterampilan yang menjadi gerbang pemfaktoran bentuk kuadrat sempurna dan kunci mengevaluasi akar dari kuadrat penjumlahan.
 
 **Brief:**
-- **Tujuan:** Pembaca mengenali bentuk persegi lengkap pada trinomial dan menyatukannya menjadi kuadrat binomial.
-- **Poin bahasan:** syarat dua suku ujung sempurna dan suku tengah tepat dua kali akar keduanya; langkah menentukan a dan b dari ujung; memeriksa tanda suku tengah → memilih varian jumlah/selisih; mengapa bentuk ini disebut persegi lengkap; kaitan dengan evaluasi akar dari trinomial persegi lengkap.
-- **Definisi & notasi:** persegi lengkap — trinomial a² ± 2ab + b²; proses: menyatukan tiga suku menjadi (a ± b)².
+- **Tujuan:** Pembaca mengenali bentuk kuadrat sempurna pada trinomial dan menyatukannya menjadi kuadrat binomial.
+- **Poin bahasan:** syarat dua suku ujung sempurna dan suku tengah tepat dua kali akar keduanya; langkah menentukan a dan b dari ujung; memeriksa tanda suku tengah → memilih varian jumlah/selisih; mengapa bentuk ini disebut kuadrat sempurna; kaitan dengan evaluasi akar dari trinomial kuadrat sempurna.
+- **Definisi & notasi:** kuadrat sempurna — trinomial a² ± 2ab + b²; proses: menyatukan tiga suku menjadi (a ± b)².
 - **Rumus & prosedur:** rumus: a² + 2ab + b² = (a + b)² dan a² − 2ab + b² = (a − b)²; prosedur: periksa ujung → hitung 2√a²√b² → cocokkan suku tengah → tulis sebagai (a ± b)².
 - **Contoh & latihan:** satukan x² + 6x + 9, 4y² − 12y + 9, dan 9m² + 30m + 25 menjadi kuadrat binomial; lalu nilai √(x² + 2xy + y²) untuk x, y ≥ 0.
 - **Batas & asumsi:** hanya tiga suku yang pola lengkapnya terpenuhi; tiga suku tanpa pola tetap dibiarkan.
@@ -1738,36 +1738,36 @@
 <details>
 <summary><strong>Bab 19: Pemfaktoran balikan — menulis ulang sebagai perkalian</strong></summary>
 
-**Catatan:** Bab ini membalik arah kebiasaan seluruh buku: dari mengalih ekspresi menjadi perkalian bentuk sederhana. Tiga pola utama disajikan — perbedaan perseksi, persegi lengkap, dan pemecahan kubik — digabungkan dalam satu alur keputusan: keluarkan faktor bersama dulu, lalu cocokkan pola yang tersisa.
+**Catatan:** Bab ini membalik arah kebiasaan seluruh buku: dari mengalih ekspresi menjadi perkalian bentuk sederhana. Tiga pola utama disajikan — selisih kuadrat, kuadrat sempurna, dan pemecahan kubik — digabungkan dalam satu alur keputusan: keluarkan faktor bersama dulu, lalu cocokkan pola yang tersisa.
 
 <details>
-<summary><strong>A. Perbedaan perseksi: a² − b² = (a − b)(a + b)</strong></summary>
+<summary><strong>A. Selisih kuadrat: a² − b² = (a − b)(a + b)</strong></summary>
 
-**Catatan:** Pemfaktoran paling sering dipakai di seluruh aljabar dibangun dari perkalian dua faktor yang berjarak sama — menghasilkan beda dua perseksi — dan segera dibalik sebagai alat memecah bentuk yang cocok dengan polanya, lengkap dengan uji nilai yang membuktikan kebenarannya sekali jalan.
+**Catatan:** Pemfaktoran paling sering dipakai di seluruh aljabar dibangun dari perkalian dua faktor yang berjarak sama — menghasilkan beda dua kuadrat — dan segera dibalik sebagai alat memecah bentuk yang cocok dengan polanya, dengan pembuktian identitas melalui distributif; uji nilai hanya pemeriksaan tambahan.
 
 **Brief:**
-- **Tujuan:** Pembaca memakai rumus perbedaan perseksi pada dua arah dan mengenali posisi a dan b dari bentuk soal.
-- **Poin bahasan:** pembuktian dengan mengalikan balik dua faktor; a = bilangan/pangkat di tiap suku, bukan semua suku; dua arah rumus (memecah dan memekatkan); uji nilai: bila bentuk cocok → substitusi → hasil nol berarti faktor benar.
-- **Definisi & notasi:** perbedaan perseksi — bentuk a² − b²; pemfaktoran — menulis ulang sebagai perkalian faktor.
+- **Tujuan:** Pembaca memakai rumus selisih kuadrat pada dua arah dan mengenali posisi a dan b dari bentuk soal.
+- **Poin bahasan:** pembuktian dengan mengalikan balik dua faktor; a = bilangan/pangkat di tiap suku, bukan semua suku; dua arah rumus (memecah dan memekatkan); verifikasi identitas dengan mengalikan balik; satu uji substitusi hanya pemeriksaan tambahan, bukan bukti umum.
+- **Definisi & notasi:** selisih kuadrat — bentuk a² − b²; pemfaktoran — menulis ulang sebagai perkalian faktor.
 - **Rumus & prosedur:** rumus: a² − b² = (a − b)(a + b); prosedur: kenali dua suku beda tanda → cocokkan masing-masing dengan pangkat dua → tulis dua faktor → verifikasi kalikan balik.
 - **Contoh & latihan:** pecah 9x² − 25 dan 81 − t², lalu kalikan balik salah satu hasilnya untuk memastikan.
-- **Batas & asumsi:** hanya beda dua perseksi murni; tanda pada kedua suku wajib berlawanan.
+- **Batas & asumsi:** hanya beda dua kuadrat murni; tanda pada kedua suku wajib berlawanan. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.
 - **Keterkaitan:** kebalikan dari identitas Bab 17A–B.
 
 </details>
 
 <details>
-<summary><strong>B. Mengenali perseksi tersembunyi pada tiap suku</strong></summary>
+<summary><strong>B. Mengenali kuadrat tersembunyi pada tiap suku</strong></summary>
 
-**Catatan:** Bentuk nyata jarang tertulis rapi seperti a² − b²; tiap suku sering datang sebagai pangkat, faktor, atau kekuatan variabel — subbab melatih menuliskan ulang kedua suku sebagai perseksi dulu, langkah yang menentukan benar-salahnya seluruh pemfaktoran.
+**Catatan:** Bentuk nyata jarang tertulis rapi seperti a² − b²; tiap suku sering datang sebagai pangkat, faktor, atau kekuatan variabel — subbab melatih menuliskan ulang kedua suku sebagai kuadrat dulu, langkah yang menentukan benar-salahnya seluruh pemfaktoran.
 
 **Brief:**
-- **Tujuan:** Pembaca menuliskan ulang tiap suku sebagai perseksi lalu menjalankan pemfaktoran perbedaan perseksi.
+- **Tujuan:** Pembaca menuliskan ulang tiap suku sebagai kuadrat lalu menjalankan pemfaktoran selisih kuadrat.
 - **Poin bahasan:** 64 = 8², 9x² = (3x)², t⁶ = (t³)²; berhati-hati pada eksponen genap yang harus dibagi dua; menuliskan faktor kuadrat keluar lebih dulu bila ada; memeriksa ulang dengan kalikan-balik.
-- **Definisi & notasi:** suku dalam bentuk perseksi — penulisan ulang tanpa perubahan nilai; pangkat variabel genap → setengahnya menjadi pangkat faktor di luar.
-- **Rumus & prosedur:** prosedur: keluarkan faktor perseksi bila ada → tulis tiap suku sebagai (…)² → jalankan rumus beda perseksi → periksa kalikan-balik.
+- **Definisi & notasi:** suku dalam bentuk kuadrat — penulisan ulang tanpa perubahan nilai; pangkat variabel genap → setengahnya menjadi pangkat faktor di luar.
+- **Rumus & prosedur:** prosedur: keluarkan faktor kuadrat bila ada → tulis tiap suku sebagai (…)² → jalankan rumus selisih kuadrat → periksa kalikan-balik.
 - **Contoh & latihan:** pecah 4x² − 49, 16a⁴ − 81, dan 3x² − 12 (faktor bersama dulu, baru pola tersisa).
-- **Batas & asumsi:** pola harus benar-benar beda dua perseksi setelah langkah awal; bila tidak → lanjutkan ke subbab berikutnya.
+- **Batas & asumsi:** pola harus benar-benar beda dua kuadrat setelah langkah awal; bila tidak → lanjutkan ke subbab berikutnya. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.
 - **Keterkaitan:** memakai teknik Bab 19A dan penyusunan Bab 18.
 
 </details>
@@ -1775,31 +1775,31 @@
 <details>
 <summary><strong>C. Faktor bersama dulu, baru pola</strong></summary>
 
-**Catatan:** Urutan emas pemfaktoran ditegaskan: keluarkan faktor bersama terbesar lebih dulu — baru pola perseksi lengkap/kubik/beda perseksi dicari pada sisa. Tanpa urutan ini, banyak bentuk tampak "tidak terpecahkan" padahal kuncinya cuma sekali membagi.
+**Catatan:** Urutan emas pemfaktoran ditegaskan: keluarkan faktor bersama terbesar lebih dulu — baru pola kuadrat sempurna/kubik/selisih kuadrat dicari pada sisa. Tanpa urutan ini, banyak bentuk tampak "tidak terpecahkan" padahal kuncinya cuma sekali membagi.
 
 **Brief:**
 - **Tujuan:** Pembaca memfaktorkan bentuk bertingkat dengan urutan: faktor bersama → pola tersisa → verifikasi.
-- **Poin bahasan:** faktor bersama terbesar; memeriksa sisa setelah dikeluarkan; sisa yang berupa beda perseksi atau persegi lengkap; menggabungkan pemfaktoran bertingkat; verifikasi akhir dengan perkalian balik seluruh faktor.
+- **Poin bahasan:** faktor bersama terbesar; memeriksa sisa setelah dikeluarkan; sisa yang berupa selisih kuadrat atau kuadrat sempurna; menggabungkan pemfaktoran bertingkat; verifikasi akhir dengan perkalian balik seluruh faktor.
 - **Definisi & notasi:** faktor bersama — pembagi yang dimiliki setiap suku; pemfaktoran bertingkat — dua tahap atau lebih.
-- **Rumus & prosedur:** prosedur: (1) faktor bersama → (2) periksa pola sisa (beda perseksi / persegi lengkap / kubik) → (3) pecah bila cocok → (4) verifikasi kalikan balik.
+- **Rumus & prosedur:** prosedur: (1) faktor bersama → (2) periksa pola sisa (selisih kuadrat / kuadrat sempurna / kubik) → (3) pecah bila cocok → (4) verifikasi kalikan balik.
 - **Contoh & latihan:** pecah 2x³ − 50x dan 3a³ − 12a² + 12a (faktor bersama tiga suku), lalu lihat apakah sisa masih dapat dipecah.
-- **Batas & asumsi:** berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real.
-- **Keterkaitan:** memakai persegi lengkap Bab 17E dan kubik Bab 18C–D.
+- **Batas & asumsi:** berhenti bila sisa tidak cocok pola mana pun; tidak semua polinomial terpecah di atas real. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.
+- **Keterkaitan:** memakai kuadrat sempurna Bab 17E dan kubik Bab 18C–D.
 
 </details>
 
 <details>
 <summary><strong>D. Aplikasi: menyederhanakan pecahan dan uji habis bilangan</strong></summary>
 
-**Catatan:** Dua kegunaan praktis dipasang berdampingan: memperpendek pecahan dengan membatalkan faktor identik, dan menguji habis tidaknya suatu bilangan melalui bentuk beda perseksi — memperlihatkan pemfaktoran sebagai alat kerja nyata, bukan latihan hafalan semata.
+**Catatan:** Dua kegunaan praktis dipasang berdampingan: memperpendek pecahan dengan membatalkan faktor identik, dan menguji habis tidaknya suatu bilangan melalui bentuk selisih kuadrat — memperlihatkan pemfaktoran sebagai alat kerja nyata, bukan latihan hafalan semata.
 
 **Brief:**
-- **Tujuan:** Pembaca memperpendek pecahan dan menjawab soal sisa pembagian memakai pemfaktoran beda perseksi.
+- **Tujuan:** Pembaca memperpendek pecahan dan menjawab soal sisa pembagian memakai pemfaktoran selisih kuadrat.
 - **Poin bahasan:** membatalkan faktor identik pembilang-penyebut; menjaga faktor yang tidak identik; soal uji habis: n² − 81 dengan bentuk (n−9)(n+9); membaca sisa dari bentuk faktor; jebakan membatalkan suku penjumlahan (tidak boleh).
 - **Definisi & notasi:** pembatalan faktor — membagi dua sisi dengan faktor sama; suku penjumlahan tidak bisa dibatalkan sebagian.
 - **Rumus & prosedur:** prosedur per pecahan: faktorkan dua sisi → batalkan faktor persis yang sama → tulis hasil; prosedur uji habis: tulis bentuk → faktorkan → evaluasi.
-- **Contoh & latihan:** sederhanakan (x² − 16)/(x² + 8x + 16), dan hitung 75² − 74² dengan rumus beda perseksi lalu cocokkan dengan hasil kalikan biasa.
-- **Batas & asumsi:** pembatalan hanya pada faktor perkalian; penyebut tidak nol.
+- **Contoh & latihan:** sederhanakan (x² − 16)/(x² + 8x + 16), dan hitung 75² − 74² dengan rumus selisih kuadrat lalu cocokkan dengan hasil kalikan biasa.
+- **Batas & asumsi:** pembatalan hanya pada faktor perkalian; penyebut tidak nol. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.
 - **Keterkaitan:** teknik pecahan dari Bab 14 dan identitas Bab 17.
 
 </details>
@@ -1807,15 +1807,15 @@
 <details>
 <summary><strong>E. Alur keputusan memilih pemfaktoran</strong></summary>
 
-**Catatan:** Subbab merangkai seluruh pola dalam satu alur: faktor bersama → beda perseksi → persegi lengkap → jumlah/selisih kubik → tidak terpecah. Keputusan diambil dari jumlah dan tanda suku, sehingga pembaca tidak lagi menebak-nebak rumus mana yang harus dicoba.
+**Catatan:** Subbab merangkai seluruh pola dalam satu alur: faktor bersama → selisih kuadrat → kuadrat sempurna → jumlah/selisih kubik → tidak terpecah. Keputusan diambil dari jumlah dan tanda suku, sehingga pembaca tidak lagi menebak-nebak rumus mana yang harus dicoba.
 
 **Brief:**
 - **Tujuan:** Pembaca memilih pemfaktoran yang tepat berdasarkan bentuk suku dengan mengikuti satu alur keputusan.
-- **Poin bahasan:** peta keputusan: jumlah suku → tanda → cek pola; dua suku: beda perseksi; tiga suku: persegi lengkap atau tidak; tiga suku beda perseksi: kubik bila pangkatnya tiga; langkah nol tetap: faktor bersama; tanda gagal: pola tidak cocok → biarkan.
+- **Poin bahasan:** peta keputusan: jumlah suku → tanda → cek pola; dua suku: selisih kuadrat; tiga suku: kuadrat sempurna atau tidak; dua suku jumlah/selisih kubik bila masing-masing merupakan pangkat tiga; langkah nol tetap: faktor bersama; tanda gagal: pola tidak cocok → biarkan.
 - **Definisi & notasi:** alur keputusan — urutan pemeriksaan bentuk; seluruh pola dari Bab 17–19.
 - **Rumus & prosedur:** prosedur: (1) faktor bersama → (2) hitung suku → (3) cocokkan tanda dan pangkat ke peta pola → (4) pecah → (5) verifikasi; bila tidak cocok → nyatakan tak terpecah.
-- **Contoh & latihan:** tentukan pemfaktoran terbaik untuk: 2x + 6 (faktor bersama saja); x² − 25; x² + 10x + 25; x³ − 27; x² + 4 (bukti tak terpecah dengan menguji semua pasangan perseksi).
-- **Batas & asumsi:** peta hanya mencakup pola dalam buku ini; pemfaktoran polinomial tingkat tinggi menjadi milik Buku 05.
+- **Contoh & latihan:** tentukan pemfaktoran terbaik untuk: 2x + 6 (faktor bersama saja); x² − 25; x² + 10x + 25; x³ − 27; x² + 4 (tidak mempunyai faktor linear real karena x² + 4 > 0 untuk setiap x real).
+- **Batas & asumsi:** peta hanya mencakup pola dalam buku ini; pemfaktoran polinomial tingkat tinggi menjadi milik Buku 05. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.
 - **Keterkaitan:** menutup trilogi identitas Bab 17–19.
 
 </details>
@@ -1823,7 +1823,7 @@
 <details>
 <summary><strong>F. Kesalahan umum pada pemfaktoran</strong></summary>
 
-**Catatan:** Bab ditutup dengan tiga kesalahan paling merusak: memperlakukan selisih perseksi seperti kuadrat selisih, membatalkan suku di dalam penjumlahan, dan mengaku bentuk sudah "paling terpecah" padahal faktor bersama belum dikeluarkan — ketiganya tertangkap oleh verifikasi perkalian balik yang kini jadi kebiasaan.
+**Catatan:** Bab ditutup dengan tiga kesalahan paling merusak: memperlakukan selisih kuadrat seperti kuadrat selisih, membatalkan suku di dalam penjumlahan, dan mengaku bentuk sudah "paling terpecah" padahal faktor bersama belum dikeluarkan — ketiganya tertangkap oleh verifikasi perkalian balik yang kini jadi kebiasaan.
 
 **Brief:**
 - **Tujuan:** Pembaca mengenali tiga kesalahan pemfaktoran dan memverifikasi hasil akhir dengan kalikan-balik.
@@ -1831,9 +1831,9 @@
 - **Definisi & notasi:** kalikan-balik — perkalian seluruh faktor hasil untuk memastikan mengembalikan bentuk asal; pemeriksaan wajib, bukan opsional.
 - **Rumus & prosedur:** prosedur: faktorkan → kalikan balik → bandingkan dengan bentuk asli → bila beda → telusuri langkah yang salah.
 - **Contoh & latihan:** nilai benar/salah: x² − 9 = (x − 3)²; (x² − 9)/(x − 3) = x − 3; 2x + 4 = 2(x + 2) — kerjakan dan perbaiki yang salah.
-- **Batas & asumsi:** verifikasi berlaku untuk semua bentuk; hasil pemfaktoran tidak pernah mengubah nilai ekspresi.
+- **Batas & asumsi:** verifikasi berlaku untuk semua bentuk; hasil pemfaktoran tidak pernah mengubah nilai ekspresi. Fokus pengenalan dan pembalikan identitas pangkat; tidak mengajarkan pencarian pasangan faktor bentuk kuadrat umum. Prosedur polinomial umum ada pada Buku 05 Bab 9; penerapan hasil kali nol ada pada Buku 03 Bab 6.
 - **Keterkaitan:** pasangan Bab 17F dan 18F, kini pada arah memecah.
-- **Kesalahan umum:** mencampur rumus beda perseksi dengan kuadrat selisih — dua rumus yang terlihat mirip tetapi hasilnya berbeda jauh.
+- **Kesalahan umum:** mencampur rumus selisih kuadrat dengan kuadrat selisih — dua rumus yang terlihat mirip tetapi hasilnya berbeda jauh.
 
 </details>
 </details>
@@ -1846,15 +1846,15 @@
 <details>
 <summary><strong>A. Kubu tanda: di mana tanda paling sering hilang</strong></summary>
 
-**Catatan:** Tanda adalah pencuri paling produktif di seluruh buku ini: tanda negatif pada pangkat genap-ganjil, tanda di kuadrat selisih, tanda saat menarik suku dari dalam kurung. Subbab memetakan lokasi rawan tanda ini sebagai satu daerah periksa tunggal.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca menelusuri tiga lokasi rawan tanda dan memeriksanya sebagai satu rutinitas.
-- **Poin bahasan:** pangkat negatif bergantian (Bab 3); (a − b)² = a² − 2ab + b² dengan 2ab negatif; membuka −(a − b) menjadi −a + b; −a² ≠ (−a)²; lokasi rawan tanda pada seluruh tahap menghitung.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** cek tanda — pemeriksaan rutin pada tiap suku hasil; seluruh rujukan bab berlaku penuh.
-- **Rumus & prosedur:** prosedur cek tanda: tandai suku negatif → kerjakan nilai mutlak dulu → balikkan tanda sesuai aturan → baca ulang hasil dari perspektif tanda.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** telusuri tanda pada: (3 − 8)²; −2³ vs (−2)³; 5 − (3 − x); dan −(−4)² + 3 · (−4).
-- **Batas & asumsi:** tanda ≠ nilai mutlak; keduanya dirujuk ke Bab 10D.
+- **Batas & asumsi:** tanda ≠ nilai mutlak; keduanya dirujuk ke Bab 10D. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** merangkum Bab 3, 10D, 17B, 18B.
 
 </details>
@@ -1862,15 +1862,15 @@
 <details>
 <summary><strong>B. Kubu pangkat: aturan yang diserap ke penjumlahan</strong></summary>
 
-**Catatan:** Keluarga kesalahan pangkat berpusat pada satu dosa asal: menyerap operasi pangkat ke dalam penjumlahan. Dari (a + b)ⁿ sampai akar penjumlahan, semuanya satu kesalahan yang sama dengan wajah berbeda — subbab menyatukannya di sini sebagai satu aturan tunggal yang tidak boleh dilanggar.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca mengenali satu aturan dasar yang melarang penyerapan pangkat ke penjumlahan dan semua wujudnya.
-- **Poin bahasan:** (a + b)ⁿ ≠ aⁿ + bⁿ (Bab 7F); √(a + b) ≠ √a + √b (Bab 11E); (a + b)² ≠ a² + b² (Bab 17F); (a + b)³ ≠ a³ + b³ (Bab 18F); hal yang SAH: (ab)ⁿ = aⁿbⁿ, dan bila seluruh ekspresi ada di bawah satu tanda pangkat → pangkatnya berlaku pada seluruhnya; pemeriksaan dengan angka.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** aturan larangan sebar — ringkasan satu prinsip untuk seluruh wujudnya; tidak ada simbol baru.
-- **Rumus & prosedur:** prosedur: tulis ulang → hitung dua sisi dengan angka → bandingkan → bila beda → kembalikan ke bentuk asli yang sah (pakai identitas/pemfaktoran bila perlu).
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** nilai benar/salah: (2 + 3)² = 2² + 3²; √(9 + 16) = √9 + √16; (2 · 3)⁴ = 2⁴ · 3⁴ — hitung tiap butir.
-- **Batas & asumsi:** pengecualian hanya bentuk yang seluruh komponennya memang di bawah satu tanda operasi.
+- **Batas & asumsi:** pengecualian hanya bentuk yang seluruh komponennya memang di bawah satu tanda operasi. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** sintesis Bab 7F, 11E, 17F, 18F.
 
 </details>
@@ -1878,15 +1878,15 @@
 <details>
 <summary><strong>C. Kubu akar: syarat, indeks, dan pencabutan faktor</strong></summary>
 
-**Catatan:** Tiga dosa akar dirangkum: melupakan syarat nonnegatif, membaca √(a²) sebagai a bulat, serta mencabut faktor yang bukan perseksi penuh. Bersama mereka, kekeliruan membaca pangkat pecahan (penyebut = pembagi) ikut ditarik ke sini karena sumbernya sama: membaca notasi dengan mata yang salah.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca memeriksa tiga dosa akar dan satu kekeliruan baca pangkat pecahan dalam satu daftar periksa.
-- **Poin bahasan:** syarat radikan ≥ 0; √(a²) = |a| bukan a (Bab 10D); mengeluarkan faktor bukan perseksi (Bab 12F); a^(m/n): penyebut = indeks akar, bukan pembagi (Bab 15E); akar tidak sebar ke penjumlahan (Bab 11E).
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** daftar periksa akar — empat butir pemeriksaan sebelum menyetujui hasil; rujukan bab masing-masing.
-- **Rumus & prosedur:** prosedur: periksa syarat → periksa tanda hasil → periksa faktor yang dicabut → cocokkan notasi pangkat-akar → baru setujui hasil.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** nilai benar/salah: √((−6)²) = −6; √(4 · 5) = 2 · 5; 16^(1/4) = 4 — tulis jawaban benar untuk tiap butir dan sebutkan butir mana yang melanggar syarat.
-- **Batas & asumsi:** daftar dipakai sebelum menulis jawaban akhir, bukan setelah dinilai.
+- **Batas & asumsi:** daftar dipakai sebelum menulis jawaban akhir, bukan setelah dinilai. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** merangkum Bab 10–15.
 
 </details>
@@ -1894,15 +1894,15 @@
 <details>
 <summary><strong>D. Kubu pemfaktoran dan penyusunan bentuk</strong></summary>
 
-**Catatan:** Kesalahan terakhir berkumpul di sekitar struktur bentuk: mencampur beda perseksi dengan kuadrat selisih, membatalkan suku, menggabungkan bentuk tidak sejenis, serta memecah pecahan di penyebut penjumlahan — semuanya kesalahan struktur yang tidak akan tertangkap tanpa membaca bentuk secara utuh.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca mengenali empat kesalahan struktur bentuk dan mengoreksinya dengan membaca ulang bentuk.
-- **Poin bahasan:** a² − b² vs (a − b)²; membatalkan suku dalam penjumlahan; menjumlahkan √a + √b yang beda radikan; memecah a/(b + c); urutan yang benar: sederhanakan → cocokkan → jumlahkan/pecahkan.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** kesalahan struktur — salah membaca susunan bentuk (bukan salah angka); seluruh rujukan Bab 13–19.
-- **Rumus & prosedur:** prosedur koreksi: baca bentuk sebagai utuh → identifikasi operasi di tiap tingkat → kerjakan satu tingkat per langkah → verifikasi dengan substitusi angka.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** nilai benar/salah empat klaim: 10/(2 + 3) = 10/2 + 10/3; √8 + √2 = √10; (x² − 4)/(x − 2) = x² − 4; dan 5/(√4) = 5/2 — kerjakan tiap butir dengan aturannya masing-masing.
-- **Batas & asumsi:** verifikasi angka hanya detektor; koreksi tetap harus berbasis aturan.
+- **Batas & asumsi:** verifikasi angka hanya detektor; koreksi tetap harus berbasis aturan. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** menutup seluruh kubu kesalahan buku ini.
 
 </details>
@@ -1910,15 +1910,15 @@
 <details>
 <summary><strong>E. Pertahanan universal: pemeriksaan balik</strong></summary>
 
-**Catatan:** Bab ditutup dengan pertahanan yang berlaku di mana pun: mengulang hasil dengan cara berbeda — kuadrat balik, substitusi angka, kalikan-balik, atau menghitung dua jalan — dan membandingkannya. Kebiasaan inilah yang menangkap hampir semua kesalahan di empat kubu sebelumnya jauh sebelum jawaban dikumpulkan.
+**Catatan:** Latihan diagnosis menggunakan hasil kerja yang sengaja keliru. Pembaca menunjuk langkah pertama yang tidak sah, memperbaikinya, dan memverifikasi hasil; aturan tidak dijelaskan ulang sebagai katalog.
 
 **Brief:**
-- **Tujuan:** Pembaca memilih metode pemeriksaan balik yang sesuai untuk tiap jenis soal dan menjadikannya rutinitas akhir.
-- **Poin bahasan:** empat metode: kuadrat/akar balik (bentuk akar), substitusi angka (identitas dan tanda), kalikan-balik (pemfaktoran), dua jalan berbeda (pangkat dan pecahan); kapan tiap metode dipakai; membaca selisih hasil sebagai petunjuk lokasi kesalahan.
+- **Tujuan:** Pembaca mendiagnosis kesalahan pada kasus subbab ini, memperbaiki langkah pertama yang salah, dan memverifikasi hasilnya.
+- **Poin bahasan:** gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit; tunjuk langkah pertama yang salah atau pemeriksaan yang belum dilakukan; sebutkan syarat yang dilanggar; perbaiki dan verifikasi jawaban. Jangan menyatakan jawaban yang benar sebagai salah hanya karena pemeriksaannya belum ditulis.
 - **Definisi & notasi:** pemeriksaan balik — menghitung ulang hasil dengan metode lain; selisih → indikasi langkah pertama yang keliru.
-- **Rumus & prosedur:** prosedur: selesaikan → pilih metode cek → kerjakan → cocokkan → bila beda → telusuri langkah mencurigakan pertama → perbaiki.
+- **Rumus & prosedur:** periksa data dan syarat → temukan langkah pertama yang salah → sebutkan aturan yang dilanggar → lanjutkan langkah yang benar → verifikasi hasil.
 - **Contoh & latihan:** periksa tiga hasil: √72 = 6√2 (kuadrat balik); (x + 4)² = x² + 16 (substitusi x = 1); 8^(2/3) = 4 (dua jalan: akar dulu vs pangkat dulu) — tentukan mana yang lolos dan mana yang tertangkap.
-- **Batas & asumsi:** pemeriksaan menguatkan, tidak menggantikan pemahaman aturan; hasil tetap wajib berbasis langkah.
+- **Batas & asumsi:** pemeriksaan menguatkan, tidak menggantikan pemahaman aturan; hasil tetap wajib berbasis langkah. Hanya latihan diagnosis, bukan penjelasan ulang aturan atau katalog kesalahan; gunakan prasyarat pada label Keterkaitan bila memerlukan pengingat.
 - **Keterkaitan:** menutup Bab 20; daftar periksa kesiapan menutup buku di Bab 21.
 
 </details>
@@ -1940,40 +1940,40 @@
 - **Definisi & notasi:** peta kemampuan — daftar periksa kompetensi; penunjuk bab untuk tiap butir.
 - **Rumus & prosedur:** prosedur: baca tiap butir → coba satu soal per butir → tandai lulus/ulang → arahkan ulang ke bab sumbernya.
 - **Contoh & latihan:** uji diri tiga butir campuran mewakili tiga bagian: hitung 2⁻³ · 4^(1/2); sederhanakan √75 + 2√3; pecah 4x² − 25 setelah faktor bersama.
-- **Batas & asumsi:** peta hanya mencakup isi buku ini; kemampuan di luar daftar bukan kegagalan tetapi urutan berikutnya.
+- **Batas & asumsi:** peta hanya mencakup isi buku ini; kemampuan di luar daftar bukan kegagalan tetapi urutan berikutnya. Peta lengkap rumpun hanya pada Buku 01 Bab 19E; di sini cukup keputusan berbasis soal tentang capaian buku ini dan satu tujuan lanjutan yang langsung relevan, bukan pemetaan ulang seluruh buku.
 - **Keterkaitan:** merangkum Bab 1–20.
 
 </details>
 
 <details>
-<summary><strong>B. Batas dalam rumpun: tiga buku berikutnya</strong></summary>
+<summary><strong>B. Memilih bentuk hasil: pangkat, akar, atau faktor</strong></summary>
 
-**Catatan:** Peta batas antar buku rumpun dipasang: persamaan, pertidaksamaan, dan polinomial adalah tujuan berikutnya, dengan persyaratan masuk yang jelas — persis kemampuan dari buku ini yang dibutuhkan tiap buku, sehingga pembaca melanjutkan dengan bekal yang tepat, bukan mulai dari nol.
+**Catatan:** Soal penutup menguji representasi hasil sesuai tujuan, bukan mengulang peta seluruh buku.
 
 **Brief:**
-- **Tujuan:** Pembaca menyebut tiga buku lanjutan rumpun beserta bekal spesifik dari buku ini untuk masing-masing.
-- **Poin bahasan:** Buku 03 Persamaan — butuh pemfaktoran, eksponen, dan ketelitian tanda; Buku 04 Pertidaksamaan — butuh sifat nonnegatif, pangkat negatif, dan pemfaktoran; Buku 05 Polinomial — butuh identitas, pembagian polinomial, dan pemfaktoran bertingkat; alasan tiap bekal disebut.
-- **Definisi & notasi:** prasyarat per buku — kemampuan wajib dari buku ini sebelum masuk buku berikutnya; istilah buku lanjutan hanya nama rujukan.
-- **Rumus & prosedur:** prosedur: baca kebutuhan tiap buku → cocokkan dengan peta Bab 21A → tandai prasyarat yang belum tuntas → tutup celahnya sebelum lanjut.
-- **Contoh & latihan:** tentukan bekal mana dari Bab 21A yang paling dipakai saat memecah 3x³ − 12x untuk persamaan (Buku 03), dan menilai tanda (x − 4)(2 − x) > 0 (Buku 04).
-- **Batas & asumsi:** isi buku-buku tersebut tidak dirinci di sini; hanya prasyaratnya yang dipetakan.
-- **Keterkaitan:** menghubungkan buku ini dengan Buku 03–05 rumpun.
+- **Tujuan:** Pembaca memilih bentuk hasil yang tepat dan menjelaskan manfaatnya pada soal tertentu.
+- **Poin bahasan:** nilai eksak versus pendekatan; bentuk faktor untuk membaca nol; bentuk akar dan pangkat pecahan untuk menyatakan nilai yang sama.
+- **Definisi & notasi:** bentuk eksak; bentuk faktor; kesetaraan representasi.
+- **Rumus & prosedur:** baca tujuan soal → tentukan bentuk sasaran → ubah dengan aturan yang sah → periksa syarat dan nilai.
+- **Contoh & latihan:** tulis 27^(2/3) sebagai 9; √72 sebagai 6√2; x² − 9 sebagai (x − 3)(x + 3); sebutkan syarat saat memakai bentuk faktor dalam penyebut.
+- **Batas & asumsi:** tidak menyelesaikan teori polinomial umum atau memetakan ulang buku lain; peta lengkap: Buku 01 Bab 19E.
+- **Keterkaitan:** merangkum bentuk hasil Bab 10–19; pemakaian faktor untuk persamaan berlanjut ke Buku 03.
 
 </details>
 
 <details>
-<summary><strong>C. Batas ke fungsi dan rujukan Calculus</strong></summary>
+<summary><strong>C. Menguji kesetaraan dua bentuk eksak</strong></summary>
 
-**Catatan:** Subbab memasang batas terjauh buku: materi pangkat-akar menjadi fondasi fungsi eksponensial dan polinomial, sedangkan kalkulus — limit, turunan, integral — sama sekali di luar cakupan dan harus dibangun dari dasar terpisah; rujukan disusun sebagai daftar "kemampuan apa yang dibutuhkan di sana", persis sebagaimana diwajibkan oleh batas riset cabang.
+**Catatan:** Pembaca menilai bentuk pangkat dan akar melalui syarat dan manipulasi sah; uji angka hanya penyaring kesalahan.
 
 **Brief:**
-- **Tujuan:** Pembaca menyebut kemampuan buku ini yang menjadi prasyarat kalkulus dan memahami mengapa kalkulus tidak dibahas di sini.
-- **Poin bahasan:** fungsi pangkat dan akar sebagai objek kalkulus pertama; limit membutuhkan penanganan tak hingga — di luar buku; turunan butuh aljabar identitas dan faktorisasi yang kini dikuasai; logaritma tidak dibahas — dirujuk; letak batas: buku ini berhenti pada manipulasi simbolik.
-- **Definisi & notasi:** prasyarat kalkulus — daftar kemampuan aljabar yang dibutuhkan; istilah limit/turunan/integral hanya sebagai nama tujuan, tidak didefinisikan.
-- **Rumus & prosedur:** prosedur: baca daftar prasyarat → cocokkan dengan Bab 21A → bila semua tuntas → buku ini selesai dengan bekal lengkap.
-- **Contoh & latihan:** cocokkan kemampuan berikut dengan bab sumbernya: menyederhanakan (x² − 9)/(x − 3) di dekat x = 3 (arahkan ke identitas dan pembatalan); mengevaluasi 2^(10) dengan cepat (arahkan ke sifat pangkat).
-- **Batas & asumsi:** seluruh materi kalkulus dinyatakan tidak ada dalam buku ini; rujukan hanya berupa prasyarat, bukan isi ajar.
-- **Keterkaitan:** konsisten dengan batas riset cabang: kalkulus dibangun terpisah dari dasar.
+- **Tujuan:** Pembaca menguji kesetaraan dua bentuk dan menyatakan syaratnya.
+- **Poin bahasan:** identitas dengan domain; contoh penyangkal; perbedaan nilai eksak dan desimal pendekatan.
+- **Definisi & notasi:** kesetaraan pada domain yang dinyatakan; contoh penyangkal.
+- **Rumus & prosedur:** catat domain → sederhanakan simbolik → bila klaim salah berikan satu penyangkal → simpulkan dengan syarat.
+- **Contoh & latihan:** uji √(x²) = x pada x = −3; tulis bentuk benar |x|; bandingkan √8 + √2 dan 3√2; tentukan kapan x^0 = 1 dapat digunakan.
+- **Batas & asumsi:** tidak membangun teori fungsi atau kalkulus; hanya validasi ekspresi buku ini.
+- **Keterkaitan:** menggunakan aturan pangkat dan akar serta diagnosis Bab 20.
 
 </details>
 
