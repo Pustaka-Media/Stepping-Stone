@@ -1,0 +1,822 @@
+{
+  "status": "AUTHOR_REVIEW_EXECUTOR_BUKAN_AUDIT_INDEPENDEN",
+  "method": "Review arsitektur dan isi sumber57 Bab, ditambah pemeriksaan terarah critical proof/scope yang dicatat. Hash mengikat snapshot, bukan bukti mesin atau pengesahan Auditor seluruh propositions.",
+  "books": {
+    "25": {
+      "source_sha256": "fc72becda8490f7ebde6ec768d07f8f74617f2df2447ca226e7fe14f22138dda",
+      "target_sha256": "ace6fda256b1c5931ca066f1f225f6868398c105b36c28efd2a57741c01ef056",
+      "chapters": [
+        {
+          "bab": 1,
+          "focus": "Penyebut yang akan dijadikan unit",
+          "review_context": "Lokalisasi ditentukan ring dan himpunan penyebut, bukan simbol pecahan saja.",
+          "bounds": "R komutatif ber-1; ring nol diizinkan; homomorfisme unital.",
+          "ids": [
+            "B25-01A",
+            "B25-01B",
+            "B25-01C",
+            "B25-01D",
+            "B25-01E"
+          ]
+        },
+        {
+          "bab": 2,
+          "focus": "Relasi pecahan dengan witness",
+          "review_context": "Witness tambahan menangani nol-pembagi tanpa pembatalan palsu.",
+          "bounds": "Pasangan(a,s)∈R×S; S multiplikatif.",
+          "ids": [
+            "B25-02A",
+            "B25-02B",
+            "B25-02C",
+            "B25-02D",
+            "B25-02E"
+          ]
+        },
+        {
+          "bab": 3,
+          "focus": "Operasi ring pada kelas",
+          "review_context": "Arithmetic harus bebas wakil sebelum hukum ring diwariskan.",
+          "bounds": "R komutatif ber-1, S multiplikatif; kelas disebut a/s.",
+          "ids": [
+            "B25-03A",
+            "B25-03B",
+            "B25-03C",
+            "B25-03D",
+            "B25-03E",
+            "B25-03F"
+          ]
+        },
+        {
+          "bab": 4,
+          "focus": "Sifat universal dan kernel map asal",
+          "review_context": "Formula target ditentukan oleh citra numerator dan inverse denominator.",
+          "bounds": "Homomorfisme unital antar ring komutatif ber-1.",
+          "ids": [
+            "B25-04A",
+            "B25-04B",
+            "B25-04C",
+            "B25-04D",
+            "B25-04E"
+          ]
+        },
+        {
+          "bab": 5,
+          "focus": "Contoh ring pecahan yang membedakan hipotesis",
+          "review_context": "Contoh menguji konstruk, tidak menggantikan theorem umum.",
+          "bounds": "Ring dan himpunan penyebut selalu disebut.",
+          "ids": [
+            "B25-05A",
+            "B25-05B",
+            "B25-05C",
+            "B25-05D",
+            "B25-05E"
+          ]
+        },
+        {
+          "bab": 6,
+          "focus": "Ideal yang diperluas dan dikontraksi",
+          "review_context": "Setiap ideal target berasal dari contraction, tetapi ideal asal dapat membesar setelah kembali.",
+          "bounds": "I ideal R, J ideal S⁻¹R.",
+          "ids": [
+            "B25-06A",
+            "B25-06B",
+            "B25-06C",
+            "B25-06D",
+            "B25-06E",
+            "B25-06F"
+          ]
+        },
+        {
+          "bab": 7,
+          "focus": "Korespondensi prima",
+          "review_context": "Prima target tepat prima asal yang tidak bertemu penyebut.",
+          "bounds": "Prime proper; bukan primary decomposition.",
+          "ids": [
+            "B25-07A",
+            "B25-07B",
+            "B25-07C",
+            "B25-07D",
+            "B25-07E"
+          ]
+        },
+        {
+          "bab": 8,
+          "focus": "Gelanggang lokal dari satu prima",
+          "review_context": "Lokalisasi di p mempunyai satu maximal ideal tanpa memerlukan theorem existence umum.",
+          "bounds": "R komutatif ber-1, p prima proper diberikan.",
+          "ids": [
+            "B25-08A",
+            "B25-08B",
+            "B25-08C",
+            "B25-08D",
+            "B25-08E",
+            "B25-08F"
+          ]
+        },
+        {
+          "bab": 9,
+          "focus": "Residue field bukan ring lokal",
+          "review_context": "Dua operasi berbeda: inverse penyebut lalu quotient.",
+          "bounds": "p prima proper diberikan; κ(p)=R_p/pR_p.",
+          "ids": [
+            "B25-09A",
+            "B25-09B",
+            "B25-09C",
+            "B25-09D",
+            "B25-09E"
+          ]
+        },
+        {
+          "bab": 10,
+          "focus": "Pecahan modul",
+          "review_context": "Aksi ring localized memakai scalar fraction, bukan product dua anggota modul.",
+          "bounds": "M unital R-modul; S multiplikatif.",
+          "ids": [
+            "B25-10A",
+            "B25-10B",
+            "B25-10C",
+            "B25-10D",
+            "B25-10E"
+          ]
+        },
+        {
+          "bab": 11,
+          "focus": "Map localized dan preservasi kernel",
+          "review_context": "Proof memakai witness numerator; istilah exactness umum milik Buku26.",
+          "bounds": "f:M→N R-linear; S tetap.",
+          "ids": [
+            "B25-11A",
+            "B25-11B",
+            "B25-11C",
+            "B25-11D",
+            "B25-11E"
+          ]
+        },
+        {
+          "bab": 12,
+          "focus": "Quotient ring dan Noetherian setelah localization",
+          "review_context": "Sifat ring mengikuti map pecahan serta contraction ideal.",
+          "bounds": "Noetherian disebut eksplisit untuk permanence.",
+          "ids": [
+            "B25-12A",
+            "B25-12B",
+            "B25-12C",
+            "B25-12D",
+            "B25-12E"
+          ]
+        },
+        {
+          "bab": 13,
+          "focus": "Existence prima dengan ACC sebagai hipotesis",
+          "review_context": "Tidak memakai existence maximal ideal arbitrary yang belum diberikan.",
+          "bounds": "R Noetherian untuk seluruh Bab; S multiplikatif,0∉S.",
+          "ids": [
+            "B25-13A",
+            "B25-13B",
+            "B25-13C",
+            "B25-13D",
+            "B25-13E"
+          ]
+        },
+        {
+          "bab": 14,
+          "focus": "Spec dan himpunan tertutup Zariski",
+          "review_context": "Topologi dibangun di himpunan prime, termasuk prime yang tidak maximal.",
+          "bounds": "Definisi topologi untuk semua R; radical converse dibatasi Noetherian.",
+          "ids": [
+            "B25-14A",
+            "B25-14B",
+            "B25-14C",
+            "B25-14D",
+            "B25-14E"
+          ]
+        },
+        {
+          "bab": 15,
+          "focus": "Standard opens dan kekompakan",
+          "review_context": "D(f) membentuk basis; finite subcover dibuktikan dengan existence yang tersedia.",
+          "bounds": "R arbitrary untuk basis; R Noetherian untuk finite subcover.",
+          "ids": [
+            "B25-15A",
+            "B25-15B",
+            "B25-15C",
+            "B25-15D",
+            "B25-15E"
+          ]
+        },
+        {
+          "bab": 16,
+          "focus": "Kontinuitas dan topologi localization",
+          "review_context": "Map ring membalik arah map spectrum; image localization tidak selalu open.",
+          "bounds": "Homomorfisme unital φ:R→A.",
+          "ids": [
+            "B25-16A",
+            "B25-16B",
+            "B25-16C",
+            "B25-16D",
+            "B25-16E",
+            "B25-16F"
+          ]
+        },
+        {
+          "bab": 17,
+          "focus": "Deteksi lokal dengan hipotesis existence terkendali",
+          "review_context": "Vanishing dan equality submodul dapat diuji pada maximal localizations.",
+          "bounds": "R Noetherian nonnol untuk existence maximal pemuat annihilator; modul boleh arbitrary.",
+          "ids": [
+            "B25-17A",
+            "B25-17B",
+            "B25-17C",
+            "B25-17D",
+            "B25-17E"
+          ]
+        },
+        {
+          "bab": 18,
+          "focus": "Sertifikat lokal-global dan batas pemilik",
+          "review_context": "Tugas akhir menggabungkan fractions, prime correspondence dan topology tanpa mengambil teori buku lain.",
+          "bounds": "Gunakan syarat Noetherian pada langkah existence/deteksi yang memerlukannya.",
+          "ids": [
+            "B25-18A",
+            "B25-18B",
+            "B25-18C",
+            "B25-18D",
+            "B25-18E"
+          ]
+        }
+      ]
+    },
+    "26": {
+      "source_sha256": "f73edbdd022f5c8874e244b33877113613b8897f0810f59b57b9ab67cc64120e",
+      "target_sha256": "32b5c060d415d2c5ac7dd630aea0ff6f4ec2bbc4d44402c6b9a77af35861a205",
+      "chapters": [
+        {
+          "bab": 1,
+          "focus": "Urutan eksak sebagai kernel sama image",
+          "review_context": "Eksak adalah kondisi pada setiap posisi, bukan sekadar composite nol.",
+          "bounds": "R komutatif ber-1; semua modul unital dan map R-linear.",
+          "ids": [
+            "B26-01A",
+            "B26-01B",
+            "B26-01C",
+            "B26-01D",
+            "B26-01E"
+          ]
+        },
+        {
+          "bab": 2,
+          "focus": "Splitting dan extension nonsplit",
+          "review_context": "Split adalah struktur tambahan yang dapat diuji lewat peta.",
+          "bounds": "0→L --i→M --p→N→0 short exact.",
+          "ids": [
+            "B26-02A",
+            "B26-02B",
+            "B26-02C",
+            "B26-02D",
+            "B26-02E"
+          ]
+        },
+        {
+          "bab": 3,
+          "focus": "Hom dan arah exactness",
+          "review_context": "Hom menjaga kernel tetapi tidak selalu surjectivity yang dibutuhkan untuk split.",
+          "bounds": "Modul atas R tetap; Hom pointwise dari B23-05E.",
+          "ids": [
+            "B26-03A",
+            "B26-03B",
+            "B26-03C",
+            "B26-03D",
+            "B26-03E"
+          ]
+        },
+        {
+          "bab": 4,
+          "focus": "Tensor product dari relasi bilinear",
+          "review_context": "Tensor mewakili bilinear balanced maps; bukan product Cartesian.",
+          "bounds": "R commutative ber-1; M,N R-modul.",
+          "ids": [
+            "B26-04A",
+            "B26-04B",
+            "B26-04C",
+            "B26-04D",
+            "B26-04E",
+            "B26-04F"
+          ]
+        },
+        {
+          "bab": 5,
+          "focus": "Right exactness tensor dan kegagalan kiri",
+          "review_context": "Proof right exactness menggunakan quotient presentation, bukan asumsi flat.",
+          "bounds": "R komutatif; semua peta linear.",
+          "ids": [
+            "B26-05A",
+            "B26-05B",
+            "B26-05C",
+            "B26-05D",
+            "B26-05E"
+          ]
+        },
+        {
+          "bab": 6,
+          "focus": "Kompleks dan chain maps",
+          "review_context": "Composite nol memungkinkan quotient cycle modulo boundary.",
+          "bounds": "Complex homological dibatasi bawah bila perlu resolusi; d_i:C_i→C_(i−1).",
+          "ids": [
+            "B26-06A",
+            "B26-06B",
+            "B26-06C",
+            "B26-06D",
+            "B26-06E"
+          ]
+        },
+        {
+          "bab": 7,
+          "focus": "Homology dan cohomology konkret",
+          "review_context": "Homology mencatat kegagalan exactness pada suatu degree.",
+          "bounds": "H_i=Z_i/B_i; H^i=ker d^i/im d^(i−1).",
+          "ids": [
+            "B26-07A",
+            "B26-07B",
+            "B26-07C",
+            "B26-07D",
+            "B26-07E",
+            "B26-07F"
+          ]
+        },
+        {
+          "bab": 8,
+          "focus": "Homotopy sebagai sertifikat map homologis",
+          "review_context": "Homotopic chain maps memberi map homology sama melalui boundary eksplisit.",
+          "bounds": "α,β:C→D chain maps.",
+          "ids": [
+            "B26-08A",
+            "B26-08B",
+            "B26-08C",
+            "B26-08D",
+            "B26-08E"
+          ]
+        },
+        {
+          "bab": 9,
+          "focus": "Resolusi bebas dan prinsip pilihan eksplisit",
+          "review_context": "Resolusi dibangun berulang dari penutup bebas, bukan selalu berhenti.",
+          "bounds": "Modul arbitrary atas R; pilihan preimage basis arbitrary memakai aksioma pilihan sebagai latar set-teoretis.",
+          "ids": [
+            "B26-09A",
+            "B26-09B",
+            "B26-09C",
+            "B26-09D",
+            "B26-09E"
+          ]
+        },
+        {
+          "bab": 10,
+          "focus": "Perbandingan resolusi dan independensi",
+          "review_context": "Independensi berasal dari lift dan homotopy, bukan kemiripan contoh.",
+          "bounds": "F,G free resolutions; augmentations disebut eksplisit.",
+          "ids": [
+            "B26-10A",
+            "B26-10B",
+            "B26-10C",
+            "B26-10D",
+            "B26-10E",
+            "B26-10F"
+          ]
+        },
+        {
+          "bab": 11,
+          "focus": "Definisi Tor dan funktorialitas",
+          "review_context": "Tor memakai homology chain complex tensor resolusi pertama.",
+          "bounds": "i≥0; R commutative ber-1.",
+          "ids": [
+            "B26-11A",
+            "B26-11B",
+            "B26-11C",
+            "B26-11D",
+            "B26-11E"
+          ]
+        },
+        {
+          "bab": 12,
+          "focus": "Tor cyclic dan resolusi yang tidak pendek",
+          "review_context": "Formula cyclic dihitung dari kernel, bukan sekadar gcd ditebak.",
+          "bounds": "Untuk Z/m,m>0; contoh dual numbers diberi ring sendiri.",
+          "ids": [
+            "B26-12A",
+            "B26-12B",
+            "B26-12C",
+            "B26-12D",
+            "B26-12E",
+            "B26-12F"
+          ]
+        },
+        {
+          "bab": 13,
+          "focus": "Definisi Ext dan arah panah",
+          "review_context": "Ext diperoleh dari cohomology Hom dengan resolusi argumen pertama.",
+          "bounds": "i≥0; d^i(φ)=φd_(i+1), tanpa sign tambahan dalam convention ini.",
+          "ids": [
+            "B26-13A",
+            "B26-13B",
+            "B26-13C",
+            "B26-13D",
+            "B26-13E"
+          ]
+        },
+        {
+          "bab": 14,
+          "focus": "Ext cyclic dan hambatan extension",
+          "review_context": "Formula integer memperlihatkan beda Ext dari Tor meski gcd dapat sama.",
+          "bounds": "m,n>0; scalar Z kecuali unit terakhir.",
+          "ids": [
+            "B26-14A",
+            "B26-14B",
+            "B26-14C",
+            "B26-14D",
+            "B26-14E"
+          ]
+        },
+        {
+          "bab": 15,
+          "focus": "Connecting homomorphism pada kompleks",
+          "review_context": "Long exact sequence dibangun dengan lift cycles dan boundary, bukan nama snake lemma saja.",
+          "bounds": "0→A_•→B_•→C_•→0 degreewise short exact.",
+          "ids": [
+            "B26-15A",
+            "B26-15B",
+            "B26-15C",
+            "B26-15D",
+            "B26-15E",
+            "B26-15F"
+          ]
+        },
+        {
+          "bab": 16,
+          "focus": "Long exact sequences pada argumen kedua",
+          "review_context": "Free terms membuat short exact degreewise setelah tensor atau Hom.",
+          "bounds": "M fixed;0→N'→N→N''→0 short exact.",
+          "ids": [
+            "B26-16A",
+            "B26-16B",
+            "B26-16C",
+            "B26-16D",
+            "B26-16E"
+          ]
+        },
+        {
+          "bab": 17,
+          "focus": "Argumen pertama dan horseshoe",
+          "review_context": "Resolusi compatible dibangun agar long exact sequences pertama mempunyai alasan.",
+          "bounds": "0→M'→M→M''→0 short exact; free resolutions memakai pilihan9C.",
+          "ids": [
+            "B26-17A",
+            "B26-17B",
+            "B26-17C",
+            "B26-17D",
+            "B26-17E"
+          ]
+        },
+        {
+          "bab": 18,
+          "focus": "Flat dan projective dalam batas pengantar",
+          "review_context": "Dua properti menjelaskan exactness yang telah diuji, bukan klasifikasi seluruh modul.",
+          "bounds": "R commutative ber-1; definisi melalui map lifting/tensor.",
+          "ids": [
+            "B26-18A",
+            "B26-18B",
+            "B26-18C",
+            "B26-18D",
+            "B26-18E"
+          ]
+        },
+        {
+          "bab": 19,
+          "focus": "Audit hitungan dan batas homologi modul",
+          "review_context": "Tugas akhir meminta resolusi, convention, quotient dan arah map terpisah.",
+          "bounds": "Tidak membuka derived categories, spectral sequences atau homologi ruang.",
+          "ids": [
+            "B26-19A",
+            "B26-19B",
+            "B26-19C",
+            "B26-19D",
+            "B26-19E",
+            "B26-19F"
+          ]
+        }
+      ]
+    },
+    "27": {
+      "source_sha256": "22d778ca8bbae27f18c38a8ab95e04a4a1639c471f5cd4b76f0b688648f0371e",
+      "target_sha256": "1c78f36faae07a8f53956779abebf6eb3a781b724654cb1559c9deff1c62172c",
+      "chapters": [
+        {
+          "bab": 1,
+          "focus": "Ruang afin dan evaluasi polynomial",
+          "review_context": "Titik dipisahkan dari ideal; syarat medan menentukan zero sets yang terlihat.",
+          "bounds": "k field; algebraically closed disebut pada theorem yang membutuhkannya.",
+          "ids": [
+            "B27-01A",
+            "B27-01B",
+            "B27-01C",
+            "B27-01D",
+            "B27-01E"
+          ]
+        },
+        {
+          "bab": 2,
+          "focus": "Himpunan aljabar dari persamaan",
+          "review_context": "Zero set bergantung field dan ideal generated persamaan.",
+          "bounds": "V_k(F)={a:semua f∈F vanishing di a}.",
+          "ids": [
+            "B27-02A",
+            "B27-02B",
+            "B27-02C",
+            "B27-02D",
+            "B27-02E"
+          ]
+        },
+        {
+          "bab": 3,
+          "focus": "Vanishing ideal dan fungsi polynomial",
+          "review_context": "Ideal vanishing selalu radical, sementara ideal presentasi arbitrary dapat menyimpan nilpoten.",
+          "bounds": "k field, X subset k^n.",
+          "ids": [
+            "B27-03A",
+            "B27-03B",
+            "B27-03C",
+            "B27-03D",
+            "B27-03E",
+            "B27-03F"
+          ]
+        },
+        {
+          "bab": 4,
+          "focus": "Topologi Zariski klasik",
+          "review_context": "Closed sets adalah algebraic sets di k^n; ruang tidak biasanya Hausdorff.",
+          "bounds": "Tidak mengambil topologi Spec dari Buku25 sebagai definisi ulang.",
+          "ids": [
+            "B27-04A",
+            "B27-04B",
+            "B27-04C",
+            "B27-04D",
+            "B27-04E"
+          ]
+        },
+        {
+          "bab": 5,
+          "focus": "Lemma algebraic untuk Nullstellensatz",
+          "review_context": "Proof dipilih elementer agar tidak mengimpor Chevalley atau Zorn tersembunyi.",
+          "bounds": "k algebraically closed; finite lists; konsep algebraic independence dirumuskan eksplisit.",
+          "ids": [
+            "B27-05A",
+            "B27-05B",
+            "B27-05C",
+            "B27-05D",
+            "B27-05E"
+          ]
+        },
+        {
+          "bab": 6,
+          "focus": "Weak Nullstellensatz dengan maximal existence yang tersedia",
+          "review_context": "Maximal ideals polynomial ring atas k algebraically closed tepat ideal titik.",
+          "bounds": "k algebraically closed; n finite.",
+          "ids": [
+            "B27-06A",
+            "B27-06B",
+            "B27-06C",
+            "B27-06D",
+            "B27-06E"
+          ]
+        },
+        {
+          "bab": 7,
+          "focus": "Strong Nullstellensatz dan radical",
+          "review_context": "Rabinowitsch trick menambahkan satu variabel untuk mendeteksi pangkat.",
+          "bounds": "k algebraically closed, polynomial ring dengan finite variables.",
+          "ids": [
+            "B27-07A",
+            "B27-07B",
+            "B27-07C",
+            "B27-07D",
+            "B27-07E",
+            "B27-07F"
+          ]
+        },
+        {
+          "bab": 8,
+          "focus": "Cincin koordinat dan data fungsi",
+          "review_context": "Ring coordinate klasik reduced karena memakai vanishing ideal, bukan arbitrary defining ideal.",
+          "bounds": "X algebraic affine; k algebraically closed untuk correspondence ideal-set.",
+          "ids": [
+            "B27-08A",
+            "B27-08B",
+            "B27-08C",
+            "B27-08D",
+            "B27-08E"
+          ]
+        },
+        {
+          "bab": 9,
+          "focus": "Irreducibility dan domain",
+          "review_context": "Irreducibility topologis diterjemahkan ke prime vanishing ideal.",
+          "bounds": "X nonempty algebraic; k algebraically closed untuk converse yang memakai I/V.",
+          "ids": [
+            "B27-09A",
+            "B27-09B",
+            "B27-09C",
+            "B27-09D",
+            "B27-09E"
+          ]
+        },
+        {
+          "bab": 10,
+          "focus": "Noetherian topology dan finite components",
+          "review_context": "Finite decomposition closed sets menggunakan ACC ideal tanpa mengambil primary decomposition ulang.",
+          "bounds": "k algebraically closed; ambient finite variables.",
+          "ids": [
+            "B27-10A",
+            "B27-10B",
+            "B27-10C",
+            "B27-10D",
+            "B27-10E"
+          ]
+        },
+        {
+          "bab": 11,
+          "focus": "Morphism affine melalui polynomial functions",
+          "review_context": "Regular map global didefinisikan coordinatewise sebagai polynomial functions.",
+          "bounds": "X⊆k^n,Y⊆k^m algebraic; classical affine setting.",
+          "ids": [
+            "B27-11A",
+            "B27-11B",
+            "B27-11C",
+            "B27-11D",
+            "B27-11E"
+          ]
+        },
+        {
+          "bab": 12,
+          "focus": "Pullback dan dualitas affine terbatas",
+          "review_context": "Panah fungsi berlawanan dengan map titik; dibuktikan dari coordinates.",
+          "bounds": "k algebraically closed; k-algebra maps unital dan fixing k.",
+          "ids": [
+            "B27-12A",
+            "B27-12B",
+            "B27-12C",
+            "B27-12D",
+            "B27-12E",
+            "B27-12F"
+          ]
+        },
+        {
+          "bab": 13,
+          "focus": "Isomorfisme dan perubahan koordinat",
+          "review_context": "Certificate iso memerlukan map dua arah dan dua composites.",
+          "bounds": "Coordinate algebra tetap k-algebra, scalar field sama.",
+          "ids": [
+            "B27-13A",
+            "B27-13B",
+            "B27-13C",
+            "B27-13D",
+            "B27-13E"
+          ]
+        },
+        {
+          "bab": 14,
+          "focus": "Parabola sebagai certificate lengkap",
+          "review_context": "Kernel substitution dibuktikan untuk arbitrary polynomial, bukan sampel parameter.",
+          "bounds": "k algebraically closed untuk coordinate ring set; algebraic quotient iso sah semua field.",
+          "ids": [
+            "B27-14A",
+            "B27-14B",
+            "B27-14C",
+            "B27-14D",
+            "B27-14E"
+          ]
+        },
+        {
+          "bab": 15,
+          "focus": "Kurva bidang dan cusp",
+          "review_context": "Contoh kurva menguji reducibility, parametrization dan inverse polynomial.",
+          "bounds": "Kurva bidang di sini V(f) dengan f nonconstant nonzero; tidak membangun genus/dimensi umum.",
+          "ids": [
+            "B27-15A",
+            "B27-15B",
+            "B27-15C",
+            "B27-15D",
+            "B27-15E"
+          ]
+        },
+        {
+          "bab": 16,
+          "focus": "Ruang singgung dari persamaan",
+          "review_context": "Tangent space diperoleh linearisasi; singularity dibatasi kurva contoh dengan certificate lokal.",
+          "bounds": "k algebraically closed, characteristic0 untuk kriteria kurva yang dipakai di Bab ini.",
+          "ids": [
+            "B27-16A",
+            "B27-16B",
+            "B27-16C",
+            "B27-16D",
+            "B27-16E",
+            "B27-16F"
+          ]
+        },
+        {
+          "bab": 17,
+          "focus": "Fungsi lokal dan ring lokal kurva",
+          "review_context": "Ring lokal menyimpan fractions yang denominator tidak vanishing pada titik.",
+          "bounds": "X irreducible classical affine, A=k[X] domain; a∈X.",
+          "ids": [
+            "B27-17A",
+            "B27-17B",
+            "B27-17C",
+            "B27-17D",
+            "B27-17E"
+          ]
+        },
+        {
+          "bab": 18,
+          "focus": "Fungsi rational dan opens",
+          "review_context": "Rational functions memakai fraction field domain; rational maps tidak selalu global morphism.",
+          "bounds": "X irreducible, A=k[X] domain; k algebraically closed.",
+          "ids": [
+            "B27-18A",
+            "B27-18B",
+            "B27-18C",
+            "B27-18D",
+            "B27-18E"
+          ]
+        },
+        {
+          "bab": 19,
+          "focus": "Sertifikat persamaan kurva dan karakteristik",
+          "review_context": "Contoh tambahan menguji syarat irreducibility serta informasi ring yang tidak diberikan gambar.",
+          "bounds": "k algebraically closed; syarat characteristic dinyatakan per contoh.",
+          "ids": [
+            "B27-19A",
+            "B27-19B",
+            "B27-19C",
+            "B27-19D",
+            "B27-19E"
+          ]
+        },
+        {
+          "bab": 20,
+          "focus": "Penutup: audit medan, ring dan peta",
+          "review_context": "Tugas akhir menggabungkan seluruh certificate tanpa memasuki kriptografi kurva atau geometri bilangan.",
+          "bounds": "Classical affine geometry; no schemes, genus, projective geometry lengkap.",
+          "ids": [
+            "B27-20A",
+            "B27-20B",
+            "B27-20C",
+            "B27-20D",
+            "B27-20E"
+          ]
+        }
+      ]
+    }
+  },
+  "critical_checks": {
+    "B25-02C": "Transitive witness uwt, bukan pembatalan t.",
+    "B25-03B": "Cross difference t²(as′−a′s) memastikan perubahan satu wakil sah.",
+    "B25-04B": "Pembatalan hanya f(u) unit di target.",
+    "B25-06D": "Saturation memakai witness ut untuk contraction extension.",
+    "B25-08D": "Maximal lokal dikonstruksi dari seluruh nonunits, bukan general Zorn.",
+    "B25-09B": "Residue field formula dibuktikan dua arah, tidak bergantung12B yang belum dibangun saat itu.",
+    "B25-13B": "Maximal disjoint family dipilih via ACC; product dua witnesses memberi primacy.",
+    "B25-15D": "Finite cover proof hanya di Noetherian;1 finite ideal combination.",
+    "B25-16D": "Bijection plus closed-subspace formula memberi inverse continuous, bukan bijection saja.",
+    "B25-17A": "Maximal pemuat annihilator dari ACC; Noetherian eksplisit. Witness di luar maximal tidak boleh masuk annihilator.",
+    "B26-04B": "Free quotient mencantumkan dua additivity dan scalar relations; tensor bukan product Cartesian.",
+    "B26-08E": "k^i(phi)=phi h_(i−1) membalik arah pada Hom.",
+    "B26-09C": "AC disebut untuk arbitrary preimage family; bukan extension terselubung finite lifting.",
+    "B26-09E": "Kernel ε dan image ε sama(ε), memberi resolution periodic sah.",
+    "B26-10C": "Selisih lift dikoreksi oleh h_(i−1)d, lalu exact target memungkinkan lift berikutnya.",
+    "B26-13D": "Ext source arrow berlawanan f, domain/codomain ditulis.",
+    "B26-14D": "Hanya cyclic obstruction criterion dibuktikan, bukan Yoneda classification umum.",
+    "B26-15E": "Dua posisi exactness dilengkapi converse dan koreksi lift, bukan merujuk snake lemma tanpa langkah.",
+    "B26-17B": "Kernel covers exact lewat koreksi komponen pertama; horseshoe tidak mengasumsikan sequence modul split.",
+    "B26-18E": "Projective→split free cover→kernel projective sebagai summand, lalu Hom split exact; converse memakai Hom(F,K)→Hom(K,K) dan retraction.",
+    "B27-03E": "Dibatasi F2 dengan evaluasi semua unsur, tidak meminjam finite-field theorem Buku22 yang belum dibangun.",
+    "B27-05C": "Finite spanning + adjugate det trick, bukan mengasumsikan finite module free.",
+    "B27-05D": "t1−c nonzero via domain injection dan nonunit dari quotient nonzero.",
+    "B27-06A": "Maximal pemuat proper ideal berasal Hilbert/ACC, dengan ID; bukan keberadaan arbitrary tanpa proof.",
+    "B27-07C": "Rabinowitsch substitution ditangani melalui localization + saturation, bukan menghapus denominators tanpa witness.",
+    "B27-12C": "Coordinate functions merekonstruksi map; tidak menebak duality dari beberapa contoh.",
+    "B27-14B": "Kernel parabola memakai identity powers; coefficient ring k[x] tidak dianggap field.",
+    "B27-15C": "Even/odd exponents remainder disjoint, memberi kernel cusp universal.",
+    "B27-16F": "Cotangent dual derivation memberi invariant intrinsic contoh, bukan theorem smoothness umum.",
+    "B27-18C": "Regular map pada opens diperluas eksplisit ke fractions; inverse graph bukan restriction polynomial global.",
+    "B27-19C": "Nonradical equation power tidak dipakai sebagai ideal vanishing tangent."
+  },
+  "overlap_decisions": [
+    "B25-11E proof kernel=image khusus localization; B26-19E hanya memberi nama exactness dan merujuk, tidak proof ulang.",
+    "Primary decomposition B24 hanya dipakai di B25-12E/18D; extension primary18C tugas localization, bukan existence decomposition ulang.",
+    "Tor cyclic kernel dan Ext cyclic cokernel dipisah; dua gcd values sama bukan isi interchangeable.",
+    "B26-07F preview data ker/coker;12F dan19A meminta identifikasi degree/invariant yang berbeda.",
+    "B27-14 parabola memakai certificate ring dan inverse map, tidak sekadar mengulang evaluasi formal B18.",
+    "Cusp15D menolak satu bijective morphism sebagai iso;16F memberi intrinsic tangent invariant;17E memusatkan failure inverse regular di origin;18E menjelaskan birationality.",
+    "B27 underlying points tidak diganti spectrum semua primes;20D secara eksplisit memisahkan classical maximal points dari generic primes.",
+    "Tujuan memakai pembuka seragam dan mayoritas Poin3; variasi tidak dipaksakan kosmetik. Tidak ada klaim semua gaya sudah beragam."
+  ]
+}

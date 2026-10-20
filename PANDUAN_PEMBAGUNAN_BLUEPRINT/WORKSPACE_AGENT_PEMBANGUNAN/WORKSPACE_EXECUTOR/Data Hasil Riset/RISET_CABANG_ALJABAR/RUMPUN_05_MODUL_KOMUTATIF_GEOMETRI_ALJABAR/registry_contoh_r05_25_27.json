@@ -1,0 +1,1095 @@
+{
+  "coverage": "Subset fixtures only; not all299 examples/claims. Cyclic and exponent grids do not prove general theorems.",
+  "fixtures": [
+    {
+      "id": "B25-02A-complete-relation",
+      "actual": true,
+      "expected": true,
+      "scope": "All324 pairs, finite example only"
+    },
+    {
+      "id": "B25-02C-complete-transitivity",
+      "actual": true,
+      "expected": true,
+      "scope": "All5832 triples; not proof for arbitrary R"
+    },
+    {
+      "id": "B25-04D-kernel",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "Entire6 elements of Z6"
+    },
+    {
+      "id": "B25-05A-number-of-classes",
+      "actual": [
+        0,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        1,
+        2
+      ],
+      "scope": "Complete finite model"
+    },
+    {
+      "id": "B25-05A-ring-operations",
+      "actual": true,
+      "expected": true,
+      "scope": "324 sums/products finite model"
+    },
+    {
+      "id": "B25-15A-opens",
+      "actual": [
+        [],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "expected": [
+        [],
+        [
+          2,
+          3
+        ],
+        [
+          3
+        ],
+        [
+          2
+        ]
+      ],
+      "scope": "Prime names on Spec Z6; classification supplied mathematically"
+    },
+    {
+      "id": "B25-09C-residue",
+      "actual": 0,
+      "expected": 0,
+      "scope": "One residue example; nonzero in Z_(5) comes from domain proof"
+    },
+    {
+      "id": "B25-03F-nilpotent-denominator",
+      "actual": [
+        1,
+        2,
+        0
+      ],
+      "expected": [
+        1,
+        2,
+        0
+      ],
+      "scope": "S powers2 in Z4 contains0"
+    },
+    {
+      "id": "B26-12C-kernel-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-1-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-1-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-1-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-1-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-1-6",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-6",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-1-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-1-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-1-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-4",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-4",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-6",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-6",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-2-8",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-2-8",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-3",
+      "actual": 3,
+      "expected": 3,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-3",
+      "actual": 3,
+      "expected": 3,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-6",
+      "actual": 3,
+      "expected": 3,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-6",
+      "actual": 3,
+      "expected": 3,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-3-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-3-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-4",
+      "actual": 4,
+      "expected": 4,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-4",
+      "actual": 4,
+      "expected": 4,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-6",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-6",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-4-8",
+      "actual": 4,
+      "expected": 4,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-4-8",
+      "actual": 4,
+      "expected": 4,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-5",
+      "actual": 5,
+      "expected": 5,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-5",
+      "actual": 5,
+      "expected": 5,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-6",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-6",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-5-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-5-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-3",
+      "actual": 3,
+      "expected": 3,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-3",
+      "actual": 3,
+      "expected": 3,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-4",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-4",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-6",
+      "actual": 6,
+      "expected": 6,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-6",
+      "actual": 6,
+      "expected": 6,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-6-8",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-6-8",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-4",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-6",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-6",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-7",
+      "actual": 7,
+      "expected": 7,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-7",
+      "actual": 7,
+      "expected": 7,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-7-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-7-8",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-4",
+      "actual": 4,
+      "expected": 4,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-4",
+      "actual": 4,
+      "expected": 4,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-5",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-6",
+      "actual": 2,
+      "expected": 2,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-6",
+      "actual": 2,
+      "expected": 2,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-12C-kernel-8-8",
+      "actual": 8,
+      "expected": 8,
+      "scope": "64 finite cyclic pairs; general divisibility proof remains in Brief"
+    },
+    {
+      "id": "B26-14B-cokernel-8-8",
+      "actual": 8,
+      "expected": 8,
+      "scope": "Quotient size, not equality with kernel as set"
+    },
+    {
+      "id": "B26-19A-model",
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "scope": "Kernel/image both size2; quotient cosets separate"
+    },
+    {
+      "id": "B26-09E-periodic-kernel",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "scope": "All25 dual numbers over F5"
+    },
+    {
+      "id": "B26-09E-periodic-image",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          3
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "scope": "Complete finite dual-number example, not all fields proof"
+    },
+    {
+      "id": "B26-05D-tensor-map",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "Tensor ×2 over Z with Z2"
+    },
+    {
+      "id": "B26-13D-chain-lift-type",
+      "actual": [
+        4,
+        4
+      ],
+      "expected": [
+        4,
+        4
+      ],
+      "scope": "For f:Z2→Z4,[1]↦[2], alpha0=×2,alpha1=×1; precomposition reverses Ext first"
+    },
+    {
+      "id": "B26-16E-connecting",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Lift1, differential×2, inverse of inclusion×2 on its image"
+    },
+    {
+      "id": "B27-07C-certificate",
+      "actual": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      "expected": [
+        [
+          [
+            0,
+            0
+          ],
+          1
+        ]
+      ],
+      "scope": "Universal symbolic identity over Z[x,t], hence fields via coefficient map"
+    },
+    {
+      "id": "B27-14A-substitution",
+      "actual": [
+        [
+          [
+            4
+          ],
+          2
+        ]
+      ],
+      "expected": [
+        [
+          [
+            4
+          ],
+          2
+        ]
+      ],
+      "scope": "Symbolic x²y+y² on parabola; characteristic2 coefficient maps to0"
+    },
+    {
+      "id": "B27-15C-parity",
+      "actual": [],
+      "expected": [],
+      "scope": "Exponent grid illustration; all-degree parity proof in Brief"
+    },
+    {
+      "id": "B27-16C-parabola-origin-rank",
+      "actual": 1,
+      "expected": 1,
+      "scope": "Explicit gradient (0,1), rank from nonzero second entry"
+    },
+    {
+      "id": "B27-16D-cusp-origin-gradient",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "Characteristic0 sample"
+    },
+    {
+      "id": "B27-03E-F2",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "All2 elements; polynomial x²−x formally nonzero"
+    }
+  ]
+}

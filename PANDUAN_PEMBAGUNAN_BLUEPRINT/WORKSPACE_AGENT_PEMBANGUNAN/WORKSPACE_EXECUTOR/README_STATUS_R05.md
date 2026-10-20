@@ -56,3 +56,9 @@ Rank15A–D kini terbatas pada ring dengan maximal ideal yang tersedia, bukan ge
 Regresi tambahan: `python3 uji_perbaikan_audit_r05.py`, menolak7 mutant graf. Uji produksi tetap153 fixture/9 mutant/701 hash terjaga/6file idempotent. Seluruh196 Poin tetap;195 Tujuan tetap, hanya15A berubah untuk hipotesis. Tidak mengacak bahasa demi variasi kosmetik.
 
 `hasil_pembangunan_r05_fase_awal.json` mempertahankan byte dan hash laporan pada commit audit. `review_authoring_r05.json` serta ledger sumber/baseline juga tetap rekaman fase awal; hash lama bukan klaim telah mereview target baru. Review terarah terbaru ada pada `review_perbaikan_audit_r05.json`; hasil regresi dan hash target terbaru pada `hasil_perbaikan_audit_r05.json`. `hasil_pembangunan_r05.json` adalah hasil uji produksi yang dijalankan kembali atas target perbaikan. Tidak ada klaim review baru independen atas seluruh196 Brief. Buku25–27 tetap kerangka; PR17 tetap tidak di-merge/ditutup.
+
+## 7. Mandat eksplisit dan pembangunan Buku25–27
+
+Sesudah penyerahan perbaikan23–24, Operator memerintahkan “Bangun Buku25–27 sekarang.” Ketiga target kini dibangun dalam satu penugasan eksplisit:57Bab/299Brief; lihat `README_STATUS_R05_25_27.md` §1–5 dan mandat audit25–27 di Data Hasil Riset. Pernyataan “25–27 kerangka/belum dibangun” pada bagian sebelumnya adalah status fase terdahulu, bukan status target terkini. Tidak mengubah baseline/hash atau laporan fase lama agar seolah sejak awal sudah dibangun.
+
+Kelanjutan yang diotorisasi ini tidak dianggap keputusan Auditor menutup lima temuan23–24. Blueprint23–24 tidak diubah, dan pipeline baru melindungi keduanya. Seluruh23–27 kini berisi94Bab/495Brief; hasil pembangunan bukan persetujuan audit atau penutupan Rumpun05. Tidak menggabungkan/menutup PR17.
