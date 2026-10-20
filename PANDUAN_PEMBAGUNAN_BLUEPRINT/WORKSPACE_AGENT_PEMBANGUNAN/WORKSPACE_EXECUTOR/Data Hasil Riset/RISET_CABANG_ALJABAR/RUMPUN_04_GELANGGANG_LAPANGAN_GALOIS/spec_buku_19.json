@@ -1,0 +1,1934 @@
+{
+  "number": 19,
+  "title": "Domain Integral dan Unik Faktorisasi: Domain Euclid, PID, dan Teorema Bézout",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 19.md",
+  "original_bounds": "Batas: domain integral, domain Euclid, PID, dan unik faktorisasi beserta teorema Bézout. Faktorisasi polinomial elementer di Buku 05; teori bilangan di atasnya menjadi milik cabang Teori Bilangan.",
+  "metadata": {
+    "fokus": "Domain Integral dan Unik Faktorisasi: Domain Euclid, PID, dan Teorema Bézout",
+    "level": "S1 GLOBAL, pembuktian aljabar elementer dan konstruksi himpunan dengan Zorn dinyatakan pada Buku20.",
+    "posisi": "Rumpun04 Buku19; melengkapi17–18 yang tidak ditulis ulang.",
+    "prasyarat": "Buku17–18 domain,ideal,quotient; polynomial dan complex arithmetic Buku05/10.",
+    "konvensi": "Domain/field komutatif ber-1 nonnol; peta field unital. Degree finite dinyatakan lokal. Galois berarti finite normal separable pada theorem korespondensi. Radical iff hanya characteristic0.",
+    "jalur_inti": "Urutan Bab mengikuti dependensi; taskcards memuat langkah dan kasus tersendiri. ID Alat juga menandai urutan pedagogis, bukan klaim semua lemma sebelumnya perlu secara minimal.",
+    "pengayaan": "Konstruksi closure dan proof Artin/Kummer elementer dibatasi; tanpa infinite Galois topology,teori bilangan lanjut,kode atau kriptografi.",
+    "tujuan": [
+      "Batas: domain integral, domain Euclid, PID, dan unik faktorisasi beserta teorema Bézout. Faktorisasi polinomial elementer di Buku 05; teori bilangan di atasnya menjadi milik cabang Teori Bilangan. Letakkan ketakadaan pembagi nol sebagai alasan pembatalan, bukan asumsi semua elemen mempunyai invers.",
+      "Ganti keunikan literal dengan keunikan sampai unit sebelum mendefinisikan gcd.",
+      "Definisi memakai semua pembagi bersama, bukan hanya daftar faktor satu contoh.",
+      "Jelaskan bahwa representasi linear gcd adalah hasil struktural, bukan bagian otomatis definisi gcd.",
+      "Algoritme berhenti karena fungsi bernilai bilangan asli, bukan karena norm harus mutlak biasa.",
+      "Lacak kombinasi linear bersamaan dengan sisa agar keberadaan koefisien Bézout benar-benar dibangun.",
+      "Pembulatan dua koordinat memberikan jaminan sisa untuk semua pembagian, bukan ilustrasi tunggal.",
+      "Derajat sisa turun melalui invers koefisien terdepan; identitas Bézout bergantung medan koefisien.",
+      "Gunakan elemen berukuran minimum untuk mengendalikan seluruh ideal, termasuk kasus ideal nol.",
+      "Dua konsep berimpikasi searah pada domain umum dan menjadi setara pada PID dengan bantuan ideal.",
+      "Keberadaan faktor irreducible diturunkan dari berhentinya rantai ideal principal, bukan diasumsikan sebagai bagian domain.",
+      "Gunakan primeness untuk memasangkan satu faktor lalu lakukan induksi jumlah faktor.",
+      "Setelah theorem PID, pindah ke domain UFD umum dan jelaskan valuasi faktor untuk gcd serta lcm.",
+      "Content memisahkan faktor koefisien dari bagian primitive; bukti produk primitive memakai reduksi modulo prime.",
+      "Penyebut boleh dibersihkan, tetapi kesimpulan kembali ke D memakai content agar tidak kehilangan faktor skalar.",
+      "Gabungkan faktorisasi koefisien di D dengan faktorisasi primitive di K[x], lalu kendalikan uniqueness melalui Gauss.",
+      "Alasan struktural Gauss dipakai untuk dua kriteria, bukan mengulang daftar teknik elementer Buku05.",
+      "Evaluasi akhir menuntut bukti setiap panah dan counterexample yang benar, tanpa membalik hasil karena diagram tampak simetris."
+    ],
+    "cakupan": [
+      "Domain dan pembagian internal",
+      "Unit dan associate",
+      "Gcd dan lcm sebagai sifat universal",
+      "Kombinasi Bézout dan ideal dua generator",
+      "Domain Euclid dan penurunan ukuran",
+      "Euclid diperluas",
+      "Gaussian integers sebagai domain Euclid",
+      "Polynomial atas medan sebagai Euclidean domain",
+      "Ideal principal dan implikasi ED ke PID",
+      "Irreducible dan prime",
+      "Keberadaan faktorisasi dalam PID",
+      "Keunikan faktorisasi dalam PID",
+      "Struktur pembagi dalam UFD",
+      "Content dan lemma Gauss",
+      "Mengangkat faktor dari medan pecahan",
+      "Polynomial di atas UFD tetap UFD",
+      "Kriteria irreducibility melalui reduksi",
+      "Pemisahan ED, PID, dan UFD"
+    ],
+    "hasil_belajar": [
+      [
+        "Pembaca mampu menyelesaikan tugas: membuktikan hukum pembatalan domain tanpa membagi dalam ring.",
+        "Pembaca mampu menyelesaikan tugas: menemukan titik gagalnya pembatalan dalam quotient.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan transitivitas dan arti pembagi unit.",
+        "Pembaca mampu menyelesaikan tugas: menggeneralisasi pembatalan menjadi batas akar polynomial.",
+        "Pembaca mampu menyelesaikan tugas: membedakan subring, ideal dan pembagi utama."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: menguji unit dari persamaan internal.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan tiga aksioma associate.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan a∣b dan b∣a memberi associate.",
+        "Pembaca mampu menyelesaikan tugas: menentukan wakil gcd tanpa menyebutnya kanonik di semua domain.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan unit polynomial domain harus konstan unit."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: memverifikasi gcd dari sifat pembagi.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan dua gcd associate tanpa memilih faktor prima.",
+        "Pembaca mampu menyelesaikan tugas: merumuskan syarat ganda untuk kelipatan bersama terkecil.",
+        "Pembaca mampu menyelesaikan tugas: membedakan pembagi bersama dan generator ideal jumlah.",
+        "Pembaca mampu menyelesaikan tugas: menutup konvensi ekstrem gcd dan lcm."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membuktikan formula ideal dua generator.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan gcd dari (a,b)=(d).",
+        "Pembaca mampu menyelesaikan tugas: memakai identitas1 untuk membuktikan Euclid lemma lokal.",
+        "Pembaca mampu menyelesaikan tugas: menjelaskan keluarga solusi Bézout.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan contoh koefisien yang mustahil."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: memisahkan keberadaan q,r dari keunikan.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan setiap field Euclidean.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan algoritme berhenti.",
+        "Pembaca mampu menyelesaikan tugas: menunjukkan setiap langkah mempertahankan pembagi bersama.",
+        "Pembaca mampu menyelesaikan tugas: membedakan fungsi Euclid dari derajat naif."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: memilih dua baris awal yang menjaga invarian.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan aturan koefisien dari pembagian.",
+        "Pembaca mampu menyelesaikan tugas: memperoleh identitas dari daftar sisa.",
+        "Pembaca mampu menyelesaikan tugas: menyesuaikan gcd dan koefisien oleh unit yang sama.",
+        "Pembaca mampu menyelesaikan tugas: memeriksa hasil tanpa mengulang seluruh algoritme.",
+        "Pembaca mampu menyelesaikan tugas: menyambungkan algoritme ke invers modular polynomial."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membuktikan norma menjaga produk.",
+        "Pembaca mampu menyelesaikan tugas: membangun q dari z/w.",
+        "Pembaca mampu menyelesaikan tugas: menyelesaikan bukti Euclidean Z[i].",
+        "Pembaca mampu menyelesaikan tugas: menentukan semua unit melalui norma.",
+        "Pembaca mampu menyelesaikan tugas: menjalankan pembagian lalu menormalkan hasil."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membangun satu langkah pembagian polynomial.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan sisa berderajat lebih kecil.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan dua pembagian memberi hasil sama.",
+        "Pembaca mampu menyelesaikan tugas: menghitung gcd sekaligus koefisien Bézout.",
+        "Pembaca mampu menyelesaikan tugas: menjelaskan mengapa gcd berubah setelah reduksi."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: memisahkan kasus yang tidak mempunyai elemen nonnol.",
+        "Pembaca mampu menyelesaikan tugas: memilih d yang ukurannya minimal.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan sisa harus nol.",
+        "Pembaca mampu menyelesaikan tugas: menyelesaikan ED⇒PID tanpa melewatkan salah satu arah.",
+        "Pembaca mampu menyelesaikan tugas: memperoleh Bézout umum dari principalitas."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membuktikan implikasi tanpa asumsi PID.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan (p) maximal untuk p irreducible.",
+        "Pembaca mampu menyelesaikan tugas: menggabungkan maximal dan prime ideal.",
+        "Pembaca mampu menyelesaikan tugas: memisahkan irreducible dari prime.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan empat faktor pada contoh benar-benar irreducible."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membuktikan union rantai tetap ideal.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan ACC ideal pada PID.",
+        "Pembaca mampu menyelesaikan tugas: membangun rantai jika faktorisasi terus gagal.",
+        "Pembaca mampu menyelesaikan tugas: menghasilkan faktorisasi hingga.",
+        "Pembaca mampu menyelesaikan tugas: menetapkan domain berlakunya theorem."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: memperluas definisi prime ke banyak faktor.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan pembagi irreducible lain harus associate.",
+        "Pembaca mampu menyelesaikan tugas: mengurangi panjang faktorisasi.",
+        "Pembaca mampu menyelesaikan tugas: menyelesaikan PID⇒UFD.",
+        "Pembaca mampu menyelesaikan tugas: membedakan existence dan uniqueness."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membuktikan lemma menggunakan uniqueness.",
+        "Pembaca mampu menyelesaikan tugas: membangun gcd tanpa algoritme Euclid.",
+        "Pembaca mampu menyelesaikan tugas: membangun lcm yang kompatibel dengan gcd.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan equality hanya sampai unit umum.",
+        "Pembaca mampu menyelesaikan tugas: memisahkan gcd1 dan ideal jumlah seluruh ring."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: menulis f=c(f)f₀ dengan f₀ primitive.",
+        "Pembaca mampu menyelesaikan tugas: membedakan dua normalisasi.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan lemma Gauss.",
+        "Pembaca mampu menyelesaikan tugas: memperoleh c(fg)~c(f)c(g).",
+        "Pembaca mampu menyelesaikan tugas: menghubungkan prime D dan D[x]."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membangun pecahan yang dipakai pada pengangkatan.",
+        "Pembaca mampu menyelesaikan tugas: mengubah polynomial K[x] menjadi skalar kali primitive.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan primitive f=λg memaksa λ unit D.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan faktor nonkonstan K[x] menjadi D[x].",
+        "Pembaca mampu menyelesaikan tugas: membuktikan primitive positif derajat irreducible di D[x] iff di K[x]."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membangun seluruh faktor irreducible.",
+        "Pembaca mampu menyelesaikan tugas: memisahkan konstanta prime dan primitive positif derajat.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan faktor primitive irreducible tetap prime.",
+        "Pembaca mampu menyelesaikan tugas: menyimpulkan theorem D[x] UFD.",
+        "Pembaca mampu menyelesaikan tugas: mengulangi theorem dengan ring koefisien baru."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: membuktikan criterion saat leading coefficient tidak hilang.",
+        "Pembaca mampu menyelesaikan tugas: menjelaskan mengapa uji akar hanya cukup derajat2 atau3.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan criterion p dan p².",
+        "Pembaca mampu menyelesaikan tugas: mempertahankan irreducibility lewat automorfisme.",
+        "Pembaca mampu menyelesaikan tugas: membedakan syarat cukup dari syarat perlu."
+      ],
+      [
+        "Pembaca mampu menyelesaikan tugas: menyusun urutan bukti yang tidak sirkular.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan ideal(2,x) tidak principal.",
+        "Pembaca mampu menyelesaikan tugas: merangkum sertifikat dua faktorisasi berbeda.",
+        "Pembaca mampu menyelesaikan tugas: membandingkan data yang sama pada dua ring.",
+        "Pembaca mampu menyelesaikan tugas: menyatukan algoritme, sertifikat dan batas."
+      ]
+    ],
+    "batas_cakupan": "Batas: domain integral, domain Euclid, PID, dan unik faktorisasi beserta teorema Bézout. Faktorisasi polinomial elementer di Buku 05; teori bilangan di atasnya menjadi milik cabang Teori Bilangan.",
+    "pola_evaluasi": "Sertifikat proof,hitungan exact,counterexample,domain-codomain dan hypothesis tiap theorem.",
+    "rujukan": "sumber_pembangunan_r04_19_22.json: Judson lima file satu karya dibaca selektif; gap proof dilengkapi lokal pada penutupan_celah_bukti_r04_19_22.md, bukan triangulasi independen."
+  },
+  "chapters": [
+    {
+      "title": "Domain dan pembagian internal",
+      "note": "Batas: domain integral, domain Euclid, PID, dan unik faktorisasi beserta teorema Bézout. Faktorisasi polinomial elementer di Buku 05; teori bilangan di atasnya menjadi milik cabang Teori Bilangan. Letakkan ketakadaan pembagi nol sebagai alasan pembatalan, bukan asumsi semua elemen mempunyai invers.",
+      "definition": "D domain komutatif ber-1,1≠0; a∣b berarti b=ac dengan c∈D.",
+      "bounds": "Teori bilangan mendalam bukan cakupan.",
+      "units": [
+        {
+          "id": "B19-01A",
+          "title": "Pembatalan oleh elemen nonnol",
+          "role": "fondasi",
+          "source_line": 2,
+          "note": "Titik penentu argumen: a≠0⇒b=c. ID B19-01A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan hukum pembatalan domain tanpa membagi dalam ring.",
+            "Poin bahasan": "• ab=ac; • a(b−c)=0; • a≠0⇒b=c",
+            "Definisi & notasi": "D domain komutatif ber-1,1≠0; a∣b berarti b=ac dengan c∈D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: ab=ac. a(b−c)=0. a≠0⇒b=c.",
+            "Contoh & latihan": "Di Z,2x=2y⇒x=y; bandingkan2·1=2·3 di Z/4Z.",
+            "Batas & asumsi": "Teori bilangan mendalam bukan cakupan.",
+            "Keterkaitan": "Alat: Buku17–18,ideal dan quotient serta bekal metadata buku; Pemakai: B19-01B; Orientasi: B19-01B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-01B",
+          "title": "Pembagi nol merusak argumen",
+          "role": "inti",
+          "source_line": 3,
+          "note": "Titik penentu argumen: Z/4Z bukan domain. ID B19-01B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menemukan titik gagalnya pembatalan dalam quotient.",
+            "Poin bahasan": "• [2]≠[0]; • [2][2]=[0]; • Z/4Z bukan domain",
+            "Definisi & notasi": "D domain komutatif ber-1,1≠0; a∣b berarti b=ac dengan c∈D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: [2]≠[0]. [2][2]=[0]. Z/4Z bukan domain.",
+            "Contoh & latihan": "Latihan jelaskan mengapa Z/6Z gagal dengan2·3=0.",
+            "Batas & asumsi": "Teori bilangan mendalam bukan cakupan.",
+            "Keterkaitan": "Alat: B19-01A; Pemakai: B19-01C; Orientasi: B19-01C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-01C",
+          "title": "Relasi keterbagian",
+          "role": "inti",
+          "source_line": 4,
+          "note": "Titik penentu argumen: 1∣b dan a∣0. ID B19-01C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menurunkan transitivitas dan arti pembagi unit.",
+            "Poin bahasan": "• b=ac,c=du; • b=adu; • 1∣b dan a∣0",
+            "Definisi & notasi": "D domain komutatif ber-1,1≠0; a∣b berarti b=ac dengan c∈D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: b=ac,c=du. b=adu. 1∣b dan a∣0.",
+            "Contoh & latihan": "Di Z,3∣12∣36; uji apakah0∣5.",
+            "Batas & asumsi": "Teori bilangan mendalam bukan cakupan.",
+            "Keterkaitan": "Alat: B19-01B; Pemakai: B19-01D; Orientasi: B19-01D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-01D",
+          "title": "Persamaan produk nol",
+          "role": "inti",
+          "source_line": 5,
+          "note": "Titik penentu argumen: domain diperlukan. ID B19-01D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menggeneralisasi pembatalan menjadi batas akar polynomial.",
+            "Poin bahasan": "• (a−b)(a+b)=0; • a=b atau a=−b; • domain diperlukan",
+            "Definisi & notasi": "D domain komutatif ber-1,1≠0; a∣b berarti b=ac dengan c∈D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: (a−b)(a+b)=0. a=b atau a=−b. domain diperlukan.",
+            "Contoh & latihan": "x²=1 di Z hanya±1; Z/8Z mempunyai±1,±3.",
+            "Batas & asumsi": "Teori bilangan mendalam bukan cakupan.",
+            "Keterkaitan": "Alat: B19-01C; Pemakai: B19-01E; Orientasi: B19-01E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-01E",
+          "title": "Peta bekal dari ideal",
+          "role": "inti",
+          "source_line": 6,
+          "note": "Titik penentu argumen: inklusi berbalik. ID B19-01E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membedakan subring, ideal dan pembagi utama.",
+            "Poin bahasan": "• (a)={ar}; • a∣b⇔(b)⊆(a); • inklusi berbalik",
+            "Definisi & notasi": "D domain komutatif ber-1,1≠0; a∣b berarti b=ac dengan c∈D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: (a)={ar}. a∣b⇔(b)⊆(a). inklusi berbalik.",
+            "Contoh & latihan": "(12)⊆(3) di Z; latihan terjemahkan6∣18.",
+            "Batas & asumsi": "Teori bilangan mendalam bukan cakupan.",
+            "Keterkaitan": "Alat: B19-01D; Pemakai: B19-02A; Orientasi: B19-02A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Domain dan pembagian internal",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membuktikan hukum pembatalan domain tanpa membagi dalam ring.",
+        "Pembaca mampu menyelesaikan tugas: menemukan titik gagalnya pembatalan dalam quotient.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan transitivitas dan arti pembagi unit.",
+        "Pembaca mampu menyelesaikan tugas: menggeneralisasi pembatalan menjadi batas akar polynomial.",
+        "Pembaca mampu menyelesaikan tugas: membedakan subring, ideal dan pembagi utama."
+      ]
+    },
+    {
+      "title": "Unit dan associate",
+      "note": "Ganti keunikan literal dengan keunikan sampai unit sebelum mendefinisikan gcd.",
+      "definition": "D domain; D× unit; a~b iff a=ub untuk u∈D×.",
+      "bounds": "Tidak mengklasifikasi unit semua domain.",
+      "units": [
+        {
+          "id": "B19-02A",
+          "title": "Unit dan pembagi satu",
+          "role": "fondasi",
+          "source_line": 8,
+          "note": "Titik penentu argumen: unit punya invers unik. ID B19-02A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menguji unit dari persamaan internal.",
+            "Poin bahasan": "• uv=1; • u∣1; • unit punya invers unik",
+            "Definisi & notasi": "D domain; D× unit; a~b iff a=ub untuk u∈D×.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: uv=1. u∣1. unit punya invers unik.",
+            "Contoh & latihan": "Unit Z ialah±1, unit Q[x] konstanta nonnol.",
+            "Batas & asumsi": "Tidak mengklasifikasi unit semua domain.",
+            "Keterkaitan": "Alat: B19-01E; Pemakai: B19-02B; Orientasi: B19-02B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-02B",
+          "title": "Associate sebagai ekuivalensi",
+          "role": "inti",
+          "source_line": 9,
+          "note": "Titik penentu argumen: a=ub,b=vc⇒a=uvc. ID B19-02B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan tiga aksioma associate.",
+            "Poin bahasan": "• a=1a; • a=ub⇒b=u⁻¹a; • a=ub,b=vc⇒a=uvc",
+            "Definisi & notasi": "D domain; D× unit; a~b iff a=ub untuk u∈D×.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: a=1a. a=ub⇒b=u⁻¹a. a=ub,b=vc⇒a=uvc.",
+            "Contoh & latihan": "Di Z,6~−6 tetapi6 tidak associate12.",
+            "Batas & asumsi": "Tidak mengklasifikasi unit semua domain.",
+            "Keterkaitan": "Alat: B19-02A; Pemakai: B19-02C; Orientasi: B19-02C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-02C",
+          "title": "Pembagian dua arah",
+          "role": "inti",
+          "source_line": 10,
+          "note": "Titik penentu argumen: a≠0⇒cd=1. ID B19-02C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan a∣b dan b∣a memberi associate.",
+            "Poin bahasan": "• b=ac,a=bd; • a=acd; • a≠0⇒cd=1",
+            "Definisi & notasi": "D domain; D× unit; a~b iff a=ub untuk u∈D×.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: b=ac,a=bd. a=acd. a≠0⇒cd=1.",
+            "Contoh & latihan": "Pisahkan a=0 yang memaksa b=0; latihan pada polynomial monik.",
+            "Batas & asumsi": "Tidak mengklasifikasi unit semua domain.",
+            "Keterkaitan": "Alat: B19-02B; Pemakai: B19-02D; Orientasi: B19-02D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-02D",
+          "title": "Normalisasi pilihan",
+          "role": "inti",
+          "source_line": 11,
+          "note": "Titik penentu argumen: normalisasi butuh unit. ID B19-02D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menentukan wakil gcd tanpa menyebutnya kanonik di semua domain.",
+            "Poin bahasan": "• Z pilih positif; • F[x] pilih monik; • normalisasi butuh unit",
+            "Definisi & notasi": "D domain; D× unit; a~b iff a=ub untuk u∈D×.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: Z pilih positif. F[x] pilih monik. normalisasi butuh unit.",
+            "Contoh & latihan": "2x+2 dan x+1 associate di Q[x], bukan di Z[x].",
+            "Batas & asumsi": "Tidak mengklasifikasi unit semua domain.",
+            "Keterkaitan": "Alat: B19-02C; Pemakai: B19-02E; Orientasi: B19-02E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-02E",
+          "title": "Unit dan derajat",
+          "role": "inti",
+          "source_line": 12,
+          "note": "Titik penentu argumen: kedua derajat0. ID B19-02E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan unit polynomial domain harus konstan unit.",
+            "Poin bahasan": "• fg=1; • deg(fg)=deg f+deg g; • kedua derajat0",
+            "Definisi & notasi": "D domain; D× unit; a~b iff a=ub untuk u∈D×.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: fg=1. deg(fg)=deg f+deg g. kedua derajat0.",
+            "Contoh & latihan": "Di Z[x],2 bukan unit; latihan bandingkan Q[x].",
+            "Batas & asumsi": "Tidak mengklasifikasi unit semua domain.",
+            "Keterkaitan": "Alat: B19-02D; Pemakai: B19-03A; Orientasi: B19-03A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Unit dan associate",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: menguji unit dari persamaan internal.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan tiga aksioma associate.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan a∣b dan b∣a memberi associate.",
+        "Pembaca mampu menyelesaikan tugas: menentukan wakil gcd tanpa menyebutnya kanonik di semua domain.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan unit polynomial domain harus konstan unit."
+      ]
+    },
+    {
+      "title": "Gcd dan lcm sebagai sifat universal",
+      "note": "Definisi memakai semua pembagi bersama, bukan hanya daftar faktor satu contoh.",
+      "definition": "Gcd d dari a,b berarti d∣a,b dan setiap c∣a,b memenuhi c∣d; a,b tidak keduanya0.",
+      "bounds": "Gcd belum dijamin ada pada domain sembarang.",
+      "units": [
+        {
+          "id": "B19-03A",
+          "title": "Dua syarat gcd",
+          "role": "fondasi",
+          "source_line": 14,
+          "note": "Titik penentu argumen: d unik sampai unit. ID B19-03A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memverifikasi gcd dari sifat pembagi.",
+            "Poin bahasan": "• d∣a,b; • c∣a,b⇒c∣d; • d unik sampai unit",
+            "Definisi & notasi": "Gcd d dari a,b berarti d∣a,b dan setiap c∣a,b memenuhi c∣d; a,b tidak keduanya0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: d∣a,b. c∣a,b⇒c∣d. d unik sampai unit.",
+            "Contoh & latihan": "gcd(12,18)=6; latihan tunjuk3 bukan gcd.",
+            "Batas & asumsi": "Gcd belum dijamin ada pada domain sembarang.",
+            "Keterkaitan": "Alat: B19-02E; Pemakai: B19-03B; Orientasi: B19-03B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-03B",
+          "title": "Keunikan gcd",
+          "role": "inti",
+          "source_line": 15,
+          "note": "Titik penentu argumen: gunakan pembagian dua arah. ID B19-03B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan dua gcd associate tanpa memilih faktor prima.",
+            "Poin bahasan": "• d∣e; • e∣d; • gunakan pembagian dua arah",
+            "Definisi & notasi": "Gcd d dari a,b berarti d∣a,b dan setiap c∣a,b memenuhi c∣d; a,b tidak keduanya0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: d∣e. e∣d. gunakan pembagian dua arah.",
+            "Contoh & latihan": "6 dan−6 sama-sama gcd12,18 di Z.",
+            "Batas & asumsi": "Gcd belum dijamin ada pada domain sembarang.",
+            "Keterkaitan": "Alat: B19-03A; Pemakai: B19-03C; Orientasi: B19-03C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-03C",
+          "title": "Definisi lcm",
+          "role": "inti",
+          "source_line": 16,
+          "note": "Titik penentu argumen: bukan urutan besar angka. ID B19-03C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: merumuskan syarat ganda untuk kelipatan bersama terkecil.",
+            "Poin bahasan": "• a,b∣m; • a,b∣n⇒m∣n; • bukan urutan besar angka",
+            "Definisi & notasi": "Gcd d dari a,b berarti d∣a,b dan setiap c∣a,b memenuhi c∣d; a,b tidak keduanya0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: a,b∣m. a,b∣n⇒m∣n. bukan urutan besar angka.",
+            "Contoh & latihan": "lcm(6,10)=30; latihan mengapa60 bukan lcm.",
+            "Batas & asumsi": "Gcd belum dijamin ada pada domain sembarang.",
+            "Keterkaitan": "Alat: B19-03B; Pemakai: B19-03D; Orientasi: B19-03D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-03D",
+          "title": "Kaitan gcd dengan ideal",
+          "role": "inti",
+          "source_line": 17,
+          "note": "Titik penentu argumen: gcd saja tidak cukup. ID B19-03D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membedakan pembagi bersama dan generator ideal jumlah.",
+            "Poin bahasan": "• (a,b)⊆(d); • equality butuh Bézout; • gcd saja tidak cukup",
+            "Definisi & notasi": "Gcd d dari a,b berarti d∣a,b dan setiap c∣a,b memenuhi c∣d; a,b tidak keduanya0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: (a,b)⊆(d). equality butuh Bézout. gcd saja tidak cukup.",
+            "Contoh & latihan": "Di Z[x],gcd(2,x)=1 tetapi1∉(2,x).",
+            "Batas & asumsi": "Gcd belum dijamin ada pada domain sembarang.",
+            "Keterkaitan": "Alat: B19-03C; Pemakai: B19-03E; Orientasi: B19-03E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-03E",
+          "title": "Kasus salah satu nol",
+          "role": "uji",
+          "source_line": 18,
+          "note": "Titik penentu argumen: lcm(a,0)=0. ID B19-03E; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menutup konvensi ekstrem gcd dan lcm.",
+            "Poin bahasan": "• gcd(a,0)~a; • a≠0; • lcm(a,0)=0",
+            "Definisi & notasi": "Gcd d dari a,b berarti d∣a,b dan setiap c∣a,b memenuhi c∣d; a,b tidak keduanya0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: gcd(a,0)~a. a≠0. lcm(a,0)=0.",
+            "Contoh & latihan": "Latihan normalisasi gcd(−7,0) dan gcd(x²,0).",
+            "Batas & asumsi": "Gcd belum dijamin ada pada domain sembarang.",
+            "Keterkaitan": "Alat: B19-03D; Pemakai: B19-04A; Orientasi: B19-04A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Gcd dan lcm sebagai sifat universal",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: memverifikasi gcd dari sifat pembagi.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan dua gcd associate tanpa memilih faktor prima.",
+        "Pembaca mampu menyelesaikan tugas: merumuskan syarat ganda untuk kelipatan bersama terkecil.",
+        "Pembaca mampu menyelesaikan tugas: membedakan pembagi bersama dan generator ideal jumlah.",
+        "Pembaca mampu menyelesaikan tugas: menutup konvensi ekstrem gcd dan lcm."
+      ]
+    },
+    {
+      "title": "Kombinasi Bézout dan ideal dua generator",
+      "note": "Jelaskan bahwa representasi linear gcd adalah hasil struktural, bukan bagian otomatis definisi gcd.",
+      "definition": "(a,b)={ua+vb:u,v∈D}; ideal dari Buku18 dipakai.",
+      "bounds": "Keberadaan Bézout dijamin sesudah PID/Euclid.",
+      "units": [
+        {
+          "id": "B19-04A",
+          "title": "Ideal kombinasi linear",
+          "role": "fondasi",
+          "source_line": 20,
+          "note": "Titik penentu argumen: setiap ideal memuat a,b memuat ua+vb. ID B19-04A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan formula ideal dua generator.",
+            "Poin bahasan": "• jumlah kombinasi tertutup; • pengalian D menyerap; • setiap ideal memuat a,b memuat ua+vb",
+            "Definisi & notasi": "(a,b)={ua+vb:u,v∈D}; ideal dari Buku18 dipakai.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: jumlah kombinasi tertutup. pengalian D menyerap. setiap ideal memuat a,b memuat ua+vb.",
+            "Contoh & latihan": "(6,10) di Z memuat2=2·6−10.",
+            "Batas & asumsi": "Keberadaan Bézout dijamin sesudah PID/Euclid.",
+            "Keterkaitan": "Alat: B19-03E; Pemakai: B19-04B; Orientasi: B19-04B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-04B",
+          "title": "Generator ideal memberi gcd",
+          "role": "inti",
+          "source_line": 21,
+          "note": "Titik penentu argumen: c∣a,b⇒c∣d. ID B19-04B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menurunkan gcd dari (a,b)=(d).",
+            "Poin bahasan": "• a=dx,b=dy; • d=ua+vb; • c∣a,b⇒c∣d",
+            "Definisi & notasi": "(a,b)={ua+vb:u,v∈D}; ideal dari Buku18 dipakai.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: a=dx,b=dy. d=ua+vb. c∣a,b⇒c∣d.",
+            "Contoh & latihan": "Pada Z,(12,18)=(6); latihan kedua inklusi.",
+            "Batas & asumsi": "Keberadaan Bézout dijamin sesudah PID/Euclid.",
+            "Keterkaitan": "Alat: B19-04A; Pemakai: B19-04C; Orientasi: B19-04C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-04C",
+          "title": "Coprime dan persamaan satu",
+          "role": "inti",
+          "source_line": 22,
+          "note": "Titik penentu argumen: a∣bc⇒a∣c. ID B19-04C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memakai identitas1 untuk membuktikan Euclid lemma lokal.",
+            "Poin bahasan": "• ua+vb=1; • kalikan c; • a∣bc⇒a∣c",
+            "Definisi & notasi": "(a,b)={ua+vb:u,v∈D}; ideal dari Buku18 dipakai.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: ua+vb=1. kalikan c. a∣bc⇒a∣c.",
+            "Contoh & latihan": "1=2·3−5 memberi3∣5c⇒3∣c.",
+            "Batas & asumsi": "Keberadaan Bézout dijamin sesudah PID/Euclid.",
+            "Keterkaitan": "Alat: B19-04B; Pemakai: B19-04D; Orientasi: B19-04D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-04D",
+          "title": "Koefisien tidak unik",
+          "role": "inti",
+          "source_line": 23,
+          "note": "Titik penentu argumen: t∈D. ID B19-04D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menjelaskan keluarga solusi Bézout.",
+            "Poin bahasan": "• ua+vb=d; • (u+tb)a+(v−ta)b=d; • t∈D",
+            "Definisi & notasi": "(a,b)={ua+vb:u,v∈D}; ideal dari Buku18 dipakai.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: ua+vb=d. (u+tb)a+(v−ta)b=d. t∈D.",
+            "Contoh & latihan": "2=2·6−10=7·6−4·10; latihan t=−1.",
+            "Batas & asumsi": "Keberadaan Bézout dijamin sesudah PID/Euclid.",
+            "Keterkaitan": "Alat: B19-04C; Pemakai: B19-04E; Orientasi: B19-04E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-04E",
+          "title": "Batas gcd tanpa Bézout",
+          "role": "uji",
+          "source_line": 24,
+          "note": "Titik penentu argumen: 2A(0)=1 mustahil di Z. ID B19-04E; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan contoh koefisien yang mustahil.",
+            "Poin bahasan": "• 2A(x)+xB(x)=1; • evaluasi x=0; • 2A(0)=1 mustahil di Z",
+            "Definisi & notasi": "(a,b)={ua+vb:u,v∈D}; ideal dari Buku18 dipakai.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: 2A(x)+xB(x)=1. evaluasi x=0. 2A(0)=1 mustahil di Z.",
+            "Contoh & latihan": "Latihan tunjuk identitas ada di Q[x] tetapi tidak Z[x].",
+            "Batas & asumsi": "Keberadaan Bézout dijamin sesudah PID/Euclid.",
+            "Keterkaitan": "Alat: B19-04D; Pemakai: B19-05A; Orientasi: B19-05A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Kombinasi Bézout dan ideal dua generator",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membuktikan formula ideal dua generator.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan gcd dari (a,b)=(d).",
+        "Pembaca mampu menyelesaikan tugas: memakai identitas1 untuk membuktikan Euclid lemma lokal.",
+        "Pembaca mampu menyelesaikan tugas: menjelaskan keluarga solusi Bézout.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan contoh koefisien yang mustahil."
+      ]
+    },
+    {
+      "title": "Domain Euclid dan penurunan ukuran",
+      "note": "Algoritme berhenti karena fungsi bernilai bilangan asli, bukan karena norm harus mutlak biasa.",
+      "definition": "ν:D\\{0}→N0; a=bq+r,r=0 atau ν(r)<ν(b).",
+      "bounds": "Definisi tidak memerlukan ν multiplicative.",
+      "units": [
+        {
+          "id": "B19-05A",
+          "title": "Aksioma pembagian Euclid",
+          "role": "fondasi",
+          "source_line": 26,
+          "note": "Titik penentu argumen: r=0 atau ν(r)<ν(b). ID B19-05A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memisahkan keberadaan q,r dari keunikan.",
+            "Poin bahasan": "• b≠0; • a=bq+r; • r=0 atau ν(r)<ν(b)",
+            "Definisi & notasi": "ν:D\\{0}→N0; a=bq+r,r=0 atau ν(r)<ν(b).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: b≠0. a=bq+r. r=0 atau ν(r)<ν(b).",
+            "Contoh & latihan": "Di Z,17=5·3+2; latihan q berbeda dengan sisa−3.",
+            "Batas & asumsi": "Definisi tidak memerlukan ν multiplicative.",
+            "Keterkaitan": "Alat: B19-04E; Pemakai: B19-05B; Orientasi: B19-05B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-05B",
+          "title": "Kasus medan",
+          "role": "uji",
+          "source_line": 27,
+          "note": "Titik penentu argumen: r=0. ID B19-05B; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan setiap field Euclidean.",
+            "Poin bahasan": "• ν(a)=0 untuk a≠0; • q=a/b; • r=0",
+            "Definisi & notasi": "ν:D\\{0}→N0; a=bq+r,r=0 atau ν(r)<ν(b).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: ν(a)=0 untuk a≠0. q=a/b. r=0.",
+            "Contoh & latihan": "Q denganν konstan0; jangan menuntutν(1)=1.",
+            "Batas & asumsi": "Definisi tidak memerlukan ν multiplicative.",
+            "Keterkaitan": "Alat: B19-05A; Pemakai: B19-05C; Orientasi: B19-05C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-05C",
+          "title": "Algoritme sisa berulang",
+          "role": "inti",
+          "source_line": 28,
+          "note": "Titik penentu argumen: N0 well-ordered. ID B19-05C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan algoritme berhenti.",
+            "Poin bahasan": "• rᵢ₋₁=qᵢrᵢ+rᵢ₊₁; • ν turun ketat; • N0 well-ordered",
+            "Definisi & notasi": "ν:D\\{0}→N0; a=bq+r,r=0 atau ν(r)<ν(b).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: rᵢ₋₁=qᵢrᵢ+rᵢ₊₁. ν turun ketat. N0 well-ordered.",
+            "Contoh & latihan": "252=198+54,198=3·54+36,54=36+18.",
+            "Batas & asumsi": "Definisi tidak memerlukan ν multiplicative.",
+            "Keterkaitan": "Alat: B19-05B; Pemakai: B19-05D; Orientasi: B19-05D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-05D",
+          "title": "Invarian gcd",
+          "role": "inti",
+          "source_line": 29,
+          "note": "Titik penentu argumen: sisa terakhir nonnol gcd. ID B19-05D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menunjukkan setiap langkah mempertahankan pembagi bersama.",
+            "Poin bahasan": "• c∣a,b⇔c∣b,a−qb; • ulangi pembagian sisa; • sisa terakhir nonnol gcd",
+            "Definisi & notasi": "ν:D\\{0}→N0; a=bq+r,r=0 atau ν(r)<ν(b).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: c∣a,b⇔c∣b,a−qb. ulangi pembagian sisa. sisa terakhir nonnol gcd.",
+            "Contoh & latihan": "Urutan252,198 berakhir18; latihan84,30 berakhir6.",
+            "Batas & asumsi": "Definisi tidak memerlukan ν multiplicative.",
+            "Keterkaitan": "Alat: B19-05C; Pemakai: B19-05E; Orientasi: B19-05E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-05E",
+          "title": "Kegagalan divisibilitas ukuran",
+          "role": "uji",
+          "source_line": 30,
+          "note": "Titik penentu argumen: satu contoh bukan bukti umum. ID B19-05E; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membedakan fungsi Euclid dari derajat naif.",
+            "Poin bahasan": "• tentukan ν; • uji semua pembagi nonnol; • satu contoh bukan bukti umum",
+            "Definisi & notasi": "ν:D\\{0}→N0; a=bq+r,r=0 atau ν(r)<ν(b).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: tentukan ν. uji semua pembagi nonnol. satu contoh bukan bukti umum.",
+            "Contoh & latihan": "Pada Z[x],deg tak mengizinkan membagi x oleh2 dengan sisa konstanta.",
+            "Batas & asumsi": "Definisi tidak memerlukan ν multiplicative.",
+            "Keterkaitan": "Alat: B19-05D; Pemakai: B19-06A; Orientasi: B19-06A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Domain Euclid dan penurunan ukuran",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: memisahkan keberadaan q,r dari keunikan.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan setiap field Euclidean.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan algoritme berhenti.",
+        "Pembaca mampu menyelesaikan tugas: menunjukkan setiap langkah mempertahankan pembagi bersama.",
+        "Pembaca mampu menyelesaikan tugas: membedakan fungsi Euclid dari derajat naif."
+      ]
+    },
+    {
+      "title": "Euclid diperluas",
+      "note": "Lacak kombinasi linear bersamaan dengan sisa agar keberadaan koefisien Bézout benar-benar dibangun.",
+      "definition": "rᵢ=sᵢa+tᵢb; semua koefisien tetap di D.",
+      "bounds": "Bukan algoritme keamanan kriptografi.",
+      "units": [
+        {
+          "id": "B19-06A",
+          "title": "Inisialisasi koefisien",
+          "role": "fondasi",
+          "source_line": 32,
+          "note": "Titik penentu argumen: simpan s,t. ID B19-06A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memilih dua baris awal yang menjaga invarian.",
+            "Poin bahasan": "• r₀=a=1a+0b; • r₁=b=0a+1b; • simpan s,t",
+            "Definisi & notasi": "rᵢ=sᵢa+tᵢb; semua koefisien tetap di D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: r₀=a=1a+0b. r₁=b=0a+1b. simpan s,t.",
+            "Contoh & latihan": "Untuk a=252,b=198 mulai pasangan(1,0),(0,1).",
+            "Batas & asumsi": "Bukan algoritme keamanan kriptografi.",
+            "Keterkaitan": "Alat: B19-05E; Pemakai: B19-06B; Orientasi: B19-06B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-06B",
+          "title": "Pembaruan pasangan",
+          "role": "inti",
+          "source_line": 33,
+          "note": "Titik penentu argumen: t analog. ID B19-06B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menurunkan aturan koefisien dari pembagian.",
+            "Poin bahasan": "• rᵢ₊₁=rᵢ₋₁−qᵢrᵢ; • sᵢ₊₁=sᵢ₋₁−qᵢsᵢ; • t analog",
+            "Definisi & notasi": "rᵢ=sᵢa+tᵢb; semua koefisien tetap di D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: rᵢ₊₁=rᵢ₋₁−qᵢrᵢ. sᵢ₊₁=sᵢ₋₁−qᵢsᵢ. t analog.",
+            "Contoh & latihan": "Sisa54=252−198 memiliki pasangan(1,−1).",
+            "Batas & asumsi": "Bukan algoritme keamanan kriptografi.",
+            "Keterkaitan": "Alat: B19-06A; Pemakai: B19-06C; Orientasi: B19-06C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-06C",
+          "title": "Substitusi mundur",
+          "role": "inti",
+          "source_line": 34,
+          "note": "Titik penentu argumen: 18=4·252−5·198. ID B19-06C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memperoleh identitas dari daftar sisa.",
+            "Poin bahasan": "• 18=54−36; • 36=198−3·54; • 18=4·252−5·198",
+            "Definisi & notasi": "rᵢ=sᵢa+tᵢb; semua koefisien tetap di D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: 18=54−36. 36=198−3·54. 18=4·252−5·198.",
+            "Contoh & latihan": "Latihan verifikasi kedua sisi tepat18.",
+            "Batas & asumsi": "Bukan algoritme keamanan kriptografi.",
+            "Keterkaitan": "Alat: B19-06B; Pemakai: B19-06D; Orientasi: B19-06D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-06D",
+          "title": "Normalisasi hasil akhir",
+          "role": "inti",
+          "source_line": 35,
+          "note": "Titik penentu argumen: ud=(us)a+(ut)b. ID B19-06D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyesuaikan gcd dan koefisien oleh unit yang sama.",
+            "Poin bahasan": "• d terakhir; • pilih u unit; • ud=(us)a+(ut)b",
+            "Definisi & notasi": "rᵢ=sᵢa+tᵢb; semua koefisien tetap di D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: d terakhir. pilih u unit. ud=(us)a+(ut)b.",
+            "Contoh & latihan": "Gcd polynomial dinormalisasi monik dengan invers leading coefficient.",
+            "Batas & asumsi": "Bukan algoritme keamanan kriptografi.",
+            "Keterkaitan": "Alat: B19-06C; Pemakai: B19-06E; Orientasi: B19-06E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-06E",
+          "title": "Menguji sertifikat",
+          "role": "inti",
+          "source_line": 36,
+          "note": "Titik penentu argumen: setiap pembagi bersama membagi d. ID B19-06E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memeriksa hasil tanpa mengulang seluruh algoritme.",
+            "Poin bahasan": "• d∣a,b; • sa+tb=d; • setiap pembagi bersama membagi d",
+            "Definisi & notasi": "rᵢ=sᵢa+tᵢb; semua koefisien tetap di D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: d∣a,b. sa+tb=d. setiap pembagi bersama membagi d.",
+            "Contoh & latihan": "Uji gcd84,30:6=−84+3·30.",
+            "Batas & asumsi": "Bukan algoritme keamanan kriptografi.",
+            "Keterkaitan": "Alat: B19-06D; Pemakai: B19-06F; Orientasi: B19-06F; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-06F",
+          "title": "Bézout memberi invers quotient",
+          "role": "inti",
+          "source_line": 37,
+          "note": "Titik penentu argumen: syarat ideal proper. ID B19-06F; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyambungkan algoritme ke invers modular polynomial.",
+            "Poin bahasan": "• uf+vg=1; • dalam D/(f),[v][g]=[1]; • syarat ideal proper",
+            "Definisi & notasi": "rᵢ=sᵢa+tᵢb; semua koefisien tetap di D.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: uf+vg=1. dalam D/(f),[v][g]=[1]. syarat ideal proper.",
+            "Contoh & latihan": "Di Q[x]/(x²−2),[x+1]⁻¹=[x−1].",
+            "Batas & asumsi": "Bukan algoritme keamanan kriptografi.",
+            "Keterkaitan": "Alat: B19-06E; Pemakai: B19-07A; Orientasi: B19-07A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Euclid diperluas",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: memilih dua baris awal yang menjaga invarian.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan aturan koefisien dari pembagian.",
+        "Pembaca mampu menyelesaikan tugas: memperoleh identitas dari daftar sisa.",
+        "Pembaca mampu menyelesaikan tugas: menyesuaikan gcd dan koefisien oleh unit yang sama.",
+        "Pembaca mampu menyelesaikan tugas: memeriksa hasil tanpa mengulang seluruh algoritme.",
+        "Pembaca mampu menyelesaikan tugas: menyambungkan algoritme ke invers modular polynomial."
+      ]
+    },
+    {
+      "title": "Gaussian integers sebagai domain Euclid",
+      "note": "Pembulatan dua koordinat memberikan jaminan sisa untuk semua pembagian, bukan ilustrasi tunggal.",
+      "definition": "Z[i]={a+bi:a,b∈Z}; N(a+bi)=a²+b².",
+      "bounds": "Teori bilangan Gaussian mendalam tidak dibuka.",
+      "units": [
+        {
+          "id": "B19-07A",
+          "title": "Norma multiplicative",
+          "role": "fondasi",
+          "source_line": 39,
+          "note": "Titik penentu argumen: N(z)>0 bila z≠0. ID B19-07A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan norma menjaga produk.",
+            "Poin bahasan": "• N(z)=z z̄; • N(zw)=N(z)N(w); • N(z)>0 bila z≠0",
+            "Definisi & notasi": "Z[i]={a+bi:a,b∈Z}; N(a+bi)=a²+b².",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: N(z)=z z̄. N(zw)=N(z)N(w). N(z)>0 bila z≠0.",
+            "Contoh & latihan": "N(3+i)=10; latihan N((1+i)(2−i))=10.",
+            "Batas & asumsi": "Teori bilangan Gaussian mendalam tidak dibuka.",
+            "Keterkaitan": "Alat: B19-06F; Pemakai: B19-07B; Orientasi: B19-07B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-07B",
+          "title": "Pembulatan dua koordinat",
+          "role": "inti",
+          "source_line": 40,
+          "note": "Titik penentu argumen: q=m+ni. ID B19-07B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membangun q dari z/w.",
+            "Poin bahasan": "• z/w=u+vi; • pilih m,n dengan galat≤1/2; • q=m+ni",
+            "Definisi & notasi": "Z[i]={a+bi:a,b∈Z}; N(a+bi)=a²+b².",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: z/w=u+vi. pilih m,n dengan galat≤1/2. q=m+ni.",
+            "Contoh & latihan": "Latihan bulatkan (7+5i)/(3+i)=2.6+0.8i.",
+            "Batas & asumsi": "Teori bilangan Gaussian mendalam tidak dibuka.",
+            "Keterkaitan": "Alat: B19-07A; Pemakai: B19-07C; Orientasi: B19-07C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-07C",
+          "title": "Batas norma sisa",
+          "role": "uji",
+          "source_line": 41,
+          "note": "Titik penentu argumen: N(r)≤N(w)/2<N(w). ID B19-07C; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyelesaikan bukti Euclidean Z[i].",
+            "Poin bahasan": "• r=z−qw; • N(r)=N(w)·galat²; • N(r)≤N(w)/2<N(w)",
+            "Definisi & notasi": "Z[i]={a+bi:a,b∈Z}; N(a+bi)=a²+b².",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: r=z−qw. N(r)=N(w)·galat². N(r)≤N(w)/2<N(w).",
+            "Contoh & latihan": "Pilih q=3+i sehingga r=−1−i dan N(r)=2<10.",
+            "Batas & asumsi": "Teori bilangan Gaussian mendalam tidak dibuka.",
+            "Keterkaitan": "Alat: B19-07B; Pemakai: B19-07D; Orientasi: B19-07D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-07D",
+          "title": "Unit Gaussian",
+          "role": "inti",
+          "source_line": 42,
+          "note": "Titik penentu argumen: unit±1,±i. ID B19-07D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menentukan semua unit melalui norma.",
+            "Poin bahasan": "• uv=1⇒N(u)=1; • a²+b²=1; • unit±1,±i",
+            "Definisi & notasi": "Z[i]={a+bi:a,b∈Z}; N(a+bi)=a²+b².",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: uv=1⇒N(u)=1. a²+b²=1. unit±1,±i.",
+            "Contoh & latihan": "Latihan tunjuk2+i bukan unit walau nonnol.",
+            "Batas & asumsi": "Teori bilangan Gaussian mendalam tidak dibuka.",
+            "Keterkaitan": "Alat: B19-07C; Pemakai: B19-07E; Orientasi: B19-07E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-07E",
+          "title": "Gcd Gaussian sampai unit",
+          "role": "inti",
+          "source_line": 43,
+          "note": "Titik penentu argumen: gcd(5,2+i)~2+i. ID B19-07E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menjalankan pembagian lalu menormalkan hasil.",
+            "Poin bahasan": "• 5=(2+i)(2−i); • sisa sama0; • gcd(5,2+i)~2+i",
+            "Definisi & notasi": "Z[i]={a+bi:a,b∈Z}; N(a+bi)=a²+b².",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: 5=(2+i)(2−i). sisa sama0. gcd(5,2+i)~2+i.",
+            "Contoh & latihan": "Bandingkan wakil2+i dan−1+2i yang berbeda faktor i.",
+            "Batas & asumsi": "Teori bilangan Gaussian mendalam tidak dibuka.",
+            "Keterkaitan": "Alat: B19-07D; Pemakai: B19-08A; Orientasi: B19-08A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Gaussian integers sebagai domain Euclid",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membuktikan norma menjaga produk.",
+        "Pembaca mampu menyelesaikan tugas: membangun q dari z/w.",
+        "Pembaca mampu menyelesaikan tugas: menyelesaikan bukti Euclidean Z[i].",
+        "Pembaca mampu menyelesaikan tugas: menentukan semua unit melalui norma.",
+        "Pembaca mampu menyelesaikan tugas: menjalankan pembagian lalu menormalkan hasil."
+      ]
+    },
+    {
+      "title": "Polynomial atas medan sebagai Euclidean domain",
+      "note": "Derajat sisa turun melalui invers koefisien terdepan; identitas Bézout bergantung medan koefisien.",
+      "definition": "F field; D=F[x]; ν(f)=deg f untuk f≠0.",
+      "bounds": "Tidak mengulang faktorisasi elementer Buku05.",
+      "units": [
+        {
+          "id": "B19-08A",
+          "title": "Eliminasi leading term",
+          "role": "fondasi",
+          "source_line": 45,
+          "note": "Titik penentu argumen: kurangi a−q₁b. ID B19-08A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membangun satu langkah pembagian polynomial.",
+            "Poin bahasan": "• deg a≥deg b; • q₁=(lc a/lc b)xᵈ; • kurangi a−q₁b",
+            "Definisi & notasi": "F field; D=F[x]; ν(f)=deg f untuk f≠0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: deg a≥deg b. q₁=(lc a/lc b)xᵈ. kurangi a−q₁b.",
+            "Contoh & latihan": "Di Q[x],x²+1=(x−1)(x+1)+2.",
+            "Batas & asumsi": "Tidak mengulang faktorisasi elementer Buku05.",
+            "Keterkaitan": "Alat: B19-07E; Pemakai: B19-08B; Orientasi: B19-08B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-08B",
+          "title": "Terminasi pembagian",
+          "role": "inti",
+          "source_line": 46,
+          "note": "Titik penentu argumen: berhenti di r=0 atau deg r<deg b. ID B19-08B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan sisa berderajat lebih kecil.",
+            "Poin bahasan": "• leading term hilang; • derajat turun; • berhenti di r=0 atau deg r<deg b",
+            "Definisi & notasi": "F field; D=F[x]; ν(f)=deg f untuk f≠0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: leading term hilang. derajat turun. berhenti di r=0 atau deg r<deg b.",
+            "Contoh & latihan": "Latihan bagi x³+1 oleh x²+1 di Q[x].",
+            "Batas & asumsi": "Tidak mengulang faktorisasi elementer Buku05.",
+            "Keterkaitan": "Alat: B19-08A; Pemakai: B19-08C; Orientasi: B19-08C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-08C",
+          "title": "Keunikan quotient dan sisa",
+          "role": "inti",
+          "source_line": 47,
+          "note": "Titik penentu argumen: kontradiksi terhadap asumsi. ID B19-08C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan dua pembagian memberi hasil sama.",
+            "Poin bahasan": "• b(q−q′)=r′−r; • jika q≠q′ derajat≥deg b; • kontradiksi terhadap asumsi",
+            "Definisi & notasi": "F field; D=F[x]; ν(f)=deg f untuk f≠0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: b(q−q′)=r′−r. jika q≠q′ derajat≥deg b. kontradiksi terhadap asumsi.",
+            "Contoh & latihan": "Bandingkan dengan pembagian Z yang q,r bisa berbeda jika sisa negatif diizinkan.",
+            "Batas & asumsi": "Tidak mengulang faktorisasi elementer Buku05.",
+            "Keterkaitan": "Alat: B19-08B; Pemakai: B19-08D; Orientasi: B19-08D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-08D",
+          "title": "Gcd monik polynomial",
+          "role": "inti",
+          "source_line": 48,
+          "note": "Titik penentu argumen: 1=f/2−(x−1)g/2. ID B19-08D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menghitung gcd sekaligus koefisien Bézout.",
+            "Poin bahasan": "• f=x²+1,g=x+1; • sisa konstan2; • 1=f/2−(x−1)g/2",
+            "Definisi & notasi": "F field; D=F[x]; ν(f)=deg f untuk f≠0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: f=x²+1,g=x+1. sisa konstan2. 1=f/2−(x−1)g/2.",
+            "Contoh & latihan": "Latihan verifikasi di Q[x] tanpa pembulatan.",
+            "Batas & asumsi": "Tidak mengulang faktorisasi elementer Buku05.",
+            "Keterkaitan": "Alat: B19-08C; Pemakai: B19-08E; Orientasi: B19-08E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-08E",
+          "title": "Perubahan karakteristik",
+          "role": "inti",
+          "source_line": 49,
+          "note": "Titik penentu argumen: pembagian2 tidak tersedia. ID B19-08E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menjelaskan mengapa gcd berubah setelah reduksi.",
+            "Poin bahasan": "• di F2,x²+1=(x+1)²; • gcd=x+1; • pembagian2 tidak tersedia",
+            "Definisi & notasi": "F field; D=F[x]; ν(f)=deg f untuk f≠0.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: di F2,x²+1=(x+1)². gcd=x+1. pembagian2 tidak tersedia.",
+            "Contoh & latihan": "Latihan bandingkan ideal(f,g) di Q[x] dan F2[x].",
+            "Batas & asumsi": "Tidak mengulang faktorisasi elementer Buku05.",
+            "Keterkaitan": "Alat: B19-08D; Pemakai: B19-09A; Orientasi: B19-09A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Polynomial atas medan sebagai Euclidean domain",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membangun satu langkah pembagian polynomial.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan sisa berderajat lebih kecil.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan dua pembagian memberi hasil sama.",
+        "Pembaca mampu menyelesaikan tugas: menghitung gcd sekaligus koefisien Bézout.",
+        "Pembaca mampu menyelesaikan tugas: menjelaskan mengapa gcd berubah setelah reduksi."
+      ]
+    },
+    {
+      "title": "Ideal principal dan implikasi ED ke PID",
+      "note": "Gunakan elemen berukuran minimum untuk mengendalikan seluruh ideal, termasuk kasus ideal nol.",
+      "definition": "PID ialah domain setiap idealnya principal.",
+      "bounds": "Tidak menyatakan converse PID⇒ED.",
+      "units": [
+        {
+          "id": "B19-09A",
+          "title": "Ideal nol",
+          "role": "fondasi",
+          "source_line": 51,
+          "note": "Titik penentu argumen: argumen minimum tidak dipakai. ID B19-09A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memisahkan kasus yang tidak mempunyai elemen nonnol.",
+            "Poin bahasan": "• I={0}; • I=(0); • argumen minimum tidak dipakai",
+            "Definisi & notasi": "PID ialah domain setiap idealnya principal.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: I={0}. I=(0). argumen minimum tidak dipakai.",
+            "Contoh & latihan": "Latihan identifikasi generator ideal nol pada Z[i].",
+            "Batas & asumsi": "Tidak menyatakan converse PID⇒ED.",
+            "Keterkaitan": "Alat: B19-08E; Pemakai: B19-09B; Orientasi: B19-09B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-09B",
+          "title": "Minimum pada ideal nonnol",
+          "role": "inti",
+          "source_line": 52,
+          "note": "Titik penentu argumen: well-order N0. ID B19-09B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memilih d yang ukurannya minimal.",
+            "Poin bahasan": "• I≠0; • pilih d∈I denganν(d) minimum; • well-order N0",
+            "Definisi & notasi": "PID ialah domain setiap idealnya principal.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: I≠0. pilih d∈I denganν(d) minimum. well-order N0.",
+            "Contoh & latihan": "Pada Z,ideal berisi6,10 memiliki elemen positif minimum2.",
+            "Batas & asumsi": "Tidak menyatakan converse PID⇒ED.",
+            "Keterkaitan": "Alat: B19-09A; Pemakai: B19-09C; Orientasi: B19-09C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-09C",
+          "title": "Pembagian anggota ideal",
+          "role": "inti",
+          "source_line": 53,
+          "note": "Titik penentu argumen: r≠0 melawan minimum. ID B19-09C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan sisa harus nol.",
+            "Poin bahasan": "• a∈I,a=dq+r; • r=a−dq∈I; • r≠0 melawan minimum",
+            "Definisi & notasi": "PID ialah domain setiap idealnya principal.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: a∈I,a=dq+r. r=a−dq∈I. r≠0 melawan minimum.",
+            "Contoh & latihan": "Simpulkan setiap a∈I berada(d).",
+            "Batas & asumsi": "Tidak menyatakan converse PID⇒ED.",
+            "Keterkaitan": "Alat: B19-09B; Pemakai: B19-09D; Orientasi: B19-09D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-09D",
+          "title": "Dua inklusi ideal",
+          "role": "inti",
+          "source_line": 54,
+          "note": "Titik penentu argumen: I=(d). ID B19-09D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyelesaikan ED⇒PID tanpa melewatkan salah satu arah.",
+            "Poin bahasan": "• d∈I⇒(d)⊆I; • pembagian⇒I⊆(d); • I=(d)",
+            "Definisi & notasi": "PID ialah domain setiap idealnya principal.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: d∈I⇒(d)⊆I. pembagian⇒I⊆(d). I=(d).",
+            "Contoh & latihan": "Latihan tulis bukti untuk F[x] dengan ukuran derajat.",
+            "Batas & asumsi": "Tidak menyatakan converse PID⇒ED.",
+            "Keterkaitan": "Alat: B19-09C; Pemakai: B19-09E; Orientasi: B19-09E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-09E",
+          "title": "Dua generator dalam PID",
+          "role": "inti",
+          "source_line": 55,
+          "note": "Titik penentu argumen: d gcd(a,b). ID B19-09E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memperoleh Bézout umum dari principalitas.",
+            "Poin bahasan": "• (a,b)=(d); • d=ua+vb; • d gcd(a,b)",
+            "Definisi & notasi": "PID ialah domain setiap idealnya principal.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: (a,b)=(d). d=ua+vb. d gcd(a,b).",
+            "Contoh & latihan": "Latihan bedakan definisi PID dari syarat setiap elemen mempunyai faktorisasi.",
+            "Batas & asumsi": "Tidak menyatakan converse PID⇒ED.",
+            "Keterkaitan": "Alat: B19-09D; Pemakai: B19-10A; Orientasi: B19-10A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Ideal principal dan implikasi ED ke PID",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: memisahkan kasus yang tidak mempunyai elemen nonnol.",
+        "Pembaca mampu menyelesaikan tugas: memilih d yang ukurannya minimal.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan sisa harus nol.",
+        "Pembaca mampu menyelesaikan tugas: menyelesaikan ED⇒PID tanpa melewatkan salah satu arah.",
+        "Pembaca mampu menyelesaikan tugas: memperoleh Bézout umum dari principalitas."
+      ]
+    },
+    {
+      "title": "Irreducible dan prime",
+      "note": "Dua konsep berimpikasi searah pada domain umum dan menjadi setara pada PID dengan bantuan ideal.",
+      "definition": "p≠0 bukan unit; irreducible: p=ab⇒a atau b unit; prime: p∣ab⇒p∣a atau p∣b. Pada contoh Z[s],s²=−5,N(a+bs)=a²+5b²=z z̄ dan N(zw)=N(z)N(w).",
+      "bounds": "Semua pembagian dilakukan dalam domain yang disebut.",
+      "units": [
+        {
+          "id": "B19-10A",
+          "title": "Prime mengakibatkan irreducible",
+          "role": "fondasi",
+          "source_line": 57,
+          "note": "Titik penentu argumen: pembatalan membuat faktor lain unit. ID B19-10A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan implikasi tanpa asumsi PID.",
+            "Poin bahasan": "• p=ab; • p∣a atau p∣b; • pembatalan membuat faktor lain unit",
+            "Definisi & notasi": "p≠0 bukan unit; irreducible: p=ab⇒a atau b unit; prime: p∣ab⇒p∣a atau p∣b. Pada contoh Z[s],s²=−5,N(a+bs)=a²+5b²=z z̄ dan N(zw)=N(z)N(w).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: p=ab. p∣a atau p∣b. pembatalan membuat faktor lain unit.",
+            "Contoh & latihan": "Latihan p prima biasa dalam Z.",
+            "Batas & asumsi": "Semua pembagian dilakukan dalam domain yang disebut.",
+            "Keterkaitan": "Alat: B19-09E; Pemakai: B19-10B; Orientasi: B19-10B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-10B",
+          "title": "Ideal irreducible dalam PID",
+          "role": "inti",
+          "source_line": 58,
+          "note": "Titik penentu argumen: irreducible memaksa d unit atau c unit. ID B19-10B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan (p) maximal untuk p irreducible.",
+            "Poin bahasan": "• (p)⊆(d)⊆D; • p=dc; • irreducible memaksa d unit atau c unit",
+            "Definisi & notasi": "p≠0 bukan unit; irreducible: p=ab⇒a atau b unit; prime: p∣ab⇒p∣a atau p∣b. Pada contoh Z[s],s²=−5,N(a+bs)=a²+5b²=z z̄ dan N(zw)=N(z)N(w).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: (p)⊆(d)⊆D. p=dc. irreducible memaksa d unit atau c unit.",
+            "Contoh & latihan": "Latihan bandingkan ideal(x) pada F[x].",
+            "Batas & asumsi": "Semua pembagian dilakukan dalam domain yang disebut.",
+            "Keterkaitan": "Alat: B19-10A; Pemakai: B19-10C; Orientasi: B19-10C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-10C",
+          "title": "PID membuat irreducible prime",
+          "role": "inti",
+          "source_line": 59,
+          "note": "Titik penentu argumen: (p) prime⇒p prime. ID B19-10C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menggabungkan maximal dan prime ideal.",
+            "Poin bahasan": "• (p) maximal; • D/(p) field; • (p) prime⇒p prime",
+            "Definisi & notasi": "p≠0 bukan unit; irreducible: p=ab⇒a atau b unit; prime: p∣ab⇒p∣a atau p∣b. Pada contoh Z[s],s²=−5,N(a+bs)=a²+5b²=z z̄ dan N(zw)=N(z)N(w).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: (p) maximal. D/(p) field. (p) prime⇒p prime.",
+            "Contoh & latihan": "Rujuk quotient Buku18 tanpa mengasumsikan UFD lebih dahulu.",
+            "Batas & asumsi": "Semua pembagian dilakukan dalam domain yang disebut.",
+            "Keterkaitan": "Alat: B19-10B; Pemakai: B19-10D; Orientasi: B19-10D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-10D",
+          "title": "Tandingan domain non-UFD",
+          "role": "uji",
+          "source_line": 60,
+          "note": "Titik penentu argumen: 2 tidak membagi1±s. ID B19-10D; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memisahkan irreducible dari prime.",
+            "Poin bahasan": "• D=Z[√−5]; • 6=2·3=(1+s)(1−s); • 2 tidak membagi1±s",
+            "Definisi & notasi": "p≠0 bukan unit; irreducible: p=ab⇒a atau b unit; prime: p∣ab⇒p∣a atau p∣b. Pada contoh Z[s],s²=−5,N(a+bs)=a²+5b²=z z̄ dan N(zw)=N(z)N(w).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: D=Z[√−5]. 6=2·3=(1+s)(1−s). 2 tidak membagi1±s.",
+            "Contoh & latihan": "Latihan tunjuk2 irreducible dari norma a²+5b² yang tak bernilai2.",
+            "Batas & asumsi": "Semua pembagian dilakukan dalam domain yang disebut.",
+            "Keterkaitan": "Alat: B19-10C; Pemakai: B19-10E; Orientasi: B19-10E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-10E",
+          "title": "Norma sebagai saksi irreducible",
+          "role": "inti",
+          "source_line": 61,
+          "note": "Titik penentu argumen: norma2 dan3 mustahil. ID B19-10E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan empat faktor pada contoh benar-benar irreducible.",
+            "Poin bahasan": "• norma2=4,norma3=9; • norma1±s=6; • norma2 dan3 mustahil",
+            "Definisi & notasi": "p≠0 bukan unit; irreducible: p=ab⇒a atau b unit; prime: p∣ab⇒p∣a atau p∣b. Pada contoh Z[s],s²=−5,N(a+bs)=a²+5b²=z z̄ dan N(zw)=N(z)N(w).",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: norma2=4,norma3=9. norma1±s=6. norma2 dan3 mustahil.",
+            "Contoh & latihan": "Latihan buktikan faktor-faktor dua dekomposisi6 tidak associate.",
+            "Batas & asumsi": "Semua pembagian dilakukan dalam domain yang disebut.",
+            "Keterkaitan": "Alat: B19-10D; Pemakai: B19-11A; Orientasi: B19-11A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Irreducible dan prime",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membuktikan implikasi tanpa asumsi PID.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan (p) maximal untuk p irreducible.",
+        "Pembaca mampu menyelesaikan tugas: menggabungkan maximal dan prime ideal.",
+        "Pembaca mampu menyelesaikan tugas: memisahkan irreducible dari prime.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan empat faktor pada contoh benar-benar irreducible."
+      ]
+    },
+    {
+      "title": "Keberadaan faktorisasi dalam PID",
+      "note": "Keberadaan faktor irreducible diturunkan dari berhentinya rantai ideal principal, bukan diasumsikan sebagai bagian domain.",
+      "definition": "Rantai (a₁)⊆(a₂)⊆… pada PID.",
+      "bounds": "Bukan pembangunan teori Noetherian umum Buku24.",
+      "units": [
+        {
+          "id": "B19-11A",
+          "title": "Union rantai ideal",
+          "role": "fondasi",
+          "source_line": 63,
+          "note": "Titik penentu argumen: perkalian menyerap. ID B19-11A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan union rantai tetap ideal.",
+            "Poin bahasan": "• dua elemen masuk satu tahap; • jumlah tertutup; • perkalian menyerap",
+            "Definisi & notasi": "Rantai (a₁)⊆(a₂)⊆… pada PID.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: dua elemen masuk satu tahap. jumlah tertutup. perkalian menyerap.",
+            "Contoh & latihan": "Latihan jelaskan mengapa union dua ideal tanpa rantai dapat gagal.",
+            "Batas & asumsi": "Bukan pembangunan teori Noetherian umum Buku24.",
+            "Keterkaitan": "Alat: B19-10E; Pemakai: B19-11B; Orientasi: B19-11B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-11B",
+          "title": "Stabilisasi rantai",
+          "role": "inti",
+          "source_line": 64,
+          "note": "Titik penentu argumen: I_N=I dan tahap berikut sama. ID B19-11B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan ACC ideal pada PID.",
+            "Poin bahasan": "• union I=(d); • d berada I_N; • I_N=I dan tahap berikut sama",
+            "Definisi & notasi": "Rantai (a₁)⊆(a₂)⊆… pada PID.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: union I=(d). d berada I_N. I_N=I dan tahap berikut sama.",
+            "Contoh & latihan": "Gunakan rantai (2ⁿ) menurun untuk membedakan arah.",
+            "Batas & asumsi": "Bukan pembangunan teori Noetherian umum Buku24.",
+            "Keterkaitan": "Alat: B19-11A; Pemakai: B19-11C; Orientasi: B19-11C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-11C",
+          "title": "Pemfaktoran elemen reducible",
+          "role": "inti",
+          "source_line": 65,
+          "note": "Titik penentu argumen: equality memaksa c unit. ID B19-11C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membangun rantai jika faktorisasi terus gagal.",
+            "Poin bahasan": "• a=bc nonunit; • (a)⊊(b); • equality memaksa c unit",
+            "Definisi & notasi": "Rantai (a₁)⊆(a₂)⊆… pada PID.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: a=bc nonunit. (a)⊊(b). equality memaksa c unit.",
+            "Contoh & latihan": "Latihan a=12=3·4 di Z.",
+            "Batas & asumsi": "Bukan pembangunan teori Noetherian umum Buku24.",
+            "Keterkaitan": "Alat: B19-11B; Pemakai: B19-11D; Orientasi: B19-11D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-11D",
+          "title": "Bukti kontradiksi keberadaan",
+          "role": "inti",
+          "source_line": 66,
+          "note": "Titik penentu argumen: pilihan berulang dinyatakan sebagai latar himpunan. ID B19-11D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menghasilkan faktorisasi hingga.",
+            "Poin bahasan": "• jika a tidak terfaktor pilih faktor gagal; • ulangi ideal naik ketat; • ACC melarang; • pilihan berulang dinyatakan sebagai latar himpunan",
+            "Definisi & notasi": "Rantai (a₁)⊆(a₂)⊆… pada PID.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: jika a tidak terfaktor pilih faktor gagal. ulangi ideal naik ketat. ACC melarang. pilihan berulang dinyatakan sebagai latar himpunan.",
+            "Contoh & latihan": "Nyatakan pilihan berulang sebagai dependent choice standar; latihan jelaskan unit dikecualikan.",
+            "Batas & asumsi": "Bukan pembangunan teori Noetherian umum Buku24.",
+            "Keterkaitan": "Alat: B19-11C; Pemakai: B19-11E; Orientasi: B19-11E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-11E",
+          "title": "Kasus unit dan nol",
+          "role": "uji",
+          "source_line": 67,
+          "note": "Titik penentu argumen: elemen nonnol nonunit terfaktor. ID B19-11E; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menetapkan domain berlakunya theorem.",
+            "Poin bahasan": "• unit produk kosong; • nol dikecualikan; • elemen nonnol nonunit terfaktor",
+            "Definisi & notasi": "Rantai (a₁)⊆(a₂)⊆… pada PID.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: unit produk kosong. nol dikecualikan. elemen nonnol nonunit terfaktor.",
+            "Contoh & latihan": "Latihan mengapa0 tidak dimasukkan dalam uniqueness faktorisasi.",
+            "Batas & asumsi": "Bukan pembangunan teori Noetherian umum Buku24.",
+            "Keterkaitan": "Alat: B19-11D; Pemakai: B19-12A; Orientasi: B19-12A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Keberadaan faktorisasi dalam PID",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membuktikan union rantai tetap ideal.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan ACC ideal pada PID.",
+        "Pembaca mampu menyelesaikan tugas: membangun rantai jika faktorisasi terus gagal.",
+        "Pembaca mampu menyelesaikan tugas: menghasilkan faktorisasi hingga.",
+        "Pembaca mampu menyelesaikan tugas: menetapkan domain berlakunya theorem."
+      ]
+    },
+    {
+      "title": "Keunikan faktorisasi dalam PID",
+      "note": "Gunakan primeness untuk memasangkan satu faktor lalu lakukan induksi jumlah faktor.",
+      "definition": "a=u p₁…pᵣ=v q₁…qₛ dengan faktor irreducible.",
+      "bounds": "Keunikan sampai unit dan urutan.",
+      "units": [
+        {
+          "id": "B19-12A",
+          "title": "Pembagian produk hingga",
+          "role": "fondasi",
+          "source_line": 69,
+          "note": "Titik penentu argumen: p∣qⱼ untuk suatu j. ID B19-12A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memperluas definisi prime ke banyak faktor.",
+            "Poin bahasan": "• p∣q₁…qₛ; • induksi s; • p∣qⱼ untuk suatu j",
+            "Definisi & notasi": "a=u p₁…pᵣ=v q₁…qₛ dengan faktor irreducible.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: p∣q₁…qₛ. induksi s. p∣qⱼ untuk suatu j.",
+            "Contoh & latihan": "Latihan p=3 pada produk2·5·9.",
+            "Batas & asumsi": "Keunikan sampai unit dan urutan.",
+            "Keterkaitan": "Alat: B19-11E; Pemakai: B19-12B; Orientasi: B19-12B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-12B",
+          "title": "Memasangkan faktor",
+          "role": "inti",
+          "source_line": 70,
+          "note": "Titik penentu argumen: qⱼ irreducible⇒c unit. ID B19-12B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan pembagi irreducible lain harus associate.",
+            "Poin bahasan": "• p∣qⱼ; • qⱼ=pc; • qⱼ irreducible⇒c unit",
+            "Definisi & notasi": "a=u p₁…pᵣ=v q₁…qₛ dengan faktor irreducible.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: p∣qⱼ. qⱼ=pc. qⱼ irreducible⇒c unit.",
+            "Contoh & latihan": "Latihan pasangkan faktor12=2·2·3 dan(−3)(−2)2.",
+            "Batas & asumsi": "Keunikan sampai unit dan urutan.",
+            "Keterkaitan": "Alat: B19-12A; Pemakai: B19-12C; Orientasi: B19-12C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-12C",
+          "title": "Pembatalan satu pasangan",
+          "role": "inti",
+          "source_line": 71,
+          "note": "Titik penentu argumen: batalkan p≠0. ID B19-12C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: mengurangi panjang faktorisasi.",
+            "Poin bahasan": "• qⱼ=εp; • pindahkan unit; • batalkan p≠0",
+            "Definisi & notasi": "a=u p₁…pᵣ=v q₁…qₛ dengan faktor irreducible.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: qⱼ=εp. pindahkan unit. batalkan p≠0.",
+            "Contoh & latihan": "Tulis sisa equality setelah membatalkan faktor3.",
+            "Batas & asumsi": "Keunikan sampai unit dan urutan.",
+            "Keterkaitan": "Alat: B19-12B; Pemakai: B19-12D; Orientasi: B19-12D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-12D",
+          "title": "Induksi uniqueness",
+          "role": "inti",
+          "source_line": 72,
+          "note": "Titik penentu argumen: r=s dan multiset associate sama. ID B19-12D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyelesaikan PID⇒UFD.",
+            "Poin bahasan": "• basis panjang0; • pasangan dan pembatalan; • r=s dan multiset associate sama",
+            "Definisi & notasi": "a=u p₁…pᵣ=v q₁…qₛ dengan faktor irreducible.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: basis panjang0. pasangan dan pembatalan. r=s dan multiset associate sama.",
+            "Contoh & latihan": "Latihan jelaskan mengapa basis produk kosong tidak sama dengan faktor0.",
+            "Batas & asumsi": "Keunikan sampai unit dan urutan.",
+            "Keterkaitan": "Alat: B19-12C; Pemakai: B19-12E; Orientasi: B19-12E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-12E",
+          "title": "Sertifikat lengkap UFD",
+          "role": "inti",
+          "source_line": 73,
+          "note": "Titik penentu argumen: pakai theorem uniqueness. ID B19-12E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membedakan existence dan uniqueness.",
+            "Poin bahasan": "• tulis dekomposisi; • buktikan faktor irreducible; • pakai theorem uniqueness",
+            "Definisi & notasi": "a=u p₁…pᵣ=v q₁…qₛ dengan faktor irreducible.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: tulis dekomposisi. buktikan faktor irreducible. pakai theorem uniqueness.",
+            "Contoh & latihan": "Faktorkan12 di Z lalu jabarkan bukti tiap lapis, bukan hanya hasil numerik.",
+            "Batas & asumsi": "Keunikan sampai unit dan urutan.",
+            "Keterkaitan": "Alat: B19-12D; Pemakai: B19-13A; Orientasi: B19-13A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Keunikan faktorisasi dalam PID",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: memperluas definisi prime ke banyak faktor.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan pembagi irreducible lain harus associate.",
+        "Pembaca mampu menyelesaikan tugas: mengurangi panjang faktorisasi.",
+        "Pembaca mampu menyelesaikan tugas: menyelesaikan PID⇒UFD.",
+        "Pembaca mampu menyelesaikan tugas: membedakan existence dan uniqueness."
+      ]
+    },
+    {
+      "title": "Struktur pembagi dalam UFD",
+      "note": "Setelah theorem PID, pindah ke domain UFD umum dan jelaskan valuasi faktor untuk gcd serta lcm.",
+      "definition": "UFD domain dengan faktorisasi unik sampai unit/urutan; vₚ(a) eksponen p.",
+      "bounds": "Tidak menyimpulkan setiap UFD principal.",
+      "units": [
+        {
+          "id": "B19-13A",
+          "title": "Irreducible prime dalam UFD",
+          "role": "fondasi",
+          "source_line": 75,
+          "note": "Titik penentu argumen: satu faktor a atau b associate p. ID B19-13A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan lemma menggunakan uniqueness.",
+            "Poin bahasan": "• p∣ab; • bandingkan faktor ab dan pc; • satu faktor a atau b associate p",
+            "Definisi & notasi": "UFD domain dengan faktorisasi unik sampai unit/urutan; vₚ(a) eksponen p.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: p∣ab. bandingkan faktor ab dan pc. satu faktor a atau b associate p.",
+            "Contoh & latihan": "Latihan mengapa argumen ini gagal di Z[√−5].",
+            "Batas & asumsi": "Tidak menyimpulkan setiap UFD principal.",
+            "Keterkaitan": "Alat: B19-12E; Pemakai: B19-13B; Orientasi: B19-13B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-13B",
+          "title": "Gcd dari eksponen minimum",
+          "role": "inti",
+          "source_line": 76,
+          "note": "Titik penentu argumen: uji sifat universal. ID B19-13B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membangun gcd tanpa algoritme Euclid.",
+            "Poin bahasan": "• a=u∏pᵉ,b=v∏pᶠ; • d=∏p^min(e,f); • uji sifat universal",
+            "Definisi & notasi": "UFD domain dengan faktorisasi unik sampai unit/urutan; vₚ(a) eksponen p.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: a=u∏pᵉ,b=v∏pᶠ. d=∏p^min(e,f). uji sifat universal.",
+            "Contoh & latihan": "gcd(72,90)=18; latihan faktor koefisien unit.",
+            "Batas & asumsi": "Tidak menyimpulkan setiap UFD principal.",
+            "Keterkaitan": "Alat: B19-13A; Pemakai: B19-13C; Orientasi: B19-13C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-13C",
+          "title": "Lcm dari maksimum",
+          "role": "inti",
+          "source_line": 77,
+          "note": "Titik penentu argumen: semua kelipatan bersama dibagi m. ID B19-13C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membangun lcm yang kompatibel dengan gcd.",
+            "Poin bahasan": "• m=∏p^max(e,f); • a,b∣m; • semua kelipatan bersama dibagi m",
+            "Definisi & notasi": "UFD domain dengan faktorisasi unik sampai unit/urutan; vₚ(a) eksponen p.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: m=∏p^max(e,f). a,b∣m. semua kelipatan bersama dibagi m.",
+            "Contoh & latihan": "lcm(72,90)=360; periksa gcd·lcm=72·90.",
+            "Batas & asumsi": "Tidak menyimpulkan setiap UFD principal.",
+            "Keterkaitan": "Alat: B19-13B; Pemakai: B19-13D; Orientasi: B19-13D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-13D",
+          "title": "Hukum hasil kali gcd dan lcm",
+          "role": "inti",
+          "source_line": 78,
+          "note": "Titik penentu argumen: normalisasi bila tersedia. ID B19-13D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan equality hanya sampai unit umum.",
+            "Poin bahasan": "• min(e,f)+max(e,f)=e+f; • dm~ab; • normalisasi bila tersedia",
+            "Definisi & notasi": "UFD domain dengan faktorisasi unik sampai unit/urutan; vₚ(a) eksponen p.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: min(e,f)+max(e,f)=e+f. dm~ab. normalisasi bila tersedia.",
+            "Contoh & latihan": "Latihan a=−6,b=10 di Z.",
+            "Batas & asumsi": "Tidak menyimpulkan setiap UFD principal.",
+            "Keterkaitan": "Alat: B19-13C; Pemakai: B19-13E; Orientasi: B19-13E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-13E",
+          "title": "Coprime bukan comaximal",
+          "role": "uji",
+          "source_line": 79,
+          "note": "Titik penentu argumen: evaluasi konstanta genap. ID B19-13E; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memisahkan gcd1 dan ideal jumlah seluruh ring.",
+            "Poin bahasan": "• gcd(2,x)=1 di Z[x]; • (2,x) proper; • evaluasi konstanta genap",
+            "Definisi & notasi": "UFD domain dengan faktorisasi unik sampai unit/urutan; vₚ(a) eksponen p.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: gcd(2,x)=1 di Z[x]. (2,x) proper. evaluasi konstanta genap.",
+            "Contoh & latihan": "Latihan temukan mengapa lemma Euclid UFD tidak memberi Bézout.",
+            "Batas & asumsi": "Tidak menyimpulkan setiap UFD principal.",
+            "Keterkaitan": "Alat: B19-13D; Pemakai: B19-14A; Orientasi: B19-14A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Struktur pembagi dalam UFD",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membuktikan lemma menggunakan uniqueness.",
+        "Pembaca mampu menyelesaikan tugas: membangun gcd tanpa algoritme Euclid.",
+        "Pembaca mampu menyelesaikan tugas: membangun lcm yang kompatibel dengan gcd.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan equality hanya sampai unit umum.",
+        "Pembaca mampu menyelesaikan tugas: memisahkan gcd1 dan ideal jumlah seluruh ring."
+      ]
+    },
+    {
+      "title": "Content dan lemma Gauss",
+      "note": "Content memisahkan faktor koefisien dari bagian primitive; bukti produk primitive memakai reduksi modulo prime.",
+      "definition": "D UFD; content c(f) gcd koefisien nonnol sampai unit; primitive berarti content unit.",
+      "bounds": "Polynomial nol ditangani terpisah, bukan dinormalisasi menjadi primitive.",
+      "units": [
+        {
+          "id": "B19-14A",
+          "title": "Memisahkan content",
+          "role": "fondasi",
+          "source_line": 81,
+          "note": "Titik penentu argumen: content f₀ unit. ID B19-14A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menulis f=c(f)f₀ dengan f₀ primitive.",
+            "Poin bahasan": "• gcd koefisien; • bagi semua koefisien; • content f₀ unit",
+            "Definisi & notasi": "D UFD; content c(f) gcd koefisien nonnol sampai unit; primitive berarti content unit.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: gcd koefisien. bagi semua koefisien. content f₀ unit.",
+            "Contoh & latihan": "6x²+9x+3=3(2x²+3x+1).",
+            "Batas & asumsi": "Polynomial nol ditangani terpisah, bukan dinormalisasi menjadi primitive.",
+            "Keterkaitan": "Alat: B19-13E; Pemakai: B19-14B; Orientasi: B19-14B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-14B",
+          "title": "Primitive bukan monik",
+          "role": "uji",
+          "source_line": 82,
+          "note": "Titik penentu argumen: monik selalu primitive. ID B19-14B; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membedakan dua normalisasi.",
+            "Poin bahasan": "• gcd koefisien1; • leading coefficient boleh bukan1; • monik selalu primitive",
+            "Definisi & notasi": "D UFD; content c(f) gcd koefisien nonnol sampai unit; primitive berarti content unit.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: gcd koefisien1. leading coefficient boleh bukan1. monik selalu primitive.",
+            "Contoh & latihan": "2x+1 primitive di Z[x] tetapi tidak monik.",
+            "Batas & asumsi": "Polynomial nol ditangani terpisah, bukan dinormalisasi menjadi primitive.",
+            "Keterkaitan": "Alat: B19-14A; Pemakai: B19-14C; Orientasi: B19-14C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-14C",
+          "title": "Produk primitive",
+          "role": "inti",
+          "source_line": 83,
+          "note": "Titik penentu argumen: salah satu f,g nol modulo p. ID B19-14C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan lemma Gauss.",
+            "Poin bahasan": "• jika p membagi seluruh fg; • reduksi ke(D/(p))[x] domain; • salah satu f,g nol modulo p",
+            "Definisi & notasi": "D UFD; content c(f) gcd koefisien nonnol sampai unit; primitive berarti content unit.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: jika p membagi seluruh fg. reduksi ke(D/(p))[x] domain. salah satu f,g nol modulo p.",
+            "Contoh & latihan": "Latihan cocokkan dengan bukti indeks koefisien pertama pada sumber.",
+            "Batas & asumsi": "Polynomial nol ditangani terpisah, bukan dinormalisasi menjadi primitive.",
+            "Keterkaitan": "Alat: B19-14B; Pemakai: B19-14D; Orientasi: B19-14D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-14D",
+          "title": "Content produk",
+          "role": "inti",
+          "source_line": 84,
+          "note": "Titik penentu argumen: bandingkan koefisien. ID B19-14D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memperoleh c(fg)~c(f)c(g).",
+            "Poin bahasan": "• keluarkan content f,g; • bagian primitive berproduk primitive; • bandingkan koefisien",
+            "Definisi & notasi": "D UFD; content c(f) gcd koefisien nonnol sampai unit; primitive berarti content unit.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: keluarkan content f,g. bagian primitive berproduk primitive. bandingkan koefisien.",
+            "Contoh & latihan": "Untuk(2x+2)(3x+6),content hasil6.",
+            "Batas & asumsi": "Polynomial nol ditangani terpisah, bukan dinormalisasi menjadi primitive.",
+            "Keterkaitan": "Alat: B19-14C; Pemakai: B19-14E; Orientasi: B19-14E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-14E",
+          "title": "Faktor konstanta",
+          "role": "inti",
+          "source_line": 85,
+          "note": "Titik penentu argumen: p tetap prime polynomial. ID B19-14E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menghubungkan prime D dan D[x].",
+            "Poin bahasan": "• D[x]/(p)≅(D/(p))[x]; • target domain; • p tetap prime polynomial",
+            "Definisi & notasi": "D UFD; content c(f) gcd koefisien nonnol sampai unit; primitive berarti content unit.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: D[x]/(p)≅(D/(p))[x]. target domain. p tetap prime polynomial.",
+            "Contoh & latihan": "Latihan p=2 dalam Z[x], berbeda dari konstanta2 di Q[x].",
+            "Batas & asumsi": "Polynomial nol ditangani terpisah, bukan dinormalisasi menjadi primitive.",
+            "Keterkaitan": "Alat: B19-14D; Pemakai: B19-15A; Orientasi: B19-15A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Content dan lemma Gauss",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: menulis f=c(f)f₀ dengan f₀ primitive.",
+        "Pembaca mampu menyelesaikan tugas: membedakan dua normalisasi.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan lemma Gauss.",
+        "Pembaca mampu menyelesaikan tugas: memperoleh c(fg)~c(f)c(g).",
+        "Pembaca mampu menyelesaikan tugas: menghubungkan prime D dan D[x]."
+      ]
+    },
+    {
+      "title": "Mengangkat faktor dari medan pecahan",
+      "note": "Penyebut boleh dibersihkan, tetapi kesimpulan kembali ke D memakai content agar tidak kehilangan faktor skalar.",
+      "definition": "K=Frac(D),D UFD; semua penyebut nonnol.",
+      "bounds": "Konstruksi umum localization dimiliki Buku25, hanya pecahan domain sebagai alat di sini.",
+      "units": [
+        {
+          "id": "B19-15A",
+          "title": "Medan pecahan singkat",
+          "role": "fondasi",
+          "source_line": 87,
+          "note": "Titik penentu argumen: invers a/b=b/a bila a≠0. ID B19-15A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membangun pecahan yang dipakai pada pengangkatan.",
+            "Poin bahasan": "• a/b=c/d iff ad=bc; • operasi silang; • invers a/b=b/a bila a≠0",
+            "Definisi & notasi": "K=Frac(D),D UFD; semua penyebut nonnol.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: a/b=c/d iff ad=bc. operasi silang. invers a/b=b/a bila a≠0.",
+            "Contoh & latihan": "Latihan(2/3)+(1/6)=5/6; cek pembatalan menjamin bebas wakil.",
+            "Batas & asumsi": "Konstruksi umum localization dimiliki Buku25, hanya pecahan domain sebagai alat di sini.",
+            "Keterkaitan": "Alat: B19-14E; Pemakai: B19-15B; Orientasi: B19-15B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-15B",
+          "title": "Membersihkan penyebut",
+          "role": "inti",
+          "source_line": 88,
+          "note": "Titik penentu argumen: keluarkan content. ID B19-15B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: mengubah polynomial K[x] menjadi skalar kali primitive.",
+            "Poin bahasan": "• pilih produk penyebut s; • sf∈D[x]; • keluarkan content",
+            "Definisi & notasi": "K=Frac(D),D UFD; semua penyebut nonnol.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: pilih produk penyebut s. sf∈D[x]. keluarkan content.",
+            "Contoh & latihan": "f=x/2+1/3=(1/6)(3x+2).",
+            "Batas & asumsi": "Konstruksi umum localization dimiliki Buku25, hanya pecahan domain sebagai alat di sini.",
+            "Keterkaitan": "Alat: B19-15A; Pemakai: B19-15C; Orientasi: B19-15C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-15C",
+          "title": "Skalar antar primitive",
+          "role": "inti",
+          "source_line": 89,
+          "note": "Titik penentu argumen: simetri memberi a unit. ID B19-15C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan primitive f=λg memaksa λ unit D.",
+            "Poin bahasan": "• λ=a/b dengan gcd(a,b)=1; • b membagi semua koefisien g⇒b unit; • simetri memberi a unit",
+            "Definisi & notasi": "K=Frac(D),D UFD; semua penyebut nonnol.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: λ=a/b dengan gcd(a,b)=1. b membagi semua koefisien g⇒b unit. simetri memberi a unit.",
+            "Contoh & latihan": "Latihan mengapa primitive diperlukan, memakai2x+2 dan x+1.",
+            "Batas & asumsi": "Konstruksi umum localization dimiliki Buku25, hanya pecahan domain sebagai alat di sini.",
+            "Keterkaitan": "Alat: B19-15B; Pemakai: B19-15D; Orientasi: B19-15D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-15D",
+          "title": "Lift faktorisasi",
+          "role": "inti",
+          "source_line": 90,
+          "note": "Titik penentu argumen: αβ unit dari content. ID B19-15D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menurunkan faktor nonkonstan K[x] menjadi D[x].",
+            "Poin bahasan": "• f primitive=gh; • g=αg₀,h=βh₀; • αβ unit dari content",
+            "Definisi & notasi": "K=Frac(D),D UFD; semua penyebut nonnol.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: f primitive=gh. g=αg₀,h=βh₀. αβ unit dari content.",
+            "Contoh & latihan": "Latihan f=x²−1 dan faktor x±1.",
+            "Batas & asumsi": "Konstruksi umum localization dimiliki Buku25, hanya pecahan domain sebagai alat di sini.",
+            "Keterkaitan": "Alat: B19-15C; Pemakai: B19-15E; Orientasi: B19-15E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-15E",
+          "title": "Criterion irreducible",
+          "role": "inti",
+          "source_line": 91,
+          "note": "Titik penentu argumen: faktor konstanta nonunit ditolak primitive. ID B19-15E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan primitive positif derajat irreducible di D[x] iff di K[x].",
+            "Poin bahasan": "• arah lift faktor; • arah embedding; • faktor konstanta nonunit ditolak primitive",
+            "Definisi & notasi": "K=Frac(D),D UFD; semua penyebut nonnol.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: arah lift faktor. arah embedding. faktor konstanta nonunit ditolak primitive.",
+            "Contoh & latihan": "2x+1 irreducible di Z[x]; konstanta2 bukan primitive dan perlu kasus terpisah.",
+            "Batas & asumsi": "Konstruksi umum localization dimiliki Buku25, hanya pecahan domain sebagai alat di sini.",
+            "Keterkaitan": "Alat: B19-15D; Pemakai: B19-16A; Orientasi: B19-16A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Mengangkat faktor dari medan pecahan",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membangun pecahan yang dipakai pada pengangkatan.",
+        "Pembaca mampu menyelesaikan tugas: mengubah polynomial K[x] menjadi skalar kali primitive.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan primitive f=λg memaksa λ unit D.",
+        "Pembaca mampu menyelesaikan tugas: menurunkan faktor nonkonstan K[x] menjadi D[x].",
+        "Pembaca mampu menyelesaikan tugas: membuktikan primitive positif derajat irreducible di D[x] iff di K[x]."
+      ]
+    },
+    {
+      "title": "Polynomial di atas UFD tetap UFD",
+      "note": "Gabungkan faktorisasi koefisien di D dengan faktorisasi primitive di K[x], lalu kendalikan uniqueness melalui Gauss.",
+      "definition": "D UFD,K=Frac(D); K[x] ED sehingga UFD.",
+      "bounds": "Tidak memakai theorem yang sedang dibuktikan untuk menjamin Gauss.",
+      "units": [
+        {
+          "id": "B19-16A",
+          "title": "Keberadaan faktor polynomial",
+          "role": "fondasi",
+          "source_line": 93,
+          "note": "Titik penentu argumen: f₀ terfaktor di K[x] lalu lift. ID B19-16A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membangun seluruh faktor irreducible.",
+            "Poin bahasan": "• f=c f₀; • c terfaktor di D; • f₀ terfaktor di K[x] lalu lift",
+            "Definisi & notasi": "D UFD,K=Frac(D); K[x] ED sehingga UFD.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: f=c f₀. c terfaktor di D. f₀ terfaktor di K[x] lalu lift.",
+            "Contoh & latihan": "Latihan6x²+9x+3=3(2x+1)(x+1).",
+            "Batas & asumsi": "Tidak memakai theorem yang sedang dibuktikan untuk menjamin Gauss.",
+            "Keterkaitan": "Alat: B19-15E; Pemakai: B19-16B; Orientasi: B19-16B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-16B",
+          "title": "Dua jenis irreducible",
+          "role": "inti",
+          "source_line": 94,
+          "note": "Titik penentu argumen: setiap faktor masuk salah satu. ID B19-16B; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: memisahkan konstanta prime dan primitive positif derajat.",
+            "Poin bahasan": "• konstanta irreducible D; • primitive irreducible K[x]; • setiap faktor masuk salah satu",
+            "Definisi & notasi": "D UFD,K=Frac(D); K[x] ED sehingga UFD.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: konstanta irreducible D. primitive irreducible K[x]. setiap faktor masuk salah satu.",
+            "Contoh & latihan": "Latihan bandingkan2 dan x+1 dalam Z[x].",
+            "Batas & asumsi": "Tidak memakai theorem yang sedang dibuktikan untuk menjamin Gauss.",
+            "Keterkaitan": "Alat: B19-16A; Pemakai: B19-16C; Orientasi: B19-16C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-16C",
+          "title": "Prime primitive",
+          "role": "inti",
+          "source_line": 95,
+          "note": "Titik penentu argumen: lift pembagian memakai content. ID B19-16C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan faktor primitive irreducible tetap prime.",
+            "Poin bahasan": "• p∣fg di K[x]; • p∣f atau g; • lift pembagian memakai content",
+            "Definisi & notasi": "D UFD,K=Frac(D); K[x] ED sehingga UFD.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: p∣fg di K[x]. p∣f atau g. lift pembagian memakai content.",
+            "Contoh & latihan": "Latihan p=x+1 membagi f=x²−1.",
+            "Batas & asumsi": "Tidak memakai theorem yang sedang dibuktikan untuk menjamin Gauss.",
+            "Keterkaitan": "Alat: B19-16B; Pemakai: B19-16D; Orientasi: B19-16D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-16D",
+          "title": "Uniqueness polynomial",
+          "role": "inti",
+          "source_line": 96,
+          "note": "Titik penentu argumen: pasangkan faktor dan batalkan. ID B19-16D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyimpulkan theorem D[x] UFD.",
+            "Poin bahasan": "• semua irreducible prime; • keberadaan sudah dibangun; • pasangkan faktor dan batalkan",
+            "Definisi & notasi": "D UFD,K=Frac(D); K[x] ED sehingga UFD.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: semua irreducible prime. keberadaan sudah dibangun. pasangkan faktor dan batalkan.",
+            "Contoh & latihan": "Terapkan pada Z[x] tanpa mengklaim Z[x] PID.",
+            "Batas & asumsi": "Tidak memakai theorem yang sedang dibuktikan untuk menjamin Gauss.",
+            "Keterkaitan": "Alat: B19-16C; Pemakai: B19-16E; Orientasi: B19-16E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-16E",
+          "title": "Iterasi banyak variabel",
+          "role": "inti",
+          "source_line": 97,
+          "note": "Titik penentu argumen: induksi finite variabel. ID B19-16E; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: mengulangi theorem dengan ring koefisien baru.",
+            "Poin bahasan": "• D[x] UFD; • lalu(D[x])[y] UFD; • induksi finite variabel",
+            "Definisi & notasi": "D UFD,K=Frac(D); K[x] ED sehingga UFD.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: D[x] UFD. lalu(D[x])[y] UFD. induksi finite variabel.",
+            "Contoh & latihan": "Z[x,y] UFD; batas teori Gröbner milik Buku38.",
+            "Batas & asumsi": "Tidak memakai theorem yang sedang dibuktikan untuk menjamin Gauss.",
+            "Keterkaitan": "Alat: B19-16D; Pemakai: B19-17A; Orientasi: B19-17A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Polynomial di atas UFD tetap UFD",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membangun seluruh faktor irreducible.",
+        "Pembaca mampu menyelesaikan tugas: memisahkan konstanta prime dan primitive positif derajat.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan faktor primitive irreducible tetap prime.",
+        "Pembaca mampu menyelesaikan tugas: menyimpulkan theorem D[x] UFD.",
+        "Pembaca mampu menyelesaikan tugas: mengulangi theorem dengan ring koefisien baru."
+      ]
+    },
+    {
+      "title": "Kriteria irreducibility melalui reduksi",
+      "note": "Alasan struktural Gauss dipakai untuk dua kriteria, bukan mengulang daftar teknik elementer Buku05.",
+      "definition": "f∈Z[x] primitive; p prima; derajat reduksi harus dipertahankan.",
+      "bounds": "Tidak mengajarkan algoritme faktorisasi bilangan umum.",
+      "units": [
+        {
+          "id": "B19-17A",
+          "title": "Reduksi modulo prime",
+          "role": "fondasi",
+          "source_line": 99,
+          "note": "Titik penentu argumen: f̄ irreducible⇒kontradiksi faktor. ID B19-17A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan criterion saat leading coefficient tidak hilang.",
+            "Poin bahasan": "• f=gh primitive; • reduksi menjaga jumlah derajat; • f̄ irreducible⇒kontradiksi faktor",
+            "Definisi & notasi": "f∈Z[x] primitive; p prima; derajat reduksi harus dipertahankan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: f=gh primitive. reduksi menjaga jumlah derajat. f̄ irreducible⇒kontradiksi faktor.",
+            "Contoh & latihan": "x²+1 mod3 tidak berakar sehingga irreducible di Q[x].",
+            "Batas & asumsi": "Tidak mengajarkan algoritme faktorisasi bilangan umum.",
+            "Keterkaitan": "Alat: B19-16E; Pemakai: B19-17B; Orientasi: B19-17B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-17B",
+          "title": "Batas derajat rendah",
+          "role": "uji",
+          "source_line": 100,
+          "note": "Titik penentu argumen: cek derajat dahulu. ID B19-17B; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menjelaskan mengapa uji akar hanya cukup derajat2 atau3.",
+            "Poin bahasan": "• faktor reducible degree2/3 punya faktor linear; • degree4 bisa2+2; • cek derajat dahulu",
+            "Definisi & notasi": "f∈Z[x] primitive; p prima; derajat reduksi harus dipertahankan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: faktor reducible degree2/3 punya faktor linear. degree4 bisa2+2. cek derajat dahulu.",
+            "Contoh & latihan": "(x²+1)(x²+2) reducible di Q[x] tanpa akar rasional.",
+            "Batas & asumsi": "Tidak mengajarkan algoritme faktorisasi bilangan umum.",
+            "Keterkaitan": "Alat: B19-17A; Pemakai: B19-17C; Orientasi: B19-17C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-17C",
+          "title": "Eisenstein dari konstanta",
+          "role": "inti",
+          "source_line": 101,
+          "note": "Titik penentu argumen: p² membagi konstanta f bertentangan. ID B19-17C; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan criterion p dan p².",
+            "Poin bahasan": "• modulo p faktor jadi monomial; • dua konstanta terbagi p; • p² membagi konstanta f bertentangan",
+            "Definisi & notasi": "f∈Z[x] primitive; p prima; derajat reduksi harus dipertahankan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: modulo p faktor jadi monomial. dua konstanta terbagi p. p² membagi konstanta f bertentangan.",
+            "Contoh & latihan": "x³−2 Eisenstein p=2; latihan x⁵−3.",
+            "Batas & asumsi": "Tidak mengajarkan algoritme faktorisasi bilangan umum.",
+            "Keterkaitan": "Alat: B19-17B; Pemakai: B19-17D; Orientasi: B19-17D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-17D",
+          "title": "Shift variabel",
+          "role": "inti",
+          "source_line": 102,
+          "note": "Titik penentu argumen: gunakan Eisenstein pada hasil. ID B19-17D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: mempertahankan irreducibility lewat automorfisme.",
+            "Poin bahasan": "• x↦x+1; • invers x↦x−1; • gunakan Eisenstein pada hasil",
+            "Definisi & notasi": "f∈Z[x] primitive; p prima; derajat reduksi harus dipertahankan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: x↦x+1. invers x↦x−1. gunakan Eisenstein pada hasil.",
+            "Contoh & latihan": "Φ₅(x+1)=x⁴+5x³+10x²+10x+5.",
+            "Batas & asumsi": "Tidak mengajarkan algoritme faktorisasi bilangan umum.",
+            "Keterkaitan": "Alat: B19-17C; Pemakai: B19-17E; Orientasi: B19-17E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-17E",
+          "title": "Kegagalan criterion bukan reducible",
+          "role": "uji",
+          "source_line": 103,
+          "note": "Titik penentu argumen: cari argumen lain. ID B19-17E; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membedakan syarat cukup dari syarat perlu.",
+            "Poin bahasan": "• tidak ada prime cocok; • theorem tak memberi keputusan; • cari argumen lain",
+            "Definisi & notasi": "f∈Z[x] primitive; p prima; derajat reduksi harus dipertahankan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: tidak ada prime cocok. theorem tak memberi keputusan. cari argumen lain.",
+            "Contoh & latihan": "x²+1 tidak Eisenstein langsung tetapi irreducible di Q[x].",
+            "Batas & asumsi": "Tidak mengajarkan algoritme faktorisasi bilangan umum.",
+            "Keterkaitan": "Alat: B19-17D; Pemakai: B19-18A; Orientasi: B19-18A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Kriteria irreducibility melalui reduksi",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: membuktikan criterion saat leading coefficient tidak hilang.",
+        "Pembaca mampu menyelesaikan tugas: menjelaskan mengapa uji akar hanya cukup derajat2 atau3.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan criterion p dan p².",
+        "Pembaca mampu menyelesaikan tugas: mempertahankan irreducibility lewat automorfisme.",
+        "Pembaca mampu menyelesaikan tugas: membedakan syarat cukup dari syarat perlu."
+      ]
+    },
+    {
+      "title": "Pemisahan ED, PID, dan UFD",
+      "note": "Evaluasi akhir menuntut bukti setiap panah dan counterexample yang benar, tanpa membalik hasil karena diagram tampak simetris.",
+      "definition": "ED⇒PID⇒UFD⇒domain; converse tidak diasumsikan.",
+      "bounds": "Tidak mengklaim telah membuktikan contoh PID non-ED.",
+      "units": [
+        {
+          "id": "B19-18A",
+          "title": "Diagram implikasi",
+          "role": "fondasi",
+          "source_line": 105,
+          "note": "Titik penentu argumen: prime⇒unik. ID B19-18A; peran fondasi.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyusun urutan bukti yang tidak sirkular.",
+            "Poin bahasan": "• ukuran minimum⇒principal; • ACC⇒faktor; • prime⇒unik",
+            "Definisi & notasi": "ED⇒PID⇒UFD⇒domain; converse tidak diasumsikan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: ukuran minimum⇒principal. ACC⇒faktor. prime⇒unik.",
+            "Contoh & latihan": "Latihan tandai prasyarat tiga panah pada Z[i].",
+            "Batas & asumsi": "Tidak mengklaim telah membuktikan contoh PID non-ED.",
+            "Keterkaitan": "Alat: B19-17E; Pemakai: B19-18B; Orientasi: B19-18B; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-18B",
+          "title": "UFD yang bukan PID",
+          "role": "uji",
+          "source_line": 106,
+          "note": "Titik penentu argumen: kontradiksi terhadap asumsi. ID B19-18B; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membuktikan ideal(2,x) tidak principal.",
+            "Poin bahasan": "• jika(2,x)=(d),d membagi2,x⇒unit; • ideal proper lewat konstanta genap; • kontradiksi terhadap asumsi",
+            "Definisi & notasi": "ED⇒PID⇒UFD⇒domain; converse tidak diasumsikan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: jika(2,x)=(d),d membagi2,x⇒unit. ideal proper lewat konstanta genap. kontradiksi terhadap asumsi.",
+            "Contoh & latihan": "Z[x] UFD dari Gauss; latihan mengapa argumen juga butuh unit D[x].",
+            "Batas & asumsi": "Tidak mengklaim telah membuktikan contoh PID non-ED.",
+            "Keterkaitan": "Alat: B19-18A; Pemakai: B19-18C; Orientasi: B19-18C; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-18C",
+          "title": "Domain bukan UFD",
+          "role": "uji",
+          "source_line": 107,
+          "note": "Titik penentu argumen: faktor tidak associate via norma. ID B19-18C; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: merangkum sertifikat dua faktorisasi berbeda.",
+            "Poin bahasan": "• 6=2·3=(1+s)(1−s); • semua irreducible; • faktor tidak associate via norma",
+            "Definisi & notasi": "ED⇒PID⇒UFD⇒domain; converse tidak diasumsikan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: 6=2·3=(1+s)(1−s). semua irreducible. faktor tidak associate via norma.",
+            "Contoh & latihan": "Di Z[√−5],latihan tunjuk kegagalan primeness2.",
+            "Batas & asumsi": "Tidak mengklaim telah membuktikan contoh PID non-ED.",
+            "Keterkaitan": "Alat: B19-18B; Pemakai: B19-18D; Orientasi: B19-18D; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-18D",
+          "title": "Medan koefisien menentukan hasil",
+          "role": "inti",
+          "source_line": 108,
+          "note": "Titik penentu argumen: tulis Bézout yang sah. ID B19-18D; peran inti.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: membandingkan data yang sama pada dua ring.",
+            "Poin bahasan": "• gcd(x²+1,x+1) di Q[x]=1; • di F2[x]=x+1; • tulis Bézout yang sah",
+            "Definisi & notasi": "ED⇒PID⇒UFD⇒domain; converse tidak diasumsikan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: gcd(x²+1,x+1) di Q[x]=1. di F2[x]=x+1. tulis Bézout yang sah.",
+            "Contoh & latihan": "Latihan jelaskan mengapa1/2 tidak dapat direduksi mod2.",
+            "Batas & asumsi": "Tidak mengklaim telah membuktikan contoh PID non-ED.",
+            "Keterkaitan": "Alat: B19-18C; Pemakai: B19-18E; Orientasi: B19-18E; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        },
+        {
+          "id": "B19-18E",
+          "title": "Dossier gcd sampai ideal",
+          "role": "uji",
+          "source_line": 109,
+          "note": "Titik penentu argumen: verifikasi pembagian dan identitas. ID B19-18E; peran uji.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyelesaikan tugas: menyatukan algoritme, sertifikat dan batas.",
+            "Poin bahasan": "• hitung gcd; • pulihkan koefisien; • verifikasi pembagian dan identitas",
+            "Definisi & notasi": "ED⇒PID⇒UFD⇒domain; converse tidak diasumsikan.",
+            "Rumus & prosedur": "Urutan yang harus dijustifikasi: hitung gcd. pulihkan koefisien. verifikasi pembagian dan identitas.",
+            "Contoh & latihan": "Untuk252,198 tulis18=4·252−5·198 dan ideal(252,198)=(18).",
+            "Batas & asumsi": "Tidak mengklaim telah membuktikan contoh PID non-ED.",
+            "Keterkaitan": "Alat: B19-18D; Pemakai: B20-01A; Orientasi: B20-01A; Catatan: urutan pedagogis; bekal tambahan dan batas rinci pada metadata buku serta Catatan Bab"
+          }
+        }
+      ],
+      "focus": "Pemisahan ED, PID, dan UFD",
+      "outcomes": [
+        "Pembaca mampu menyelesaikan tugas: menyusun urutan bukti yang tidak sirkular.",
+        "Pembaca mampu menyelesaikan tugas: membuktikan ideal(2,x) tidak principal.",
+        "Pembaca mampu menyelesaikan tugas: merangkum sertifikat dua faktorisasi berbeda.",
+        "Pembaca mampu menyelesaikan tugas: membandingkan data yang sama pada dua ring.",
+        "Pembaca mampu menyelesaikan tugas: menyatukan algoritme, sertifikat dan batas."
+      ]
+    }
+  ]
+}

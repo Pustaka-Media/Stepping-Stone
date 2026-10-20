@@ -1,0 +1,2599 @@
+{
+  "cases": [
+    {
+      "id": "bezout-integer",
+      "actual": 18,
+      "expected": 18,
+      "scope": "B19-06C"
+    },
+    {
+      "id": "gcd-lcm",
+      "actual": [
+        18,
+        360
+      ],
+      "expected": [
+        18,
+        360
+      ],
+      "scope": "B19-13B/C"
+    },
+    {
+      "id": "Gaussian-division",
+      "actual": [
+        7,
+        5
+      ],
+      "expected": [
+        7,
+        5
+      ],
+      "scope": "B19-07C"
+    },
+    {
+      "id": "round--6--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--6-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--5-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--4-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--3-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--2-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round--1-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-0-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-1-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-2-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-3-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-4-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-5-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6--6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6--5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6--4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6--3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6--2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6--1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "round-6-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B19-07B/C finite grid only"
+    },
+    {
+      "id": "theta-inverse",
+      "actual": [
+        {
+          "numerator": 1,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      "expected": [
+        {
+          "numerator": 1,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      "scope": "B20-08D"
+    },
+    {
+      "id": "theta-polynomial",
+      "actual": [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      "expected": [
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        },
+        {
+          "numerator": 0,
+          "denominator": 1
+        }
+      ],
+      "scope": "B20-08E"
+    },
+    {
+      "id": "V4-fixed-a-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-2",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-2",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-4",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-4",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-5",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-5",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-6",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-6",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-7",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-7",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-8",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-8",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-9",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-9",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-10",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-10",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-11",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-11",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-12",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-12",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-13",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-13",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-14",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-14",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-15",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-15",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-16",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-16",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-17",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-17",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-18",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-18",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-19",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-19",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-20",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-20",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-21",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-21",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-22",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-22",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-23",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-23",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-24",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-24",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-25",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-25",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-26",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-26",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-27",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-27",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-28",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-28",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-29",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-29",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-30",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-30",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-31",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-31",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-32",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-32",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-33",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-33",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-34",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-34",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-35",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-35",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-36",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-36",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-37",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-37",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-38",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-38",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-39",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-39",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-40",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-40",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-41",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-41",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-42",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-42",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-43",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-43",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-44",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-44",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-45",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-45",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-46",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-46",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-47",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-47",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-48",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-48",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-49",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-49",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-50",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-50",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-51",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-51",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-52",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-52",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-53",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-53",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-54",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-54",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-55",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-55",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-56",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-56",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-57",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-57",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-58",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-58",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-59",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-59",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-60",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-60",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-61",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-61",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-62",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-62",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-63",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-63",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-64",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-64",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-65",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-65",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-66",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-66",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-67",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-67",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-68",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-68",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-69",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-69",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-70",
+      "actual": true,
+      "expected": true,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-70",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-71",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-71",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-72",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-72",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-73",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-73",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-74",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-74",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-75",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-75",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-76",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-76",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-77",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-77",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-78",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-78",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-79",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-79",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-a-80",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10C finite coordinate sample"
+    },
+    {
+      "id": "V4-fixed-both-80",
+      "actual": false,
+      "expected": false,
+      "scope": "B21-10D finite coordinate sample"
+    },
+    {
+      "id": "F4-assoc",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F4-distributive",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F4-inverse",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06D"
+    },
+    {
+      "id": "F4-Frobenius",
+      "actual": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "scope": "B22-03D"
+    },
+    {
+      "id": "F4-trace-image",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B22-18D"
+    },
+    {
+      "id": "F4-norm-image",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "scope": "B22-19C"
+    },
+    {
+      "id": "F4-minpoly-orbit",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-10A"
+    },
+    {
+      "id": "F8-assoc",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F8-distributive",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F8-inverse",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06D"
+    },
+    {
+      "id": "F8-Frobenius",
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "scope": "B22-03D"
+    },
+    {
+      "id": "F8-trace-image",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B22-18D"
+    },
+    {
+      "id": "F8-norm-image",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "scope": "B22-19C"
+    },
+    {
+      "id": "F8-minpoly-orbit",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-10A"
+    },
+    {
+      "id": "F9-assoc",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F9-distributive",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F9-inverse",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06D"
+    },
+    {
+      "id": "F9-Frobenius",
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "scope": "B22-03D"
+    },
+    {
+      "id": "F9-trace-image",
+      "actual": [
+        0,
+        1,
+        2
+      ],
+      "expected": [
+        0,
+        1,
+        2
+      ],
+      "scope": "B22-18D"
+    },
+    {
+      "id": "F9-norm-image",
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "scope": "B22-19C"
+    },
+    {
+      "id": "F9-minpoly-orbit",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-10A"
+    },
+    {
+      "id": "F16p-assoc",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F16p-distributive",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F16p-inverse",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06D"
+    },
+    {
+      "id": "F16p-Frobenius",
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "scope": "B22-03D"
+    },
+    {
+      "id": "F16p-trace-image",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B22-18D"
+    },
+    {
+      "id": "F16p-norm-image",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "scope": "B22-19C"
+    },
+    {
+      "id": "F16p-minpoly-orbit",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-10A"
+    },
+    {
+      "id": "F16n-assoc",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F16n-distributive",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06 quotient model"
+    },
+    {
+      "id": "F16n-inverse",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-06D"
+    },
+    {
+      "id": "F16n-Frobenius",
+      "actual": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "expected": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "scope": "B22-03D"
+    },
+    {
+      "id": "F16n-trace-image",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B22-18D"
+    },
+    {
+      "id": "F16n-norm-image",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "scope": "B22-19C"
+    },
+    {
+      "id": "F16n-minpoly-orbit",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-10A"
+    },
+    {
+      "id": "F4-relation",
+      "actual": 3,
+      "expected": 3,
+      "scope": "B22-07B"
+    },
+    {
+      "id": "F4-trace-one",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B22-18C"
+    },
+    {
+      "id": "F9-generator-orders",
+      "actual": [
+        4,
+        8
+      ],
+      "expected": [
+        4,
+        8
+      ],
+      "scope": "B22-08D/E"
+    },
+    {
+      "id": "F9-trace-norm",
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "scope": "B22-18E/19D"
+    },
+    {
+      "id": "quartic-orders",
+      "actual": [
+        5,
+        15
+      ],
+      "expected": [
+        5,
+        15
+      ],
+      "scope": "B22-14B/D"
+    },
+    {
+      "id": "F16-isomorphism",
+      "actual": 16,
+      "expected": 16,
+      "scope": "B22-14E"
+    },
+    {
+      "id": "F16-isomorphism-products",
+      "actual": true,
+      "expected": true,
+      "scope": "B22-14E"
+    },
+    {
+      "id": "F16-fixed-F4",
+      "actual": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "expected": [
+        0,
+        1,
+        6,
+        7
+      ],
+      "scope": "B22-16E"
+    },
+    {
+      "id": "F16-fixed-F2",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B22-15"
+    },
+    {
+      "id": "quintic-signs",
+      "actual": [
+        -22,
+        5,
+        2,
+        -1,
+        26
+      ],
+      "expected": [
+        -22,
+        5,
+        2,
+        -1,
+        26
+      ],
+      "scope": "B21-18B signs only, not root count proof"
+    },
+    {
+      "id": "S5-generated",
+      "actual": 120,
+      "expected": 120,
+      "scope": "B21-18D one labelled generating pair"
+    },
+    {
+      "id": "primitive-quartic-count",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B22-13C"
+    }
+  ],
+  "limits": "Subset exact arithmetic and model checks; not every example of394 Brief, not proofs of Artin,closure or radical iff."
+}

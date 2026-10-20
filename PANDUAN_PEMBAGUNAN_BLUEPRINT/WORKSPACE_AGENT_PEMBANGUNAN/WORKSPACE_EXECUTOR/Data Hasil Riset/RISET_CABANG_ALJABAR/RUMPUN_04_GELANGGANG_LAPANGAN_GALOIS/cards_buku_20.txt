@@ -1,0 +1,115 @@
+@ Lapangan dasar dan embedding | Mulai dari field yang disertakan sebagai subfield, bukan sekadar ring yang berukuran lebih besar. | F⊆E field; embedding unital injektif; semua field nonnol. | Korespondensi Galois belum digunakan.
+Embedding otomatis injektif | membuktikan kernel peta field unital nol; ideal field hanya0,F; 1 tidak di kernel | Q→R injektif; peta nol bukan embedding.
+Identitas yang dibagi | menentukan identitas subfield; homomorfisme menjaga1; characteristic tetap | Q⊆R sah, F2 tidak dapat menjadi subfield Q.
+Karakteristik dan prime field | membuktikan characteristic0 atau prime; kernel Z→F ideal prime; citra Q atau Fp | Latihan prime field R ialah Q, bukan R.
+Field yang dibangkitkan himpunan | mendefinisikan F(A) sebagai irisan subfield; E kandidat; minimalitas inklusi | Q(√2)⊆R; latihan F(∅)=F.
+Embedding bukan equality | membedakan salinan isomorfik dan subset; tulis domain-codomain; identifikasi hanya sesudah embedding | Q[x]/(x²−2) tidak literal subset R sebelum memilih akar.
+@ Dimensi ekstensi | Linearitas atas subfield memberi pengertian derajat yang tidak bergantung satu rumus generator. | [E:F]=dimF E; basis dan independensi dari Buku09. | Tidak membahas dimensi topologis.
+Basis ekstensi | memeriksa spanning dan independence; koefisien di F; keduanya diperlukan | Basis C/R ialah1,i; latihan mengapa1,i,−1 berlebih.
+Derajat satu | membuktikan [E:F]=1 iff E=F; basis singleton1; semua elemen skalar | Q(2)=Q; latihan identifikasi1 di basis.
+Basis sebagai koordinat | menghitung produk lewat struktur konstan; aᵢaⱼ diekspansi; hasil tetap E | Pada Q(√2),(1+√2)²=3+2√2.
+Batas himpunan bebas | membatasi banyak elemen independen pada derajat n; n+1 elemen dependen; gunakan linear algebra | Pada C/R,tiga elemen selalu dependen.
+Derajat bukan ukuran himpunan | membedakan dimensi dan kardinalitas; E/F bisa finite degree infinite set; field hingga hanya nanti | Q(√2)/Q derajat2 tetapi himpunan tak hingga.
+@ Elemen aljabar dan transenden | Ketergantungan pangkat menjadi penghubung antara persamaan polynomial dan dimensi. | α∈E algebraic atas F jika f(α)=0 untuk f∈F[x] nonnol; transenden selainnya. | Polynomial nol bukan saksi algebraicity.
+Saksi polynomial | menentukan saksi α algebraic; cek koefisien dasar; evaluasi tepat0 | √2 akar x²−2; latihan i atas R.
+Independensi pangkat transenden | membuktikan 1,t,…,tⁿ independen; relasi linear memberi polynomial; kontradiksi definisi | t indeterminate dalam F(t); latihan jelaskan F(t)/F tak hingga.
+Finite mengakibatkan algebraic | menurunkan persamaan dari n+1 pangkat; degree minimal≤n; semua elemen diperiksa | Setiap elemen ekstensi derajat2 memenuhi polynomial degree≤2.
+Algebraic relatif terhadap dasar | membedakan α algebraic atas F dan E; memperbesar dasar dapat menurunkan degree; saksi lama tetap sah | √2 degree2 atas Q tetapi1 atas Q(√2).
+Gabungan elemen algebraic | menunda closure hingga tower tersedia; F(α,β) finite bila keduanya algebraic; jangan memakai kesimpulan sebagai premis | Target latihan √2+√3; bukti dirujuk ke tower Bab7.
+@ Polynomial minimal | Pilih generator monik kernel evaluasi untuk menghindari asumsi irreducible yang belum terbukti. | evα:F[x]→E; ker(evα) ideal, F[x] PID; mα monik degree positif. | α diasumsikan algebraic.
+Generator kernel | membuktikan kernel nonnol proper; ideal principal monik; definisikan mα | Untuk√2,ker evaluasi=(x²−2).
+Irreducibility minimal | membuktikan mα irreducible; jika m=fg maka f(α)g(α)=0; faktor lebih kecil melawan minimalitas | Latihan mengapa target harus domain.
+Kriteria semua persamaan | membuktikan f(α)=0 iff mα∣f; pembagian bersisa; sisa kecil harus0 | x⁴−4 habis dibagi x²−2 di Q[x].
+Keunikan monik | membuktikan dua kandidat minimal sama; masing-masing membagi lainnya; koefisien terdepan1 | 2x²−4 bukan minimal monik meskipun menghilang di√2.
+Degree versus dasar | menghitung minimal setelah memperbesar dasar; m atas dasar baru membagi m lama; degree dapat turun | x²−2 menjadi(x−√2)(x+√2) atas Q(√2).
+Sertifikat minimal yang sah | memeriksa akar dan irreducibility terpisah; monik diperlukan; polynomial penghilang saja belum cukup | (x²−2)(x−1) menghilang di√2 tetapi bukan minimal.
+@ Ekstensi sederhana algebraic | Quotient field menjelaskan F[α]=F(α), bukan sekadar alasan bahwa citra memuat generator. | F[α]=im evα; F(α) field terkecil; n=deg mα. | General quotient dari Buku18 menjadi alat.
+Model quotient | membuktikan F[x]/(mα)≅F[α]; kernel tepat; irreducible membuat quotient field | Konstruksi Q[x]/(x²−2) memakai kelas x sebagaiα.
+Equality ring dan field | membuktikan F[α] field; minimalitas memberi F(α)⊆F[α]; inklusi sebaliknya | α⁻¹ polynomial dalamα jikaα≠0.
+Basis pangkat | membuktikan basis1,α,…,αⁿ⁻¹; sisa memberi spanning; minimalitas memberi independence | Q(∛2) basis1,α,α² dengan Eisenstein2.
+Derajat sederhana | memperoleh [F(α):F]=deg mα; gunakan basis; jangan degree saksi sembarang | √8 degree2, bukan degree4 dari x⁴−64.
+Kasus transenden | membedakan F[t] dari F(t); t tak invertibel polynomial; rasional functions memberi field | 1/t∉F[t] tetapi∈F(t).
+@ Aritmetika pada quotient irreducible | Semua operasi dilakukan dengan remainder dan invers Bézout, disertai uji modulus. | E=F[x]/(p),p monik irreducible; α=[x]. | Bukan implementasi finite field khusus Buku22.
+Penjumlahan koordinat | menjumlahkan representasi degree<n; koefisien ditambah; normal form unik | Di Q(√2),(1+α)+(2−3α)=3−2α.
+Perkalian dan reduksi | mengalikan lalu mereduksi p; relasiα²=2; hasil degree<2 | (1+α)(3−α)=1+2α.
+Invers dengan Bézout | mencari ug+vp=1; [u][g]=1; g bukan kelipatan p | (1+α)⁻¹=α−1 untukα²=2.
+Pemeriksaan field gagal | membuktikan modulus reducible memberi pembagi nol; [f][g]=0; masing-masing nonnol | Q[x]/(x²−1) bukan field karena[x−1][x+1]=0.
+Peta ke akar konkret | mengevaluasi kelas pada pilihan akar; bebas wakil; embedding bergantung pilihan | α↦√2 danα↦−√2 dua peta ke R.
+@ Tower dan transitivity algebraic | Basis produk membuktikan perkalian degree; semua closure operasi algebraic bertumpu pada finiteness yang kini tersedia. | F⊆K⊆E finite, basis{uᵢ} K/F dan{vⱼ} E/K. | Tidak mengalikan degree generator atas F tanpa memeriksa tower.
+Spanning basis produk | membuktikan setiap e kombinasi uᵢvⱼ; perluas koefisien K; kumpulkan suku | Latihan basis Q(√2,√3) dengan empat produk.
+Independensi basis produk | membuktikan ∑aᵢⱼuᵢvⱼ=0; independence v mematikan koefisien; independence u mematikan a | Tulis bukti dua lapis, bukan hanya hitung jumlah basis.
+Hukum tower | menyimpulkan [E:F]=[E:K][K:F]; dua bukti basis lengkap; degree positif | Jika degree total6 dan intermediate degree2,maka degree atasnya3.
+Transitivity algebraic | membatasi koefisien polynomial ke subekstensi finite; adjoin koefisien finitely many; tower membuatα algebraic atas F | Tidak perlu K/F finite secara keseluruhan.
+Closure elemen algebraic | membuktikan α±β,αβ,α/β algebraic; semuanya di F(α,β) finite; β≠0 untuk pembagian | √2+√3 algebraic dengan x⁴−10x²+1.
+@ Dua generator kuadrat | Gunakan tower untuk memutus ketergantungan generator, bukan mengandalkan degree masing-masing di dasar. | Dasar Q; α=√2,β=√3,γ=√8. | Contoh bilangan hanya untuk struktur field.
+Generator dependen | membuktikan Q(√2,√8)=Q(√2); √8=2√2; dua inklusi | Degree total2, bukan4.
+Generator independen | membuktikan √3∉Q(√2); kuadrat(a+b√2); 2ab=0 memaksa kasus rasional mustahil | Gunakan irrationality√3 dan√(3/2).
+Basis biquadratic | memperoleh basis1,√2,√3,√6; degree atas Q(√2)2; tower memberi4 | Latihan ekspansi(√2+√3)²=5+2√6.
+Generator tunggal eksplisit | membuktikan θ=√2+√3 membangkitkan kedua akar; θ⁻¹=√3−√2; gunakan(θ±θ⁻¹)/2 | Minimal θ ialah x⁴−10x²+1 karena degree4.
+Saksi lower bound degree | membedakan polynomial penghilang dan minimal; degree field4; monik degree4 menghilang | Latihan mengapa uji akar rasional saja tidak membuktikan quartic irreducible.
+@ Memperluas embedding satu akar | Quotient mengangkut akar minimal ke akar konjugat dan menjadi langkah dasar splitting-field uniqueness. | φ:F→F′ isomorfisme; p irreducible; β akar φ(p). | Selalu tulis field koefisien dan target.
+Transport koefisien | membuktikan φ membawa irreducible ke irreducible; inverse φ menarik faktor; degree terjaga | Q denganφ=id memberi polynomial sama.
+Peta kelas ke akar | membangun F[x]/(p)→F′(β); [f]↦φ(f)(β); kernel tepat(p) | Untukx²−2,pilihβ=−√2.
+Embedding terentang | memperluasφ ke F(α); α↦β; normal form menentukan semua nilai | a+b√2↦a−b√2.
+Keunikan dengan akar tetap | membuktikan nilai padaα menentukan peta; koefisien sudah dipatok; produk dan jumlah memaksa sisanya | Ada dua pilihan akar√2,tetapi satu peta untuk tiap pilihan.
+Target tidak cukup besar | menemukan hambatan bila target tak punya akar; polynomial minimal harus hilang; tak ada embedding | Q(i) tidak membenam ke R di atas Q.
+@ Keberadaan splitting field | Tambahkan akar satu per satu dan kurangi degree sisa, bukan menuntut setiap akar sudah di dasar. | f∈F[x] nonkonstan; splitting field minimal field tempat f terurai linear. | Konstruksi hingga, tanpa algebraic closure sebagai premis.
+Akar pertama | memilih faktor irreducible p; quotient F[x]/(p) field; kelas x akar f | x³−2 memperolehα melalui quotient.
+Sisa berderajat turun | memfaktorkan f=(x−α)g di field baru; deg g lebih kecil; ulangi pembagian sisa | Latihan polynomial degree3 membutuhkan paling banyak tiga langkah akar.
+Minimalitas field akar | mendefinisikan E=F(α₁,…,αᵣ); semua akar ada; field antara yang memuat semua akar memuat E | Untukx²−2,field Q(√2) sudah cukup.
+Derajat hingga | membatasi setiap langkah dengan degree faktor; tower finite; [E:F]≤n! melalui degree menurun | Bound boleh tidak tajam; quadratic berdegree≤2.
+Contoh kubik | membangun splitting field x³−2; α real danζ₃; E=Q(α,ζ₃) | Dua akar lainζ₃α,ζ₃²α tidak ada di Q(α)⊆R.
+@ Keunikan splitting field | Isomorfisme diperluas dengan pencocokan akar; hasil unik sampai isomorfisme, bukan peta unik. | E,E′ splitting fields polynomial yang koefisiennya dihubungkanφ. | Jangan memakai FTA kompleks untuk field sembarang.
+Induksi pada akar tersisa | mencocokkanα denganβ; perluas lewat minimal; bagi faktor linear dan lanjutkan | Latihan peta antara dua model quotient quadratic.
+Surjektivitas peta akhir | membuktikan citra memuat seluruh akar target; generation memaksa equality; finite degree cocok | Jangan berhenti pada embedding ke subfield proper.
+Akar berulang | memisahkan akar berbeda dari multiplicity; pencocokan irreducible tetap sah; division menurunkan degree | (x−1)² punya splitting field F,tanpa ekstensi baru.
+Ketidakkanonikan isomorfisme | membedakan existence dan uniqueness relatif pilihan; akar berbeda memberi peta berbeda; koefisien tetap | Q(√2) mempunyai dua Q-automorfisme.
+Transport polynomial reducible | menerapkan induksi pada seluruh f; jangan menganggap f irreducible tanpa reduksi; adjoin akar faktor yang dipilih | f=(x²−2)(x²−3) memerlukan kedua faktor.
+@ Separability dan turunan formal | Gcd f,f′ mendeteksi akar berulang tanpa memakai kalkulus analitik. | f′ turunan formal; irreducible separable jika akar di splitting field berbeda. | Tidak menganggap characteristic p selalu inseparable.
+Kriteria akar berulang | membuktikan α akar ganda iff f(α)=f′(α)=0; tulis f=(x−α)g; evaluasi turunan | (x−1)² berakar ganda dalam setiap characteristic.
+Gcd turunan | membuktikan f squarefree iff gcd(f,f′)=1; faktor linear dalam splitting field; tarik common factor | x³−2 squarefree atas Q, tetapi x³−2 atas F3 berulang.
+Irreducible characteristic nol | membuktikan f′≠0 dan degree lebih kecil; gcd irreducible harus1; minimal separable | Semua elemen algebraic atas Q separable.
+Turunan nol characteristic p | menyatakan f′=0 iff hanya eksponen kelipatan p; koefisien i hilang tepat p∣i; periksa eksponen kelipatan p | xᵖ−t atas Fp(t) memiliki turunan0.
+Separability relatif | membedakan polynomial reducible squarefree dari elemen separable; elemen memakai minimal irreducible; syarat dasar penting | Polynomial(x−1)² bukan separable, tetapi elemen1 punya minimal x−1.
+@ Ekstensi inseparable konkret | Satu parameter transenden memberi counterexample bahwa algebraic tidak selalu separable. | F=Fp(t); βᵖ=t; p prime. | Tidak memakai korespondensi Galois penuh pada ekstensi ini.
+Parameter bukan pangkat p | membuktikan t bukan uᵖ di Fp(t); valuasi eksponen t kelipatan p pada uᵖ; t bernilai1 | Tulis u=A/B coprime dan bandingkan multiplicity t.
+Irreducibility xᵖ−t | menerapkan Eisenstein t pada Fp[t][x]; t∤1,t²∤t; Gauss ke Fp(t) | Degree F(β)/F tepat p.
+Satu akar berbeda | membuktikan xᵖ−t=(x−β)ᵖ; binomial characteristic p; hanya satu akar | Untukp=2,dua akar yang dihitung dengan multiplicity bukan dua embedding.
+Embedding gagal berjumlah degree | memaksa setiap F-embedding mengirimβ keβ; hanya identitas; degree p | Bandingkan quadratic characteristic0 dengan dua akar berbeda.
+Tower inseparable | mencontohkan degree p² dariβᵖ²=t; Eisenstein t; separable degree1 | Tidak menyebut field ini perfect hanya karena characteristic p.
+@ Lapangan perfect | Sifat semua ekstensi algebraic separable mengikuti mekanisme berbeda pada characteristic nol dan finite characteristic. | Perfect berarti semua polynomial irreducible separable; Frobenius a↦aᵖ. | Finite-field structure khusus diperdalam Buku22.
+Definisi perfect | menghubungkan elemen algebraic dan polynomial minimal; semua irreducible diperiksa; bukan semua polynomial squarefree | Q perfect tetapi(x−1)² tetap berulang.
+Kriteria characteristic p | membuktikan Frobenius onto⇒perfect; f′=0 membuat f polynomial pangkat p; bertentangan irreducible | Jika koefisien punya akar p,∑aᵢxⁱᵖ=(∑bᵢxⁱ)ᵖ.
+Converse Frobenius | membuktikan perfect⇒F=Fᵖ; jika a bukan pangkat p maka xᵖ−a irreducible inseparable; pakai faktor akar tunggal | Bukti irreducibility: minimal β membagi(x−β)ᵖ dan degree<p memaksa β∈F dari koefisien linear tertinggi.
+Finite berarti perfect | membuktikan Frobenius injektif; finite membuat onto; gunakan criterion | Fp dan semua field finite perfect.
+Perfect bukan closed | membedakan perfect dan algebraically closed; Q perfect; x²−2 tak berakar di Q | Latihan Fp perfect tetapi ada irreducible degree>1.
+@ Keberadaan klosur aljabar | Tutup gap riset melalui konstruksi ideal proper, Zorn, iterasi akar, dan union, dengan pilihan dinyatakan. | Ω/F algebraic dan Ω algebraically closed; Zorn dipakai sebagai prinsip himpunan. | Bukti Zorn sendiri milik Logika, bukan disembunyikan sebagai algoritme.
+Definisi closed | membuktikan setiap polynomial nonkonstan punya akar setara split seluruhnya; induksi degree; bedakan Ω/F algebraic | C closed melalui FTA diterima dari analisis, tetapi C/Q tidak algebraic.
+Ideal akar serentak | bentuk A=F[Xf] untuk semua f nonkonstan; I generated f(Xf); setiap finite subsystem punya evaluasi ke iterated root field; 1∉I dibuktikan dengan evaluasi finite subsystem | Jika1∈I,representasi finite dievaluasi menjadi1=0,mustahil.
+Quotient dari maximal ideal | memakai Zorn untuk maximal M⊇I; M proper; K=A/M field memuat F | Setiap konstanta nonnol unit,jadi tak masuk M; seluruh f punya akar kelas Xf.
+Algebraicity satu tahap | membuktikan semua generator Xf algebraic; tiap elemen memakai finite generator; tower finite memberi K/F algebraic | Quotient A/M sudah seluruh field,sehingga tidak perlu menambah elemen transenden.
+Iterasi dan union | membangun F₀⊆F₁⊆… dengan akar semua polynomial tahap lama; union algebraic; koefisien finite ada pada satu tahap | Maka setiap polynomial union punya akar di tahap berikut dan union closed.
+@ Keunikan klosur dan penutupan relatif | Isomorfisme closure diperoleh dari embedding maksimal, bukan dari klaim semua pilihan akar harus sama. | Ω,Ω′ algebraic closures F; penutupan relatif F di E ialah elemen E algebraic atas F. | Keunikan sampai F-isomorfisme, bukan peta kanonik.
+Memperluas embedding maksimal | poset embedding subekstensiΩ→Ω′; union rantai embedding; Zorn memberi maksimal | Jika domain belumΩ,adjoinα dan pilih akar minimal dalamΩ′,kontradiksi.
+Surjektivitas embedding closure | citraΩ closed karena isomorfikΩ; Ω′ algebraic atas citra; minimal polynomial harus linear | Jadi embedding onto,bukan hanya field embedding proper.
+Peta tidak unik | memilih conjugate berbeda diΩ′; extends ke closure; kedua embedding berbeda | Complex conjugation memberi automorfisme nontrivial Qbar di C.
+Penutupan relatif adalah field | closure operasi dari tower finite; semua algebraic elements dalam E membentuk field; tidak selalu closed | Penutupan relatif Q dalam R hanya real algebraic numbers,tak punya i.
+Klosur Q bukan C | membuktikan Qbar countable; finite akar per polynomial Q; C uncountable | Jangan menyamakan algebraic closure dengan field ambient yang kebetulan closed.
+@ Normalitas relatif | Normal berarti setiap irreducible yang punya satu akar di E terurai seluruhnya; bukan setiap polynomial dasar punya akar. | E/F algebraic; f∈F[x] irreducible. | Tidak menyamakan normal dengan separable.
+Definisi normal | menguji quantifier semua irreducible; satu akar di E; seluruh akar harus di E | Q(√2)/Q normal karena semua conjugate±√2 ada.
+Splitting field normal | memperluas embedding akar ke splitting field; semua F-embedding memetakan field akar ke dirinya; tarik kriteria | Bukti menggunakan perluasan embedding ke closure yang sudah dibangun.
+Kubik real tidak normal | menguji x³−2 irreducible; α real; akar nonreal tidak di Q(α) | Tugas di sini kekurangan akar,bukan hitung automorphism group Buku21.
+Normal finite dari generator | mengambil minimal polynomial tiap generator; normal menjamin semua split; field menjadi splitting field produk | Berlaku finite extension,tanpa menuntut separable.
+Normal tidak transitive | membantah normalitas transitive sepanjang tower | Q(√2)/Q normal; Q(⁴√2)/Q(√2) normal; Q(⁴√2)/Q tidak normal | Q(√2)/Q normal; Q(⁴√2)/Q(√2) quadratic normal; Q(⁴√2)/Q tidak normal karena i⁴√2 hilang.
+@ Penutupan normal dan compositum | Tambahkan semua conjugate generator agar normalitas atas dasar benar-benar terjamin. | E/F finite dalam closure Ω; normal closure N generated semua akar minimal generator. | Hanya ekstensi finite, bukan infinite Galois topology.
+Konstruksi normal closure | mengambil produk minimal polynomial generator; splitting field N; E tertanam di N | Q(∛2) ditutup normal menjadi Q(∛2,ζ₃).
+Minimalitas normal closure | membuktikan setiap ekstensi normal memuat E harus memuat semua conjugate; sehingga memuat N; relatif embedding tetap | Tidak menyatakan isomorfisme literal jika ambient closure berbeda.
+Compositum dua field | mendefinisikan EK sebagai subfield generated E∪K; tower memberi finite; perlu cek intersection | Q(√2)Q(√3) berdegree4.
+Bound degree compositum | membuktikan [EK:F]≤[E:F][K:F]; generator basis E merentang EK atas K; independence bisa hilang | Jika E=K=Q(√2),degree2 bukan4.
+Normal compositum | membuktikan compositum finite normal fields splitting field produk; normalitas terjaga; tanpa converse tower | Gabungkan splitting fields x²−2 dan x²−3.
+@ Sintesis konstruksi ekstensi | Dossier akhir harus menguji modulus, basis, degree dan jenis ekstensi dengan sertifikat berbeda. | Semua peta unital dan field dasar tertulis. | Geometri konstruksi dan korespondensi Galois tidak dibangun di sini.
+Dossier quadratic | buktikan quotient field; basis 1,α; inversα+1=α−1 saatα²=2 | Latihan tampilkan embedding dua pilihan akar.
+Dossier biquadratic | periksa√3 di luar Q(√2); tower degree4; minimal θ dari degree | θ=√2+√3 denganθ⁴−10θ²+1=0.
+Dossier normalitas | bandingkan satu real root dan semua roots; splitting field minimal; normalitas berbeda algebraicity | x³−2:Q(α) bukan normal,normal closure degree6.
+Dossier inseparable | tunjuk t bukan pangkat p; degree p via Eisenstein; hanya satu embedding | Fp(t)(β),βᵖ=t.
+Audit istilah closure | pisahkan generated field,normal closure,algebraic closure; tulis universal atau minimal property; jelaskan pilihan himpunan | Latihan mengapa relative closure dalam R bukan algebraic closure absolut.
