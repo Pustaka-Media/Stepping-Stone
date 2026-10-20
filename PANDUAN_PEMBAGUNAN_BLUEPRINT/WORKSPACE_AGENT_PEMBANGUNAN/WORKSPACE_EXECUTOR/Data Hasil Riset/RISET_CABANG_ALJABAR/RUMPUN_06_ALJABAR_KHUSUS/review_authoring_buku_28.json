@@ -1,0 +1,311 @@
+{
+  "phase": "PEMBANGUNAN_BUKU28",
+  "target_sha256": "3619e762cd6eb15386bb65f2318c29cce2bb9c874c8b21e387eb582d60cd7cdd",
+  "field_sha256": "b3d4b4239421085a1c764226c1ed0cf3970af5ab24fd5d7108791b8d33940a8f",
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Aksioma semigrup dan contoh tanpa invers",
+      "unit_ids": [
+        "B28-01A",
+        "B28-01B",
+        "B28-01C",
+        "B28-01D",
+        "B28-01E"
+      ],
+      "executor_truth_focus": "Total/nonkosong dan aksioma asosiatif; tidak menambah komutatif diam-diam.",
+      "overlap_decision": "Definisi diulang hanya untuk menghapus invers dari aksioma; left/right-zero dan kegagalan identitas memberi pekerjaan baru dibanding Buku12.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 2,
+      "title": "Identitas, nol penyerap, dan penambahan satu",
+      "unit_ids": [
+        "B28-02A",
+        "B28-02B",
+        "B28-02C",
+        "B28-02D",
+        "B28-02E"
+      ],
+      "executor_truth_focus": "U(S) dipisah dari S¹; penyerap tidak disamakan netral.",
+      "overlap_decision": "Keunikan identitas hanya pengingat singkat; penambahan satu baru dan universal property peta nonunital adalah pemilik Buku28.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 3,
+      "title": "Pangkat dan subsemigrup monogenik",
+      "unit_ids": [
+        "B28-03A",
+        "B28-03B",
+        "B28-03C",
+        "B28-03D",
+        "B28-03E",
+        "B28-03F"
+      ],
+      "executor_truth_focus": "Propagasi t=0 terpisah, tidak menggunakan invers.",
+      "overlap_decision": "Pangkat positif berbeda dari orde unsur grup Buku13; pangkat nol hanya pada monoid.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 4,
+      "title": "Pembatalan, invers sepihak, dan unit",
+      "unit_ids": [
+        "B28-04A",
+        "B28-04B",
+        "B28-04C",
+        "B28-04D",
+        "B28-04E"
+      ],
+      "executor_truth_focus": "Finite cancellative monoid memakai kedua pembatalan dan finiteness eksplisit.",
+      "overlap_decision": "Tidak menyalin penyelesaian ax=b pada grup; counterexample N0 dan invers sepihak adalah inti baru.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 5,
+      "title": "Substruktur dan pembangkitan",
+      "unit_ids": [
+        "B28-05A",
+        "B28-05B",
+        "B28-05C",
+        "B28-05D",
+        "B28-05E"
+      ],
+      "executor_truth_focus": "Irisan semigrup dapat kosong; produk kosong hanya monoid.",
+      "overlap_decision": "Generasi nonkosong memakai produk tanpa invers, bukan subgrup generated Buku12.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 6,
+      "title": "Homomorfisme dan kernel sebagai relasi",
+      "unit_ids": [
+        "B28-06A",
+        "B28-06B",
+        "B28-06C",
+        "B28-06D",
+        "B28-06E",
+        "B28-06F"
+      ],
+      "executor_truth_focus": "Peta monoid unital; preimage substruktur bisa kosong.",
+      "overlap_decision": "Kernel relasi berbeda dari fiber identitas Buku14 Bab3; definisi umum dipakai pada quotient tanpa normalitas.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 7,
+      "title": "Produk langsung dan semigrup lawan",
+      "unit_ids": [
+        "B28-07A",
+        "B28-07B",
+        "B28-07C",
+        "B28-07D",
+        "B28-07E"
+      ],
+      "executor_truth_focus": "Komposisi dan operasi lawan mempertahankan urutan dan jenis peta.",
+      "overlap_decision": "Universal product sebagai konstruksi semigrup, bukan klasifikasi produk grup Buku16.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 8,
+      "title": "Kongruensi dua sisi",
+      "unit_ids": [
+        "B28-08A",
+        "B28-08B",
+        "B28-08C",
+        "B28-08D",
+        "B28-08E",
+        "B28-08F"
+      ],
+      "executor_truth_focus": "Bentuk dua sisi ekuivalen bentuk serentak; partisi biasa belum cukup.",
+      "overlap_decision": "Kongruensi dua sisi menggantikan normalitas; truncated counterexample memberi saksi bebas wakil gagal.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 9,
+      "title": "Quotient, faktorisasi, dan isomorfisme pertama",
+      "unit_ids": [
+        "B28-09A",
+        "B28-09B",
+        "B28-09C",
+        "B28-09D",
+        "B28-09E"
+      ],
+      "executor_truth_focus": "Kodomain kesimpulan im f; quotient hanya sesudah compatible.",
+      "overlap_decision": "Struktur isomorfisme pertama memang analog Buku14 Bab10, tetapi kernel objek pasangan, tanpa invers/fiber koset.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 10,
+      "title": "Irisan dan kongruensi terbangkit",
+      "unit_ids": [
+        "B28-10A",
+        "B28-10B",
+        "B28-10C",
+        "B28-10D",
+        "B28-10E"
+      ],
+      "executor_truth_focus": "Join bukan union; onto dan inklusi kernel diperlukan korespondensi.",
+      "overlap_decision": "Hanya konstruksi congruence closure yang diperlukan presentasi; teori lattice umum tidak diambil dari Buku33.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 11,
+      "title": "Ideal semigrup dan quotient Rees",
+      "unit_ids": [
+        "B28-11A",
+        "B28-11B",
+        "B28-11C",
+        "B28-11D",
+        "B28-11E"
+      ],
+      "executor_truth_focus": "Ideal nonkosong dua sisi untuk kongruensi Rees, preimage nonkosong dan citra onto dibatasi.",
+      "overlap_decision": "Ideal semigrup tanpa operasi tambah berbeda dari ideal ring Buku18; quotient Rees satu konstruksi, bukan Rees matrix.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 12,
+      "title": "Konstruksi bebas melalui produk hingga terurut",
+      "unit_ids": [
+        "B28-12A",
+        "B28-12B",
+        "B28-12C",
+        "B28-12D",
+        "B28-12E"
+      ],
+      "executor_truth_focus": "A+ memerlukan A nonkosong, evaluasi/uniqueness jenis semigrup versus monoid.",
+      "overlap_decision": "A*/A+ objek universal aljabar, bukan bahasa formal; tidak ada recognizer/automata/grammar.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 13,
+      "title": "Presentasi monoid dan relasi",
+      "unit_ids": [
+        "B28-13A",
+        "B28-13B",
+        "B28-13C",
+        "B28-13D",
+        "B28-13E",
+        "B28-13F"
+      ],
+      "executor_truth_focus": "Bukti paling banyak kelas dilengkapi model pemisah paling sedikit kelas.",
+      "overlap_decision": "Normal form hanya tiga presentasi eksplisit, bukan algoritme word problem umum.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 14,
+      "title": "Monoid transformasi dan representasi reguler",
+      "unit_ids": [
+        "B28-14A",
+        "B28-14B",
+        "B28-14C",
+        "B28-14D",
+        "B28-14E"
+      ],
+      "executor_truth_focus": "fg=f∘g; injektivitas evaluasi1, bukan inverse faktor.",
+      "overlap_decision": "Analog reguler Buku15 Bab7 diubah secara substantif: target seluruh fungsi, bukan permutasi; counterexample right-zero memperlihatkan perlu S¹.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 15,
+      "title": "Semigrup hingga dan ekor pangkat",
+      "unit_ids": [
+        "B28-15A",
+        "B28-15B",
+        "B28-15C",
+        "B28-15D",
+        "B28-15E"
+      ],
+      "executor_truth_focus": "m untuk eksponen positif; idempoten unik hanya dalam monogenik positif, bukan semua M.",
+      "overlap_decision": "Praperiode dan identitas lokal tidak ada pada pola orde grup Buku13; proof positif memakai pigeonhole dan residu.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 16,
+      "title": "Relasi Green melalui ideal utama",
+      "unit_ids": [
+        "B28-16A",
+        "B28-16B",
+        "B28-16C",
+        "B28-16D",
+        "B28-16E",
+        "B28-16F"
+      ],
+      "executor_truth_focus": "L/R teruji left-zero/rectangular band; D=J dan H-class group tidak diklaim.",
+      "overlap_decision": "Green baru lewat equality ideal utama, bukan klasifikasi grup atau theorem struktur semigrup umum.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 17,
+      "title": "Band, semilattice, dan urutan intrinsik",
+      "unit_ids": [
+        "B28-17A",
+        "B28-17B",
+        "B28-17C",
+        "B28-17D",
+        "B28-17E"
+      ],
+      "executor_truth_focus": "Antisimetri perlu komutatif; monoton tidak cukup homomorfisme.",
+      "overlap_decision": "Meet diturunkan dari band komutatif hanya sebagai kasus struktur perkalian; lattice/Boolean lengkap tetap Buku32–33.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    },
+    {
+      "chapter": 18,
+      "title": "Sintesis struktur satu operasi",
+      "unit_ids": [
+        "B28-18A",
+        "B28-18B",
+        "B28-18C",
+        "B28-18D",
+        "B28-18E"
+      ],
+      "executor_truth_focus": "Truncated bukan modulo, citra transformasi bukan seluruh target, peta quotient bertahap arah containment benar.",
+      "overlap_decision": "Dossier menuntut rangkaian diagram/sertifikat, bukan bab aplikasi lain atau pengulangan definisi.",
+      "status": "REVIEW_AUTHORING_EXECUTOR_BUKAN_AUDIT_INDEPENDEN"
+    }
+  ],
+  "critical_units": [
+    "B28-02C",
+    "B28-02D",
+    "B28-02E",
+    "B28-04C",
+    "B28-04E",
+    "B28-05B",
+    "B28-06C",
+    "B28-06E",
+    "B28-08B",
+    "B28-08C",
+    "B28-09A",
+    "B28-09C",
+    "B28-09D",
+    "B28-10D",
+    "B28-10E",
+    "B28-11C",
+    "B28-12D",
+    "B28-12E",
+    "B28-13C",
+    "B28-13D",
+    "B28-13E",
+    "B28-14D",
+    "B28-15B",
+    "B28-15D",
+    "B28-15E",
+    "B28-16B",
+    "B28-16E",
+    "B28-17B",
+    "B28-17D",
+    "B28-18D"
+  ],
+  "proof_document": "penutupan_celah_bukti_buku_28.md §1–7",
+  "comparison_depth": "Judul Bab Buku12/14/15 dan potongan Brief awal pada Buku12 Bab6, Buku14 Bab3/10, Buku15 Bab7 dibaca aktual; bukan pemeriksaan pairwise seluruh seri atau semua Brief tetangga. Judul/batas asli Buku29–33 dan bekal R06 dipakai untuk pagar pemilik.",
+  "corrections_before_handoff": [
+    "Ekspresi ∣S∣ memakai Unicode agar bukan delimiter field.",
+    "Butir Monotonisitas diperjelas Monotonisitas peta; semua Poin lolos guard dua token atau simbol.",
+    "Contoh preimage kosong diganti peta konstan0 dengan subsemigrup N≥1, bukan himpunan yang bukan substruktur.",
+    "Bukti distinctness window ekor diberi langkah t=m+kr−i untuk memindahkan tabrakan kembali ke indeks minimal.",
+    "Delapan unit mendapat Poin keempat karena langkah berbeda dalam argumennya, bukan pengacakan kosmetik."
+  ],
+  "unverified": [
+    "Tidak ada audit independen atau proof checking Lean.",
+    "Seluruh overlap pasangan Brief lintas seri belum diaudit.",
+    "Fixture terbatas model kecil, tidak semua95 contoh atau theorem umum."
+  ],
+  "status": "PASS_AUTHORING_LOKAL_MENUNGGU_AUDITOR"
+}
