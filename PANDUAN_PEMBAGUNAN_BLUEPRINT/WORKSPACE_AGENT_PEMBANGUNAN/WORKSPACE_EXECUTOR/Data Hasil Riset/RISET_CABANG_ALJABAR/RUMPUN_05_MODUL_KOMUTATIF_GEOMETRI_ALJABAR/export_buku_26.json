@@ -213,7 +213,7 @@
           "source_links": "Bekal B23-06A,B23-06B.",
           "brief": {
             "Tujuan": "Pembaca mampu menguji im f=ker g pada L→M→N.",
-            "Poin bahasan": "• Image; • Kernel; • Ambient",
+            "Poin bahasan": "• Image peta; • Kernel peta; • Modul tengah",
             "Definisi & notasi": "Urutan eksak di M bila im f=ker g⊆M.",
             "Rumus & prosedur": "Periksa composite gf=0 lalu containment balik kernel⊆image.",
             "Contoh & latihan": "Z kali2→Z→Z2 eksak di Z.",
@@ -230,7 +230,7 @@
           "source_links": "B26-01A; B23-06C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan0→L→M eksak iff map L→M injektif.",
-            "Poin bahasan": "• Image nol; • Kernel trivial; • Equivalence",
+            "Poin bahasan": "• Image nol; • Kernel trivial; • Pembuktian ekuivalensi",
             "Definisi & notasi": "Image map0→L ialah0.",
             "Rumus & prosedur": "Cocokkan eksak di L dengan criterion kernel trivial.",
             "Contoh & latihan": "Kali2:Z→Z injektif, kali2:Z6→Z6 tidak.",
@@ -247,7 +247,7 @@
           "source_links": "B26-01A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan M→N→0 eksak iff map M→N onto.",
-            "Poin bahasan": "• Kernel map nol; • Image penuh; • Surjectivity",
+            "Poin bahasan": "• Kernel map nol; • Image penuh; • Surjektivitas peta",
             "Definisi & notasi": "Ker(N→0)=N.",
             "Rumus & prosedur": "Terapkan definisi pada N.",
             "Contoh & latihan": "Z→Z6 onto; inclusion2Z→Z tidak.",
@@ -264,7 +264,7 @@
           "source_links": "B26-01B,B26-01C; B23-07E.",
           "brief": {
             "Tujuan": "Pembaca mampu menggabungkan injection, kernel=image dan surjection.",
-            "Poin bahasan": "• Tiga posisi; • Quotient; • Identifikasi",
+            "Poin bahasan": "• Tiga posisi; • Konstruksi hasil bagi; • Identifikasi modul",
             "Definisi & notasi": "0→L→M→N→0 short exact iff tiga syarat posisi terpenuhi.",
             "Rumus & prosedur": "Gunakan first iso untuk N≅M/im L.",
             "Contoh & latihan": "0→2Z→Z→Z2→0 memakai inclusion lalu reduksi.",
@@ -281,7 +281,7 @@
           "source_links": "B26-01A.",
           "brief": {
             "Tujuan": "Pembaca mampu memberi witness kernel lebih besar dari image.",
-            "Poin bahasan": "• Complex; • Containment strict; • Counterexample",
+            "Poin bahasan": "• Syarat chain complex; • Containment strict; • Contoh penyangkal",
             "Definisi & notasi": "Z kali2→Z→0 composite nol tetapi image2Z≠kernel Z.",
             "Rumus & prosedur": "Pilih1 dalam kernel di luar image.",
             "Contoh & latihan": "Bandingkan dengan mengganti map pertama identity.",
@@ -305,7 +305,7 @@
           "source_links": "B26-01D; B23-04D.",
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan s:N→M dengan ps=id_N.",
-            "Poin bahasan": "• Arah map; • Linear; • Right inverse",
+            "Poin bahasan": "• Arah map; • Linearitas peta; • Right inverse",
             "Definisi & notasi": "Section harus R-linear, bukan sekadar pilihan preimage set.",
             "Rumus & prosedur": "Periksa type composite ps.",
             "Contoh & latihan": "Pada L⊕N→N, s(n)=(0,n).",
@@ -322,7 +322,7 @@
           "source_links": "B26-02A,B26-01D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan M≅L⊕N bila section tersedia.",
-            "Poin bahasan": "• Map penjumlahan; • Kernel; • Inverse",
+            "Poin bahasan": "• Map penjumlahan; • Kernel peta; • Peta invers",
             "Definisi & notasi": "Φ(l,n)=i(l)+s(n).",
             "Rumus & prosedur": "Untuk m, m−s(pm)∈ker p=im i; uniqueness dari i injective dan menerapkan p.",
             "Contoh & latihan": "Tulis inverse m↦(i⁻¹(m−s(pm)),pm).",
@@ -356,7 +356,7 @@
           "source_links": "B26-02A; B23-10C.",
           "brief": {
             "Tujuan": "Pembaca mampu menolak section Z2→Z pada reduksi mod2.",
-            "Poin bahasan": "• Relation2; • Torsion-free target; • Image generator",
+            "Poin bahasan": "• Relasi kali2; • Torsion-free target; • Image generator",
             "Definisi & notasi": "Jika s linear,2s([1])=0 di Z sehingga s([1])=0.",
             "Rumus & prosedur": "Tidak mungkin reduksi s([1])=[1].",
             "Contoh & latihan": "0→Z kali2→Z→Z2→0 nonsplit.",
@@ -373,7 +373,7 @@
           "source_links": "B26-02A; B23-12D.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun section ketika N free melalui lift basis.",
-            "Poin bahasan": "• Basis; • Preimage; • Ekstensi linear",
+            "Poin bahasan": "• Pemilihan basis; • Pemilihan preimage; • Ekstensi linear",
             "Definisi & notasi": "Pilih lift tiap basis N lalu perluas linear.",
             "Rumus & prosedur": "Untuk finite basis gunakan B23-12D; arbitrary basis memakai pilihan preimage sebagaimana B26-09C nanti.",
             "Contoh & latihan": "Sequence onto Z^n split.",
@@ -397,7 +397,7 @@
           "source_links": "B23-05E,B23-05C.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun Hom(M,f) melalui postcomposition.",
-            "Poin bahasan": "• Type; • Arah sama; • Composite",
+            "Poin bahasan": "• Domain dan codomain; • Arah sama; • Komposisi peta",
             "Definisi & notasi": "f:N→P memberi h↦fh dari Hom(M,N) ke Hom(M,P).",
             "Rumus & prosedur": "Periksa linear dan preservation composite.",
             "Contoh & latihan": "M=Z, map kali2 pada target memberi kali2 pada nilai h(1).",
@@ -414,7 +414,7 @@
           "source_links": "B26-03A; B23-05C.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun Hom(f,N) melalui precomposition.",
-            "Poin bahasan": "• Type; • Arah terbalik; • Urutan",
+            "Poin bahasan": "• Domain dan codomain; • Arah terbalik; • Urutan komposisi",
             "Definisi & notasi": "f:M→P memberi h↦hf dari Hom(P,N) ke Hom(M,N).",
             "Rumus & prosedur": "Tulis domain h sebelum menyusun composite.",
             "Contoh & latihan": "Z kali2→Z memberi kali2 pada Hom(−,Z).",
@@ -431,7 +431,7 @@
           "source_links": "B26-03A,B26-01D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan0→Hom(M,L)→Hom(M,N)→Hom(M,P) exact bila0→L→N→P exact.",
-            "Poin bahasan": "• Injectivity; • Factor kernel; • Unique lift",
+            "Poin bahasan": "• Injektivitas peta; • Factor kernel; • Unique lift",
             "Definisi & notasi": "Map h:M→N yang composite ke P nol mempunyai image dalam L.",
             "Rumus & prosedur": "Gunakan inverse inclusion pada image untuk memperoleh unique M→L.",
             "Contoh & latihan": "Pada extension nonsplit, Hom(Z2,Z)→Hom(Z2,Z2) tidak onto.",
@@ -448,7 +448,7 @@
           "source_links": "B26-03B,B26-01D; B23-07D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan0→Hom(P,T)→Hom(N,T)→Hom(L,T) exact dari short exact.",
-            "Poin bahasan": "• Precomposition; • Map quotient; • Kernel",
+            "Poin bahasan": "• Prakomposisi peta; • Map quotient; • Kernel peta",
             "Definisi & notasi": "h:N→T yang membunuh L turun unik melalui P≅N/L.",
             "Rumus & prosedur": "Pakai criterion map turun B23-07D.",
             "Contoh & latihan": "T=Z pada sequence kali2:Z→Z.",
@@ -465,7 +465,7 @@
           "source_links": "B26-03D,B26-02D.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung cokernel map Hom(Z,Z)→Hom(Z,Z) dari kali2.",
-            "Poin bahasan": "• Identifikasi Hom; • Map kali2; • Cokernel",
+            "Poin bahasan": "• Identifikasi Hom; • Map kali2; • Cokernel peta",
             "Definisi & notasi": "Restriction sepanjang ×2 menjadi integer multiplication2.",
             "Rumus & prosedur": "Image2Z, sehingga quotient Z2.",
             "Contoh & latihan": "Hubungkan dengan nonsplit02D tanpa mendefinisikan Ext sebelum Bab13.",
@@ -489,7 +489,7 @@
           "source_links": "B23-01A,B23-05A.",
           "brief": {
             "Tujuan": "Pembaca mampu memisahkan additivity dua slot dan relasi scalar.",
-            "Poin bahasan": "• Dua distribusi; • Scalar balance; • Codomain",
+            "Poin bahasan": "• Dua distribusi; • Scalar balance; • Modul tujuan",
             "Definisi & notasi": "b(rm,n)=b(m,rn)=r b(m,n) dan additivity tiap slot.",
             "Rumus & prosedur": "Tulis tiga relasi sebelum mencari model tensor.",
             "Contoh & latihan": "Multiplication R×N→N balanced.",
@@ -506,7 +506,7 @@
           "source_links": "B26-04A; B23-12E,B23-07C.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun M⊗_R N dari free module berlabel pasangan.",
-            "Poin bahasan": "• Generator simbol; • Relasi tambah; • Relasi scalar; • Quotient",
+            "Poin bahasan": "• Generator simbol; • Relasi tambah; • Relasi scalar; • Konstruksi hasil bagi",
             "Definisi & notasi": "Ambil R^(M×N), quotient oleh relasi dua additivity dan scalar di tiap slot.",
             "Rumus & prosedur": "Tuliskan generator relasi e_(m+m',n)−e_(m,n)−e_(m',n) serta scalar analog.",
             "Contoh & latihan": "Definisikan m⊗n sebagai kelas e_(m,n).",
@@ -523,7 +523,7 @@
           "source_links": "B26-04B; B23-12C,B23-07D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan balanced bilinear b turun unik menjadi linear M⊗N→P.",
-            "Poin bahasan": "• Map bebas; • Relasi terbunuh; • Uniqueness",
+            "Poin bahasan": "• Map bebas; • Relasi terbunuh; • Keunikan peta",
             "Definisi & notasi": "Map e_(m,n)↦b(m,n) membunuh semua generator relasi.",
             "Rumus & prosedur": "Gunakan B23-16D versi berindeks dari universal free property.",
             "Contoh & latihan": "R⊗N→N,r⊗n↦rn.",
@@ -557,7 +557,7 @@
           "source_links": "B26-04C,B26-04D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan f⊗g terdefinisi melalui bilinear universal property.",
-            "Poin bahasan": "• Pure tensors; • Type; • Identity; • Composite",
+            "Poin bahasan": "• Pure tensors; • Domain dan codomain; • Peta identitas; • Komposisi peta",
             "Definisi & notasi": "(f⊗g)(m⊗n)=f(m)⊗g(n).",
             "Rumus & prosedur": "Periksa balanced map lalu uniqueness memberi identity/composition.",
             "Contoh & latihan": "Kali2 pada Z ditensorZ2 menjadi zero map.",
@@ -574,7 +574,7 @@
           "source_links": "B26-04C; B23-07D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan(R/I)⊗N≅N/IN dengan map dua arah.",
-            "Poin bahasan": "• Residue scalar; • Quotient; • Inverse",
+            "Poin bahasan": "• Residue scalar; • Konstruksi hasil bagi; • Peta invers",
             "Definisi & notasi": "[r]⊗n↦[rn], [n]↦[1]⊗n.",
             "Rumus & prosedur": "Beda wakil di IN terbunuh; periksa composites.",
             "Contoh & latihan": "Z/m⊗Z/n≅Z/gcd(m,n).",
@@ -598,7 +598,7 @@
           "source_links": "B26-04E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan f onto memberi f⊗id onto.",
-            "Poin bahasan": "• Pure tensor lift; • Finite sum; • Onto",
+            "Poin bahasan": "• Pure tensor lift; • Finite sum; • Surjektivitas peta",
             "Definisi & notasi": "Setiap n⊗t di target punya lift m⊗t.",
             "Rumus & prosedur": "Angkat tiap pure tensor dalam jumlah finite.",
             "Contoh & latihan": "Z→Z6 ditensorZ4 tetap onto.",
@@ -632,7 +632,7 @@
           "source_links": "B26-05A,B26-05B,B26-01A.",
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan L⊗T→M⊗T→N⊗T→0 exact dari L→M→N→0.",
-            "Poin bahasan": "• Cokernel; • Onto; • Kernel=image",
+            "Poin bahasan": "• Cokernel peta; • Surjektivitas peta; • Kernel=image",
             "Definisi & notasi": "N≅coker f dengan map quotient asal.",
             "Rumus & prosedur": "Gunakan A dan B untuk mengidentifikasi kernel map tensor.",
             "Contoh & latihan": "Z kali2→Z→Z2→0 ditensorZ2.",
@@ -666,7 +666,7 @@
           "source_links": "B26-04C,B26-04E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan(M⊕N)⊗T≅(M⊗T)⊕(N⊗T).",
-            "Poin bahasan": "• Projection; • Inclusion; • Dua composites",
+            "Poin bahasan": "• Peta proyeksi; • Arah inklusi; • Dua composites",
             "Definisi & notasi": "Kirim(m,n)⊗t ke(m⊗t,n⊗t).",
             "Rumus & prosedur": "Inverse melalui dua inclusions; verify bilinear dan generator.",
             "Contoh & latihan": "(Z⊕Z2)⊗Z3≅Z3.",
@@ -690,7 +690,7 @@
           "source_links": "B26-01E.",
           "brief": {
             "Tujuan": "Pembaca mampu memeriksa d_(i−1)d_i=0 pada semua degree.",
-            "Poin bahasan": "• Grading; • Differential; • Composite nol",
+            "Poin bahasan": "• Pembagian degree; • Peta differential; • Composite nol",
             "Definisi & notasi": "C_• ialah keluarga modul dan differentials dengan d²=0.",
             "Rumus & prosedur": "Tuliskan type dua differential berturut.",
             "Contoh & latihan": "Z --0→Z --×2→Z complex.",
@@ -707,7 +707,7 @@
           "source_links": "B26-06A; B23-06A,B23-06B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan B_i=im d_(i+1)⊆Z_i=ker d_i.",
-            "Poin bahasan": "• Submodul; • Composite; • Inclusion",
+            "Poin bahasan": "• Penutupan submodul; • Komposisi peta; • Arah inklusi",
             "Definisi & notasi": "d_i d_(i+1)=0 memberi semua boundary cycle.",
             "Rumus & prosedur": "Gunakan kernel/image B23, bukan asumsi quotient otomatis.",
             "Contoh & latihan": "Di complex Z ×2→Z→0, B0=2Z,Z0=Z.",
@@ -724,7 +724,7 @@
           "source_links": "B26-06A; B23-05C.",
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan α_i:C_i→D_i dengan commuting square.",
-            "Poin bahasan": "• Degree tetap; • Diferensial; • Tipe",
+            "Poin bahasan": "• Degree tetap; • Peta diferensial; • Domain dan codomain",
             "Definisi & notasi": "d_D α_i=α_(i−1)d_C.",
             "Rumus & prosedur": "Periksa tiap square, bukan hanya map terakhir.",
             "Contoh & latihan": "Multiplication integer a di semua degree complex integer ialah chain map.",
@@ -741,7 +741,7 @@
           "source_links": "B26-06C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan composition menjaga square condition.",
-            "Poin bahasan": "• Dua squares; • Urutan; • Identity",
+            "Poin bahasan": "• Dua squares; • Urutan komposisi; • Peta identitas",
             "Definisi & notasi": "Jika α:C→D,β:D→E, maka βα:C→E.",
             "Rumus & prosedur": "Substitusi d_E β α=β d_D α=β α d_C.",
             "Contoh & latihan": "Matriks degreewise dapat dipakai bila basis finite.",
@@ -758,7 +758,7 @@
           "source_links": "B26-06A.",
           "brief": {
             "Tujuan": "Pembaca mampu membedakan differential naik dan turun.",
-            "Poin bahasan": "• Superscript; • Degree+1; • Cochain map",
+            "Poin bahasan": "• Notasi superscript degree; • Degree+1; • Cochain map",
             "Definisi & notasi": "d^i:C^i→C^(i+1), d^(i+1)d^i=0.",
             "Rumus & prosedur": "Ubah diagram degree tanpa menukar kernel/image indeks.",
             "Contoh & latihan": "Hom dari chain complex akan memberi cochain complex.",
@@ -782,7 +782,7 @@
           "source_links": "B26-06B; B23-07A.",
           "brief": {
             "Tujuan": "Pembaca mampu membentuk quotient cycles modulo boundaries.",
-            "Poin bahasan": "• Inclusion; • Quotient; • Equality kelas",
+            "Poin bahasan": "• Arah inklusi; • Konstruksi hasil bagi; • Equality kelas",
             "Definisi & notasi": "H_i(C)=ker d_i/im d_(i+1).",
             "Rumus & prosedur": "Gunakan6B agar quotient sah; dua cycles sama bila selisih boundary.",
             "Contoh & latihan": "Z ×2→Z→0 memberi H0=Z2,H1=0.",
@@ -833,7 +833,7 @@
           "source_links": "B26-07A.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung homology Z6 kali2→Z6 pada degree1 dan0.",
-            "Poin bahasan": "• Kernel; • Image; • Dua degree",
+            "Poin bahasan": "• Kernel peta; • Image peta; • Dua degree",
             "Definisi & notasi": "H1={0,3}≅Z2,H0=Z6/{0,2,4}≅Z2.",
             "Rumus & prosedur": "Daftar semua residu dan tulis isomorfisme, bukan equality literal set.",
             "Contoh & latihan": "Bandingkan ×2:Z→Z yang injective.",
@@ -850,7 +850,7 @@
           "source_links": "B26-06E,B26-07A.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung H0 dan H1 pada cochain N --×m→N.",
-            "Poin bahasan": "• Kernel degree0; • Cokernel degree1; • Indeks",
+            "Poin bahasan": "• Kernel degree0; • Cokernel degree1; • Indeks degree",
             "Definisi & notasi": "H^0=N[m],H^1=N/mN.",
             "Rumus & prosedur": "Definisikan N[m]={n:mn=0}; tidak tukar kernel dengan cokernel.",
             "Contoh & latihan": "N=Z,m=2 memberi H0=0,H1=Z2.",
@@ -891,7 +891,7 @@
           "source_links": "B26-06C.",
           "brief": {
             "Tujuan": "Pembaca mampu menentukan h_i:C_i→D_(i+1) dengan α−β=dh+hd.",
-            "Poin bahasan": "• Degree+1; • Dua suku; • Type",
+            "Poin bahasan": "• Degree+1; • Dua suku; • Domain dan codomain",
             "Definisi & notasi": "α_i−β_i=d_(i+1)h_i+h_(i−1)d_i.",
             "Rumus & prosedur": "Tulis semua sumber/target untuk dua composite.",
             "Contoh & latihan": "Pada complex identity R→R, h0=id memberi contracting homotopy.",
@@ -908,7 +908,7 @@
           "source_links": "B26-08A,B26-07C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan homotopic maps menginduksi homology map sama.",
-            "Poin bahasan": "• Cycle; • Suku hd nol; • Boundary",
+            "Poin bahasan": "• Unsur cycle; • Suku hd nol; • Unsur boundary",
             "Definisi & notasi": "Jika dz=0,(α−β)z=d h z.",
             "Rumus & prosedur": "Kelas perbedaan nol karena boundary.",
             "Contoh & latihan": "Gunakan map identity dan zero pada contractible complex R --id→R.",
@@ -942,7 +942,7 @@
           "source_links": "B26-08A,B26-04E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan h⊗id memberi homotopy setelah tensor.",
-            "Poin bahasan": "• Additivity; • Composition; • Differential",
+            "Poin bahasan": "• Pelestarian penjumlahan; • Pelestarian komposisi; • Peta differential",
             "Definisi & notasi": "Tensor α−β=dh+hd menjadi formula sama di C⊗N.",
             "Rumus & prosedur": "Cek pure tensors lalu perluas linear.",
             "Contoh & latihan": "Contractible summand tetap contractible setelah tensor.",
@@ -983,7 +983,7 @@
           "source_links": "B26-07B,B26-01D.",
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan exact complex F_•→M→0 dengan F_i free.",
-            "Poin bahasan": "• Augmentasi; • Kernel=image; • Degree0",
+            "Poin bahasan": "• Map augmentasi; • Kernel=image; • Degree nol",
             "Definisi & notasi": "H0(F_•)≅M,H_i(F_•)=0 untuk i>0.",
             "Rumus & prosedur": "Bedakan augmented complex yang exact dan complex tanpa M dengan H0=M.",
             "Contoh & latihan": "0→Z kali m→Z→Z/m→0 untuk m>0.",
@@ -1000,7 +1000,7 @@
           "source_links": "B26-09A; B23-12E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan setiap modul mempunyai resolusi bebas.",
-            "Poin bahasan": "• Penutup bebas; • Kernel; • Iterasi",
+            "Poin bahasan": "• Penutup bebas; • Kernel peta; • Iterasi penutup kernel",
             "Definisi & notasi": "Pilih F0=R^(M)→M, lalu F1 free onto kernel, dan ulang.",
             "Rumus & prosedur": "Map F_(i+1) ke F_i melalui kernel inclusion; image tepat kernel by construction.",
             "Contoh & latihan": "Modul yang tidak fg tetap memakai himpunan basis, bukan R^n finite.",
@@ -1017,7 +1017,7 @@
           "source_links": "B23-12C,B23-12D.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun lift map dari free module R^(S) melalui surjection.",
-            "Poin bahasan": "• Pilihan per indeks; • Finite support; • Ekstensi",
+            "Poin bahasan": "• Pilihan per indeks; • Finite support; • Ekstensi peta linear",
             "Definisi & notasi": "Untuk tiap s pilih preimage n_s dari citra e_s; g(Σr_s e_s)=Σr_s n_s.",
             "Rumus & prosedur": "Nyatakan penggunaan aksioma pilihan untuk family arbitrary; cek pg=f pada setiap basis.",
             "Contoh & latihan": "Bila S finite cukup pilihan finite dari B23-12D.",
@@ -1034,7 +1034,7 @@
           "source_links": "B26-09B; B24-04C,B24-04D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan M fg atas R Noetherian mempunyai resolusi dengan tiap F_i finite free.",
-            "Poin bahasan": "• Kernel fg; • Induksi; • Panjang tak dijamin",
+            "Poin bahasan": "• Kernel fg; • Langkah induksi; • Panjang tak dijamin",
             "Definisi & notasi": "Pilih finite generators M; setiap kernel submodul finite free fg menurut B24-04C.",
             "Rumus & prosedur": "Ulang pilihan finite generators kernel.",
             "Contoh & latihan": "Z/m memakai panjang1; ring lain mungkin infinite length.",
@@ -1075,7 +1075,7 @@
           "source_links": "B26-09C,B26-09A.",
           "brief": {
             "Tujuan": "Pembaca mampu mengangkat f:M→N menjadi α0:F0→G0.",
-            "Poin bahasan": "• Augmentasi onto; • Free source; • Lift",
+            "Poin bahasan": "• Augmentasi onto; • Free source; • Pengangkatan peta",
             "Definisi & notasi": "ε_G α0=f ε_F.",
             "Rumus & prosedur": "Gunakan lift basis arbitrary9C.",
             "Contoh & latihan": "Map Z/m→Z/m identity dapat diangkat identity Z.",
@@ -1109,7 +1109,7 @@
           "source_links": "B26-10B,B26-08A.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun h_i untuk α−β yang mengangkat map M→N sama.",
-            "Poin bahasan": "• Selisih degree0; • Koreksi; • Lift rekursif",
+            "Poin bahasan": "• Selisih degree0; • Koreksi lift sebelumnya; • Lift rekursif",
             "Definisi & notasi": "γ0=α0−β0 berimage dalam ker ε_G; lift h0. Lalu γ_i−h_(i−1)d_F berimage ker d_G.",
             "Rumus & prosedur": "Pilih h_i sehingga d_G h_i=γ_i−h_(i−1)d_F.",
             "Contoh & latihan": "Formula lengkap memberi γ=dh+hd.",
@@ -1126,7 +1126,7 @@
           "source_links": "B26-10C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan ada chain homotopy equivalence F↔G.",
-            "Poin bahasan": "• Lift identity; • Dua composites; • Homotopy",
+            "Poin bahasan": "• Lift identity; • Dua composites; • Sertifikat chain homotopy",
             "Definisi & notasi": "Lift id_M dua arah; composites dan identity mengangkat map sama.",
             "Rumus & prosedur": "Gunakan C untuk composites homotopic identity.",
             "Contoh & latihan": "Tidak harus iso modul degreewise.",
@@ -1160,7 +1160,7 @@
           "source_links": "B26-10E,B26-08C.",
           "brief": {
             "Tujuan": "Pembaca mampu membandingkan resolusi F dengan F⊕(R --id→R).",
-            "Poin bahasan": "• Inclusion; • Projection; • Homotopy",
+            "Poin bahasan": "• Arah inklusi; • Peta proyeksi; • Sertifikat chain homotopy",
             "Definisi & notasi": "Projection dan inclusion homotopy inverse karena summand contractible.",
             "Rumus & prosedur": "Gunakan explicit h=id pada summand.",
             "Contoh & latihan": "Hasil Tor/Ext tidak berubah walau ukuran matriks resolusi bertambah.",
@@ -1184,7 +1184,7 @@
           "source_links": "B26-10E,B26-07A,B26-04E.",
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan Tor_i(M,N)=H_i(F_•⊗N).",
-            "Poin bahasan": "• Resolusi M; • Tensor; • Homology",
+            "Poin bahasan": "• Resolusi M; • Tensor dengan resolusi; • Quotient homology",
             "Definisi & notasi": "F_•→M free resolution; independensi dari10E.",
             "Rumus & prosedur": "Jangan menambahkan augmentation M⊗N sebagai term saat mengambil H0.",
             "Contoh & latihan": "Pakai resolusi Z/m pada Bab12.",
@@ -1201,7 +1201,7 @@
           "source_links": "B26-11A,B26-05B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan Tor0(M,N)≅M⊗N.",
-            "Poin bahasan": "• Cokernel d1; • Right exactness; • Augmentasi",
+            "Poin bahasan": "• Cokernel d1; • Right exactness; • Map augmentasi",
             "Definisi & notasi": "H0(F⊗N)=coker(d1⊗id).",
             "Rumus & prosedur": "Gunakan5B pada coker d1=M.",
             "Contoh & latihan": "Untuk M=Z/m, Tor0=N/mN.",
@@ -1235,7 +1235,7 @@
           "source_links": "B26-11A,B26-04E,B26-07C.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun Tor_i(M,g) melalui id_F⊗g.",
-            "Poin bahasan": "• Target map; • Chain square; • Composition",
+            "Poin bahasan": "• Target map; • Chain square; • Pelestarian komposisi",
             "Definisi & notasi": "g:N→N' memberi F⊗N→F⊗N'.",
             "Rumus & prosedur": "Terapkan4E degreewise lalu7C.",
             "Contoh & latihan": "Kali a:N→N memberi kali a pada Tor.",
@@ -1252,7 +1252,7 @@
           "source_links": "B26-11A,B26-10E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan Tor_i(F,N)=0 untuk i>0 bila F free.",
-            "Poin bahasan": "• Resolusi panjang0; • Term nol; • Invariansi",
+            "Poin bahasan": "• Resolusi panjang0; • Term nol; • Invariansi pilihan resolusi",
             "Definisi & notasi": "Pakai F pada degree0 dan0 di degree positif.",
             "Rumus & prosedur": "Dapatkan positive homology nol lalu gunakan10E.",
             "Contoh & latihan": "Tor1(Z,Z2)=0.",
@@ -1276,7 +1276,7 @@
           "source_links": "B26-09A,B26-01D,B26-04D.",
           "brief": {
             "Tujuan": "Pembaca mampu memeriksa0→Z --m→Z→Z/m→0 exact.",
-            "Poin bahasan": "• Injectivity m; • Image mZ; • Augmentasi",
+            "Poin bahasan": "• Injectivity m; • Image mZ; • Map augmentasi",
             "Definisi & notasi": "m>0 sehingga ×m di Z injective.",
             "Rumus & prosedur": "Periksa setiap posisi; tensor N memberi complex N --m→N.",
             "Contoh & latihan": "Z6 ditensor Z4 memakai map×6 pada Z4.",
@@ -1293,7 +1293,7 @@
           "source_links": "B26-12A,B26-11A.",
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan Tor1^Z(Z/m,N)≅N[m].",
-            "Poin bahasan": "• Kernel m; • Boundary nol; • Modul",
+            "Poin bahasan": "• Kernel m; • Boundary nol; • Struktur modul",
             "Definisi & notasi": "F_i=0 untuk i≥2, jadi H1=ker(×m:N→N).",
             "Rumus & prosedur": "Tulis N[m] lalu identifikasi dari12A.",
             "Contoh & latihan": "Tor1(Z/2,Z)=0.",
@@ -1310,7 +1310,7 @@
           "source_links": "B26-12B; divisibility integer Buku19.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan N[m]≅Z/d untuk N=Z/n,d=gcd(m,n).",
-            "Poin bahasan": "• Divisibility; • Generator n/d; • Order d",
+            "Poin bahasan": "• Keterbagian integer; • Generator n/d; • Order d",
             "Definisi & notasi": "Kernel generated[n/d] dan berorde d.",
             "Rumus & prosedur": "mn condition: n∣ma iff n/d∣a menggunakan coprimality m/d,n/d.",
             "Contoh & latihan": "m=6,n=4 memberi{0,2}≅Z2.",
@@ -1327,7 +1327,7 @@
           "source_links": "B26-12A,B26-11A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan Tor_i^Z(Z/m,N)=0 untuk i≥2.",
-            "Poin bahasan": "• Panjang resolusi1; • Term nol; • Invariansi",
+            "Poin bahasan": "• Panjang resolusi1; • Term nol; • Invariansi pilihan resolusi",
             "Definisi & notasi": "Resolusi12A tidak punya positive term di atas1.",
             "Rumus & prosedur": "Terapkan definisi homology.",
             "Contoh & latihan": "Jangan memperluas ke semua modul atas semua ring.",
@@ -1344,7 +1344,7 @@
           "source_links": "B26-09E,B26-11A.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung Tor_i^R(k,k)≅k untuk R=k[ε]/ε².",
-            "Poin bahasan": "• Resolusi periodic; • ε bertindak nol; • Homology",
+            "Poin bahasan": "• Resolusi periodic; • ε bertindak nol; • Quotient homology",
             "Definisi & notasi": "Tensor resolusi9E dengan k=R/(ε) membuat semua differential nol.",
             "Rumus & prosedur": "Setiap term k sehingga H_i=k untuk i≥0.",
             "Contoh & latihan": "Kontras dengan vanishing12D.",
@@ -1361,7 +1361,7 @@
           "source_links": "B26-11B,B26-12B,B26-07F.",
           "brief": {
             "Tujuan": "Pembaca mampu membedakan quotient N/mN dari kernel N[m] pada data yang sama.",
-            "Poin bahasan": "• Degree0; • Degree1; • Contoh berbeda",
+            "Poin bahasan": "• Degree nol; • Degree satu; • Contoh berbeda",
             "Definisi & notasi": "N=Z,m=2 memberi Tor0=Z2,Tor1=0.",
             "Rumus & prosedur": "Hitung dua degree terpisah sebelum menuliskan gcd finite.",
             "Contoh & latihan": "N=Z4,m=6 memberi dua tipe Z2 tetapi quotient/ker berbeda model.",
@@ -1385,7 +1385,7 @@
           "source_links": "B26-03B,B26-06E,B26-09A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan δ²=0 untuk Hom(F_•,N).",
-            "Poin bahasan": "• Precomposition; • Arrow degree naik; • Square zero",
+            "Poin bahasan": "• Prakomposisi peta; • Arrow degree naik; • Square zero",
             "Definisi & notasi": "Hom(F0,N)→Hom(F1,N)→⋯ dengan δφ=φd.",
             "Rumus & prosedur": "δ²φ=φd d=0.",
             "Contoh & latihan": "Pada resolusi×m di Z, δ ialah×m pada N.",
@@ -1402,7 +1402,7 @@
           "source_links": "B26-13A,B26-10E,B26-07E.",
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan Ext_R^i(M,N)=H^i(Hom(F_•,N)).",
-            "Poin bahasan": "• Resolusi; • Cohomology; • Independence",
+            "Poin bahasan": "• Resolusi bebas; • Quotient cohomology; • Independensi pilihan resolusi",
             "Definisi & notasi": "Independensi melalui10E dan homotopy Hom8E.",
             "Rumus & prosedur": "Tulis cycles dan boundaries pada degree i.",
             "Contoh & latihan": "Panjang1 integer memberi cokernel di degree1.",
@@ -1419,7 +1419,7 @@
           "source_links": "B26-13B; B23-07D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan Ext0(M,N)≅Hom(M,N).",
-            "Poin bahasan": "• Kernel δ0; • Membunuh relations; • Descend",
+            "Poin bahasan": "• Kernel δ0; • Membunuh relations; • Peta turun quotient",
             "Definisi & notasi": "φ:F0→N dengan φd1=0 turun unik melalui M=coker d1.",
             "Rumus & prosedur": "Gunakan criterion quotient map.",
             "Contoh & latihan": "Hom(Z/m,N)≅N[m].",
@@ -1436,7 +1436,7 @@
           "source_links": "B26-13B,B26-10C,B26-08E.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun Ext^i(f,N):Ext^i(M',N)→Ext^i(M,N) untuk f:M→M'.",
-            "Poin bahasan": "• Lift f; • Precomposition; • Independence",
+            "Poin bahasan": "• Lift f; • Prakomposisi peta; • Independensi pilihan lift",
             "Definisi & notasi": "Lift α:F→G memberi Hom(G,N)→Hom(F,N).",
             "Rumus & prosedur": "8E dan10C memberi map cohomology bebas pilihan; compositions membalik urutan.",
             "Contoh & latihan": "Tulis domain dan codomain sebelum composite.",
@@ -1477,7 +1477,7 @@
           "source_links": "B26-12A,B26-13B,B26-07E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan Ext_Z^1(Z/m,N)≅N/mN.",
-            "Poin bahasan": "• Hom free rank1; • Cokernel; • Degree1",
+            "Poin bahasan": "• Hom free rank1; • Cokernel peta; • Degree satu",
             "Definisi & notasi": "Hom(Z,N)≅N lewat nilai1; induced differential×m.",
             "Rumus & prosedur": "Resolusi12A dan cohomology dua-term7E memberi formula.",
             "Contoh & latihan": "Ext1(Z2,Z)=Z2 sementara Tor1(Z2,Z)=0.",
@@ -1494,7 +1494,7 @@
           "source_links": "B26-14A; B23-07E.",
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan N/mN≅Z/d saat N=Z/n.",
-            "Poin bahasan": "• Image generated m; • Quotient; • Gcd",
+            "Poin bahasan": "• Image generated m; • Konstruksi hasil bagi; • Pembagi bersama terbesar",
             "Definisi & notasi": "Z/n modulo subgroup m(Z/n)≅Z/(mZ+nZ).",
             "Rumus & prosedur": "Ideal mZ+nZ=dZ memberi quotient cyclic.",
             "Contoh & latihan": "m=6,n=4 memberi dua cosets{0,2},{1,3}.",
@@ -1511,7 +1511,7 @@
           "source_links": "B26-14A,B26-12A,B26-10E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan Ext_Z^i(Z/m,N)=0 untuk i≥2.",
-            "Poin bahasan": "• Resolusi panjang1; • Cochain nol; • Independence",
+            "Poin bahasan": "• Resolusi panjang1; • Cochain nol; • Independensi pilihan resolusi",
             "Definisi & notasi": "Hom F_i nol untuk i≥2.",
             "Rumus & prosedur": "Gunakan resolusi sah12A, bukan asumsi projective dimension semua ring1.",
             "Contoh & latihan": "Ext1 boleh nonzero walau higher hilang.",
@@ -1528,7 +1528,7 @@
           "source_links": "B26-14A,B26-02A,B26-02D.",
           "brief": {
             "Tujuan": "Pembaca mampu mengukur perubahan lift e atas generator Z/m melalui kelas me∈N/mN.",
-            "Poin bahasan": "• Lift; • Submodul N; • Perubahan m n; • Section criterion",
+            "Poin bahasan": "• Pengangkatan generator; • Submodul N; • Perubahan m n; • Section criterion",
             "Definisi & notasi": "Dalam0→N→E→Z/m→0, lift e memberi me=i(n); ganti e+i(t) mengubah n menjadi n+mt.",
             "Rumus & prosedur": "Kelas[n] intrinsic; kelas0 iff ada lift e' dengan me'=0, yang memberi section.",
             "Contoh & latihan": "Sequence0→Z kali2→Z→Z2→0 memberi kelas1 mod2 setelah identifikasi inclusion×2.",
@@ -1545,7 +1545,7 @@
           "source_links": "B26-09E,B26-13B.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung Ext_R^i(k,k)≅k di semua i≥0.",
-            "Poin bahasan": "• Resolusi periodic; • Hom maps nol; • Cohomology",
+            "Poin bahasan": "• Resolusi periodic; • Hom maps nol; • Quotient cohomology",
             "Definisi & notasi": "Hom_R(R,k)≅k dan precomposition ε nol karena εk=0.",
             "Rumus & prosedur": "Gunakan9E degreewise.",
             "Contoh & latihan": "Bandingkan dengan Tor12E tanpa menganggap dua functor sama.",
@@ -1586,7 +1586,7 @@
           "source_links": "B26-15A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan mengganti b oleh b+j(x) mengubah a dengan boundary dx.",
-            "Poin bahasan": "• Dua lift; • Exact kernel; • Boundary",
+            "Poin bahasan": "• Dua lift; • Exact kernel; • Unsur boundary",
             "Definisi & notasi": "b'−b=j(x), sehingga a'−a=dx.",
             "Rumus & prosedur": "Kelas[a] sama.",
             "Contoh & latihan": "Jangan mengklaim a sendiri unik tanpa memperhitungkan pilihan b.",
@@ -1712,7 +1712,7 @@
           "source_links": "B26-16A,B26-15F,B26-11B.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun …→Tor_i(M,N'')→Tor_(i−1)(M,N')→….",
-            "Poin bahasan": "• Resolusi M; • Tensor degreewise; • Connecting",
+            "Poin bahasan": "• Resolusi M; • Tensor degreewise; • Connecting homomorphism",
             "Definisi & notasi": "0→F⊗N'→F⊗N→F⊗N''→0 short exact complexes dari A.",
             "Rumus & prosedur": "Terapkan15F dan identify H0 dengan tensor11B.",
             "Contoh & latihan": "Tail Tor1(M,N'')→M⊗N'→M⊗N→M⊗N''→0.",
@@ -1746,7 +1746,7 @@
           "source_links": "B26-16D,B26-14A,B26-15A.",
           "brief": {
             "Tujuan": "Pembaca mampu memverifikasi connecting pada contoh integer dengan lift element.",
-            "Poin bahasan": "• Resolusi×2; • Lift1; • Differential2; • Divide inclusion",
+            "Poin bahasan": "• Resolusi×2; • Pengangkatan nilai1; • Differential kali2; • Divide inclusion",
             "Definisi & notasi": "Pada target0→Z --2→Z→Z2→0 dan M=Z2, δ([1])=[1] pada Ext1(Z2,Z)=Z2.",
             "Rumus & prosedur": "Lift map F0→Z bernilai1; precompose×2 bernilai2; inverse inclusion×2 memberi1.",
             "Contoh & latihan": "Membuktikan nonzero connecting, bukan hanya menghitung ukuran.",
@@ -1770,7 +1770,7 @@
           "source_links": "B26-09C,B26-02B,B26-01D.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun F0=F0'⊕F0''→M dari cover ujung.",
-            "Poin bahasan": "• Lift basis quotient; • Cover submodul; • Onto",
+            "Poin bahasan": "• Lift basis quotient; • Cover submodul; • Surjektivitas peta",
             "Definisi & notasi": "Lift F0''→M'' ke M, gabung dengan F0'→M'→M.",
             "Rumus & prosedur": "Surjectivity: kurangi lift quotient, sisa di M'.",
             "Contoh & latihan": "Diagram tiga augmentations commute.",
@@ -1787,7 +1787,7 @@
           "source_links": "B26-17A,B26-01D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan0→K'→K→K''→0 pada diagram cover compatible.",
-            "Poin bahasan": "• Kernel quotient; • Koreksi lift; • Onto",
+            "Poin bahasan": "• Kernel quotient; • Koreksi lift; • Surjektivitas peta",
             "Definisi & notasi": "K'=kerF0'→M',K=kerF0→M,K''=kerF0''→M''.",
             "Rumus & prosedur": "Untuk x''∈K'', image lift di M berada M'; kurangi image x' dari cover F0' agar pasangan masuk K. Kernel projection K→K'' tepat K'.",
             "Contoh & latihan": "Ini proof elementer kernel sequence, bukan sekadar menyebut snake lemma.",
@@ -1838,7 +1838,7 @@
           "source_links": "B26-17C,B26-15F,B26-11B.",
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan …→Tor1(M'',N)→M'⊗N→M⊗N→M''⊗N→0.",
-            "Poin bahasan": "• Split terms tensor; • Homological LES; • Degree0",
+            "Poin bahasan": "• Split terms tensor; • Homological LES; • Degree nol",
             "Definisi & notasi": "Degreewise split F sequence tetap short exact setelah tensor N.",
             "Rumus & prosedur": "Apply15F dan11B.",
             "Contoh & latihan": "M'=Z,M=Z map×2,M''=Z2,N=Z2 memberi connecting iso Z2→Z2.",
@@ -1862,7 +1862,7 @@
           "source_links": "B26-09C.",
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan P projective bila map P→N lift melalui setiap surjection E→N.",
-            "Poin bahasan": "• Semua surjections; • Lift map; • Quantifier",
+            "Poin bahasan": "• Semua surjections; • Lift map; • Lingkup kuantor",
             "Definisi & notasi": "Lifting property meminta map linear g:P→E dengan pg=f.",
             "Rumus & prosedur": "Bedakan dari lift satu map saja.",
             "Contoh & latihan": "Free modules projective oleh9C.",
@@ -1879,7 +1879,7 @@
           "source_links": "B26-18A,B26-02B; B23-12E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan projective P menjadi summand free dan converse.",
-            "Poin bahasan": "• Free cover; • Section; • Retraction",
+            "Poin bahasan": "• Free cover; • Peta section; • Peta retraksi",
             "Definisi & notasi": "Free cover F→P split oleh lifting id_P, jadi F≅ker⊕P.",
             "Rumus & prosedur": "Converse: extend map P→N ke F via projection, lift F, restrict ke P.",
             "Contoh & latihan": "Ideal direct summand ring memberi contoh, tanpa classification baru.",
@@ -1930,7 +1930,7 @@
           "source_links": "B26-18B,B26-17D,B26-02C,B26-14A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan P projective iff Ext1(P,N)=0 untuk semua N.",
-            "Poin bahasan": "• Hom exact; • Resolusi; • Obstruction connecting",
+            "Poin bahasan": "• Hom exact; • Resolusi bebas; • Obstruction connecting",
             "Definisi & notasi": "Projective memberi short exact kernels split dalam resolusi yang mulai free cover→P; gunakan Hom atau resolusi projective summand free untuk vanishing. Arah balik:18B dan long exact pertama untuk0→K→F→P→0 memberi surjection Hom(F,K)→Hom(K,K) jika Ext1(P,K)=0; lift id_K memberi retraction.",
             "Rumus & prosedur": "Untuk arah maju, free cover split; K projective sebagai summand free, ulang sehingga Hom-resolusi split exact.",
             "Contoh & latihan": "Z2 bukan projective karena Ext1(Z2,Z)=Z2.",
@@ -1954,7 +1954,7 @@
           "source_links": "B26-12C,B26-14B,B26-13C,B26-11B.",
           "brief": {
             "Tujuan": "Pembaca mampu menghasilkan Tor0,Tor1,Ext0,Ext1 dengan model masing-masing.",
-            "Poin bahasan": "• Dua kernels; • Dua cokernels; • Identifikasi",
+            "Poin bahasan": "• Dua kernels; • Dua cokernels; • Identifikasi modul",
             "Definisi & notasi": "Tor0=Z4/6Z4, Tor1=ker×6; Ext0=ker×6,Ext1=Z4/6Z4.",
             "Rumus & prosedur": "Model kernel{0,2}; quotient dua cosets. Semuanya berjenis Z2 tetapi konstruksi berbeda.",
             "Contoh & latihan": "Tuliskan isomorfisme Z2→kernel [a]↦[2a].",
@@ -1971,7 +1971,7 @@
           "source_links": "B26-12B,B26-14A,B26-12D,B26-14C.",
           "brief": {
             "Tujuan": "Pembaca mampu membedakan Tor dan Ext melalui target torsion-free.",
-            "Poin bahasan": "• Kernel0; • CokernelZ2; • Degree tinggi",
+            "Poin bahasan": "• Kernel sama nol; • Cokernel isomorfik Z2; • Degree tinggi",
             "Definisi & notasi": "Tor1(Z2,Z)=0,Ext1(Z2,Z)=Z2.",
             "Rumus & prosedur": "Jelaskan mengapa ini membantah rumus Tor1=cokernel.",
             "Contoh & latihan": "Higher keduanya nol untuk cyclic integer.",
@@ -2005,7 +2005,7 @@
           "source_links": "B26-11C,B26-11D,B26-13D,B26-13E.",
           "brief": {
             "Tujuan": "Pembaca mampu memeriksa f:M→M' dan g:N→N' memberi Tor searah dan Ext pertama terbalik.",
-            "Poin bahasan": "• Type first; • Type second; • Composition",
+            "Poin bahasan": "• Type first; • Type second; • Pelestarian komposisi",
             "Definisi & notasi": "Tor_i(f,g):Tor_i(M,N)→Tor_i(M',N'); Ext punya map Ext(M',N)→Ext(M,N') lewat dua slot.",
             "Rumus & prosedur": "Susun precomposition lalu postcomposition dan cek commute pada representative cochains.",
             "Contoh & latihan": "Tandai mengapa tidak ada panah Ext(M,N)→Ext(M',N') dari f,g saja.",
@@ -2039,7 +2039,7 @@
           "source_links": "B26-10E,B26-15F,B26-19D.",
           "brief": {
             "Tujuan": "Pembaca mampu membedakan proof invariansi, hitungan resolusi dan interpretasi extension.",
-            "Poin bahasan": "• Resolusi sah; • Lift comparison; • Boundary; • Scope",
+            "Poin bahasan": "• Resolusi sah; • Lift comparison; • Unsur boundary; • Batas cakupan",
             "Definisi & notasi": "Setiap jawaban Tor/Ext menyebut ring, dua modul, resolusi, degree, kernel dan image.",
             "Rumus & prosedur": "Minta satu nonsplit sequence, satu chain homotopy dan satu induced map dengan arah benar.",
             "Contoh & latihan": "Gunakan contoh19A–D tanpa homologi ruang.",

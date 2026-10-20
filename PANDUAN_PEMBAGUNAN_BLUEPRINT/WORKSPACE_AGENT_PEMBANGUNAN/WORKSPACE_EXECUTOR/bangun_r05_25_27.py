@@ -6,6 +6,7 @@ import hashlib
 import html
 import json
 import re
+import unicodedata
 from pathlib import Path
 W=Path(__file__).resolve().parent
 ROOT=W.parents[2]
@@ -53,6 +54,15 @@ def specs():
   u['brief']['Keterkaitan']='; '.join(['Alat: '+(', '.join(earlier) if earlier else 'bekal dasar yang disebut pada konteks'),'Pemakai: '+(', '.join(incoming[uid]) if incoming[uid] else 'tidak dinyatakan'),'Orientasi: '+(', '.join(later) if later else 'tidak dinyatakan'),'Catatan: '+u['source_links']])
  return ss
 
+def check_points(text,uid):
+ """Guard bentuk frasa, bukan penilaian kelengkapan makna atau proof."""
+ for raw in text.split(';'):
+  point=raw.strip().removeprefix('•').strip()
+  words=[w for w in point.split() if any(ch.isalnum() for ch in w)]
+  symbol=any(unicodedata.category(ch).startswith('S') for ch in point)
+  assert len(words)>=2 or symbol,('butir kurang dua kata tanpa simbol',uid,point)
+ return True
+
 def check(ss):
  assert [s['number'] for s in ss]==list(BOOKS)
  local={u['id']:u for s in ss for c in s['chapters'] for u in c['units']};known={**external_units(),**local}
@@ -69,6 +79,7 @@ def check(ss):
     assert u['id']==f'B{s["number"]}-{i:02}{chr(65+j)}';assert u['title'] not in seen;seen.add(u['title'])
     assert u['role'] in ['fondasi','inti','uji'];assert u['note'];assert list(u['brief'])==LABELS
     assert 3<=len(u['brief']['Poin bahasan'].split(';'))<=5
+    check_points(u['brief']['Poin bahasan'],u['id'])
     for v in [u['title'],u['note'],*u['brief'].values()]:
      assert isinstance(v,str) and v.strip();assert not re.search(r'\b(TODO|TBD|placeholder)\b',v,re.I)
      for ref in re.findall(ID,v):assert ref in known,(u['id'],ref)

@@ -60,3 +60,11 @@ Pipeline ini terpisah;37 alat lama byte-identical terhadap baseline. Jangan menj
 Semua hasil wajib commit dan push branch sesi, lalu verifikasi remote. Hash penyerahan dirujuk di chat tanpa self-reference commit dalam berkas. Status saat penyerahan **PASS lokal, menunggu audit**, bukan keputusan Auditor.
 
 Mandat audit dua lensa untuk seluruh299 Brief: `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_05_MODUL_KOMUTATIF_GEOMETRI_ALJABAR/instruksi_audit_r05_25_27.md` §1–5. Berhenti setelah tiga target yang diminta; tidak membangun rumpun berikutnya. Audit23–24 dan temuan R02/R03 tidak dinyatakan ditutup oleh hasil lokal ini. PR17 tidak di-merge/ditutup.
+
+## 6. Perbaikan R05b-L2-01
+
+Audit snapshot `bdd0c3990181fb7a8c55032c07edfdf01b25522a` menemukan dua label Extreme pada B25-14B/15A. Keduanya diperjelas menjadi kasus ekstrem eksplisit, bukan dianggap kesalahan matematika. Aturan setiap butir minimal dua token berhuruf/angka atau simbol Unicode kategori S kini menjadi guard produksi setelah bullet dibuang.
+
+Penerapan global mencakup915 butir;332 butir satu-token pada219 Brief diekspansi menjadi frasa, tidak semuanya disebut teks terpotong.80 Brief utuh tetap. Hanya Poin bahasan unit berubah; seluruh field lain dan jumlah butir identik dengan snapshot audit. Detail: `tanggapan_audit_r05b.md` §1–4 di direktori Data Hasil Riset Rumpun05. Regresi tambahan: `python3 uji_perbaikan_audit_r05b.py`,8 kasus negatif ditolak/5 positif diterima.148 fixture dan16 mutant produksi,700 protected Blueprint/37 alat lama,595 edge dan9file rebuild tetap lolos.
+
+Laporan awal disimpan byte-identical sebagai `hasil_pembangunan_r05_25_27_fase_awal.json`; review/baseline/ledger awal tidak ditimpa. Hash target baru dan review terarah ada pada `hasil_perbaikan_audit_r05b.json` dan `review_perbaikan_audit_r05b.json`. Status ditangani Executor, belum keputusan penutupan Auditor. Tidak mengubah Blueprint23–24 atau PR17.

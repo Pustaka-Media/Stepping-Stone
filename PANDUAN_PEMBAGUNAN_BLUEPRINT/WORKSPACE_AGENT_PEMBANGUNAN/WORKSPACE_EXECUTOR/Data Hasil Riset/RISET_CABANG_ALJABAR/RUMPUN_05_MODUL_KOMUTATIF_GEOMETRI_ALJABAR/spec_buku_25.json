@@ -202,7 +202,7 @@
           "source_links": "Bekal ring Buku17.",
           "brief": {
             "Tujuan": "Pembaca mampu menguji1∈S dan closure product pada calon penyebut.",
-            "Poin bahasan": "• Satuan; • Product; • Contoh tertutup",
+            "Poin bahasan": "• Unsur satuan; • Perkalian unsur; • Contoh tertutup",
             "Definisi & notasi": "S⊆R multiplikatif bila1∈S dan st∈S untuk s,t∈S.",
             "Rumus & prosedur": "Periksa dua syarat, bukan closure penjumlahan.",
             "Contoh & latihan": "Di Z, semua pangkat2 tertutup tetapi{1,2} tidak.",
@@ -219,7 +219,7 @@
           "source_links": "B25-01A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan S_f={1,f,f²,…} multiplikatif.",
-            "Poin bahasan": "• Exponent nol; • Tambah exponent; • Nilpoten",
+            "Poin bahasan": "• Exponent nol; • Tambah exponent; • Unsur nilpoten",
             "Definisi & notasi": "f^a f^b=f^(a+b).",
             "Rumus & prosedur": "Gunakan a,b≥0;0∈S_f iff f nilpoten.",
             "Contoh & latihan": "Di Z4, S_2={1,2,0}.",
@@ -236,7 +236,7 @@
           "source_links": "B25-01A; bekal prima Buku18.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan R\\p multiplikatif bila p prima proper.",
-            "Poin bahasan": "• Satuan di luar; • Contrapositive prima; • Product",
+            "Poin bahasan": "• Satuan di luar; • Contrapositive prima; • Perkalian unsur",
             "Definisi & notasi": "s,t∉p⇒st∉p.",
             "Rumus & prosedur": "Pakai definisi prima Buku18;1∉p dari properness.",
             "Contoh & latihan": "Di Z, komplemen5Z memuat2,3,6 tetapi bukan5.",
@@ -294,7 +294,7 @@
           "source_links": "B25-01A.",
           "brief": {
             "Tujuan": "Pembaca mampu menyatakan equality pecahan melalui witness u∈S.",
-            "Poin bahasan": "• Cross difference; • Witness; • Quantifier",
+            "Poin bahasan": "• Cross difference; • Saksi dalam S; • Lingkup kuantor",
             "Definisi & notasi": "a/s=b/t iff ada u∈S,u(at−bs)=0.",
             "Rumus & prosedur": "Jangan membuang u ketika ring punya nol-pembagi.",
             "Contoh & latihan": "Di Z6,S={1,2,4},3/1=0/1 memakai u=2.",
@@ -311,7 +311,7 @@
           "source_links": "B25-02A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan dua aksioma awal relasi.",
-            "Poin bahasan": "• Witness1; • Negatif; • S tetap",
+            "Poin bahasan": "• Saksi berupa satuan; • Invers aditif; • S tetap",
             "Definisi & notasi": "a s−a s=0 dan bs−at=−(at−bs).",
             "Rumus & prosedur": "Pakai witness1 untuk refleksif dan u yang sama untuk simetris.",
             "Contoh & latihan": "Latihan tukar pasangan3/1 dan0/1 di Z6.",
@@ -328,7 +328,7 @@
           "source_links": "B25-02A,B25-02B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan a/s=b/t dan b/t=c/v memberi a/s=c/v.",
-            "Poin bahasan": "• Dua witness; • Kombinasi; • Penyebut tengah; • Product S",
+            "Poin bahasan": "• Dua witness; • Kombinasi cross difference; • Penyebut tengah; • Product S",
             "Definisi & notasi": "t(av−cs)=v(at−bs)+s(bv−ct).",
             "Rumus & prosedur": "Jika u membunuh selisih pertama dan w kedua, uwt∈S membunuh av−cs.",
             "Contoh & latihan": "Tulis identity lengkap sebelum memilih witness.",
@@ -345,7 +345,7 @@
           "source_links": "B25-01D,B25-02A.",
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan equality cross products bila semua penyebut regular.",
-            "Poin bahasan": "• Witness regular; • Pembatalan; • Syarat",
+            "Poin bahasan": "• Witness regular; • Pembatalan unsur regular; • Syarat regularitas penyebut",
             "Definisi & notasi": "Bila semua u∈S regular, u(at−bs)=0⇒at=bs.",
             "Rumus & prosedur": "Terapkan definisi regular, lalu converse memakai1.",
             "Contoh & latihan": "Di Z dengan S pangkat2,1/2=2/4.",
@@ -362,7 +362,7 @@
           "source_links": "B25-02A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan a/s=0 iff ada u∈S,ua=0.",
-            "Poin bahasan": "• Wakil nol; • Witness; • Penyebut tidak berpengaruh",
+            "Poin bahasan": "• Wakil nol; • Saksi dalam S; • Penyebut tidak berpengaruh",
             "Definisi & notasi": "Bandingkan(a,s) dengan(0,1).",
             "Rumus & prosedur": "Substitusi pada definisi; gunakan untuk memeriksa contoh nol-pembagi.",
             "Contoh & latihan": "3/2=0 di lokalisasi Z6 pada{1,2,4}.",
@@ -386,7 +386,7 @@
           "source_links": "B25-01A,B25-02A.",
           "brief": {
             "Tujuan": "Pembaca mampu menentukan jumlah melalui penyebut product.",
-            "Poin bahasan": "• Numerator silang; • Denominator; • Kelas",
+            "Poin bahasan": "• Numerator silang; • Product denominator; • Kelas pecahan",
             "Definisi & notasi": "a/s+b/t=(at+bs)/(st).",
             "Rumus & prosedur": "Pastikan st∈S, lalu siapkan pemeriksaan perubahan satu wakil.",
             "Contoh & latihan": "Di Z[1/2],1/2+1/4=3/4.",
@@ -420,7 +420,7 @@
           "source_links": "B25-02C,B25-03B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan a/s·b/t=ab/(st) well-defined.",
-            "Poin bahasan": "• Product numerator; • Cross difference; • Witness",
+            "Poin bahasan": "• Product numerator; • Cross difference; • Saksi dalam S",
             "Definisi & notasi": "Selisih product setelah mengganti a/s adalah bt(as'−a's).",
             "Rumus & prosedur": "Kalikan witness u; tangani perubahan kedua lalu transitivitas.",
             "Contoh & latihan": "Di lokalisasi Z6,3/1 kali1/2 tetap0.",
@@ -437,7 +437,7 @@
           "source_links": "B25-03B,B25-03C.",
           "brief": {
             "Tujuan": "Pembaca mampu memeriksa associativity dan distributivity melalui penyebut bersama.",
-            "Poin bahasan": "• Nol; • Satuan; • Invers tambah; • Distribusi",
+            "Poin bahasan": "• Unsur nol; • Unsur satuan; • Invers tambah; • Hukum distributif",
             "Definisi & notasi": "0=0/1,1=1/1,−a/s=(−a)/s.",
             "Rumus & prosedur": "Ekspansi dua sisi dengan product penyebut memberi numerator sama; tulis distribusi tiga pecahan lengkap.",
             "Contoh & latihan": "Verifikasi(a/s)(b/t+c/v) pada penyebut stv.",
@@ -454,7 +454,7 @@
           "source_links": "B25-03D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan s/1 mempunyai inverse1/s dan map R→S⁻¹R unital.",
-            "Poin bahasan": "• Inverse eksplisit; • Map asal; • Pelestarian",
+            "Poin bahasan": "• Inverse eksplisit; • Map asal; • Pelestarian operasi ring",
             "Definisi & notasi": "ι(a)=a/1, (s/1)(1/s)=1.",
             "Rumus & prosedur": "Bandingkan s/s dengan1/1 lewat witness1.",
             "Contoh & latihan": "Di Z[1/2],2/1 menjadi unit.",
@@ -471,7 +471,7 @@
           "source_links": "B25-02E,B25-03D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan S⁻¹R=0 iff0∈S.",
-            "Poin bahasan": "• Equality1=0; • Witness; • Dua arah",
+            "Poin bahasan": "• Equality1=0; • Saksi dalam S; • Dua arah",
             "Definisi & notasi": "1/1=0/1 iff ada u∈S,u=0.",
             "Rumus & prosedur": "Jika0∈S semua pecahan nol dengan witness0.",
             "Contoh & latihan": "Z4 dilokalisasi pada pangkat2 menghasilkan ring nol.",
@@ -495,7 +495,7 @@
           "source_links": "B25-03E.",
           "brief": {
             "Tujuan": "Pembaca mampu menentukan syarat f(S) seluruhnya unit.",
-            "Poin bahasan": "• Map asal; • Citra penyebut; • Faktor",
+            "Poin bahasan": "• Map asal; • Citra penyebut; • Map faktor",
             "Definisi & notasi": "f:R→A dengan f(s)∈A× untuk semua s∈S.",
             "Rumus & prosedur": "Tulis formula calon g(a/s)=f(a)f(s)⁻¹.",
             "Contoh & latihan": "Evaluasi Z[1/2]→Z3 dapat dibuat karena2 unit.",
@@ -529,7 +529,7 @@
           "source_links": "B25-03E,B25-04B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan g dipaksa oleh a/s=(a/1)(s/1)⁻¹.",
-            "Poin bahasan": "• Dekomposisi pecahan; • Unital; • Uniqueness",
+            "Poin bahasan": "• Dekomposisi pecahan; • Pelestarian satuan; • Keunikan peta",
             "Definisi & notasi": "Jika gι=f, maka g(a/s)=f(a)f(s)⁻¹.",
             "Rumus & prosedur": "Homomorfisme unital menjaga inverse unit; bandingkan semua pecahan.",
             "Contoh & latihan": "Tunjukkan dua calon map Z[1/2]→Z3 harus sama.",
@@ -546,7 +546,7 @@
           "source_links": "B25-02E,B25-03E.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung kerι sebagai unsur yang dibunuh suatu s∈S.",
-            "Poin bahasan": "• Nol pecahan; • Kernel; • Injektivitas",
+            "Poin bahasan": "• Nol pecahan; • Kernel peta; • Injektivitas map asal",
             "Definisi & notasi": "kerι={a:ada s∈S,sa=0}.",
             "Rumus & prosedur": "Gunakan criterion nol; injektif bila seluruh S regular.",
             "Contoh & latihan": "Z6→S⁻¹Z6 mempunyai kernel(3) untuk S={1,2,4}.",
@@ -587,7 +587,7 @@
           "source_links": "B25-04B,B25-04D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan lokalisasi Z6 pada{1,2,4} isomorfik Z3.",
-            "Poin bahasan": "• Reduksi mod3; • Inverse denominator; • Kernel",
+            "Poin bahasan": "• Reduksi mod3; • Inverse denominator; • Kernel peta",
             "Definisi & notasi": "a/s↦[a][s]⁻¹ mod3.",
             "Rumus & prosedur": "Map inverse [a]↦a/1 sah karena3/1=0; periksa composites.",
             "Contoh & latihan": "Hitung5/2↦1 mod3.",
@@ -621,7 +621,7 @@
           "source_links": "B25-02D,B25-04D.",
           "brief": {
             "Tujuan": "Pembaca mampu mengidentifikasi Z[1/2] sebagai subring Q.",
-            "Poin bahasan": "• Domain embedding; • Bentuk a/2^n; • Operasi",
+            "Poin bahasan": "• Domain embedding; • Bentuk a/2^n; • Operasi ring",
             "Definisi & notasi": "Z[1/2]={a/2^n:a∈Z,n≥0}.",
             "Rumus & prosedur": "Map kelas ke rational; criterion cross product memberi injektif.",
             "Contoh & latihan": "1/3 tidak masuk karena3a=2^n mustahil.",
@@ -638,7 +638,7 @@
           "source_links": "B25-01B,B25-02D.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun k[x,x⁻¹] dari pangkat x.",
-            "Poin bahasan": "• Laurent finite; • Exponent negatif; • Equality",
+            "Poin bahasan": "• Laurent finite; • Exponent negatif; • Kesamaan kelas",
             "Definisi & notasi": "k[x]_x≅ring jumlah Laurent finite Σa_i x^i.",
             "Rumus & prosedur": "Kirim f/x^n ke Laurent; gunakan basis monomial untuk injektif.",
             "Contoh & latihan": "x⁻¹+x mempunyai bentuk(x²+1)/x.",
@@ -655,7 +655,7 @@
           "source_links": "B25-05C,B25-02D.",
           "brief": {
             "Tujuan": "Pembaca mampu membedakan S⁻¹R dalam Frac R dari seluruh Frac R.",
-            "Poin bahasan": "• Embedding; • Semua nonzero; • Kasus khusus",
+            "Poin bahasan": "• Embedding ring pecahan; • Semua nonzero; • Kasus khusus",
             "Definisi & notasi": "Untuk domain R, sebut Frac R=(R\\{0})⁻¹R; setiap nonzero a/s punya inverse s/a. Bila0∉S, S⁻¹R⊆Frac R.",
             "Rumus & prosedur": "Criterion2D memberi numerator nonzero tepat nonzero fraction, jadi total localization field. Map dari S⁻¹R injective melalui cross products; onto hanya bila semua fraction terwakili.",
             "Contoh & latihan": "Z[1/2] proper dalam Q.",
@@ -679,7 +679,7 @@
           "source_links": "B25-03A,B25-03C.",
           "brief": {
             "Tujuan": "Pembaca mampu mendeskripsikan I^e=S⁻¹I melalui pecahan numerator dalam I.",
-            "Poin bahasan": "• Pecahan ideal; • Multiplier; • Jumlah",
+            "Poin bahasan": "• Pecahan ideal; • Multiplier ring ambient; • Penjumlahan pecahan",
             "Definisi & notasi": "I^e={a/s:a∈I,s∈S}.",
             "Rumus & prosedur": "Closure operasi memakai numerator silang di I; image I generate ideal ini.",
             "Contoh & latihan": "Di Z[1/2],(6)^e=(3)^e.",
@@ -696,7 +696,7 @@
           "source_links": "B25-03E,B25-06A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan J^c={r:r/1∈J} ideal asal.",
-            "Poin bahasan": "• Preimage; • Map unital; • Closure",
+            "Poin bahasan": "• Preimage ideal; • Map unital; • Sifat penutupan",
             "Definisi & notasi": "Contraction ialah preimage ι⁻¹J.",
             "Rumus & prosedur": "Gunakan pelestarian ring dan closure J.",
             "Contoh & latihan": "Pada Z→Z[1/2], contraction(3) target ialah3Z.",
@@ -747,7 +747,7 @@
           "source_links": "B25-06D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan I^e seluruh ring iff I∩S nonempty.",
-            "Poin bahasan": "• Satuan masuk; • Saturation; • Witness",
+            "Poin bahasan": "• Satuan masuk; • Saturasi ideal; • Saksi dalam S",
             "Definisi & notasi": "1∈I^e iff ada s∈S,s∈I.",
             "Rumus & prosedur": "Pakai D dengan r=1; ideal unital penuh iff memuat1.",
             "Contoh & latihan": "(2) menjadi ring penuh di Z[1/2],(3) tidak.",
@@ -788,7 +788,7 @@
           "source_links": "B25-06B,B25-03E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan q target memberi p=q^c prima disjoint S.",
-            "Poin bahasan": "• Preimage product; • Proper; • Unit tak masuk prima",
+            "Poin bahasan": "• Preimage product; • Ideal proper; • Unit tak masuk prima",
             "Definisi & notasi": "Jika ab/1∈q, salah satu a/1,b/1∈q.",
             "Rumus & prosedur": "Setiap s/1 unit sehingga s∉p.",
             "Contoh & latihan": "Pada Z[1/2], prime(3) berasal3Z, bukan2Z.",
@@ -805,7 +805,7 @@
           "source_links": "B25-06D,B25-06E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan p^e prima proper bila p∩S=∅.",
-            "Poin bahasan": "• Properness; • Saturation p; • Product fractions",
+            "Poin bahasan": "• Ideal tetap proper; • Saturation p; • Product fractions",
             "Definisi & notasi": "sr∈p,s∉p memaksa r∈p, jadi(p^e)^c=p.",
             "Rumus & prosedur": "Untuk product pecahan masuk p^e, numerator product di p setelah saturation; salah satu numerator di p.",
             "Contoh & latihan": "Prime(0) Z tetap prime setelah menginvert2.",
@@ -822,7 +822,7 @@
           "source_links": "B25-06C,B25-07A,B25-07B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan extension dan contraction inverse pada daftar prima tersebut.",
-            "Poin bahasan": "• Target recovery; • Asal recovery; • Uniqueness",
+            "Poin bahasan": "• Target recovery; • Asal recovery; • Keunikan korespondensi",
             "Definisi & notasi": "Spec(S⁻¹R)↔{p∈Spec R:p∩S=∅}.",
             "Rumus & prosedur": "Gabungkan6C dan7B; istilah Spec di sini hanya himpunan, topologi Bab14.",
             "Contoh & latihan": "Daftar prima Z[1/2]:0 dan(p) untuk odd prime p.",
@@ -856,7 +856,7 @@
           "source_links": "B25-07C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan korespondensi mempertahankan inclusion.",
-            "Poin bahasan": "• Monotonicity; • Dua inverse; • Rantai",
+            "Poin bahasan": "• Pelestarian inklusi; • Dua inverse; • Rantai ideal prima",
             "Definisi & notasi": "p⊆q memberi p^e⊆q^e; contraction juga monoton.",
             "Rumus & prosedur": "Gunakan definisi fraction numerator dan preimage.",
             "Contoh & latihan": "Rantai0⊊(3) di Z bertahan di Z[1/2].",
@@ -880,7 +880,7 @@
           "source_links": "B25-01C,B25-07C.",
           "brief": {
             "Tujuan": "Pembaca mampu menyatakan satu maximal ideal serta membedakan ring lokal dari field.",
-            "Poin bahasan": "• Unique maximal; • Nonzero; • Proper",
+            "Poin bahasan": "• Unique maximal; • Ring tidak nol; • Ideal proper",
             "Definisi & notasi": "Ring lokal ialah ring nonnol dengan tepat satu maximal ideal.",
             "Rumus & prosedur": "Berikan field dengan maximal0 sebagai kasus khusus.",
             "Contoh & latihan": "Z_(5) akan mempunyai maximal5Z_(5).",
@@ -897,7 +897,7 @@
           "source_links": "B25-06E,B25-01C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan pR_p proper melalui denominator di luar p.",
-            "Poin bahasan": "• Komplemen; • Disjoint; • Extension",
+            "Poin bahasan": "• Komplemen ideal prima; • Himpunan saling lepas; • Extension ideal",
             "Definisi & notasi": "p∩(R\\p)=∅ sehingga p^e proper.",
             "Rumus & prosedur": "Gunakan criterion6E dan sebut1 tidak masuk.",
             "Contoh & latihan": "Di Z_(5),5/2 berada pR_p.",
@@ -914,7 +914,7 @@
           "source_links": "B25-07B,B25-08B,B25-03E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan a/s unit bila a∉p dengan inverse s/a.",
-            "Poin bahasan": "• Membership ideal; • Numerator; • Inverse",
+            "Poin bahasan": "• Membership ideal; • Numerator pecahan; • Invers unsur pecahan",
             "Definisi & notasi": "a/s∉pR_p iff a∉p.",
             "Rumus & prosedur": "Jika a∉p, a boleh denominator dan product(a/s)(s/a)=1.",
             "Contoh & latihan": "2/5 tidak sah di Z_(5), tetapi5/2 sah nonunit.",
@@ -948,7 +948,7 @@
           "source_links": "B25-05E,B25-08D.",
           "brief": {
             "Tujuan": "Pembaca mampu mengidentifikasi lokalisasi domain pada0 dengan Frac R.",
-            "Poin bahasan": "• Komplemen0; • Semua denominator nonzero; • Field",
+            "Poin bahasan": "• Komplemen ideal nol; • Semua denominator nonzero; • Struktur medan",
             "Definisi & notasi": "Untuk domain R,p=0, R_p=Frac R.",
             "Rumus & prosedur": "Bandingkan data penyebut dan map universal.",
             "Contoh & latihan": "Z_(0)=Q, maximal0.",
@@ -965,7 +965,7 @@
           "source_links": "B25-07C,B25-08D.",
           "brief": {
             "Tujuan": "Pembaca mampu mengklasifikasi prima R_p sebagai q⊆p pada R.",
-            "Poin bahasan": "• Disjoint complement; • Inclusion; • Maximal p",
+            "Poin bahasan": "• Disjoint complement; • Arah inklusi; • Maximal p",
             "Definisi & notasi": "q∩(R\\p)=∅ iff q⊆p.",
             "Rumus & prosedur": "Terapkan korespondensi7C.",
             "Contoh & latihan": "Spec Z_(5) terdiri0 dan5Z_(5).",
@@ -989,7 +989,7 @@
           "source_links": "B25-08D; B18-18B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan κ(p) field dari maximal yang sudah dikonstruksi.",
-            "Poin bahasan": "• Quotient; • Ideal maximal; • Field",
+            "Poin bahasan": "• Konstruksi hasil bagi; • Ideal maximal; • Struktur medan",
             "Definisi & notasi": "κ(p)=R_p/pR_p.",
             "Rumus & prosedur": "Terapkan criterion maximal iff quotient field B18-18B, bukan existence maximal.",
             "Contoh & latihan": "κ(5Z)=Z5.",
@@ -1006,7 +1006,7 @@
           "source_links": "B25-07B,B25-09A,B25-05E.",
           "brief": {
             "Tujuan": "Pembaca mampu mengidentifikasi κ(p) dengan Frac(R/p).",
-            "Poin bahasan": "• Domain quotient; • Nonzero residues; • Inverse",
+            "Poin bahasan": "• Domain quotient; • Nonzero residues; • Peta invers",
             "Definisi & notasi": "Image denominator R\\p ialah seluruh unsur nonzero R/p.",
             "Rumus & prosedur": "Kirim kelas a/s modulo pR_p ke(a+p)/(s+p); inverse memilih lift numerator dan denominator nonzero R/p. Kernel nol karena membership pR_p iff a∈p; dua composites identity.",
             "Contoh & latihan": "Untuk R=k[x,y],p=(x), κ(p)≅k(y).",
@@ -1023,7 +1023,7 @@
           "source_links": "B25-09A,B25-04D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan formula a/b↦a·b⁻¹ mod5 di Z_(5).",
-            "Poin bahasan": "• Denominator tidak5; • Inverse field; • Kernel",
+            "Poin bahasan": "• Denominator tidak5; • Inverse field; • Kernel peta",
             "Definisi & notasi": "Kernel residue map ialah5Z_(5).",
             "Rumus & prosedur": "Jika a≡0 mod5 maka pecahan masuk ideal; converse denominator unit mod5.",
             "Contoh & latihan": "15/2↦0 tetapi15/2≠0 di Z_(5).",
@@ -1040,7 +1040,7 @@
           "source_links": "B25-08E,B25-09C.",
           "brief": {
             "Tujuan": "Pembaca mampu membandingkan κ(0) dan κ(p) pada Spec Z.",
-            "Poin bahasan": "• Prime0; • Prime integer; • Field berbeda",
+            "Poin bahasan": "• Ideal prima nol; • Prime integer; • Field berbeda",
             "Definisi & notasi": "κ(0)=Q;κ(pZ)=Fp untuk p prime integer.",
             "Rumus & prosedur": "Pisahkan modulus dan denominator tiap kasus.",
             "Contoh & latihan": "Di p=5, characteristic0 lokal tetapi residue characteristic5.",
@@ -1057,7 +1057,7 @@
           "source_links": "B25-04B,B25-09A.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung k[x]_(x)/(x)k[x]_(x)≅k.",
-            "Poin bahasan": "• Evaluasi0; • Denominator constant nonzero; • Kernel",
+            "Poin bahasan": "• Evaluasi di nol; • Denominator constant nonzero; • Kernel peta",
             "Definisi & notasi": "f/g↦f(0)/g(0) untuk g∉(x).",
             "Rumus & prosedur": "Buktikan formula well-defined via cross relation atau universal property.",
             "Contoh & latihan": "(x+1)/(x+2)↦1/2 bila char k≠2.",
@@ -1081,7 +1081,7 @@
           "source_links": "B25-02C; B23-01A.",
           "brief": {
             "Tujuan": "Pembaca mampu mendefinisikan m/s=n/t dengan witness u(tm−sn)=0.",
-            "Poin bahasan": "• Tipe scalar; • Selisih modul; • Witness",
+            "Poin bahasan": "• Tipe scalar; • Selisih modul; • Saksi dalam S",
             "Definisi & notasi": "S⁻¹M=(M×S)/∼.",
             "Rumus & prosedur": "Adaptasi bukti transitive2C dengan group tambah dan scalar action.",
             "Contoh & latihan": "Di Z6 sebagai Z-modul, localization pada pangkat2 membunuh[3].",
@@ -1098,7 +1098,7 @@
           "source_links": "B25-10A,B25-03B; B23-01D.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan(a/s)(m/t)=am/(st) bebas wakil.",
-            "Poin bahasan": "• Scalar numerator; • Denominator product; • Distribusi",
+            "Poin bahasan": "• Scalar numerator; • Denominator product; • Hukum distributif",
             "Definisi & notasi": "Tambah m/s+n/t=(tm+sn)/(st).",
             "Rumus & prosedur": "Dua perubahan wakil diperiksa dengan mengalikan witness; wariskan aksioma melalui penyebut bersama.",
             "Contoh & latihan": "(1/2)([1]/1) pada localized Z6 sebagai Z-modul.",
@@ -1115,7 +1115,7 @@
           "source_links": "B25-10A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan m/s=0 iff suatu u∈S membunuh m.",
-            "Poin bahasan": "• Kelas nol; • Annihilator; • Saksi",
+            "Poin bahasan": "• Kelas nol; • Ideal annihilator unsur; • Saksi annihilasi",
             "Definisi & notasi": "m/s=0 iff ada u∈S,um=0.",
             "Rumus & prosedur": "Substitusi(n,t)=(0,1) pada relasi.",
             "Contoh & latihan": "Localization Z/8Z pada pangkat2 ialah0.",
@@ -1132,7 +1132,7 @@
           "source_links": "B25-10B,B25-10C; B23-05A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan map M→N memperluas unik bila semua s∈S bertindak invertibel di N.",
-            "Poin bahasan": "• Inverse operator; • Formula; • Uniqueness",
+            "Poin bahasan": "• Inverse operator; • Formula peta; • Keunikan peta",
             "Definisi & notasi": "g(m/s)=s_N⁻¹f(m).",
             "Rumus & prosedur": "Witness equality dikirim dan inverse u_N membatalkan; linearitas memakai commutation aksi; uniqueness dari s·m/s=m/1.",
             "Contoh & latihan": "Map Z→Q memperluas ke Z[1/2] sebagai modul.",
@@ -1149,7 +1149,7 @@
           "source_links": "B25-10B; B23-08A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan localized generator M tetap generate S⁻¹M.",
-            "Poin bahasan": "• Ekspansi numerator; • Coefficient fractions; • Onto",
+            "Poin bahasan": "• Ekspansi numerator; • Coefficient fractions; • Surjektivitas peta",
             "Definisi & notasi": "Jika M=ΣR m_i, maka S⁻¹M=Σ(S⁻¹R)(m_i/1).",
             "Rumus & prosedur": "Ubah m/s menjadiΣ(r_i/s)(m_i/1).",
             "Contoh & latihan": "Z² localized pada pangkat2 generated dua kelas standar.",
@@ -1173,7 +1173,7 @@
           "source_links": "B25-10A,B25-10B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan f_S(m/s)=f(m)/s well-defined.",
-            "Poin bahasan": "• Witness dibawa; • Linear; • Komposisi",
+            "Poin bahasan": "• Witness dibawa; • Linearitas peta; • Komposisi peta",
             "Definisi & notasi": "u(tm−sn)=0⇒u(tf(m)−sf(n))=0.",
             "Rumus & prosedur": "Terapkan linear f; cek identitas dan komposisi pada setiap pecahan.",
             "Contoh & latihan": "Kali3 pada Z dilokalisasi di pangkat2 tetap kali3.",
@@ -1190,7 +1190,7 @@
           "source_links": "B25-11A,B25-10C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan ker f_S adalah image S⁻¹ker f di S⁻¹M.",
-            "Poin bahasan": "• Witness di target; • Numerator dikalikan; • Preimage",
+            "Poin bahasan": "• Witness di target; • Numerator dikalikan; • Pemilihan preimage",
             "Definisi & notasi": "Jika f(m)/s=0, pilih u dengan f(um)=0 dan m/s=um/(us).",
             "Rumus & prosedur": "Arah lain langsung; inclusion localized ker f ke localized M injektif dari criterion nol.",
             "Contoh & latihan": "Kali2 pada Z6 setelah invert2 menjadi injective automorphism.",
@@ -1224,7 +1224,7 @@
           "source_links": "B25-11B,B25-11C; B23-07E.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan S⁻¹(M/L)≅S⁻¹M/S⁻¹L.",
-            "Poin bahasan": "• Map kelas; • Kernel; • Onto; • First iso",
+            "Poin bahasan": "• Map kelas; • Kernel peta; • Surjektivitas peta; • First iso",
             "Definisi & notasi": "m/s↦(m+L)/s onto; kernel tepat S⁻¹L.",
             "Rumus & prosedur": "Jika kelas image nol, suatu u m∈L sehingga m/s=um/(us).",
             "Contoh & latihan": "Z/6 localized pada pangkat2≅Z[1/2]/3Z[1/2].",
@@ -1241,7 +1241,7 @@
           "source_links": "B25-11B,B25-11C.",
           "brief": {
             "Tujuan": "Pembaca mampu menyimpulkan im f=ker g bertahan setelah localization.",
-            "Poin bahasan": "• Map composite; • Kernel; • Image",
+            "Poin bahasan": "• Map composite; • Kernel peta; • Image peta",
             "Definisi & notasi": "Jika gf=0 dan im f=ker g, maka im f_S=ker g_S.",
             "Rumus & prosedur": "Gabungkan B dan C tanpa memperkenalkan teori urutan eksak umum.",
             "Contoh & latihan": "Uji Z kali2→Z→Z2 pada localization di pangkat2.",
@@ -1265,7 +1265,7 @@
           "source_links": "B25-06A,B25-10B.",
           "brief": {
             "Tujuan": "Pembaca mampu memeriksa S⁻¹I ideal ring S⁻¹R.",
-            "Poin bahasan": "• Aksi sebagai perkalian; • Pecahan numerator; • Absorpsi",
+            "Poin bahasan": "• Aksi sebagai perkalian; • Pecahan numerator; • Absorpsi multiplier ring",
             "Definisi & notasi": "Ideal I adalah R-submodul reguler; localization ideal sama extension6A.",
             "Rumus & prosedur": "Cocokkan dua deskripsi, bukan membangun teori ideal ulang.",
             "Contoh & latihan": "I=6Z pada localization pangkat2.",
@@ -1282,7 +1282,7 @@
           "source_links": "B25-04C,B25-11D,B25-12A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan(S⁻¹R)/(S⁻¹I)≅barS⁻¹(R/I) sebagai ring.",
-            "Poin bahasan": "• Map quotient; • Formula fractions; • Inverse",
+            "Poin bahasan": "• Map quotient; • Formula fractions; • Peta invers",
             "Definisi & notasi": "[a/s]↦[a]/[s].",
             "Rumus & prosedur": "Bangun map universal dua arah, cek tambah/kali serta composites; kernel juga dari11D.",
             "Contoh & latihan": "Z[1/2]/3≅Z3.",
@@ -1316,7 +1316,7 @@
           "source_links": "B25-03F,B25-12C; B24-09A.",
           "brief": {
             "Tujuan": "Pembaca mampu membedakan theorem satu arah dari dugaan converse.",
-            "Poin bahasan": "• Hipotesis; • Ring nol target; • Counterexample terbatas",
+            "Poin bahasan": "• Hipotesis theorem; • Ring nol target; • Counterexample terbatas",
             "Definisi & notasi": "Setiap R pada S berisi0 localized menjadi ring nol yang Noetherian.",
             "Rumus & prosedur": "Gunakan R=k[x1,x2,…] yang non-Noetherian dari B24-09A.",
             "Contoh & latihan": "Target Noetherian tidak memaksa R Noetherian.",
@@ -1333,7 +1333,7 @@
           "source_links": "B25-06D; B24-19E.",
           "brief": {
             "Tujuan": "Pembaca mampu menghubungkan witness recovery Buku24 dengan contraction Q localized.",
-            "Poin bahasan": "• S di luar p; • Saturation; • Ownership",
+            "Poin bahasan": "• S di luar p; • Saturasi ideal; • Kepemilikan materi",
             "Definisi & notasi": "I R_p∩R={r:ada s∉p,sr∈I}.",
             "Rumus & prosedur": "Pakai6D; bila p minimal radical decomposition, B24-19E memberi komponen isolated.",
             "Contoh & latihan": "I=(x²,xy),p=(x) menghasilkan contraction(x).",
@@ -1357,7 +1357,7 @@
           "source_links": "B24-02D; B25-01A.",
           "brief": {
             "Tujuan": "Pembaca mampu memilih ideal maksimal di antara ideal disjoint S.",
-            "Poin bahasan": "• Keluarga nonempty; • Nol ideal; • ACC",
+            "Poin bahasan": "• Keluarga nonempty; • Nol ideal; • Kondisi rantai naik",
             "Definisi & notasi": "Keluarga F={I:I∩S=∅} nonempty karena0∉S.",
             "Rumus & prosedur": "Pakai prinsip maksimal ACC B24-02D.",
             "Contoh & latihan": "Pada Z,S pangkat2, keluarga memuat3Z.",
@@ -1391,7 +1391,7 @@
           "source_links": "B25-13B; B24-05A,B24-10A.",
           "brief": {
             "Tujuan": "Pembaca mampu membangun prima pemuat I tetapi tidak f jika f∉√I.",
-            "Poin bahasan": "• Quotient; • Pangkat f; • Disjoint family",
+            "Poin bahasan": "• Konstruksi hasil bagi; • Pangkat f; • Disjoint family",
             "Definisi & notasi": "Pada R/I, S_f tidak memuat0 bila f∉√I.",
             "Rumus & prosedur": "Gunakan A–B, tarik prime ke R; memuat I dan menghindari f.",
             "Contoh & latihan": "I=(x²),f=y di k[x,y].",
@@ -1425,7 +1425,7 @@
           "source_links": "B24-02D,B25-12C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan existence maximal ideal melalui keluarga semua ideal proper.",
-            "Poin bahasan": "• Nonempty family; • ACC; • Maximal relatif seluruh proper",
+            "Poin bahasan": "• Nonempty family; • Kondisi rantai naik; • Maximal relatif seluruh proper",
             "Definisi & notasi": "0 proper; ACC memberi M maksimal dalam keluarga proper, jadi maximal ideal.",
             "Rumus & prosedur": "Gunakan quotient ring Noetherian untuk maximal pemuat ideal proper I.",
             "Contoh & latihan": "Z[1/2] mempunyai maximal(3).",
@@ -1449,7 +1449,7 @@
           "source_links": "B25-07C; prima Buku18.",
           "brief": {
             "Tujuan": "Pembaca mampu membedakan semua prime ideals dari maximal saja.",
-            "Poin bahasan": "• Proper prime; • Titik0; • Ring nol",
+            "Poin bahasan": "• Proper prime; • Titik ideal nol; • Ring nol",
             "Definisi & notasi": "Spec R={p:p prima proper}.",
             "Rumus & prosedur": "Gunakan contoh domain0 prime; pada ring nol tidak ada proper ideal.",
             "Contoh & latihan": "Spec Z memuat0 dan semua pZ prime integer.",
@@ -1466,7 +1466,7 @@
           "source_links": "B25-14A.",
           "brief": {
             "Tujuan": "Pembaca mampu menentukan V(I)={p:I⊆p}.",
-            "Poin bahasan": "• Containment ideal; • Arah terbalik; • Extreme",
+            "Poin bahasan": "• Containment ideal; • Arah terbalik; • Kasus ekstrem I=0 dan I=R",
             "Definisi & notasi": "V(0)=Spec R,V(R)=∅.",
             "Rumus & prosedur": "Uji definisi untuk I=0,R dan inclusion I⊆J.",
             "Contoh & latihan": "Di Z,V(6)={(2),(3)}.",
@@ -1483,7 +1483,7 @@
           "source_links": "B25-14B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan intersection V(Iλ)=V(sum Iλ) dan union dua V=V(IJ).",
-            "Poin bahasan": "• Arbitrary intersection; • Finite union; • Prime product; • Topologi",
+            "Poin bahasan": "• Arbitrary intersection; • Finite union; • Prime product; • Topologi Zariski",
             "Definisi & notasi": "V(I)∪V(J)=V(IJ).",
             "Rumus & prosedur": "Jika IJ⊆p tetapi I,J keduanya tidak⊆p, pilih a,b di luar p dan langgar primality.",
             "Contoh & latihan": "Spec R menjadi ruang topologi dengan closed sets V(I).",
@@ -1500,7 +1500,7 @@
           "source_links": "B25-14B; B24-10A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan V(I)=V(√I) tanpa hypothesis Noetherian.",
-            "Poin bahasan": "• Pangkat anggota prima; • Inclusion; • Radical",
+            "Poin bahasan": "• Pangkat anggota prima; • Arah inklusi; • Radical ideal",
             "Definisi & notasi": "r^n∈I⊆p⇒r∈p.",
             "Rumus & prosedur": "Dua containment mengikuti definisi.",
             "Contoh & latihan": "V(x²)=V(x) di Spec k[x].",
@@ -1517,7 +1517,7 @@
           "source_links": "B25-13D,B25-14D.",
           "brief": {
             "Tujuan": "Pembaca mampu menurunkan V(I)⊆V(J) iff√J⊆√I pada R Noetherian.",
-            "Poin bahasan": "• Arah reversal; • Intersection primes; • Equality",
+            "Poin bahasan": "• Arah reversal; • Intersection primes; • Kesamaan radical ideal",
             "Definisi & notasi": "Gunakan √I=∩_(p∈V(I))p.",
             "Rumus & prosedur": "Rangkai13D dan definisi V; uji arah pada I=(4),J=(2).",
             "Contoh & latihan": "V(4)=V(2), tetapi idealnya tidak sama.",
@@ -1541,7 +1541,7 @@
           "source_links": "B25-14C.",
           "brief": {
             "Tujuan": "Pembaca mampu menuliskan D(f)=Spec R\\V(f).",
-            "Poin bahasan": "• Tidak memuat f; • Open; • Extreme",
+            "Poin bahasan": "• Tidak memuat f; • Himpunan terbuka; • Kasus ekstrem D(1)=Spec R dan D(0)=∅",
             "Definisi & notasi": "D(1)=Spec R,D(0)=∅.",
             "Rumus & prosedur": "Terjemahkan complement pada setiap prime.",
             "Contoh & latihan": "Di Z6,D(2)={(3)},D(3)={(2)}.",
@@ -1558,7 +1558,7 @@
           "source_links": "B25-15A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan D(f)∩D(g)=D(fg).",
-            "Poin bahasan": "• Product tidak masuk; • Primality; • Basis intersection",
+            "Poin bahasan": "• Product tidak masuk; • Sifat ideal prima; • Basis intersection",
             "Definisi & notasi": "fg∉p iff f∉p dan g∉p.",
             "Rumus & prosedur": "Pakai kedua arah primality/proper ideal absorption.",
             "Contoh & latihan": "D(2)∩D(3)=D(0)=∅ di Z6.",
@@ -1592,7 +1592,7 @@
           "source_links": "B25-13E,B25-15C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan cover oleh D(fλ) punya finite subcover untuk R Noetherian.",
-            "Poin bahasan": "• Ideal semua f; • Maximal existence; • Certificate1; • Finite sum",
+            "Poin bahasan": "• Ideal semua f; • Maximal existence; • Sertifikat satuan ideal; • Finite sum",
             "Definisi & notasi": "Jika ideal generated semua f proper,13E memberi maximal yang tidak tertutup cover; contradiction.",
             "Rumus & prosedur": "Jadi1=Σ_(i=1)^n a_i f_i; setiap prime menghindari setidaknya satu f_i.",
             "Contoh & latihan": "D(2) dan D(3) cover Spec Z karena−2+3=1.",
@@ -1633,7 +1633,7 @@
           "source_links": "B25-07A,B25-14A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan φ* mengirim q ke φ⁻¹q prima proper.",
-            "Poin bahasan": "• Preimage product; • Satuan; • Arah",
+            "Poin bahasan": "• Preimage product; • Unsur satuan; • Arah panah",
             "Definisi & notasi": "φ*:Spec A→Spec R.",
             "Rumus & prosedur": "Gunakan unital agar1 tidak masuk preimage; product criterion.",
             "Contoh & latihan": "Z→Z6 memetakan dua prime ke2Z,3Z.",
@@ -1650,7 +1650,7 @@
           "source_links": "B25-16A,B25-14B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan preimage V(I)=V(IA).",
-            "Poin bahasan": "• Containment generator; • Preimage closed; • Continuous",
+            "Poin bahasan": "• Containment generator; • Preimage closed; • Peta kontinu",
             "Definisi & notasi": "(φ*)⁻¹V_R(I)=V_A(φ(I)A).",
             "Rumus & prosedur": "Periksa I⊆φ⁻¹q iff semua φ(i)∈q.",
             "Contoh & latihan": "Evaluasi k[x]→k memberi image point(x−a).",
@@ -1667,7 +1667,7 @@
           "source_links": "B25-16B; correspondence ideal Buku18.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan Spec(R/I)≅V(I) sebagai ruang.",
-            "Poin bahasan": "• Prime correspondence quotient; • Closed subspace; • Continuity",
+            "Poin bahasan": "• Prime correspondence quotient; • Closed subspace; • Kontinuitas peta",
             "Definisi & notasi": "Prime quotient sesuai prime R pemuat I.",
             "Rumus & prosedur": "Closed V(J/I) dipetakan ke V(J) di V(I); inverse continuous dari daftar closed ini.",
             "Contoh & latihan": "Spec Z6 closed di Spec Z sebagai V(6).",
@@ -1684,7 +1684,7 @@
           "source_links": "B25-07C,B25-06C,B25-16B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan korespondensi localization satu unsur adalah homeomorphism pada D(f).",
-            "Poin bahasan": "• Bijection7C; • Closed images; • Subspace",
+            "Poin bahasan": "• Bijection dari B25-07C; • Closed images; • Topologi subruang",
             "Definisi & notasi": "Image primes disjoint pangkat f tepat f∉p.",
             "Rumus & prosedur": "Untuk ideal J target gunakan contraction: image V(J)=V(J^c)∩D(f); inverse continuous oleh16B.",
             "Contoh & latihan": "Spec Z[1/2]≅D(2) dalam Spec Z.",
@@ -1759,7 +1759,7 @@
           "source_links": "B25-17A.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan M=0 iff semua M_p=0 pada maximal p.",
-            "Poin bahasan": "• Dua arah; • Deteksi unsur; • Quantifier",
+            "Poin bahasan": "• Dua arah; • Deteksi unsur; • Lingkup kuantor",
             "Definisi & notasi": "Jika M≠0 pilih m≠0 dan gunakan A.",
             "Rumus & prosedur": "Arah M=0 langsung dari numerator.",
             "Contoh & latihan": "Z6 tidak nol walau localization pada pangkat6 nol.",
@@ -1776,7 +1776,7 @@
           "source_links": "B25-17B,B25-11D; B23-04B.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan L=N iff L_p=N_p untuk semua maximal p.",
-            "Poin bahasan": "• Quotient pembanding; • Sum submodul; • Vanishing",
+            "Poin bahasan": "• Quotient pembanding; • Sum submodul; • Vanishing modul",
             "Definisi & notasi": "Jika L⊆N, gunakan localization N/L dan11D; general gunakan(L+N)/L dan(L+N)/N.",
             "Rumus & prosedur": "Vanishing lokal seluruh maximal memberi dua quotient nol.",
             "Contoh & latihan": "Di Z, bedakan2Z dan6Z lewat localization pada(3).",
@@ -1793,7 +1793,7 @@
           "source_links": "B25-11B,B25-11D,B25-17B; B23-06C.",
           "brief": {
             "Tujuan": "Pembaca mampu membuktikan f iso iff seluruh f_p iso pada maximal p.",
-            "Poin bahasan": "• Kernel; • Cokernel; • Vanishing; • First iso",
+            "Poin bahasan": "• Kernel peta; • Cokernel peta; • Vanishing modul; • First iso",
             "Definisi & notasi": "Ker f_p=(ker f)_p dan coker f_p=(coker f)_p.",
             "Rumus & prosedur": "Pakai11B/D dan17B; kernel/cokernel nol memberi bijeksi.",
             "Contoh & latihan": "Kali2 pada Z gagal menjadi iso di(2), meski iso pada(3).",
@@ -1834,7 +1834,7 @@
           "source_links": "B25-16C,B25-15A.",
           "brief": {
             "Tujuan": "Pembaca mampu menghitung seluruh opens dan closed Spec Z6.",
-            "Poin bahasan": "• Dua prima; • D(2); • D(3); • Diskret",
+            "Poin bahasan": "• Dua prima; • Open D(2); • Open D(3); • Topologi diskret",
             "Definisi & notasi": "Spec Z6={(2),(3)} dengan kedua singleton open dan closed.",
             "Rumus & prosedur": "Pakai quotient Z→Z6, kemudian formula D; enum empat subset.",
             "Contoh & latihan": "Bedakan nama ideal(2) dengan unsur2.",
@@ -1851,7 +1851,7 @@
           "source_links": "B25-08F,B25-09A,B25-16F.",
           "brief": {
             "Tujuan": "Pembaca mampu menjelaskan Spec Z_(5)≠singleton meski maximal unik.",
-            "Poin bahasan": "• Prime0; • Maximal5; • Closure",
+            "Poin bahasan": "• Ideal prima nol; • Ideal maksimal generated5; • Sifat penutupan",
             "Definisi & notasi": "Dua primes0 dan5Z_(5); closure0 seluruh Spec.",
             "Rumus & prosedur": "Gabungkan8F dan16F.",
             "Contoh & latihan": "Residue field Z5 hanya punya prime0.",
@@ -1902,7 +1902,7 @@
           "source_links": "B25-11E,B25-16D,B25-18D.",
           "brief": {
             "Tujuan": "Pembaca mampu memisahkan hasil localization dari homologi dan geometri klasik.",
-            "Poin bahasan": "• Exactness khusus; • Spektrum; • Vanishing points",
+            "Poin bahasan": "• Exactness khusus; • Spektrum prima; • Vanishing points",
             "Definisi & notasi": "11E hanya preservasi kernel=image; Buku26 owns exact sequences/Tor/Ext. Buku27 owns algebraic sets affine.",
             "Rumus & prosedur": "Minta certificate map fraction, ideal correspondence dan topology secara terpisah.",
             "Contoh & latihan": "Gunakan Z6 untuk fraction dan Spec, tanpa menyimpulkan kurva darinya.",

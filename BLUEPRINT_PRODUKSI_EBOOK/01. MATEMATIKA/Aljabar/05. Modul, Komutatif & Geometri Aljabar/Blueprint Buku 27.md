@@ -40,7 +40,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menentukan A_k^n=k^n dan koordinat suatu titik.
-- **Poin bahasan:** • Field; • Tuple; • Koordinat
+- **Poin bahasan:** • Struktur medan; • Tuple koordinat; • Koordinat titik
 - **Definisi & notasi:** a=(a1,…,an)∈k^n.
 - **Rumus & prosedur:** Pisahkan xi sebagai variabel dari ai sebagai scalar.
 - **Contoh & latihan:** (2,4) pada A_C² memenuhi y=x².
@@ -59,7 +59,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan ev_a:k[x1,…,xn]→k unital k-algebra map.
-- **Poin bahasan:** • Substitusi; • Tambah; • Product
+- **Poin bahasan:** • Substitusi polynomial; • Pelestarian penjumlahan; • Perkalian unsur
 - **Definisi & notasi:** ev_a(f)=f(a).
 - **Rumus & prosedur:** Verifikasi pada ekspansi monomial arbitrary.
 - **Contoh & latihan:** Pada a=(2,4), x²y+y² bernilai32.
@@ -78,7 +78,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan ker ev_a=(x1−a1,…,xn−an).
-- **Poin bahasan:** • Telescoping; • Constant remainder; • Kernel
+- **Poin bahasan:** • Identitas telescoping; • Constant remainder; • Kernel peta
 - **Definisi & notasi:** f(x)−f(a) ditulisΣ(xi−ai)g_i dengan substitusi variabel satu per satu.
 - **Rumus & prosedur:** Gunakan identity x^m−a^m divisible x−a.
 - **Contoh & latihan:** Di dua variabel kernel evaluasi(0,0) ialah(x,y).
@@ -146,7 +146,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menentukan V(F) dengan kuantor semua persamaan.
-- **Poin bahasan:** • Keluarga; • Simultaneous zeros; • Empty family
+- **Poin bahasan:** • Keluarga persamaan; • Simultaneous zeros; • Empty family
 - **Definisi & notasi:** V(∅)=k^n;V(1)=∅.
 - **Rumus & prosedur:** Gunakan vacuous universal pada keluarga kosong.
 - **Contoh & latihan:** V(x,y) di A_k² ialah{(0,0)}.
@@ -165,7 +165,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan V(F)=V((F)).
-- **Poin bahasan:** • Kombinasi polynomial; • Evaluasi; • Dua inclusion
+- **Poin bahasan:** • Kombinasi polynomial; • Evaluasi polynomial; • Dua inclusion
 - **Definisi & notasi:** Setiap g=Σh_i f_i mengevaluasi0 bila semua f_i0.
 - **Rumus & prosedur:** Arah balik F⊆(F).
 - **Contoh & latihan:** V(x²,xy) sama zero set ideal generated keduanya.
@@ -184,7 +184,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan ∩V(Iλ)=V(sum Iλ).
-- **Poin bahasan:** • Quantifier; • Ideal sum; • Infinite family
+- **Poin bahasan:** • Lingkup kuantor; • Ideal sum; • Infinite family
 - **Definisi & notasi:** Titik memenuhi semua ideal iff memenuhi union generator.
 - **Rumus & prosedur:** Gunakan B untuk ideal sum.
 - **Contoh & latihan:** V(x)∩V(y)=V(x,y).
@@ -222,7 +222,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membandingkan V_R(x²+1) dan V_C(x²+1).
-- **Poin bahasan:** • Field asal; • Akar; • Empty vs nonempty
+- **Poin bahasan:** • Field asal; • Akar polynomial; • Empty vs nonempty
 - **Definisi & notasi:** V_R kosong;V_C={i,−i}.
 - **Rumus & prosedur:** Gunakan kuadrat real≥0 dan factorization kompleks.
 - **Contoh & latihan:** Ideal nonunit dapat zero set kosong di R.
@@ -252,7 +252,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menentukan semua polynomial vanishing pada X.
-- **Poin bahasan:** • Kuantor titik; • Closure; • Ideal
+- **Poin bahasan:** • Kuantor titik; • Sifat penutupan; • Ideal vanishing
 - **Definisi & notasi:** I(X)={f:f(a)=0 untuk semua a∈X}.
 - **Rumus & prosedur:** Closure selisih dan multiplier dari evaluasi.
 - **Contoh & latihan:** I(∅)=seluruh polynomial ring.
@@ -271,7 +271,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan f^m∈I(X) memaksa f∈I(X).
-- **Poin bahasan:** • Evaluasi pangkat; • Field; • Radical
+- **Poin bahasan:** • Evaluasi pangkat; • Struktur medan; • Radical ideal
 - **Definisi & notasi:** f(a)^m=0 di field⇒f(a)=0.
 - **Rumus & prosedur:** Berlaku semua titik sehingga f vanishing.
 - **Contoh & latihan:** I({0}) di A_k¹ ialah(x).
@@ -290,7 +290,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan J⊆I(V(J)) dan X⊆V(I(X)).
-- **Poin bahasan:** • Kuantor silang; • Dua operasi; • Inclusion
+- **Poin bahasan:** • Kuantor silang; • Dua operasi; • Arah inklusi
 - **Definisi & notasi:** Setiap persamaan J vanishing pada zero set-nya.
 - **Rumus & prosedur:** Periksa dua inclusion langsung tanpa Nullstellensatz.
 - **Contoh & latihan:** Di R,J=(x²+1), inclusion pertama strict sampai ring penuh.
@@ -309,7 +309,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mendefinisikan algebra k[X] sebagai image restriction polynomial→k^X.
-- **Poin bahasan:** • Restriction; • Pointwise ring; • Kernel I(X)
+- **Poin bahasan:** • Pembatasan fungsi; • Pointwise ring; • Kernel I(X)
 - **Definisi & notasi:** k[X]≅k[x1,…,xn]/I(X).
 - **Rumus & prosedur:** Kernel restriction tepat I(X); first iso.
 - **Contoh & latihan:** Pada X={0,1}⊂k, polynomial x² dan x sama fungsi.
@@ -328,7 +328,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan x²−x vanishing pada seluruh F2 walau polynomial nonzero.
-- **Poin bahasan:** • Dua unsur; • Evaluasi; • Polynomial formal
+- **Poin bahasan:** • Dua unsur; • Evaluasi polynomial; • Polynomial formal
 - **Definisi & notasi:** F2={0,1}; polynomial x²−x mempunyai coefficient x² nonzero.
 - **Rumus & prosedur:** Evaluasi0²−0=0 dan1²−1=0 mencakup semua unsur, jadi map polynomial ke fungsi F2 tidak injective.
 - **Contoh & latihan:** Bandingkan polynomial x dengan x² sebagai dua wakil fungsi sama.
@@ -347,7 +347,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membedakan k[x]/(x²) dari coordinate ring V(x²).
-- **Poin bahasan:** • Zero set; • Ideal vanishing; • Nilpoten
+- **Poin bahasan:** • Zero set; • Ideal vanishing; • Unsur nilpoten
 - **Definisi & notasi:** V(x²)={0};I({0})=(x), jadi k[V(x²)]≅k.
 - **Rumus & prosedur:** Kelas x nonzero nilpoten dalam quotient(x²), sehingga quotient itu bukan ring fungsi titik klasik.
 - **Contoh & latihan:** Bandingkan thickening algebraic dan underlying set.
@@ -377,7 +377,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan keluarga V(I) menjadi closed sets topologi.
-- **Poin bahasan:** • Kosong; • Seluruh; • Intersection; • Union finite
+- **Poin bahasan:** • Himpunan kosong; • Seluruh ruang afin; • Irisan himpunan; • Union finite
 - **Definisi & notasi:** Gunakan2C/D dan extreme2A.
 - **Rumus & prosedur:** Nyatakan open ialah complement closed.
 - **Contoh & latihan:** Dari V(x),V(y) bangun opens pada A_k².
@@ -396,7 +396,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mendefinisikan D_X(f)={a∈X:f(a)≠0}.
-- **Poin bahasan:** • Complement; • Relative topology; • Basis
+- **Poin bahasan:** • Himpunan komplemen; • Relative topology; • Basis open utama
 - **Definisi & notasi:** D_X(f)=X\V_X(f).
 - **Rumus & prosedur:** Tunjukkan intersection D(f)∩D(g)=D(fg).
 - **Contoh & latihan:** D_A¹(x)=k\{0}.
@@ -434,7 +434,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menolak pemisahan dua titik oleh disjoint nonempty opens.
-- **Poin bahasan:** • Cofinite; • Infinite field; • Dua titik
+- **Poin bahasan:** • Topologi kofinite; • Infinite field; • Dua titik
 - **Definisi & notasi:** Dua cofinite nonempty opens berintersection nonempty.
 - **Rumus & prosedur:** Gunakan3C untuk closed finite, bukan intuition gambar.
 - **Contoh & latihan:** 0 dan1 di A_C¹ tidak punya disjoint Zariski neighborhoods.
@@ -483,7 +483,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memisahkan generator transcendental dan algebraic pada field finite type.
-- **Poin bahasan:** • Independence; • Maximal finite subset; • Algebraic remainder
+- **Poin bahasan:** • Kebebasan algebraic; • Maximal finite subset; • Algebraic remainder
 - **Definisi & notasi:** t1,…,tr algebraically independent bila map k[T]→k[t] injective.
 - **Rumus & prosedur:** Dari finite generators field L pilih subset maksimal independent; tiap generator lain algebraic over k(t1,…,tr), sebab dependence dengan subset memberi polynomial equation nonzero dalam generator itu.
 - **Contoh & latihan:** Jika r=0 semua generators algebraic over k.
@@ -627,7 +627,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan m=(xi−ai) dari citra koordinat di residue field.
-- **Poin bahasan:** • Coordinate images; • Inclusion; • Maximality
+- **Poin bahasan:** • Coordinate images; • Arah inklusi; • Sifat ideal maksimal
 - **Definisi & notasi:** xi−ai∈m dan m_a maximal dari1D.
 - **Rumus & prosedur:** Karena m_a⊆m dan proper, equality.
 - **Contoh & latihan:** Pada C[x,y], setiap maximal mempunyai dua coordinate scalars.
@@ -646,7 +646,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan V(J) nonempty untuk J proper.
-- **Poin bahasan:** • Maximal pemuat; • Ideal titik; • Evaluation
+- **Poin bahasan:** • Maximal pemuat; • Ideal titik; • Evaluasi pada titik
 - **Definisi & notasi:** Pilih m_a⊇J; maka semua f∈J vanish pada a.
 - **Rumus & prosedur:** Converse V(J) nonempty⇒J proper karena1 tidak vanishing.
 - **Contoh & latihan:** J=(xy−1) mempunyai titik(1,1).
@@ -665,7 +665,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan V(J)=∅ iff1∈J.
-- **Poin bahasan:** • Contrapositive weak; • Satuan; • Certificate
+- **Poin bahasan:** • Contrapositive weak; • Unsur satuan; • Sertifikat kombinasi ideal
 - **Definisi & notasi:** J proper iff ada zero point, jadi empty iff J=ring.
 - **Rumus & prosedur:** Mintakan finite combination1=Σh_i f_i bila J generated f_i.
 - **Contoh & latihan:** J=(x,xy−1):1=yx−(xy−1).
@@ -714,7 +714,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membangun K=(J,1−tf) dan membuktikan V(K)=∅ bila f vanishing pada V(J).
-- **Poin bahasan:** • Variabel baru; • Dua equations; • Contradiction
+- **Poin bahasan:** • Variabel baru; • Dua equations; • Kontradiksi asumsi
 - **Definisi & notasi:** Jika(a,b) zero K, a∈V(J),f(a)=0 tetapi1−bf(a)=1.
 - **Rumus & prosedur:** Pakai weak theorem untuk menyimpulkan1∈K.
 - **Contoh & latihan:** J=(x²), f=x, tambahan1−tx.
@@ -733,7 +733,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan f^N∈J dari1∈(J,1−tf).
-- **Poin bahasan:** • Finite certificate; • Localization; • Clearing
+- **Poin bahasan:** • Finite certificate; • Lokalisasi pada f; • Pembersihan denominator
 - **Definisi & notasi:** Tulis1=Σh_i(x,t)g_i(x)+q(x,t)(1−tf),g_i∈J finite; substitute t=1/f di R_f memberi1∈J R_f.
 - **Rumus & prosedur:** Contraction criterion B25-06D memberi f^N∈J; bila f=0 immediate.
 - **Contoh & latihan:** Tidak meniadakan witness bila f nol-pembagi modulo J.
@@ -752,7 +752,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menggabungkan dua inclusion dan menyatakan semua hypothesis.
-- **Poin bahasan:** • Arah mudah; • Rabinowitsch; • Finite variables; • Closure field
+- **Poin bahasan:** • Arah mudah; • Trik Rabinowitsch; • Finite variables; • Closure field
 - **Definisi & notasi:** Strong Nullstellensatz: I(V(J))=√J.
 - **Rumus & prosedur:** Gabungkan A–C untuk setiap f; jangan menyimpulkan I(V(J))=J jika J nonradical.
 - **Contoh & latihan:** V(x²) sama V(x), tetapi quotient dua ideal berbeda.
@@ -820,7 +820,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menetapkan k[X]=k[x]/I(X) dengan interpretasi fungsi.
-- **Poin bahasan:** • Quotient; • Restriction; • Reduced
+- **Poin bahasan:** • Konstruksi hasil bagi; • Pembatasan fungsi; • Ring tanpa nilpoten nonzero
 - **Definisi & notasi:** Gunakan restriction03D dan radical03B.
 - **Rumus & prosedur:** Tunjukkan nilpoten fungsi harus nol pointwise.
 - **Contoh & latihan:** Pada X=V(x²),k[X]=k, bukan dual numbers.
@@ -858,7 +858,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan k[X]→k evaluasi a punya kernel maximal.
-- **Poin bahasan:** • Wakil fungsi; • Onto constants; • Kernel
+- **Poin bahasan:** • Wakil fungsi; • Onto constants; • Kernel peta
 - **Definisi & notasi:** m_a^X={f∈k[X]:f(a)=0}.
 - **Rumus & prosedur:** Gunakan1D dan quotient correspondence.
 - **Contoh & latihan:** Pada parabola a=(c,c²),kernel generated class x−c.
@@ -877,7 +877,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan coordinate ring dua sumbu reduced bukan domain.
-- **Poin bahasan:** • Ideal radical; • Nol-pembagi; • Dua kelas
+- **Poin bahasan:** • Ideal radical; • Unsur nol-pembagi; • Dua kelas
 - **Definisi & notasi:** k[x,y]/(xy) reduced karena(xy) radical, tetapi[x][y]=0 dan keduanya nonzero.
 - **Rumus & prosedur:** Gunakan equality(xy)=(x)∩(y) dan prime components Buku24.
 - **Contoh & latihan:** Bandingkan coordinate ring garis k[t] domain.
@@ -896,7 +896,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan ring fungsi polynomial pada r titik distinct di A¹ adalah k^r.
-- **Poin bahasan:** • Lagrange polynomials; • Evaluation map; • Onto
+- **Poin bahasan:** • Lagrange polynomials; • Evaluation map; • Surjektivitas peta
 - **Definisi & notasi:** Untuk distinct a_i, L_i(T)=∏_(j≠i)(T−a_j)/(a_i−a_j) bernilai delta.
 - **Rumus & prosedur:** Map evaluation onto k^r; kernel I(X), first iso.
 - **Contoh & latihan:** X={0,1} memberi k×k.
@@ -926,7 +926,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membedakan tidak terurai dari sekadar satu equation.
-- **Poin bahasan:** • Nonempty; • Union closed; • Strictness
+- **Poin bahasan:** • Himpunan tidak kosong; • Union closed; • Inklusi closed strict
 - **Definisi & notasi:** X irreducible bila X=Y∪Z closed relatif memaksa X=Y atau X=Z.
 - **Rumus & prosedur:** Tolak dua sumbu sebagai counterexample.
 - **Contoh & latihan:** V(xy) satu equation tetapi reducible.
@@ -945,7 +945,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan X irreducible iff I(X) prima.
-- **Poin bahasan:** • Product vanishing; • Union zero; • Witness di luar; • Converse
+- **Poin bahasan:** • Product vanishing; • Union zero; • Witness di luar; • Pembuktian arah balik
 - **Definisi & notasi:** Jika fg vanish pada X, X⊆V(f)∪V(g) sehingga irreducibility memaksa salah satu vanish. Jika X=Y∪Z proper, pilih f vanish Y tetapi tidak X dan g vanish Z tetapi tidak X memakai ideal-set correspondence.
 - **Rumus & prosedur:** Product fg vanish pada X, contradict primacy.
 - **Contoh & latihan:** Gunakan strong theorem untuk menjamin witness fungsi pemisah closed proper.
@@ -964,7 +964,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan X irreducible iff k[X] domain.
-- **Poin bahasan:** • Prime ideal; • Quotient domain; • Properness
+- **Poin bahasan:** • Prime ideal; • Quotient domain; • Ideal tetap proper
 - **Definisi & notasi:** I(X) prima iff polynomial quotient domain.
 - **Rumus & prosedur:** Gunakan B dan criterion prime quotient Buku18.
 - **Contoh & latihan:** Parabola akan irreducible setelah ring iso k[t].
@@ -983,7 +983,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan irreducible iff setiap dua nonempty relative opens beririsan.
-- **Poin bahasan:** • Complement; • Union closed; • Negasi
+- **Poin bahasan:** • Himpunan komplemen; • Union closed; • Negasi pernyataan himpunan
 - **Definisi & notasi:** Disjoint nonempty opens memberi union dua proper closed X.
 - **Rumus & prosedur:** Tulis dua arah dengan de Morgan.
 - **Contoh & latihan:** D_X(f) danD_X(g) beririsan bila f,g nonzero pada coordinate domain.
@@ -1002,7 +1002,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan closure U=X bila U nonempty open dan X irreducible.
-- **Poin bahasan:** • Closed closure; • Open complement; • Intersection
+- **Poin bahasan:** • Closed closure; • Open complement; • Irisan himpunan
 - **Definisi & notasi:** Jika closure U proper, complement nonempty open disjoint U, contradiction D.
 - **Rumus & prosedur:** Gunakan untuk domain rational maps nanti.
 - **Contoh & latihan:** A¹\{0} dense di A¹ infinite.
@@ -1032,7 +1032,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan Zariski closed chains stabil melalui ascending vanishing ideals.
-- **Poin bahasan:** • I/V reversal; • Hilbert; • ACC
+- **Poin bahasan:** • I/V reversal; • Teorema Basis Hilbert; • Kondisi rantai naik ideal
 - **Definisi & notasi:** X1⊇X2⊇⋯ memberi I(X1)⊆I(X2)⊆⋯ stabil.
 - **Rumus & prosedur:** Gunakan7F untuk kembali dari equality ideal ke equality closed.
 - **Contoh & latihan:** A_k^n Noetherian topological space.
@@ -1089,7 +1089,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menghubungkan components dengan minimal primes atas I(X).
-- **Poin bahasan:** • Inclusion reversal; • Prime irreducible; • Maximal/minimal
+- **Poin bahasan:** • Inclusion reversal; • Prime irreducible; • Pembalikan maximal dan minimal
 - **Definisi & notasi:** Irreducible closed maximal di X sesuai prime ideal minimal pemuat I(X).
 - **Rumus & prosedur:** Gunakan9B dan7F.
 - **Contoh & latihan:** I=(x²,xy) underlying set V(x) hanya satu component meski associated primes dua.
@@ -1108,7 +1108,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mengurai V(xy(x−y)) menjadi tiga components.
-- **Poin bahasan:** • Product zeros; • Garis distinct; • Irredundancy
+- **Poin bahasan:** • Product zeros; • Garis distinct; • Komponen tidak redundant
 - **Definisi & notasi:** V(x),V(y),V(x−y) masing-masing line irreducible karena quotient k[t].
 - **Rumus & prosedur:** Witness titik nonzero di setiap garis tidak di dua lainnya bila k infinite; k algclosed infinite dari1E.
 - **Contoh & latihan:** Origin milik semua components tetapi bukan component keempat.
@@ -1138,7 +1138,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mendefinisikan F:X→Y dengan coordinate functions dari k[X].
-- **Poin bahasan:** • Coordinates; • Image constraint; • Function classes
+- **Poin bahasan:** • Fungsi koordinat; • Image constraint; • Function classes
 - **Definisi & notasi:** F(a)=(f1(a),…,fm(a)),f_i∈k[X], dan semua image di Y.
 - **Rumus & prosedur:** Jangan cukup menulis tuple polynomial tanpa memeriksa image equations.
 - **Contoh & latihan:** t↦(t,t²) dari A¹ menuju parabola.
@@ -1157,7 +1157,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan F(X)⊆Y iff h(f1,…,fm)=0 dalam k[X] untuk semua h∈I(Y).
-- **Poin bahasan:** • Substitusi; • Function equality; • Ideal
+- **Poin bahasan:** • Substitusi polynomial; • Function equality; • Ideal relasi target
 - **Definisi & notasi:** h(F(a))=0 semua a iff substituted function zero.
 - **Rumus & prosedur:** Cukup cek generators I(Y) bila tersedia.
 - **Contoh & latihan:** Parabola: y−x² setelah substitution t,t² menjadi0.
@@ -1176,7 +1176,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan composite morphisms polynomial lewat substitution.
-- **Poin bahasan:** • Nested polynomial; • Domain; • Image
+- **Poin bahasan:** • Nested polynomial; • Domain peta; • Image peta
 - **Definisi & notasi:** G∘F mempunyai coordinate g_j(f1,…,fm).
 - **Rumus & prosedur:** Periksa representatives independent modulo I(X) memakai11B.
 - **Contoh & latihan:** A¹→parabola→A¹ projection x composite identity.
@@ -1195,7 +1195,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan preimage closed algebraic di Y closed di X.
-- **Poin bahasan:** • Equations pulled back; • Zero sets; • Topologi
+- **Poin bahasan:** • Equations pulled back; • Zero sets; • Topologi Zariski
 - **Definisi & notasi:** F⁻¹V_Y(J)=V_X({h(f):h∈J}).
 - **Rumus & prosedur:** Gunakan evaluasi identity pada setiap a.
 - **Contoh & latihan:** Projection parabola→line continuous.
@@ -1244,7 +1244,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membangun F*:k[Y]→k[X] dengan h↦h∘F.
-- **Poin bahasan:** • Precomposition; • Tambah/kali; • Arah
+- **Poin bahasan:** • Prakomposisi peta; • Pelestarian tambah dan kali; • Arah panah
 - **Definisi & notasi:** F*([h])=[h(f1,…,fm)].
 - **Rumus & prosedur:** 11B menjamin ideal I(Y) terbunuh, sehingga well-defined.
 - **Contoh & latihan:** Parametrization parabola memberi[x]↦t,[y]↦t².
@@ -1263,7 +1263,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membangun F dari ψ:k[Y]→k[X] melalui ψ([yj]).
-- **Poin bahasan:** • Generators coordinate; • Image relations; • Evaluate
+- **Poin bahasan:** • Generators coordinate; • Image relations; • Evaluasi fungsi
 - **Definisi & notasi:** f_j=ψ([y_j]); untuk semua h∈I(Y),h(f)=ψ([h])=0.
 - **Rumus & prosedur:** Evaluasi pada a memastikan F(a)∈Y.
 - **Contoh & latihan:** Map k[u]→k[t],u↦t² memberi square map.
@@ -1282,7 +1282,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan Hom_morph(X,Y)≅Hom_kalg(k[Y],k[X]).
-- **Poin bahasan:** • Coordinate recovery; • Generator recovery; • Uniqueness
+- **Poin bahasan:** • Coordinate recovery; • Generator recovery; • Keunikan peta
 - **Definisi & notasi:** Mulai F, pullback coordinate memulihkan f_j; mulai ψ, generators memulihkan ψ.
 - **Rumus & prosedur:** Equality fungsi di k[X] sama pointwise pada X dari3D.
 - **Contoh & latihan:** Tidak membutuhkan menyebut scheme equivalence.
@@ -1301,7 +1301,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan (G∘F)*=F*∘G*.
-- **Poin bahasan:** • Type; • Precomposition; • Identity
+- **Poin bahasan:** • Domain dan codomain; • Prakomposisi peta; • Peta identitas
 - **Definisi & notasi:** h∘G∘F=(h∘G)∘F.
 - **Rumus & prosedur:** Tulis domain algebra dari setiap composite.
 - **Contoh & latihan:** Projection dan parametrization parabola akan memberi inverse pullbacks.
@@ -1320,7 +1320,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan Y closed dalam X memberi surjection k[X]→k[Y].
-- **Poin bahasan:** • Vanishing ideals; • Restriction; • Quotient
+- **Poin bahasan:** • Vanishing ideals; • Pembatasan fungsi; • Konstruksi hasil bagi
 - **Definisi & notasi:** I(X)⊆I(Y), jadi quotient polynomial ring memberi map onto.
 - **Rumus & prosedur:** Kernel ideal fungsi X vanishing pada Y.
 - **Contoh & latihan:** Origin di parabola memberi quotient k[t]→k,t↦0.
@@ -1339,7 +1339,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menjelaskan mengapa bijective morphism belum tentu inverse polynomial.
-- **Poin bahasan:** • Inverse set; • Coordinate ring; • Criterion
+- **Poin bahasan:** • Inverse set; • Coordinate ring; • Kriteria isomorfisme
 - **Definisi & notasi:** Iso memerlukan inverse morphism, bukan hanya inverse function set.
 - **Rumus & prosedur:** Siapkan cusp normalization Bab15 yang bijective tetapi algebra map tidak onto.
 - **Contoh & latihan:** Tidak menebak iso dari cardinality titik.
@@ -1369,7 +1369,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menentukan F dengan inverse polynomial G.
-- **Poin bahasan:** • Dua morphisms; • Dua composites; • Type
+- **Poin bahasan:** • Dua morphisms; • Dua composites; • Domain dan codomain
 - **Definisi & notasi:** GF=id_X,FG=id_Y.
 - **Rumus & prosedur:** Verifikasi pada points atau coordinate generators dengan12C.
 - **Contoh & latihan:** Translation A¹,t↦t+a inverse t−a.
@@ -1388,7 +1388,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan X≅Y iff k[X]≅k[Y] sebagai k-algebras.
-- **Poin bahasan:** • Pullback; • Inverse algebra map; • Reconstruct
+- **Poin bahasan:** • Pullback fungsi; • Inverse algebra map; • Rekonstruksi morphism
 - **Definisi & notasi:** Iso morphism memberi inverse pullbacks; iso algebras memberi inverse morphisms lewat12B/C.
 - **Rumus & prosedur:** Composition reversal tidak mengganggu identity.
 - **Contoh & latihan:** Parabola ring k[t] akan memberi iso line.
@@ -1426,7 +1426,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan graph F:A^n→A^m algebraic dan iso A^n.
-- **Poin bahasan:** • Equations y_j−f_j(x); • Projection; • Inverse
+- **Poin bahasan:** • Equations y_j−f_j(x); • Peta proyeksi; • Peta invers
 - **Definisi & notasi:** Graph defined oleh y_j=f_j(x).
 - **Rumus & prosedur:** Map x↦(x,F(x)),inverse projection, cek composites.
 - **Contoh & latihan:** Graph t↦t² ialah parabola.
@@ -1445,7 +1445,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menggunakan domain dan idempotent sebagai invariant affine iso.
-- **Poin bahasan:** • Ring iso; • Domain; • Product idempotent
+- **Poin bahasan:** • Ring iso; • Ring domain; • Product idempotent
 - **Definisi & notasi:** Domain k[t] tidak isomorphic k×k karena latter punya nonzero zero divisors/idempotent nontrivial.
 - **Rumus & prosedur:** Ring iso menjaga equations e²=e dan ab=0.
 - **Contoh & latihan:** Line tidak iso dua titik.
@@ -1475,7 +1475,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menetapkan φ:k[x,y]→k[t],x↦t,y↦t².
-- **Poin bahasan:** • Generators; • Algebra map; • Onto
+- **Poin bahasan:** • Citra generator; • Algebra map; • Surjektivitas peta
 - **Definisi & notasi:** Map onto karena t image x.
 - **Rumus & prosedur:** Hitung φ(x²y+y²)=2t⁴.
 - **Contoh & latihan:** Di characteristic2 hasil0; jangan mengasumsikan2≠0.
@@ -1494,7 +1494,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan setiap f yang φ(f)=0 divisible y−x².
-- **Poin bahasan:** • Monic division y; • Remainder k[x]; • Identifikasi
+- **Poin bahasan:** • Monic division y; • Remainder k[x]; • Identifikasi remainder
 - **Definisi & notasi:** Untuk f=Σa_j(x)y^j, identity y^j−x^(2j) divisible y−x² memberi f=q(y−x²)+r(x),r=f(x,x²).
 - **Rumus & prosedur:** φ(f)=r(t); jika0, seluruh coefficients r nol, maka kernel tepat ideal.
 - **Contoh & latihan:** Monic division coefficient ring k[x] tidak membutuhkan field k[x].
@@ -1532,7 +1532,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan t↦(t,t²) iso line ke parabola.
-- **Poin bahasan:** • Image equation; • Projection; • Dua composites
+- **Poin bahasan:** • Image equation; • Peta proyeksi; • Dua composites
 - **Definisi & notasi:** Inverse(a,b)↦a karena b=a² pada parabola.
 - **Rumus & prosedur:** Cek polynomial coordinates dan composites.
 - **Contoh & latihan:** Titik(−2,4) kembali−2.
@@ -1551,7 +1551,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mengubah problem fungsi parabola menjadi polynomial satu variabel.
-- **Poin bahasan:** • Ring transport; • Roots; • Open
+- **Poin bahasan:** • Ring transport; • Akar fungsi; • Himpunan terbuka
 - **Definisi & notasi:** Function[x+y] menjadi t+t².
 - **Rumus & prosedur:** Zero points parameter t=0,−1; di char2 kedua tetap0,1 distinct.
 - **Contoh & latihan:** D_X(y) sesuai D_A¹(t) karena y=t².
@@ -1581,7 +1581,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan V(xy) dua garis dengan ring reduced non-domain.
-- **Poin bahasan:** • Components; • Quotient; • Crossing
+- **Poin bahasan:** • Komponen irreducible; • Konstruksi hasil bagi; • Perpotongan dua garis
 - **Definisi & notasi:** Rujuk8D dan10C; kedua components line.
 - **Rumus & prosedur:** Jelaskan origin intersection, bukan embedded component tambahan.
 - **Contoh & latihan:** Bandingkan primary embedded contoh B24-18E.
@@ -1600,7 +1600,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membangun map t↦(t²,t³) menuju V(y²−x³).
-- **Poin bahasan:** • Equation; • Image; • Inverse set
+- **Poin bahasan:** • Persamaan kurva; • Image peta; • Inverse set
 - **Definisi & notasi:** Jika x≠0, t=y/x memberi t²=x,t³=y; bila x=0 maka y=0,t=0.
 - **Rumus & prosedur:** Jadi bijective pada points cusp, dengan t=0 pada origin.
 - **Contoh & latihan:** Gunakan y²=x³ untuk identity quotient saat x≠0.
@@ -1657,7 +1657,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mengubah x²+y²=1 ke uv=1 bila char k≠2 dan i∈k.
-- **Poin bahasan:** • Linear substitution; • Characteristic; • Inverse
+- **Poin bahasan:** • Linear substitution; • Syarat characteristic medan; • Peta invers
 - **Definisi & notasi:** u=x+iy,v=x−iy memberi uv=x²+y².
 - **Rumus & prosedur:** Inverse x=(u+v)/2,y=(u−v)/(2i).
 - **Contoh & latihan:** Curve iso hyperbola uv=1, coordinate ring Laurent k[u,u⁻¹].
@@ -1725,7 +1725,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menghitung tangent dimension parabola1 dan crossing origin2.
-- **Poin bahasan:** • Jacobian row; • Rank; • Nullity
+- **Poin bahasan:** • Jacobian row; • Rank Jacobian; • Dimensi kernel
 - **Definisi & notasi:** Parabola gradient(−2x,1) selalu rank1. xy gradient(y,x) nol di origin.
 - **Rumus & prosedur:** Di titik nonzero tiap sumbu rank1.
 - **Contoh & latihan:** Origin crossing tangent seluruh k² meski dua branches satu-dimensional.
@@ -1744,7 +1744,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menghitung tangent cusp serta membandingkan titik nonzero.
-- **Poin bahasan:** • Gradient(−3x²,2y); • Origin; • Rank
+- **Poin bahasan:** • Gradient(−3x²,2y); • Titik origin; • Rank Jacobian
 - **Definisi & notasi:** Di origin Jacobian nol sehingga tangent k²; pada nonzero cusp rank1 di char0.
 - **Rumus & prosedur:** Gunakan kernel equation15C sebagai ideal vanishing.
 - **Contoh & latihan:** Generic open cusp iso punctured line dari15B setelah menginvert x.
@@ -1763,7 +1763,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan a+εv menjadi zero persamaan modε² iff v∈T_aX.
-- **Poin bahasan:** • Taylor order1; • ε²=0; • Relation
+- **Poin bahasan:** • Taylor order1; • ε²=0; • Relasi persamaan
 - **Definisi & notasi:** f(a+εv)=f(a)+εΣ∂f(a)v.
 - **Rumus & prosedur:** Ekspansi monomial memberi identity; karena f(a)=0, syarat tepat linearized constraints.
 - **Contoh & latihan:** Untuk cusp origin semua v lolos first-order equation.
@@ -1812,7 +1812,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mendefinisikan O_(X,a)=A_(m_a).
-- **Poin bahasan:** • Nonvanishing denominator; • Local ring; • Maximal
+- **Poin bahasan:** • Nonvanishing denominator; • Local ring; • Ideal maksimal
 - **Definisi & notasi:** Unsur f/g dengan g(a)≠0.
 - **Rumus & prosedur:** Pakai konstruksi B25-08D, bukan membangun fraction relation ulang.
 - **Contoh & latihan:** Line di0 memberi k[t]_(t).
@@ -1831,7 +1831,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan f/g↦f(a)/g(a) mempunyai kernel m_a A_(m_a).
-- **Poin bahasan:** • Universal evaluation; • Unit denominator; • Residue
+- **Poin bahasan:** • Universal evaluation; • Unit denominator; • Nilai residue
 - **Definisi & notasi:** Evaluation A→k mengirim g∉m_a ke unit.
 - **Rumus & prosedur:** Perluas via universal localization; kernel fractions numerator vanishing.
 - **Contoh & latihan:** 1/(1+t) regular di0 dan bernilai1.
@@ -1850,7 +1850,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan1/t tidak berada k[t]_(t).
-- **Poin bahasan:** • Domain fraction equality; • Divisibility; • Denominator value
+- **Poin bahasan:** • Domain fraction equality; • Keterbagian integer; • Denominator value
 - **Definisi & notasi:** Jika1/t=f/g,g(0)≠0 maka g=tf sehingga g(0)=0 contradiction.
 - **Rumus & prosedur:** Gunakan cross product sah karena domain.
 - **Contoh & latihan:** 1/t regular pada semua a≠0.
@@ -1888,7 +1888,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan t=y/x regular pada cusp di semua titik nonzero.
-- **Poin bahasan:** • Denominator x; • Open; • Inverse morphism
+- **Poin bahasan:** • Denominator x; • Himpunan terbuka; • Inverse morphism
 - **Definisi & notasi:** Pada cusp nonzero x≠0, jadi y/x∈local ring.
 - **Rumus & prosedur:** Di origin tidak ada expression local untuk parameter t: jika t=f(t²,t³)/g(t²,t³) dengan g(0)≠0, ruas t g punya coefficient t nonzero sedangkan f tidak.
 - **Contoh & latihan:** Cusp map inverse regular di punctured cusp tetapi tidak di origin.
@@ -1918,7 +1918,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mendefinisikan k(X)=Frac k[X].
-- **Poin bahasan:** • Domain; • Fractions; • Ring asal
+- **Poin bahasan:** • Ring domain; • Pecahan dalam domain; • Ring asal
 - **Definisi & notasi:** Regular polynomial functions masuk field secara injective.
 - **Rumus & prosedur:** Pakai field fractions sebagai bekal; tidak ulang konstruksi domain lengkap.
 - **Contoh & latihan:** k(parabola)≅k(t).
@@ -1937,7 +1937,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan f/g terdefinisi pada D_X(g) bila g≠0.
-- **Poin bahasan:** • Dense open; • Fraction equality; • Evaluation
+- **Poin bahasan:** • Dense open; • Fraction equality; • Evaluasi pada titik
 - **Definisi & notasi:** g nonzero sebagai fungsi berarti D(g) nonempty;9E memberi dense.
 - **Rumus & prosedur:** Dua fractions equal dalam field memberi nilai sama di overlap denominator nonzero.
 - **Contoh & latihan:** 1/x pada line minus0.
@@ -1956,7 +1956,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan D_X(g) iso closed graph z g(x)=1 dalam X×A¹.
-- **Poin bahasan:** • Tambahan inverse variable; • Projection; • Formula inverse
+- **Poin bahasan:** • Tambahan inverse variable; • Peta proyeksi; • Formula inverse
 - **Definisi & notasi:** Y={(a,b):a∈X,bg(a)=1}; projection Y→D_X(g) inverse a↦(a,1/g(a)).
 - **Rumus & prosedur:** Pada open, regular coordinates dimaknai locally fractions; algebra A[z]/(zg−1)≅A_g lewat universal property.
 - **Contoh & latihan:** G_m=A¹\0 mempunyai ring Laurent.
@@ -1975,7 +1975,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mendefinisikan rational map sebagai morphism pada nonempty open modulo agreement pada smaller dense open.
-- **Poin bahasan:** • Domain open; • Coordinates fractions; • Equivalence
+- **Poin bahasan:** • Domain open; • Coordinates fractions; • Pembuktian ekuivalensi
 - **Definisi & notasi:** Untuk affine target, tuple rational functions yang memenuhi relations di field memberi map pada common denominator open.
 - **Rumus & prosedur:** Finite denominators product nonzero domain memastikan open nonempty.
 - **Contoh & latihan:** Reciprocal line memiliki domain D(t), bukan seluruh line.
@@ -2024,7 +2024,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan k[x,y]/(xy−1)≅k[t,t⁻¹].
-- **Poin bahasan:** • Generator inverse; • Map dua arah; • Kernel
+- **Poin bahasan:** • Generator inverse; • Map dua arah; • Kernel peta
 - **Definisi & notasi:** x↦t,y↦t⁻¹, inverse t↦[x],t⁻¹↦[y].
 - **Rumus & prosedur:** Relation[x][y]=1 memberi algebra map inverse; composites fix generators.
 - **Contoh & latihan:** Hyperbola iso punctured line dalam pengertian affine model18C.
@@ -2062,7 +2062,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan V(y^p−x^p)=V(y−x) tetapi quotient equation nonreduced.
-- **Poin bahasan:** • Freshman identity; • Radical; • Vanishing ideal
+- **Poin bahasan:** • Freshman identity; • Radical ideal; • Vanishing ideal
 - **Definisi & notasi:** Di char p,y^p−x^p=(y−x)^p.
 - **Rumus & prosedur:** Underlying set line; coordinate ring klasik quotient(y−x), bukan quotient power.
 - **Contoh & latihan:** Gradient equation power semuanya0, sehingga tidak boleh dipakai untuk tangent classical line.
@@ -2081,7 +2081,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menghitung quadratic initial form curve y²−x²(x+1) di origin.
-- **Poin bahasan:** • Constant/linear terms; • Quadratic part; • Factors
+- **Poin bahasan:** • Constant/linear terms; • Quadratic part; • Faktor linear
 - **Definisi & notasi:** Di char0, initial degree2 ialah y²−x²=(y−x)(y+x).
 - **Rumus & prosedur:** Gradient origin0 sehingga tangent vector space k²; dua linear factors hanya tangent-cone directions, bukan dua components curve otomatis.
 - **Contoh & latihan:** Bandingkan crossing axes yang benar-benar reducible.
@@ -2100,7 +2100,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memverifikasi image graph t↦(t,t²,t³) dengan kernel(y−x²,z−x³).
-- **Poin bahasan:** • Successive monic reduction; • Remainder k[x]; • Onto
+- **Poin bahasan:** • Successive monic reduction; • Remainder k[x]; • Surjektivitas peta
 - **Definisi & notasi:** Kurangi f oleh y−x² dan z−x³; remainder r(x), substitution memberi r(t).
 - **Rumus & prosedur:** Kernel tepat dua relations; quotient k[t].
 - **Contoh & latihan:** Bandingkan cusp yang tidak mempunyai coordinate t langsung.
@@ -2130,7 +2130,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memilah mana klaim perlu algebraically closed dan mana tidak.
-- **Poin bahasan:** • Easy inclusion; • Weak existence; • Radical equality; • Counterexample
+- **Poin bahasan:** • Easy inclusion; • Weak existence; • Radical equality; • Contoh penyangkal
 - **Definisi & notasi:** J⊆I(V(J)) selalu; I(V(J))=√J memakai k algclosed finite variables.
 - **Rumus & prosedur:** Minta proof chain5E→6C→7D dan counterexample real7E.
 - **Contoh & latihan:** Tidak memakai sumber Stacks yang menyebut Chevalley sebagai bekal tak diberikan.
@@ -2149,7 +2149,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membandingkan parabola, axes dan cusp melalui rings.
-- **Poin bahasan:** • Domain; • Reducible; • Bijective noniso
+- **Poin bahasan:** • Ring domain; • Kurva yang reducible; • Bijective noniso
 - **Definisi & notasi:** Parabola k[t]; axes k[x,y]/xy reduced non-domain; cusp k[t²,t³] domain dengan normalization map noniso.
 - **Rumus & prosedur:** Minta map/kernel atau invariant yang menjustifikasi setiap baris.
 - **Contoh & latihan:** Tangent cusp origin2 dari16D/F memberi invariant lokal terhadap line.
@@ -2168,7 +2168,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membedakan morphism, bijective morphism, iso dan rational map.
-- **Poin bahasan:** • Global functions; • Inverse; • Dense domain
+- **Poin bahasan:** • Global functions; • Peta invers; • Dense domain
 - **Definisi & notasi:** Parametrization cusp bijective morphism noniso; reciprocal line rational non-global; parabola parametrization iso.
 - **Rumus & prosedur:** Tuliskan domain, codomain dan pullback direction setiap map.
 - **Contoh & latihan:** Inverse cusp di punctured open tidak memperbaiki origin.
@@ -2206,7 +2206,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu memeriksa certificate setiap klaim tanpa mengambil materi cabang lain.
-- **Poin bahasan:** • Field; • Ideal radical; • Map formula; • Ownership
+- **Poin bahasan:** • Struktur medan; • Ideal radical; • Map formula; • Kepemilikan materi
 - **Definisi & notasi:** Jawaban final menyebut medan, ideal vanishing, coordinate ring, map dan hypothesis yang dipakai.
 - **Rumus & prosedur:** Minta witness nilpoten atau denominator bila claim membedakan set dan ring.
 - **Contoh & latihan:** Kriptografi kurva Buku36, Gröbner Buku38, geometri bilangan Teori Bilangan tidak dibuka.
