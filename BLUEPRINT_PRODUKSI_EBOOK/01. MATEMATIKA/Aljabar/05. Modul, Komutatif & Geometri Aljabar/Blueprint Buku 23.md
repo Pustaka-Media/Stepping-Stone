@@ -12,9 +12,9 @@
 - **konvensi:** R komutatif ber-1; modul unital; ring nol dan modul nol diizinkan. Domain/field nonnol. Prime dan primary proper.
 - **jalur_inti:** Urutan Bab; fondasi menyediakan definisi, inti memuat derivasi, uji memeriksa witness atau batas theorem. Rujukan maju ditandai orientasi atau pekerjaan lanjutan, bukan pembenaran melingkar.
 - **pengayaan:** Perbandingan skalar dan counterexample; tidak membuka lokalisasi, Tor/Ext atau geometri affine formal.
-- **tujuan:** ["Modul menggabungkan grup tambah dengan aksi ring; perkalian sesama vektor tidak diwajibkan.", "Objek yang sama harus dinilai bersama ring dan aksi skalarnya.", "Submodul menjaga grup tambah dan semua multiplier ring, bukan hanya satu operator.", "Operasi submodul diturunkan dari penutupan; jumlah langsung memerlukan keunikan tambahan.", "Linear berarti menjaga grup tambah dan aksi ring yang sama, bukan sekadar menuliskan formula matriks.", "Theorem grup aditif ditingkatkan dengan pemeriksaan aksi, bukan diulang sebagai teori grup baru.", "Koset subgroup memperoleh aksi ring jika modulus submodul, bukan hanya subgroup arbitrary.", "Span modul memuat kombinasi linear berhingga; jumlah generator tidak menyatakan rank.", "Satu generator menghasilkan map dari R; ideal annihilator menentukan relasinya.", "Annihilator modul berbeda dari annihilator satu unsur; torsion diberi hipotesis domain.", "Bebas berarti koordinat finite unik, bukan hanya ada generating set.", "Jumlah langsung support finite membuat definisi basis dapat direalisasikan untuk himpunan indeks.", "Matriks dibaca sebagai daftar citra basis; unit determinant, bukan sekadar nonzero, mengendalikan inverse.", "Relation nontrivial memiliki koefisien ring; pembatalan koefisien nonunit tidak dibenarkan.", "Banyak unsur basis finite menjadi invariant pada ring komutatif nonnol; istilah rank tidak dipaksakan ke semua modul.", "Relation merupakan unsur modul bebas pada label generator, bukan daftar basis modul tujuan.", "Matriks presentasi menyatakan relations sebagai kolom; quotientnya bukan kernel matriks itu.", "Operator linear memberi aksi k[x]; contoh ini menyatukan generator, relation dan pilihan ring scalar."]
-- **cakupan:** ["Aksi skalar dan aksioma modul", "Contoh modul dengan ring skalar tetap", "Submodul dan uji penutupan", "Irisan, jumlah dan jumlah langsung", "Peta linear atas ring", "Kernel, image dan faktor isomorfisme", "Quotient modul dan aksi bebas wakil", "Generator dan kombinasi finite", "Modul cyclic sebagai quotient ring skalar", "Annihilator, torsion dan ring skalar efektif", "Basis dan definisi bebas", "Konstruksi bebas dan sifat universal", "Peta modul bebas dan matriks", "Independensi dan kegagalan intuisi field", "Rank finite free dan batasnya", "Relation sebagai kernel generator", "Presentasi finite dan operasi data", "Aksi polinomial dan perbandingan skalar"]
-- **hasil_belajar:** [["Pembaca mampu membedakan r∈R dari m∈M sebelum menghitung rm.", "Pembaca mampu memeriksa r(m+n)=rm+rn pada pasangan koordinat arbitrary.", "Pembaca mampu membedakan(r+s)m dari r(m+n) melalui tipe penjumlahan.", "Pembaca mampu membuktikan(rs)m=r(sm) pada aksi koordinat tanpa mendefinisikan produk dua vektor.", "Pembaca mampu menilai aksi nol pada grup nonnol sebagai kegagalan aksi unital."], ["Pembaca mampu membangun aksi integer dari penjumlahan berulang dan memeriksa tanda negatif.", "Pembaca mampu memeriksa I ideal R menjadi R-modul memakai multiplier dari R.", "Pembaca mampu menunjukkan aksioma ruang vektor adalah aksioma modul ketika skalar field.", "Pembaca mampu membuktikan M×N modul melalui dua koordinat dengan ring sama.", "Pembaca mampu menolak penyamaan finite module dengan cardinality finite memakai Z."], ["Pembaca mampu membuktikan N submodul iff nonempty serta tertutup selisih dan aksi semua skalar.", "Pembaca mampu menolak Z⊆Q sebagai Q-submodul walau ia subgroup aditif.", "Pembaca mampu memeriksa dua submodul ekstrem termasuk saat M=0.", "Pembaca mampu membuktikan solusi ax+by=0 membentuk submodul R² dengan koefisien tetap.", "Pembaca mampu membedakan ax+by=c dari solusi homogen lewat membership nol."], ["Pembaca mampu membuktikan intersection keluarga nonempty submodul tetap submodul.", "Pembaca mampu membuktikan N+P submodul terkecil pemuat keduanya.", "Pembaca mampu memberi saksi union dua submodul tidak tertutup dan membatasi kasus berantai.", "Pembaca mampu menentukan inklusi koordinat dan proyeksi pada M⊕N tanpa bahasa exactness.", "Pembaca mampu membuktikan N+P=M dan N∩P=0 ekuivalen setiap m mempunyai dekomposisi unik.", "Pembaca mampu menolak dekomposisi Z=2Z⊕3Z walau jumlahnya Z."], ["Pembaca mampu memeriksa f(m+n)=f(m)+f(n) dan f(rm)=rf(m) secara terpisah.", "Pembaca mampu menurunkan f0=0 dan f(m−n)=f(m)−f(n) dari pelestarian tambah.", "Pembaca mampu membuktikan komposisi dua peta R-linear tetap linear dengan memeriksa tipe.", "Pembaca mampu membuktikan inverse peta linear bijektif juga linear, bukan sekadar fungsi inverse.", "Pembaca mampu membuktikan Hom_R(M,N) modul melalui penjumlahan dan perkalian scalar pointwise."], ["Pembaca mampu membuktikan ker f={m:f(m)=0} stabil selisih dan aksi.", "Pembaca mampu membuktikan im f stabil dengan memilih preimage dua anggota.", "Pembaca mampu menurunkan injektivitas dari selisih dua preimage.", "Pembaca mampu menentukan semua solusi f(m)=n melalui satu solusi dan kernel.", "Pembaca mampu merumuskan faktor isomorfisme M/ker f≅im f dan menyiapkan pemeriksaan scalar setelah konstruksi quotient."], ["Pembaca mampu menentukan [m]=[n] iff m−n∈N untuk quotient M/N.", "Pembaca mampu membuktikan r(m+N)=rm+N tidak bergantung wakil karena closure scalar N.", "Pembaca mampu menurunkan empat hukum aksi pada kelas arbitrary melalui hukum ambient.", "Pembaca mampu membuktikan g:M→P turun lewat M/N iff N⊆ker g.", "Pembaca mampu membuktikan M/ker f≅im f setelah aksi quotient sah serta menguji dua quotient ekstrem."], ["Pembaca mampu membuktikan intersection semua submodul pemuat S sama dengan kombinasi finite unsur S.", "Pembaca mampu membuktikan m1,…,mn generate M iff R^n→M,(ri)↦Σri mi onto.", "Pembaca mampu menunjukkan menambahkan unsur yang sudah dalam span tidak mengubah modul yang dibangkitkan.", "Pembaca mampu membuktikan{2,3} minimal terhadap inclusion walau Z juga mempunyai generating set satu unsur.", "Pembaca mampu membuktikan image generator finite tetap generate quotient.", "Pembaca mampu membuktikan k[x] tidak finitely generated sebagai k-modul melalui batas derajat finite set."], ["Pembaca mampu menyatakan cyclic melalui satu unsur m dan semua kelipatan Rm.", "Pembaca mampu membuktikan kernel R→Rm adalah ideal Ann(m).", "Pembaca mampu membuktikan R/Ann(m)≅Rm sebagai R-modul dengan peta kelas eksplisit.", "Pembaca mampu membandingkan map Z→Z6 yang surjektif dengan map Z→Z yang isomorfik melalui kernel.", "Pembaca mampu membedakan Z4 dan Z2⊕Z2 walau ukurannya sama dengan menghitung aksi2."], ["Pembaca mampu membuktikan Ann(M)=intersection Ann(m) dan untuk generator finite cukup intersection generator.", "Pembaca mampu membuktikan aksi R pada M turun ke R/I iff I⊆Ann(M).", "Pembaca mampu membuktikan unsur yang dibunuh scalar nonnol membentuk submodul atas domain.", "Pembaca mampu membuktikan Q torsion-free sebagai Z-modul dan tidak finitely generated memakai denominator.", "Pembaca mampu membedakan Ann(M)=0 dari syarat setiap unsur nonzero berannihilator nol."], ["Pembaca mampu membedakan spanning dari uniqueness dalam definisi basis.", "Pembaca mampu membuktikan e1,…,en basis R^n dengan membaca koordinat.", "Pembaca mampu membuktikan b1=e1,b2=e1+e2 basis Z² melalui formula koordinat inverse.", "Pembaca mampu membuktikan Ra≅R bila a regular, serta menunjukkan kegagalan jika a nol-pembagi.", "Pembaca mampu membuktikan basis kosong menghasilkan0 dan memisahkan ring nol dari ring nonnol."], ["Pembaca mampu membangun R^(S) sebagai fungsi S→R bersupport finite.", "Pembaca mampu membuktikan keluarga e_s basis R^(S) melalui equality fungsi.", "Pembaca mampu membuktikan setiap pilihan b_s∈M menentukan tepat satu map linear R^(S)→M.", "Pembaca mampu membangun lift f:F→M melewati p:N→M onto dengan memilih preimage basis.", "Pembaca mampu menyatakan setiap modul adalah image modul bebas pada himpunan anggotanya.", "Pembaca mampu menolak vektor semua1 sebagai anggota jumlah langsung bila indeks infinite.", "Pembaca mampu membuktikan citra basis oleh iso linear tetap basis dengan memakai inverse."], ["Pembaca mampu mengubah f:R^n→R^m menjadi matriks m×n dengan konvensi kolom.", "Pembaca mampu menurunkan matriks gf=BA melalui citra setiap vektor basis.", "Pembaca mampu menyelesaikan Av=0 dan mengidentifikasi image sebagai span kolom tanpa eliminasi field yang tak sah.", "Pembaca mampu membuktikan A∈M_n(R) invertibel iff det A unit menggunakan adjugate.", "Pembaca mampu membedakan independent columns dari basis ambient pada diag(2,1) atas Z."], ["Pembaca mampu menguji independensi keluarga melalui semua relation finite dengan koefisien ring.", "Pembaca mampu membuktikan modul bebas atas domain torsion-free dengan membandingkan koordinat.", "Pembaca mampu membuktikan submodul modul torsion-free atas domain tetap torsion-free.", "Pembaca mampu membuktikan Q bukan modul bebas atas Z meski torsion-free.", "Pembaca mampu menjelaskan{1,i} basis C atas R tetapi dependent atas C."], ["Pembaca mampu membuktikan R^m≅R^n memaksa m=n melalui quotient oleh maximal ideal.", "Pembaca mampu menetapkan rank F sebagai banyak basis finite setelah invarians dibuktikan.", "Pembaca mampu membuktikan rank(F⊕G)=m+n dengan menggabungkan basis.", "Pembaca mampu menjelaskan mengapa tiga generator e1,e2,e1+e2 tidak mengubah rank Z².", "Pembaca mampu membedakan rank_Q Q=1 dari tidak adanya rank free finite Q atas Z."], ["Pembaca mampu mengidentifikasi relation(m1,…,mn) dengan kernel R^n→M.", "Pembaca mampu membuktikan M≅R^n/Rel untuk generating set yang dipilih.", "Pembaca mampu menghitung semua relation pada generator2,3 dari Z.", "Pembaca mampu membuktikan pilihan ni∈N memberi map M→N iff semua relation mi menjadi relation ni.", "Pembaca mampu menolak map Z6→Z8,[1]↦[1] lewat satu relation yang rusak."], ["Pembaca mampu menyatakan M=R^n/im A dari kolom A yang membangkitkan relation.", "Pembaca mampu menghitung enam kelas quotient Z²/im diag(2,3) dengan reduksi koordinat.", "Pembaca mampu membedakan syarat generator finite dari syarat kernel generator finite.", "Pembaca mampu membuktikan presentasi Z dengan generator2,3 dan relation(3,−2) setara dengan satu generator1 tanpa relation.", "Pembaca mampu membuktikan coker(PAQ)≅coker A bila P,Q invertibel atas R.", "Pembaca mampu memverifikasi matriks B:R^n→R^q memberi map quotient bila B im A⊆im C."], ["Pembaca mampu membuktikan f(x)v=f(T)v memberi struktur k[x]-modul untuk operator k-linear T.", "Pembaca mampu membuktikan e1 generate k² sebagai k[x]-modul untuk T(a,b)=(0,a).", "Pembaca mampu menghitung Ann_{k[x]}(V)=(x²) dan finite presentation satu relation.", "Pembaca mampu menolak freeness V atas k[x] karena x²≠0 membunuh V nonzero.", "Pembaca mampu menjelaskan mengapa generating set atas ring lebih kecil tetap generate setelah scalar diperbesar, tetapi converse gagal."]]
+- **tujuan:** ["Modul menggabungkan grup tambah dengan aksi ring; perkalian sesama vektor tidak diwajibkan.", "Objek yang sama harus dinilai bersama ring dan aksi skalarnya.", "Submodul menjaga grup tambah dan semua multiplier ring, bukan hanya satu operator.", "Operasi submodul diturunkan dari penutupan; jumlah langsung memerlukan keunikan tambahan.", "Linear berarti menjaga grup tambah dan aksi ring yang sama, bukan sekadar menuliskan formula matriks.", "Theorem grup aditif ditingkatkan dengan pemeriksaan aksi, bukan diulang sebagai teori grup baru.", "Koset subgroup memperoleh aksi ring jika modulus submodul, bukan hanya subgroup arbitrary.", "Span modul memuat kombinasi linear berhingga; jumlah generator tidak menyatakan rank.", "Satu generator menghasilkan map dari R; ideal annihilator menentukan relasinya.", "Annihilator modul berbeda dari annihilator satu unsur; torsion diberi hipotesis domain.", "Bebas berarti koordinat finite unik, bukan hanya ada generating set.", "Jumlah langsung support finite membuat definisi basis dapat direalisasikan untuk himpunan indeks.", "Matriks dibaca sebagai daftar citra basis; unit determinant, bukan sekadar nonzero, mengendalikan inverse.", "Relation nontrivial memiliki koefisien ring; pembatalan koefisien nonunit tidak dibenarkan.", "Rute bukti membandingkan basis melalui satu maximal ideal yang diasumsikan tersedia; tidak membuktikan existence untuk semua ring nonnol.", "Relation merupakan unsur modul bebas pada label generator, bukan daftar basis modul tujuan.", "Matriks presentasi menyatakan relations sebagai kolom; quotientnya bukan kernel matriks itu.", "Operator linear memberi aksi k[x]; contoh ini menyatukan generator, relation dan pilihan ring scalar."]
+- **cakupan:** ["Aksi skalar dan aksioma modul", "Contoh modul dengan ring skalar tetap", "Submodul dan uji penutupan", "Irisan, jumlah dan jumlah langsung", "Peta linear atas ring", "Kernel, image dan faktor isomorfisme", "Quotient modul dan aksi bebas wakil", "Generator dan kombinasi finite", "Modul cyclic sebagai quotient ring skalar", "Annihilator, torsion dan ring skalar efektif", "Basis dan definisi bebas", "Konstruksi bebas dan sifat universal", "Peta modul bebas dan matriks", "Independensi dan kegagalan intuisi field", "Rank finite free melalui maximal ideal yang tersedia", "Relation sebagai kernel generator", "Presentasi finite dan operasi data", "Aksi polinomial dan perbandingan skalar"]
+- **hasil_belajar:** [["Pembaca mampu membedakan r∈R dari m∈M sebelum menghitung rm.", "Pembaca mampu memeriksa r(m+n)=rm+rn pada pasangan koordinat arbitrary.", "Pembaca mampu membedakan(r+s)m dari r(m+n) melalui tipe penjumlahan.", "Pembaca mampu membuktikan(rs)m=r(sm) pada aksi koordinat tanpa mendefinisikan produk dua vektor.", "Pembaca mampu menilai aksi nol pada grup nonnol sebagai kegagalan aksi unital."], ["Pembaca mampu membangun aksi integer dari penjumlahan berulang dan memeriksa tanda negatif.", "Pembaca mampu memeriksa I ideal R menjadi R-modul memakai multiplier dari R.", "Pembaca mampu menunjukkan aksioma ruang vektor adalah aksioma modul ketika skalar field.", "Pembaca mampu membuktikan M×N modul melalui dua koordinat dengan ring sama.", "Pembaca mampu menolak penyamaan finite module dengan cardinality finite memakai Z."], ["Pembaca mampu membuktikan N submodul iff nonempty serta tertutup selisih dan aksi semua skalar.", "Pembaca mampu menolak Z⊆Q sebagai Q-submodul walau ia subgroup aditif.", "Pembaca mampu memeriksa dua submodul ekstrem termasuk saat M=0.", "Pembaca mampu membuktikan solusi ax+by=0 membentuk submodul R² dengan koefisien tetap.", "Pembaca mampu membedakan ax+by=c dari solusi homogen lewat membership nol."], ["Pembaca mampu membuktikan intersection keluarga nonempty submodul tetap submodul.", "Pembaca mampu membuktikan N+P submodul terkecil pemuat keduanya.", "Pembaca mampu memberi saksi union dua submodul tidak tertutup dan membatasi kasus berantai.", "Pembaca mampu menentukan inklusi koordinat dan proyeksi pada M⊕N tanpa bahasa exactness.", "Pembaca mampu membuktikan N+P=M dan N∩P=0 ekuivalen setiap m mempunyai dekomposisi unik.", "Pembaca mampu menolak dekomposisi Z=2Z⊕3Z walau jumlahnya Z."], ["Pembaca mampu memeriksa f(m+n)=f(m)+f(n) dan f(rm)=rf(m) secara terpisah.", "Pembaca mampu menurunkan f0=0 dan f(m−n)=f(m)−f(n) dari pelestarian tambah.", "Pembaca mampu membuktikan komposisi dua peta R-linear tetap linear dengan memeriksa tipe.", "Pembaca mampu membuktikan inverse peta linear bijektif juga linear, bukan sekadar fungsi inverse.", "Pembaca mampu membuktikan Hom_R(M,N) modul melalui penjumlahan dan perkalian scalar pointwise."], ["Pembaca mampu membuktikan ker f={m:f(m)=0} stabil selisih dan aksi.", "Pembaca mampu membuktikan im f stabil dengan memilih preimage dua anggota.", "Pembaca mampu menurunkan injektivitas dari selisih dua preimage.", "Pembaca mampu menentukan semua solusi f(m)=n melalui satu solusi dan kernel.", "Pembaca mampu merumuskan faktor isomorfisme M/ker f≅im f dan menyiapkan pemeriksaan scalar setelah konstruksi quotient."], ["Pembaca mampu menentukan [m]=[n] iff m−n∈N untuk quotient M/N.", "Pembaca mampu membuktikan r(m+N)=rm+N tidak bergantung wakil karena closure scalar N.", "Pembaca mampu menurunkan empat hukum aksi pada kelas arbitrary melalui hukum ambient.", "Pembaca mampu membuktikan g:M→P turun lewat M/N iff N⊆ker g.", "Pembaca mampu membuktikan M/ker f≅im f setelah aksi quotient sah serta menguji dua quotient ekstrem."], ["Pembaca mampu membuktikan intersection semua submodul pemuat S sama dengan kombinasi finite unsur S.", "Pembaca mampu membuktikan m1,…,mn generate M iff R^n→M,(ri)↦Σri mi onto.", "Pembaca mampu menunjukkan menambahkan unsur yang sudah dalam span tidak mengubah modul yang dibangkitkan.", "Pembaca mampu membuktikan{2,3} minimal terhadap inclusion walau Z juga mempunyai generating set satu unsur.", "Pembaca mampu membuktikan image generator finite tetap generate quotient.", "Pembaca mampu membuktikan k[x] tidak finitely generated sebagai k-modul melalui batas derajat finite set."], ["Pembaca mampu menyatakan cyclic melalui satu unsur m dan semua kelipatan Rm.", "Pembaca mampu membuktikan kernel R→Rm adalah ideal Ann(m).", "Pembaca mampu membuktikan R/Ann(m)≅Rm sebagai R-modul dengan peta kelas eksplisit.", "Pembaca mampu membandingkan map Z→Z6 yang surjektif dengan map Z→Z yang isomorfik melalui kernel.", "Pembaca mampu membedakan Z4 dan Z2⊕Z2 walau ukurannya sama dengan menghitung aksi2."], ["Pembaca mampu membuktikan Ann(M)=intersection Ann(m) dan untuk generator finite cukup intersection generator.", "Pembaca mampu membuktikan aksi R pada M turun ke R/I iff I⊆Ann(M).", "Pembaca mampu membuktikan unsur yang dibunuh scalar nonnol membentuk submodul atas domain.", "Pembaca mampu membuktikan Q torsion-free sebagai Z-modul dan tidak finitely generated memakai denominator.", "Pembaca mampu membedakan Ann(M)=0 dari syarat setiap unsur nonzero berannihilator nol."], ["Pembaca mampu membedakan spanning dari uniqueness dalam definisi basis.", "Pembaca mampu membuktikan e1,…,en basis R^n dengan membaca koordinat.", "Pembaca mampu membuktikan b1=e1,b2=e1+e2 basis Z² melalui formula koordinat inverse.", "Pembaca mampu membuktikan Ra≅R bila a regular, serta menunjukkan kegagalan jika a nol-pembagi.", "Pembaca mampu membuktikan basis kosong menghasilkan0 dan memisahkan ring nol dari ring nonnol."], ["Pembaca mampu membangun R^(S) sebagai fungsi S→R bersupport finite.", "Pembaca mampu membuktikan keluarga e_s basis R^(S) melalui equality fungsi.", "Pembaca mampu membuktikan setiap pilihan b_s∈M menentukan tepat satu map linear R^(S)→M.", "Pembaca mampu membangun lift f:F→M melewati p:N→M onto dengan memilih preimage basis.", "Pembaca mampu menyatakan setiap modul adalah image modul bebas pada himpunan anggotanya.", "Pembaca mampu menolak vektor semua1 sebagai anggota jumlah langsung bila indeks infinite.", "Pembaca mampu membuktikan citra basis oleh iso linear tetap basis dengan memakai inverse."], ["Pembaca mampu mengubah f:R^n→R^m menjadi matriks m×n dengan konvensi kolom.", "Pembaca mampu menurunkan matriks gf=BA melalui citra setiap vektor basis.", "Pembaca mampu menyelesaikan Av=0 dan mengidentifikasi image sebagai span kolom tanpa eliminasi field yang tak sah.", "Pembaca mampu membuktikan A∈M_n(R) invertibel iff det A unit menggunakan adjugate.", "Pembaca mampu membedakan independent columns dari basis ambient pada diag(2,1) atas Z."], ["Pembaca mampu menguji independensi keluarga melalui semua relation finite dengan koefisien ring.", "Pembaca mampu membuktikan modul bebas atas domain torsion-free dengan membandingkan koordinat.", "Pembaca mampu membuktikan submodul modul torsion-free atas domain tetap torsion-free.", "Pembaca mampu membuktikan Q bukan modul bebas atas Z meski torsion-free.", "Pembaca mampu menjelaskan{1,i} basis C atas R tetapi dependent atas C."], ["Pembaca mampu membuktikan R^m≅R^n memaksa m=n untuk R yang dilengkapi maximal ideal p melalui quotient koordinat.", "Pembaca mampu menetapkan rank F sebagai banyak basis finite setelah invarians dibuktikan.", "Pembaca mampu membuktikan rank(F⊕G)=m+n dengan menggabungkan basis.", "Pembaca mampu menjelaskan mengapa tiga generator e1,e2,e1+e2 tidak mengubah rank Z².", "Pembaca mampu membedakan rank_Q Q=1 dari tidak adanya rank free finite Q atas Z."], ["Pembaca mampu mengidentifikasi relation(m1,…,mn) dengan kernel R^n→M.", "Pembaca mampu membuktikan M≅R^n/Rel untuk generating set yang dipilih.", "Pembaca mampu menghitung semua relation pada generator2,3 dari Z.", "Pembaca mampu membuktikan pilihan ni∈N memberi map M→N iff semua relation mi menjadi relation ni.", "Pembaca mampu menolak map Z6→Z8,[1]↦[1] lewat satu relation yang rusak."], ["Pembaca mampu menyatakan M=R^n/im A dari kolom A yang membangkitkan relation.", "Pembaca mampu menghitung enam kelas quotient Z²/im diag(2,3) dengan reduksi koordinat.", "Pembaca mampu membedakan syarat generator finite dari syarat kernel generator finite.", "Pembaca mampu membuktikan presentasi Z dengan generator2,3 dan relation(3,−2) setara dengan satu generator1 tanpa relation.", "Pembaca mampu membuktikan coker(PAQ)≅coker A bila P,Q invertibel atas R.", "Pembaca mampu memverifikasi matriks B:R^n→R^q memberi map quotient bila B im A⊆im C."], ["Pembaca mampu membuktikan f(x)v=f(T)v memberi struktur k[x]-modul untuk operator k-linear T.", "Pembaca mampu membuktikan e1 generate k² sebagai k[x]-modul untuk T(a,b)=(0,a).", "Pembaca mampu menghitung Ann_{k[x]}(V)=(x²) dan finite presentation satu relation.", "Pembaca mampu menolak freeness V atas k[x] karena x²≠0 membunuh V nonzero.", "Pembaca mampu menjelaskan mengapa generating set atas ring lebih kecil tetap generate setelah scalar diperbesar, tetapi converse gagal."]]
 - **pola_evaluasi:** Proof dengan kuantor, certificate map/ideal dan counterexample; grid finite hanya cross-check.
 - **batas_cakupan:** Batas: modul atas gelanggang — generator, relasi, dan modul bebas. Ruang vektor di Buku 09; urutan eksak serta turunan funktorial di Buku 26.
 - **rujukan:** The Stacks Project, Commutative Algebra, commit a04446e57ec1fbc252a871afcec7752fb2807b14, bagian module-finite-type, Noetherian dan embedded-primes dibaca selektif. Definisi, konstruksi bebas dan proof elementer disusun lokal; primary decomposition existence/uniqueness diturunkan lokal, bukan dikutip dari algebra.tex. Dokumentasi Macaulay2 PrimaryDecomposition commit 1a37f6fe95badb1e5f99707a485503d213fd9d49 hanya acuan keluaran dan terminologi, tidak dieksekusi.
@@ -43,7 +43,7 @@
 - **Rumus & prosedur:** Tulis tipe tiap masukan dan keluaran; bedakan dari operasi M×M→M.
 - **Contoh & latihan:** Untuk Z pada Z², hitung3(2,−1)=(6,−3); apakah dua vektor harus dikalikan?
 - **Batas & asumsi:** R komutatif ber-1, M grup abelian; aksi belum otomatis memenuhi hukum modul.
-- **Keterkaitan:** Bekal: grup aditif Buku12 dan fungsi. Menyiapkan B23-01B serta B23-01D.
+- **Keterkaitan:** Alat: grup aditif Buku12 dan fungsi.; Pemakai: B23-01B, B23-01D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -62,7 +62,7 @@
 - **Rumus & prosedur:** Bandingkan tiap koordinat dalam R²; gunakan distribusi di R.
 - **Contoh & latihan:** Ambil r=2,m=(1,3),n=(−1,4), lalu generalisasikan per koordinat.
 - **Batas & asumsi:** R ring; tidak membuktikan hukum universal dari satu contoh.
-- **Keterkaitan:** Memakai B23-01A dan distributivitas Buku17; dipakai B23-03A.
+- **Keterkaitan:** Alat: B23-01A dan distributivitas Buku17.; Pemakai: B23-03A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -81,7 +81,7 @@
 - **Rumus & prosedur:** Tandai ring tempat r+s dihitung sebelum memakai aksi.
 - **Contoh & latihan:** Di Z6 sebagai Z-modul, bandingkan(2+3)[4] dengan2[4]+3[4].
 - **Batas & asumsi:** Jumlah skalar terjadi di R, bukan dalam M secara sembarang.
-- **Keterkaitan:** Alatnya B23-01A dan hukum tambah ring; digunakan B23-01E.
+- **Keterkaitan:** Alat: B23-01A dan hukum tambah ring.; Pemakai: B23-01E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -100,7 +100,7 @@
 - **Rumus & prosedur:** Hitung aksi berturut kemudian aksi produk; wariskan hukum ring.
 - **Contoh & latihan:** Gunakan r=−2,s=3,m=(1,−1) pada Z².
 - **Batas & asumsi:** R komutatif ber-1; persamaan ini bukan asosiativitas perkalian di M.
-- **Keterkaitan:** Bekal B23-01A dan asosiativitas ring; menyiapkan aksi polynomial B23-18A.
+- **Keterkaitan:** Alat: B23-01A dan asosiativitas ring.; Pemakai: B23-18A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -119,7 +119,7 @@
 - **Rumus & prosedur:** Periksa dua distribusi dan kompatibilitas pada aksi nol, lalu isolasi kegagalan satuan.
 - **Contoh & latihan:** R=Z,M=Z dengan aksi nol; bandingkan aksi integer biasa.
 - **Batas & asumsi:** Konvensi semua modul unital; bila R ring nol maka modul unital hanya0.
-- **Keterkaitan:** Menggabungkan B23-01B, B23-01C dan B23-01D; dipakai B23-02A.
+- **Keterkaitan:** Alat: B23-01B, B23-01C dan B23-01D.; Pemakai: B23-02A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -147,7 +147,7 @@
 - **Rumus & prosedur:** Buktikan hukum aksi melalui induksi dan invers aditif.
 - **Contoh & latihan:** Di Z8, hitung(−3)[2]=[2]; latihan uji(2·3)[1].
 - **Batas & asumsi:** A harus abelian; aksi integer bukan struktur perkalian ring pada A.
-- **Keterkaitan:** Bekal B23-01E dan grup Buku12; dipakai B23-09A.
+- **Keterkaitan:** Alat: B23-01E dan grup Buku12.; Pemakai: B23-09A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -166,7 +166,7 @@
 - **Rumus & prosedur:** Wariskan hukum dari R dan pastikan ri∈I.
 - **Contoh & latihan:** 2Z sebagai Z-modul mempunyai generator2 meski tak memuat1.
 - **Batas & asumsi:** R komutatif ber-1; satuan modul tidak harus anggota I.
-- **Keterkaitan:** Memakai ideal Buku18 dan B23-01D; dipakai B23-11D.
+- **Keterkaitan:** Alat: ideal Buku18 dan B23-01D.; Pemakai: B23-11D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -185,7 +185,7 @@
 - **Rumus & prosedur:** Cocokkan aksioma lalu pisahkan theorem basis yang memerlukan field.
 - **Contoh & latihan:** Bandingkan k² dengan Z6 sebagai Z-modul, bukan sebagai Z6-field.
 - **Batas & asumsi:** Ruang vektor dimiliki Buku09; Z6 bukan field.
-- **Keterkaitan:** Prasyarat Buku09 dan B23-01; menjadi pembanding B23-14A.
+- **Keterkaitan:** Alat: Buku09 dan B23-01A,B23-01B,B23-01C,B23-01D,B23-01E.; Pemakai: B23-14A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -204,7 +204,7 @@
 - **Rumus & prosedur:** Periksa empat hukum aksi pada koordinat arbitrary.
 - **Contoh & latihan:** Z2×Z3 sebagai Z-modul; hitung5([1],[2]).
 - **Batas & asumsi:** Kedua modul memakai R dan aksi yang dinyatakan; ring skalar tidak digabung bebas.
-- **Keterkaitan:** Alat B23-01 dan B23-02A; digunakan B23-04D.
+- **Keterkaitan:** Alat: B23-01A,B23-01B,B23-01C,B23-01D,B23-01E dan B23-02A.; Pemakai: B23-04D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -223,7 +223,7 @@
 - **Rumus & prosedur:** Tulis setiap n∈Z sebagai n·1; bandingkan banyak anggota Z dan Z6.
 - **Contoh & latihan:** Z dan Z6 sama-sama punya satu generator sebagai Z-modul.
 - **Batas & asumsi:** Istilah finitely generated didefinisikan penuh B23-08A; contoh ini orientasi istilah.
-- **Keterkaitan:** Memakai B23-02A; latihan mandiri terminologi sebelum B23-08A.
+- **Keterkaitan:** Alat: B23-02A.; Pemakai: tidak dinyatakan.; Orientasi: latihan mandiri terminologi sebelum B23-08A.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -251,7 +251,7 @@
 - **Rumus & prosedur:** Peroleh0,−n dan m+n dari selisih; hukum aksi diwarisi.
 - **Contoh & latihan:** Uji2Z×3Z⊆Z² dan berikan generator koordinatnya.
 - **Batas & asumsi:** Multiplier berasal seluruh R; closure pada satu scalar belum cukup.
-- **Keterkaitan:** Memakai B23-01B dan subgroup Buku12; dipakai B23-04A.
+- **Keterkaitan:** Alat: B23-01B dan subgroup Buku12.; Pemakai: B23-04A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -270,7 +270,7 @@
 - **Rumus & prosedur:** Periksa subgroup dahulu, lalu satu saksi kegagalan aksi.
 - **Contoh & latihan:** Bandingkan Z sebagai Z-submodul Q yang justru sah.
 - **Batas & asumsi:** Ring skalar menentukan verdict; jangan mengganti R di tengah pengujian.
-- **Keterkaitan:** Bekal B23-02A dan B23-03A; digunakan perbandingan B23-15E.
+- **Keterkaitan:** Alat: B23-02A dan B23-03A.; Pemakai: B23-15E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -289,7 +289,7 @@
 - **Rumus & prosedur:** Gunakan r0=0 dari distribusi dan pembatalan aditif.
 - **Contoh & latihan:** Daftarkan dua ekstrem dalam Z6 lalu cari submodul antara.
 - **Batas & asumsi:** Tidak menyebut dua ekstrem selalu berbeda.
-- **Keterkaitan:** Alat B23-01B dan B23-03A; dipakai quotient B23-07E.
+- **Keterkaitan:** Alat: B23-01B dan B23-03A.; Pemakai: B23-07E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -308,7 +308,7 @@
 - **Rumus & prosedur:** Gunakan komutativitas untuk a(rx)+b(ry)=r(ax+by).
 - **Contoh & latihan:** Di Z²,2x+3y=0 mempunyai solusi t(3,−2); buktikan kedua arah.
 - **Batas & asumsi:** R komutatif; untuk ring nonkomutatif langkah scalar perlu syarat tambahan.
-- **Keterkaitan:** Alat B23-03A dan B23-01; dipakai kernel matriks B23-13C.
+- **Keterkaitan:** Alat: B23-03A dan B23-01A,B23-01B,B23-01C,B23-01D,B23-01E.; Pemakai: B23-13C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -327,7 +327,7 @@
 - **Rumus & prosedur:** Uji nol dahulu; jika ada solusi p, tulis semua solusi sebagai p+N.
 - **Contoh & latihan:** Bandingkan2x+3y=1 dengan versi homogen di Z²; gunakan p=(−1,1).
 - **Batas & asumsi:** Bila tidak ada solusi, himpunan kosong juga bukan submodul; bukan geometri afin umum.
-- **Keterkaitan:** Bekal B23-03C dan B23-03D; latihan mandiri batas uji closure.
+- **Keterkaitan:** Alat: B23-03C dan B23-03D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri batas uji closure.
 
 </details>
 
@@ -355,7 +355,7 @@
 - **Rumus & prosedur:** Uji criterion B23-03A pada setiap i.
 - **Contoh & latihan:** Di Z,(4Z)∩(6Z)=12Z; bedakan dari jumlah.
 - **Batas & asumsi:** Semua N_i submodul atas R sama; keluarga nonempty.
-- **Keterkaitan:** Memakai B23-03A; dipakai definisi span B23-08A.
+- **Keterkaitan:** Alat: B23-03A.; Pemakai: B23-08A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -374,7 +374,7 @@
 - **Rumus & prosedur:** Pisahkan tiap operasi ke N,P; setiap submodul pemuat keduanya memuat jumlah.
 - **Contoh & latihan:** Di Z,4Z+6Z=2Z dengan2=6−4.
 - **Batas & asumsi:** Jangan menyamakan jumlah dengan union.
-- **Keterkaitan:** Alat B23-03A; dipakai presentasi B23-17D.
+- **Keterkaitan:** Alat: B23-03A.; Pemakai: B23-17D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -393,7 +393,7 @@
 - **Rumus & prosedur:** Uji gerbang tambah; untuk keluarga berantai, dua anggota tertampung pada satu submodul.
 - **Contoh & latihan:** Latihan buktikan union rantai naik submodul tetap submodul.
 - **Batas & asumsi:** Tidak mengklaim union arbitrary tertutup.
-- **Keterkaitan:** Memakai B23-03A dan B23-04B; uji mandiri penutupan.
+- **Keterkaitan:** Alat: B23-03A dan B23-04B.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri penutupan.
 
 </details>
 
@@ -412,7 +412,7 @@
 - **Rumus & prosedur:** Periksa aksi dan p_M i_M=id; silang p_M i_N=0.
 - **Contoh & latihan:** Gunakan Z⊕Z2 dan hitung dua komposisi tersebut.
 - **Batas & asumsi:** Hanya faktor finite; product infinite dibedakan B23-12F.
-- **Keterkaitan:** Alat B23-02D; dipakai B23-04E dan B23-13A.
+- **Keterkaitan:** Alat: B23-02D.; Pemakai: B23-04E, B23-13A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -431,7 +431,7 @@
 - **Rumus & prosedur:** Dua dekomposisi memberi n−n′=p′−p∈N∩P; arah balik uji unsur intersection.
 - **Contoh & latihan:** Di Z², sumbu pertama dan kedua memenuhi; diagonal dan sumbu pertama juga memenuhi.
 - **Batas & asumsi:** N,P submodul; tidak membahas splitting urutan eksak umum.
-- **Keterkaitan:** Alat B23-04A,B23-04B dan B23-04D; dipakai basis B23-11B.
+- **Keterkaitan:** Alat: B23-04A,B23-04B dan B23-04D.; Pemakai: B23-11B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -450,7 +450,7 @@
 - **Rumus & prosedur:** Tulis1=−2+3=4−3; kaitkan selisih representasi dengan6.
 - **Contoh & latihan:** Latihan bandingkan dengan sumbu Z².
 - **Batas & asumsi:** Aksi integer; tidak memakai ukuran sebagai proof keunikan.
-- **Keterkaitan:** Memakai B23-04E; menutup Bab dengan uji mandiri dekomposisi.
+- **Keterkaitan:** Alat: B23-04E.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab dengan uji mandiri dekomposisi.
 
 </details>
 
@@ -478,7 +478,7 @@
 - **Rumus & prosedur:** Nyatakan R sebelum memeriksa kedua hukum.
 - **Contoh & latihan:** f:Z²→Z,(a,b)↦2a+3b; bandingkan peta(a,b)↦a².
 - **Batas & asumsi:** M,N modul atas R sama; istilah linear berbeda dari homomorfisme ring.
-- **Keterkaitan:** Bekal B23-01 dan B23-03D; dipakai B23-06A.
+- **Keterkaitan:** Alat: B23-01A,B23-01B,B23-01C,B23-01D,B23-01E dan B23-03D.; Pemakai: B23-06A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -497,7 +497,7 @@
 - **Rumus & prosedur:** Petakan0+0 dan m+(−m); gunakan grup target.
 - **Contoh & latihan:** Untuk f(a,b)=2a+3b, hitung f(1,−1)=−1.
 - **Batas & asumsi:** Tidak memakai inverse f atau injektif.
-- **Keterkaitan:** Alat B23-05A dan grup Buku12; dipakai B23-06B.
+- **Keterkaitan:** Alat: B23-05A dan grup Buku12.; Pemakai: B23-06B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -516,7 +516,7 @@
 - **Rumus & prosedur:** Turunkan dua hukum melalui f kemudian g; sebut identity id_M.
 - **Contoh & latihan:** f:Z²→Z menjumlah koordinat,g:Z→Z kali2; tentukan gf.
 - **Batas & asumsi:** Target f harus domain g; tidak menukar urutan secara formal.
-- **Keterkaitan:** Bekal B23-05A; dipakai B23-12D.
+- **Keterkaitan:** Alat: B23-05A.; Pemakai: B23-12D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -535,7 +535,7 @@
 - **Rumus & prosedur:** Untuk u=f(m),v=f(n), turunkan inverse(u+v)=m+n dan inverse(ru)=rm.
 - **Contoh & latihan:** Peta Z→2Z,n↦2n adalah iso Z-modul walau bukan peta onto Z.
 - **Batas & asumsi:** Codomain2Z penting; inverse pada2Z bukan pembagian bebas di Z.
-- **Keterkaitan:** Alat B23-05A,B23-05B; dipakai B23-09C.
+- **Keterkaitan:** Alat: B23-05A,B23-05B.; Pemakai: B23-09C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -554,7 +554,7 @@
 - **Rumus & prosedur:** Cek rf tetap linear menggunakan rs=sr, lalu hukum modul pointwise.
 - **Contoh & latihan:** Hom_Z(Z,Z) ditentukan satu integer f(1).
 - **Batas & asumsi:** R komutatif diperlukan untuk aksi pointwise ini; functor turunan ditunda Buku26.
-- **Keterkaitan:** Alat B23-05A; dipakai universal basis B23-12C.
+- **Keterkaitan:** Alat: B23-05A.; Pemakai: B23-12C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -582,7 +582,7 @@
 - **Rumus & prosedur:** Petakan m−n dan rm; gunakan f0=0.
 - **Contoh & latihan:** Untuk f:Z²→Z,(a,b)↦2a+3b, kernel=Z(3,−2).
 - **Batas & asumsi:** Tidak menaruh kernel di target; quotient hanya setelah konstruksi Bab7.
-- **Keterkaitan:** Alat B23-05A,B23-05B dan B23-03D; dipakai relasi B23-16A.
+- **Keterkaitan:** Alat: B23-05A,B23-05B dan B23-03D.; Pemakai: B23-16A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -601,7 +601,7 @@
 - **Rumus & prosedur:** f(m)−f(n)=f(m−n),r f(m)=f(rm).
 - **Contoh & latihan:** Untuk f(a,b)=4a+6b, image2Z bukan seluruh Z.
 - **Batas & asumsi:** Tidak mengasumsikan surjektif; ring skalar sama.
-- **Keterkaitan:** Alat B23-05A,B23-05B; dipakai quotient presentasi B23-17A.
+- **Keterkaitan:** Alat: B23-05A,B23-05B.; Pemakai: B23-17A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -620,7 +620,7 @@
 - **Rumus & prosedur:** Jika f(m)=f(n), m−n∈ker f; arah balik gunakan f0=0.
 - **Contoh & latihan:** Kali2 pada Z injektif; kali2 pada Z6 tidak, kernel{[0],[3]}.
 - **Batas & asumsi:** Tidak membutuhkan finite atau bebas.
-- **Keterkaitan:** Memakai B23-06A dan B23-05B; dipakai B23-13C.
+- **Keterkaitan:** Alat: B23-06A dan B23-05B.; Pemakai: B23-13C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -639,7 +639,7 @@
 - **Rumus & prosedur:** Buktikan kedua containment memakai selisih; bila n di luar image, fiber kosong.
 - **Contoh & latihan:** 2a+3b=1 di Z²: (a,b)=(−1,1)+t(3,−2).
 - **Batas & asumsi:** Inverse-image bukan inverse peta; t∈Z.
-- **Keterkaitan:** Alat B23-06A,B23-06B dan B23-03E; dipakai tugas relasi B23-16C.
+- **Keterkaitan:** Alat: B23-06A,B23-06B dan B23-03E.; Pemakai: B23-16C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -658,7 +658,7 @@
 - **Rumus & prosedur:** Nyatakan formula kelas; tunda proof well-defined dan hukum modul sampai B23-07C, lalu lengkapi proof pada B23-07E.
 - **Contoh & latihan:** Z²/Z(3,−2)≅Z untuk f(a,b)=2a+3b, onto karena−2+3=1.
 - **Batas & asumsi:** Pernyataan orientasi; belum dipakai sebagai theorem terbukti sebelum B23-07E.
-- **Keterkaitan:** Alat B23-06A,B23-06B dan B23-07C; dipakai cyclic B23-09C.
+- **Keterkaitan:** Alat: B23-06A,B23-06B.; Pemakai: tidak dinyatakan.; Orientasi: bukti lengkap menyusul di B23-07C dan B23-07E.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -686,7 +686,7 @@
 - **Rumus & prosedur:** Gunakan koset grup tambah Buku12, bukan definisi quotient ring.
 - **Contoh & latihan:** Dalam Z²/(2Z×3Z), bandingkan(1,1) dan(3,4).
 - **Batas & asumsi:** M/N set kelas; belum mengasumsikan product dua kelas.
-- **Keterkaitan:** Alat koset Buku12 dan B23-03A; dipakai B23-07B.
+- **Keterkaitan:** Alat: koset Buku12 dan B23-03A.; Pemakai: B23-07B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -705,7 +705,7 @@
 - **Rumus & prosedur:** Terapkan equality kelas pada hasil; sebut tepat syarat yang dipakai.
 - **Contoh & latihan:** Uji r=3 dan dua wakil contoh A.
 - **Batas & asumsi:** R-action harus mempertahankan N; subgroup aditif saja tidak cukup.
-- **Keterkaitan:** Memakai B23-07A dan B23-01B; dipakai B23-07C.
+- **Keterkaitan:** Alat: B23-07A dan B23-01B.; Pemakai: B23-07C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -724,7 +724,7 @@
 - **Rumus & prosedur:** Tulis kedua sisi sebagai kelas lalu wariskan aksioma M.
 - **Contoh & latihan:** Lengkapi proof(r+s)[m]=r[m]+s[m] sebagai latihan.
 - **Batas & asumsi:** N submodul; tambah quotient dari grup Buku12.
-- **Keterkaitan:** Alat B23-07B dan B23-01; dipakai theorem B23-06E.
+- **Keterkaitan:** Alat: B23-07B dan B23-01A,B23-01B,B23-01C,B23-01D,B23-01E.; Pemakai: B23-07E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -743,7 +743,7 @@
 - **Rumus & prosedur:** Perlu: petakan n+N=0; cukup: petakan selisih wakil; uniqueness karena π onto.
 - **Contoh & latihan:** Reduksi Z→Z3 turun melalui Z/6Z tetapi tidak Z/4Z.
 - **Batas & asumsi:** g linear; inclusion N⊆ker g tidak dibalik.
-- **Keterkaitan:** Alat B23-06A dan B23-07A–C; dipakai presentasi B23-16D.
+- **Keterkaitan:** Alat: B23-06A dan B23-07A,B23-07B,B23-07C.; Pemakai: B23-16D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Rumus & prosedur:** Selisih wakil di kernel memberi equality; tambah dan scalar diwarisi; onto image langsung dan kernel kelas nol. Uji inverse linear memakai B23-05D.
 - **Contoh & latihan:** Terapkan pada f(a,b)=2a+3b; sebagai extreme, identity memberi M/0≅M dan peta nol memberi M/M=0.
 - **Batas & asumsi:** Quotient modul sudah dibangun A–C; bukan theorem ring dua operasi.
-- **Keterkaitan:** Menyelesaikan pernyataan B23-06E memakai B23-07C,B23-06C; dipakai B23-09C dan B23-16B.
+- **Keterkaitan:** Alat: B23-06E,B23-07C,B23-06C, B23-03C.; Pemakai: B23-09C, B23-16B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -790,7 +790,7 @@
 - **Rumus & prosedur:** Buktikan kumpulan kombinasi submodul pemuat S; setiap submodul pemuat S memuat semua jumlah itu.
 - **Contoh & latihan:** Dalam Z, span{4,6}=2Z.
 - **Batas & asumsi:** Tidak mengizinkan jumlah infinite tanpa struktur tambahan.
-- **Keterkaitan:** Alat B23-04A,B23-03A; dipakai B23-08B.
+- **Keterkaitan:** Alat: B23-04A,B23-03A.; Pemakai: B23-08B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -809,7 +809,7 @@
 - **Rumus & prosedur:** Periksa linear lalu cocokkan image dengan definisi span.
 - **Contoh & latihan:** Untuk Z6, m1=[2],m2=[3] generate karena−[2]+[3]=[1].
 - **Batas & asumsi:** Generator dapat redundant dan memiliki relasi.
-- **Keterkaitan:** Alat B23-08A dan B23-06B; dipakai B23-16A.
+- **Keterkaitan:** Alat: B23-08A dan B23-06B.; Pemakai: B23-16A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -828,7 +828,7 @@
 - **Rumus & prosedur:** Gunakan minimalitas span dua arah.
 - **Contoh & latihan:** Dalam Z², e1,e2 dan e1,e2,e1+e2 generate modul sama.
 - **Batas & asumsi:** Tidak menyimpulkan semua generating sets dapat dipangkas menjadi basis.
-- **Keterkaitan:** Alat B23-08A; dipakai relasi tambahan B23-17D.
+- **Keterkaitan:** Alat: B23-08A.; Pemakai: B23-17D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -847,7 +847,7 @@
 - **Rumus & prosedur:** 1=−2+3 membuktikan spanning;2 saja dan3 saja tidak menghasilkan1. Bandingkan{1} dengan ukuran lebih kecil.
 - **Contoh & latihan:** Jelaskan mengapa ini bukan contradiction minimality inclusion.
 - **Batas & asumsi:** R=Z; hubungan dengan basis baru diuji B23-14A setelah definisi B23-11A.
-- **Keterkaitan:** Alat B23-08A; dipakai perbandingan basis B23-14A.
+- **Keterkaitan:** Alat: B23-08A.; Pemakai: B23-14A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -866,7 +866,7 @@
 - **Rumus & prosedur:** Ambil wakil arbitrary lalu petakan ekspansi linear.
 - **Contoh & latihan:** Quotient Z²/(2Z×3Z) dibangkitkan dua kelas standar.
 - **Batas & asumsi:** Tidak mengklaim submodul dari finite generated selalu finite generated tanpa syarat ring.
-- **Keterkaitan:** Alat B23-07D dan B23-08B; dipakai presentasi B23-17A.
+- **Keterkaitan:** Alat: B23-07D dan B23-08B.; Pemakai: B23-17A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -885,7 +885,7 @@
 - **Rumus & prosedur:** Abaikan polynomial nol; pilih x^(d+1) di luar span.
 - **Contoh & latihan:** Bandingkan k[x] sebagai k[x]-modul yang dibangkitkan1.
 - **Batas & asumsi:** k field; koefisien skalar k tidak boleh diam-diam menjadi k[x].
-- **Keterkaitan:** Alat B23-08A dan polynomial Buku17; menyiapkan pergantian skalar B23-18E.
+- **Keterkaitan:** Alat: B23-08A dan polynomial Buku17.; Pemakai: B23-18E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -913,7 +913,7 @@
 - **Rumus & prosedur:** Periksa image map r↦rm.
 - **Contoh & latihan:** Z6 cyclic sebagai Z-modul; apakah Z² cyclic?
 - **Batas & asumsi:** Tidak menyamakan cyclic module dengan grup cyclic bila R bukan Z.
-- **Keterkaitan:** Alat B23-08B dan B23-02A; dipakai B23-09B.
+- **Keterkaitan:** Alat: B23-08B dan B23-02A.; Pemakai: B23-09B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -932,7 +932,7 @@
 - **Rumus & prosedur:** Periksa selisih dan multiplier; gunakan kompatibilitas aksi.
 - **Contoh & latihan:** Untuk m=[2]∈Z6, Ann_Z(m)=3Z.
 - **Batas & asumsi:** Annihilator berada di ring skalar, bukan di M.
-- **Keterkaitan:** Alat B23-06A,B23-01D; dipakai B23-09C dan B23-10A.
+- **Keterkaitan:** Alat: B23-06A,B23-01D, B23-09A.; Pemakai: B23-09C, B23-10A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -951,7 +951,7 @@
 - **Rumus & prosedur:** Terapkan B23-07E ke r↦rm; sebut codomain Rm, bukan selalu M.
 - **Contoh & latihan:** Z/3Z≅Z[2]⊆Z6 melalui[k]↦[2k].
 - **Batas & asumsi:** Tidak menyatakan ini isomorfisme ring bila Rm hanya modul.
-- **Keterkaitan:** Alat B23-09B dan B23-07E; dipakai presentasi B23-17B.
+- **Keterkaitan:** Alat: B23-09B dan B23-07E, B23-05D.; Pemakai: B23-17B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -970,7 +970,7 @@
 - **Rumus & prosedur:** Periksa kernel dua map r↦r·m; gunakan criterion injektif.
 - **Contoh & latihan:** Bandingkan keduanya cyclic; sifat bebas ditunda B23-11A dan B23-14B.
 - **Batas & asumsi:** Tidak mengubah ring skalar Z menjadi Z6; belum memakai definisi basis.
-- **Keterkaitan:** Alat B23-09C dan B23-06C; dipakai B23-14B.
+- **Keterkaitan:** Alat: B23-09C dan B23-06C.; Pemakai: B23-14B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -989,7 +989,7 @@
 - **Rumus & prosedur:** Iso linear menjaga persamaan2m=0; gunakan perbedaan untuk menolak iso.
 - **Contoh & latihan:** Keduanya punya4 anggota; latihan nyatakan generator masing-masing.
 - **Batas & asumsi:** Tidak mengulang klasifikasi grup abelian Buku16; fokus invariant modul.
-- **Keterkaitan:** Alat B23-05D dan B23-09D; uji mandiri klaim ukuran cukup.
+- **Keterkaitan:** Alat: B23-05D dan B23-09D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri klaim ukuran cukup.
 
 </details>
 
@@ -1017,7 +1017,7 @@
 - **Rumus & prosedur:** Jika r membunuh semua generator, distribusikan ke tiap kombinasi.
 - **Contoh & latihan:** M=Z2⊕Z3 atas Z mempunyai Ann(M)=6Z.
 - **Batas & asumsi:** Kuantor scalar yang sama membunuh seluruh M; berbeda dari tiap unsur punya scalar berbeda.
-- **Keterkaitan:** Alat B23-09B,B23-08A; dipakai B23-10B.
+- **Keterkaitan:** Alat: B23-09B,B23-08A.; Pemakai: B23-10B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1036,7 +1036,7 @@
 - **Rumus & prosedur:** Bandingkan(r+i)m dengan rm; verifikasi hukum aksi quotient.
 - **Contoh & latihan:** Z6 menjadi modul Z/6Z, tetapi bukan modul Z/4Z lewat aksi integer yang sama.
 - **Batas & asumsi:** I ideal R; bukan quotient M/N.
-- **Keterkaitan:** Alat B23-10A dan quotient ring Buku18; dipakai B23-18E.
+- **Keterkaitan:** Alat: B23-10A dan quotient ring Buku18.; Pemakai: B23-18E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1055,7 +1055,7 @@
 - **Rumus & prosedur:** Jika rm=0,sn=0, maka rs membunuh m−n dan rs≠0; aksi lain commute.
 - **Contoh & latihan:** Pada Z⊕Z6, torsion=0⊕Z6.
 - **Batas & asumsi:** Domain penting; tidak mendefinisikan torsion tanpa pagar pada ring nol-pembagi.
-- **Keterkaitan:** Alat B23-01D,B23-03A dan domain B18-17B; dipakai B23-14C.
+- **Keterkaitan:** Alat: B23-01D,B23-03A dan domain B18-17B.; Pemakai: B23-14C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1074,7 +1074,7 @@
 - **Rumus & prosedur:** Setiap kombinasi integer daftar tetap di(1/D)Z, tetapi1/(2D) tidak.
 - **Contoh & latihan:** Bandingkan dengan Z dan2Z yang finite generated.
 - **Batas & asumsi:** R=Z; nonfreeness Q dibuktikan setelah definisi basis pada B23-14D.
-- **Keterkaitan:** Alat B23-10C,B23-08A; dipakai B23-14D.
+- **Keterkaitan:** Alat: B23-10C,B23-08A.; Pemakai: B23-14D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1093,7 +1093,7 @@
 - **Rumus & prosedur:** Hitung Ann(Z⊕Z2)=Ann(Z)∩Ann(Z2)=0 tetapi(0,[1]) punya torsion.
 - **Contoh & latihan:** Jelaskan mengapa faithful tidak sama dengan torsion-free.
 - **Batas & asumsi:** Istilah faithful untuk modul, bukan aksi grup yang dibuktikan ulang.
-- **Keterkaitan:** Alat B23-10A,B23-10C; latihan mandiri pemisahan kuantor.
+- **Keterkaitan:** Alat: B23-10A,B23-10C.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri pemisahan kuantor.
 
 </details>
 
@@ -1121,7 +1121,7 @@
 - **Rumus & prosedur:** Tunjukkan uniqueness ekuivalen semua relation finite pada B trivial.
 - **Contoh & latihan:** Z² mempunyai basis e1,e2; Z6 gagal basis atas Z.
 - **Batas & asumsi:** Basis infinite tetap hanya ekspansi finite; basis kosong untuk0.
-- **Keterkaitan:** Alat B23-08A; dipakai B23-12A dan B23-14A.
+- **Keterkaitan:** Alat: B23-08A.; Pemakai: B23-12A, B23-14A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1140,7 +1140,7 @@
 - **Rumus & prosedur:** Baca equality koordinat untuk uniqueness.
 - **Contoh & latihan:** Dalam Z³ tulis(2,−1,4)=2e1−e2+4e3.
 - **Batas & asumsi:** R nonnol dan n≥0 finite; basis standar beranggotakan n berbeda untuk n&gt;0.
-- **Keterkaitan:** Alat B23-04E dan B23-11A; dipakai matriks B23-13A.
+- **Keterkaitan:** Alat: B23-04E dan B23-11A.; Pemakai: B23-13A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1159,7 +1159,7 @@
 - **Rumus & prosedur:** Berikan transformasi dan invers dengan integer coefficients.
 - **Contoh & latihan:** Koordinat(3,2) pada basis baru ialah(1,2).
 - **Batas & asumsi:** Atas Z, determinant harus unit±1 untuk basis finite; proof umum matriks B23-13D.
-- **Keterkaitan:** Alat B23-11B dan B23-05D; dipakai B23-13E.
+- **Keterkaitan:** Alat: B23-11B dan B23-05D.; Pemakai: B23-13E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1178,7 +1178,7 @@
 - **Rumus & prosedur:** Terapkan theorem pertama dan criterion kernel.
 - **Contoh & latihan:** 2Z free rank1 atas Z dengan basis2; ideal([2]) dalam Z6 punya Ann nonzero.
 - **Batas & asumsi:** Regular berarti ra=0⇒r=0; tidak menganggap semua ideal free.
-- **Keterkaitan:** Alat B23-09C,B23-06C; dipakai latihan B23-14D.
+- **Keterkaitan:** Alat: B23-02B,B23-09C,B23-06C.; Pemakai: B23-15B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1197,7 +1197,7 @@
 - **Rumus & prosedur:** Untuk R nonnol, nonempty independent set tak mungkin memuat0; ring nol ditangani sebagai degenerasi.
 - **Contoh & latihan:** Bandingkan0 sebagai Z-modul dan R^2 bila R ring nol.
 - **Batas & asumsi:** Rank invariant nanti mensyaratkan R≠0.
-- **Keterkaitan:** Alat B23-11A,B23-01E; menyiapkan B23-15A.
+- **Keterkaitan:** Alat: B23-11A,B23-01E.; Pemakai: B23-15A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1225,7 +1225,7 @@
 - **Rumus & prosedur:** Union dua support finite dan perkalian scalar menjaga finite; setiap a=Σa(s)e_s.
 - **Contoh & latihan:** S=N: tulis vektor dengan entri nonzero pada0 dan3.
 - **Batas & asumsi:** Produk R^S tidak dibatasi support; jangan menyamakan keduanya.
-- **Keterkaitan:** Alat B23-11A dan fungsi; dipakai B23-12B.
+- **Keterkaitan:** Alat: B23-11A dan fungsi.; Pemakai: B23-12B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1244,7 +1244,7 @@
 - **Rumus & prosedur:** Evaluasi equality dua ekspansi di t arbitrary.
 - **Contoh & latihan:** Latihan: ekspansi e_2−3e_5 pada indeks integer nonnegatif.
 - **Batas & asumsi:** Jika R nonnol, delta berbeda dan nonzero; kasus R=0 tak dipakai untuk cardinality basis.
-- **Keterkaitan:** Alat B23-12A,B23-11A; dipakai B23-12C.
+- **Keterkaitan:** Alat: B23-12A,B23-11A.; Pemakai: B23-12C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1260,10 +1260,10 @@
 - **Tujuan:** Pembaca mampu membuktikan setiap pilihan b_s∈M menentukan tepat satu map linear R^(S)→M.
 - **Poin bahasan:** • Data pada basis; • Jumlah finite; • Linear; • Uniqueness
 - **Definisi & notasi:** F(a)=Σ_(s∈support a)a(s)b_s.
-- **Rumus & prosedur:** Periksa linear pada union support; map lain harus memberi ekspansi sama.
+- **Rumus & prosedur:** Periksa linear pada union support; map lain harus memberi ekspansi sama. Dengan struktur Hom pada B23-05E, nyatakan pula bijeksi penentuan citra basis Hom_R(R^(S),M)≅M^S sebagai kamus data, tanpa teori functor.
 - **Contoh & latihan:** Dari Z² ke Z6, tetapkan e1↦[2],e2↦[3].
 - **Batas & asumsi:** b_s arbitrary; tidak menuntut pilihan ini independent atau spanning.
-- **Keterkaitan:** Alat B23-12B,B23-05A; dipakai relasi B23-16D.
+- **Keterkaitan:** Alat: B23-12B,B23-05A, B23-05E.; Pemakai: B23-16D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1282,7 +1282,7 @@
 - **Rumus & prosedur:** Definisikan g(Σr_i e_i)=Σr_i n_i; buktikan pg=f.
 - **Contoh & latihan:** f:Z→Z6,1↦[2], p:Z→Z6; pilih g(1)=2 atau8.
 - **Batas & asumsi:** F finite free di unit ini; tidak mengklaim lift unik atau quotient split umum.
-- **Keterkaitan:** Alat B23-12C dan B23-05C; dipakai pergantian presentasi B23-17E.
+- **Keterkaitan:** Alat: B23-12C dan B23-05C.; Pemakai: tidak dinyatakan.; Orientasi: orientasi perbandingan dengan perubahan data presentasi B23-17E, bukan alat proof operasi invertibel.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1301,7 +1301,7 @@
 - **Rumus & prosedur:** Gunakan sifat universal kemudian preimage e_m untuk setiap m.
 - **Contoh & latihan:** Untuk Z6, bebas dengan enam label menuju Z6 tetapi banyak relation.
 - **Batas & asumsi:** Tidak menyatakan M free; onto bukan inverse.
-- **Keterkaitan:** Alat B23-12C,B23-01E; dipakai presentasi B23-16A.
+- **Keterkaitan:** Alat: B23-12C,B23-01E.; Pemakai: B23-16A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1320,7 +1320,7 @@
 - **Rumus & prosedur:** Setiap kombinasi finite delta punya support finite; vektor semua1 tidak.
 - **Contoh & latihan:** Latihan: jelaskan mengapa untuk S finite dua konstruksi sama.
 - **Batas & asumsi:** R nonnol; tidak menyimpulkan product infinite tidak pernah free dengan basis lain.
-- **Keterkaitan:** Alat B23-12A; uji mandiri batas basis delta.
+- **Keterkaitan:** Alat: B23-12A.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri batas basis delta.
 
 </details>
 
@@ -1339,7 +1339,7 @@
 - **Rumus & prosedur:** Angkat m untuk spanning; tarik relation lewat f⁻¹ untuk uniqueness.
 - **Contoh & latihan:** Transport basis1 Z ke basis2 dari2Z melalui n↦2n.
 - **Batas & asumsi:** f harus iso; map onto saja tidak cukup.
-- **Keterkaitan:** Alat B23-05D,B23-11A; dipakai B23-15A.
+- **Keterkaitan:** Alat: B23-05D,B23-11A.; Pemakai: B23-15A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1367,7 +1367,7 @@
 - **Rumus & prosedur:** Turunkan dari f(Σv_j e_j)=Σv_j f(e_j).
 - **Contoh & latihan:** f:Z²→Z³ dengan e1↦(1,0,2),e2↦(0,3,1).
 - **Batas & asumsi:** Tidak mengulang perkalian matriks Buku08; konvensi kolom wajib.
-- **Keterkaitan:** Alat B23-12C dan B23-11B; dipakai B23-13B.
+- **Keterkaitan:** Alat: B23-12C dan B23-11B, B23-04D.; Pemakai: B23-13B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1386,7 +1386,7 @@
 - **Rumus & prosedur:** Evaluasi gf(e_j), bandingkan kolom product.
 - **Contoh & latihan:** A=[1,2], B=[3;4]; hitung BA dan AB lalu bedakan domainnya.
 - **Batas & asumsi:** Ukuran cocok; jangan menukar urutan komposisi.
-- **Keterkaitan:** Alat B23-05C,B23-13A; dipakai B23-17E.
+- **Keterkaitan:** Alat: B23-05C,B23-13A.; Pemakai: B23-17E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1405,7 +1405,7 @@
 - **Rumus & prosedur:** Baca definisi map matriks; jangan membagi pivot nonunit.
 - **Contoh & latihan:** A=[2,3] atas Z: kernel Z(3,−2), image Z.
 - **Batas & asumsi:** Alat divisi integer dipakai, bukan eliminasi Q yang mengubah ring.
-- **Keterkaitan:** Memakai B23-06A,B23-08A dan B23-13A; dipakai B23-16C.
+- **Keterkaitan:** Alat: B23-06A,B23-08A dan B23-13A, B23-03D, B23-06C.; Pemakai: B23-16C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1424,7 +1424,7 @@
 - **Rumus & prosedur:** Jika AB=I, determinant product1; arah balik gunakan formula.
 - **Contoh & latihan:** diag(2,1) noninvertibel atas Z tetapi invertibel atas Q.
 - **Batas & asumsi:** R komutatif ber-1; n positif finite; adjugate dari Buku08.
-- **Keterkaitan:** Alat B23-05D dan determinant Buku08; dipakai B23-13E.
+- **Keterkaitan:** Alat: B23-05D dan determinant Buku08.; Pemakai: B23-13E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1443,7 +1443,7 @@
 - **Rumus & prosedur:** Hitung koordinat preimage(1,0) dan tolak integer solution; tunjukkan kolom basis image.
 - **Contoh & latihan:** Latihan bandingkan basis Z² dari B23-11C.
 - **Batas & asumsi:** Tidak menganggap injektif endomorphism finite rank otomatis onto atas Z.
-- **Keterkaitan:** Alat B23-13C,B23-13D dan B23-06C; uji mandiri transfer intuisi field.
+- **Keterkaitan:** Alat: B23-13C,B23-13D dan B23-06C, B23-11C.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri transfer intuisi field.
 
 </details>
 
@@ -1471,7 +1471,7 @@
 - **Rumus & prosedur:** Bedakan relation formal dengan equality dua generating sets.
 - **Contoh & latihan:** {2} independent di Z, {2,3} dependent.
 - **Batas & asumsi:** Independen tidak berarti spanning; modul belum tentu punya basis.
-- **Keterkaitan:** Alat B23-11A; dipakai B23-14B.
+- **Keterkaitan:** Alat: B23-11A, B23-02C, B23-08D.; Pemakai: B23-14B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1490,7 +1490,7 @@
 - **Rumus & prosedur:** Ekspansi m pada basis; tiap r a_i=0 memaksa a_i=0.
 - **Contoh & latihan:** Z⊕Z6 bukan free atas Z karena(0,[1]) torsion nonzero.
 - **Batas & asumsi:** Domain wajib; Z6 free atas dirinya namun mempunyai torsion menurut definisi yang tidak dipakai di ring nol-pembagi.
-- **Keterkaitan:** Alat B23-10C,B23-11A; dipakai B23-18D.
+- **Keterkaitan:** Alat: B23-10C,B23-11A, B23-09D, B23-14A.; Pemakai: B23-18D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1509,7 +1509,7 @@
 - **Rumus & prosedur:** Gunakan definisi tanpa memilih basis N.
 - **Contoh & latihan:** 2Z torsion-free karena subgroup Z; tidak perlu membagi2.
 - **Batas & asumsi:** R domain; tidak menyimpulkan semua submodul free untuk ring arbitrary.
-- **Keterkaitan:** Alat B23-10C dan B23-03A; dipakai B23-14D.
+- **Keterkaitan:** Alat: B23-10C dan B23-03A.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri pewarisan torsion-free.
 
 </details>
 
@@ -1528,7 +1528,7 @@
 - **Rumus & prosedur:** Jika basis ada, independensi memaksa paling satu anggota; nol anggota tidak generate Q dan satu anggota q tidak mencapai q/2. Gunakan B23-10D atau langsung denominator untuk menolak cyclic.
 - **Contoh & latihan:** Bandingkan Z free dengan Q torsion-free nonfree.
 - **Batas & asumsi:** R=Z domain; bukan klasifikasi finite modules atas PID atau criterion rank fraction field.
-- **Keterkaitan:** Alat B23-10D,B23-11A,B23-14A; dipakai B23-15E.
+- **Keterkaitan:** Alat: B23-10D,B23-11A,B23-14A.; Pemakai: B23-15E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1547,18 +1547,18 @@
 - **Rumus & prosedur:** Bandingkan domain koefisien tiap relation.
 - **Contoh & latihan:** Latihan: {1,√2} di Q(√2) atas Q dan atas Q(√2).
 - **Batas & asumsi:** Fakta real/kompleks dari Buku10; bukan teori ekstensi baru.
-- **Keterkaitan:** Alat B23-02C,B23-14A; menyiapkan B23-18E.
+- **Keterkaitan:** Alat: B23-02C,B23-14A.; Pemakai: B23-18E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
 </details>
 
 <details>
-<summary><strong>Bab 15: Rank finite free dan batasnya</strong></summary>
+<summary><strong>Bab 15: Rank finite free melalui maximal ideal yang tersedia</strong></summary>
 
-**Catatan:** Banyak unsur basis finite menjadi invariant pada ring komutatif nonnol; istilah rank tidak dipaksakan ke semua modul.
+**Catatan:** Rute bukti membandingkan basis melalui satu maximal ideal yang diasumsikan tersedia; tidak membuktikan existence untuk semua ring nonnol.
 
-**Batas Bab:** R komutatif ber-1 nonnol; hanya free finite yang diberi rank di bab ini.
+**Batas Bab:** R komutatif ber-1 nonnol dengan maximal ideal p yang diberikan atau diketahui eksplisit; contoh Z dengan p=2Z. Keberadaan untuk ring nonnol arbitrary memerlukan lemma Zorn di luar cakupan.
 
 <details>
 <summary><strong>A. Membandingkan dua basis finite</strong></summary>
@@ -1569,13 +1569,13 @@
 **Catatan:** Ring nol dikeluarkan dari invariant ini.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan R^m≅R^n memaksa m=n melalui quotient oleh maximal ideal.
+- **Tujuan:** Pembaca mampu membuktikan R^m≅R^n memaksa m=n untuk R yang dilengkapi maximal ideal p melalui quotient koordinat.
 - **Poin bahasan:** • Maximal ideal; • Quotient koordinat; • Dimensi field
-- **Definisi & notasi:** Pilih maximal ideal p; (R^m)/pR^m≅(R/p)^m.
-- **Rumus & prosedur:** Iso membawa pR^m ke pR^n karena linear dan inverse; turun ke iso vector space lalu gunakan dimensi.
+- **Definisi & notasi:** Diberikan maximal ideal p⊊R; (R^m)/pR^m≅(R/p)^m, dengan R/p field menurut B18-18B.
+- **Rumus & prosedur:** Iso linear dan inversnya membawa pR^m tepat ke pR^n; turunkan iso quotient lalu gunakan dimensi finite ruang vektor. Maximal ideal p merupakan data hipotesis, bukan hasil existence yang diambil dari Buku18.
 - **Contoh & latihan:** Di Z pilih p=2Z; bandingkan Z² dan Z³ modulo2.
-- **Batas & asumsi:** Keberadaan maximal untuk ring nonnol dipakai dari teori ring; tidak membuktikan Zorn atau scalar extension tensor.
-- **Keterkaitan:** Alat B23-12G,B23-07C dan maximal Buku18; dipakai B23-15B.
+- **Batas & asumsi:** R komutatif ber-1 nonnol dengan maximal ideal p yang tersedia. Bukti memakai maximal ideal; existence untuk setiap ring nonnol arbitrary memerlukan lemma Zorn di luar cakupan. B18-18B hanya memberi criterion quotient field bila p sudah maximal.
+- **Keterkaitan:** Alat: B23-12G,B23-07C dan B18-18B untuk quotient oleh ideal yang sudah maximal, B23-11E.; Pemakai: B23-15B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1590,11 +1590,11 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu menetapkan rank F sebagai banyak basis finite setelah invarians dibuktikan.
 - **Poin bahasan:** • Keberadaan basis finite; • Invariansi; • Rank nol
-- **Definisi & notasi:** Jika F≅R^n,n finite, rank_R F=n untuk R nonnol.
+- **Definisi & notasi:** Untuk R dengan maximal ideal p yang tersedia, F≅R^n dengan n finite mempunyai rank_R F=n, invariant melalui B23-15A.
 - **Rumus & prosedur:** Rujuk equality n dari A; sebut rank0 hanya modul0.
 - **Contoh & latihan:** rank_Z(2Z)=1 dan rank_Z(Z²)=2.
-- **Batas & asumsi:** Tidak memberi rank=jumlah generator minimal untuk semua module.
-- **Keterkaitan:** Alat B23-15A,B23-11D; dipakai presentasi B23-17C.
+- **Batas & asumsi:** Konteks R komutatif ber-1 nonnol dengan maximal ideal yang tersedia; tidak memberi rank=jumlah generator minimal untuk modul arbitrary atau mengimpor existence umum.
+- **Keterkaitan:** Alat: B23-15A,B23-11D.; Pemakai: B23-15C, B23-15D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1612,8 +1612,8 @@
 - **Definisi & notasi:** Jika F≅R^m,G≅R^n maka F⊕G≅R^(m+n).
 - **Rumus & prosedur:** Gabungkan basis terangkat melalui inklusi; gunakan uniqueness tiap koordinat.
 - **Contoh & latihan:** Z²⊕2Z free rank3.
-- **Batas & asumsi:** R nonnol dan kedua modul finite free; tidak memakai rank untuk quotient nonfree.
-- **Keterkaitan:** Alat B23-04D,B23-11A dan B23-15B; latihan mandiri rank.
+- **Batas & asumsi:** R nonnol dan kedua modul finite free; tidak memakai rank untuk quotient nonfree. Konvensi rank dari B23-15B hanya dipakai untuk R dengan maximal ideal yang tersedia.
+- **Keterkaitan:** Alat: B23-04D,B23-11A dan B23-15B.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri rank.
 
 </details>
 
@@ -1631,8 +1631,8 @@
 - **Definisi & notasi:** Rank menghitung basis, bukan semua generating sets.
 - **Rumus & prosedur:** Tulis relation m3−m1−m2=0 dan identifikasi basis dua unsur.
 - **Contoh & latihan:** Bandingkan dengan Z6 satu generator tetapi bukan free Z-modul.
-- **Batas & asumsi:** Tidak menetapkan rank Z6 dengan definisi bab ini.
-- **Keterkaitan:** Alat B23-08C,B23-09D,B23-15B; dipakai B23-17D.
+- **Batas & asumsi:** Tidak menetapkan rank Z6 dengan definisi bab ini. Konvensi rank dari B23-15B hanya dipakai untuk R dengan maximal ideal yang tersedia.
+- **Keterkaitan:** Alat: B23-08C,B23-09D,B23-15B.; Pemakai: B23-17D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1651,7 +1651,7 @@
 - **Rumus & prosedur:** Rujuk bukti B23-14D, bukan mengulang denominator argument.
 - **Contoh & latihan:** Latihan bandingkan C atas R dan atas C.
 - **Batas & asumsi:** Tidak mendefinisikan rank melalui fraction field pada modul general; itu pengayaan di luar bab.
-- **Keterkaitan:** Alat B23-14D,B23-14E; uji mandiri notasi scalar.
+- **Keterkaitan:** Alat: B23-14D,B23-14E, B23-03B.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri notasi scalar.
 
 </details>
 
@@ -1678,8 +1678,8 @@
 - **Definisi & notasi:** Rel(m1,…,mn)={(ri):Σri mi=0}.
 - **Rumus & prosedur:** Bangun map kombinasi lalu pakai kernel submodul.
 - **Contoh & latihan:** Pada Z6 dengan generator[1], Rel=6Z.
-- **Batas & asumsi:** Generator boleh redundant; relation nol selalu ada.
-- **Keterkaitan:** Alat B23-08B,B23-06A; dipakai B23-16B.
+- **Batas & asumsi:** Generator boleh redundant; relation nol selalu ada. B23-12E memberi penutup bebas R^(M) untuk setiap modul; R^n di unit ini hanya kasus finite generating set.
+- **Keterkaitan:** Alat: B23-08B,B23-06A, B23-12E.; Pemakai: B23-16B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1697,8 +1697,8 @@
 - **Definisi & notasi:** [r]↦Σri mi memberi iso quotient ke M.
 - **Rumus & prosedur:** Gunakan B23-07E dan sebut mengapa target penuh M.
 - **Contoh & latihan:** Generator[1] Z6 memberi Z/6Z; generator e1,e2 Z² memberi kernel0.
-- **Batas & asumsi:** Tidak mengasumsikan relation finitely generated.
-- **Keterkaitan:** Alat B23-16A,B23-08B; dipakai presentasi B23-17A.
+- **Batas & asumsi:** Tidak mengasumsikan relation finitely generated. Untuk modul arbitrary gunakan penutup bebas berindeks himpunan dari B23-12E, bukan mengasumsikan generator finite.
+- **Keterkaitan:** Alat: B23-16A,B23-08B, B23-07E.; Pemakai: B23-17A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1714,10 +1714,10 @@
 - **Tujuan:** Pembaca mampu menghitung semua relation pada generator2,3 dari Z.
 - **Poin bahasan:** • Persamaan homogen; • Parametrisasi integer; • Kernel cyclic
 - **Definisi & notasi:** Rel(2,3)=Z(3,−2).
-- **Rumus & prosedur:** Dari2a=−3b gunakan coprimality untuk a=3t,b=−2t.
+- **Rumus & prosedur:** Dari2a=−3b gunakan coprimality untuk a=3t,b=−2t. Hubungkan kernel ini dengan fiber homogen B23-06D; solusi nonhomogen memakai translasi oleh satu solusi.
 - **Contoh & latihan:** Tuliskan Z²/Z(3,−2)≅Z tanpa mengulang proof theorem pertama.
 - **Batas & asumsi:** Prasyarat divisibility integer; bukan Smith normal form umum.
-- **Keterkaitan:** Alat B23-03D,B23-16B; dipakai B23-17D.
+- **Keterkaitan:** Alat: B23-03D,B23-16B, B23-06D, B23-13C.; Pemakai: B23-17D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1736,7 +1736,7 @@
 - **Rumus & prosedur:** Bangun F lewat B23-12C; turunkan melalui quotient jika dan hanya jika inclusion benar.
 - **Contoh & latihan:** Map Z6→Z8,[1]↦[a] sah iff6a=0 mod8, jadi a=0 atau4.
 - **Batas & asumsi:** R sama pada semua map; jangan menuntut hanya satu relation bila belum menghasilkan seluruh kernel.
-- **Keterkaitan:** Alat B23-07D,B23-16B; dipakai B23-17F.
+- **Keterkaitan:** Alat: B23-07D,B23-16B, B23-12C.; Pemakai: B23-17F.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1755,7 +1755,7 @@
 - **Rumus & prosedur:** Bandingkan wakil0 dan6 dari kelas0 domain setelah diberi citra.
 - **Contoh & latihan:** Latihan jelaskan mengapa citra[4] justru sah.
 - **Batas & asumsi:** Tidak membuktikan map lewat satu contoh input berhasil.
-- **Keterkaitan:** Alat B23-16D; menutup Bab dengan uji mandiri relasi.
+- **Keterkaitan:** Alat: B23-16D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab dengan uji mandiri relasi.
 
 </details>
 
@@ -1780,10 +1780,10 @@
 - **Tujuan:** Pembaca mampu menyatakan M=R^n/im A dari kolom A yang membangkitkan relation.
 - **Poin bahasan:** • Generator standar; • Kolom relation; • Quotient
 - **Definisi & notasi:** A:R^m→R^n; coker A=R^n/im A sebagai modul.
-- **Rumus & prosedur:** Periksa im A submodul; definisikan quotient dan makna tiap kolom.
+- **Rumus & prosedur:** Periksa im A submodul; definisikan quotient dan makna tiap kolom. Dahului kasus finite dengan B23-12E: setiap M adalah quotient R^(S)/K untuk suatu himpunan S dan submodul K; S dan generator K tidak harus finite. Matriks finite memodelkan kasus kedua data finite.
 - **Contoh & latihan:** A=diag(2,3) atas Z memberi dua generator dengan relation2e1,3e2.
-- **Batas & asumsi:** Nama cokernel hanya quotient; teori urutan eksak umum Buku26.
-- **Keterkaitan:** Alat B23-06B,B23-16B; dipakai B23-17B.
+- **Batas & asumsi:** Nama cokernel hanya quotient; teori urutan eksak umum Buku26. Presentasi umum boleh berindeks infinite melalui B23-12E; presentasi finite bukan syarat semua modul mempunyai penutup bebas.
+- **Keterkaitan:** Alat: B23-12E,B23-06B,B23-16B, B23-08E.; Pemakai: B23-17B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1802,7 +1802,7 @@
 - **Rumus & prosedur:** Kurangi kolom relation untuk existence; equality wakil memaksa selisih kelipatan2 dan3.
 - **Contoh & latihan:** Daftarkan enam pasangan; buktikan peta ke Z2⊕Z3 iso Z-modul.
 - **Batas & asumsi:** Aksi scalar integer; ukuran enam bukan rank free.
-- **Keterkaitan:** Alat B23-17A,B23-07A dan B23-09C; uji mandiri pembacaan presentasi.
+- **Keterkaitan:** Alat: B23-17A,B23-07A dan B23-09C.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri pembacaan presentasi.
 
 </details>
 
@@ -1820,8 +1820,8 @@
 - **Definisi & notasi:** M finitely presented bila M≅R^n/im A dengan m,n finite.
 - **Rumus & prosedur:** Tunjukkan fp⇒fg; converse tidak diambil tanpa syarat ring.
 - **Contoh & latihan:** Atas R Noetherian converse dibuktikan Buku24; jangan asumsikan untuk R arbitrary.
-- **Batas & asumsi:** Istilah finite module hanya fg; definisi tidak memerlukan R Noetherian.
-- **Keterkaitan:** Alat B23-16B,B23-17A; dipakai B24-04E.
+- **Batas & asumsi:** Istilah finite module hanya fg; definisi tidak memerlukan R Noetherian. Definisi fg/fp dan fp⇒fg ini tidak memakai rank atau existence maximal ideal.
+- **Keterkaitan:** Alat: B23-16B,B23-17A.; Pemakai: B24-04E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1840,7 +1840,7 @@
 - **Rumus & prosedur:** Pakai hasil B23-16C lalu jelaskan jumlah generator data dapat berubah.
 - **Contoh & latihan:** Latihan tambah generator e3=e1+e2 pada Z² dan relation e3−e1−e2.
 - **Batas & asumsi:** Modul disamakan melalui iso, bukan hanya jumlah generator atau kolom.
-- **Keterkaitan:** Alat B23-16C,B23-08C,B23-15D; dipakai B23-17E.
+- **Keterkaitan:** Alat: B23-16C,B23-08C,B23-15D, B23-04B.; Pemakai: B23-17E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1859,7 +1859,7 @@
 - **Rumus & prosedur:** im(AQ)=im A; P membawa im A ke im(PA) sehingga quotient isomorfik.
 - **Contoh & latihan:** Untuk A=diag(2,3), tukar dua baris atau kolom; bedakan efek label.
 - **Batas & asumsi:** Hanya operasi invertibel di R; tidak membagi baris2 pada Z.
-- **Keterkaitan:** Alat B23-13B,B23-13D,B23-07D; latihan mandiri ekuivalensi data.
+- **Keterkaitan:** Alat: B23-13B,B23-13D,B23-07D, B23-17D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri ekuivalensi data.
 
 </details>
 
@@ -1878,7 +1878,7 @@
 - **Rumus & prosedur:** Gunakan criterion map turun; cukup cek generator relation karena linear.
 - **Contoh & latihan:** A=[6],C=[8],B=[4] atas Z: BA=24=3·8; B=[1] gagal.
 - **Batas & asumsi:** Finite matrices hanya deskripsi, tidak memakai homologi/chain maps umum.
-- **Keterkaitan:** Alat B23-16D,B23-17A; menutup Bab sebagai tugas verifikasi relation.
+- **Keterkaitan:** Alat: B23-16D,B23-17A.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab sebagai tugas verifikasi relation.
 
 </details>
 
@@ -1906,7 +1906,7 @@
 - **Rumus & prosedur:** Turunkan(fg)(T)=f(T)g(T) dari konvolusi finite dan komutasi scalar.
 - **Contoh & latihan:** V=k²,T(a,b)=(0,a); hitung x(a,b)=(0,a).
 - **Batas & asumsi:** T k-linear; seluruh polynomial memakai operator sama.
-- **Keterkaitan:** Alat B23-01D dan polynomial Buku17; dipakai B23-18B.
+- **Keterkaitan:** Alat: B23-01D dan polynomial Buku17.; Pemakai: B23-18B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1925,7 +1925,7 @@
 - **Rumus & prosedur:** Map k[x]→V,f↦f(T)e1 punya kernel(x²) karena koefisien0,1 menentukan output.
 - **Contoh & latihan:** Nyatakan V≅k[x]/(x²) sebagai modul, bukan field.
 - **Batas & asumsi:** Nilpotensi T²=0 tidak berarti T=0; k bebas characteristic.
-- **Keterkaitan:** Alat B23-18A,B23-09C; dipakai B23-18C.
+- **Keterkaitan:** Alat: B23-18A,B23-09C.; Pemakai: B23-18C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1944,7 +1944,7 @@
 - **Rumus & prosedur:** Gunakan B23-10A untuk cyclic, kemudian tulis coker[k[x] kali x²].
 - **Contoh & latihan:** Bandingkan dengan operator T=0 yang memerlukan relation x pada tiap generator k.
 - **Batas & asumsi:** Jangan menyatakan dua k-generator selalu satu k[x]-generator untuk T arbitrary.
-- **Keterkaitan:** Alat B23-18B,B23-17A; dipakai B23-18D.
+- **Keterkaitan:** Alat: B23-18B,B23-17A.; Pemakai: B23-18D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1963,7 +1963,7 @@
 - **Rumus & prosedur:** Jika basis k[x] nonempty, relation x²b=0 melanggar independensi.
 - **Contoh & latihan:** Jelaskan mengapa generator e1 tidak otomatis basis atas k[x].
 - **Batas & asumsi:** Gunakan theorem domain⇒free torsion-free; bukan classification polynomial modules umum.
-- **Keterkaitan:** Alat B23-14B,B23-18C; uji mandiri perbandingan freeness.
+- **Keterkaitan:** Alat: B23-14B,B23-18C.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri perbandingan freeness.
 
 </details>
 
@@ -1982,7 +1982,7 @@
 - **Rumus & prosedur:** R-linear kombinasi adalah S-linear via image R; baliknya gunakan k[x] cyclic atas dirinya tetapi tidak fg atas k.
 - **Contoh & latihan:** Bandingkan V di B23-18B dengan contoh k[x] dari B23-08F.
 - **Batas & asumsi:** Tidak membahas extension of scalars atau tensor; unit ini restriksi saja.
-- **Keterkaitan:** Alat B23-08F,B23-10B dan B23-18B; menutup buku dengan latihan mandiri scalar.
+- **Keterkaitan:** Alat: B23-08F,B23-10B dan B23-18B, B23-14E.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup buku dengan latihan mandiri scalar.
 
 </details>
 

@@ -43,7 +43,7 @@
 - **Rumus & prosedur:** Tunjukkan kombinasi finite tertutup selisih dan multiplier; rujuk minimalitas ideal Buku18.
 - **Contoh & latihan:** Di Z,(6,10)=(2) karena2=2·6−10.
 - **Batas & asumsi:** Definisi ideal tidak dibangun ulang; n finite, tidak harus1.
-- **Keterkaitan:** Bekal Buku18 generator ideal dan B23-08A; dipakai B24-01B.
+- **Keterkaitan:** Alat: Buku18 generator ideal dan B23-08A.; Pemakai: B24-01B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -62,7 +62,7 @@
 - **Rumus & prosedur:** Pisahkan pernyataan tentang R dari pernyataan tentang I tertentu.
 - **Contoh & latihan:** Field dan Z Noetherian karena seluruh idealnya principal.
 - **Batas & asumsi:** Tidak menyimpulkan setiap Noetherian ring PID; domain bukan syarat definisi.
-- **Keterkaitan:** Alat B24-01A dan klasifikasi ideal Z Buku18; dipakai B24-02A.
+- **Keterkaitan:** Alat: B24-01A dan klasifikasi ideal Z Buku18.; Pemakai: B24-02A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -81,7 +81,7 @@
 - **Rumus & prosedur:** Periksa ideal nol dan nonzero; jangan menghapus syarat domain pada istilah PID.
 - **Contoh & latihan:** R=Z; theorem converse dibantah oleh k[x,y] pada B24-08E.
 - **Batas & asumsi:** Teori ED/PID/UFD adalah prasyarat Buku19, tidak diajarkan ulang.
-- **Keterkaitan:** Alat B24-01B dan definisi PID Buku19; dipakai B24-08A.
+- **Keterkaitan:** Alat: B24-01B dan definisi PID Buku19.; Pemakai: B24-08A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -100,7 +100,7 @@
 - **Rumus & prosedur:** Untuk perlu tidak sah, gunakan Z infinite tetapi PID.
 - **Contoh & latihan:** Bandingkan Z6 dengan Z sebagai himpunan.
 - **Batas & asumsi:** Cukup bukan ekuivalensi; finite type algebra juga istilah berbeda.
-- **Keterkaitan:** Alat B24-01A,B24-01C; uji mandiri ketepatan finiteness.
+- **Keterkaitan:** Alat: B24-01A,B24-01C.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri ketepatan finiteness.
 
 </details>
 
@@ -119,7 +119,7 @@
 - **Rumus & prosedur:** Pilih lift ideal lewat preimage projection; tulis image generator J.
 - **Contoh & latihan:** Z/12Z mempunyai ideal kelipatan4 sebagai image4Z.
 - **Batas & asumsi:** Belum mengklaim quotient⇒ambient Noetherian; converse bisa gagal.
-- **Keterkaitan:** Bekal correspondence Buku18 dan B24-01A; dipakai B24-05A.
+- **Keterkaitan:** Alat: correspondence Buku18 dan B24-01A.; Pemakai: B24-05A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -147,7 +147,7 @@
 - **Rumus & prosedur:** Bedakan equality akhir dari sekadar tiap inclusion boleh equality.
 - **Contoh & latihan:** Di Z, contoh(12)⊆(6)⊆(2)⊆Z akhirnya konstan.
 - **Batas & asumsi:** Hanya naik, tidak turun; tidak mengasumsikan panjang rantai strict seragam terbatas.
-- **Keterkaitan:** Alat inclusion ideal Buku18; dipakai B24-02B.
+- **Keterkaitan:** Alat: inclusion ideal Buku18, B24-01B.; Pemakai: B24-02B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -166,7 +166,7 @@
 - **Rumus & prosedur:** Pilih indeks tiap generator lalu ambil maximum; I⊆I_N⊆I.
 - **Contoh & latihan:** Latihan jalankan argumen untuk rantai di Z.
 - **Batas & asumsi:** Union ideal membutuhkan rantai; finite generator dari Noetherian R.
-- **Keterkaitan:** Alat B24-01B dan union berantai Buku18; dipakai B24-02D.
+- **Keterkaitan:** Alat: B24-01B dan union berantai Buku18, B24-02A.; Pemakai: B24-02D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -185,7 +185,7 @@
 - **Rumus & prosedur:** Pemilihan terus memberi rantai strict, bertentangan ACC.
 - **Contoh & latihan:** Jelaskan mengapa proses tidak berhenti berarti bertentangan ACC, bukan algoritme numerik.
 - **Batas & asumsi:** R arbitrary commutative; bukti kontradiksi, bukan bound jumlah generator.
-- **Keterkaitan:** Alat B24-01A,B24-02A; dipakai B24-03B.
+- **Keterkaitan:** Alat: B24-01A,B24-02A.; Pemakai: B24-03B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -204,7 +204,7 @@
 - **Rumus & prosedur:** Arah balik terapkan prinsip pada anggota rantai.
 - **Contoh & latihan:** Bedakan maksimal dalam keluarga dari maximal ideal ring.
 - **Batas & asumsi:** Tidak memakai Zorn untuk chain arbitrary; ACC yang menghalangi urutan strict.
-- **Keterkaitan:** Alat B24-02A,B24-02C; dipakai existence B24-14C.
+- **Keterkaitan:** Alat: B24-02A,B24-02C, B24-02B.; Pemakai: B24-14C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -223,7 +223,7 @@
 - **Rumus & prosedur:** Gunakan degree bila ada quotient polynomial pembagi; cocokkan arah inclusion.
 - **Contoh & latihan:** Latihan bandingkan dengan rantai naik(0)⊆(x³)⊆(x²)⊆(x).
 - **Batas & asumsi:** k field; Noetherian k[x] dibuktikan Hilbert B24-07E.
-- **Keterkaitan:** Alat degree polynomial dan B24-02A; uji mandiri arah ACC.
+- **Keterkaitan:** Alat: degree polynomial dan B24-02A.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri arah ACC.
 
 </details>
 
@@ -251,7 +251,7 @@
 - **Rumus & prosedur:** Gunakan ideal R sama dengan submodul reguler R.
 - **Contoh & latihan:** Z Noetherian sebagai Z-modul; jangan cukup menguji generator1 saja.
 - **Batas & asumsi:** R ring Noetherian bukan asumsi otomatis unit ini.
-- **Keterkaitan:** Alat B23-03A,B23-08A dan B24-01B; dipakai B24-03C.
+- **Keterkaitan:** Alat: B23-03A,B23-08A dan B24-01B.; Pemakai: B24-03C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -270,7 +270,7 @@
 - **Rumus & prosedur:** Adaptasi B24-02B,C dengan scalar span, bukan product ideal.
 - **Contoh & latihan:** Latihan: rantai submodul pada Z², nyatakan kondisi stabil.
 - **Batas & asumsi:** Tidak menyatakan sekadar M fg membuat semua submodul fg pada ring arbitrary.
-- **Keterkaitan:** Alat B24-02B,B24-02C,B23-08A; dipakai B24-04A.
+- **Keterkaitan:** Alat: B24-02B,B24-02C,B23-08A.; Pemakai: B24-04A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -289,7 +289,7 @@
 - **Rumus & prosedur:** Terapkan definisi M Noetherian pada setiap P.
 - **Contoh & latihan:** Gunakan2Z≤Z; jelaskan sifat ini tidak menuntut N free.
 - **Batas & asumsi:** R arbitrary; M Noetherian dan N submodul.
-- **Keterkaitan:** Alat B24-03A dan submodul Buku23; dipakai B24-04D.
+- **Keterkaitan:** Alat: B24-03A dan submodul Buku23.; Pemakai: B24-04D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -308,7 +308,7 @@
 - **Rumus & prosedur:** Pilih generator lift, petakan dan buktikan seluruh quotient submodul terjangkau.
 - **Contoh & latihan:** Z/6Z sebagai Z-modul mengikuti Z Noetherian.
 - **Batas & asumsi:** Tidak membuktikan converse dari satu quotient.
-- **Keterkaitan:** Alat B23-07D,B23-08E dan B24-03A; dipakai B24-04C.
+- **Keterkaitan:** Alat: B23-07D,B23-08E dan B24-03A.; Pemakai: B24-04C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -327,7 +327,7 @@
 - **Rumus & prosedur:** Pilih lift generator image dari P; kurangi kombinasi agar sisa di P∩N, lalu gabungkan dua daftar.
 - **Contoh & latihan:** Terapkan ke R² dengan N=sumbu pertama dan quotient R.
 - **Batas & asumsi:** Peta projection sudah tersedia; tidak memakai snake lemma atau teori exact sequences Buku26.
-- **Keterkaitan:** Alat B24-03C,B24-03D dan B23-07D; dipakai B24-04A.
+- **Keterkaitan:** Alat: B24-03C,B24-03D dan B23-07D.; Pemakai: B24-04A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -355,7 +355,7 @@
 - **Rumus & prosedur:** Gunakan lemma penggabungan B24-03E untuk langkah induksi.
 - **Contoh & latihan:** Nyatakan mengapa proof tidak otomatis memberi product infinite Noetherian.
 - **Batas & asumsi:** n finite, R Noetherian; bukan sekadar domain.
-- **Keterkaitan:** Alat B24-03A,B24-03E dan B23-04D; dipakai B24-04B.
+- **Keterkaitan:** Alat: B24-03A,B24-03E dan B23-04D, B24-03B.; Pemakai: B24-04B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -374,7 +374,7 @@
 - **Rumus & prosedur:** Pilih finite generators dan theorem pertama, lalu quotient Noetherian.
 - **Contoh & latihan:** Z⊕Z6 adalah modul fg Noetherian atas Z.
 - **Batas & asumsi:** Tidak mensyaratkan M free; R Noetherian wajib.
-- **Keterkaitan:** Alat B23-08B,B23-16B dan B24-04A; dipakai B24-04C.
+- **Keterkaitan:** Alat: B23-08B,B23-16B dan B24-04A.; Pemakai: B24-04C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -393,7 +393,7 @@
 - **Rumus & prosedur:** Rangkai B24-04B dengan definisi, bukan menggunakan basis N.
 - **Contoh & latihan:** Ideal(x,y) submodul fg dari k[x,y] setelah Hilbert dibuktikan.
 - **Batas & asumsi:** Kesimpulan ring polynomial di contoh menunggu B24-08A; tidak memberi N basis.
-- **Keterkaitan:** Alat B24-03A,B24-04B; dipakai B24-04E dan B24-07C.
+- **Keterkaitan:** Alat: B24-03A,B24-04B, B24-03D.; Pemakai: B24-04E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -412,7 +412,7 @@
 - **Rumus & prosedur:** Gunakan B23-06A lalu B24-04A; pilih generator k1,…,km.
 - **Contoh & latihan:** Untuk Z²→Z6,(a,b)↦[a+b], kernel dibangkitkan(1,−1),(0,6).
 - **Batas & asumsi:** n finite; target modul arbitrary; R Noetherian.
-- **Keterkaitan:** Alat B24-03C,B24-04A; dipakai B24-04E.
+- **Keterkaitan:** Alat: B24-03C,B24-04A.; Pemakai: B24-04E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -431,7 +431,7 @@
 - **Rumus & prosedur:** Pilih generator K dari D; tuliskan A dan quotient isomorfisme.
 - **Contoh & latihan:** Bandingkan dua finiteness yang dipisah B23-17C.
 - **Batas & asumsi:** Tidak mengklaim converse fg⇒fp untuk ring arbitrary; exactness umum ditunda Buku26.
-- **Keterkaitan:** Alat B24-04D,B23-17A,B23-17C; menutup Bab sebagai hasil presentasi.
+- **Keterkaitan:** Alat: B24-04D,B23-17A,B23-17C, B24-04C.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab sebagai hasil presentasi.
 
 </details>
 
@@ -459,7 +459,7 @@
 - **Rumus & prosedur:** Angkat Jbar=J/I; pilih generator J dan petakan.
 - **Contoh & latihan:** Z/12Z Noetherian; quotient ring nol juga Noetherian.
 - **Batas & asumsi:** Tidak perlu I proper; converse tidak dijamin.
-- **Keterkaitan:** Alat B24-01E dan B24-01B; dipakai B24-08B.
+- **Keterkaitan:** Alat: B24-01E dan B24-01B.; Pemakai: B24-08B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -478,7 +478,7 @@
 - **Rumus & prosedur:** Gunakan first iso Buku18 dan A; buktikan iso mentranspor ideal generators.
 - **Contoh & latihan:** Evaluasi k[x]→k memberi contoh.
 - **Batas & asumsi:** Domain peta berarti himpunan asal, bukan integral domain; f unital antar ring ber-1.
-- **Keterkaitan:** Alat B24-05A dan first iso Buku18; dipakai B24-08B.
+- **Keterkaitan:** Alat: B24-05A dan first iso Buku18.; Pemakai: B24-08B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -497,7 +497,7 @@
 - **Rumus & prosedur:** Isolasi dua komponen setiap anggota J lalu tambahkan.
 - **Contoh & latihan:** Di Z2×Z3, daftar ideal memakai dua pilihan pada tiap field.
 - **Batas & asumsi:** Ring ber-1 dua faktor; image proyeksi onto menjamin I,K ideal.
-- **Keterkaitan:** Alat product Buku17 dan ideal Buku18; dipakai B24-05D.
+- **Keterkaitan:** Alat: product Buku17 dan ideal Buku18.; Pemakai: B24-05D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -516,7 +516,7 @@
 - **Rumus & prosedur:** Arah balik gunakan dua projection onto dan B24-05B.
 - **Contoh & latihan:** Z×k Noetherian; lanjutkan ke product tiga faktor dengan induksi.
 - **Batas & asumsi:** Jumlah faktor finite; product infinite tidak disimpulkan.
-- **Keterkaitan:** Alat B24-05C,B24-05B; uji mandiri permanence.
+- **Keterkaitan:** Alat: B24-05C,B24-05B.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri permanence.
 
 </details>
 
@@ -535,7 +535,7 @@
 - **Rumus & prosedur:** Jelaskan mengapa tidak boleh menerapkan theorem surjektif pada inclusion Z⊂Q meski keduanya memang Noetherian.
 - **Contoh & latihan:** Tugas: identifikasi hipotesis yang hilang, bukan mengklaim Z counterexample.
 - **Batas & asumsi:** Tidak memberi counterexample subring non-Noetherian tanpa membangunnya; lokalisasi dibahas Buku25.
-- **Keterkaitan:** Alat B24-05B dan image/preimage Buku18; latihan mandiri scope theorem.
+- **Keterkaitan:** Alat: B24-05B dan image/preimage Buku18.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri scope theorem.
 
 </details>
 
@@ -563,7 +563,7 @@
 - **Rumus & prosedur:** Gunakan bentuk coefficient bound, bukan hanya polynomial berderajat tepat d.
 - **Contoh & latihan:** Untuk J=(2,x)⊂Z[x], tentukan L0=2Z dan L1=Z.
 - **Batas & asumsi:** Degree0 polynomial nol tak didefinisikan;0 dimasukkan eksplisit.
-- **Keterkaitan:** Alat polynomial Buku17; dipakai B24-06B.
+- **Keterkaitan:** Alat: polynomial Buku17.; Pemakai: B24-06B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -582,7 +582,7 @@
 - **Rumus & prosedur:** Koefisien x^d hasil ialah a−b dan ra.
 - **Contoh & latihan:** Di Z4[x], multiplier2 dapat membunuh coefficient2; def tetap mencakup0.
 - **Batas & asumsi:** Tidak memakai equality deg(rf)=deg f ketika r nol-pembagi.
-- **Keterkaitan:** Alat B24-06A dan ideal Buku18; dipakai B24-06C.
+- **Keterkaitan:** Alat: B24-06A dan ideal Buku18.; Pemakai: B24-06C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -601,7 +601,7 @@
 - **Rumus & prosedur:** Gunakan xf∈J dan degree bound.
 - **Contoh & latihan:** Untuk J=(2,x), rantai2Z⊆Z=Z=⋯.
 - **Batas & asumsi:** x indeterminate; multiplier x menjaga anggota J.
-- **Keterkaitan:** Alat B24-06A,B24-06B; dipakai B24-06D.
+- **Keterkaitan:** Alat: B24-06A,B24-06B.; Pemakai: B24-06D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -620,7 +620,7 @@
 - **Rumus & prosedur:** Terapkan B24-02B pada rantai L_d.
 - **Contoh & latihan:** Contoh J=(2,x) memberi d0=1.
 - **Batas & asumsi:** d0 bergantung J; bukan batas universal untuk semua ideal polynomial.
-- **Keterkaitan:** Alat B24-06C,B24-02A; dipakai B24-07A.
+- **Keterkaitan:** Alat: B24-06C,B24-02A.; Pemakai: B24-07A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -639,7 +639,7 @@
 - **Rumus & prosedur:** Keberadaan wakil mengikuti definisi L_d; total finite karena d0 finite.
 - **Contoh & latihan:** Untuk J=(2,x), pilih f_(0,1)=2,f_(1,1)=x.
 - **Batas & asumsi:** Tidak memilih infinite polynomial generators untuk setiap d tanpa batas.
-- **Keterkaitan:** Alat B24-01B,B24-06A,B24-06D; dipakai B24-07B.
+- **Keterkaitan:** Alat: B24-01B,B24-06A,B24-06D.; Pemakai: B24-07B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -658,7 +658,7 @@
 - **Rumus & prosedur:** Telusuri B pada R=Z4 dan J=(2x); L0=0,L1=(2).
 - **Contoh & latihan:** Buktikan proof tidak membagi leading coefficient oleh nonunit.
 - **Batas & asumsi:** Tidak memakai algoritme Euclid polynomial di atas ring arbitrary.
-- **Keterkaitan:** Alat B24-06B dan nol-pembagi Buku17; uji mandiri hipotesis Hilbert.
+- **Keterkaitan:** Alat: B24-06B dan nol-pembagi Buku17.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri hipotesis Hilbert.
 
 </details>
 
@@ -686,7 +686,7 @@
 - **Rumus & prosedur:** Gunakan setiap wakil di J dan closure ideal.
 - **Contoh & latihan:** Dalam contoh J=(2,x), K=(2,x).
 - **Batas & asumsi:** J=0 ditangani terpisah dengan generator0 atau daftar kosong.
-- **Keterkaitan:** Alat B24-06E dan ideal generated Buku18; dipakai B24-07B.
+- **Keterkaitan:** Alat: B24-06E dan ideal generated Buku18, B24-06D.; Pemakai: B24-07B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -705,7 +705,7 @@
 - **Rumus & prosedur:** Bentuk g sebagai kombinasi tersebut sehingga f−g degree&lt;e atau nol.
 - **Contoh & latihan:** Terapkan pada f=2+x² di J=(2,x), pilih g=x·x.
 - **Batas & asumsi:** Tidak membagi coefficient; hanya witness kombinasi di ideal L_e.
-- **Keterkaitan:** Alat B24-06D,B24-06E,B24-07A; dipakai B24-07C.
+- **Keterkaitan:** Alat: B24-06D,B24-06E,B24-07A.; Pemakai: B24-07C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -724,7 +724,7 @@
 - **Rumus & prosedur:** Kasus e=0 remainder harus0; langkah umum gunakan induction hypothesis.
 - **Contoh & latihan:** Untuk f=2+x², remainder2 sudah generator K.
 - **Batas & asumsi:** Tidak menggunakan finite-dimensional vector space R[x]; R arbitrary Noetherian.
-- **Keterkaitan:** Alat B24-07B; dipakai B24-07D.
+- **Keterkaitan:** Alat: B24-07B.; Pemakai: B24-07D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -743,7 +743,7 @@
 - **Rumus & prosedur:** Rangkai A dan C lalu nyatakan theorem Hilbert satu variabel.
 - **Contoh & latihan:** Jelaskan mengapa Noetherian R dipakai tepat pada stabilization dan generator L_d.
 - **Batas & asumsi:** Tidak memakai mesin Gröbner atau klaim algoritme efektif seragam.
-- **Keterkaitan:** Alat B24-07A,B24-07C dan B24-01B; dipakai B24-08A.
+- **Keterkaitan:** Alat: B24-07A,B24-07C dan B24-01B.; Pemakai: B24-08A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -762,7 +762,7 @@
 - **Rumus & prosedur:** Z4 finite memberi Noetherian; terapkan theorem tanpa mengubahnya jadi field.
 - **Contoh & latihan:** Bandingkan k[x] yang PID melalui teori field polynomial Buku19.
 - **Batas & asumsi:** Tidak mengklaim Noetherian⇒principal; ring koefisien boleh nol-pembagi.
-- **Keterkaitan:** Alat B24-01D,B24-07D; menutup Bab sebagai audit mandiri scope theorem.
+- **Keterkaitan:** Alat: B24-01D,B24-07D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab sebagai audit mandiri scope theorem.
 
 </details>
 
@@ -790,7 +790,7 @@
 - **Rumus & prosedur:** Terapkan Hilbert berulang mulai R.
 - **Contoh & latihan:** k[x,y,z] dan Z[x,y] Noetherian.
 - **Batas & asumsi:** n finite; tak ada kesimpulan untuk countably infinite variables.
-- **Keterkaitan:** Alat B24-07D; dipakai B24-08B dan B24-09A.
+- **Keterkaitan:** Alat: B24-07D, B24-01C.; Pemakai: B24-08B, B24-09A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -809,7 +809,7 @@
 - **Rumus & prosedur:** Periksa onto dari definisi generating algebra; pakai permanence surjektif.
 - **Contoh & latihan:** k[x,y]/(x²,xy) Noetherian.
 - **Batas & asumsi:** A commutative unital R-algebra; finite type bukan finite R-module.
-- **Keterkaitan:** Alat B24-08A,B24-05B; dipakai B24-17A.
+- **Keterkaitan:** Alat: B24-08A,B24-05B, B24-05A.; Pemakai: B24-17A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -828,7 +828,7 @@
 - **Rumus & prosedur:** Rujuk B23-08F untuk proof, jangan ulang penuh.
 - **Contoh & latihan:** Latihan klasifikasikan k[x]/(x²): finite type sekaligus finite k-module.
 - **Batas & asumsi:** k field; ring polynomial bukan himpunan finite.
-- **Keterkaitan:** Alat B24-08B dan B23-08F; uji mandiri terminologi.
+- **Keterkaitan:** Alat: B24-08B dan B23-08F.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri terminologi.
 
 </details>
 
@@ -847,7 +847,7 @@
 - **Rumus & prosedur:** Gunakan degree/monomial membership untuk nonzero lalu Hilbert/quotient.
 - **Contoh & latihan:** Bandingkan dengan k[x,y] yang domain.
 - **Batas & asumsi:** Noetherian tidak menyatakan ring reduced atau domain; radical dibuktikan B24-10E.
-- **Keterkaitan:** Alat B24-08B dan quotient Buku18; dipakai B24-12E.
+- **Keterkaitan:** Alat: B24-08B dan quotient Buku18.; Pemakai: B24-12E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -866,7 +866,7 @@
 - **Rumus & prosedur:** UFD polynomial dari Buku19 memberi perluasan dua variabel; unit memaksa1∈(x,y), padahal constant setiap anggota nol.
 - **Contoh & latihan:** Jelaskan kenapa ini membantah converse PID⇒Noetherian.
 - **Batas & asumsi:** k field; sifat UFD prasyarat, tidak dibuktikan lagi atau disamakan dengan PID.
-- **Keterkaitan:** Alat B24-08A,B24-01C dan UFD Buku19; menutup Bab dengan counterexample.
+- **Keterkaitan:** Alat: B24-08A,B24-01C dan UFD Buku19.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab dengan counterexample.
 
 </details>
 
@@ -894,7 +894,7 @@
 - **Rumus & prosedur:** Evaluasi x1,…,xn ke0; x_(n+1) tetap nonzero sehingga tidak masuk ideal.
 - **Contoh & latihan:** Nyatakan witness untuk setiap n, bukan hanya tiga tahap.
 - **Batas & asumsi:** Setiap polynomial finite support; tidak memakai formal power series.
-- **Keterkaitan:** Alat B24-08A dan B24-02A; dipakai B24-09B.
+- **Keterkaitan:** Alat: B24-08A dan B24-02A.; Pemakai: B24-09B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -913,7 +913,7 @@
 - **Rumus & prosedur:** Pilih x_j di luar T; evaluasi semua variabel T ke0 sehingga semua f_i hilang tetapi x_j tidak.
 - **Contoh & latihan:** Hubungkan kegagalan J fg dengan rantai A.
 - **Batas & asumsi:** f_i punya constant0 karena anggota J; evaluasi argument harus menyebut itu.
-- **Keterkaitan:** Alat B24-09A,B24-01A; dipakai counterexample presentasi B24-09C.
+- **Keterkaitan:** Alat: B24-09A,B24-01A.; Pemakai: B24-09C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -932,7 +932,7 @@
 - **Rumus & prosedur:** Beri π:R^n→M dengan kernel generated k_l; q:R→M. Pilih u:R^n→R,v:R→R^n dengan qu=π,πv=q lewat lift basis dan generator1. Untuk r∈J,vr∈kerπ dan r=(1−uv(1))r+u(vr). Maka J generated 1−uv(1),u(k_l), yang semuanya di J. Arah J fg⇒fp langsung dari presentasi cyclic.
 - **Contoh & latihan:** Terapkan lemma pada J semua variabel; M cyclic tetapi finite presentation mustahil.
 - **Batas & asumsi:** Ring arbitrary commutative unital; proof memakai lift basis finite, bukan snake lemma.
-- **Keterkaitan:** Alat B24-09B,B23-17C,B23-12D; dipakai perbandingan B24-04E.
+- **Keterkaitan:** Alat: B24-09B,B23-17C,B23-12D,B23-12E.; Pemakai: tidak dinyatakan.; Orientasi: perbandingan dengan B24-04E.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -951,7 +951,7 @@
 - **Rumus & prosedur:** Rujuk witness B24-02E dan theorem B24-07D.
 - **Contoh & latihan:** Latihan tentukan arah inclusion(8Z),(4Z),(2Z).
 - **Batas & asumsi:** Tidak menyebut ring Artinian tanpa kebutuhan definisi baru.
-- **Keterkaitan:** Alat B24-02E,B24-07D; latihan mandiri arah chain condition.
+- **Keterkaitan:** Alat: B24-02E,B24-07D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: latihan mandiri arah chain condition.
 
 </details>
 
@@ -970,7 +970,7 @@
 - **Rumus & prosedur:** Terapkan B24-09B, lalu tandai hypothesis hilang dari B24-04C.
 - **Contoh & latihan:** Tidak perlu menyelesaikan seluruh struktur submodul R.
 - **Batas & asumsi:** R commutative unital tetapi tidak Noetherian.
-- **Keterkaitan:** Alat B24-09B,B24-04C; menutup Bab dengan uji batas finiteness.
+- **Keterkaitan:** Alat: B24-09B,B24-04C.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab dengan uji batas finiteness.
 
 </details>
 
@@ -998,7 +998,7 @@
 - **Rumus & prosedur:** Buktikan I⊆√I dan monoton terhadap inclusion.
 - **Contoh & latihan:** √(12Z)=6Z; verifikasi6²∈12Z dan criterion prima2,3.
 - **Batas & asumsi:** R commutative; n dapat berbeda tiap r.
-- **Keterkaitan:** Bekal ideal Buku18; dipakai B24-10B dan B24-12C.
+- **Keterkaitan:** Alat: ideal Buku18.; Pemakai: B24-10B, B24-12C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1017,7 +1017,7 @@
 - **Rumus & prosedur:** Setiap suku punya pangkat a≥m atau b≥n; r a dibuktikan lewat(r a)^m.
 - **Contoh & latihan:** Latihan buktikan negatif dan0 ikut.
 - **Batas & asumsi:** Komutatif wajib pada binomial; tidak perlu Noetherian.
-- **Keterkaitan:** Alat B24-10A dan distribusi Buku17; dipakai B24-10C.
+- **Keterkaitan:** Alat: B24-10A dan distribusi Buku17.; Pemakai: B24-10C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1036,7 +1036,7 @@
 - **Rumus & prosedur:** Arah sebaliknya dari inclusion ideal.
 - **Contoh & latihan:** Di Z,(4) dan(2) punya radical sama2Z meski ideal berbeda.
 - **Batas & asumsi:** R commutative; tidak mengklaim ideal ditentukan radical.
-- **Keterkaitan:** Alat B24-10A; dipakai B24-16D.
+- **Keterkaitan:** Alat: B24-10A, B24-10B.; Pemakai: B24-16D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1055,7 +1055,7 @@
 - **Rumus & prosedur:** Jelaskan mengapa exponent lebih tinggi tetap di ideal.
 - **Contoh & latihan:** Untuk(4),(9) di Z, radical intersection36Z ialah6Z.
 - **Batas & asumsi:** t finite; equality untuk intersection infinite tidak diambil begitu saja.
-- **Keterkaitan:** Alat B24-10A dan ideal absorption; dipakai B24-16C.
+- **Keterkaitan:** Alat: B24-10A dan ideal absorption.; Pemakai: B24-16C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1074,7 +1074,7 @@
 - **Rumus & prosedur:** Buktikan equality intersection lewat setiap monomial; radical dari dua ideal prima.
 - **Contoh & latihan:** Latihan bandingkan(x²) dengan(x).
 - **Batas & asumsi:** k field; monomial membership dibuktikan B24-17B sebelum proof detail contoh digunakan.
-- **Keterkaitan:** Alat B24-10D dan prime quotient Buku18; dipakai B24-12E.
+- **Keterkaitan:** Alat: B24-10D dan prime quotient Buku18.; Pemakai: B24-12E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1093,7 +1093,7 @@
 - **Rumus & prosedur:** Terjemahkan persamaan kelas; simpulkan reduced iff I radical.
 - **Contoh & latihan:** k[x]/(x²) tidak reduced; k[x]/(x) reduced.
 - **Batas & asumsi:** Tidak membuka scheme atau nilradical theorem spectrum.
-- **Keterkaitan:** Alat B24-10A dan quotient Buku18; dipakai B24-13A.
+- **Keterkaitan:** Alat: B24-10A dan quotient Buku18.; Pemakai: B24-13A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1121,7 +1121,7 @@
 - **Rumus & prosedur:** Gunakan aksi quotient dan annihilator modul; atau cek selisih/multiplier langsung.
 - **Contoh & latihan:** Di Z,(12:8)=3Z.
 - **Batas & asumsi:** Tidak menganggap a unit; bukan pembagian ideal numerik biasa.
-- **Keterkaitan:** Alat B23-09B dan quotient Buku18; dipakai B24-11B.
+- **Keterkaitan:** Alat: B23-09B dan quotient Buku18.; Pemakai: B24-11B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1140,7 +1140,7 @@
 - **Rumus & prosedur:** Terjemahkan setiap membership; jangan membatalkan a.
 - **Contoh & latihan:** Untuk I=(8)⊂Z,a=2, colon berturut4Z,2Z,Z.
 - **Batas & asumsi:** R commutative; n positif, bisa mulai n=0 dengan(I:1)=I.
-- **Keterkaitan:** Alat B24-11A; dipakai B24-11C dan B24-15A.
+- **Keterkaitan:** Alat: B24-11A.; Pemakai: B24-11C, B24-15A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1159,7 +1159,7 @@
 - **Rumus & prosedur:** Gunakan rantai B dan ACC; semua anggota tahap lanjut sudah sama.
 - **Contoh & latihan:** I=(x²,xy),a=y memberi saturation(x) setelah satu tahap.
 - **Batas & asumsi:** Hanya saturation satu unsur; lokalisasi ring/modul Buku25.
-- **Keterkaitan:** Alat B24-11B,B24-02A; dipakai contoh B24-17G.
+- **Keterkaitan:** Alat: B24-11B,B24-02A.; Pemakai: B24-17G.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1178,7 +1178,7 @@
 - **Rumus & prosedur:** Jika ra^(N+1)=0, equality ideal memaksa ra^N=0.
 - **Contoh & latihan:** Di k[t]/(t³), hitung Ann(t),Ann(t²),Ann(t³).
 - **Batas & asumsi:** R Noetherian untuk stabilisasi umum; tidak menyamakan nilai ketiga annihilator contoh.
-- **Keterkaitan:** Alat B24-11B,B24-11C; dipakai proof B24-15B.
+- **Keterkaitan:** Alat: B24-11B,B24-11C.; Pemakai: B24-15B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1197,7 +1197,7 @@
 - **Rumus & prosedur:** Tuliskan dua arah kasus unit memakai u⁻¹.
 - **Contoh & latihan:** Di Z12,I=(4), u=5 dan a=4.
 - **Batas & asumsi:** Ring unital; syarat unit berbeda dari sekadar nonzero.
-- **Keterkaitan:** Alat B24-11A dan unit Buku17; menutup Bab dengan latihan mandiri colon.
+- **Keterkaitan:** Alat: B24-11A dan unit Buku17.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab dengan latihan mandiri colon.
 
 </details>
 
@@ -1225,7 +1225,7 @@
 - **Rumus & prosedur:** Pisahkan nonmembership a dari witness n yang boleh bergantung b.
 - **Contoh & latihan:** Di Z,(8) primer: ab kelipatan8 dan a bukan kelipatan8 memaksa b genap sehingga b³∈(8).
 - **Batas & asumsi:** Proof contoh perlu juga kasus a odd: bila b odd maka a kelipatan8, contradiction.
-- **Keterkaitan:** Alat divisibility integer Buku19 dan B24-10A; dipakai B24-12C.
+- **Keterkaitan:** Alat: divisibility integer Buku19 dan B24-10A.; Pemakai: B24-12C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1244,7 +1244,7 @@
 - **Rumus & prosedur:** Gunakan definisi tanpa Noetherian.
 - **Contoh & latihan:** (4) primer di Z tetapi bukan prima karena2·2∈(4),2∉(4).
 - **Batas & asumsi:** Proper wajib; tidak mengidentikkan dua istilah bahasa Indonesia.
-- **Keterkaitan:** Alat B24-12A dan prime Buku18; dipakai dekomposisi B24-17C.
+- **Keterkaitan:** Alat: B24-12A dan prime Buku18.; Pemakai: B24-17C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1263,7 +1263,7 @@
 - **Rumus & prosedur:** a^t∉Q; primer memberi(b^t)^n∈Q sehingga b∈√Q;1∉√Q karena Q proper.
 - **Contoh & latihan:** √(8Z)=2Z; bedakan Q dan p.
 - **Batas & asumsi:** Noetherian tidak diperlukan; R commutative.
-- **Keterkaitan:** Alat B24-10A,B24-12A; dipakai B24-16C.
+- **Keterkaitan:** Alat: B24-10A,B24-12A.; Pemakai: B24-16C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1282,7 +1282,7 @@
 - **Rumus & prosedur:** Tulis kedua gerbang; jangan cukup memeriksa equality radical.
 - **Contoh & latihan:** Di Z,2^nZ semuanya2Z-primer untuk n≥1.
 - **Batas & asumsi:** Tidak menyatakan ideal dengan radical prima selalu primer; counterexample B24-13E.
-- **Keterkaitan:** Alat B24-12C,B24-10C; dipakai B24-16B.
+- **Keterkaitan:** Alat: B24-12C,B24-10C.; Pemakai: B24-16B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1299,9 +1299,9 @@
 - **Poin bahasan:** • Product masuk; • Faktor keluar; • Tak ada witness exponent
 - **Definisi & notasi:** xy∈I,x∉I dan y^n∉I untuk setiap n≥1.
 - **Rumus & prosedur:** Gunakan monomial divisibility atau evaluasi x=0.
-- **Contoh & latihan:** Bandingkan I radical B24-10E dengan primer(x²).
+- **Contoh & latihan:** Bandingkan I radical B24-10E dengan primer(x²). Pakai B24-08D untuk mengingat bahwa quotient ini dapat Noetherian walau mempunyai nol-pembagi; Noetherian tidak menyelamatkan criterion primer.
 - **Batas & asumsi:** k field; unit ini uji mandiri, bukan theorem geometric components.
-- **Keterkaitan:** Alat B24-10E,B24-12A; menutup Bab membedakan tiga kelas ideal.
+- **Keterkaitan:** Alat: B24-10E,B24-12A, B24-08D.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab membedakan tiga kelas ideal.
 
 </details>
 
@@ -1329,7 +1329,7 @@
 - **Rumus & prosedur:** Arah balik jika[b]=0 sudah nilpoten; jika tidak nol, [a] witness zero divisor.
 - **Contoh & latihan:** Terapkan pada k[t]/(t³).
 - **Batas & asumsi:** Tidak mengklaim quotient harus domain atau field.
-- **Keterkaitan:** Alat B24-12A,B24-10F; dipakai B24-13B.
+- **Keterkaitan:** Alat: B24-12A,B24-10F.; Pemakai: B24-13B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1348,7 +1348,7 @@
 - **Rumus & prosedur:** Inverse a⁻¹(1−v+v²) dengan v=(b/a)t+(c/a)t² dan v³=0.
 - **Contoh & latihan:** Hitung inverse1+t mod t³ ialah1−t+t².
 - **Batas & asumsi:** k field; tidak memakai semua elemen nonzero invertibel.
-- **Keterkaitan:** Alat B24-13A dan deret nilpoten Buku17; dipakai B24-13C.
+- **Keterkaitan:** Alat: B24-13A dan deret nilpoten Buku17.; Pemakai: B24-13C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1367,7 +1367,7 @@
 - **Rumus & prosedur:** Petakan polynomial, hitung kernel dengan remainder y dan x²; gunakan criterion A.
 - **Contoh & latihan:** Radical Q=(x,y); Q bukan prima karena[x]²=0,[x]≠0.
 - **Batas & asumsi:** k field; konstruksi pasangan Buku17 hanya rujukan pola inverse, bukan diulang penuh.
-- **Keterkaitan:** Alat B24-13A dan isomorfisme Buku18; dipakai B24-17D.
+- **Keterkaitan:** Alat: B24-13A dan isomorfisme Buku18, B24-13B.; Pemakai: B24-17D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1386,7 +1386,7 @@
 - **Rumus & prosedur:** Di R/Q,1−cb nilpoten membuat cb unit, sehingga b unit; ab∈Q memaksa a∈Q.
 - **Contoh & latihan:** Q=(x²,y³)⊂k[x,y] dengan radical(x,y) adalah primer.
 - **Batas & asumsi:** Q proper dan radical maximal; bukan sekadar radical prima.
-- **Keterkaitan:** Alat B24-10A, unit nilpoten Buku17 dan maximal quotient Buku18; dipakai B24-17F.
+- **Keterkaitan:** Alat: B24-10A, unit nilpoten Buku17 dan maximal quotient Buku18.; Pemakai: B24-17F.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1405,7 +1405,7 @@
 - **Rumus & prosedur:** I⊆(x) memberi√I⊆(x); x²∈I memberi inclusion balik.
 - **Contoh & latihan:** Jelaskan mengapa p=(x) bukan maximal di k[x,y].
 - **Batas & asumsi:** k field; nonprimary bukan berarti non-Noetherian.
-- **Keterkaitan:** Alat B24-12A,B24-13D; dipakai dekomposisi B24-17A.
+- **Keterkaitan:** Alat: B24-12A,B24-13D.; Pemakai: B24-17A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1433,7 +1433,7 @@
 - **Rumus & prosedur:** Tafsirkan reducible sebagai Q=J∩K dengan J,K strictly lebih besar.
 - **Contoh & latihan:** Di Z,(6)=(2)∩(3) reducible.
 - **Batas & asumsi:** Tidak mengidentikkan dengan irreducible subset ruang topologi.
-- **Keterkaitan:** Alat intersection ideal Buku18; dipakai B24-14B.
+- **Keterkaitan:** Alat: intersection ideal Buku18.; Pemakai: B24-14B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1452,7 +1452,7 @@
 - **Rumus & prosedur:** ACC memberi Q maksimal dalam F melalui B24-02D.
 - **Contoh & latihan:** Jelaskan mengapa Q irreducible langsung bertentangan definisi F.
 - **Batas & asumsi:** Proof existence nonkonstruktif; tidak memberi daftar komponen dengan algoritme.
-- **Keterkaitan:** Alat B24-14A,B24-02D; dipakai B24-14C.
+- **Keterkaitan:** Alat: B24-14A,B24-02D.; Pemakai: B24-14C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1471,7 +1471,7 @@
 - **Rumus & prosedur:** Jika salah satu J=R tetap diizinkan tetapi reducibility strict dua sisi tak memberi Q; untuk pembelahan sah keduanya proper.
 - **Contoh & latihan:** Gabungkan finite daftar J dan K untuk representasi Q, contradiction.
 - **Batas & asumsi:** R Noetherian; daftar finite+finite tetap finite.
-- **Keterkaitan:** Alat B24-14B dan associativity intersection; dipakai B24-14D.
+- **Keterkaitan:** Alat: B24-14B dan associativity intersection, B24-02D.; Pemakai: B24-14D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1490,7 +1490,7 @@
 - **Rumus & prosedur:** Nyatakan hasil dengan hypothesis ACC dan jenis komponen irreducible.
 - **Contoh & latihan:** Di Z,(12)=(4)∩(3), verifikasi intersection aritmetika.
 - **Batas & asumsi:** Bukti irreducible⇒primer baru Bab15; jangan menggunakannya sebelum diturunkan.
-- **Keterkaitan:** Alat B24-14C; dipakai B24-15E.
+- **Keterkaitan:** Alat: B24-14C.; Pemakai: B24-15E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1509,7 +1509,7 @@
 - **Rumus & prosedur:** Angkat atau turunkan pembelahan strict melalui correspondence.
 - **Contoh & latihan:** Latihan gunakan Q=(4)⊂Z untuk memindahkan soal ke Z4.
 - **Batas & asumsi:** Q proper; tidak mengartikan quotient field.
-- **Keterkaitan:** Alat correspondence Buku18,B24-14A; dipakai B24-15A.
+- **Keterkaitan:** Alat: correspondence Buku18,B24-14A.; Pemakai: B24-15A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1537,7 +1537,7 @@
 - **Rumus & prosedur:** Gunakan permanence quotient dan correspondence; cukup membuktikan product nol memaksa pangkat b nol.
 - **Contoh & latihan:** Beri notasi baru a,b di quotient agar tidak mencampur dua ambient.
 - **Batas & asumsi:** Q proper; jangan mengasumsikan quotient domain.
-- **Keterkaitan:** Alat B24-05A,B24-14E; dipakai B24-15B.
+- **Keterkaitan:** Alat: B24-05A,B24-14E, B24-11B.; Pemakai: B24-15B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1556,7 +1556,7 @@
 - **Rumus & prosedur:** Tulis Ann(b)⊆Ann(b²)⊆⋯, pilih tahap stabil; jika rb^(n+1)=0 maka rb^n=0.
 - **Contoh & latihan:** Di k[t]/(t³), b=t memberi tahap n=3.
 - **Batas & asumsi:** Ring quotient Noetherian dari A; tidak menyamakan Ann(b) dan Ann(b²) tanpa alasan.
-- **Keterkaitan:** Alat B24-11D,B24-15A; dipakai B24-15C.
+- **Keterkaitan:** Alat: B24-11D,B24-15A.; Pemakai: B24-15C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1575,7 +1575,7 @@
 - **Rumus & prosedur:** Stabilitas memberi rb^n=0, jadi z=0; sebaliknya nol jelas anggota.
 - **Contoh & latihan:** Jelaskan tepat penggunaan commutative pada product dan scalar.
 - **Batas & asumsi:** a≠0, n dari B; tidak membatalkan b secara ilegal.
-- **Keterkaitan:** Alat B24-15B dan principal ideal Buku18; dipakai B24-15D.
+- **Keterkaitan:** Alat: B24-15B dan principal ideal Buku18.; Pemakai: B24-15D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1594,7 +1594,7 @@
 - **Rumus & prosedur:** Terjemahkan(b^n)=0 menjadi b^n=0 karena1·b^n∈(b^n).
 - **Contoh & latihan:** Kaitkan dengan criterion primary quotient tanpa nol-pembagi nonnilpoten.
 - **Batas & asumsi:** Ring ber-1 dan0 irreducible; tidak menyatakan semua Noetherian quotient primer.
-- **Keterkaitan:** Alat B24-15C,B24-14A; dipakai B24-15E.
+- **Keterkaitan:** Alat: B24-15C,B24-14A.; Pemakai: B24-15E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1613,7 +1613,7 @@
 - **Rumus & prosedur:** Rangkai A–D, lalu gunakan definisi B24-12A untuk semua a,b.
 - **Contoh & latihan:** Nyatakan primary decomposition belum dipakai dalam proof ini.
 - **Batas & asumsi:** R commutative ber-1 Noetherian; tidak menghapus hypothesis Noetherian dari theorem.
-- **Keterkaitan:** Alat B24-15A,B24-15D,B24-12A; dipakai B24-16A.
+- **Keterkaitan:** Alat: B24-15A,B24-15D,B24-12A, B24-14D.; Pemakai: B24-16A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1632,7 +1632,7 @@
 - **Rumus & prosedur:** Minta penulis menunjukkan letak pemakaian masing-masing di proof.
 - **Contoh & latihan:** Tandai kesalahan mengganti stability dengan cancellativity b.
 - **Batas & asumsi:** Tidak mencari counterexample general tanpa hypothesis; unit ini audit mandiri proof yang sudah dibuat.
-- **Keterkaitan:** Alat B24-15A–E; menutup Bab melalui checklist logika.
+- **Keterkaitan:** Alat: B24-15A,B24-15B,B24-15C,B24-15D,B24-15E.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab melalui checklist logika.
 
 </details>
 
@@ -1660,7 +1660,7 @@
 - **Rumus & prosedur:** Terapkan B24-14D lalu B24-15E pada setiap komponen.
 - **Contoh & latihan:** Di Z,(12)=(4)∩(3) memberi radicals(2),(3).
 - **Batas & asumsi:** Tidak mengklaim semua komponen unik; belum minimality.
-- **Keterkaitan:** Alat B24-14D,B24-15E; dipakai B24-16B.
+- **Keterkaitan:** Alat: B24-14D,B24-15E.; Pemakai: B24-16B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1679,7 +1679,7 @@
 - **Rumus & prosedur:** Pilih maximum exponent; gunakan radical finite intersection untuk radical p.
 - **Contoh & latihan:** Di Z,(4)∩(8)=(8), keduanya2Z-primary.
 - **Batas & asumsi:** Daftar finite, radical sama; intersection berbeda radical belum primer.
-- **Keterkaitan:** Alat B24-12D,B24-10D; dipakai B24-16C.
+- **Keterkaitan:** Alat: B24-12D,B24-10D, B24-16A.; Pemakai: B24-16C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1698,7 +1698,7 @@
 - **Rumus & prosedur:** Gabungkan B lalu hapus komponen yang tidak mengubah intersection; finite daftar menjamin berhenti.
 - **Contoh & latihan:** (4)∩(8)∩(3) direduksi menjadi(8)∩(3) di Z.
 - **Batas & asumsi:** Minimal bukan jumlah koefisien minimal suatu generating set ideal.
-- **Keterkaitan:** Alat B24-16A,B24-16B; dipakai B24-19B.
+- **Keterkaitan:** Alat: B24-16A,B24-16B, B24-10D, B24-12C.; Pemakai: B24-19B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1717,7 +1717,7 @@
 - **Rumus & prosedur:** Gunakan prime-product lemma dari definisi prima dengan induksi finite; ambil inclusion minimal.
 - **Contoh & latihan:** Untuk I=(x²,xy), radicals(x),(x,y) memberi minimal(x).
 - **Batas & asumsi:** Tidak menyamakan semua radicals komponen dengan minimal primes.
-- **Keterkaitan:** Alat B24-10D,B24-12C dan prime Buku18; dipakai B24-18E.
+- **Keterkaitan:** Alat: B24-10D,B24-12C dan prime Buku18, B24-10C.; Pemakai: B24-18E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1736,7 +1736,7 @@
 - **Rumus & prosedur:** x∉I tetapi x²∈I; quotient menyimpan nonzero nilpoten[x].
 - **Contoh & latihan:** Bandingkan dengan garis x=0 hanya sebagai preview set; detail geometric Buku27.
 - **Batas & asumsi:** Tidak mengganti I dengan radical sebelum mencari primary components.
-- **Keterkaitan:** Alat B24-10F,B24-13E; dipakai contoh B24-17A.
+- **Keterkaitan:** Alat: B24-10F,B24-13E.; Pemakai: B24-17A.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1764,7 +1764,7 @@
 - **Rumus & prosedur:** Nyatakan tiga tugas, bukan menyimpulkan hanya dari radicals.
 - **Contoh & latihan:** Periksa generator x²,xy masuk kedua komponen sebagai arah awal.
 - **Batas & asumsi:** R Noetherian dari B24-08B; belum cukup untuk membenarkan candidate spesifik.
-- **Keterkaitan:** Alat B24-13E,B24-16A; dipakai B24-17B.
+- **Keterkaitan:** Alat: B24-13E,B24-16A, B24-08B, B24-16E.; Pemakai: B24-17B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1783,7 +1783,7 @@
 - **Rumus & prosedur:** Ekspansi multiplier polynomial menghasilkan hanya monomial tersebut; setiap monomial divisible jelas masuk ideal.
 - **Contoh & latihan:** Untuk I, x^a y^b masuk iff a≥2 atau(a≥1,b≥1).
 - **Batas & asumsi:** Polynomial support finite; pemeriksaan grid hanya cross-check, bukan proof universal.
-- **Keterkaitan:** Alat polynomial Buku17 dan basis Buku09; dipakai B24-17C.
+- **Keterkaitan:** Alat: polynomial Buku17 dan basis Buku09, B24-17A.; Pemakai: B24-17C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1802,7 +1802,7 @@
 - **Rumus & prosedur:** Gabungkan dua predicate menjadi a≥2 atau(a≥1,b≥1), lalu B.
 - **Contoh & latihan:** Latihan: uji x, y, xy, x² untuk memperjelas inclusion strict.
 - **Batas & asumsi:** k field; tidak berhenti pada empat sampel itu sebagai proof.
-- **Keterkaitan:** Alat B24-17B; dipakai B24-17D.
+- **Keterkaitan:** Alat: B24-17B, B24-12B.; Pemakai: B24-17D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1821,7 +1821,7 @@
 - **Rumus & prosedur:** Gunakan B24-13C dan definisi prime quotient.
 - **Contoh & latihan:** Nyatakan √Q1=(x),√Q2=(x,y).
 - **Batas & asumsi:** Tidak menyebut Q2 prima; kelas x nonzero nilpoten.
-- **Keterkaitan:** Alat B24-13C,B24-12B,B24-12C; dipakai B24-17E.
+- **Keterkaitan:** Alat: B24-13C,B24-12B,B24-12C, B24-17C.; Pemakai: B24-17E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1840,7 +1840,7 @@
 - **Rumus & prosedur:** Menghapus salah satu memperbesar ideal; radicals berbeda memenuhi kondisi minimal decomposition.
 - **Contoh & latihan:** Tulis dua inclusion I⊊Q1 dan I⊊Q2.
 - **Batas & asumsi:** Minimal tidak menyatakan uniqueness Q2; diuji Bab19.
-- **Keterkaitan:** Alat B24-17C,B24-17D,B24-16C; dipakai B24-19D.
+- **Keterkaitan:** Alat: B24-17C,B24-17D,B24-16C.; Pemakai: B24-19D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1859,7 +1859,7 @@
 - **Rumus & prosedur:** Gunakan B24-13D; semua nonconstant monomial quotient nilpoten karena degree bound2 dan3.
 - **Contoh & latihan:** Hitung y²≠0 tetapi y³=0; bandingkan dengan y pada R/I yang tak nilpoten.
 - **Batas & asumsi:** Tidak memakai ukuran cardinality field k; basis quotient enam monomial hanya dimensi k.
-- **Keterkaitan:** Alat B24-13D,B24-17B; uji mandiri criterion maximal radical.
+- **Keterkaitan:** Alat: B24-13D,B24-17B.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: uji mandiri criterion maximal radical.
 
 </details>
 
@@ -1878,7 +1878,7 @@
 - **Rumus & prosedur:** Uji setiap monomial dengan mengalikan y; perhatikan x masuk colon tetapi x∉I.
 - **Contoh & latihan:** Jelaskan mengapa operasi ini tidak menghasilkan seluruh primary decomposition.
 - **Batas & asumsi:** Hanya witness powers; ring localization Buku25 tidak dikonstruksi di sini.
-- **Keterkaitan:** Alat B24-11C,B24-17B; menutup Bab dengan uji mandiri pemisahan komponen.
+- **Keterkaitan:** Alat: B24-11C,B24-17B.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup Bab dengan uji mandiri pemisahan komponen.
 
 </details>
 
@@ -1906,7 +1906,7 @@
 - **Rumus & prosedur:** Bedakan seluruh annihilators dari yang prima; untuk M=0 set kosong.
 - **Contoh & latihan:** Untuk R/Q,Q p-primary, Ann([a]) dengan[a]≠0 mempunyai radical p.
 - **Batas & asumsi:** Bukti radical equality: Q⊆Ann([a]); ra∈Q,a∉Q⇒r∈√Q; gabungkan kedua arah.
-- **Keterkaitan:** Alat annihilator B23-09B,B24-12A; dipakai B24-18B.
+- **Keterkaitan:** Alat: annihilator B23-09B,B24-12A.; Pemakai: B24-18B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1925,7 +1925,7 @@
 - **Rumus & prosedur:** Jika intersection finite ideal adalah prima P, product ideal termuat P memaksa satu ideal sama P; radical annihilator komponen itu p_i.
 - **Contoh & latihan:** Tulis alasan komponen nol dapat diabaikan karena annihilatornya R.
 - **Batas & asumsi:** Finite decomposition; tidak meminjam exact functors atau tensor Buku26.
-- **Keterkaitan:** Alat B24-18A,B24-16A dan B23-06C; dipakai uniqueness B24-19C.
+- **Keterkaitan:** Alat: B24-18A,B24-16A dan B23-06C.; Pemakai: B24-19C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1944,7 +1944,7 @@
 - **Rumus & prosedur:** Gunakan monomial criterion tanpa membatasi degree f.
 - **Contoh & latihan:** P=(x,y) prima maximal, sehingga associated.
 - **Batas & asumsi:** R=k[x,y],I=(x²,xy); annihilator di R bukan di quotient tanpa label.
-- **Keterkaitan:** Alat B24-17B,B24-18A; dipakai B24-18E.
+- **Keterkaitan:** Alat: B24-17B,B24-18A.; Pemakai: B24-18E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1963,7 +1963,7 @@
 - **Rumus & prosedur:** Gunakan criterion exponent, jadi Ann([y])=(x) prima.
 - **Contoh & latihan:** Dua witness memberi(x),(x,y)⊆Ass(R/I); B menutup kemungkinan lain.
 - **Batas & asumsi:** Jangan menyamakan kedua annihilators karena sama-sama proper.
-- **Keterkaitan:** Alat B24-17B,B24-18B; dipakai B24-18E.
+- **Keterkaitan:** Alat: B24-17B,B24-18B.; Pemakai: B24-18E.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -1982,7 +1982,7 @@
 - **Rumus & prosedur:** Gabungkan witness C,D dengan bound B; embedded berarti associated tidak minimal dalam set tersebut.
 - **Contoh & latihan:** Underlying zero set I tetap x=0; titik(0,0) bukan komponen irreducible baru.
 - **Batas & asumsi:** Geometri formal Buku27; tidak menyalin klaim dokumentasi M2 terlalu luas.
-- **Keterkaitan:** Alat B24-18B,B24-18C,B24-18D dan B24-16D; dipakai B24-19D.
+- **Keterkaitan:** Alat: B24-18B,B24-18C,B24-18D dan B24-16D.; Pemakai: B24-19D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -2010,7 +2010,7 @@
 - **Rumus & prosedur:** Maximality memberi Ann(bm)=P, sehingga a∈P; proper karena m≠0.
 - **Contoh & latihan:** Keluarga annihilator dalam submodul nonzero mempunyai anggota maksimal dari ACC.
 - **Batas & asumsi:** Ring Noetherian; submodul yang dipakai harus tertutup scalar supaya bm tetap di keluarga.
-- **Keterkaitan:** Alat B24-02D,B24-18A; dipakai B24-19B.
+- **Keterkaitan:** Alat: B24-02D,B24-18A.; Pemakai: B24-19B.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -2029,7 +2029,7 @@
 - **Rumus & prosedur:** Setiap nonzero rt juga hanya ditopang komponen i; annihilatornya radical p_i oleh B24-18A. Pilih annihilator maksimal di submodul R[t], gunakan A agar prima, sehingga sama p_i.
 - **Contoh & latihan:** Kasus satu komponen memakai intersection kosong=R dan t=1 di luar Q_i.
 - **Batas & asumsi:** Noetherian dan irredundant; tidak mengasumsikan set radicals sudah unik.
-- **Keterkaitan:** Alat B24-17E sebagai model witness,B24-19A,B24-18A; dipakai B24-19C.
+- **Keterkaitan:** Alat: B24-17E sebagai model witness,B24-19A,B24-18A, B24-16C.; Pemakai: B24-19C.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -2048,7 +2048,7 @@
 - **Rumus & prosedur:** Gabungkan dua arah lalu jelaskan Ass didefinisikan tanpa memilih decomposition.
 - **Contoh & latihan:** Dua decomposition contoh I harus memberi set{(x),(x,y)} yang sama.
 - **Batas & asumsi:** Tidak menyimpulkan tiap primary component unik; hal itu lebih kuat dan umumnya salah.
-- **Keterkaitan:** Alat B24-18B,B24-19B,B24-16D; dipakai B24-19D.
+- **Keterkaitan:** Alat: B24-18B,B24-19B,B24-16D.; Pemakai: B24-19D.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -2067,7 +2067,7 @@
 - **Rumus & prosedur:** Jika f=xg, substitusi y=λx mod x² memberi f≡xg(0,0); jadi f∈Qλ iff g∈(x,y), sehingga intersection I. Untuk λ≠μ, y−λx mod Qμ=(μ−λ)x≠0.
 - **Contoh & latihan:** Bandingkan λ=0 dan1; keduanya minimal decomposition dengan radicals sama.
 - **Batas & asumsi:** k field, tidak perlu algebraically closed; nonuniqueness komponen embedded, bukan set radicals.
-- **Keterkaitan:** Alat B24-13C,B24-17E,B24-18E,B24-19C; dipakai B24-19F.
+- **Keterkaitan:** Alat: B24-13C,B24-17E,B24-18E,B24-19C.; Pemakai: B24-19F.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -2086,7 +2086,7 @@
 - **Rumus & prosedur:** Untuk j≠i pilih a_j∈p_j\p_i, lalu pangkat s_j∈Q_j\p_i; product s∈∩_(j≠i)Q_j di luar p_i, sehingga r∈Q_i memberi sr∈I. Sebaliknya sr∈I⊆Q_i,s∉√Q_i memaksa r∈Q_i lewat primary.
 - **Contoh & latihan:** Pada I=(x²,xy), komponen isolated(x) recovered dengan s=y; komponen embedded tidak memenuhi minimality.
 - **Batas & asumsi:** Noetherian memberi decomposition; proof witness ini tidak membangun localization ring, yang tetap Buku25.
-- **Keterkaitan:** Alat B24-12A,B24-16D dan witness B24-19B; dipakai B24-19F.
+- **Keterkaitan:** Alat: B24-12A,B24-16D dan witness B24-19B.; Pemakai: B24-19F.; Orientasi: tidak dinyatakan.; Catatan: tidak dinyatakan.
 
 </details>
 
@@ -2105,7 +2105,7 @@
 - **Rumus & prosedur:** Minta tiga certificate: equality set dari C, witness recovery dari E, family Qλ dari D.
 - **Contoh & latihan:** Jelaskan mengapa embedded prime bukan komponen titik baru; jangan mulai theory schemes.
 - **Batas & asumsi:** Lokalisasi/Spec Buku25, Tor/Ext Buku26, geometri affine Buku27; tidak mengklaim ketiganya sudah tersedia.
-- **Keterkaitan:** Alat B24-19C,B24-19D,B24-19E; menutup buku sebagai audit mandiri ownership dan uniqueness.
+- **Keterkaitan:** Alat: B24-19C,B24-19D,B24-19E.; Pemakai: tidak dinyatakan.; Orientasi: tidak dinyatakan.; Catatan: menutup buku sebagai audit mandiri ownership dan uniqueness.
 
 </details>
 

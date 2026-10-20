@@ -4,6 +4,7 @@ import hashlib
 import html
 import json
 import re
+from keterkaitan_r05 import check_graph
 from pathlib import Path
 W=Path(__file__).resolve().parent
 ROOT=W.parents[2]
@@ -51,6 +52,7 @@ def check_all(ss):
    for u in c['units']:
     for text in u['brief'].values():
      for r in re.findall(r'B(?:23|24)-\d{2}[A-G]',text):assert r in known,(u['id'],r)
+ check_graph(ss)
  return known
 def render(s):
  check(s);e=lambda v:html.escape(v,quote=False)

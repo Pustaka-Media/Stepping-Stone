@@ -46,3 +46,13 @@ Uji struktur mencakup nesting HTML, jumlah summary, urutan/nilai label Brief pad
 ## 5. Penyerahan dan berhenti ronde
 
 Commit/push wajib ke branch sesi `arena/b05be8bf-panduan-kerja-arena-agent`; hash penyerahan dirujuk di chat agar tidak membuat self-reference dalam berkas. Audit wajib sebelum ronde berikutnya. Mandat audit ada di `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_05_MODUL_KOMUTATIF_GEOMETRI_ALJABAR/instruksi_audit_r05_23_24.md` §1–5, memakai lensa kebenaran dan overlap pada seluruh196 Brief. Status hasil saat penyerahan adalah PASS lokal, bukan persetujuan Auditor dan bukan penutupan Rumpun05. Berhenti setelah Buku23–24;25–27 tidak dibangun pada ronde ini.
+
+## 6. Perbaikan lima temuan audit
+
+Snapshot yang diaudit adalah `7c8b30d30f182f210dfccc4acec05855d9ef5f3a`. Kelima temuan wajib ditangani Executor; keputusan penutupan tetap pada Auditor/Operator. Detail: `Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_05_MODUL_KOMUTATIF_GEOMETRI_ALJABAR/tanggapan_audit_r05.md` §1–4.
+
+Rank15A–D kini terbatas pada ring dengan maximal ideal yang tersedia, bukan general existence dari Buku18. Rute maximal ideal dan kebutuhan Zorn di luar cakupan dinyatakan eksplisit.17C bukan pemakai rank. Keterkaitan196 Brief memakai slot `Alat`, `Pemakai`, `Orientasi`, `Catatan`;48 backlink ditambahkan. Validator graf memeriksa168 klaim pemakai, nol backlink hilang, nol alat maju. Graph ini hanya deklarasi, bukan pembuktian kebutuhan semua bekal.
+
+Regresi tambahan: `python3 uji_perbaikan_audit_r05.py`, menolak7 mutant graf. Uji produksi tetap153 fixture/9 mutant/701 hash terjaga/6file idempotent. Seluruh196 Poin tetap;195 Tujuan tetap, hanya15A berubah untuk hipotesis. Tidak mengacak bahasa demi variasi kosmetik.
+
+`hasil_pembangunan_r05_fase_awal.json` mempertahankan byte dan hash laporan pada commit audit. `review_authoring_r05.json` serta ledger sumber/baseline juga tetap rekaman fase awal; hash lama bukan klaim telah mereview target baru. Review terarah terbaru ada pada `review_perbaikan_audit_r05.json`; hasil regresi dan hash target terbaru pada `hasil_perbaikan_audit_r05.json`. `hasil_pembangunan_r05.json` adalah hasil uji produksi yang dijalankan kembali atas target perbaikan. Tidak ada klaim review baru independen atas seluruh196 Brief. Buku25–27 tetap kerangka; PR17 tetap tidak di-merge/ditutup.

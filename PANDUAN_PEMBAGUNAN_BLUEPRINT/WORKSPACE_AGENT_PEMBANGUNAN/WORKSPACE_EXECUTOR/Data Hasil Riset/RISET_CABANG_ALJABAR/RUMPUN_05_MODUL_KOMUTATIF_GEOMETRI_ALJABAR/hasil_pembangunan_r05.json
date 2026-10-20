@@ -4,7 +4,7 @@
     "23": {
       "bab": 18,
       "brief": 95,
-      "target_sha256": "b5b8c0e37566f19ccc86849ae6ccdc00b06606bed955f167e92777fcb5cbed5e",
+      "target_sha256": "f70126b67933f42c2a201caeb68dbf6d48b35dfaaf58dacb5ab516bbe50110b3",
       "pola": [
         5,
         5,
@@ -29,7 +29,7 @@
     "24": {
       "bab": 19,
       "brief": 101,
-      "target_sha256": "84306906b68665793b1c425ded203c023a62d0d3845dc9b750985851e0603fdc",
+      "target_sha256": "4a01a03d9f6223149cd5475d699ec1377f6c78415ac5f3b0ff36c5bfdb16e2c5",
       "pola": [
         5,
         5,

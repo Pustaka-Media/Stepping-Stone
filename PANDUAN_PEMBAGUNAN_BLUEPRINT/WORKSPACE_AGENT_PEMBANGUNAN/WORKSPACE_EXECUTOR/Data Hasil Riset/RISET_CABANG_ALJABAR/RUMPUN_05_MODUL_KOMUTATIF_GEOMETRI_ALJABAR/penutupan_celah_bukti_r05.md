@@ -8,7 +8,7 @@ Dokumen ini menjelaskan bagaimana celah eksposisi riset Buku23–24 ditangani da
 
 B23-11A–12G membangun definisi basis melalui koefisien finite unik, direct sum fungsi bersupport finite dan delta basis (ring nonnol untuk basis berlabel), serta F(a)=Σa(s)b_s. Evaluasi pada setiap indeks memberi uniqueness; union support finite memberi linearitas. Lift finite free memilih preimage tiap basis dan memperluas, tidak mengklaim lift unik. Ring nol dipisahkan pada11E; tidak diberi invariant rank dari jumlah label.
 
-B23-15A: iso R^m→R^n mengirim pR^m ke pR^n, dengan inverse memberi equality. Quotient menjadi iso (R/p)^m→(R/p)^n; dimensi ruang vektor finite memberi m=n. R komutatif nonnol dan keberadaan maximal ideal dari Buku18 adalah bekal eksplisit. Tidak memakai tensor.
+B23-15A setelah perbaikan audit: R komutatif ber-1 nonnol DILENGKAPI maximal ideal p yang tersedia (contoh Z,p=2Z). Iso R^m→R^n mengirim pR^m tepat ke pR^n; quotient menjadi iso (R/p)^m→(R/p)^n dan dimensi finite memberi m=n. B18-18B hanya menyediakan criterion quotient field untuk p yang sudah maximal, bukan existence p. Klaim awal bahwa existence dari Buku18 merupakan bekal dicabut: rute umum memerlukan lemma Zorn di luar cakupan. B23-15B–D mengikuti hipotesis terbatas ini;17C tentang fg/fp tidak memakai rank. Tidak memakai tensor.
 
 B23-17C memisahkan fg/fp. B24-04A–E: R^n Noetherian dibuktikan induksi melalui sumbu dan quotient; setiap fg module quotient R^n, maka semua submodulnya fg, termasuk kernel generator. Generator kernel memberi finite matrix presentation. Penggabungan Noetherian pada03E menggunakan intersection, image dan lift generator, bukan snake lemma.
 
