@@ -1,0 +1,2930 @@
+{
+  "number": 32,
+  "title": "Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/06. Aljabar Khusus/Blueprint Buku 32.md",
+  "original_bounds": "Batas: aljabar Boolean — operasi logika, sifatnya, dan penerapannya pada rangkaian digital. Logika pembuktian serta teori model menjadi milik cabang Logika Matematika, hukum ekuivalensi proposisi serta bentuk normal dan fungsi Boolean menjadi milik cabang Logika Matematika Buku 06–07; teori kisi umum di Buku 33.",
+  "metadata": {
+    "level": "S1 GLOBAL; proof dan constructive algebra; extensions dibatasi eksplisit.",
+    "fokus": "Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital",
+    "tujuan": [
+      "Batas: aljabar Boolean — operasi logika, sifatnya, dan penerapannya pada rangkaian digital. Logika pembuktian serta teori model menjadi milik cabang Logika Matematika, hukum ekuivalensi proposisi serta bentuk normal dan fungsi Boolean menjadi milik cabang Logika Matematika Buku 06–07; teori kisi umum di Buku 33. Operasi diperlakukan aljabar,tidak mengulang kursus ekuivalensi proposisi.",
+      "Equivalence Boolean/lattice dimiliki buku ini,detail order umum tetap33.",
+      "Uniqueness memakai distributivity,tidak hanya boundedness.",
+      "Tukar meet/join dan0/1 sambil menjaga complement.",
+      "Constants dan complement termasuk data preservation.",
+      "Subset harus memuat constants dan complement,tidak cukup sublattice.",
+      "Product membuat struktur baru,interval membutuhkan complement relatif.",
+      "Ideal mengkode bagian yang akan dinolkan pada quotient.",
+      "Relasi equivalence diturunkan dari ideal sebelum menulis operasi kelas.",
+      "Duality ideal/filter dipakai secara finite,tanpa ultrafilter lemma infinite.",
+      "Residual nonzero menutup gap lemma atom sumber.",
+      "Map atom memberi classification Boolean finite,tidak Stone duality infinite.",
+      "Bentuk2ⁿ berasal atoms,bukan asumsi bit strings sejak awal.",
+      "Arah fungsi set berlawanan arah hom Boolean.",
+      "Automorfisme Boolean finite sama dengan permutasi atoms.",
+      "Equivalence ring diturunkan secara aljabar,tanpa mengimpor logical normal form.",
+      "Semua elemen Boolean ring idempotent dan membelah ring menjadi product.",
+      "Rangkaian dipandang modulo perilaku switching ideal,bukan diagram literal.",
+      "Universal gate digunakan sebagai konstruksi circuit tertentu,bukan kursus fungsi Boolean lengkap.",
+      "Algebra memilih cabang lewat selector yang complemented.",
+      "Setiap klaim dipisahkan antara algebra,finite classification dan model gate."
+    ],
+    "pengayaan": "Bagian pembanding symmetric/exterior,ekstensi sentral Lie,dan closure/order fixed points dibatasi lokal;tanpa teori lanjut yang dikecualikan batas asli.",
+    "posisi": "Rumpun06 Buku32; Buku28 dipertahankan.",
+    "prasyarat": "Set operations dan algebra elementary; order lattice yang dibutuhkan dibangun lokal sebelum equivalence. Kisi umum tetap33.",
+    "konvensi": "k field. Tensor vector spaces finite-dimensional kecuali counterexample. Lie contoh char0; alternating wajib. Ordinary group characters atas C. Boolean asal nontrivial,quotient singleton diberi label. Lattice nonempty,set-sized.",
+    "cakupan": [
+      "Aljabar Boolean sebagai struktur",
+      "Order yang ditentukan operasi",
+      "Complement unik dan De Morgan",
+      "Dualitas Boolean",
+      "Homomorfisme Boolean",
+      "Subaljabar dan generated structure",
+      "Product Boolean dan interval",
+      "Ideal Boolean",
+      "Quotient Boolean melalui symmetric difference",
+      "Filter dan maximal ideal finite",
+      "Atom dan dekomposisi finite",
+      "Representasi powerset finite",
+      "Cardinality dan subalgebra partition",
+      "Hom finite powerset dan inverse image",
+      "Automorfisme dan simetri atom",
+      "Boolean ring dan karakteristik dua",
+      "Pemecahan oleh idempotent",
+      "Model saklar series-parallel",
+      "Gate NAND dan implementasi identitas",
+      "Multiplexer dan isolasi blok",
+      "Dossier struktur dan switching"
+    ],
+    "hasil_belajar": [
+      [
+        "Pembaca mampu menyebut carrier dan lima operasi/constants.",
+        "Pembaca mampu memakai commutative,associative,idempotent dan absorption.",
+        "Pembaca mampu menguji a∧1=a,a∨0=a dan absorbing counterparts.",
+        "Pembaca mampu memeriksa a∧(b∨c)=(a∧b)∨(a∧c).",
+        "Pembaca mampu mencari b dengan a∧b=0,a∨b=1."
+      ],
+      [
+        "Pembaca mampu memakai absorption untuk dua implications.",
+        "Pembaca mampu membuktikan reflexive dari idempotence.",
+        "Pembaca mampu memeriksa a∧b lower bound.",
+        "Pembaca mampu memakai order definitions dan distributivity/absorption.",
+        "Pembaca mampu mengembangkan a=(a∧b)∨(a∧b′)."
+      ],
+      [
+        "Pembaca mampu menulis b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c.",
+        "Pembaca mampu memperhatikan a complement a′.",
+        "Pembaca mampu membuktikan complement membalik order Boolean.",
+        "Pembaca mampu membuktikan a′∨b′ complement a∧b dengan dua equations.",
+        "Pembaca mampu mengambil atom a di M3 dengan atom b,c lain."
+      ],
+      [
+        "Pembaca mampu menukar tiap identity dan melihat paired axiom.",
+        "Pembaca mampu mentransformasi absorption dan distributivity.",
+        "Pembaca mampu menunjukkan(a∨b)′=a′∧b′.",
+        "Pembaca mampu membalik a≤b menjadi b′≤a′.",
+        "Pembaca mampu menulis proof satu identity."
+      ],
+      [
+        "Pembaca mampu menguji f(a∧b),f(a∨b),f0,f1.",
+        "Pembaca mampu memakai a∧b=a.",
+        "Pembaca mampu mendefinisikan ker0 f={a:f(a)=0}.",
+        "Pembaca mampu menggunakan symmetric difference a△b=(a∧b′)∨(a′∧b).",
+        "Pembaca mampu membuktikan image hom Boolean subalgebra dan inverse bijective hom menjaga operasi."
+      ],
+      [
+        "Pembaca mampu memeriksa closure complement dan joins.",
+        "Pembaca mampu menunjukkan{0,1} tertutup.",
+        "Pembaca mampu membentuk subset{0,a,a′,1}.",
+        "Pembaca mampu memakai blocks hasil intersections a_i atau a_i′ yang nonzero.",
+        "Pembaca mampu membedakan unital subalgebra dari proper ideal Boolean."
+      ],
+      [
+        "Pembaca mampu memeriksa axioms per coordinate.",
+        "Pembaca mampu menunjukkan projections menjaga operasi/constants.",
+        "Pembaca mampu membatasi meet/join pada≤a.",
+        "Pembaca mampu memetakan x↦(x∧a,x∧a′).",
+        "Pembaca mampu menghitung cardinality product."
+      ],
+      [
+        "Pembaca mampu memakai monotonicity join di bawah a.",
+        "Pembaca mampu mendefinisikan join ideal sebagai downward closure finite joins generators.",
+        "Pembaca mampu memeriksa0 dan dua closure conditions.",
+        "Pembaca mampu membuktikan proper ideal tidak memuat pasangan complementary sekaligus.",
+        "Pembaca mampu menarik ideal melalui preimage hom Boolean dan menjaga properness."
+      ],
+      [
+        "Pembaca mampu memakai a△a=0 dan symmetry.",
+        "Pembaca mampu memakai(a∧c)△(b∧d)≤(a△b)∨(c△d).",
+        "Pembaca mampu mendefinisikan q(a)=[a].",
+        "Pembaca mampu memakai ideal ker0 f.",
+        "Pembaca mampu mengidentifikasi quotient powerset dengan penghapusan subset atom."
+      ],
+      [
+        "Pembaca mampu memetakan I ke{a′:a∈I}.",
+        "Pembaca mampu mengambil meet semua members finite filter.",
+        "Pembaca mampu menunjukkan↑p untuk atom p proper maximal filter.",
+        "Pembaca mampu menghubungkan complement filter ke maximal ideal.",
+        "Pembaca mampu menolak finite meet semua members untuk infinite filter."
+      ],
+      [
+        "Pembaca mampu memilih element minimal nonzero dalam↓b.",
+        "Pembaca mampu membuktikan atoms berbeda memiliki meet nol.",
+        "Pembaca mampu menulis s join atoms≤b.",
+        "Pembaca mampu memakai distributivity p=p∧∨ai.",
+        "Pembaca mampu menyamakan dua joins subsets atoms."
+      ],
+      [
+        "Pembaca mampu memakai decomposition b dan join-prime atom.",
+        "Pembaca mampu membuktikan atom representation menjaga meet.",
+        "Pembaca mampu memakai atom join-prime.",
+        "Pembaca mampu membuktikan atom representation menjaga complement relatif universe atoms.",
+        "Pembaca mampu menyimpulkan B≅P(X)."
+      ],
+      [
+        "Pembaca mampu menghitung subsets atom.",
+        "Pembaca mampu menghitung atoms≤a.",
+        "Pembaca mampu mengambil unions blocks partition X.",
+        "Pembaca mampu memilih atoms finite subalgebra sebagai nonempty subsets X.",
+        "Pembaca mampu membandingkan dua partitions."
+      ],
+      [
+        "Pembaca mampu menguji inverse image u:Y→X menjaga union dan intersection.",
+        "Pembaca mampu memulihkan fungsi set dari images singleton suatu hom powerset finite.",
+        "Pembaca mampu menghitung(v∘u)⁻¹=u⁻¹∘v⁻¹ dengan domains cocok.",
+        "Pembaca mampu membuktikan inverse-image hom injective tepat saat fungsi set surjective.",
+        "Pembaca mampu membuktikan inverse-image hom surjective tepat saat fungsi set injective."
+      ],
+      [
+        "Pembaca mampu memakai order isomorphism.",
+        "Pembaca mampu mengirim subset atom ke permuted subset.",
+        "Pembaca mampu memakai atom decomposition.",
+        "Pembaca mampu mengklasifikasi orbit elemen Boolean finite melalui jumlah atoms di bawahnya.",
+        "Pembaca mampu menghitung stabilizer elemen melalui dua kelompok atoms complementary."
+      ],
+      [
+        "Pembaca mampu memakai associativity via eight disjoint regions tiga elements.",
+        "Pembaca mampu mengembangkan a∧(b△c).",
+        "Pembaca mampu mengevaluasi(x+1)²=x+1 dan x²=x.",
+        "Pembaca mampu mengembangkan(x+y)²=x+y.",
+        "Pembaca mampu menetapkan x∧y=xy,x∨y=x+y+xy,x′=1+x.",
+        "Pembaca mampu menerjemahkan homomorfisme antara bahasa Boolean algebra dan Boolean ring."
+      ],
+      [
+        "Pembaca mampu menghitung aa′=a+a²=0.",
+        "Pembaca mampu mengirim r↦(ar,a′r).",
+        "Pembaca mampu mengidentifikasi principal Boolean ideal dengan ideal ring aR.",
+        "Pembaca mampu mencocokkan quotient Boolean ring dengan quotient melalui symmetric difference.",
+        "Pembaca mampu memakai R=F2×F2,a=(1,0)."
+      ],
+      [
+        "Pembaca mampu menelusuri jalur tertutup dua contacts.",
+        "Pembaca mampu membuktikan parallel contacts merealisasikan join pada model ideal.",
+        "Pembaca mampu mendefinisikan evaluation tiap diagram.",
+        "Pembaca mampu memakai absorption a∨(a∧b)=a.",
+        "Pembaca mampu menyederhanakan(a∨b)∧(a∨b′)∧(a∨b)."
+      ],
+      [
+        "Pembaca mampu memasang kedua inputs a.",
+        "Pembaca mampu memasang NAND pertama pada a,b.",
+        "Pembaca mampu membuat negasi a,b dengan tied NAND.",
+        "Pembaca mampu membedakan satu output dibagi ke dua inputs dan dua gate terpisah.",
+        "Pembaca mampu mengganti parallel dan series."
+      ],
+      [
+        "Pembaca mampu mengevaluasi s=1 dan s=0.",
+        "Pembaca mampu menghitung(s∧a)∧(s′∧b)=0.",
+        "Pembaca mampu memasang a=b.",
+        "Pembaca mampu memakai b=a′.",
+        "Pembaca mampu mengganti subcircuit dengan equivalent block."
+      ],
+      [
+        "Pembaca mampu membangun P({1,2,3}).",
+        "Pembaca mampu memakai I=P({1}).",
+        "Pembaca mampu memilih u:{a,b,c}→{1,2},u(a)=u(b)=1,u(c)=2.",
+        "Pembaca mampu membandingkan NAND constructions dan M(s,a,a).",
+        "Pembaca mampu merujuk poset/kisi33 sebagai struktur umum."
+      ]
+    ],
+    "batas_cakupan": "Batas: aljabar Boolean — operasi logika, sifatnya, dan penerapannya pada rangkaian digital. Logika pembuktian serta teori model menjadi milik cabang Logika Matematika, hukum ekuivalensi proposisi serta bentuk normal dan fungsi Boolean menjadi milik cabang Logika Matematika Buku 06–07; teori kisi umum di Buku 33.",
+    "jalur_inti": "Urutan Bab dan Orientasi sebagai jalur baca. Alat adalah bekal Bab authored ditambah dependencies intraBab kritis; bukan klaim graf minimal/lengkap seluruh lemma.",
+    "pola_evaluasi": "Proof maps dan well-definedness; certificate exact/counterexample; sumber dan bukti lokal dibedakan.",
+    "rujukan": "sumber_pembangunan_r06_29_33.json; penutupan_celah_bukti_r06_29_33.md. Pembacaan selektif,bukan eksekusi software atau audit independen.",
+    "authoring": "Task,proof steps,contoh authored per unit. Definisi/Batas dibagi per Bab. Tujuan/kerangka prosedur/Catatan default diturunkan dari taskcard; bukan klaim prosa bebas seluruh unit."
+  },
+  "chapters": [
+    {
+      "title": "Aljabar Boolean sebagai struktur",
+      "note": "Batas: aljabar Boolean — operasi logika, sifatnya, dan penerapannya pada rangkaian digital. Logika pembuktian serta teori model menjadi milik cabang Logika Matematika, hukum ekuivalensi proposisi serta bentuk normal dan fungsi Boolean menjadi milik cabang Logika Matematika Buku 06–07; teori kisi umum di Buku 33. Operasi diperlakukan aljabar,tidak mengulang kursus ekuivalensi proposisi.",
+      "definition": "B dengan∧,∨,complement a′,0,1; bounded distributive complemented lattice,0≠1 pada B asal.",
+      "bounds": "Kisi umum di Buku33; logika formal dan normal forms di cabang Logika.",
+      "units": [
+        {
+          "id": "B32-01A",
+          "title": "Data struktur Boolean",
+          "source_line": 2,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan model dan syntax.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyebut carrier dan lima operasi/constants.",
+            "Poin bahasan": "• menyebut carrier dan lima operasi/constants; • memeriksa closure; • membedakan model dan syntax",
+            "Definisi & notasi": "B dengan∧,∨,complement a′,0,1; bounded distributive complemented lattice,0≠1 pada B asal.",
+            "Rumus & prosedur": "Rangka argumen: menyebut carrier dan lima operasi/constants. memeriksa closure. membedakan model dan syntax.",
+            "Contoh & latihan": "P({1,2}) dengan intersection,union,relative complement.",
+            "Batas & asumsi": "Kisi umum di Buku33; logika formal dan normal forms di cabang Logika.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: tidak dicatat; Orientasi: B32-01B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": []
+        },
+        {
+          "id": "B32-01B",
+          "title": "Identitas struktur",
+          "source_line": 3,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menulis quantifier.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai commutative,associative,idempotent dan absorption.",
+            "Poin bahasan": "• memakai commutative,associative,idempotent dan absorption; • membedakan axioms dan hasil; • menulis quantifier",
+            "Definisi & notasi": "B dengan∧,∨,complement a′,0,1; bounded distributive complemented lattice,0≠1 pada B asal.",
+            "Rumus & prosedur": "Rangka argumen: memakai commutative,associative,idempotent dan absorption. membedakan axioms dan hasil. menulis quantifier.",
+            "Contoh & latihan": "a∧(a∨b)=a,bukan distributivity.",
+            "Batas & asumsi": "Kisi umum di Buku33; logika formal dan normal forms di cabang Logika.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: B32-02A, B32-02B, B32-02C, B32-02D, B32-02E, B32-18A, B32-18B, B32-18C, B32-18D, B32-18E; Orientasi: B32-01C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": [
+            "B32-02A",
+            "B32-02B",
+            "B32-02C",
+            "B32-02D",
+            "B32-02E",
+            "B32-18A",
+            "B32-18B",
+            "B32-18C",
+            "B32-18D",
+            "B32-18E"
+          ]
+        },
+        {
+          "id": "B32-01C",
+          "title": "Boundedness",
+          "source_line": 4,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak memakai1 sebagai angka biasa.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji a∧1=a,a∨0=a dan absorbing counterparts.",
+            "Poin bahasan": "• menguji a∧1=a,a∨0=a dan absorbing counterparts; • menentukan bottom/top; • tidak memakai1 sebagai angka biasa",
+            "Definisi & notasi": "B dengan∧,∨,complement a′,0,1; bounded distributive complemented lattice,0≠1 pada B asal.",
+            "Rumus & prosedur": "Rangka argumen: menguji a∧1=a,a∨0=a dan absorbing counterparts. menentukan bottom/top. tidak memakai1 sebagai angka biasa.",
+            "Contoh & latihan": "Pada powerset,1=seluruh universe,bukan singleton{1}.",
+            "Batas & asumsi": "Kisi umum di Buku33; logika formal dan normal forms di cabang Logika.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: tidak dicatat; Orientasi: B32-01D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": []
+        },
+        {
+          "id": "B32-01D",
+          "title": "Distributive hypothesis",
+          "source_line": 5,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi certificate.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa a∧(b∨c)=(a∧b)∨(a∧c).",
+            "Poin bahasan": "• memeriksa a∧(b∨c)=(a∧b)∨(a∧c); • membedakan dari sekadar complemented; • memberi certificate",
+            "Definisi & notasi": "B dengan∧,∨,complement a′,0,1; bounded distributive complemented lattice,0≠1 pada B asal.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa a∧(b∨c)=(a∧b)∨(a∧c). membedakan dari sekadar complemented. memberi certificate.",
+            "Contoh & latihan": "Diamond M3 bukan Boolean meskipun semua elemen complemented.",
+            "Batas & asumsi": "Kisi umum di Buku33; logika formal dan normal forms di cabang Logika.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: B32-03A, B32-03B, B32-03C, B32-03D, B32-03E; Orientasi: B32-01E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": [
+            "B32-03A",
+            "B32-03B",
+            "B32-03C",
+            "B32-03D",
+            "B32-03E"
+          ]
+        },
+        {
+          "id": "B32-01E",
+          "title": "Complement existence",
+          "source_line": 6,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menunda uniqueness ke proof.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mencari b dengan a∧b=0,a∨b=1.",
+            "Poin bahasan": "• mencari b dengan a∧b=0,a∨b=1; • mencatat existence untuk setiap a; • menunda uniqueness ke proof",
+            "Definisi & notasi": "B dengan∧,∨,complement a′,0,1; bounded distributive complemented lattice,0≠1 pada B asal.",
+            "Rumus & prosedur": "Rangka argumen: mencari b dengan a∧b=0,a∨b=1. mencatat existence untuk setiap a. menunda uniqueness ke proof.",
+            "Contoh & latihan": "Pada P({1,2}),complement{1}={2}.",
+            "Batas & asumsi": "Kisi umum di Buku33; logika formal dan normal forms di cabang Logika.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: tidak dicatat; Orientasi: B32-02A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": []
+        }
+      ],
+      "focus": "Aljabar Boolean sebagai struktur",
+      "outcomes": [
+        "Pembaca mampu menyebut carrier dan lima operasi/constants.",
+        "Pembaca mampu memakai commutative,associative,idempotent dan absorption.",
+        "Pembaca mampu menguji a∧1=a,a∨0=a dan absorbing counterparts.",
+        "Pembaca mampu memeriksa a∧(b∨c)=(a∧b)∨(a∧c).",
+        "Pembaca mampu mencari b dengan a∧b=0,a∨b=1."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Order yang ditentukan operasi",
+      "note": "Equivalence Boolean/lattice dimiliki buku ini,detail order umum tetap33.",
+      "definition": "a≤b iff a∧b=a iff a∨b=b.",
+      "bounds": "Tidak mendefinisikan order memakai nilai numerik elements.",
+      "units": [
+        {
+          "id": "B32-02A",
+          "title": "Equivalence dua rumus order",
+          "source_line": 8,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh relation sama.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai absorption untuk dua implications.",
+            "Poin bahasan": "• memakai absorption untuk dua implications; • menghindari circularity; • memperoleh relation sama",
+            "Definisi & notasi": "a≤b iff a∧b=a iff a∨b=b.",
+            "Rumus & prosedur": "Rangka argumen: memakai absorption untuk dua implications. menghindari circularity. memperoleh relation sama.",
+            "Contoh & latihan": "Subset relation pada powerset.",
+            "Batas & asumsi": "Tidak mendefinisikan order memakai nilai numerik elements.",
+            "Keterkaitan": "Alat: B32-01B; Pemakai: tidak dicatat; Orientasi: B32-02B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-02B",
+          "title": "Poset dari meet",
+          "source_line": 9,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: transitive dari associativity.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan reflexive dari idempotence.",
+            "Poin bahasan": "• membuktikan reflexive dari idempotence; • antisymmetric dari commutativity; • transitive dari associativity",
+            "Definisi & notasi": "a≤b iff a∧b=a iff a∨b=b.",
+            "Rumus & prosedur": "Rangka argumen: membuktikan reflexive dari idempotence. antisymmetric dari commutativity. transitive dari associativity.",
+            "Contoh & latihan": "a≤b≤c memberi a∧c=a.",
+            "Batas & asumsi": "Tidak mendefinisikan order memakai nilai numerik elements.",
+            "Keterkaitan": "Alat: B32-01B; Pemakai: tidak dicatat; Orientasi: B32-02C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-02C",
+          "title": "Meet dan join sebagai bounds",
+          "source_line": 10,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dual untuk join.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa a∧b lower bound.",
+            "Poin bahasan": "• memeriksa a∧b lower bound; • membuktikan greatest property; • dual untuk join",
+            "Definisi & notasi": "a≤b iff a∧b=a iff a∨b=b.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa a∧b lower bound. membuktikan greatest property. dual untuk join.",
+            "Contoh & latihan": "Ini membangun correspondence operasi-order Boolean.",
+            "Batas & asumsi": "Tidak mendefinisikan order memakai nilai numerik elements.",
+            "Keterkaitan": "Alat: B32-01B; Pemakai: B33-03E; Orientasi: B32-02D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B"
+          ],
+          "users": [
+            "B33-03E"
+          ]
+        },
+        {
+          "id": "B32-02D",
+          "title": "Monotonicity operasi",
+          "source_line": 11,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dual untuk join.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai order definitions dan distributivity/absorption.",
+            "Poin bahasan": "• memakai order definitions dan distributivity/absorption; • membuktikan a∧c≤b∧c bila a≤b; • dual untuk join",
+            "Definisi & notasi": "a≤b iff a∧b=a iff a∨b=b.",
+            "Rumus & prosedur": "Rangka argumen: memakai order definitions dan distributivity/absorption. membuktikan a∧c≤b∧c bila a≤b. dual untuk join.",
+            "Contoh & latihan": "Menambahkan same branch switch tidak membalik order.",
+            "Batas & asumsi": "Tidak mendefinisikan order memakai nilai numerik elements.",
+            "Keterkaitan": "Alat: B32-01B; Pemakai: B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B32-08A, B32-08B, B32-08C, B32-08D, B32-08E; Orientasi: B32-02E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B"
+          ],
+          "users": [
+            "B32-05A",
+            "B32-05B",
+            "B32-05C",
+            "B32-05D",
+            "B32-05E",
+            "B32-08A",
+            "B32-08B",
+            "B32-08C",
+            "B32-08D",
+            "B32-08E"
+          ]
+        },
+        {
+          "id": "B32-02E",
+          "title": "Order setara annihilation",
+          "source_line": 12,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dual a′∨b=1.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengembangkan a=(a∧b)∨(a∧b′).",
+            "Poin bahasan": "• mengembangkan a=(a∧b)∨(a∧b′); • memperoleh a≤b iff a∧b′=0; • dual a′∨b=1",
+            "Definisi & notasi": "a≤b iff a∧b=a iff a∨b=b.",
+            "Rumus & prosedur": "Rangka argumen: mengembangkan a=(a∧b)∨(a∧b′). memperoleh a≤b iff a∧b′=0. dual a′∨b=1.",
+            "Contoh & latihan": "Ini sertifikat algebraic inequality,bukan normal forms.",
+            "Batas & asumsi": "Tidak mendefinisikan order memakai nilai numerik elements.",
+            "Keterkaitan": "Alat: B32-01B; Pemakai: B32-03A, B32-03B, B32-03C, B32-03D, B32-03E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E; Orientasi: B32-03A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B"
+          ],
+          "users": [
+            "B32-03A",
+            "B32-03B",
+            "B32-03C",
+            "B32-03D",
+            "B32-03E",
+            "B32-11A",
+            "B32-11B",
+            "B32-11C",
+            "B32-11D",
+            "B32-11E"
+          ]
+        }
+      ],
+      "focus": "Order yang ditentukan operasi",
+      "outcomes": [
+        "Pembaca mampu memakai absorption untuk dua implications.",
+        "Pembaca mampu membuktikan reflexive dari idempotence.",
+        "Pembaca mampu memeriksa a∧b lower bound.",
+        "Pembaca mampu memakai order definitions dan distributivity/absorption.",
+        "Pembaca mampu mengembangkan a=(a∧b)∨(a∧b′)."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Complement unik dan De Morgan",
+      "note": "Uniqueness memakai distributivity,tidak hanya boundedness.",
+      "definition": "b,c complements a; involution a↦a′; all operations dalam B.",
+      "bounds": "Jangan menyebut complement unik pada semua complemented lattices.",
+      "units": [
+        {
+          "id": "B32-03A",
+          "title": "Bukti uniqueness",
+          "source_line": 14,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh b=c.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menulis b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c.",
+            "Poin bahasan": "• menulis b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c; • simetris c=b∧c; • memperoleh b=c",
+            "Definisi & notasi": "b,c complements a; involution a↦a′; all operations dalam B.",
+            "Rumus & prosedur": "Rangka argumen: menulis b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c. simetris c=b∧c. memperoleh b=c.",
+            "Contoh & latihan": "Setiap langkah diberi alasan distributive/identity.",
+            "Batas & asumsi": "Jangan menyebut complement unik pada semua complemented lattices.",
+            "Keterkaitan": "Alat: B32-01D, B32-02E; Pemakai: B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B33-12E; Orientasi: B32-03B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01D",
+            "B32-02E"
+          ],
+          "users": [
+            "B32-05A",
+            "B32-05B",
+            "B32-05C",
+            "B32-05D",
+            "B32-05E",
+            "B33-12E"
+          ]
+        },
+        {
+          "id": "B32-03B",
+          "title": "Double complement",
+          "source_line": 15,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh(a′)′=a.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memperhatikan a complement a′.",
+            "Poin bahasan": "• memperhatikan a complement a′; • memakai uniqueness; • memperoleh(a′)′=a",
+            "Definisi & notasi": "b,c complements a; involution a↦a′; all operations dalam B.",
+            "Rumus & prosedur": "Rangka argumen: memperhatikan a complement a′. memakai uniqueness. memperoleh(a′)′=a.",
+            "Contoh & latihan": "0′=1 dan1′=0.",
+            "Batas & asumsi": "Jangan menyebut complement unik pada semua complemented lattices.",
+            "Keterkaitan": "Alat: B32-01D, B32-02E; Pemakai: tidak dicatat; Orientasi: B32-03C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01D",
+            "B32-02E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-03C",
+          "title": "Order reversal",
+          "source_line": 16,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: converse via involution.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan complement membalik order Boolean.",
+            "Poin bahasan": "• bila a≤b,maka b′∧a=0; • menyimpulkan b′≤a′; • converse via involution",
+            "Definisi & notasi": "b,c complements a; involution a↦a′; all operations dalam B.",
+            "Rumus & prosedur": "Rangka argumen: bila a≤b,maka b′∧a=0. menyimpulkan b′≤a′. converse via involution.",
+            "Contoh & latihan": "Complement adalah order anti-isomorphism.",
+            "Batas & asumsi": "Jangan menyebut complement unik pada semua complemented lattices.",
+            "Keterkaitan": "Alat: B32-01D, B32-02E; Pemakai: tidak dicatat; Orientasi: B32-03D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01D",
+            "B32-02E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-03D",
+          "title": "De Morgan meet",
+          "source_line": 17,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dual formula.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan a′∨b′ complement a∧b dengan dua equations.",
+            "Poin bahasan": "• membuktikan a′∨b′ complement a∧b dengan dua equations; • uniqueness complement; • dual formula",
+            "Definisi & notasi": "b,c complements a; involution a↦a′; all operations dalam B.",
+            "Rumus & prosedur": "Rangka argumen: membuktikan a′∨b′ complement a∧b dengan dua equations. uniqueness complement. dual formula.",
+            "Contoh & latihan": "(a∧b)′=a′∨b′.",
+            "Batas & asumsi": "Jangan menyebut complement unik pada semua complemented lattices.",
+            "Keterkaitan": "Alat: B32-01D, B32-02E; Pemakai: B32-04A, B32-04B, B32-04C, B32-04D, B32-04E, B32-07A, B32-07B, B32-07C, B32-07D, B32-07E, B32-09A, B32-09B, B32-09C, B32-09D, B32-09E, B32-10A, B32-10B, B32-10C, B32-10D, B32-10E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E, B32-16A, B32-16B, B32-16C, B32-16D, B32-16E, B32-16F, B32-18A, B32-18B, B32-18C, B32-18D, B32-18E, B32-19A, B32-19B, B32-19C, B32-19D, B32-19E; Orientasi: B32-03E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01D",
+            "B32-02E"
+          ],
+          "users": [
+            "B32-04A",
+            "B32-04B",
+            "B32-04C",
+            "B32-04D",
+            "B32-04E",
+            "B32-07A",
+            "B32-07B",
+            "B32-07C",
+            "B32-07D",
+            "B32-07E",
+            "B32-09A",
+            "B32-09B",
+            "B32-09C",
+            "B32-09D",
+            "B32-09E",
+            "B32-10A",
+            "B32-10B",
+            "B32-10C",
+            "B32-10D",
+            "B32-10E",
+            "B32-11A",
+            "B32-11B",
+            "B32-11C",
+            "B32-11D",
+            "B32-11E",
+            "B32-16A",
+            "B32-16B",
+            "B32-16C",
+            "B32-16D",
+            "B32-16E",
+            "B32-16F",
+            "B32-18A",
+            "B32-18B",
+            "B32-18C",
+            "B32-18D",
+            "B32-18E",
+            "B32-19A",
+            "B32-19B",
+            "B32-19C",
+            "B32-19D",
+            "B32-19E"
+          ]
+        },
+        {
+          "id": "B32-03E",
+          "title": "Nonuniqueness witness",
+          "source_line": 18,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menunjukkan distributivity hilang.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil atom a di M3 dengan atom b,c lain.",
+            "Poin bahasan": "• mengambil atom a di M3 dengan atom b,c lain; • meet0 dan join1 untuk keduanya; • menunjukkan distributivity hilang",
+            "Definisi & notasi": "b,c complements a; involution a↦a′; all operations dalam B.",
+            "Rumus & prosedur": "Rangka argumen: mengambil atom a di M3 dengan atom b,c lain. meet0 dan join1 untuk keduanya. menunjukkan distributivity hilang.",
+            "Contoh & latihan": "Ini merujuk model kisi33,bukan mengembangkan teori kisi di sini.",
+            "Batas & asumsi": "Jangan menyebut complement unik pada semua complemented lattices.",
+            "Keterkaitan": "Alat: B32-01D, B32-02E; Pemakai: tidak dicatat; Orientasi: B32-04A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01D",
+            "B32-02E"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Complement unik dan De Morgan",
+      "outcomes": [
+        "Pembaca mampu menulis b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c.",
+        "Pembaca mampu memperhatikan a complement a′.",
+        "Pembaca mampu membuktikan complement membalik order Boolean.",
+        "Pembaca mampu membuktikan a′∨b′ complement a∧b dengan dua equations.",
+        "Pembaca mampu mengambil atom a di M3 dengan atom b,c lain."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Dualitas Boolean",
+      "note": "Tukar meet/join dan0/1 sambil menjaga complement.",
+      "definition": "B^op reverse order; dual term diperoleh∧↔∨,0↔1.",
+      "bounds": "Duality theorem struktur,bukan semantics propositional proof system.",
+      "units": [
+        {
+          "id": "B32-04A",
+          "title": "Dual axioms",
+          "source_line": 20,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai 0≠1.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menukar tiap identity dan melihat paired axiom.",
+            "Poin bahasan": "• menukar tiap identity dan melihat paired axiom; • menunjukkan B^op tetap Boolean; • memakai 0≠1",
+            "Definisi & notasi": "B^op reverse order; dual term diperoleh∧↔∨,0↔1.",
+            "Rumus & prosedur": "Rangka argumen: menukar tiap identity dan melihat paired axiom. menunjukkan B^op tetap Boolean. memakai 0≠1.",
+            "Contoh & latihan": "Complement a sama elemen dalam reverse order.",
+            "Batas & asumsi": "Duality theorem struktur,bukan semantics propositional proof system.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-04B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-04B",
+          "title": "Menghasilkan identity dual",
+          "source_line": 21,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan dual dari complementing variables.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mentransformasi absorption dan distributivity.",
+            "Poin bahasan": "• mentransformasi absorption dan distributivity; • menyatakan identity berlaku universal; • membedakan dual dari complementing variables",
+            "Definisi & notasi": "B^op reverse order; dual term diperoleh∧↔∨,0↔1.",
+            "Rumus & prosedur": "Rangka argumen: mentransformasi absorption dan distributivity. menyatakan identity berlaku universal. membedakan dual dari complementing variables.",
+            "Contoh & latihan": "Dual a∧1=a ialah a∨0=a.",
+            "Batas & asumsi": "Duality theorem struktur,bukan semantics propositional proof system.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-04C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-04C",
+          "title": "Anti-isomorphism complement",
+          "source_line": 22,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menukar bounds.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan(a∨b)′=a′∧b′.",
+            "Poin bahasan": "• menunjukkan(a∨b)′=a′∧b′; • involution memberi bijection; • menukar bounds",
+            "Definisi & notasi": "B^op reverse order; dual term diperoleh∧↔∨,0↔1.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan(a∨b)′=a′∧b′. involution memberi bijection. menukar bounds.",
+            "Contoh & latihan": "Complement bukan hom Boolean biasa karena menukar0,1.",
+            "Batas & asumsi": "Duality theorem struktur,bukan semantics propositional proof system.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-04D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-04D",
+          "title": "Inequality dual",
+          "source_line": 23,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menjaga arah panah.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membalik a≤b menjadi b′≤a′.",
+            "Poin bahasan": "• membalik a≤b menjadi b′≤a′; • menguji formula pada subsets; • menjaga arah panah",
+            "Definisi & notasi": "B^op reverse order; dual term diperoleh∧↔∨,0↔1.",
+            "Rumus & prosedur": "Rangka argumen: membalik a≤b menjadi b′≤a′. menguji formula pada subsets. menjaga arah panah.",
+            "Contoh & latihan": "X⊆Y⇒Yᶜ⊆Xᶜ.",
+            "Batas & asumsi": "Duality theorem struktur,bukan semantics propositional proof system.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-04E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-04E",
+          "title": "Dual argument audit",
+          "source_line": 24,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak sekadar mengganti tanda acak.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menulis proof satu identity.",
+            "Poin bahasan": "• menulis proof satu identity; • memetakan setiap lemma ke dual; • tidak sekadar mengganti tanda acak",
+            "Definisi & notasi": "B^op reverse order; dual term diperoleh∧↔∨,0↔1.",
+            "Rumus & prosedur": "Rangka argumen: menulis proof satu identity. memetakan setiap lemma ke dual. tidak sekadar mengganti tanda acak.",
+            "Contoh & latihan": "Proof uniqueness complement tetap memerlukan distributivity dual.",
+            "Batas & asumsi": "Duality theorem struktur,bukan semantics propositional proof system.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-05A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Dualitas Boolean",
+      "outcomes": [
+        "Pembaca mampu menukar tiap identity dan melihat paired axiom.",
+        "Pembaca mampu mentransformasi absorption dan distributivity.",
+        "Pembaca mampu menunjukkan(a∨b)′=a′∧b′.",
+        "Pembaca mampu membalik a≤b menjadi b′≤a′.",
+        "Pembaca mampu menulis proof satu identity."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Homomorfisme Boolean",
+      "note": "Constants dan complement termasuk data preservation.",
+      "definition": "f:B→C menjaga∧,∨,0,1; complement terjaga otomatis oleh uniqueness.",
+      "bounds": "Carrier nontrivial kecuali quotient singleton yang ditandai.",
+      "units": [
+        {
+          "id": "B32-05A",
+          "title": "Preservation operasi",
+          "source_line": 26,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh f(a′)=f(a)′.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji f(a∧b),f(a∨b),f0,f1.",
+            "Poin bahasan": "• menguji f(a∧b),f(a∨b),f0,f1; • mengembangkan image complement; • memperoleh f(a′)=f(a)′",
+            "Definisi & notasi": "f:B→C menjaga∧,∨,0,1; complement terjaga otomatis oleh uniqueness.",
+            "Rumus & prosedur": "Rangka argumen: menguji f(a∧b),f(a∨b),f0,f1. mengembangkan image complement. memperoleh f(a′)=f(a)′.",
+            "Contoh & latihan": "Map constant0 gagal menjaga1 pada C nontrivial.",
+            "Batas & asumsi": "Carrier nontrivial kecuali quotient singleton yang ditandai.",
+            "Keterkaitan": "Alat: B32-02D, B32-03A; Pemakai: B32-06A, B32-06B, B32-06C, B32-06D, B32-06E; Orientasi: B32-05B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-03A"
+          ],
+          "users": [
+            "B32-06A",
+            "B32-06B",
+            "B32-06C",
+            "B32-06D",
+            "B32-06E"
+          ]
+        },
+        {
+          "id": "B32-05B",
+          "title": "Order monotone",
+          "source_line": 27,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh f(a)≤f(b).",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai a∧b=a.",
+            "Poin bahasan": "• memakai a∧b=a; • menerapkan f; • memperoleh f(a)≤f(b)",
+            "Definisi & notasi": "f:B→C menjaga∧,∨,0,1; complement terjaga otomatis oleh uniqueness.",
+            "Rumus & prosedur": "Rangka argumen: memakai a∧b=a. menerapkan f. memperoleh f(a)≤f(b).",
+            "Contoh & latihan": "Monotone saja belum tentu hom Boolean.",
+            "Batas & asumsi": "Carrier nontrivial kecuali quotient singleton yang ditandai.",
+            "Keterkaitan": "Alat: B32-02D, B32-03A; Pemakai: tidak dicatat; Orientasi: B32-05C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-03A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-05C",
+          "title": "Kernel ideal awal",
+          "source_line": 28,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan kernel pair.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mendefinisikan ker0 f={a:f(a)=0}.",
+            "Poin bahasan": "• mendefinisikan ker0 f={a:f(a)=0}; • menutup downward dan finite joins; • membedakan kernel pair",
+            "Definisi & notasi": "f:B→C menjaga∧,∨,0,1; complement terjaga otomatis oleh uniqueness.",
+            "Rumus & prosedur": "Rangka argumen: mendefinisikan ker0 f={a:f(a)=0}. menutup downward dan finite joins. membedakan kernel pair.",
+            "Contoh & latihan": "Projection P({1,2})→P({1}) via intersection.",
+            "Batas & asumsi": "Carrier nontrivial kecuali quotient singleton yang ditandai.",
+            "Keterkaitan": "Alat: B32-02D, B32-03A; Pemakai: tidak dicatat; Orientasi: B32-05D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-03A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-05D",
+          "title": "Injective via zero kernel",
+          "source_line": 29,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh a=b jika ker0={0}.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menggunakan symmetric difference a△b=(a∧b′)∨(a′∧b).",
+            "Poin bahasan": "• menggunakan symmetric difference a△b=(a∧b′)∨(a′∧b); • f(a)=f(b) membuat image△ nol; • memperoleh a=b jika ker0={0}",
+            "Definisi & notasi": "f:B→C menjaga∧,∨,0,1; complement terjaga otomatis oleh uniqueness.",
+            "Rumus & prosedur": "Rangka argumen: menggunakan symmetric difference a△b=(a∧b′)∨(a′∧b). f(a)=f(b) membuat image△ nol. memperoleh a=b jika ker0={0}.",
+            "Contoh & latihan": "Ini criterion Boolean,bukan semua lattice hom.",
+            "Batas & asumsi": "Carrier nontrivial kecuali quotient singleton yang ditandai.",
+            "Keterkaitan": "Alat: B32-02D, B32-03A; Pemakai: B32-09A, B32-09B, B32-09C, B32-09D, B32-09E; Orientasi: B32-05E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-03A"
+          ],
+          "users": [
+            "B32-09A",
+            "B32-09B",
+            "B32-09C",
+            "B32-09D",
+            "B32-09E"
+          ]
+        },
+        {
+          "id": "B32-05E",
+          "title": "Image dan inverse iso",
+          "source_line": 30,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: first isomorphism dibangun sesudah quotient.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan image hom Boolean subalgebra dan inverse bijective hom menjaga operasi.",
+            "Poin bahasan": "• image tertutup constants/complement; • bijective hom inverse menjaga operasi; • first isomorphism dibangun sesudah quotient",
+            "Definisi & notasi": "f:B→C menjaga∧,∨,0,1; complement terjaga otomatis oleh uniqueness.",
+            "Rumus & prosedur": "Rangka argumen: image tertutup constants/complement. bijective hom inverse menjaga operasi. first isomorphism dibangun sesudah quotient.",
+            "Contoh & latihan": "Relabel universe memberi powerset isomorphism.",
+            "Batas & asumsi": "Carrier nontrivial kecuali quotient singleton yang ditandai.",
+            "Keterkaitan": "Alat: B32-02D, B32-03A; Pemakai: tidak dicatat; Orientasi: B32-06A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-03A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Homomorfisme Boolean",
+      "outcomes": [
+        "Pembaca mampu menguji f(a∧b),f(a∨b),f0,f1.",
+        "Pembaca mampu memakai a∧b=a.",
+        "Pembaca mampu mendefinisikan ker0 f={a:f(a)=0}.",
+        "Pembaca mampu menggunakan symmetric difference a△b=(a∧b′)∨(a′∧b).",
+        "Pembaca mampu membuktikan image hom Boolean subalgebra dan inverse bijective hom menjaga operasi."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Subaljabar dan generated structure",
+      "note": "Subset harus memuat constants dan complement,tidak cukup sublattice.",
+      "definition": "S⊆B subalgebra bila0,1∈S dan tertutup∧,∨,′;〈A〉 intersection subalgebras yang memuat A.",
+      "bounds": "Tidak mengajarkan normal form semua propositional formulas.",
+      "units": [
+        {
+          "id": "B32-06A",
+          "title": "Uji subalgebra powerset",
+          "source_line": 32,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menolak subset hanya closed union.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa closure complement dan joins.",
+            "Poin bahasan": "• memeriksa closure complement dan joins; • memakai finite examples; • menolak subset hanya closed union",
+            "Definisi & notasi": "S⊆B subalgebra bila0,1∈S dan tertutup∧,∨,′;〈A〉 intersection subalgebras yang memuat A.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa closure complement dan joins. memakai finite examples. menolak subset hanya closed union.",
+            "Contoh & latihan": "{∅,{1},{1,2}} bukan subalgebra P({1,2}).",
+            "Batas & asumsi": "Tidak mengajarkan normal form semua propositional formulas.",
+            "Keterkaitan": "Alat: B32-05A; Pemakai: tidak dicatat; Orientasi: B32-06B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-05A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-06B",
+          "title": "Subalgebra dua elemen",
+          "source_line": 33,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan atom B dan atom subalgebra.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan{0,1} tertutup.",
+            "Poin bahasan": "• menunjukkan{0,1} tertutup; • selalu minimum subalgebra; • membedakan atom B dan atom subalgebra",
+            "Definisi & notasi": "S⊆B subalgebra bila0,1∈S dan tertutup∧,∨,′;〈A〉 intersection subalgebras yang memuat A.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan{0,1} tertutup. selalu minimum subalgebra. membedakan atom B dan atom subalgebra.",
+            "Contoh & latihan": "Pada P({1,2}),top adalah atom di subalgebra{0,1}.",
+            "Batas & asumsi": "Tidak mengajarkan normal form semua propositional formulas.",
+            "Keterkaitan": "Alat: B32-05A; Pemakai: tidak dicatat; Orientasi: B32-06C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-05A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-06C",
+          "title": "Generated oleh satu elemen",
+          "source_line": 34,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: mengidentifikasi collision untuk a=0 atau1.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membentuk subset{0,a,a′,1}.",
+            "Poin bahasan": "• membentuk subset{0,a,a′,1}; • memeriksa closure; • mengidentifikasi collision untuk a=0 atau1",
+            "Definisi & notasi": "S⊆B subalgebra bila0,1∈S dan tertutup∧,∨,′;〈A〉 intersection subalgebras yang memuat A.",
+            "Rumus & prosedur": "Rangka argumen: membentuk subset{0,a,a′,1}. memeriksa closure. mengidentifikasi collision untuk a=0 atau1.",
+            "Contoh & latihan": "Jika a nontrivial maka empat elemen berbeda.",
+            "Batas & asumsi": "Tidak mengajarkan normal form semua propositional formulas.",
+            "Keterkaitan": "Alat: B32-05A; Pemakai: tidak dicatat; Orientasi: B32-06D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-05A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-06D",
+          "title": "Generated finite partition",
+          "source_line": 35,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: seluruh generated elements unions blocks.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai blocks hasil intersections a_i atau a_i′ yang nonzero.",
+            "Poin bahasan": "• memakai blocks hasil intersections a_i atau a_i′ yang nonzero; • blocks disjoint join1; • seluruh generated elements unions blocks",
+            "Definisi & notasi": "S⊆B subalgebra bila0,1∈S dan tertutup∧,∨,′;〈A〉 intersection subalgebras yang memuat A.",
+            "Rumus & prosedur": "Rangka argumen: memakai blocks hasil intersections a_i atau a_i′ yang nonzero. blocks disjoint join1. seluruh generated elements unions blocks.",
+            "Contoh & latihan": "Fokus struktur subalgebra finite,bukan teori fungsi/bentuk normal cabang Logika.",
+            "Batas & asumsi": "Tidak mengajarkan normal form semua propositional formulas.",
+            "Keterkaitan": "Alat: B32-05A; Pemakai: tidak dicatat; Orientasi: B32-06E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-05A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-06E",
+          "title": "Subalgebra versus ideal",
+          "source_line": 36,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan kedua notions.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan unital subalgebra dari proper ideal Boolean.",
+            "Poin bahasan": "• ideal proper tidak memuat1; • subalgebra wajib memuat1; • membedakan kedua notions",
+            "Definisi & notasi": "S⊆B subalgebra bila0,1∈S dan tertutup∧,∨,′;〈A〉 intersection subalgebras yang memuat A.",
+            "Rumus & prosedur": "Rangka argumen: ideal proper tidak memuat1. subalgebra wajib memuat1. membedakan kedua notions.",
+            "Contoh & latihan": "P({1}) sebagai subsets di P({1,2}) adalah ideal,tetapi bukan unital subalgebra.",
+            "Batas & asumsi": "Tidak mengajarkan normal form semua propositional formulas.",
+            "Keterkaitan": "Alat: B32-05A; Pemakai: tidak dicatat; Orientasi: B32-07A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-05A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Subaljabar dan generated structure",
+      "outcomes": [
+        "Pembaca mampu memeriksa closure complement dan joins.",
+        "Pembaca mampu menunjukkan{0,1} tertutup.",
+        "Pembaca mampu membentuk subset{0,a,a′,1}.",
+        "Pembaca mampu memakai blocks hasil intersections a_i atau a_i′ yang nonzero.",
+        "Pembaca mampu membedakan unital subalgebra dari proper ideal Boolean."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Product Boolean dan interval",
+      "note": "Product membuat struktur baru,interval membutuhkan complement relatif.",
+      "definition": "B×C componentwise;[0,a] dengan top a dan complement relatif x↦a∧x′.",
+      "bounds": "Interval mungkin singleton bila a=0.",
+      "units": [
+        {
+          "id": "B32-07A",
+          "title": "Product componentwise",
+          "source_line": 38,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: complement(a,b)=(a′,b′).",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa axioms per coordinate.",
+            "Poin bahasan": "• memeriksa axioms per coordinate; • constants product(0,0),(1,1); • complement(a,b)=(a′,b′)",
+            "Definisi & notasi": "B×C componentwise;[0,a] dengan top a dan complement relatif x↦a∧x′.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa axioms per coordinate. constants product(0,0),(1,1). complement(a,b)=(a′,b′).",
+            "Contoh & latihan": "Dua Boolean2 elemen product mempunyai4 elemen.",
+            "Batas & asumsi": "Interval mungkin singleton bila a=0.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-07B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-07B",
+          "title": "Projections product",
+          "source_line": 39,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan embeddings tanpa unit.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan projections menjaga operasi/constants.",
+            "Poin bahasan": "• menunjukkan projections menjaga operasi/constants; • menentukan zero kernels; • membedakan embeddings tanpa unit",
+            "Definisi & notasi": "B×C componentwise;[0,a] dengan top a dan complement relatif x↦a∧x′.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan projections menjaga operasi/constants. menentukan zero kernels. membedakan embeddings tanpa unit.",
+            "Contoh & latihan": "b↦(b,0) tidak menjaga1 bila C nontrivial.",
+            "Batas & asumsi": "Interval mungkin singleton bila a=0.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-07C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-07C",
+          "title": "Interval Boolean",
+          "source_line": 40,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: identity top relatif.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membatasi meet/join pada≤a.",
+            "Poin bahasan": "• membatasi meet/join pada≤a; • menguji relative complement x∧(a∧x′)=0,x∨(a∧x′)=a; • identity top relatif",
+            "Definisi & notasi": "B×C componentwise;[0,a] dengan top a dan complement relatif x↦a∧x′.",
+            "Rumus & prosedur": "Rangka argumen: membatasi meet/join pada≤a. menguji relative complement x∧(a∧x′)=0,x∨(a∧x′)=a. identity top relatif.",
+            "Contoh & latihan": "Pada powerset,[0,A]≅P(A).",
+            "Batas & asumsi": "Interval mungkin singleton bila a=0.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: B32-08A, B32-08B, B32-08C, B32-08D, B32-08E; Orientasi: B32-07D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": [
+            "B32-08A",
+            "B32-08B",
+            "B32-08C",
+            "B32-08D",
+            "B32-08E"
+          ]
+        },
+        {
+          "id": "B32-07D",
+          "title": "Splitting oleh elemen",
+          "source_line": 41,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai distributivity dan disjointness.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memetakan x↦(x∧a,x∧a′).",
+            "Poin bahasan": "• memetakan x↦(x∧a,x∧a′); • inverse(u,v)↦u∨v; • memakai distributivity dan disjointness",
+            "Definisi & notasi": "B×C componentwise;[0,a] dengan top a dan complement relatif x↦a∧x′.",
+            "Rumus & prosedur": "Rangka argumen: memetakan x↦(x∧a,x∧a′). inverse(u,v)↦u∨v. memakai distributivity dan disjointness.",
+            "Contoh & latihan": "B≅[0,a]×[0,a′].",
+            "Batas & asumsi": "Interval mungkin singleton bila a=0.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: B32-17A, B32-17B, B32-17C, B32-17D, B32-17E; Orientasi: B32-07E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": [
+            "B32-17A",
+            "B32-17B",
+            "B32-17C",
+            "B32-17D",
+            "B32-17E"
+          ]
+        },
+        {
+          "id": "B32-07E",
+          "title": "Counting product finite",
+          "source_line": 42,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menghubungkan dua disjoint universes.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung cardinality product.",
+            "Poin bahasan": "• menghitung cardinality product; • atoms berasal satu coordinate; • menghubungkan dua disjoint universes",
+            "Definisi & notasi": "B×C componentwise;[0,a] dengan top a dan complement relatif x↦a∧x′.",
+            "Rumus & prosedur": "Rangka argumen: menghitung cardinality product. atoms berasal satu coordinate. menghubungkan dua disjoint universes.",
+            "Contoh & latihan": "P(X⊔Y)≅P(X)×P(Y).",
+            "Batas & asumsi": "Interval mungkin singleton bila a=0.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-08A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Product Boolean dan interval",
+      "outcomes": [
+        "Pembaca mampu memeriksa axioms per coordinate.",
+        "Pembaca mampu menunjukkan projections menjaga operasi/constants.",
+        "Pembaca mampu membatasi meet/join pada≤a.",
+        "Pembaca mampu memetakan x↦(x∧a,x∧a′).",
+        "Pembaca mampu menghitung cardinality product."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Ideal Boolean",
+      "note": "Ideal mengkode bagian yang akan dinolkan pada quotient.",
+      "definition": "I nonempty,downward closed dan closed finite joins; principal↓a={x:x≤a}.",
+      "bounds": "Proper iff1∉I; zero ideal{0} diperbolehkan.",
+      "units": [
+        {
+          "id": "B32-08A",
+          "title": "Membuktikan ideal utama",
+          "source_line": 44,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menunjukkan a generator.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai monotonicity join di bawah a.",
+            "Poin bahasan": "• memakai monotonicity join di bawah a; • downward closure; • menunjukkan a generator",
+            "Definisi & notasi": "I nonempty,downward closed dan closed finite joins; principal↓a={x:x≤a}.",
+            "Rumus & prosedur": "Rangka argumen: memakai monotonicity join di bawah a. downward closure. menunjukkan a generator.",
+            "Contoh & latihan": "↓{1} pada P({1,2})={∅,{1}}.",
+            "Batas & asumsi": "Proper iff1∉I; zero ideal{0} diperbolehkan.",
+            "Keterkaitan": "Alat: B32-02D, B32-07C; Pemakai: tidak dicatat; Orientasi: B32-08B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-07C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-08B",
+          "title": "Sum ideal generated",
+          "source_line": 45,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak memakai union sembarang.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mendefinisikan join ideal sebagai downward closure finite joins generators.",
+            "Poin bahasan": "• mendefinisikan join ideal sebagai downward closure finite joins generators; • membuktikan least ideal; • tidak memakai union sembarang",
+            "Definisi & notasi": "I nonempty,downward closed dan closed finite joins; principal↓a={x:x≤a}.",
+            "Rumus & prosedur": "Rangka argumen: mendefinisikan join ideal sebagai downward closure finite joins generators. membuktikan least ideal. tidak memakai union sembarang.",
+            "Contoh & latihan": "Dua distinct principal ideals dapat punya union bukan ideal.",
+            "Batas & asumsi": "Proper iff1∉I; zero ideal{0} diperbolehkan.",
+            "Keterkaitan": "Alat: B32-02D, B32-07C; Pemakai: tidak dicatat; Orientasi: B32-08C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-07C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-08C",
+          "title": "Intersection ideal",
+          "source_line": 46,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi largest ideal B.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa0 dan dua closure conditions.",
+            "Poin bahasan": "• memeriksa0 dan dua closure conditions; • arbitrary intersection ideal; • memberi largest ideal B",
+            "Definisi & notasi": "I nonempty,downward closed dan closed finite joins; principal↓a={x:x≤a}.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa0 dan dua closure conditions. arbitrary intersection ideal. memberi largest ideal B.",
+            "Contoh & latihan": "Finite B setiap ideal principal dengan generator join semua elements.",
+            "Batas & asumsi": "Proper iff1∉I; zero ideal{0} diperbolehkan.",
+            "Keterkaitan": "Alat: B32-02D, B32-07C; Pemakai: B32-09A, B32-09B, B32-09C, B32-09D, B32-09E, B32-10A, B32-10B, B32-10C, B32-10D, B32-10E; Orientasi: B32-08D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-07C"
+          ],
+          "users": [
+            "B32-09A",
+            "B32-09B",
+            "B32-09C",
+            "B32-09D",
+            "B32-09E",
+            "B32-10A",
+            "B32-10B",
+            "B32-10C",
+            "B32-10D",
+            "B32-10E"
+          ]
+        },
+        {
+          "id": "B32-08D",
+          "title": "Ideal tidak closed complement",
+          "source_line": 47,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi witness.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan proper ideal tidak memuat pasangan complementary sekaligus.",
+            "Poin bahasan": "• jika a dan a′ sama-sama di ideal maka1 masuk; • proper ideal tidak demikian; • memberi witness",
+            "Definisi & notasi": "I nonempty,downward closed dan closed finite joins; principal↓a={x:x≤a}.",
+            "Rumus & prosedur": "Rangka argumen: jika a dan a′ sama-sama di ideal maka1 masuk. proper ideal tidak demikian. memberi witness.",
+            "Contoh & latihan": "↓{1} tidak memuat complement{2}.",
+            "Batas & asumsi": "Proper iff1∉I; zero ideal{0} diperbolehkan.",
+            "Keterkaitan": "Alat: B32-02D, B32-07C; Pemakai: tidak dicatat; Orientasi: B32-08E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-07C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-08E",
+          "title": "Preimage ideal",
+          "source_line": 48,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: kernel muncul saat J={0}.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menarik ideal melalui preimage hom Boolean dan menjaga properness.",
+            "Poin bahasan": "• untuk hom f dan ideal J target,membuktikan f⁻¹J downward dan join closed; • unital menjaga properness; • kernel muncul saat J={0}",
+            "Definisi & notasi": "I nonempty,downward closed dan closed finite joins; principal↓a={x:x≤a}.",
+            "Rumus & prosedur": "Rangka argumen: untuk hom f dan ideal J target,membuktikan f⁻¹J downward dan join closed. unital menjaga properness. kernel muncul saat J={0}.",
+            "Contoh & latihan": "Kernel pair berbeda dari set zero kernel.",
+            "Batas & asumsi": "Proper iff1∉I; zero ideal{0} diperbolehkan.",
+            "Keterkaitan": "Alat: B32-02D, B32-07C; Pemakai: tidak dicatat; Orientasi: B32-09A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02D",
+            "B32-07C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Ideal Boolean",
+      "outcomes": [
+        "Pembaca mampu memakai monotonicity join di bawah a.",
+        "Pembaca mampu mendefinisikan join ideal sebagai downward closure finite joins generators.",
+        "Pembaca mampu memeriksa0 dan dua closure conditions.",
+        "Pembaca mampu membuktikan proper ideal tidak memuat pasangan complementary sekaligus.",
+        "Pembaca mampu menarik ideal melalui preimage hom Boolean dan menjaga properness."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Quotient Boolean melalui symmetric difference",
+      "note": "Relasi equivalence diturunkan dari ideal sebelum menulis operasi kelas.",
+      "definition": "a△b=(a∧b′)∨(a′∧b); a~I b iff a△b∈I.",
+      "bounds": "Quotient B/I singleton bila I=B,diizinkan khusus sebagai degenerasi.",
+      "units": [
+        {
+          "id": "B32-09A",
+          "title": "Equivalence modulo ideal",
+          "source_line": 50,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh transitivity.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai a△a=0 dan symmetry.",
+            "Poin bahasan": "• memakai a△a=0 dan symmetry; • inequality a△c≤(a△b)∨(b△c); • memperoleh transitivity",
+            "Definisi & notasi": "a△b=(a∧b′)∨(a′∧b); a~I b iff a△b∈I.",
+            "Rumus & prosedur": "Rangka argumen: memakai a△a=0 dan symmetry. inequality a△c≤(a△b)∨(b△c). memperoleh transitivity.",
+            "Contoh & latihan": "Triangle inequality terbukti via splitting menurut b,b′.",
+            "Batas & asumsi": "Quotient B/I singleton bila I=B,diizinkan khusus sebagai degenerasi.",
+            "Keterkaitan": "Alat: B32-03D, B32-05D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-09B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-05D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-09B",
+          "title": "Compatibility operasi quotient",
+          "source_line": 51,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: complement difference=a△b.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai(a∧c)△(b∧d)≤(a△b)∨(c△d).",
+            "Poin bahasan": "• memakai(a∧c)△(b∧d)≤(a△b)∨(c△d); • dual untuk join; • complement difference=a△b",
+            "Definisi & notasi": "a△b=(a∧b′)∨(a′∧b); a~I b iff a△b∈I.",
+            "Rumus & prosedur": "Rangka argumen: memakai(a∧c)△(b∧d)≤(a△b)∨(c△d). dual untuk join. complement difference=a△b.",
+            "Contoh & latihan": "Ideality membuat operasi kelas bebas wakil.",
+            "Batas & asumsi": "Quotient B/I singleton bila I=B,diizinkan khusus sebagai degenerasi.",
+            "Keterkaitan": "Alat: B32-03D, B32-05D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-09C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-05D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-09C",
+          "title": "Projection dan zero class",
+          "source_line": 52,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: [a]=[0] iff a∈I.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mendefinisikan q(a)=[a].",
+            "Poin bahasan": "• mendefinisikan q(a)=[a]; • menjaga operations dan constants; • [a]=[0] iff a∈I",
+            "Definisi & notasi": "a△b=(a∧b′)∨(a′∧b); a~I b iff a△b∈I.",
+            "Rumus & prosedur": "Rangka argumen: mendefinisikan q(a)=[a]. menjaga operations dan constants. [a]=[0] iff a∈I.",
+            "Contoh & latihan": "B/{0}≅B,sementara B/B singleton.",
+            "Batas & asumsi": "Quotient B/I singleton bila I=B,diizinkan khusus sebagai degenerasi.",
+            "Keterkaitan": "Alat: B32-03D, B32-05D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-09D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-05D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-09D",
+          "title": "First isomorphism Boolean",
+          "source_line": 53,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: quotient map ke image bijective hom.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai ideal ker0 f.",
+            "Poin bahasan": "• memakai ideal ker0 f; • f(a)=f(b) iff a△b∈ker; • quotient map ke image bijective hom",
+            "Definisi & notasi": "a△b=(a∧b′)∨(a′∧b); a~I b iff a△b∈I.",
+            "Rumus & prosedur": "Rangka argumen: memakai ideal ker0 f. f(a)=f(b) iff a△b∈ker. quotient map ke image bijective hom.",
+            "Contoh & latihan": "Intersection projection P({1,2}) ke P({2}) menghapus atom1.",
+            "Batas & asumsi": "Quotient B/I singleton bila I=B,diizinkan khusus sebagai degenerasi.",
+            "Keterkaitan": "Alat: B32-03D, B32-05D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-09E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-05D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-09E",
+          "title": "Quotient powerset",
+          "source_line": 54,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh P(X)/I≅P(X\\A).",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengidentifikasi quotient powerset dengan penghapusan subset atom.",
+            "Poin bahasan": "• untuk I=P(A) di P(X),map[S]↦S\\A; • memeriksa kernel dan onto; • memperoleh P(X)/I≅P(X\\A)",
+            "Definisi & notasi": "a△b=(a∧b′)∨(a′∧b); a~I b iff a△b∈I.",
+            "Rumus & prosedur": "Rangka argumen: untuk I=P(A) di P(X),map[S]↦S\\A. memeriksa kernel dan onto. memperoleh P(X)/I≅P(X\\A).",
+            "Contoh & latihan": "X={1,2,3},A={1} memberi quotient4 elemen.",
+            "Batas & asumsi": "Quotient B/I singleton bila I=B,diizinkan khusus sebagai degenerasi.",
+            "Keterkaitan": "Alat: B32-03D, B32-05D, B32-08C; Pemakai: B32-21A, B32-21B, B32-21C, B32-21D, B32-21E; Orientasi: B32-10A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-05D",
+            "B32-08C"
+          ],
+          "users": [
+            "B32-21A",
+            "B32-21B",
+            "B32-21C",
+            "B32-21D",
+            "B32-21E"
+          ]
+        }
+      ],
+      "focus": "Quotient Boolean melalui symmetric difference",
+      "outcomes": [
+        "Pembaca mampu memakai a△a=0 dan symmetry.",
+        "Pembaca mampu memakai(a∧c)△(b∧d)≤(a△b)∨(c△d).",
+        "Pembaca mampu mendefinisikan q(a)=[a].",
+        "Pembaca mampu memakai ideal ker0 f.",
+        "Pembaca mampu mengidentifikasi quotient powerset dengan penghapusan subset atom."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Filter dan maximal ideal finite",
+      "note": "Duality ideal/filter dipakai secara finite,tanpa ultrafilter lemma infinite.",
+      "definition": "F upward closed,nonempty,finite meets; principal↑a; proper iff0∉F.",
+      "bounds": "Maximal ideal/ultrafilter classification di bab ini hanya finite B.",
+      "units": [
+        {
+          "id": "B32-10A",
+          "title": "Dual ideal menjadi filter",
+          "source_line": 56,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: properness terjaga.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memetakan I ke{a′:a∈I}.",
+            "Poin bahasan": "• memetakan I ke{a′:a∈I}; • De Morgan menukar closure; • properness terjaga",
+            "Definisi & notasi": "F upward closed,nonempty,finite meets; principal↑a; proper iff0∉F.",
+            "Rumus & prosedur": "Rangka argumen: memetakan I ke{a′:a∈I}. De Morgan menukar closure. properness terjaga.",
+            "Contoh & latihan": "Complement-elements image bukan set-theoretic difference B\\I umumnya.",
+            "Batas & asumsi": "Maximal ideal/ultrafilter classification di bab ini hanya finite B.",
+            "Keterkaitan": "Alat: B32-03D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-10B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-10B",
+          "title": "Principal filter finite",
+          "source_line": 57,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: proper iff a≠0.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil meet semua members finite filter.",
+            "Poin bahasan": "• mengambil meet semua members finite filter; • menunjukkan F=↑a; • proper iff a≠0",
+            "Definisi & notasi": "F upward closed,nonempty,finite meets; principal↑a; proper iff0∉F.",
+            "Rumus & prosedur": "Rangka argumen: mengambil meet semua members finite filter. menunjukkan F=↑a. proper iff a≠0.",
+            "Contoh & latihan": "Pada P(X),↑A={S:A⊆S}.",
+            "Batas & asumsi": "Maximal ideal/ultrafilter classification di bab ini hanya finite B.",
+            "Keterkaitan": "Alat: B32-03D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-10C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-10C",
+          "title": "Ultrafilter atom",
+          "source_line": 58,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: converse finite minimal generator atom.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan↑p untuk atom p proper maximal filter.",
+            "Poin bahasan": "• menunjukkan↑p untuk atom p proper maximal filter; • setiap larger proper filter impossible; • converse finite minimal generator atom",
+            "Definisi & notasi": "F upward closed,nonempty,finite meets; principal↑a; proper iff0∉F.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan↑p untuk atom p proper maximal filter. setiap larger proper filter impossible. converse finite minimal generator atom.",
+            "Contoh & latihan": "Pada powerset,filters ini memilih satu point.",
+            "Batas & asumsi": "Maximal ideal/ultrafilter classification di bab ini hanya finite B.",
+            "Keterkaitan": "Alat: B32-03D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-10D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-10D",
+          "title": "Maximal ideal finite",
+          "source_line": 59,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: quotient Boolean2.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghubungkan complement filter ke maximal ideal.",
+            "Poin bahasan": "• menghubungkan complement filter ke maximal ideal; • memperoleh I_p={x:p tidak≤x}; • quotient Boolean2",
+            "Definisi & notasi": "F upward closed,nonempty,finite meets; principal↑a; proper iff0∉F.",
+            "Rumus & prosedur": "Rangka argumen: menghubungkan complement filter ke maximal ideal. memperoleh I_p={x:p tidak≤x}. quotient Boolean2.",
+            "Contoh & latihan": "I_p pada P(X) semua subsets yang tidak memuat p.",
+            "Batas & asumsi": "Maximal ideal/ultrafilter classification di bab ini hanya finite B.",
+            "Keterkaitan": "Alat: B32-03D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-10E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-08C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-10E",
+          "title": "Failure infinite atomic shortcut",
+          "source_line": 60,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membatasi conclusion.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menolak finite meet semua members untuk infinite filter.",
+            "Poin bahasan": "• menolak finite meet semua members untuk infinite filter; • memberi cofinite filter sebagai nonprincipal; • membatasi conclusion",
+            "Definisi & notasi": "F upward closed,nonempty,finite meets; principal↑a; proper iff0∉F.",
+            "Rumus & prosedur": "Rangka argumen: menolak finite meet semua members untuk infinite filter. memberi cofinite filter sebagai nonprincipal. membatasi conclusion.",
+            "Contoh & latihan": "Tidak menggunakan choice untuk existence ultrafilter di buku ini.",
+            "Batas & asumsi": "Maximal ideal/ultrafilter classification di bab ini hanya finite B.",
+            "Keterkaitan": "Alat: B32-03D, B32-08C; Pemakai: tidak dicatat; Orientasi: B32-11A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-08C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Filter dan maximal ideal finite",
+      "outcomes": [
+        "Pembaca mampu memetakan I ke{a′:a∈I}.",
+        "Pembaca mampu mengambil meet semua members finite filter.",
+        "Pembaca mampu menunjukkan↑p untuk atom p proper maximal filter.",
+        "Pembaca mampu menghubungkan complement filter ke maximal ideal.",
+        "Pembaca mampu menolak finite meet semua members untuk infinite filter."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Atom dan dekomposisi finite",
+      "note": "Residual nonzero menutup gap lemma atom sumber.",
+      "definition": "B finite nontrivial;p atom bila p>0 dan tiada0<x<p.",
+      "bounds": "Infinite Boolean algebra dapat atomless; finite hypothesis esensial.",
+      "units": [
+        {
+          "id": "B32-11A",
+          "title": "Existence atom di bawah nonzero",
+          "source_line": 62,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh atom p≤b.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memilih element minimal nonzero dalam↓b.",
+            "Poin bahasan": "• memilih element minimal nonzero dalam↓b; • finite menjamin minimum minimal; • memperoleh atom p≤b",
+            "Definisi & notasi": "B finite nontrivial;p atom bila p>0 dan tiada0<x<p.",
+            "Rumus & prosedur": "Rangka argumen: memilih element minimal nonzero dalam↓b. finite menjamin minimum minimal. memperoleh atom p≤b.",
+            "Contoh & latihan": "B finite setiap b≠0 punya atom di bawahnya.",
+            "Batas & asumsi": "Infinite Boolean algebra dapat atomless; finite hypothesis esensial.",
+            "Keterkaitan": "Alat: B32-02E, B32-03D; Pemakai: B32-11C; Orientasi: B32-11B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02E",
+            "B32-03D"
+          ],
+          "users": [
+            "B32-11C"
+          ]
+        },
+        {
+          "id": "B32-11B",
+          "title": "Atom berbeda disjoint",
+          "source_line": 63,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: conclude distinct meet0.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan atoms berbeda memiliki meet nol.",
+            "Poin bahasan": "• p∧q≤p; • bila nonzero sama p; • symmetric memaksa p=q; • conclude distinct meet0",
+            "Definisi & notasi": "B finite nontrivial;p atom bila p>0 dan tiada0<x<p.",
+            "Rumus & prosedur": "Rangka argumen: p∧q≤p. bila nonzero sama p. symmetric memaksa p=q. conclude distinct meet0.",
+            "Contoh & latihan": "Ini property Boolean/distributive atomic context.",
+            "Batas & asumsi": "Infinite Boolean algebra dapat atomless; finite hypothesis esensial.",
+            "Keterkaitan": "Alat: B32-02E, B32-03D; Pemakai: B32-11C; Orientasi: B32-11C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02E",
+            "B32-03D"
+          ],
+          "users": [
+            "B32-11C"
+          ]
+        },
+        {
+          "id": "B32-11C",
+          "title": "Join semua atom bawah b",
+          "source_line": 64,
+          "note": "Jika join atom belum sama b,residual b∧s′ harus menghasilkan atom baru; finite hypothesis diperlukan.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menulis s join atoms≤b.",
+            "Poin bahasan": "• menulis s join atoms≤b; • andaikan s<b maka b∧s′≠0; • pilih atom residual contradiction",
+            "Definisi & notasi": "B finite nontrivial;p atom bila p>0 dan tiada0<x<p.",
+            "Rumus & prosedur": "Rangka argumen: menulis s join atoms≤b. andaikan s<b maka b∧s′≠0. pilih atom residual contradiction.",
+            "Contoh & latihan": "b=0 memakai empty join0.",
+            "Batas & asumsi": "Infinite Boolean algebra dapat atomless; finite hypothesis esensial.",
+            "Keterkaitan": "Alat: B32-02E, B32-03D, B32-11A, B32-11B; Pemakai: B32-12A, B32-12B, B32-12C, B32-12D, B32-12E; Orientasi: B32-11D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02E",
+            "B32-03D",
+            "B32-11A",
+            "B32-11B"
+          ],
+          "users": [
+            "B32-12A",
+            "B32-12B",
+            "B32-12C",
+            "B32-12D",
+            "B32-12E"
+          ]
+        },
+        {
+          "id": "B32-11D",
+          "title": "Atom di bawah finite join",
+          "source_line": 65,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: setidaknya satu p≤ai.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai distributivity p=p∧∨ai.",
+            "Poin bahasan": "• memakai distributivity p=p∧∨ai; • tiap p∧ai bernilai0 atau p; • setidaknya satu p≤ai",
+            "Definisi & notasi": "B finite nontrivial;p atom bila p>0 dan tiada0<x<p.",
+            "Rumus & prosedur": "Rangka argumen: memakai distributivity p=p∧∨ai. tiap p∧ai bernilai0 atau p. setidaknya satu p≤ai.",
+            "Contoh & latihan": "Untuk distinct atoms,p hanya salah satu ai.",
+            "Batas & asumsi": "Infinite Boolean algebra dapat atomless; finite hypothesis esensial.",
+            "Keterkaitan": "Alat: B32-02E, B32-03D; Pemakai: B32-12A; Orientasi: B32-11E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02E",
+            "B32-03D"
+          ],
+          "users": [
+            "B32-12A"
+          ]
+        },
+        {
+          "id": "B32-11E",
+          "title": "Unique subset atom",
+          "source_line": 66,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi contradiction.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyamakan dua joins subsets atoms.",
+            "Poin bahasan": "• menyamakan dua joins subsets atoms; • mengambil atom di symmetric difference subsets; • memberi contradiction",
+            "Definisi & notasi": "B finite nontrivial;p atom bila p>0 dan tiada0<x<p.",
+            "Rumus & prosedur": "Rangka argumen: menyamakan dua joins subsets atoms. mengambil atom di symmetric difference subsets. memberi contradiction.",
+            "Contoh & latihan": "Tidak mengasumsikan uniqueness decomposition sebelum proof.",
+            "Batas & asumsi": "Infinite Boolean algebra dapat atomless; finite hypothesis esensial.",
+            "Keterkaitan": "Alat: B32-02E, B32-03D; Pemakai: B32-12A; Orientasi: B32-12A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02E",
+            "B32-03D"
+          ],
+          "users": [
+            "B32-12A"
+          ]
+        }
+      ],
+      "focus": "Atom dan dekomposisi finite",
+      "outcomes": [
+        "Pembaca mampu memilih element minimal nonzero dalam↓b.",
+        "Pembaca mampu membuktikan atoms berbeda memiliki meet nol.",
+        "Pembaca mampu menulis s join atoms≤b.",
+        "Pembaca mampu memakai distributivity p=p∧∨ai.",
+        "Pembaca mampu menyamakan dua joins subsets atoms."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Representasi powerset finite",
+      "note": "Map atom memberi classification Boolean finite,tidak Stone duality infinite.",
+      "definition": "X=At(B),Φ(b)={p∈X:p≤b}; Ψ(S)=∨p∈S p.",
+      "bounds": "B finite; nontrivial memberi X nonempty.",
+      "units": [
+        {
+          "id": "B32-12A",
+          "title": "Dua maps inverse atom",
+          "source_line": 68,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh bijection.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai decomposition b dan join-prime atom.",
+            "Poin bahasan": "• memakai decomposition b dan join-prime atom; • menunjukkan ΨΦ=id dan ΦΨ=id; • memperoleh bijection",
+            "Definisi & notasi": "X=At(B),Φ(b)={p∈X:p≤b}; Ψ(S)=∨p∈S p.",
+            "Rumus & prosedur": "Rangka argumen: memakai decomposition b dan join-prime atom. menunjukkan ΨΦ=id dan ΦΨ=id. memperoleh bijection.",
+            "Contoh & latihan": "Tiga atoms menghasilkan delapan elements.",
+            "Batas & asumsi": "B finite; nontrivial memberi X nonempty.",
+            "Keterkaitan": "Alat: B32-11C, B32-11D, B32-11E; Pemakai: tidak dicatat; Orientasi: B32-12B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-11C",
+            "B32-11D",
+            "B32-11E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-12B",
+          "title": "Preservation meet atom",
+          "source_line": 69,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menurunkan preserve0.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan atom representation menjaga meet.",
+            "Poin bahasan": "• p≤a∧b iff p≤a dan p≤b; • Φ meet=intersection; • menurunkan preserve0",
+            "Definisi & notasi": "X=At(B),Φ(b)={p∈X:p≤b}; Ψ(S)=∨p∈S p.",
+            "Rumus & prosedur": "Rangka argumen: p≤a∧b iff p≤a dan p≤b. Φ meet=intersection. menurunkan preserve0.",
+            "Contoh & latihan": "Tidak memerlukan coefficient coordinates.",
+            "Batas & asumsi": "B finite; nontrivial memberi X nonempty.",
+            "Keterkaitan": "Alat: B32-11C; Pemakai: B32-14A, B32-14B, B32-14C, B32-14D, B32-14E; Orientasi: B32-12C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-11C"
+          ],
+          "users": [
+            "B32-14A",
+            "B32-14B",
+            "B32-14C",
+            "B32-14D",
+            "B32-14E"
+          ]
+        },
+        {
+          "id": "B32-12C",
+          "title": "Preservation join atom",
+          "source_line": 70,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak mencampur meet dalam formula.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai atom join-prime.",
+            "Poin bahasan": "• memakai atom join-prime; • memperoleh Φ(a∨b)=Φa∪Φb; • tidak mencampur meet dalam formula",
+            "Definisi & notasi": "X=At(B),Φ(b)={p∈X:p≤b}; Ψ(S)=∨p∈S p.",
+            "Rumus & prosedur": "Rangka argumen: memakai atom join-prime. memperoleh Φ(a∨b)=Φa∪Φb. tidak mencampur meet dalam formula.",
+            "Contoh & latihan": "Koreksi typographic join/meet pada proof sumber.",
+            "Batas & asumsi": "B finite; nontrivial memberi X nonempty.",
+            "Keterkaitan": "Alat: B32-11C; Pemakai: tidak dicatat; Orientasi: B32-12D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-11C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-12D",
+          "title": "Preservation complement atom",
+          "source_line": 71,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: complement menjadi X\\Φa.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan atom representation menjaga complement relatif universe atoms.",
+            "Poin bahasan": "• atom p berada tepat salah satu a,a′; • memakai distributivity dan p≠0; • complement menjadi X\\Φa",
+            "Definisi & notasi": "X=At(B),Φ(b)={p∈X:p≤b}; Ψ(S)=∨p∈S p.",
+            "Rumus & prosedur": "Rangka argumen: atom p berada tepat salah satu a,a′. memakai distributivity dan p≠0. complement menjadi X\\Φa.",
+            "Contoh & latihan": "Φ1=X.",
+            "Batas & asumsi": "B finite; nontrivial memberi X nonempty.",
+            "Keterkaitan": "Alat: B32-11C; Pemakai: tidak dicatat; Orientasi: B32-12E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-11C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-12E",
+          "title": "Classification finite Boolean",
+          "source_line": 72,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyatakan iso sampai relabel atoms.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyimpulkan B≅P(X).",
+            "Poin bahasan": "• menyimpulkan B≅P(X); • converse powerset memenuhi axioms; • menyatakan iso sampai relabel atoms",
+            "Definisi & notasi": "X=At(B),Φ(b)={p∈X:p≤b}; Ψ(S)=∨p∈S p.",
+            "Rumus & prosedur": "Rangka argumen: menyimpulkan B≅P(X). converse powerset memenuhi axioms. menyatakan iso sampai relabel atoms.",
+            "Contoh & latihan": "Dua Boolean finite iso iff jumlah atoms sama.",
+            "Batas & asumsi": "B finite; nontrivial memberi X nonempty.",
+            "Keterkaitan": "Alat: B32-11C; Pemakai: B32-13A, B32-13B, B32-13C, B32-13D, B32-13E, B32-15A, B32-15B, B32-15C, B32-15D, B32-15E, B32-21A, B32-21B, B32-21C, B32-21D, B32-21E, B33-17E; Orientasi: B32-13A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-11C"
+          ],
+          "users": [
+            "B32-13A",
+            "B32-13B",
+            "B32-13C",
+            "B32-13D",
+            "B32-13E",
+            "B32-15A",
+            "B32-15B",
+            "B32-15C",
+            "B32-15D",
+            "B32-15E",
+            "B32-21A",
+            "B32-21B",
+            "B32-21C",
+            "B32-21D",
+            "B32-21E",
+            "B33-17E"
+          ]
+        }
+      ],
+      "focus": "Representasi powerset finite",
+      "outcomes": [
+        "Pembaca mampu memakai decomposition b dan join-prime atom.",
+        "Pembaca mampu membuktikan atom representation menjaga meet.",
+        "Pembaca mampu memakai atom join-prime.",
+        "Pembaca mampu membuktikan atom representation menjaga complement relatif universe atoms.",
+        "Pembaca mampu menyimpulkan B≅P(X)."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Cardinality dan subalgebra partition",
+      "note": "Bentuk2ⁿ berasal atoms,bukan asumsi bit strings sejak awal.",
+      "definition": "n=jumlah atoms B≥1; finite nontrivial B; partitions finite set X.",
+      "bounds": "Tidak membuat teori Boolean functions atau normal forms baru.",
+      "units": [
+        {
+          "id": "B32-13A",
+          "title": "Ukuran yang mungkin",
+          "source_line": 74,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menolak ukuran6.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung subsets atom.",
+            "Poin bahasan": "• menghitung subsets atom; • memperoleh∣B∣=2ⁿ; • menolak ukuran6",
+            "Definisi & notasi": "n=jumlah atoms B≥1; finite nontrivial B; partitions finite set X.",
+            "Rumus & prosedur": "Rangka argumen: menghitung subsets atom. memperoleh∣B∣=2ⁿ. menolak ukuran6.",
+            "Contoh & latihan": "Boolean nontrivial terkecil ukuran2.",
+            "Batas & asumsi": "Tidak membuat teori Boolean functions atau normal forms baru.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-13B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-13B",
+          "title": "Ukuran interval dan ideal",
+          "source_line": 75,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: ideal finite ukuran2^r.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung atoms≤a.",
+            "Poin bahasan": "• menghitung atoms≤a; • interval↓a≅P(At(a)); • ideal finite ukuran2^r",
+            "Definisi & notasi": "n=jumlah atoms B≥1; finite nontrivial B; partitions finite set X.",
+            "Rumus & prosedur": "Rangka argumen: menghitung atoms≤a. interval↓a≅P(At(a)). ideal finite ukuran2^r.",
+            "Contoh & latihan": "Dalam B8,principal ideal generated dua atoms mempunyai4 elemen.",
+            "Batas & asumsi": "Tidak membuat teori Boolean functions atau normal forms baru.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-13C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-13C",
+          "title": "Subalgebra dari partition",
+          "source_line": 76,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: atoms subalgebra adalah blocks.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil unions blocks partition X.",
+            "Poin bahasan": "• mengambil unions blocks partition X; • closure complement relatif X; • atoms subalgebra adalah blocks",
+            "Definisi & notasi": "n=jumlah atoms B≥1; finite nontrivial B; partitions finite set X.",
+            "Rumus & prosedur": "Rangka argumen: mengambil unions blocks partition X. closure complement relatif X. atoms subalgebra adalah blocks.",
+            "Contoh & latihan": "X empat points,partition{{1,2},{3,4}} memberi subalgebra4.",
+            "Batas & asumsi": "Tidak membuat teori Boolean functions atau normal forms baru.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-13D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-13D",
+          "title": "Partition dari subalgebra",
+          "source_line": 77,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memulihkan seluruh subalgebra.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memilih atoms finite subalgebra sebagai nonempty subsets X.",
+            "Poin bahasan": "• memilih atoms finite subalgebra sebagai nonempty subsets X; • membuktikan disjoint cover; • memulihkan seluruh subalgebra",
+            "Definisi & notasi": "n=jumlah atoms B≥1; finite nontrivial B; partitions finite set X.",
+            "Rumus & prosedur": "Rangka argumen: memilih atoms finite subalgebra sebagai nonempty subsets X. membuktikan disjoint cover. memulihkan seluruh subalgebra.",
+            "Contoh & latihan": "Ini classification substructures powerset,bukan classification arbitrary lattices.",
+            "Batas & asumsi": "Tidak membuat teori Boolean functions atau normal forms baru.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-13E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-13E",
+          "title": "Refinement dan inclusion",
+          "source_line": 78,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menentukan arah subalgebra inclusion.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membandingkan dua partitions.",
+            "Poin bahasan": "• membandingkan dua partitions; • finer partition memberi lebih banyak unions; • menentukan arah subalgebra inclusion",
+            "Definisi & notasi": "n=jumlah atoms B≥1; finite nontrivial B; partitions finite set X.",
+            "Rumus & prosedur": "Rangka argumen: membandingkan dua partitions. finer partition memberi lebih banyak unions. menentukan arah subalgebra inclusion.",
+            "Contoh & latihan": "Partition singleton menghasilkan seluruh P(X).",
+            "Batas & asumsi": "Tidak membuat teori Boolean functions atau normal forms baru.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-14A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Cardinality dan subalgebra partition",
+      "outcomes": [
+        "Pembaca mampu menghitung subsets atom.",
+        "Pembaca mampu menghitung atoms≤a.",
+        "Pembaca mampu mengambil unions blocks partition X.",
+        "Pembaca mampu memilih atoms finite subalgebra sebagai nonempty subsets X.",
+        "Pembaca mampu membandingkan dua partitions."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Hom finite powerset dan inverse image",
+      "note": "Arah fungsi set berlawanan arah hom Boolean.",
+      "definition": "f:P(X)→P(Y) unital Boolean hom; X,Y finite nonempty.",
+      "bounds": "Tidak mengidentifikasi hom dengan direct-image sembarang.",
+      "units": [
+        {
+          "id": "B32-14A",
+          "title": "Inverse image sebagai hom",
+          "source_line": 80,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menurunkan hom unital Boolean.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji inverse image u:Y→X menjaga union dan intersection.",
+            "Poin bahasan": "• menguji inverse image u:Y→X menjaga union dan intersection; • membuktikan u⁻¹(X\\S)=Y\\u⁻¹(S); • menurunkan hom unital Boolean",
+            "Definisi & notasi": "f:P(X)→P(Y) unital Boolean hom; X,Y finite nonempty.",
+            "Rumus & prosedur": "Rangka argumen: menguji inverse image u:Y→X menjaga union dan intersection. membuktikan u⁻¹(X\\S)=Y\\u⁻¹(S). menurunkan hom unital Boolean.",
+            "Contoh & latihan": "Direct image gagal intersection bila u tidak injective.",
+            "Batas & asumsi": "Tidak mengidentifikasi hom dengan direct-image sembarang.",
+            "Keterkaitan": "Alat: B32-12B; Pemakai: tidak dicatat; Orientasi: B32-14B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-14B",
+          "title": "Memulihkan fungsi point",
+          "source_line": 81,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tetapkan u(y)=x.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memulihkan fungsi set dari images singleton suatu hom powerset finite.",
+            "Poin bahasan": "• images singleton X pairwise disjoint dan join Y; • setiap y tepat satu image{x}; • tetapkan u(y)=x",
+            "Definisi & notasi": "f:P(X)→P(Y) unital Boolean hom; X,Y finite nonempty.",
+            "Rumus & prosedur": "Rangka argumen: images singleton X pairwise disjoint dan join Y. setiap y tepat satu image{x}. tetapkan u(y)=x.",
+            "Contoh & latihan": "f(S)=u⁻¹(S).",
+            "Batas & asumsi": "Tidak mengidentifikasi hom dengan direct-image sembarang.",
+            "Keterkaitan": "Alat: B32-12B; Pemakai: tidak dicatat; Orientasi: B32-14C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-14C",
+          "title": "Composition contravariant",
+          "source_line": 82,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai pointwise proof.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung(v∘u)⁻¹=u⁻¹∘v⁻¹ dengan domains cocok.",
+            "Poin bahasan": "• menghitung(v∘u)⁻¹=u⁻¹∘v⁻¹ dengan domains cocok; • membedakan orientation; • memakai pointwise proof",
+            "Definisi & notasi": "f:P(X)→P(Y) unital Boolean hom; X,Y finite nonempty.",
+            "Rumus & prosedur": "Rangka argumen: menghitung(v∘u)⁻¹=u⁻¹∘v⁻¹ dengan domains cocok. membedakan orientation. memakai pointwise proof.",
+            "Contoh & latihan": "Jangan menyamakan bijections tanpa map arah.",
+            "Batas & asumsi": "Tidak mengidentifikasi hom dengan direct-image sembarang.",
+            "Keterkaitan": "Alat: B32-12B; Pemakai: tidak dicatat; Orientasi: B32-14D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-14D",
+          "title": "Injective hom criterion finite",
+          "source_line": 83,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh f inj iff u surj.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan inverse-image hom injective tepat saat fungsi set surjective.",
+            "Poin bahasan": "• u onto membuat different subsets distinguished; • jika u miss x maka{x} kernel; • memperoleh f inj iff u surj",
+            "Definisi & notasi": "f:P(X)→P(Y) unital Boolean hom; X,Y finite nonempty.",
+            "Rumus & prosedur": "Rangka argumen: u onto membuat different subsets distinguished. jika u miss x maka{x} kernel. memperoleh f inj iff u surj.",
+            "Contoh & latihan": "Y dua points tidak dapat surj ke X tiga points.",
+            "Batas & asumsi": "Tidak mengidentifikasi hom dengan direct-image sembarang.",
+            "Keterkaitan": "Alat: B32-12B; Pemakai: tidak dicatat; Orientasi: B32-14E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-14E",
+          "title": "Surjective hom criterion finite",
+          "source_line": 84,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh f surj iff u inj.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan inverse-image hom surjective tepat saat fungsi set injective.",
+            "Poin bahasan": "• jika u injective,setiap subset Y inverse image subset X; • jika fibers collide,output tak pisahkan pair; • memperoleh f surj iff u inj",
+            "Definisi & notasi": "f:P(X)→P(Y) unital Boolean hom; X,Y finite nonempty.",
+            "Rumus & prosedur": "Rangka argumen: jika u injective,setiap subset Y inverse image subset X. jika fibers collide,output tak pisahkan pair. memperoleh f surj iff u inj.",
+            "Contoh & latihan": "Hom P({1,2,3})→P({1,2}) surj dapat menghapus satu atom.",
+            "Batas & asumsi": "Tidak mengidentifikasi hom dengan direct-image sembarang.",
+            "Keterkaitan": "Alat: B32-12B; Pemakai: tidak dicatat; Orientasi: B32-15A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12B"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Hom finite powerset dan inverse image",
+      "outcomes": [
+        "Pembaca mampu menguji inverse image u:Y→X menjaga union dan intersection.",
+        "Pembaca mampu memulihkan fungsi set dari images singleton suatu hom powerset finite.",
+        "Pembaca mampu menghitung(v∘u)⁻¹=u⁻¹∘v⁻¹ dengan domains cocok.",
+        "Pembaca mampu membuktikan inverse-image hom injective tepat saat fungsi set surjective.",
+        "Pembaca mampu membuktikan inverse-image hom surjective tepat saat fungsi set injective."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Automorfisme dan simetri atom",
+      "note": "Automorfisme Boolean finite sama dengan permutasi atoms.",
+      "definition": "B≅P(X),∣X∣=n; Aut(B) unital algebra automorphisms.",
+      "bounds": "Simetri wires atau timing tidak mengikuti automorphism struktur.",
+      "units": [
+        {
+          "id": "B32-15A",
+          "title": "Atom preserved iso",
+          "source_line": 86,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh permutation atoms.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai order isomorphism.",
+            "Poin bahasan": "• memakai order isomorphism; • image minimal nonzero tetap minimal nonzero; • memperoleh permutation atoms",
+            "Definisi & notasi": "B≅P(X),∣X∣=n; Aut(B) unital algebra automorphisms.",
+            "Rumus & prosedur": "Rangka argumen: memakai order isomorphism. image minimal nonzero tetap minimal nonzero. memperoleh permutation atoms.",
+            "Contoh & latihan": "Top bukan atom kecuali n=1.",
+            "Batas & asumsi": "Simetri wires atau timing tidak mengikuti automorphism struktur.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-15B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-15B",
+          "title": "Extending atom permutation",
+          "source_line": 87,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh automorphism.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengirim subset atom ke permuted subset.",
+            "Poin bahasan": "• mengirim subset atom ke permuted subset; • menjaga union/meet/complement; • memperoleh automorphism",
+            "Definisi & notasi": "B≅P(X),∣X∣=n; Aut(B) unital algebra automorphisms.",
+            "Rumus & prosedur": "Rangka argumen: mengirim subset atom ke permuted subset. menjaga union/meet/complement. memperoleh automorphism.",
+            "Contoh & latihan": "Transposition dua atoms memberi automorphism nontrivial B4.",
+            "Batas & asumsi": "Simetri wires atau timing tidak mengikuti automorphism struktur.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-15C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-15C",
+          "title": "Uniqueness extension",
+          "source_line": 88,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh Aut(B)≅Sn dengan direct permutation extension.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai atom decomposition.",
+            "Poin bahasan": "• memakai atom decomposition; • hom ditentukan images atoms; • memperoleh Aut(B)≅Sn dengan direct permutation extension",
+            "Definisi & notasi": "B≅P(X),∣X∣=n; Aut(B) unital algebra automorphisms.",
+            "Rumus & prosedur": "Rangka argumen: memakai atom decomposition. hom ditentukan images atoms. memperoleh Aut(B)≅Sn dengan direct permutation extension.",
+            "Contoh & latihan": "Count automorphisms n!,bukan(2ⁿ)!.",
+            "Batas & asumsi": "Simetri wires atau timing tidak mengikuti automorphism struktur.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-15D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-15D",
+          "title": "Orbit elemen finite",
+          "source_line": 89,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: classify orbits.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengklasifikasi orbit elemen Boolean finite melalui jumlah atoms di bawahnya.",
+            "Poin bahasan": "• permutasi atoms menjaga jumlah atoms di bawah elemen; • setiap subsets sama cardinality satu orbit; • classify orbits",
+            "Definisi & notasi": "B≅P(X),∣X∣=n; Aut(B) unital algebra automorphisms.",
+            "Rumus & prosedur": "Rangka argumen: permutasi atoms menjaga jumlah atoms di bawah elemen. setiap subsets sama cardinality satu orbit. classify orbits.",
+            "Contoh & latihan": "B8 punya empat orbits sizes levels0,1,2,3.",
+            "Batas & asumsi": "Simetri wires atau timing tidak mengikuti automorphism struktur.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-15E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-15E",
+          "title": "Stabilizer elemen",
+          "source_line": 90,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: cocok orbit-stabilizer.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung stabilizer elemen melalui dua kelompok atoms complementary.",
+            "Poin bahasan": "• permutations memisahkan atoms dalam a dan a′; • stabilizer≅Sr×S_(n−r); • cocok orbit-stabilizer",
+            "Definisi & notasi": "B≅P(X),∣X∣=n; Aut(B) unital algebra automorphisms.",
+            "Rumus & prosedur": "Rangka argumen: permutations memisahkan atoms dalam a dan a′. stabilizer≅Sr×S_(n−r). cocok orbit-stabilizer.",
+            "Contoh & latihan": "B8,singleton stabilizer2,orbit3.",
+            "Batas & asumsi": "Simetri wires atau timing tidak mengikuti automorphism struktur.",
+            "Keterkaitan": "Alat: B32-12E; Pemakai: tidak dicatat; Orientasi: B32-16A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Automorfisme dan simetri atom",
+      "outcomes": [
+        "Pembaca mampu memakai order isomorphism.",
+        "Pembaca mampu mengirim subset atom ke permuted subset.",
+        "Pembaca mampu memakai atom decomposition.",
+        "Pembaca mampu mengklasifikasi orbit elemen Boolean finite melalui jumlah atoms di bawahnya.",
+        "Pembaca mampu menghitung stabilizer elemen melalui dua kelompok atoms complementary."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Boolean ring dan karakteristik dua",
+      "note": "Equivalence ring diturunkan secara aljabar,tanpa mengimpor logical normal form.",
+      "definition": "a+b=a△b,ab=a∧b; Boolean ring unital dengan x²=x untuk semua x.",
+      "bounds": "Singleton quotient diizinkan sebagai zero ring khusus,asal B nontrivial.",
+      "units": [
+        {
+          "id": "B32-16A",
+          "title": "Addition symmetric difference",
+          "source_line": 92,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membuktikan abelian group.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai associativity via eight disjoint regions tiga elements.",
+            "Poin bahasan": "• memakai associativity via eight disjoint regions tiga elements; • zero0 dan a+a=0; • membuktikan abelian group",
+            "Definisi & notasi": "a+b=a△b,ab=a∧b; Boolean ring unital dengan x²=x untuk semua x.",
+            "Rumus & prosedur": "Rangka argumen: memakai associativity via eight disjoint regions tiga elements. zero0 dan a+a=0. membuktikan abelian group.",
+            "Contoh & latihan": "Pada powerset addition adalah set symmetric difference.",
+            "Batas & asumsi": "Singleton quotient diizinkan sebagai zero ring khusus,asal B nontrivial.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-16B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-16B",
+          "title": "Ring distributivity",
+          "source_line": 93,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh a(b+c)=ab+ac.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengembangkan a∧(b△c).",
+            "Poin bahasan": "• mengembangkan a∧(b△c); • memisahkan disjoint terms; • memperoleh a(b+c)=ab+ac",
+            "Definisi & notasi": "a+b=a△b,ab=a∧b; Boolean ring unital dengan x²=x untuk semua x.",
+            "Rumus & prosedur": "Rangka argumen: mengembangkan a∧(b△c). memisahkan disjoint terms. memperoleh a(b+c)=ab+ac.",
+            "Contoh & latihan": "Multiplication meet associative dengan unit1.",
+            "Batas & asumsi": "Singleton quotient diizinkan sebagai zero ring khusus,asal B nontrivial.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-16C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-16C",
+          "title": "Boolean ring char2",
+          "source_line": 94,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: khusus x=1 memberi2=0.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengevaluasi(x+1)²=x+1 dan x²=x.",
+            "Poin bahasan": "• mengevaluasi(x+1)²=x+1 dan x²=x; • menurunkan2x=0; • khusus x=1 memberi2=0",
+            "Definisi & notasi": "a+b=a△b,ab=a∧b; Boolean ring unital dengan x²=x untuk semua x.",
+            "Rumus & prosedur": "Rangka argumen: mengevaluasi(x+1)²=x+1 dan x²=x. menurunkan2x=0. khusus x=1 memberi2=0.",
+            "Contoh & latihan": "Nonzero Boolean ring characteristic2.",
+            "Batas & asumsi": "Singleton quotient diizinkan sebagai zero ring khusus,asal B nontrivial.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: B32-17A, B32-17B, B32-17C, B32-17D, B32-17E; Orientasi: B32-16D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": [
+            "B32-17A",
+            "B32-17B",
+            "B32-17C",
+            "B32-17D",
+            "B32-17E"
+          ]
+        },
+        {
+          "id": "B32-16D",
+          "title": "Commutativity Boolean ring",
+          "source_line": 95,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dengan2=0 memperoleh xy=yx.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengembangkan(x+y)²=x+y.",
+            "Poin bahasan": "• mengembangkan(x+y)²=x+y; • memperoleh xy+yx=0; • dengan2=0 memperoleh xy=yx",
+            "Definisi & notasi": "a+b=a△b,ab=a∧b; Boolean ring unital dengan x²=x untuk semua x.",
+            "Rumus & prosedur": "Rangka argumen: mengembangkan(x+y)²=x+y. memperoleh xy+yx=0. dengan2=0 memperoleh xy=yx.",
+            "Contoh & latihan": "Tidak mengasumsikan commutative sebelum membuktikannya.",
+            "Batas & asumsi": "Singleton quotient diizinkan sebagai zero ring khusus,asal B nontrivial.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-16E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-16E",
+          "title": "Memulihkan operasi lattice",
+          "source_line": 96,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh inverse constructions.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menetapkan x∧y=xy,x∨y=x+y+xy,x′=1+x.",
+            "Poin bahasan": "• menetapkan x∧y=xy,x∨y=x+y+xy,x′=1+x; • memeriksa complement dan distributive identities; • memperoleh inverse constructions",
+            "Definisi & notasi": "a+b=a△b,ab=a∧b; Boolean ring unital dengan x²=x untuk semua x.",
+            "Rumus & prosedur": "Rangka argumen: menetapkan x∧y=xy,x∨y=x+y+xy,x′=1+x. memeriksa complement dan distributive identities. memperoleh inverse constructions.",
+            "Contoh & latihan": "Ring ideals sesuai Boolean ideals,diturunkan dari formulas.",
+            "Batas & asumsi": "Singleton quotient diizinkan sebagai zero ring khusus,asal B nontrivial.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-16F; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-16F",
+          "title": "Map Boolean dan ring",
+          "source_line": 97,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh correspondence hom dua arah.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menerjemahkan homomorfisme antara bahasa Boolean algebra dan Boolean ring.",
+            "Poin bahasan": "• hom Boolean menjaga symmetric difference dan meet; • unital ring hom menjaga join x+y+xy dan complement1+x; • memperoleh correspondence hom dua arah",
+            "Definisi & notasi": "a+b=a△b,ab=a∧b; Boolean ring unital dengan x²=x untuk semua x.",
+            "Rumus & prosedur": "Rangka argumen: hom Boolean menjaga symmetric difference dan meet. unital ring hom menjaga join x+y+xy dan complement1+x. memperoleh correspondence hom dua arah.",
+            "Contoh & latihan": "Equivalence struktur juga berlaku pada maps,bukan hanya objects.",
+            "Batas & asumsi": "Singleton quotient diizinkan sebagai zero ring khusus,asal B nontrivial.",
+            "Keterkaitan": "Alat: B32-03D; Pemakai: tidak dicatat; Orientasi: B32-17A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Boolean ring dan karakteristik dua",
+      "outcomes": [
+        "Pembaca mampu memakai associativity via eight disjoint regions tiga elements.",
+        "Pembaca mampu mengembangkan a∧(b△c).",
+        "Pembaca mampu mengevaluasi(x+1)²=x+1 dan x²=x.",
+        "Pembaca mampu mengembangkan(x+y)²=x+y.",
+        "Pembaca mampu menetapkan x∧y=xy,x∨y=x+y+xy,x′=1+x.",
+        "Pembaca mampu menerjemahkan homomorfisme antara bahasa Boolean algebra dan Boolean ring."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Pemecahan oleh idempotent",
+      "note": "Semua elemen Boolean ring idempotent dan membelah ring menjadi product.",
+      "definition": "R Boolean unital,a²=a,a′=1+a; aR dan a′R units masing-masing a,a′.",
+      "bounds": "Ini specialization Boolean,bukan general decomposition commutative ring theory.",
+      "units": [
+        {
+          "id": "B32-17A",
+          "title": "Orthogonal idempotents",
+          "source_line": 99,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memeriksa ideals aR,a′R.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung aa′=a+a²=0.",
+            "Poin bahasan": "• menghitung aa′=a+a²=0; • a+a′=1; • memeriksa ideals aR,a′R",
+            "Definisi & notasi": "R Boolean unital,a²=a,a′=1+a; aR dan a′R units masing-masing a,a′.",
+            "Rumus & prosedur": "Rangka argumen: menghitung aa′=a+a²=0. a+a′=1. memeriksa ideals aR,a′R.",
+            "Contoh & latihan": "Pasangan saling annihilate.",
+            "Batas & asumsi": "Ini specialization Boolean,bukan general decomposition commutative ring theory.",
+            "Keterkaitan": "Alat: B32-07D, B32-16C; Pemakai: tidak dicatat; Orientasi: B32-17B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-07D",
+            "B32-16C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-17B",
+          "title": "Product map ring",
+          "source_line": 100,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membuktikan bijective ring hom.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengirim r↦(ar,a′r).",
+            "Poin bahasan": "• mengirim r↦(ar,a′r); • inverse(u,v)↦u+v; • membuktikan bijective ring hom",
+            "Definisi & notasi": "R Boolean unital,a²=a,a′=1+a; aR dan a′R units masing-masing a,a′.",
+            "Rumus & prosedur": "Rangka argumen: mengirim r↦(ar,a′r). inverse(u,v)↦u+v. membuktikan bijective ring hom.",
+            "Contoh & latihan": "Ring version splitting interval Bab7.",
+            "Batas & asumsi": "Ini specialization Boolean,bukan general decomposition commutative ring theory.",
+            "Keterkaitan": "Alat: B32-07D, B32-16C; Pemakai: tidak dicatat; Orientasi: B32-17C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-07D",
+            "B32-16C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-17C",
+          "title": "Principal ideal identifikasi",
+          "source_line": 101,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menafsirkan top relatif sebagai unit a.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengidentifikasi principal Boolean ideal dengan ideal ring aR.",
+            "Poin bahasan": "• r≤a iff ar=r; • memperoleh↓a=aR; • menafsirkan top relatif sebagai unit a",
+            "Definisi & notasi": "R Boolean unital,a²=a,a′=1+a; aR dan a′R units masing-masing a,a′.",
+            "Rumus & prosedur": "Rangka argumen: r≤a iff ar=r. memperoleh↓a=aR. menafsirkan top relatif sebagai unit a.",
+            "Contoh & latihan": "Tidak semua ideals infinite principal.",
+            "Batas & asumsi": "Ini specialization Boolean,bukan general decomposition commutative ring theory.",
+            "Keterkaitan": "Alat: B32-07D, B32-16C; Pemakai: tidak dicatat; Orientasi: B32-17D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-07D",
+            "B32-16C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-17D",
+          "title": "Quotient ring Boolean",
+          "source_line": 102,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: cocok Boolean quotient.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mencocokkan quotient Boolean ring dengan quotient melalui symmetric difference.",
+            "Poin bahasan": "• quotient oleh ideal tetap idempotent; • ring addition relation a+b∈I sama a△b∈I; • cocok Boolean quotient",
+            "Definisi & notasi": "R Boolean unital,a²=a,a′=1+a; aR dan a′R units masing-masing a,a′.",
+            "Rumus & prosedur": "Rangka argumen: quotient oleh ideal tetap idempotent. ring addition relation a+b∈I sama a△b∈I. cocok Boolean quotient.",
+            "Contoh & latihan": "Quotient by maximal ideal finite menjadi F2.",
+            "Batas & asumsi": "Ini specialization Boolean,bukan general decomposition commutative ring theory.",
+            "Keterkaitan": "Alat: B32-07D, B32-16C; Pemakai: tidak dicatat; Orientasi: B32-17E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-07D",
+            "B32-16C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-17E",
+          "title": "Contoh dua coordinat",
+          "source_line": 103,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh dua factors F2.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai R=F2×F2,a=(1,0).",
+            "Poin bahasan": "• memakai R=F2×F2,a=(1,0); • menghitung a′=(0,1); • memperoleh dua factors F2",
+            "Definisi & notasi": "R Boolean unital,a²=a,a′=1+a; aR dan a′R units masing-masing a,a′.",
+            "Rumus & prosedur": "Rangka argumen: memakai R=F2×F2,a=(1,0). menghitung a′=(0,1). memperoleh dua factors F2.",
+            "Contoh & latihan": "Book32 bukan kursus field extensions Buku20.",
+            "Batas & asumsi": "Ini specialization Boolean,bukan general decomposition commutative ring theory.",
+            "Keterkaitan": "Alat: B32-07D, B32-16C; Pemakai: tidak dicatat; Orientasi: B32-18A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-07D",
+            "B32-16C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Pemecahan oleh idempotent",
+      "outcomes": [
+        "Pembaca mampu menghitung aa′=a+a²=0.",
+        "Pembaca mampu mengirim r↦(ar,a′r).",
+        "Pembaca mampu mengidentifikasi principal Boolean ideal dengan ideal ring aR.",
+        "Pembaca mampu mencocokkan quotient Boolean ring dengan quotient melalui symmetric difference.",
+        "Pembaca mampu memakai R=F2×F2,a=(1,0)."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Model saklar series-parallel",
+      "note": "Rangkaian dipandang modulo perilaku switching ideal,bukan diagram literal.",
+      "definition": "Input bits0/1; series=∧,parallel=∨,negated contact a′; equivalence iff output sama semua inputs.",
+      "bounds": "Tanpa delay,hazards,tegangan atau klaim physical correctness.",
+      "units": [
+        {
+          "id": "B32-18A",
+          "title": "Semantics series",
+          "source_line": 105,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi truth check empat input.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menelusuri jalur tertutup dua contacts.",
+            "Poin bahasan": "• menelusuri jalur tertutup dua contacts; • output1 iff keduanya1; • memberi truth check empat input",
+            "Definisi & notasi": "Input bits0/1; series=∧,parallel=∨,negated contact a′; equivalence iff output sama semua inputs.",
+            "Rumus & prosedur": "Rangka argumen: menelusuri jalur tertutup dua contacts. output1 iff keduanya1. memberi truth check empat input.",
+            "Contoh & latihan": "Switch a series b memodelkan a∧b.",
+            "Batas & asumsi": "Tanpa delay,hazards,tegangan atau klaim physical correctness.",
+            "Keterkaitan": "Alat: B32-01B, B32-03D; Pemakai: tidak dicatat; Orientasi: B32-18B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B",
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-18B",
+          "title": "Semantics parallel",
+          "source_line": 106,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memodelkan join.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan parallel contacts merealisasikan join pada model ideal.",
+            "Poin bahasan": "• output1 bila setidaknya satu path tertutup; • memeriksa empat input; • memodelkan join",
+            "Definisi & notasi": "Input bits0/1; series=∧,parallel=∨,negated contact a′; equivalence iff output sama semua inputs.",
+            "Rumus & prosedur": "Rangka argumen: output1 bila setidaknya satu path tertutup. memeriksa empat input. memodelkan join.",
+            "Contoh & latihan": "Parallel contact duplicates a∨a=a.",
+            "Batas & asumsi": "Tanpa delay,hazards,tegangan atau klaim physical correctness.",
+            "Keterkaitan": "Alat: B32-01B, B32-03D; Pemakai: tidak dicatat; Orientasi: B32-18C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B",
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-18C",
+          "title": "Quotient diagrams",
+          "source_line": 107,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: composition respects equivalence.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mendefinisikan evaluation tiap diagram.",
+            "Poin bahasan": "• mendefinisikan evaluation tiap diagram; • equality fungsi equivalence; • composition respects equivalence",
+            "Definisi & notasi": "Input bits0/1; series=∧,parallel=∨,negated contact a′; equivalence iff output sama semua inputs.",
+            "Rumus & prosedur": "Rangka argumen: mendefinisikan evaluation tiap diagram. equality fungsi equivalence. composition respects equivalence.",
+            "Contoh & latihan": "Diagram berbeda dapat satu elemen algebra functions.",
+            "Batas & asumsi": "Tanpa delay,hazards,tegangan atau klaim physical correctness.",
+            "Keterkaitan": "Alat: B32-01B, B32-03D; Pemakai: B32-19A, B32-19B, B32-19C, B32-19D, B32-19E, B32-20A, B32-20B, B32-20C, B32-20D, B32-20E; Orientasi: B32-18D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B",
+            "B32-03D"
+          ],
+          "users": [
+            "B32-19A",
+            "B32-19B",
+            "B32-19C",
+            "B32-19D",
+            "B32-19E",
+            "B32-20A",
+            "B32-20B",
+            "B32-20C",
+            "B32-20D",
+            "B32-20E"
+          ]
+        },
+        {
+          "id": "B32-18D",
+          "title": "Pengurangan cabang ideal",
+          "source_line": 108,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membandingkan connectivity semua input.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai absorption a∨(a∧b)=a.",
+            "Poin bahasan": "• memakai absorption a∨(a∧b)=a; • menghapus redundant branch; • membandingkan connectivity semua input",
+            "Definisi & notasi": "Input bits0/1; series=∧,parallel=∨,negated contact a′; equivalence iff output sama semua inputs.",
+            "Rumus & prosedur": "Rangka argumen: memakai absorption a∨(a∧b)=a. menghapus redundant branch. membandingkan connectivity semua input.",
+            "Contoh & latihan": "Tidak mengklaim minimum physical cost.",
+            "Batas & asumsi": "Tanpa delay,hazards,tegangan atau klaim physical correctness.",
+            "Keterkaitan": "Alat: B32-01B, B32-03D; Pemakai: tidak dicatat; Orientasi: B32-18E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B",
+            "B32-03D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-18E",
+          "title": "Certificate riset switching",
+          "source_line": 109,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memverifikasi empat inputs.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyederhanakan(a∨b)∧(a∨b′)∧(a∨b).",
+            "Poin bahasan": "• menyederhanakan(a∨b)∧(a∨b′)∧(a∨b); • distributivity memberi a∨(b∧b′)=a; • memverifikasi empat inputs",
+            "Definisi & notasi": "Input bits0/1; series=∧,parallel=∨,negated contact a′; equivalence iff output sama semua inputs.",
+            "Rumus & prosedur": "Rangka argumen: menyederhanakan(a∨b)∧(a∨b′)∧(a∨b). distributivity memberi a∨(b∧b′)=a. memverifikasi empat inputs.",
+            "Contoh & latihan": "Membedakan proof identity dan engineering performance.",
+            "Batas & asumsi": "Tanpa delay,hazards,tegangan atau klaim physical correctness.",
+            "Keterkaitan": "Alat: B32-01B, B32-03D; Pemakai: tidak dicatat; Orientasi: B32-19A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-01B",
+            "B32-03D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Model saklar series-parallel",
+      "outcomes": [
+        "Pembaca mampu menelusuri jalur tertutup dua contacts.",
+        "Pembaca mampu membuktikan parallel contacts merealisasikan join pada model ideal.",
+        "Pembaca mampu mendefinisikan evaluation tiap diagram.",
+        "Pembaca mampu memakai absorption a∨(a∧b)=a.",
+        "Pembaca mampu menyederhanakan(a∨b)∧(a∨b′)∧(a∨b)."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Gate NAND dan implementasi identitas",
+      "note": "Universal gate digunakan sebagai konstruksi circuit tertentu,bukan kursus fungsi Boolean lengkap.",
+      "definition": "NAND(a,b)=(a∧b)′; two-valued ideal gate.",
+      "bounds": "Normal forms dan logical completeness teori tetap cabang Logika.",
+      "units": [
+        {
+          "id": "B32-19A",
+          "title": "Negasi dari NAND",
+          "source_line": 111,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai idempotence.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memasang kedua inputs a.",
+            "Poin bahasan": "• memasang kedua inputs a; • output(a∧a)′=a′; • memakai idempotence",
+            "Definisi & notasi": "NAND(a,b)=(a∧b)′; two-valued ideal gate.",
+            "Rumus & prosedur": "Rangka argumen: memasang kedua inputs a. output(a∧a)′=a′. memakai idempotence.",
+            "Contoh & latihan": "Satu NAND(a,a) implements NOT.",
+            "Batas & asumsi": "Normal forms dan logical completeness teori tetap cabang Logika.",
+            "Keterkaitan": "Alat: B32-03D, B32-18C; Pemakai: tidak dicatat; Orientasi: B32-19B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-18C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-19B",
+          "title": "AND dua tahap",
+          "source_line": 112,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: double complement memberi a∧b.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memasang NAND pertama pada a,b.",
+            "Poin bahasan": "• memasang NAND pertama pada a,b; • NAND kedua mengikat output ke dua inputs; • double complement memberi a∧b",
+            "Definisi & notasi": "NAND(a,b)=(a∧b)′; two-valued ideal gate.",
+            "Rumus & prosedur": "Rangka argumen: memasang NAND pertama pada a,b. NAND kedua mengikat output ke dua inputs. double complement memberi a∧b.",
+            "Contoh & latihan": "Dua NAND untuk construction ini,bukan optimality theorem umum.",
+            "Batas & asumsi": "Normal forms dan logical completeness teori tetap cabang Logika.",
+            "Keterkaitan": "Alat: B32-03D, B32-18C; Pemakai: tidak dicatat; Orientasi: B32-19C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-18C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-19C",
+          "title": "OR melalui De Morgan gate",
+          "source_line": 113,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: output a∨b.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuat negasi a,b dengan tied NAND.",
+            "Poin bahasan": "• membuat negasi a,b dengan tied NAND; • memberi dua output negasi sebagai inputs NAND ketiga; • output a∨b",
+            "Definisi & notasi": "NAND(a,b)=(a∧b)′; two-valued ideal gate.",
+            "Rumus & prosedur": "Rangka argumen: membuat negasi a,b dengan tied NAND. memberi dua output negasi sebagai inputs NAND ketiga. output a∨b.",
+            "Contoh & latihan": "Tiga NAND construction dengan input complements belum tersedia.",
+            "Batas & asumsi": "Normal forms dan logical completeness teori tetap cabang Logika.",
+            "Keterkaitan": "Alat: B32-03D, B32-18C; Pemakai: tidak dicatat; Orientasi: B32-19D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-18C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-19D",
+          "title": "Menilai fanout",
+          "source_line": 114,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menulis assumptions.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan satu output dibagi ke dua inputs dan dua gate terpisah.",
+            "Poin bahasan": "• membedakan satu output dibagi ke dua inputs dan dua gate terpisah; • menghitung gates model; • menulis assumptions",
+            "Definisi & notasi": "NAND(a,b)=(a∧b)′; two-valued ideal gate.",
+            "Rumus & prosedur": "Rangka argumen: membedakan satu output dibagi ke dua inputs dan dua gate terpisah. menghitung gates model. menulis assumptions.",
+            "Contoh & latihan": "Fanout ideal tidak membawa delay/drive-current guarantee.",
+            "Batas & asumsi": "Normal forms dan logical completeness teori tetap cabang Logika.",
+            "Keterkaitan": "Alat: B32-03D, B32-18C; Pemakai: tidak dicatat; Orientasi: B32-19E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-18C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-19E",
+          "title": "Kegagalan wiring tertukar",
+          "source_line": 115,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menunjukkan outputs berbeda.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengganti parallel dan series.",
+            "Poin bahasan": "• mengganti parallel dan series; • memilih input(1,0); • menunjukkan outputs berbeda",
+            "Definisi & notasi": "NAND(a,b)=(a∧b)′; two-valued ideal gate.",
+            "Rumus & prosedur": "Rangka argumen: mengganti parallel dan series. memilih input(1,0). menunjukkan outputs berbeda.",
+            "Contoh & latihan": "AND output0,OR output1 pada witness itu.",
+            "Batas & asumsi": "Normal forms dan logical completeness teori tetap cabang Logika.",
+            "Keterkaitan": "Alat: B32-03D, B32-18C; Pemakai: tidak dicatat; Orientasi: B32-20A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03D",
+            "B32-18C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Gate NAND dan implementasi identitas",
+      "outcomes": [
+        "Pembaca mampu memasang kedua inputs a.",
+        "Pembaca mampu memasang NAND pertama pada a,b.",
+        "Pembaca mampu membuat negasi a,b dengan tied NAND.",
+        "Pembaca mampu membedakan satu output dibagi ke dua inputs dan dua gate terpisah.",
+        "Pembaca mampu mengganti parallel dan series."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Multiplexer dan isolasi blok",
+      "note": "Algebra memilih cabang lewat selector yang complemented.",
+      "definition": "M(s,a,b)=(s∧a)∨(s′∧b); circuits ideal combinational.",
+      "bounds": "Bukan teori normal-form Shannon expansion umum atau sequential logic.",
+      "units": [
+        {
+          "id": "B32-20A",
+          "title": "Dua mode selector",
+          "source_line": 117,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyatakan domain two-valued.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengevaluasi s=1 dan s=0.",
+            "Poin bahasan": "• mengevaluasi s=1 dan s=0; • mendapatkan a dan b; • menyatakan domain two-valued",
+            "Definisi & notasi": "M(s,a,b)=(s∧a)∨(s′∧b); circuits ideal combinational.",
+            "Rumus & prosedur": "Rangka argumen: mengevaluasi s=1 dan s=0. mendapatkan a dan b. menyatakan domain two-valued.",
+            "Contoh & latihan": "Selector tidak disebut free parameter continuous.",
+            "Batas & asumsi": "Bukan teori normal-form Shannon expansion umum atau sequential logic.",
+            "Keterkaitan": "Alat: B32-18C; Pemakai: tidak dicatat; Orientasi: B32-20B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-18C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-20B",
+          "title": "Disjoint branches",
+          "source_line": 118,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak mengekstrapolasi timing.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung(s∧a)∧(s′∧b)=0.",
+            "Poin bahasan": "• menghitung(s∧a)∧(s′∧b)=0; • memperjelas branch exclusivity; • tidak mengekstrapolasi timing",
+            "Definisi & notasi": "M(s,a,b)=(s∧a)∨(s′∧b); circuits ideal combinational.",
+            "Rumus & prosedur": "Rangka argumen: menghitung(s∧a)∧(s′∧b)=0. memperjelas branch exclusivity. tidak mengekstrapolasi timing.",
+            "Contoh & latihan": "Ideal exclusivity tidak mencegah hazard physical.",
+            "Batas & asumsi": "Bukan teori normal-form Shannon expansion umum atau sequential logic.",
+            "Keterkaitan": "Alat: B32-18C; Pemakai: tidak dicatat; Orientasi: B32-20C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-18C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-20C",
+          "title": "Mux identitas data sama",
+          "source_line": 119,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: output a.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memasang a=b.",
+            "Poin bahasan": "• memasang a=b; • memakai distributivity a∧(s∨s′); • output a",
+            "Definisi & notasi": "M(s,a,b)=(s∧a)∨(s′∧b); circuits ideal combinational.",
+            "Rumus & prosedur": "Rangka argumen: memasang a=b. memakai distributivity a∧(s∨s′). output a.",
+            "Contoh & latihan": "Gate network dapat diganti wire pada model ideal.",
+            "Batas & asumsi": "Bukan teori normal-form Shannon expansion umum atau sequential logic.",
+            "Keterkaitan": "Alat: B32-18C; Pemakai: B32-21A, B32-21B, B32-21C, B32-21D, B32-21E; Orientasi: B32-20D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-18C"
+          ],
+          "users": [
+            "B32-21A",
+            "B32-21B",
+            "B32-21C",
+            "B32-21D",
+            "B32-21E"
+          ]
+        },
+        {
+          "id": "B32-20D",
+          "title": "Mux complementary data",
+          "source_line": 120,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan selector dan data roles.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai b=a′.",
+            "Poin bahasan": "• memakai b=a′; • menulis M(s,a,a′); • menguji delapan assignments; • membedakan selector dan data roles",
+            "Definisi & notasi": "M(s,a,b)=(s∧a)∨(s′∧b); circuits ideal combinational.",
+            "Rumus & prosedur": "Rangka argumen: memakai b=a′. menulis M(s,a,a′). menguji delapan assignments. membedakan selector dan data roles.",
+            "Contoh & latihan": "Tidak membuka teori semua Boolean functions.",
+            "Batas & asumsi": "Bukan teori normal-form Shannon expansion umum atau sequential logic.",
+            "Keterkaitan": "Alat: B32-18C; Pemakai: tidak dicatat; Orientasi: B32-20E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-18C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-20E",
+          "title": "Komposisi blok circuit",
+          "source_line": 121,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menulis interface inputs.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengganti subcircuit dengan equivalent block.",
+            "Poin bahasan": "• mengganti subcircuit dengan equivalent block; • congruence semantics menjaga output global; • menulis interface inputs",
+            "Definisi & notasi": "M(s,a,b)=(s∧a)∨(s′∧b); circuits ideal combinational.",
+            "Rumus & prosedur": "Rangka argumen: mengganti subcircuit dengan equivalent block. congruence semantics menjaga output global. menulis interface inputs.",
+            "Contoh & latihan": "Equivalence black-box tidak berarti internal wiring sama.",
+            "Batas & asumsi": "Bukan teori normal-form Shannon expansion umum atau sequential logic.",
+            "Keterkaitan": "Alat: B32-18C; Pemakai: tidak dicatat; Orientasi: B32-21A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-18C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Multiplexer dan isolasi blok",
+      "outcomes": [
+        "Pembaca mampu mengevaluasi s=1 dan s=0.",
+        "Pembaca mampu menghitung(s∧a)∧(s′∧b)=0.",
+        "Pembaca mampu memasang a=b.",
+        "Pembaca mampu memakai b=a′.",
+        "Pembaca mampu mengganti subcircuit dengan equivalent block."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Dossier struktur dan switching",
+      "note": "Setiap klaim dipisahkan antara algebra,finite classification dan model gate.",
+      "definition": "B finite nontrivial untuk dossier atoms; circuits ideal two-valued.",
+      "bounds": "Tanpa Stone duality infinite,model theory,normal forms atau physical circuit optimization.",
+      "units": [
+        {
+          "id": "B32-21A",
+          "title": "Dossier B8 atoms",
+          "source_line": 123,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menghitung principal ideal↓{1,2}.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun P({1,2,3}).",
+            "Poin bahasan": "• membangun P({1,2,3}); • menulis atom map dan complement; • menghitung principal ideal↓{1,2}",
+            "Definisi & notasi": "B finite nontrivial untuk dossier atoms; circuits ideal two-valued.",
+            "Rumus & prosedur": "Rangka argumen: membangun P({1,2,3}). menulis atom map dan complement. menghitung principal ideal↓{1,2}.",
+            "Contoh & latihan": "Delapan elements dan tiga atoms.",
+            "Batas & asumsi": "Tanpa Stone duality infinite,model theory,normal forms atau physical circuit optimization.",
+            "Keterkaitan": "Alat: B32-09E, B32-12E, B32-20C; Pemakai: tidak dicatat; Orientasi: B32-21B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-09E",
+            "B32-12E",
+            "B32-20C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-21B",
+          "title": "Dossier quotient menghapus atom",
+          "source_line": 124,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menghitung empat quotient classes.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai I=P({1}).",
+            "Poin bahasan": "• memakai I=P({1}); • memberi quotient map S↦S\\{1}; • menghitung empat quotient classes",
+            "Definisi & notasi": "B finite nontrivial untuk dossier atoms; circuits ideal two-valued.",
+            "Rumus & prosedur": "Rangka argumen: memakai I=P({1}). memberi quotient map S↦S\\{1}. menghitung empat quotient classes.",
+            "Contoh & latihan": "Zero class dua elements,tetapi quotient empat elements.",
+            "Batas & asumsi": "Tanpa Stone duality infinite,model theory,normal forms atau physical circuit optimization.",
+            "Keterkaitan": "Alat: B32-09E, B32-12E, B32-20C; Pemakai: tidak dicatat; Orientasi: B32-21C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-09E",
+            "B32-12E",
+            "B32-20C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-21C",
+          "title": "Dossier hom contravariant",
+          "source_line": 125,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menguji injectivity/non-surjectivity.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memilih u:{a,b,c}→{1,2},u(a)=u(b)=1,u(c)=2.",
+            "Poin bahasan": "• memilih u:{a,b,c}→{1,2},u(a)=u(b)=1,u(c)=2; • menulis inverse-image hom; • menguji injectivity/non-surjectivity",
+            "Definisi & notasi": "B finite nontrivial untuk dossier atoms; circuits ideal two-valued.",
+            "Rumus & prosedur": "Rangka argumen: memilih u:{a,b,c}→{1,2},u(a)=u(b)=1,u(c)=2. menulis inverse-image hom. menguji injectivity/non-surjectivity.",
+            "Contoh & latihan": "Hom P2→P3 inj tetapi tidak onto.",
+            "Batas & asumsi": "Tanpa Stone duality infinite,model theory,normal forms atau physical circuit optimization.",
+            "Keterkaitan": "Alat: B32-09E, B32-12E, B32-20C; Pemakai: tidak dicatat; Orientasi: B32-21D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-09E",
+            "B32-12E",
+            "B32-20C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-21D",
+          "title": "Dossier wiring certificate",
+          "source_line": 126,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membatasi klaim ke ideal behavior.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membandingkan NAND constructions dan M(s,a,a).",
+            "Poin bahasan": "• membandingkan NAND constructions dan M(s,a,a); • menyusun table input lengkap; • membatasi klaim ke ideal behavior",
+            "Definisi & notasi": "B finite nontrivial untuk dossier atoms; circuits ideal two-valued.",
+            "Rumus & prosedur": "Rangka argumen: membandingkan NAND constructions dan M(s,a,a). menyusun table input lengkap. membatasi klaim ke ideal behavior.",
+            "Contoh & latihan": "Mengurangi gate count bukan bukti minimal semua implementations.",
+            "Batas & asumsi": "Tanpa Stone duality infinite,model theory,normal forms atau physical circuit optimization.",
+            "Keterkaitan": "Alat: B32-09E, B32-12E, B32-20C; Pemakai: tidak dicatat; Orientasi: B32-21E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-09E",
+            "B32-12E",
+            "B32-20C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B32-21E",
+          "title": "Peta pemilik Boolean",
+          "source_line": 127,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menandai model digital.",
+          "brief": {
+            "Tujuan": "Pembaca mampu merujuk poset/kisi33 sebagai struktur umum.",
+            "Poin bahasan": "• merujuk poset/kisi33 sebagai struktur umum; • menahan propositional equivalence dan normal forms di Logika; • menandai model digital",
+            "Definisi & notasi": "B finite nontrivial untuk dossier atoms; circuits ideal two-valued.",
+            "Rumus & prosedur": "Rangka argumen: merujuk poset/kisi33 sebagai struktur umum. menahan propositional equivalence dan normal forms di Logika. menandai model digital.",
+            "Contoh & latihan": "Equivalence algebra Boolean dengan bounded complemented distributive lattice dimiliki32.",
+            "Batas & asumsi": "Tanpa Stone duality infinite,model theory,normal forms atau physical circuit optimization.",
+            "Keterkaitan": "Alat: B32-09E, B32-12E, B32-20C; Pemakai: tidak dicatat; Orientasi: B33-01A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-09E",
+            "B32-12E",
+            "B32-20C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Dossier struktur dan switching",
+      "outcomes": [
+        "Pembaca mampu membangun P({1,2,3}).",
+        "Pembaca mampu memakai I=P({1}).",
+        "Pembaca mampu memilih u:{a,b,c}→{1,2},u(a)=u(b)=1,u(c)=2.",
+        "Pembaca mampu membandingkan NAND constructions dan M(s,a,a).",
+        "Pembaca mampu merujuk poset/kisi33 sebagai struktur umum."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §5",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    }
+  ]
+}

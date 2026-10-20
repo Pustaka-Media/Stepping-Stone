@@ -1,0 +1,3051 @@
+{
+  "number": 33,
+  "title": "Teori Kisi: Kisi Terurut, Kisi Distributif, dan Kisi Boolean",
+  "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/06. Aljabar Khusus/Blueprint Buku 33.md",
+  "original_bounds": "Batas: teori kisi dan kisi terurut — distributif, dengan kisi Boolean sebagai kasus khusus; kesetaraan kisi Boolean dengan aljabar Boolean menjadi milik Buku 32. Operasi logika sederhana di Buku 32; ordinal serta kardinal milik Logika Matematika; kisi untuk kripto di Buku 37.",
+  "metadata": {
+    "level": "S1 GLOBAL; proof dan constructive algebra; extensions dibatasi eksplisit.",
+    "fokus": "Teori Kisi: Kisi Terurut, Kisi Distributif, dan Kisi Boolean",
+    "tujuan": [
+      "Batas: teori kisi dan kisi terurut — distributif, dengan kisi Boolean sebagai kasus khusus; kesetaraan kisi Boolean dengan aljabar Boolean menjadi milik Buku 32. Operasi logika sederhana di Buku 32; ordinal serta kardinal milik Logika Matematika; kisi untuk kripto di Buku 37. Hasse diagram hanya mewakili relation,tidak menggantikan definisinya.",
+      "Least upper bound lebih kuat dari maximal upper bound.",
+      "Setiap pasangan perlu meet dan join; operasi mengikuti order.",
+      "Operasi algebraic dan order menentukan satu sama lain.",
+      "Dual theorem menukar greatest dan least secara sistematis.",
+      "Subposet yang lattice secara internal belum tentu sublattice.",
+      "Product order menghasilkan operasi coordinatewise.",
+      "Kernel pair adalah congruence,berbeda dari kernel0 Boolean.",
+      "Equivalence relation harus compatible dengan kedua operasi.",
+      "Order quotient didefinisikan operasi,bukan membandingkan sembarang wakil.",
+      "Complement tidak tunggal tanpa distributivity.",
+      "Satu identity distributive mengimplikasikan dualnya melalui lattice laws.",
+      "Modular law hanya untuk a≤c,lebih lemah daripada distributivity.",
+      "Tabel order eksplisit mencegah diagram salah label.",
+      "Lattice ideal membutuhkan finite joins,downset umum belum cukup.",
+      "Finite distributive case menghubungkan dua notions yang berbeda umum.",
+      "Downsets di poset irreducibles berbeda dari ideals lattice asal.",
+      "Complete berarti semua subsets,bukan sekadar bounded.",
+      "Closed elements complete dengan join yang mungkin berubah.",
+      "Adjunction order memberi closure,bukan teori Galois field Buku21.",
+      "Tarski existence tidak memerlukan continuity atau numerical contraction.",
+      "Counterexamples dan universal proofs tidak saling menggantikan."
+    ],
+    "pengayaan": "Bagian pembanding symmetric/exterior,ekstensi sentral Lie,dan closure/order fixed points dibatasi lokal;tanpa teori lanjut yang dikecualikan batas asli.",
+    "posisi": "Rumpun06 Buku33; Buku28 dipertahankan.",
+    "prasyarat": "Relations/posets elementer dan quotient equivalence; contoh subspaces Buku09. Boolean equivalence hanya dirujuk ke32.",
+    "konvensi": "k field. Tensor vector spaces finite-dimensional kecuali counterexample. Lie contoh char0; alternating wajib. Ordinary group characters atas C. Boolean asal nontrivial,quotient singleton diberi label. Lattice nonempty,set-sized.",
+    "cakupan": [
+      "Poset dan order sebelum operasi",
+      "Upper bounds dan least bound",
+      "Definisi lattice dan contoh",
+      "Laws lattice dan reconstruction",
+      "Duality dan order reversal",
+      "Sublattice dan interval",
+      "Product dan lattice maps",
+      "Homomorphism,quotient target dan kernels",
+      "Congruence sebagai relation compatible",
+      "Quotient lattice dan first iso",
+      "Bounded,atoms dan complements",
+      "Distributivity dan pemisahan sifat",
+      "Modular law dan subspace lattice",
+      "M3 dan N5 sebagai sertifikat",
+      "Ideal lattice dan downsets",
+      "Join-irreducible dan join-prime",
+      "Representasi finite distributive oleh downsets",
+      "Complete lattice dan arbitrary bounds",
+      "Closure operator dan fixed elements",
+      "Galois connection order",
+      "Fixed point monotone pada complete lattice",
+      "Dossier kisi,sertifikat dan batas"
+    ],
+    "hasil_belajar": [
+      [
+        "Pembaca mampu membedakan reflexivity,antisymmetry,transitivity.",
+        "Pembaca mampu memeriksa x≤y atau y≤x.",
+        "Pembaca mampu membedakan tiada element strictly below dan berada di bawah semua.",
+        "Pembaca mampu menghapus reflexive/transitive edges.",
+        "Pembaca mampu memeriksa bijection menjaga dan merefleksi≤."
+      ],
+      [
+        "Pembaca mampu menelusuri semua candidates≥dua elements.",
+        "Pembaca mampu membuktikan uniqueness least upper bound tanpa mengasumsikan existence.",
+        "Pembaca mampu membalik inequalities lower bound.",
+        "Pembaca mampu menentukan bounds subset kosong dan kaitannya dengan endpoints.",
+        "Pembaca mampu mengambil a,b minimal dengan incomparable upper bounds c,d tanpa relation."
+      ],
+      [
+        "Pembaca mampu menghitung lower/upper bounds semua pairs.",
+        "Pembaca mampu memakai min/max untuk tiap pair.",
+        "Pembaca mampu memakai gcd sebagai greatest divisor,lcm sebagai least multiple.",
+        "Pembaca mampu membuktikan sum dan intersection adalah bounds universal subspaces.",
+        "Pembaca mampu mengambil inclusion."
+      ],
+      [
+        "Pembaca mampu memakai uniqueness bounds pada unordered pair dan singleton.",
+        "Pembaca mampu membuktikan associativity lattice dari bound property triple.",
+        "Pembaca mampu menurunkan absorption dari inequality meet dan join.",
+        "Pembaca mampu membuktikan reflexive,antisymmetric,transitive relation a∧b=a.",
+        "Pembaca mampu membuktikan monotonicity kedua operasi lattice."
+      ],
+      [
+        "Pembaca mampu memeriksa axioms reversed order.",
+        "Pembaca mampu menunjukkan bounds dual memberi operasi tertukar.",
+        "Pembaca mampu menukar inequalities,meet/join,upper/lower.",
+        "Pembaca mampu memberi explicit anti-isomorphism pada powerset via complement.",
+        "Pembaca mampu membalik poset tanpa join menjadi tanpa meet."
+      ],
+      [
+        "Pembaca mampu menguji inherited operasi semua pairs.",
+        "Pembaca mampu mengambil subset{0,a,b,1} dalam P({1,2,3}),a={1},b={2}.",
+        "Pembaca mampu membuktikan interval poset lattice tertutup inherited meet dan join.",
+        "Pembaca mampu membangun generated sublattice dari intersection keluarga containing sublattices.",
+        "Pembaca mampu memilih dua sublattices dengan cross join di luar union."
+      ],
+      [
+        "Pembaca mampu memeriksa componentwise meet/join memenuhi universal bounds.",
+        "Pembaca mampu menunjukkan πL,πM menjaga operasi.",
+        "Pembaca mampu mengirim x↦(x,x).",
+        "Pembaca mampu memakai bounds hanya memberi f(a∧b)≤fa∧fb.",
+        "Pembaca mampu membuktikan injective lattice hom merefleksi order."
+      ],
+      [
+        "Pembaca mampu membuktikan kernel pair hom lattice equivalence compatible.",
+        "Pembaca mampu mengambil fa,fb.",
+        "Pembaca mampu memakai unique preimages.",
+        "Pembaca mampu membedakan binary lattice hom constant dari bounded hom.",
+        "Pembaca mampu memberi hom lattice noninjective dengan zero kernel trivial."
+      ],
+      [
+        "Pembaca mampu memeriksa dua extreme relations.",
+        "Pembaca mampu membuktikan setiap congruence class convex dalam order lattice.",
+        "Pembaca mampu membangun generated congruence melalui intersection.",
+        "Pembaca mampu membuktikan partition chain finite ke convex blocks compatible min/max.",
+        "Pembaca mampu memakai same first coordinate pada L×M."
+      ],
+      [
+        "Pembaca mampu memakai congruence compatibility.",
+        "Pembaca mampu menggunakan algebra-to-order theorem.",
+        "Pembaca mampu mendefinisikan[a]↦fa.",
+        "Pembaca mampu menurunkan endpoints lattice pada quotient termasuk kasus singleton.",
+        "Pembaca mampu menarik congruence quotient ke L melalui projection."
+      ],
+      [
+        "Pembaca mampu membuktikan finite nonempty lattice mempunyai top dan bottom.",
+        "Pembaca mampu mendefinisikan minimal di atas0 dan maximal di bawah1.",
+        "Pembaca mampu menunjukkan complement0 hanya1 dan complement1 hanya0.",
+        "Pembaca mampu menguji candidates0,a,1 untuk complement a.",
+        "Pembaca mampu membedakan relative complement interval dari global complement."
+      ],
+      [
+        "Pembaca mampu menunjukkan(a∧b)∨(a∧c)≤a∧(b∨c) dari monotonicity.",
+        "Pembaca mampu mengembangkan(a∨b)∧(a∨c) menggunakan D dua kali.",
+        "Pembaca mampu mengurutkan b≤c atau c≤b.",
+        "Pembaca mampu menurunkan distributivity pada products,sublattices dan homomorphic images.",
+        "Pembaca mampu merujuk proof Buku32,b=b∧c=c."
+      ],
+      [
+        "Pembaca mampu memakai dual D dan a≤c.",
+        "Pembaca mampu memakai a≤c.",
+        "Pembaca mampu membuktikan modular identity untuk lattice subspaces.",
+        "Pembaca mampu memberi certificate nondistributivity tiga lines pada plane.",
+        "Pembaca mampu menyusun equivalent b≤c version dari reverse order."
+      ],
+      [
+        "Pembaca mampu menyusun seluruh operations M3 dari tiga atoms incomparable.",
+        "Pembaca mampu memisahkan complement existence dari distributivity memakai M3.",
+        "Pembaca mampu membuktikan M3 modular dengan exhaustive comparable-pair cases.",
+        "Pembaca mampu menulis c∧a=c∧b=0,c∨a=c∨b=1.",
+        "Pembaca mampu memakai a≤b.",
+        "Pembaca mampu membandingkan M3 modular dan N5 nonmodular."
+      ],
+      [
+        "Pembaca mampu membuktikan principal downset tertutup finite joins.",
+        "Pembaca mampu mengambil downset{0,a,b} di M3.",
+        "Pembaca mampu mengambil elements≤finite joins generators.",
+        "Pembaca mampu menggabungkan seluruh elements I melalui finite join.",
+        "Pembaca mampu menentukan meet dan join di lattice ideals tanpa menyamakan join dengan union."
+      ],
+      [
+        "Pembaca mampu memakai j=a∨b.",
+        "Pembaca mampu membuktikan cover criterion finite join-irreducible.",
+        "Pembaca mampu memakai induction finite lower interval.",
+        "Pembaca mampu membuktikan join-irreducible menjadi join-prime pada distributive lattice.",
+        "Pembaca mampu membuktikan atom a irreducible di M3."
+      ],
+      [
+        "Pembaca mampu membangun embedding finite distributive lattice ke downsets irreducibles.",
+        "Pembaca mampu meet criterion langsung.",
+        "Pembaca mampu membuktikan setiap downset irreducibles adalah image suatu elemen lattice.",
+        "Pembaca mampu menggabungkan inverse maps.",
+        "Pembaca mampu mengidentifikasi antichain irreducibles sebagai kasus powerset."
+      ],
+      [
+        "Pembaca mampu membuktikan finite nonempty lattice complete termasuk empty bounds.",
+        "Pembaca mampu membuktikan powerset memiliki arbitrary meets dan joins.",
+        "Pembaca mampu mengambil Q∩[0,1],S={q:q²<1/2}.",
+        "Pembaca mampu membangun arbitrary infimum dari existence seluruh suprema.",
+        "Pembaca mampu membedakan binary lattice infinite dari complete lattice."
+      ],
+      [
+        "Pembaca mampu memeriksa monotonicity,extensive,idempotence terpisah.",
+        "Pembaca mampu membuktikan fixed elements closure operator tertutup arbitrary meets.",
+        "Pembaca mampu menentukan join pada closed subposet sebagai closure ordinary join.",
+        "Pembaca mampu membangun closure operator dari intersection-closed family termasuk top.",
+        "Pembaca mampu membuktikan image closure operator sama dengan fixed elements."
+      ],
+      [
+        "Pembaca mampu memeriksa dua implications untuk arbitrary x,y.",
+        "Pembaca mampu membuktikan left adjoint menjaga joins dengan universal property.",
+        "Pembaca mampu membuktikan composite gf closure dan fg interior.",
+        "Pembaca mampu menghitung closure saturation dari image-preimage set map.",
+        "Pembaca mampu membuktikan uniqueness right adjoint pada orders tetap."
+      ],
+      [
+        "Pembaca mampu membuktikan infimum prefixed elements tetap prefixed.",
+        "Pembaca mampu membuktikan least fixed point dari dua inequalities pada infimum prefixed elements.",
+        "Pembaca mampu memakai ν=∨Q.",
+        "Pembaca mampu membuktikan finite monotone iteration dari bottom mencapai least fixed point.",
+        "Pembaca mampu memberi monotone f pada chain3 dengan f(0)=0,f(a)=0,f(1)=1."
+      ],
+      [
+        "Pembaca mampu menyusun sertifikat distributive divisor lattice12.",
+        "Pembaca mampu memisahkan tiga sifat lattice melalui chain3,M3 dan N5.",
+        "Pembaca mampu membangun quotient congruence chain3 dan menguji nonconvex partition.",
+        "Pembaca mampu menghitung J(chain3)={a,1} dengan a<1.",
+        "Pembaca mampu merujuk Boolean equivalence32 dan group sublattices sebagai examples saja."
+      ]
+    ],
+    "batas_cakupan": "Batas: teori kisi dan kisi terurut — distributif, dengan kisi Boolean sebagai kasus khusus; kesetaraan kisi Boolean dengan aljabar Boolean menjadi milik Buku 32. Operasi logika sederhana di Buku 32; ordinal serta kardinal milik Logika Matematika; kisi untuk kripto di Buku 37.",
+    "jalur_inti": "Urutan Bab dan Orientasi sebagai jalur baca. Alat adalah bekal Bab authored ditambah dependencies intraBab kritis; bukan klaim graf minimal/lengkap seluruh lemma.",
+    "pola_evaluasi": "Proof maps dan well-definedness; certificate exact/counterexample; sumber dan bukti lokal dibedakan.",
+    "rujukan": "sumber_pembangunan_r06_29_33.json; penutupan_celah_bukti_r06_29_33.md. Pembacaan selektif,bukan eksekusi software atau audit independen.",
+    "authoring": "Task,proof steps,contoh authored per unit. Definisi/Batas dibagi per Bab. Tujuan/kerangka prosedur/Catatan default diturunkan dari taskcard; bukan klaim prosa bebas seluruh unit."
+  },
+  "chapters": [
+    {
+      "title": "Poset dan order sebelum operasi",
+      "note": "Batas: teori kisi dan kisi terurut — distributif, dengan kisi Boolean sebagai kasus khusus; kesetaraan kisi Boolean dengan aljabar Boolean menjadi milik Buku 32. Operasi logika sederhana di Buku 32; ordinal serta kardinal milik Logika Matematika; kisi untuk kripto di Buku 37. Hasse diagram hanya mewakili relation,tidak menggantikan definisinya.",
+      "definition": "(P,≤) reflexive,antisymmetric,transitive; x<y berarti≤ dan≠.",
+      "bounds": "Tanpa ordinal/kardinal atau geometric lattices untuk kripto Buku37.",
+      "units": [
+        {
+          "id": "B33-01A",
+          "title": "Uji tiga aksioma order",
+          "source_line": 2,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menulis carrier.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan reflexivity,antisymmetry,transitivity.",
+            "Poin bahasan": "• membedakan reflexivity,antisymmetry,transitivity; • mencari pasangan/triple gagal; • menulis carrier",
+            "Definisi & notasi": "(P,≤) reflexive,antisymmetric,transitive; x<y berarti≤ dan≠.",
+            "Rumus & prosedur": "Rangka argumen: membedakan reflexivity,antisymmetry,transitivity. mencari pasangan/triple gagal. menulis carrier.",
+            "Contoh & latihan": "Divisibility pada positive integers poset,tetapi pada semua integers hanya preorder sebelum quotient associates.",
+            "Batas & asumsi": "Tanpa ordinal/kardinal atau geometric lattices untuk kripto Buku37.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: tidak dicatat; Orientasi: B33-01B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": []
+        },
+        {
+          "id": "B33-01B",
+          "title": "Comparable dan chain",
+          "source_line": 3,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan partial dan total order.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa x≤y atau y≤x.",
+            "Poin bahasan": "• memeriksa x≤y atau y≤x; • mendefinisikan chain subset; • membedakan partial dan total order",
+            "Definisi & notasi": "(P,≤) reflexive,antisymmetric,transitive; x<y berarti≤ dan≠.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa x≤y atau y≤x. mendefinisikan chain subset. membedakan partial dan total order.",
+            "Contoh & latihan": "Divisors12 mempunyai2 dan3 incomparable.",
+            "Batas & asumsi": "Tanpa ordinal/kardinal atau geometric lattices untuk kripto Buku37.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: tidak dicatat; Orientasi: B33-01C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": []
+        },
+        {
+          "id": "B33-01C",
+          "title": "Minimal bukan least",
+          "source_line": 4,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: least bila ada unik.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan tiada element strictly below dan berada di bawah semua.",
+            "Poin bahasan": "• membedakan tiada element strictly below dan berada di bawah semua; • memberi dua minima; • least bila ada unik",
+            "Definisi & notasi": "(P,≤) reflexive,antisymmetric,transitive; x<y berarti≤ dan≠.",
+            "Rumus & prosedur": "Rangka argumen: membedakan tiada element strictly below dan berada di bawah semua. memberi dua minima. least bila ada unik.",
+            "Contoh & latihan": "Poset dua incomparable elements punya dua minimal,tanpa least.",
+            "Batas & asumsi": "Tanpa ordinal/kardinal atau geometric lattices untuk kripto Buku37.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: B33-02A, B33-02B, B33-02C, B33-02D, B33-02E; Orientasi: B33-01D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": [
+            "B33-02A",
+            "B33-02B",
+            "B33-02C",
+            "B33-02D",
+            "B33-02E"
+          ]
+        },
+        {
+          "id": "B33-01D",
+          "title": "Cover dan diagram",
+          "source_line": 5,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: merekonstruksi relation melalui paths.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghapus reflexive/transitive edges.",
+            "Poin bahasan": "• menghapus reflexive/transitive edges; • menggambar x≺y bila tiada intermediate; • merekonstruksi relation melalui paths",
+            "Definisi & notasi": "(P,≤) reflexive,antisymmetric,transitive; x<y berarti≤ dan≠.",
+            "Rumus & prosedur": "Rangka argumen: menghapus reflexive/transitive edges. menggambar x≺y bila tiada intermediate. merekonstruksi relation melalui paths.",
+            "Contoh & latihan": "Pada divisors12,1≺2≺4≺12 dan1≺3≺6≺12.",
+            "Batas & asumsi": "Tanpa ordinal/kardinal atau geometric lattices untuk kripto Buku37.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: tidak dicatat; Orientasi: B33-01E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": []
+        },
+        {
+          "id": "B33-01E",
+          "title": "Order isomorphism",
+          "source_line": 6,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan bijective monotone umum.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa bijection menjaga dan merefleksi≤.",
+            "Poin bahasan": "• memeriksa bijection menjaga dan merefleksi≤; • inverse monotone; • membedakan bijective monotone umum",
+            "Definisi & notasi": "(P,≤) reflexive,antisymmetric,transitive; x<y berarti≤ dan≠.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa bijection menjaga dan merefleksi≤. inverse monotone. membedakan bijective monotone umum.",
+            "Contoh & latihan": "Identity antichain2→chain2 monotone bijective tetapi inverse tidak monotone.",
+            "Batas & asumsi": "Tanpa ordinal/kardinal atau geometric lattices untuk kripto Buku37.",
+            "Keterkaitan": "Alat: bekal metadata buku; Pemakai: tidak dicatat; Orientasi: B33-02A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [],
+          "users": []
+        }
+      ],
+      "focus": "Poset dan order sebelum operasi",
+      "outcomes": [
+        "Pembaca mampu membedakan reflexivity,antisymmetry,transitivity.",
+        "Pembaca mampu memeriksa x≤y atau y≤x.",
+        "Pembaca mampu membedakan tiada element strictly below dan berada di bawah semua.",
+        "Pembaca mampu menghapus reflexive/transitive edges.",
+        "Pembaca mampu memeriksa bijection menjaga dan merefleksi≤."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Upper bounds dan least bound",
+      "note": "Least upper bound lebih kuat dari maximal upper bound.",
+      "definition": "Ub(S)={u:s≤u untuk semua s∈S}; sup S least Ub; inf dual.",
+      "bounds": "Existence bounds diperiksa,bukan diasumsikan finite berarti lattice.",
+      "units": [
+        {
+          "id": "B33-02A",
+          "title": "Menghitung upper bounds",
+          "source_line": 8,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memisahkan membership S.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menelusuri semua candidates≥dua elements.",
+            "Poin bahasan": "• menelusuri semua candidates≥dua elements; • mencatat seluruh set; • memisahkan membership S",
+            "Definisi & notasi": "Ub(S)={u:s≤u untuk semua s∈S}; sup S least Ub; inf dual.",
+            "Rumus & prosedur": "Rangka argumen: menelusuri semua candidates≥dua elements. mencatat seluruh set. memisahkan membership S.",
+            "Contoh & latihan": "Upper bounds2,3 pada divisors12 ialah6,12.",
+            "Batas & asumsi": "Existence bounds diperiksa,bukan diasumsikan finite berarti lattice.",
+            "Keterkaitan": "Alat: B33-01C; Pemakai: tidak dicatat; Orientasi: B33-02B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-01C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-02B",
+          "title": "Least upper bound unik",
+          "source_line": 9,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyatakan existence terpisah.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan uniqueness least upper bound tanpa mengasumsikan existence.",
+            "Poin bahasan": "• bila u,v keduanya least,maka u≤v dan v≤u; • antisymmetry memberi equality; • menyatakan existence terpisah",
+            "Definisi & notasi": "Ub(S)={u:s≤u untuk semua s∈S}; sup S least Ub; inf dual.",
+            "Rumus & prosedur": "Rangka argumen: bila u,v keduanya least,maka u≤v dan v≤u. antisymmetry memberi equality. menyatakan existence terpisah.",
+            "Contoh & latihan": "Sup{2,3}=6,bukan12.",
+            "Batas & asumsi": "Existence bounds diperiksa,bukan diasumsikan finite berarti lattice.",
+            "Keterkaitan": "Alat: B33-01C; Pemakai: B33-03A, B33-03B, B33-03C, B33-03D, B33-03E; Orientasi: B33-02C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-01C"
+          ],
+          "users": [
+            "B33-03A",
+            "B33-03B",
+            "B33-03C",
+            "B33-03D",
+            "B33-03E"
+          ]
+        },
+        {
+          "id": "B33-02C",
+          "title": "Greatest lower bound",
+          "source_line": 10,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai uniqueness dual.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membalik inequalities lower bound.",
+            "Poin bahasan": "• membalik inequalities lower bound; • mencari greatest candidate; • memakai uniqueness dual",
+            "Definisi & notasi": "Ub(S)={u:s≤u untuk semua s∈S}; sup S least Ub; inf dual.",
+            "Rumus & prosedur": "Rangka argumen: membalik inequalities lower bound. mencari greatest candidate. memakai uniqueness dual.",
+            "Contoh & latihan": "Inf{4,6}=2 pada divisors12.",
+            "Batas & asumsi": "Existence bounds diperiksa,bukan diasumsikan finite berarti lattice.",
+            "Keterkaitan": "Alat: B33-01C; Pemakai: B33-03A, B33-03B, B33-03C, B33-03D, B33-03E; Orientasi: B33-02D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-01C"
+          ],
+          "users": [
+            "B33-03A",
+            "B33-03B",
+            "B33-03C",
+            "B33-03D",
+            "B33-03E"
+          ]
+        },
+        {
+          "id": "B33-02D",
+          "title": "Bounds subset kosong",
+          "source_line": 11,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: inf∅=top.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan bounds subset kosong dan kaitannya dengan endpoints.",
+            "Poin bahasan": "• kondisi universal kosong membuat semua elements upper/lower bounds; • sup∅=bottom jika ada; • inf∅=top",
+            "Definisi & notasi": "Ub(S)={u:s≤u untuk semua s∈S}; sup S least Ub; inf dual.",
+            "Rumus & prosedur": "Rangka argumen: kondisi universal kosong membuat semua elements upper/lower bounds. sup∅=bottom jika ada. inf∅=top.",
+            "Contoh & latihan": "Ini perlu untuk complete lattice,bukan convention angka0,1.",
+            "Batas & asumsi": "Existence bounds diperiksa,bukan diasumsikan finite berarti lattice.",
+            "Keterkaitan": "Alat: B33-01C; Pemakai: B33-18A, B33-18B, B33-18C, B33-18D, B33-18E; Orientasi: B33-02E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-01C"
+          ],
+          "users": [
+            "B33-18A",
+            "B33-18B",
+            "B33-18C",
+            "B33-18D",
+            "B33-18E"
+          ]
+        },
+        {
+          "id": "B33-02E",
+          "title": "Poset tanpa join",
+          "source_line": 12,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi certificate.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil a,b minimal dengan incomparable upper bounds c,d tanpa relation.",
+            "Poin bahasan": "• mengambil a,b minimal dengan incomparable upper bounds c,d tanpa relation; • tidak ada least upper bound; • memberi certificate",
+            "Definisi & notasi": "Ub(S)={u:s≤u untuk semua s∈S}; sup S least Ub; inf dual.",
+            "Rumus & prosedur": "Rangka argumen: mengambil a,b minimal dengan incomparable upper bounds c,d tanpa relation. tidak ada least upper bound. memberi certificate.",
+            "Contoh & latihan": "Empat elements a,b<c,d adalah poset bukan lattice.",
+            "Batas & asumsi": "Existence bounds diperiksa,bukan diasumsikan finite berarti lattice.",
+            "Keterkaitan": "Alat: B33-01C; Pemakai: tidak dicatat; Orientasi: B33-03A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-01C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Upper bounds dan least bound",
+      "outcomes": [
+        "Pembaca mampu menelusuri semua candidates≥dua elements.",
+        "Pembaca mampu membuktikan uniqueness least upper bound tanpa mengasumsikan existence.",
+        "Pembaca mampu membalik inequalities lower bound.",
+        "Pembaca mampu menentukan bounds subset kosong dan kaitannya dengan endpoints.",
+        "Pembaca mampu mengambil a,b minimal dengan incomparable upper bounds c,d tanpa relation."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Definisi lattice dan contoh",
+      "note": "Setiap pasangan perlu meet dan join; operasi mengikuti order.",
+      "definition": "L nonempty lattice,a∧b=inf{a,b},a∨b=sup{a,b}.",
+      "bounds": "Join bukan otomatis penjumlahan,meet bukan perkalian.",
+      "units": [
+        {
+          "id": "B33-03A",
+          "title": "Menguji lattice finite",
+          "source_line": 14,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: gagal satu pair cukup.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung lower/upper bounds semua pairs.",
+            "Poin bahasan": "• menghitung lower/upper bounds semua pairs; • memeriksa unique greatest/least; • gagal satu pair cukup",
+            "Definisi & notasi": "L nonempty lattice,a∧b=inf{a,b},a∨b=sup{a,b}.",
+            "Rumus & prosedur": "Rangka argumen: menghitung lower/upper bounds semua pairs. memeriksa unique greatest/least. gagal satu pair cukup.",
+            "Contoh & latihan": "Poset diamond4 adalah powerset dua points,lattice.",
+            "Batas & asumsi": "Join bukan otomatis penjumlahan,meet bukan perkalian.",
+            "Keterkaitan": "Alat: B33-02B, B33-02C; Pemakai: B33-04A, B33-04B, B33-04C, B33-04D, B33-04E, B33-11A, B33-11B, B33-11C, B33-11D, B33-11E; Orientasi: B33-03B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02B",
+            "B33-02C"
+          ],
+          "users": [
+            "B33-04A",
+            "B33-04B",
+            "B33-04C",
+            "B33-04D",
+            "B33-04E",
+            "B33-11A",
+            "B33-11B",
+            "B33-11C",
+            "B33-11D",
+            "B33-11E"
+          ]
+        },
+        {
+          "id": "B33-03B",
+          "title": "Chain lattice",
+          "source_line": 15,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh lattice.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai min/max untuk tiap pair.",
+            "Poin bahasan": "• memakai min/max untuk tiap pair; • membuktikan bound properties; • memperoleh lattice",
+            "Definisi & notasi": "L nonempty lattice,a∧b=inf{a,b},a∨b=sup{a,b}.",
+            "Rumus & prosedur": "Rangka argumen: memakai min/max untuk tiap pair. membuktikan bound properties. memperoleh lattice.",
+            "Contoh & latihan": "Z dengan usual order lattice,tanpa top/bottom.",
+            "Batas & asumsi": "Join bukan otomatis penjumlahan,meet bukan perkalian.",
+            "Keterkaitan": "Alat: B33-02B, B33-02C; Pemakai: tidak dicatat; Orientasi: B33-03C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02B",
+            "B33-02C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-03C",
+          "title": "Divisor lattice",
+          "source_line": 16,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memastikan closure.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai gcd sebagai greatest divisor,lcm sebagai least multiple.",
+            "Poin bahasan": "• memakai gcd sebagai greatest divisor,lcm sebagai least multiple; • membatasi divisors N; • memastikan closure",
+            "Definisi & notasi": "L nonempty lattice,a∧b=inf{a,b},a∨b=sup{a,b}.",
+            "Rumus & prosedur": "Rangka argumen: memakai gcd sebagai greatest divisor,lcm sebagai least multiple. membatasi divisors N. memastikan closure.",
+            "Contoh & latihan": "Pada divisors12,4∨6=12,4∧6=2.",
+            "Batas & asumsi": "Join bukan otomatis penjumlahan,meet bukan perkalian.",
+            "Keterkaitan": "Alat: B33-02B, B33-02C; Pemakai: tidak dicatat; Orientasi: B33-03D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02B",
+            "B33-02C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-03D",
+          "title": "Subspace lattice",
+          "source_line": 17,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyebut ambient vector space.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan sum dan intersection adalah bounds universal subspaces.",
+            "Poin bahasan": "• intersection greatest lower; • sum least upper; • span union bukan union; • menyebut ambient vector space",
+            "Definisi & notasi": "L nonempty lattice,a∧b=inf{a,b},a∨b=sup{a,b}.",
+            "Rumus & prosedur": "Rangka argumen: intersection greatest lower. sum least upper. span union bukan union. menyebut ambient vector space.",
+            "Contoh & latihan": "Dua distinct lines di k² join seluruh plane.",
+            "Batas & asumsi": "Join bukan otomatis penjumlahan,meet bukan perkalian.",
+            "Keterkaitan": "Alat: B33-02B, B33-02C; Pemakai: tidak dicatat; Orientasi: B33-03E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02B",
+            "B33-02C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-03E",
+          "title": "Powerset sebagai contoh order",
+          "source_line": 18,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: merujuk Boolean structure32 tanpa reproof complement.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil inclusion.",
+            "Poin bahasan": "• mengambil inclusion; • meet intersection dan join union; • merujuk Boolean structure32 tanpa reproof complement",
+            "Definisi & notasi": "L nonempty lattice,a∧b=inf{a,b},a∨b=sup{a,b}.",
+            "Rumus & prosedur": "Rangka argumen: mengambil inclusion. meet intersection dan join union. merujuk Boolean structure32 tanpa reproof complement.",
+            "Contoh & latihan": "Fokus bound semantics,bukan operasi proposisi.",
+            "Batas & asumsi": "Join bukan otomatis penjumlahan,meet bukan perkalian.",
+            "Keterkaitan": "Alat: B32-02C, B33-02B, B33-02C; Pemakai: tidak dicatat; Orientasi: B33-04A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-02C",
+            "B33-02B",
+            "B33-02C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Definisi lattice dan contoh",
+      "outcomes": [
+        "Pembaca mampu menghitung lower/upper bounds semua pairs.",
+        "Pembaca mampu memakai min/max untuk tiap pair.",
+        "Pembaca mampu memakai gcd sebagai greatest divisor,lcm sebagai least multiple.",
+        "Pembaca mampu membuktikan sum dan intersection adalah bounds universal subspaces.",
+        "Pembaca mampu mengambil inclusion."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Laws lattice dan reconstruction",
+      "note": "Operasi algebraic dan order menentukan satu sama lain.",
+      "definition": "∧,∨ commutative,associative,idempotent dan absorption; a≤b iff a∧b=a.",
+      "bounds": "Tidak mensyaratkan distributivity untuk seluruh lattice.",
+      "units": [
+        {
+          "id": "B33-04A",
+          "title": "Commutative dan idempotent",
+          "source_line": 20,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak memakai arithmetic analogy.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai uniqueness bounds pada unordered pair dan singleton.",
+            "Poin bahasan": "• memakai uniqueness bounds pada unordered pair dan singleton; • mendapat dua laws; • tidak memakai arithmetic analogy",
+            "Definisi & notasi": "∧,∨ commutative,associative,idempotent dan absorption; a≤b iff a∧b=a.",
+            "Rumus & prosedur": "Rangka argumen: memakai uniqueness bounds pada unordered pair dan singleton. mendapat dua laws. tidak memakai arithmetic analogy.",
+            "Contoh & latihan": "a∨a=a selalu.",
+            "Batas & asumsi": "Tidak mensyaratkan distributivity untuk seluruh lattice.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: tidak dicatat; Orientasi: B33-04B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-04B",
+          "title": "Associative bounds",
+          "source_line": 21,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dual meet.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan associativity lattice dari bound property triple.",
+            "Poin bahasan": "• kedua grouping join mempunyai upper bounds sama triple; • uniqueness memberi equality; • dual meet",
+            "Definisi & notasi": "∧,∨ commutative,associative,idempotent dan absorption; a≤b iff a∧b=a.",
+            "Rumus & prosedur": "Rangka argumen: kedua grouping join mempunyai upper bounds sama triple. uniqueness memberi equality. dual meet.",
+            "Contoh & latihan": "(a∨b)∨c=a∨(b∨c).",
+            "Batas & asumsi": "Tidak mensyaratkan distributivity untuk seluruh lattice.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: tidak dicatat; Orientasi: B33-04C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-04C",
+          "title": "Absorption dari inequality",
+          "source_line": 22,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dual untuk meet.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan absorption dari inequality meet dan join.",
+            "Poin bahasan": "• a∧b≤a; • join dengan a menghasilkan a; • dual untuk meet",
+            "Definisi & notasi": "∧,∨ commutative,associative,idempotent dan absorption; a≤b iff a∧b=a.",
+            "Rumus & prosedur": "Rangka argumen: a∧b≤a. join dengan a menghasilkan a. dual untuk meet.",
+            "Contoh & latihan": "a∨(a∧b)=a.",
+            "Batas & asumsi": "Tidak mensyaratkan distributivity untuk seluruh lattice.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: B33-06A, B33-06B, B33-06C, B33-06D, B33-06E; Orientasi: B33-04D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": [
+            "B33-06A",
+            "B33-06B",
+            "B33-06C",
+            "B33-06D",
+            "B33-06E"
+          ]
+        },
+        {
+          "id": "B33-04D",
+          "title": "Order dari algebra laws",
+          "source_line": 23,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memulihkan bounds.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan reflexive,antisymmetric,transitive relation a∧b=a.",
+            "Poin bahasan": "• membuktikan reflexive,antisymmetric,transitive relation a∧b=a; • memakai absorption untuk join criterion; • memulihkan bounds",
+            "Definisi & notasi": "∧,∨ commutative,associative,idempotent dan absorption; a≤b iff a∧b=a.",
+            "Rumus & prosedur": "Rangka argumen: membuktikan reflexive,antisymmetric,transitive relation a∧b=a. memakai absorption untuk join criterion. memulihkan bounds.",
+            "Contoh & latihan": "Lengkapi greatest-lower proof yang source jadikan exercise.",
+            "Batas & asumsi": "Tidak mensyaratkan distributivity untuk seluruh lattice.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: B33-05A, B33-05B, B33-05C, B33-05D, B33-05E, B33-07A, B33-07B, B33-07C, B33-07D, B33-07E, B33-10A, B33-10B, B33-10C, B33-10D, B33-10E; Orientasi: B33-04E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": [
+            "B33-05A",
+            "B33-05B",
+            "B33-05C",
+            "B33-05D",
+            "B33-05E",
+            "B33-07A",
+            "B33-07B",
+            "B33-07C",
+            "B33-07D",
+            "B33-07E",
+            "B33-10A",
+            "B33-10B",
+            "B33-10C",
+            "B33-10D",
+            "B33-10E"
+          ]
+        },
+        {
+          "id": "B33-04E",
+          "title": "Monotonicity lattice",
+          "source_line": 24,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan equality.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan monotonicity kedua operasi lattice.",
+            "Poin bahasan": "• a≤b memberi a∧c≤b∧c dan a∨c≤b∨c; • memakai bounds; • membedakan equality",
+            "Definisi & notasi": "∧,∨ commutative,associative,idempotent dan absorption; a≤b iff a∧b=a.",
+            "Rumus & prosedur": "Rangka argumen: a≤b memberi a∧c≤b∧c dan a∨c≤b∨c. memakai bounds. membedakan equality.",
+            "Contoh & latihan": "Monotone map tidak otomatis lattice hom.",
+            "Batas & asumsi": "Tidak mensyaratkan distributivity untuk seluruh lattice.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: B33-12A, B33-12B, B33-12C, B33-12D, B33-12E, B33-15A, B33-15B, B33-15C, B33-15D, B33-15E, B33-20A, B33-20B, B33-20C, B33-20D, B33-20E, B33-21A, B33-21B, B33-21C, B33-21D, B33-21E; Orientasi: B33-05A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": [
+            "B33-12A",
+            "B33-12B",
+            "B33-12C",
+            "B33-12D",
+            "B33-12E",
+            "B33-15A",
+            "B33-15B",
+            "B33-15C",
+            "B33-15D",
+            "B33-15E",
+            "B33-20A",
+            "B33-20B",
+            "B33-20C",
+            "B33-20D",
+            "B33-20E",
+            "B33-21A",
+            "B33-21B",
+            "B33-21C",
+            "B33-21D",
+            "B33-21E"
+          ]
+        }
+      ],
+      "focus": "Laws lattice dan reconstruction",
+      "outcomes": [
+        "Pembaca mampu memakai uniqueness bounds pada unordered pair dan singleton.",
+        "Pembaca mampu membuktikan associativity lattice dari bound property triple.",
+        "Pembaca mampu menurunkan absorption dari inequality meet dan join.",
+        "Pembaca mampu membuktikan reflexive,antisymmetric,transitive relation a∧b=a.",
+        "Pembaca mampu membuktikan monotonicity kedua operasi lattice."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Duality dan order reversal",
+      "note": "Dual theorem menukar greatest dan least secara sistematis.",
+      "definition": "Lop memakai≥; meet_Lop=join_L dan sebaliknya.",
+      "bounds": "Anti-isomorphism tidak sama monotone isomorphism.",
+      "units": [
+        {
+          "id": "B33-05A",
+          "title": "Poset dual",
+          "source_line": 26,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: maximal menjadi minimal.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa axioms reversed order.",
+            "Poin bahasan": "• memeriksa axioms reversed order; • membalik diagram; • maximal menjadi minimal",
+            "Definisi & notasi": "Lop memakai≥; meet_Lop=join_L dan sebaliknya.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa axioms reversed order. membalik diagram. maximal menjadi minimal.",
+            "Contoh & latihan": "Least L menjadi greatest Lop.",
+            "Batas & asumsi": "Anti-isomorphism tidak sama monotone isomorphism.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-05B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-05B",
+          "title": "Lattice dual",
+          "source_line": 27,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: mempertahankan carrier.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan bounds dual memberi operasi tertukar.",
+            "Poin bahasan": "• menunjukkan bounds dual memberi operasi tertukar; • menurunkan dual laws; • mempertahankan carrier",
+            "Definisi & notasi": "Lop memakai≥; meet_Lop=join_L dan sebaliknya.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan bounds dual memberi operasi tertukar. menurunkan dual laws. mempertahankan carrier.",
+            "Contoh & latihan": "Divisors12 dual via d↦12/d sebagai anti-isomorphism.",
+            "Batas & asumsi": "Anti-isomorphism tidak sama monotone isomorphism.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-05C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-05C",
+          "title": "Proof dual yang sah",
+          "source_line": 28,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menghasilkan theorem dual.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menukar inequalities,meet/join,upper/lower.",
+            "Poin bahasan": "• menukar inequalities,meet/join,upper/lower; • menjaga quantifiers; • menghasilkan theorem dual",
+            "Definisi & notasi": "Lop memakai≥; meet_Lop=join_L dan sebaliknya.",
+            "Rumus & prosedur": "Rangka argumen: menukar inequalities,meet/join,upper/lower. menjaga quantifiers. menghasilkan theorem dual.",
+            "Contoh & latihan": "Dual arbitrary meet closure menjadi arbitrary join closure pada interior operators.",
+            "Batas & asumsi": "Anti-isomorphism tidak sama monotone isomorphism.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-05D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-05D",
+          "title": "Self-dual contoh",
+          "source_line": 29,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak mengulang equivalence Boolean32.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memberi explicit anti-isomorphism pada powerset via complement.",
+            "Poin bahasan": "• memberi explicit anti-isomorphism pada powerset via complement; • menyatakan map di antara orders; • tidak mengulang equivalence Boolean32",
+            "Definisi & notasi": "Lop memakai≥; meet_Lop=join_L dan sebaliknya.",
+            "Rumus & prosedur": "Rangka argumen: memberi explicit anti-isomorphism pada powerset via complement. menyatakan map di antara orders. tidak mengulang equivalence Boolean32.",
+            "Contoh & latihan": "Bukan semua lattice self-dual.",
+            "Batas & asumsi": "Anti-isomorphism tidak sama monotone isomorphism.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-05E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-05E",
+          "title": "Counterexample transfer dual",
+          "source_line": 30,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memisahkan dua failures.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membalik poset tanpa join menjadi tanpa meet.",
+            "Poin bahasan": "• membalik poset tanpa join menjadi tanpa meet; • witness tetap dilabeli; • memisahkan dua failures",
+            "Definisi & notasi": "Lop memakai≥; meet_Lop=join_L dan sebaliknya.",
+            "Rumus & prosedur": "Rangka argumen: membalik poset tanpa join menjadi tanpa meet. witness tetap dilabeli. memisahkan dua failures.",
+            "Contoh & latihan": "Poset a,b<c,d tidak punya join(a,b) dan meet(c,d).",
+            "Batas & asumsi": "Anti-isomorphism tidak sama monotone isomorphism.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-06A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Duality dan order reversal",
+      "outcomes": [
+        "Pembaca mampu memeriksa axioms reversed order.",
+        "Pembaca mampu menunjukkan bounds dual memberi operasi tertukar.",
+        "Pembaca mampu menukar inequalities,meet/join,upper/lower.",
+        "Pembaca mampu memberi explicit anti-isomorphism pada powerset via complement.",
+        "Pembaca mampu membalik poset tanpa join menjadi tanpa meet."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Sublattice dan interval",
+      "note": "Subposet yang lattice secara internal belum tentu sublattice.",
+      "definition": "S sublattice bila tertutup inherited∧,∨; interval[a,b]={x:a≤x≤b}.",
+      "bounds": "BoundS bisa berbeda dari boundL; empty subset tidak dianggap lattice.",
+      "units": [
+        {
+          "id": "B33-06A",
+          "title": "Closure sublattice",
+          "source_line": 32,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan order-only condition.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji inherited operasi semua pairs.",
+            "Poin bahasan": "• menguji inherited operasi semua pairs; • restriction memenuhi laws; • membedakan order-only condition",
+            "Definisi & notasi": "S sublattice bila tertutup inherited∧,∨; interval[a,b]={x:a≤x≤b}.",
+            "Rumus & prosedur": "Rangka argumen: menguji inherited operasi semua pairs. restriction memenuhi laws. membedakan order-only condition.",
+            "Contoh & latihan": "{1,2,6,12} tertutup gcd/lcm di divisors12.",
+            "Batas & asumsi": "BoundS bisa berbeda dari boundL; empty subset tidak dianggap lattice.",
+            "Keterkaitan": "Alat: B33-04C; Pemakai: tidak dicatat; Orientasi: B33-06B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-06B",
+          "title": "Internal lattice bukan sublattice",
+          "source_line": 33,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menolak sublattice.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil subset{0,a,b,1} dalam P({1,2,3}),a={1},b={2}.",
+            "Poin bahasan": "• mengambil subset{0,a,b,1} dalam P({1,2,3}),a={1},b={2}; • internal join1 berbeda inherited{1,2}; • menolak sublattice",
+            "Definisi & notasi": "S sublattice bila tertutup inherited∧,∨; interval[a,b]={x:a≤x≤b}.",
+            "Rumus & prosedur": "Rangka argumen: mengambil subset{0,a,b,1} dalam P({1,2,3}),a={1},b={2}. internal join1 berbeda inherited{1,2}. menolak sublattice.",
+            "Contoh & latihan": "Internal diamond4 masih lattice dengan induced order.",
+            "Batas & asumsi": "BoundS bisa berbeda dari boundL; empty subset tidak dianggap lattice.",
+            "Keterkaitan": "Alat: B33-04C; Pemakai: tidak dicatat; Orientasi: B33-06C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-06C",
+          "title": "Interval tertutup",
+          "source_line": 34,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: bottom a,top b.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan interval poset lattice tertutup inherited meet dan join.",
+            "Poin bahasan": "• untuk x,y∈[a,b],bounds a≤x∧y dan x∨y≤b; • memperoleh interval sublattice; • bottom a,top b",
+            "Definisi & notasi": "S sublattice bila tertutup inherited∧,∨; interval[a,b]={x:a≤x≤b}.",
+            "Rumus & prosedur": "Rangka argumen: untuk x,y∈[a,b],bounds a≤x∧y dan x∨y≤b. memperoleh interval sublattice. bottom a,top b.",
+            "Contoh & latihan": "[2,12] pada divisors12 berisi2,4,6,12.",
+            "Batas & asumsi": "BoundS bisa berbeda dari boundL; empty subset tidak dianggap lattice.",
+            "Keterkaitan": "Alat: B33-04C; Pemakai: tidak dicatat; Orientasi: B33-06D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-06D",
+          "title": "Intersection sublattices",
+          "source_line": 35,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: L kandidat.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun generated sublattice dari intersection keluarga containing sublattices.",
+            "Poin bahasan": "• closure terjaga intersection nonempty; • memakai generated sublattice intersection semua containing A; • L kandidat",
+            "Definisi & notasi": "S sublattice bila tertutup inherited∧,∨; interval[a,b]={x:a≤x≤b}.",
+            "Rumus & prosedur": "Rangka argumen: closure terjaga intersection nonempty. memakai generated sublattice intersection semua containing A. L kandidat.",
+            "Contoh & latihan": "Empty intersection of containing family ditafsir L.",
+            "Batas & asumsi": "BoundS bisa berbeda dari boundL; empty subset tidak dianggap lattice.",
+            "Keterkaitan": "Alat: B33-04C; Pemakai: tidak dicatat; Orientasi: B33-06E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04C"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-06E",
+          "title": "Union sublattice dapat gagal",
+          "source_line": 36,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan chain union.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memilih dua sublattices dengan cross join di luar union.",
+            "Poin bahasan": "• memilih dua sublattices dengan cross join di luar union; • menulis pair witness; • membedakan chain union",
+            "Definisi & notasi": "S sublattice bila tertutup inherited∧,∨; interval[a,b]={x:a≤x≤b}.",
+            "Rumus & prosedur": "Rangka argumen: memilih dua sublattices dengan cross join di luar union. menulis pair witness. membedakan chain union.",
+            "Contoh & latihan": "Di P({1,2}),{∅,{1}} dan{∅,{2}} union tidak closed join.",
+            "Batas & asumsi": "BoundS bisa berbeda dari boundL; empty subset tidak dianggap lattice.",
+            "Keterkaitan": "Alat: B33-04C; Pemakai: tidak dicatat; Orientasi: B33-07A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04C"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Sublattice dan interval",
+      "outcomes": [
+        "Pembaca mampu menguji inherited operasi semua pairs.",
+        "Pembaca mampu mengambil subset{0,a,b,1} dalam P({1,2,3}),a={1},b={2}.",
+        "Pembaca mampu membuktikan interval poset lattice tertutup inherited meet dan join.",
+        "Pembaca mampu membangun generated sublattice dari intersection keluarga containing sublattices.",
+        "Pembaca mampu memilih dua sublattices dengan cross join di luar union."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Product dan lattice maps",
+      "note": "Product order menghasilkan operasi coordinatewise.",
+      "definition": "L×M order per coordinate; f lattice hom bila menjaga binary∧,∨.",
+      "bounds": "Preserving0,1 tambahan untuk bounded hom,bukan otomatis.",
+      "units": [
+        {
+          "id": "B33-07A",
+          "title": "Product bounds",
+          "source_line": 38,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menghitung ukuran finite.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa componentwise meet/join memenuhi universal bounds.",
+            "Poin bahasan": "• memeriksa componentwise meet/join memenuhi universal bounds; • memperoleh lattice; • menghitung ukuran finite",
+            "Definisi & notasi": "L×M order per coordinate; f lattice hom bila menjaga binary∧,∨.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa componentwise meet/join memenuhi universal bounds. memperoleh lattice. menghitung ukuran finite.",
+            "Contoh & latihan": "Chain2×chain3 punya6 elements.",
+            "Batas & asumsi": "Preserving0,1 tambahan untuk bounded hom,bukan otomatis.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-07B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-07B",
+          "title": "Projection hom",
+          "source_line": 39,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menentukan fibers.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan πL,πM menjaga operasi.",
+            "Poin bahasan": "• menunjukkan πL,πM menjaga operasi; • projection onto; • menentukan fibers",
+            "Definisi & notasi": "L×M order per coordinate; f lattice hom bila menjaga binary∧,∨.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan πL,πM menjaga operasi. projection onto. menentukan fibers.",
+            "Contoh & latihan": "Projection product berbeda dari order embedding.",
+            "Batas & asumsi": "Preserving0,1 tambahan untuk bounded hom,bukan otomatis.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-07C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-07C",
+          "title": "Diagonal embedding",
+          "source_line": 40,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: mengidentifikasi diagonal sublattice.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengirim x↦(x,x).",
+            "Poin bahasan": "• mengirim x↦(x,x); • menjaga meet/join dan merefleksi order; • mengidentifikasi diagonal sublattice",
+            "Definisi & notasi": "L×M order per coordinate; f lattice hom bila menjaga binary∧,∨.",
+            "Rumus & prosedur": "Rangka argumen: mengirim x↦(x,x). menjaga meet/join dan merefleksi order. mengidentifikasi diagonal sublattice.",
+            "Contoh & latihan": "Pada L×L,bukan semua pair di diagonal.",
+            "Batas & asumsi": "Preserving0,1 tambahan untuk bounded hom,bukan otomatis.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-07D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-07D",
+          "title": "Map monotone belum hom",
+          "source_line": 41,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan preservation.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai bounds hanya memberi f(a∧b)≤fa∧fb.",
+            "Poin bahasan": "• memakai bounds hanya memberi f(a∧b)≤fa∧fb; • mencari strict case; • membedakan preservation",
+            "Definisi & notasi": "L×M order per coordinate; f lattice hom bila menjaga binary∧,∨.",
+            "Rumus & prosedur": "Rangka argumen: memakai bounds hanya memberi f(a∧b)≤fa∧fb. mencari strict case. membedakan preservation.",
+            "Contoh & latihan": "Dari diamond4 ke chain2,kirim0,a,b ke0 dan1 ke1; join(a,b) tidak preserved.",
+            "Batas & asumsi": "Preserving0,1 tambahan untuk bounded hom,bukan otomatis.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: tidak dicatat; Orientasi: B33-07E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-07E",
+          "title": "Lattice embedding",
+          "source_line": 42,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi criterion.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan injective lattice hom merefleksi order.",
+            "Poin bahasan": "• hom injective merefleksi order dari meet equality; • image sublattice; • memberi criterion",
+            "Definisi & notasi": "L×M order per coordinate; f lattice hom bila menjaga binary∧,∨.",
+            "Rumus & prosedur": "Rangka argumen: hom injective merefleksi order dari meet equality. image sublattice. memberi criterion.",
+            "Contoh & latihan": "Subspace inclusion ambient diperiksa apakah sum/intersection preserved.",
+            "Batas & asumsi": "Preserving0,1 tambahan untuk bounded hom,bukan otomatis.",
+            "Keterkaitan": "Alat: B33-04D; Pemakai: B33-08A, B33-08B, B33-08C, B33-08D, B33-08E; Orientasi: B33-08A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D"
+          ],
+          "users": [
+            "B33-08A",
+            "B33-08B",
+            "B33-08C",
+            "B33-08D",
+            "B33-08E"
+          ]
+        }
+      ],
+      "focus": "Product dan lattice maps",
+      "outcomes": [
+        "Pembaca mampu memeriksa componentwise meet/join memenuhi universal bounds.",
+        "Pembaca mampu menunjukkan πL,πM menjaga operasi.",
+        "Pembaca mampu mengirim x↦(x,x).",
+        "Pembaca mampu memakai bounds hanya memberi f(a∧b)≤fa∧fb.",
+        "Pembaca mampu membuktikan injective lattice hom merefleksi order."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Homomorphism,quotient target dan kernels",
+      "note": "Kernel pair adalah congruence,berbeda dari kernel0 Boolean.",
+      "definition": "f:L→M lattice hom; kerpair={(a,b):fa=fb}; image sublattice.",
+      "bounds": "Lattice umum tidak punya scalar subtraction atau zero kernel criterion.",
+      "units": [
+        {
+          "id": "B33-08A",
+          "title": "Kernel pair equivalence",
+          "source_line": 44,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyebut congruence.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan kernel pair hom lattice equivalence compatible.",
+            "Poin bahasan": "• equality image reflexive,symmetric,transitive; • compatibility karena f menjaga operations; • menyebut congruence",
+            "Definisi & notasi": "f:L→M lattice hom; kerpair={(a,b):fa=fb}; image sublattice.",
+            "Rumus & prosedur": "Rangka argumen: equality image reflexive,symmetric,transitive. compatibility karena f menjaga operations. menyebut congruence.",
+            "Contoh & latihan": "Projection chain2×chain2→chain2 identifies horizontal fibers.",
+            "Batas & asumsi": "Lattice umum tidak punya scalar subtraction atau zero kernel criterion.",
+            "Keterkaitan": "Alat: B33-07E; Pemakai: B33-09A, B33-09B, B33-09C, B33-09D, B33-09E; Orientasi: B33-08B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-07E"
+          ],
+          "users": [
+            "B33-09A",
+            "B33-09B",
+            "B33-09C",
+            "B33-09D",
+            "B33-09E"
+          ]
+        },
+        {
+          "id": "B33-08B",
+          "title": "Image hom sublattice",
+          "source_line": 45,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menutup image.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil fa,fb.",
+            "Poin bahasan": "• mengambil fa,fb; • join image f(a∨b),meet image f(a∧b); • menutup image",
+            "Definisi & notasi": "f:L→M lattice hom; kerpair={(a,b):fa=fb}; image sublattice.",
+            "Rumus & prosedur": "Rangka argumen: mengambil fa,fb. join image f(a∨b),meet image f(a∧b). menutup image.",
+            "Contoh & latihan": "Image mungkin tidak memuat bottom ambient bila hom bukan bounded.",
+            "Batas & asumsi": "Lattice umum tidak punya scalar subtraction atau zero kernel criterion.",
+            "Keterkaitan": "Alat: B33-07E; Pemakai: tidak dicatat; Orientasi: B33-08C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-07E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-08C",
+          "title": "Bijective hom inverse",
+          "source_line": 46,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh lattice iso.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai unique preimages.",
+            "Poin bahasan": "• memakai unique preimages; • preservation dibalik; • memperoleh lattice iso",
+            "Definisi & notasi": "f:L→M lattice hom; kerpair={(a,b):fa=fb}; image sublattice.",
+            "Rumus & prosedur": "Rangka argumen: memakai unique preimages. preservation dibalik. memperoleh lattice iso.",
+            "Contoh & latihan": "Bijective monotone saja belum cukup.",
+            "Batas & asumsi": "Lattice umum tidak punya scalar subtraction atau zero kernel criterion.",
+            "Keterkaitan": "Alat: B33-07E; Pemakai: tidak dicatat; Orientasi: B33-08D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-07E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-08D",
+          "title": "Constant map hom",
+          "source_line": 47,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak bounded pada nontrivial target.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan binary lattice hom constant dari bounded hom.",
+            "Poin bahasan": "• constant c menjaga binary meet/join karena idempotence; • map monotone; • tidak bounded pada nontrivial target",
+            "Definisi & notasi": "f:L→M lattice hom; kerpair={(a,b):fa=fb}; image sublattice.",
+            "Rumus & prosedur": "Rangka argumen: constant c menjaga binary meet/join karena idempotence. map monotone. tidak bounded pada nontrivial target.",
+            "Contoh & latihan": "Ini membedakan lattice hom dan Boolean unital hom.",
+            "Batas & asumsi": "Lattice umum tidak punya scalar subtraction atau zero kernel criterion.",
+            "Keterkaitan": "Alat: B33-07E; Pemakai: tidak dicatat; Orientasi: B33-08E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-07E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-08E",
+          "title": "Zero kernel tidak cukup",
+          "source_line": 48,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: map tetap tidak injective.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memberi hom lattice noninjective dengan zero kernel trivial.",
+            "Poin bahasan": "• dari chain3{0<a<1} ke chain2,tetapkan f0=0,fa=f1=1; • min/max terjaga dan kernel0={0}; • map tetap tidak injective",
+            "Definisi & notasi": "f:L→M lattice hom; kerpair={(a,b):fa=fb}; image sublattice.",
+            "Rumus & prosedur": "Rangka argumen: dari chain3{0<a<1} ke chain2,tetapkan f0=0,fa=f1=1. min/max terjaga dan kernel0={0}. map tetap tidak injective.",
+            "Contoh & latihan": "Criterion zero-kernel Boolean tidak berlaku untuk lattice hom umum.",
+            "Batas & asumsi": "Lattice umum tidak punya scalar subtraction atau zero kernel criterion.",
+            "Keterkaitan": "Alat: B33-07E; Pemakai: tidak dicatat; Orientasi: B33-09A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-07E"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Homomorphism,quotient target dan kernels",
+      "outcomes": [
+        "Pembaca mampu membuktikan kernel pair hom lattice equivalence compatible.",
+        "Pembaca mampu mengambil fa,fb.",
+        "Pembaca mampu memakai unique preimages.",
+        "Pembaca mampu membedakan binary lattice hom constant dari bounded hom.",
+        "Pembaca mampu memberi hom lattice noninjective dengan zero kernel trivial."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Congruence sebagai relation compatible",
+      "note": "Equivalence relation harus compatible dengan kedua operasi.",
+      "definition": "θ equivalence,aθa′ dan bθb′⇒(a∧b)θ(a′∧b′),(a∨b)θ(a′∨b′).",
+      "bounds": "Convex classes perlu,tetapi tidak cukup sendiri untuk arbitrary lattice congruence.",
+      "units": [
+        {
+          "id": "B33-09A",
+          "title": "Identity dan universal congruence",
+          "source_line": 50,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak menganggap singleton dilarang untuk lattice.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa dua extreme relations.",
+            "Poin bahasan": "• memeriksa dua extreme relations; • mencatat quotient L dan singleton; • tidak menganggap singleton dilarang untuk lattice",
+            "Definisi & notasi": "θ equivalence,aθa′ dan bθb′⇒(a∧b)θ(a′∧b′),(a∨b)θ(a′∨b′).",
+            "Rumus & prosedur": "Rangka argumen: memeriksa dua extreme relations. mencatat quotient L dan singleton. tidak menganggap singleton dilarang untuk lattice.",
+            "Contoh & latihan": "Ini bukan truncated label Extreme.",
+            "Batas & asumsi": "Convex classes perlu,tetapi tidak cukup sendiri untuk arbitrary lattice congruence.",
+            "Keterkaitan": "Alat: B33-08A; Pemakai: B33-10A, B33-10B, B33-10C, B33-10D, B33-10E; Orientasi: B33-09B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-08A"
+          ],
+          "users": [
+            "B33-10A",
+            "B33-10B",
+            "B33-10C",
+            "B33-10D",
+            "B33-10E"
+          ]
+        },
+        {
+          "id": "B33-09B",
+          "title": "Convexity classes",
+          "source_line": 51,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh interval closure.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan setiap congruence class convex dalam order lattice.",
+            "Poin bahasan": "• jika a≤b≤c dan aθc,maka b=a∨b θc∨b=c; • memakai transitivity; • memperoleh interval closure",
+            "Definisi & notasi": "θ equivalence,aθa′ dan bθb′⇒(a∧b)θ(a′∧b′),(a∨b)θ(a′∨b′).",
+            "Rumus & prosedur": "Rangka argumen: jika a≤b≤c dan aθc,maka b=a∨b θc∨b=c. memakai transitivity. memperoleh interval closure.",
+            "Contoh & latihan": "Pada chain3 kelas{0,1} dengan middle terpisah tidak congruence.",
+            "Batas & asumsi": "Convex classes perlu,tetapi tidak cukup sendiri untuk arbitrary lattice congruence.",
+            "Keterkaitan": "Alat: B33-08A; Pemakai: tidak dicatat; Orientasi: B33-09C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-08A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-09C",
+          "title": "Intersection congruences",
+          "source_line": 52,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: candidate universal.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun generated congruence melalui intersection.",
+            "Poin bahasan": "• equivalence dan compatibility terjaga intersection; • generated congruence intersection containing pairs; • candidate universal",
+            "Definisi & notasi": "θ equivalence,aθa′ dan bθb′⇒(a∧b)θ(a′∧b′),(a∨b)θ(a′∨b′).",
+            "Rumus & prosedur": "Rangka argumen: equivalence dan compatibility terjaga intersection. generated congruence intersection containing pairs. candidate universal.",
+            "Contoh & latihan": "Tidak memakai union relations sebagai join langsung.",
+            "Batas & asumsi": "Convex classes perlu,tetapi tidak cukup sendiri untuk arbitrary lattice congruence.",
+            "Keterkaitan": "Alat: B33-08A; Pemakai: tidak dicatat; Orientasi: B33-09D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-08A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-09D",
+          "title": "Chain interval partition",
+          "source_line": 53,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi nonconvex failure.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan partition chain finite ke convex blocks compatible min/max.",
+            "Poin bahasan": "• membuktikan partition chain finite ke convex blocks compatible min/max; • menghasilkan quotient chain; • memberi nonconvex failure",
+            "Definisi & notasi": "θ equivalence,aθa′ dan bθb′⇒(a∧b)θ(a′∧b′),(a∨b)θ(a′∨b′).",
+            "Rumus & prosedur": "Rangka argumen: membuktikan partition chain finite ke convex blocks compatible min/max. menghasilkan quotient chain. memberi nonconvex failure.",
+            "Contoh & latihan": "Chain3 punya empat congruences.",
+            "Batas & asumsi": "Convex classes perlu,tetapi tidak cukup sendiri untuk arbitrary lattice congruence.",
+            "Keterkaitan": "Alat: B33-08A; Pemakai: tidak dicatat; Orientasi: B33-09E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-08A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-09E",
+          "title": "Congruence product example",
+          "source_line": 54,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menghubungkan projection kernel.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai same first coordinate pada L×M.",
+            "Poin bahasan": "• memakai same first coordinate pada L×M; • compatibility coordinatewise; • menghubungkan projection kernel",
+            "Definisi & notasi": "θ equivalence,aθa′ dan bθb′⇒(a∧b)θ(a′∧b′),(a∨b)θ(a′∨b′).",
+            "Rumus & prosedur": "Rangka argumen: memakai same first coordinate pada L×M. compatibility coordinatewise. menghubungkan projection kernel.",
+            "Contoh & latihan": "Classes semua{a}×M.",
+            "Batas & asumsi": "Convex classes perlu,tetapi tidak cukup sendiri untuk arbitrary lattice congruence.",
+            "Keterkaitan": "Alat: B33-08A; Pemakai: tidak dicatat; Orientasi: B33-10A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-08A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Congruence sebagai relation compatible",
+      "outcomes": [
+        "Pembaca mampu memeriksa dua extreme relations.",
+        "Pembaca mampu membuktikan setiap congruence class convex dalam order lattice.",
+        "Pembaca mampu membangun generated congruence melalui intersection.",
+        "Pembaca mampu membuktikan partition chain finite ke convex blocks compatible min/max.",
+        "Pembaca mampu memakai same first coordinate pada L×M."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Quotient lattice dan first iso",
+      "note": "Order quotient didefinisikan operasi,bukan membandingkan sembarang wakil.",
+      "definition": "L/θ classes,[a]∧[b]=[a∧b],[a]∨[b]=[a∨b]; order[A]≤[B] iff[A]∧[B]=[A].",
+      "bounds": "Representativewise order sembarang tidak well-defined.",
+      "units": [
+        {
+          "id": "B33-10A",
+          "title": "Well-defined operations classes",
+          "source_line": 56,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menurunkan laws lattice.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai congruence compatibility.",
+            "Poin bahasan": "• memakai congruence compatibility; • menunjukkan hasil independent dua wakil; • menurunkan laws lattice",
+            "Definisi & notasi": "L/θ classes,[a]∧[b]=[a∧b],[a]∨[b]=[a∨b]; order[A]≤[B] iff[A]∧[B]=[A].",
+            "Rumus & prosedur": "Rangka argumen: memakai congruence compatibility. menunjukkan hasil independent dua wakil. menurunkan laws lattice.",
+            "Contoh & latihan": "Equality class membutuhkan θ,bukan equality representative.",
+            "Batas & asumsi": "Representativewise order sembarang tidak well-defined.",
+            "Keterkaitan": "Alat: B33-04D, B33-09A; Pemakai: tidak dicatat; Orientasi: B33-10B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D",
+            "B33-09A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-10B",
+          "title": "Order quotient",
+          "source_line": 57,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak mensyaratkan semua wakil comparable.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menggunakan algebra-to-order theorem.",
+            "Poin bahasan": "• menggunakan algebra-to-order theorem; • membuktikan projection monotone; • tidak mensyaratkan semua wakil comparable",
+            "Definisi & notasi": "L/θ classes,[a]∧[b]=[a∧b],[a]∨[b]=[a∨b]; order[A]≤[B] iff[A]∧[B]=[A].",
+            "Rumus & prosedur": "Rangka argumen: menggunakan algebra-to-order theorem. membuktikan projection monotone. tidak mensyaratkan semua wakil comparable.",
+            "Contoh & latihan": "Chain3 collapses bottom interval memberi chain2.",
+            "Batas & asumsi": "Representativewise order sembarang tidak well-defined.",
+            "Keterkaitan": "Alat: B33-04D, B33-09A; Pemakai: tidak dicatat; Orientasi: B33-10C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D",
+            "B33-09A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-10C",
+          "title": "First isomorphism lattice",
+          "source_line": 58,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menjaga dua operations.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mendefinisikan[a]↦fa.",
+            "Poin bahasan": "• mendefinisikan[a]↦fa; • kernelpair membuat injective; • onto image; • menjaga dua operations",
+            "Definisi & notasi": "L/θ classes,[a]∧[b]=[a∧b],[a]∨[b]=[a∨b]; order[A]≤[B] iff[A]∧[B]=[A].",
+            "Rumus & prosedur": "Rangka argumen: mendefinisikan[a]↦fa. kernelpair membuat injective. onto image. menjaga dua operations.",
+            "Contoh & latihan": "Product projection quotient isomorphic first factor.",
+            "Batas & asumsi": "Representativewise order sembarang tidak well-defined.",
+            "Keterkaitan": "Alat: B33-04D, B33-09A; Pemakai: tidak dicatat; Orientasi: B33-10D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D",
+            "B33-09A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-10D",
+          "title": "Bounded quotient",
+          "source_line": 59,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menetapkan singleton case.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan endpoints lattice pada quotient termasuk kasus singleton.",
+            "Poin bahasan": "• bila L bounded,projection0 dan1 jadi bounds; • constants boleh collapse hanya universal congruence; • menetapkan singleton case",
+            "Definisi & notasi": "L/θ classes,[a]∧[b]=[a∧b],[a]∨[b]=[a∨b]; order[A]≤[B] iff[A]∧[B]=[A].",
+            "Rumus & prosedur": "Rangka argumen: bila L bounded,projection0 dan1 jadi bounds. constants boleh collapse hanya universal congruence. menetapkan singleton case.",
+            "Contoh & latihan": "Tidak mengimpor ideal-difference relation Boolean tanpa hypotheses.",
+            "Batas & asumsi": "Representativewise order sembarang tidak well-defined.",
+            "Keterkaitan": "Alat: B33-04D, B33-09A; Pemakai: tidak dicatat; Orientasi: B33-10E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D",
+            "B33-09A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-10E",
+          "title": "Congruence lifting",
+          "source_line": 60,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: inverse via classes.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menarik congruence quotient ke L melalui projection.",
+            "Poin bahasan": "• menarik congruence quotient ke L melalui projection; • memperoleh congruences containing θ; • inverse via classes",
+            "Definisi & notasi": "L/θ classes,[a]∧[b]=[a∧b],[a]∨[b]=[a∨b]; order[A]≤[B] iff[A]∧[B]=[A].",
+            "Rumus & prosedur": "Rangka argumen: menarik congruence quotient ke L melalui projection. memperoleh congruences containing θ. inverse via classes.",
+            "Contoh & latihan": "Ini interval correspondence,bukan subgroup theorem.",
+            "Batas & asumsi": "Representativewise order sembarang tidak well-defined.",
+            "Keterkaitan": "Alat: B33-04D, B33-09A; Pemakai: tidak dicatat; Orientasi: B33-11A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04D",
+            "B33-09A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Quotient lattice dan first iso",
+      "outcomes": [
+        "Pembaca mampu memakai congruence compatibility.",
+        "Pembaca mampu menggunakan algebra-to-order theorem.",
+        "Pembaca mampu mendefinisikan[a]↦fa.",
+        "Pembaca mampu menurunkan endpoints lattice pada quotient termasuk kasus singleton.",
+        "Pembaca mampu menarik congruence quotient ke L melalui projection."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Bounded,atoms dan complements",
+      "note": "Complement tidak tunggal tanpa distributivity.",
+      "definition": "Bounded L memiliki0,1; b complement a bila a∧b=0 dan a∨b=1; atom minimal nonzero.",
+      "bounds": "Kisi Boolean equivalence dan ring structure tetap Buku32.",
+      "units": [
+        {
+          "id": "B33-11A",
+          "title": "Finite lattice bounded",
+          "source_line": 62,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menjelaskan empty join convention.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan finite nonempty lattice mempunyai top dan bottom.",
+            "Poin bahasan": "• join seluruh elements menjadi1,meet menjadi0; • memakai finite nonempty L; • menjelaskan empty join convention",
+            "Definisi & notasi": "Bounded L memiliki0,1; b complement a bila a∧b=0 dan a∨b=1; atom minimal nonzero.",
+            "Rumus & prosedur": "Rangka argumen: join seluruh elements menjadi1,meet menjadi0. memakai finite nonempty L. menjelaskan empty join convention.",
+            "Contoh & latihan": "Infinite Z lattice tidak bounded.",
+            "Batas & asumsi": "Kisi Boolean equivalence dan ring structure tetap Buku32.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: B33-18A, B33-18B, B33-18C, B33-18D, B33-18E; Orientasi: B33-11B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": [
+            "B33-18A",
+            "B33-18B",
+            "B33-18C",
+            "B33-18D",
+            "B33-18E"
+          ]
+        },
+        {
+          "id": "B33-11B",
+          "title": "Atom dan coatom",
+          "source_line": 63,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membaca diagram.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mendefinisikan minimal di atas0 dan maximal di bawah1.",
+            "Poin bahasan": "• mendefinisikan minimal di atas0 dan maximal di bawah1; • membedakan dengan arbitrary join-irreducible; • membaca diagram",
+            "Definisi & notasi": "Bounded L memiliki0,1; b complement a bila a∧b=0 dan a∨b=1; atom minimal nonzero.",
+            "Rumus & prosedur": "Rangka argumen: mendefinisikan minimal di atas0 dan maximal di bawah1. membedakan dengan arbitrary join-irreducible. membaca diagram.",
+            "Contoh & latihan": "Chain3 middle sekaligus atom dan coatom.",
+            "Batas & asumsi": "Kisi Boolean equivalence dan ring structure tetap Buku32.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: tidak dicatat; Orientasi: B33-11C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-11C",
+          "title": "Complement endpoints",
+          "source_line": 64,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak mengekstrapolasi uniqueness umum.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan complement0 hanya1 dan complement1 hanya0.",
+            "Poin bahasan": "• menunjukkan complement0 hanya1 dan complement1 hanya0; • memakai equations; • tidak mengekstrapolasi uniqueness umum",
+            "Definisi & notasi": "Bounded L memiliki0,1; b complement a bila a∧b=0 dan a∨b=1; atom minimal nonzero.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan complement0 hanya1 dan complement1 hanya0. memakai equations. tidak mengekstrapolasi uniqueness umum.",
+            "Contoh & latihan": "Atom M3 punya dua complements.",
+            "Batas & asumsi": "Kisi Boolean equivalence dan ring structure tetap Buku32.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: B33-14A, B33-14B, B33-14C, B33-14D, B33-14E, B33-14F; Orientasi: B33-11D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": [
+            "B33-14A",
+            "B33-14B",
+            "B33-14C",
+            "B33-14D",
+            "B33-14E",
+            "B33-14F"
+          ]
+        },
+        {
+          "id": "B33-11D",
+          "title": "Chain3 tidak complemented",
+          "source_line": 65,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: join tetap a.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menguji candidates0,a,1 untuk complement a.",
+            "Poin bahasan": "• menguji candidates0,a,1 untuk complement a; • meet0 memaksa candidate0; • join tetap a",
+            "Definisi & notasi": "Bounded L memiliki0,1; b complement a bila a∧b=0 dan a∨b=1; atom minimal nonzero.",
+            "Rumus & prosedur": "Rangka argumen: menguji candidates0,a,1 untuk complement a. meet0 memaksa candidate0. join tetap a.",
+            "Contoh & latihan": "Distributive bounded tidak cukup menjadi Boolean.",
+            "Batas & asumsi": "Kisi Boolean equivalence dan ring structure tetap Buku32.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: tidak dicatat; Orientasi: B33-11E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-11E",
+          "title": "Relative complements",
+          "source_line": 66,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi contoh interval chain.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan relative complement interval dari global complement.",
+            "Poin bahasan": "• pada interval[a,b],memerlukan meet=a dan join=b; • membedakan global complement; • memberi contoh interval chain",
+            "Definisi & notasi": "Bounded L memiliki0,1; b complement a bila a∧b=0 dan a∨b=1; atom minimal nonzero.",
+            "Rumus & prosedur": "Rangka argumen: pada interval[a,b],memerlukan meet=a dan join=b. membedakan global complement. memberi contoh interval chain.",
+            "Contoh & latihan": "Pada Boolean lattice interval complemented melalui Buku32,tanpa bukti ulang equivalence.",
+            "Batas & asumsi": "Kisi Boolean equivalence dan ring structure tetap Buku32.",
+            "Keterkaitan": "Alat: B33-03A; Pemakai: tidak dicatat; Orientasi: B33-12A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-03A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Bounded,atoms dan complements",
+      "outcomes": [
+        "Pembaca mampu membuktikan finite nonempty lattice mempunyai top dan bottom.",
+        "Pembaca mampu mendefinisikan minimal di atas0 dan maximal di bawah1.",
+        "Pembaca mampu menunjukkan complement0 hanya1 dan complement1 hanya0.",
+        "Pembaca mampu menguji candidates0,a,1 untuk complement a.",
+        "Pembaca mampu membedakan relative complement interval dari global complement."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Distributivity dan pemisahan sifat",
+      "note": "Satu identity distributive mengimplikasikan dualnya melalui lattice laws.",
+      "definition": "D:a∧(b∨c)=(a∧b)∨(a∧c); dual join over meet.",
+      "bounds": "Tidak mengasumsikan semua modular lattices distributive.",
+      "units": [
+        {
+          "id": "B33-12A",
+          "title": "Inequality universal",
+          "source_line": 68,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: witness strict mematahkan D.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menunjukkan(a∧b)∨(a∧c)≤a∧(b∨c) dari monotonicity.",
+            "Poin bahasan": "• menunjukkan(a∧b)∨(a∧c)≤a∧(b∨c) dari monotonicity; • equality tambahan distributivity; • witness strict mematahkan D",
+            "Definisi & notasi": "D:a∧(b∨c)=(a∧b)∨(a∧c); dual join over meet.",
+            "Rumus & prosedur": "Rangka argumen: menunjukkan(a∧b)∨(a∧c)≤a∧(b∨c) dari monotonicity. equality tambahan distributivity. witness strict mematahkan D.",
+            "Contoh & latihan": "M3 dengan distinct atoms memberi0<a.",
+            "Batas & asumsi": "Tidak mengasumsikan semua modular lattices distributive.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: B33-16A, B33-16B, B33-16C, B33-16D, B33-16E; Orientasi: B33-12B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": [
+            "B33-16A",
+            "B33-16B",
+            "B33-16C",
+            "B33-16D",
+            "B33-16E"
+          ]
+        },
+        {
+          "id": "B33-12B",
+          "title": "Dual distributivity proof",
+          "source_line": 69,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membuktikan converse via duality.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengembangkan(a∨b)∧(a∨c) menggunakan D dua kali.",
+            "Poin bahasan": "• mengembangkan(a∨b)∧(a∨c) menggunakan D dua kali; • absorption mereduksi ke a∨(b∧c); • membuktikan converse via duality",
+            "Definisi & notasi": "D:a∧(b∨c)=(a∧b)∨(a∧c); dual join over meet.",
+            "Rumus & prosedur": "Rangka argumen: mengembangkan(a∨b)∧(a∨c) menggunakan D dua kali. absorption mereduksi ke a∨(b∧c). membuktikan converse via duality.",
+            "Contoh & latihan": "Tidak mengutip duality saja tanpa proof satu implication.",
+            "Batas & asumsi": "Tidak mengasumsikan semua modular lattices distributive.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: B33-13A, B33-13B, B33-13C, B33-13D, B33-13E; Orientasi: B33-12C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": [
+            "B33-13A",
+            "B33-13B",
+            "B33-13C",
+            "B33-13D",
+            "B33-13E"
+          ]
+        },
+        {
+          "id": "B33-12C",
+          "title": "Chains distributive",
+          "source_line": 70,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh D.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengurutkan b≤c atau c≤b.",
+            "Poin bahasan": "• mengurutkan b≤c atau c≤b; • mengevaluasi min/max; • memperoleh D",
+            "Definisi & notasi": "D:a∧(b∨c)=(a∧b)∨(a∧c); dual join over meet.",
+            "Rumus & prosedur": "Rangka argumen: mengurutkan b≤c atau c≤b. mengevaluasi min/max. memperoleh D.",
+            "Contoh & latihan": "Chain3 distributive tetapi bukan complemented.",
+            "Batas & asumsi": "Tidak mengasumsikan semua modular lattices distributive.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: tidak dicatat; Orientasi: B33-12D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-12D",
+          "title": "Products dan sublattices distributive",
+          "source_line": 71,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyebut surjectivity image.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menurunkan distributivity pada products,sublattices dan homomorphic images.",
+            "Poin bahasan": "• identity turun restriction dan berlaku per coordinate; • homomorphic images juga; • menyebut surjectivity image",
+            "Definisi & notasi": "D:a∧(b∨c)=(a∧b)∨(a∧c); dual join over meet.",
+            "Rumus & prosedur": "Rangka argumen: identity turun restriction dan berlaku per coordinate. homomorphic images juga. menyebut surjectivity image.",
+            "Contoh & latihan": "Distributors lattice N via prime exponents product chains.",
+            "Batas & asumsi": "Tidak mengasumsikan semua modular lattices distributive.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: tidak dicatat; Orientasi: B33-12E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-12E",
+          "title": "Unique complement dalam distributive",
+          "source_line": 72,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menolak converse unique existence sebagai automatic.",
+          "brief": {
+            "Tujuan": "Pembaca mampu merujuk proof Buku32,b=b∧c=c.",
+            "Poin bahasan": "• merujuk proof Buku32,b=b∧c=c; • memakai hanya bounded distributive hypotheses; • menolak converse unique existence sebagai automatic",
+            "Definisi & notasi": "D:a∧(b∨c)=(a∧b)∨(a∧c); dual join over meet.",
+            "Rumus & prosedur": "Rangka argumen: merujuk proof Buku32,b=b∧c=c. memakai hanya bounded distributive hypotheses. menolak converse unique existence sebagai automatic.",
+            "Contoh & latihan": "Tidak membuka Boolean algebra↔lattice proof kedua.",
+            "Batas & asumsi": "Tidak mengasumsikan semua modular lattices distributive.",
+            "Keterkaitan": "Alat: B32-03A, B33-04E; Pemakai: tidak dicatat; Orientasi: B33-13A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-03A",
+            "B33-04E"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Distributivity dan pemisahan sifat",
+      "outcomes": [
+        "Pembaca mampu menunjukkan(a∧b)∨(a∧c)≤a∧(b∨c) dari monotonicity.",
+        "Pembaca mampu mengembangkan(a∨b)∧(a∨c) menggunakan D dua kali.",
+        "Pembaca mampu mengurutkan b≤c atau c≤b.",
+        "Pembaca mampu menurunkan distributivity pada products,sublattices dan homomorphic images.",
+        "Pembaca mampu merujuk proof Buku32,b=b∧c=c."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S08",
+          "R06-S09"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Modular law dan subspace lattice",
+      "note": "Modular law hanya untuk a≤c,lebih lemah daripada distributivity.",
+      "definition": "a≤c⇒a∨(b∧c)=(a∨b)∧c; subspaces meet intersection,join sum.",
+      "bounds": "Tidak membangun projective geometry atau dimension theory umum.",
+      "units": [
+        {
+          "id": "B33-13A",
+          "title": "Distributive implies modular",
+          "source_line": 74,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh modular law.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai dual D dan a≤c.",
+            "Poin bahasan": "• memakai dual D dan a≤c; • mengganti a∧c=a; • memperoleh modular law",
+            "Definisi & notasi": "a≤c⇒a∨(b∧c)=(a∨b)∧c; subspaces meet intersection,join sum.",
+            "Rumus & prosedur": "Rangka argumen: memakai dual D dan a≤c. mengganti a∧c=a. memperoleh modular law.",
+            "Contoh & latihan": "Semua chains modular.",
+            "Batas & asumsi": "Tidak membangun projective geometry atau dimension theory umum.",
+            "Keterkaitan": "Alat: B33-12B; Pemakai: B33-14A, B33-14B, B33-14C, B33-14D, B33-14E, B33-14F; Orientasi: B33-13B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12B"
+          ],
+          "users": [
+            "B33-14A",
+            "B33-14B",
+            "B33-14C",
+            "B33-14D",
+            "B33-14E",
+            "B33-14F"
+          ]
+        },
+        {
+          "id": "B33-13B",
+          "title": "Satu inequality modular umum",
+          "source_line": 75,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: missing inequality adalah isi modularity.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai a≤c.",
+            "Poin bahasan": "• memakai a≤c; • lhs≤c dan lhs≤a∨b; • memperoleh lhs≤rhs; • missing inequality adalah isi modularity",
+            "Definisi & notasi": "a≤c⇒a∨(b∧c)=(a∨b)∧c; subspaces meet intersection,join sum.",
+            "Rumus & prosedur": "Rangka argumen: memakai a≤c. lhs≤c dan lhs≤a∨b. memperoleh lhs≤rhs. missing inequality adalah isi modularity.",
+            "Contoh & latihan": "Witness strict N5 akan diuji.",
+            "Batas & asumsi": "Tidak membangun projective geometry atau dimension theory umum.",
+            "Keterkaitan": "Alat: B33-12B; Pemakai: tidak dicatat; Orientasi: B33-13C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-13C",
+          "title": "Modularity subspaces",
+          "source_line": 76,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh equality.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan modular identity untuk lattice subspaces.",
+            "Poin bahasan": "• ambil u∈(A+B)∩C,u=a+b,A⊆C; • maka b=u−a∈B∩C; • memperoleh equality",
+            "Definisi & notasi": "a≤c⇒a∨(b∧c)=(a∨b)∧c; subspaces meet intersection,join sum.",
+            "Rumus & prosedur": "Rangka argumen: ambil u∈(A+B)∩C,u=a+b,A⊆C. maka b=u−a∈B∩C. memperoleh equality.",
+            "Contoh & latihan": "Dua inclusions memberi proof,bukan dimension check saja.",
+            "Batas & asumsi": "Tidak membangun projective geometry atau dimension theory umum.",
+            "Keterkaitan": "Alat: B33-12B; Pemakai: tidak dicatat; Orientasi: B33-13D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-13D",
+          "title": "Non-distributive subspaces",
+          "source_line": 77,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: sum intersections=0.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memberi certificate nondistributivity tiga lines pada plane.",
+            "Poin bahasan": "• ambil tiga distinct lines di Q²; • satu line∩sum dua lainnya=line; • sum intersections=0",
+            "Definisi & notasi": "a≤c⇒a∨(b∧c)=(a∨b)∧c; subspaces meet intersection,join sum.",
+            "Rumus & prosedur": "Rangka argumen: ambil tiga distinct lines di Q². satu line∩sum dua lainnya=line. sum intersections=0.",
+            "Contoh & latihan": "Lattice subspaces modular tetapi bukan distributive.",
+            "Batas & asumsi": "Tidak membangun projective geometry atau dimension theory umum.",
+            "Keterkaitan": "Alat: B33-12B; Pemakai: tidak dicatat; Orientasi: B33-13E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-13E",
+          "title": "Modular law dual",
+          "source_line": 78,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menjelaskan modularity self-dual.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun equivalent b≤c version dari reverse order.",
+            "Poin bahasan": "• menyusun equivalent b≤c version dari reverse order; • memeriksa substitution variables; • menjelaskan modularity self-dual",
+            "Definisi & notasi": "a≤c⇒a∨(b∧c)=(a∨b)∧c; subspaces meet intersection,join sum.",
+            "Rumus & prosedur": "Rangka argumen: menyusun equivalent b≤c version dari reverse order. memeriksa substitution variables. menjelaskan modularity self-dual.",
+            "Contoh & latihan": "Tidak memberi structural theorem semua modular lattices.",
+            "Batas & asumsi": "Tidak membangun projective geometry atau dimension theory umum.",
+            "Keterkaitan": "Alat: B33-12B; Pemakai: tidak dicatat; Orientasi: B33-14A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12B"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Modular law dan subspace lattice",
+      "outcomes": [
+        "Pembaca mampu memakai dual D dan a≤c.",
+        "Pembaca mampu memakai a≤c.",
+        "Pembaca mampu membuktikan modular identity untuk lattice subspaces.",
+        "Pembaca mampu memberi certificate nondistributivity tiga lines pada plane.",
+        "Pembaca mampu menyusun equivalent b≤c version dari reverse order."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "M3 dan N5 sebagai sertifikat",
+      "note": "Tabel order eksplisit mencegah diagram salah label.",
+      "definition": "M3={0,a,b,c,1} tiga incomparable atoms; N5 chain0<a<b<1 dan0<c<1.",
+      "bounds": "Tidak mengklaim membuktikan forbidden-sublattice characterization umum.",
+      "units": [
+        {
+          "id": "B33-14A",
+          "title": "Meet join M3",
+          "source_line": 80,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membangun semua pairs.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun seluruh operations M3 dari tiga atoms incomparable.",
+            "Poin bahasan": "• atoms berbeda meet0 join1; • endpoints bekerja seperti bounds; • membangun semua pairs",
+            "Definisi & notasi": "M3={0,a,b,c,1} tiga incomparable atoms; N5 chain0<a<b<1 dan0<c<1.",
+            "Rumus & prosedur": "Rangka argumen: atoms berbeda meet0 join1. endpoints bekerja seperti bounds. membangun semua pairs.",
+            "Contoh & latihan": "M3 lima elements,bukan chain3.",
+            "Batas & asumsi": "Tidak mengklaim membuktikan forbidden-sublattice characterization umum.",
+            "Keterkaitan": "Alat: B33-11C, B33-13A; Pemakai: tidak dicatat; Orientasi: B33-14B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-11C",
+            "B33-13A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-14B",
+          "title": "M3 complemented non-distributive",
+          "source_line": 81,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi witness.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memisahkan complement existence dari distributivity memakai M3.",
+            "Poin bahasan": "• a punya complements b,c; • menghitung a∧(b∨c)=a sedangkan rhs0; • memberi witness",
+            "Definisi & notasi": "M3={0,a,b,c,1} tiga incomparable atoms; N5 chain0<a<b<1 dan0<c<1.",
+            "Rumus & prosedur": "Rangka argumen: a punya complements b,c. menghitung a∧(b∨c)=a sedangkan rhs0. memberi witness.",
+            "Contoh & latihan": "Semua elements M3 complemented.",
+            "Batas & asumsi": "Tidak mengklaim membuktikan forbidden-sublattice characterization umum.",
+            "Keterkaitan": "Alat: B33-11C, B33-13A; Pemakai: tidak dicatat; Orientasi: B33-14C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-11C",
+            "B33-13A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-14C",
+          "title": "M3 modular",
+          "source_line": 82,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh modular.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan M3 modular dengan exhaustive comparable-pair cases.",
+            "Poin bahasan": "• untuk x≤z,kasus x=0,z=1 atau x=z mencakup semua comparable pairs; • masing-masing identity langsung; • memperoleh modular",
+            "Definisi & notasi": "M3={0,a,b,c,1} tiga incomparable atoms; N5 chain0<a<b<1 dan0<c<1.",
+            "Rumus & prosedur": "Rangka argumen: untuk x≤z,kasus x=0,z=1 atau x=z mencakup semua comparable pairs. masing-masing identity langsung. memperoleh modular.",
+            "Contoh & latihan": "Positive check semua pairs/triples tidak diganti satu witness.",
+            "Batas & asumsi": "Tidak mengklaim membuktikan forbidden-sublattice characterization umum.",
+            "Keterkaitan": "Alat: B33-11C, B33-13A; Pemakai: B33-22A, B33-22B, B33-22C, B33-22D, B33-22E; Orientasi: B33-14D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-11C",
+            "B33-13A"
+          ],
+          "users": [
+            "B33-22A",
+            "B33-22B",
+            "B33-22C",
+            "B33-22D",
+            "B33-22E"
+          ]
+        },
+        {
+          "id": "B33-14D",
+          "title": "Tabel N5",
+          "source_line": 83,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memastikan lattice.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menulis c∧a=c∧b=0,c∨a=c∨b=1.",
+            "Poin bahasan": "• menulis c∧a=c∧b=0,c∨a=c∨b=1; • operations chain biasa; • memastikan lattice",
+            "Definisi & notasi": "M3={0,a,b,c,1} tiga incomparable atoms; N5 chain0<a<b<1 dan0<c<1.",
+            "Rumus & prosedur": "Rangka argumen: menulis c∧a=c∧b=0,c∨a=c∨b=1. operations chain biasa. memastikan lattice.",
+            "Contoh & latihan": "a<b strict diperlukan untuk pentagon.",
+            "Batas & asumsi": "Tidak mengklaim membuktikan forbidden-sublattice characterization umum.",
+            "Keterkaitan": "Alat: B33-11C, B33-13A; Pemakai: B33-22A, B33-22B, B33-22C, B33-22D, B33-22E; Orientasi: B33-14E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-11C",
+            "B33-13A"
+          ],
+          "users": [
+            "B33-22A",
+            "B33-22B",
+            "B33-22C",
+            "B33-22D",
+            "B33-22E"
+          ]
+        },
+        {
+          "id": "B33-14E",
+          "title": "N5 nonmodular",
+          "source_line": 84,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: rhs(a∨c)∧b=b≠a.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai a≤b.",
+            "Poin bahasan": "• memakai a≤b; • lhs a∨(c∧b)=a; • rhs(a∨c)∧b=b≠a",
+            "Definisi & notasi": "M3={0,a,b,c,1} tiga incomparable atoms; N5 chain0<a<b<1 dan0<c<1.",
+            "Rumus & prosedur": "Rangka argumen: memakai a≤b. lhs a∨(c∧b)=a. rhs(a∨c)∧b=b≠a.",
+            "Contoh & latihan": "Ini juga certificate nondistributive.",
+            "Batas & asumsi": "Tidak mengklaim membuktikan forbidden-sublattice characterization umum.",
+            "Keterkaitan": "Alat: B33-11C, B33-13A; Pemakai: tidak dicatat; Orientasi: B33-14F; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-11C",
+            "B33-13A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-14F",
+          "title": "Dua counterexamples berbeda",
+          "source_line": 85,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memisahkan implication yang gagal.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membandingkan M3 modular dan N5 nonmodular.",
+            "Poin bahasan": "• membandingkan M3 modular dan N5 nonmodular; • mencatat keduanya nondistributive; • memisahkan implication yang gagal",
+            "Definisi & notasi": "M3={0,a,b,c,1} tiga incomparable atoms; N5 chain0<a<b<1 dan0<c<1.",
+            "Rumus & prosedur": "Rangka argumen: membandingkan M3 modular dan N5 nonmodular. mencatat keduanya nondistributive. memisahkan implication yang gagal.",
+            "Contoh & latihan": "Tidak menyebut semua nondistributive lattices sama M3 atau N5.",
+            "Batas & asumsi": "Tidak mengklaim membuktikan forbidden-sublattice characterization umum.",
+            "Keterkaitan": "Alat: B33-11C, B33-13A; Pemakai: tidak dicatat; Orientasi: B33-15A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-11C",
+            "B33-13A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "M3 dan N5 sebagai sertifikat",
+      "outcomes": [
+        "Pembaca mampu menyusun seluruh operations M3 dari tiga atoms incomparable.",
+        "Pembaca mampu memisahkan complement existence dari distributivity memakai M3.",
+        "Pembaca mampu membuktikan M3 modular dengan exhaustive comparable-pair cases.",
+        "Pembaca mampu menulis c∧a=c∧b=0,c∨a=c∨b=1.",
+        "Pembaca mampu memakai a≤b.",
+        "Pembaca mampu membandingkan M3 modular dan N5 nonmodular."
+      ],
+      "evidence": {
+        "source_ids": [
+          "R06-S09"
+        ],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Ideal lattice dan downsets",
+      "note": "Lattice ideal membutuhkan finite joins,downset umum belum cukup.",
+      "definition": "I nonempty downward closed,closed binary joins;↓a principal; finite lattice bottom0.",
+      "bounds": "Boolean ideals32 kasus khusus,bukan diulang sebagai Boolean quotient.",
+      "units": [
+        {
+          "id": "B33-15A",
+          "title": "Ideal principal lattice",
+          "source_line": 87,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membuktikan↓a ideal.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan principal downset tertutup finite joins.",
+            "Poin bahasan": "• x,y≤a⇒x∨y≤a; • downset closure; • membuktikan↓a ideal",
+            "Definisi & notasi": "I nonempty downward closed,closed binary joins;↓a principal; finite lattice bottom0.",
+            "Rumus & prosedur": "Rangka argumen: x,y≤a⇒x∨y≤a. downset closure. membuktikan↓a ideal.",
+            "Contoh & latihan": "Pada divisors12,↓6={1,2,3,6}.",
+            "Batas & asumsi": "Boolean ideals32 kasus khusus,bukan diulang sebagai Boolean quotient.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: B33-16A, B33-16B, B33-16C, B33-16D, B33-16E; Orientasi: B33-15B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": [
+            "B33-16A",
+            "B33-16B",
+            "B33-16C",
+            "B33-16D",
+            "B33-16E"
+          ]
+        },
+        {
+          "id": "B33-15B",
+          "title": "Downset bukan ideal",
+          "source_line": 88,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memberi counterexample.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil downset{0,a,b} di M3.",
+            "Poin bahasan": "• mengambil downset{0,a,b} di M3; • join(a,b)=1 di luar; • memberi counterexample",
+            "Definisi & notasi": "I nonempty downward closed,closed binary joins;↓a principal; finite lattice bottom0.",
+            "Rumus & prosedur": "Rangka argumen: mengambil downset{0,a,b} di M3. join(a,b)=1 di luar. memberi counterexample.",
+            "Contoh & latihan": "Jangan menyebut semua downsets sebagai ideals lattice asal.",
+            "Batas & asumsi": "Boolean ideals32 kasus khusus,bukan diulang sebagai Boolean quotient.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: tidak dicatat; Orientasi: B33-15C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-15C",
+          "title": "Generated ideal",
+          "source_line": 89,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membuktikan least ideal.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil elements≤finite joins generators.",
+            "Poin bahasan": "• mengambil elements≤finite joins generators; • menutup downward dan joins; • membuktikan least ideal",
+            "Definisi & notasi": "I nonempty downward closed,closed binary joins;↓a principal; finite lattice bottom0.",
+            "Rumus & prosedur": "Rangka argumen: mengambil elements≤finite joins generators. menutup downward dan joins. membuktikan least ideal.",
+            "Contoh & latihan": "Empty generating set di bounded lattice memberi{0}.",
+            "Batas & asumsi": "Boolean ideals32 kasus khusus,bukan diulang sebagai Boolean quotient.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: tidak dicatat; Orientasi: B33-15D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-15D",
+          "title": "Finite ideals principal",
+          "source_line": 90,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh I=↓s.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menggabungkan seluruh elements I melalui finite join.",
+            "Poin bahasan": "• menggabungkan seluruh elements I melalui finite join; • hasil s∈I; • memperoleh I=↓s",
+            "Definisi & notasi": "I nonempty downward closed,closed binary joins;↓a principal; finite lattice bottom0.",
+            "Rumus & prosedur": "Rangka argumen: menggabungkan seluruh elements I melalui finite join. hasil s∈I. memperoleh I=↓s.",
+            "Contoh & latihan": "Tidak menggeneralisasi ke infinite lattice.",
+            "Batas & asumsi": "Boolean ideals32 kasus khusus,bukan diulang sebagai Boolean quotient.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: tidak dicatat; Orientasi: B33-15E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-15E",
+          "title": "Ideal lattice operations",
+          "source_line": 91,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan union dan join.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan meet dan join di lattice ideals tanpa menyamakan join dengan union.",
+            "Poin bahasan": "• arbitrary intersections ideals memuat0 pada bounded L; • join generated union; • membedakan union dan join",
+            "Definisi & notasi": "I nonempty downward closed,closed binary joins;↓a principal; finite lattice bottom0.",
+            "Rumus & prosedur": "Rangka argumen: arbitrary intersections ideals memuat0 pada bounded L. join generated union. membedakan union dan join.",
+            "Contoh & latihan": "Untuk infinite chain N0,ideal N0 sendiri bukan principal.",
+            "Batas & asumsi": "Boolean ideals32 kasus khusus,bukan diulang sebagai Boolean quotient.",
+            "Keterkaitan": "Alat: B33-04E; Pemakai: tidak dicatat; Orientasi: B33-16A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Ideal lattice dan downsets",
+      "outcomes": [
+        "Pembaca mampu membuktikan principal downset tertutup finite joins.",
+        "Pembaca mampu mengambil downset{0,a,b} di M3.",
+        "Pembaca mampu mengambil elements≤finite joins generators.",
+        "Pembaca mampu menggabungkan seluruh elements I melalui finite join.",
+        "Pembaca mampu menentukan meet dan join di lattice ideals tanpa menyamakan join dengan union."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Join-irreducible dan join-prime",
+      "note": "Finite distributive case menghubungkan dua notions yang berbeda umum.",
+      "definition": "j≠0 join-irreducible bila j=a∨b⇒j=a atau j=b; join-prime bila j≤a∨b⇒j≤a atau j≤b.",
+      "bounds": "Finite L bounded; Boolean atom proof tetap32.",
+      "units": [
+        {
+          "id": "B33-16A",
+          "title": "Join-prime implies irreducible",
+          "source_line": 93,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: mendapat equality.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai j=a∨b.",
+            "Poin bahasan": "• memakai j=a∨b; • primeness memberi j≤a atau b; • kedua candidates≤j; • mendapat equality",
+            "Definisi & notasi": "j≠0 join-irreducible bila j=a∨b⇒j=a atau j=b; join-prime bila j≤a∨b⇒j≤a atau j≤b.",
+            "Rumus & prosedur": "Rangka argumen: memakai j=a∨b. primeness memberi j≤a atau b. kedua candidates≤j. mendapat equality.",
+            "Contoh & latihan": "Converse butuh hypotheses tambahan.",
+            "Batas & asumsi": "Finite L bounded; Boolean atom proof tetap32.",
+            "Keterkaitan": "Alat: B33-12A, B33-15A; Pemakai: tidak dicatat; Orientasi: B33-16B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12A",
+            "B33-15A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-16B",
+          "title": "Cover criterion finite",
+          "source_line": 94,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: converse via join seluruh proper elements.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan cover criterion finite join-irreducible.",
+            "Poin bahasan": "• jika j punya unique lower cover c maka proper x<j berada≤c; • j tidak join proper elements; • converse via join seluruh proper elements",
+            "Definisi & notasi": "j≠0 join-irreducible bila j=a∨b⇒j=a atau j=b; join-prime bila j≤a∨b⇒j≤a atau j≤b.",
+            "Rumus & prosedur": "Rangka argumen: jika j punya unique lower cover c maka proper x<j berada≤c. j tidak join proper elements. converse via join seluruh proper elements.",
+            "Contoh & latihan": "Join-irreducible bukan hanya atom.",
+            "Batas & asumsi": "Finite L bounded; Boolean atom proof tetap32.",
+            "Keterkaitan": "Alat: B33-12A, B33-15A; Pemakai: tidak dicatat; Orientasi: B33-16C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12A",
+            "B33-15A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-16C",
+          "title": "Decompose elements finite",
+          "source_line": 95,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: induction terminate.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai induction finite lower interval.",
+            "Poin bahasan": "• memakai induction finite lower interval; • bila x bukan irreducible atau0,pecah x=a∨b dengan a,b<x; • induction terminate",
+            "Definisi & notasi": "j≠0 join-irreducible bila j=a∨b⇒j=a atau j=b; join-prime bila j≤a∨b⇒j≤a atau j≤b.",
+            "Rumus & prosedur": "Rangka argumen: memakai induction finite lower interval. bila x bukan irreducible atau0,pecah x=a∨b dengan a,b<x. induction terminate.",
+            "Contoh & latihan": "x=0 empty join; tidak perlu distributivity.",
+            "Batas & asumsi": "Finite L bounded; Boolean atom proof tetap32.",
+            "Keterkaitan": "Alat: B33-12A, B33-15A; Pemakai: B33-17A, B33-17B, B33-17C, B33-17D, B33-17E; Orientasi: B33-16D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12A",
+            "B33-15A"
+          ],
+          "users": [
+            "B33-17A",
+            "B33-17B",
+            "B33-17C",
+            "B33-17D",
+            "B33-17E"
+          ]
+        },
+        {
+          "id": "B33-16D",
+          "title": "Distributive memberi join-prime",
+          "source_line": 96,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh prime.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan join-irreducible menjadi join-prime pada distributive lattice.",
+            "Poin bahasan": "• j≤a∨b⇒j=(j∧a)∨(j∧b); • irreducible memaksa salah satu term j; • memperoleh prime",
+            "Definisi & notasi": "j≠0 join-irreducible bila j=a∨b⇒j=a atau j=b; join-prime bila j≤a∨b⇒j≤a atau j≤b.",
+            "Rumus & prosedur": "Rangka argumen: j≤a∨b⇒j=(j∧a)∨(j∧b). irreducible memaksa salah satu term j. memperoleh prime.",
+            "Contoh & latihan": "Inilah input representasi finite distributive.",
+            "Batas & asumsi": "Finite L bounded; Boolean atom proof tetap32.",
+            "Keterkaitan": "Alat: B33-12A, B33-15A; Pemakai: B33-17A, B33-17B, B33-17C, B33-17D, B33-17E; Orientasi: B33-16E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12A",
+            "B33-15A"
+          ],
+          "users": [
+            "B33-17A",
+            "B33-17B",
+            "B33-17C",
+            "B33-17D",
+            "B33-17E"
+          ]
+        },
+        {
+          "id": "B33-16E",
+          "title": "Tandingan di M3",
+          "source_line": 97,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyimpulkan irreducible tidak selalu join-prime.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan atom a irreducible di M3.",
+            "Poin bahasan": "• membuktikan atom a irreducible di M3; • menulis a≤b∨c=1 tanpa a≤b atau a≤c; • menyimpulkan irreducible tidak selalu join-prime",
+            "Definisi & notasi": "j≠0 join-irreducible bila j=a∨b⇒j=a atau j=b; join-prime bila j≤a∨b⇒j≤a atau j≤b.",
+            "Rumus & prosedur": "Rangka argumen: membuktikan atom a irreducible di M3. menulis a≤b∨c=1 tanpa a≤b atau a≤c. menyimpulkan irreducible tidak selalu join-prime.",
+            "Contoh & latihan": "Struktur atom dan prime jangan disamakan umum.",
+            "Batas & asumsi": "Finite L bounded; Boolean atom proof tetap32.",
+            "Keterkaitan": "Alat: B33-12A, B33-15A; Pemakai: tidak dicatat; Orientasi: B33-17A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-12A",
+            "B33-15A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Join-irreducible dan join-prime",
+      "outcomes": [
+        "Pembaca mampu memakai j=a∨b.",
+        "Pembaca mampu membuktikan cover criterion finite join-irreducible.",
+        "Pembaca mampu memakai induction finite lower interval.",
+        "Pembaca mampu membuktikan join-irreducible menjadi join-prime pada distributive lattice.",
+        "Pembaca mampu membuktikan atom a irreducible di M3."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Representasi finite distributive oleh downsets",
+      "note": "Downsets di poset irreducibles berbeda dari ideals lattice asal.",
+      "definition": "J=J(L) poset join-irreducibles; O(J) semua downsets,meet∩,join∪; L finite distributive.",
+      "bounds": "Ini Birkhoff finite proof lokal,bukan Boolean classification32 atau representation infinite.",
+      "units": [
+        {
+          "id": "B33-17A",
+          "title": "Map ke downsets",
+          "source_line": 99,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai decomposition x untuk injectivity.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun embedding finite distributive lattice ke downsets irreducibles.",
+            "Poin bahasan": "• tetapkan Φ(x)={j∈J:j≤x}; • downward dalam J; • memakai decomposition x untuk injectivity",
+            "Definisi & notasi": "J=J(L) poset join-irreducibles; O(J) semua downsets,meet∩,join∪; L finite distributive.",
+            "Rumus & prosedur": "Rangka argumen: tetapkan Φ(x)={j∈J:j≤x}. downward dalam J. memakai decomposition x untuk injectivity.",
+            "Contoh & latihan": "Chain3 mempunyai J={a,1} berurutan.",
+            "Batas & asumsi": "Ini Birkhoff finite proof lokal,bukan Boolean classification32 atau representation infinite.",
+            "Keterkaitan": "Alat: B33-16C, B33-16D; Pemakai: B33-17C; Orientasi: B33-17B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-16C",
+            "B33-16D"
+          ],
+          "users": [
+            "B33-17C"
+          ]
+        },
+        {
+          "id": "B33-17B",
+          "title": "Preserve meet dan join",
+          "source_line": 100,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh lattice hom.",
+          "brief": {
+            "Tujuan": "Pembaca mampu meet criterion langsung.",
+            "Poin bahasan": "• meet criterion langsung; • join-prime memberi join union; • memperoleh lattice hom",
+            "Definisi & notasi": "J=J(L) poset join-irreducibles; O(J) semua downsets,meet∩,join∪; L finite distributive.",
+            "Rumus & prosedur": "Rangka argumen: meet criterion langsung. join-prime memberi join union. memperoleh lattice hom.",
+            "Contoh & latihan": "Di M3 join-prime gagal sehingga map tidak menjaga join.",
+            "Batas & asumsi": "Ini Birkhoff finite proof lokal,bukan Boolean classification32 atau representation infinite.",
+            "Keterkaitan": "Alat: B33-16C, B33-16D; Pemakai: B33-17C; Orientasi: B33-17C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-16C",
+            "B33-16D"
+          ],
+          "users": [
+            "B33-17C"
+          ]
+        },
+        {
+          "id": "B33-17C",
+          "title": "Surjectivity downsets",
+          "source_line": 101,
+          "note": "Join-prime finite mengubah join D menjadi downset D secara tepat; pada lattice nondistributive langkah ini gagal.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan setiap downset irreducibles adalah image suatu elemen lattice.",
+            "Poin bahasan": "• untuk D downset ambil x=∨D; • setiap j≤x berada≤salah satu d∈D oleh finite join-prime; • downward memberi j∈D",
+            "Definisi & notasi": "J=J(L) poset join-irreducibles; O(J) semua downsets,meet∩,join∪; L finite distributive.",
+            "Rumus & prosedur": "Rangka argumen: untuk D downset ambil x=∨D. setiap j≤x berada≤salah satu d∈D oleh finite join-prime. downward memberi j∈D.",
+            "Contoh & latihan": "D empty menghasilkan x=0.",
+            "Batas & asumsi": "Ini Birkhoff finite proof lokal,bukan Boolean classification32 atau representation infinite.",
+            "Keterkaitan": "Alat: B33-16C, B33-16D, B33-17A, B33-17B; Pemakai: tidak dicatat; Orientasi: B33-17D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-16C",
+            "B33-16D",
+            "B33-17A",
+            "B33-17B"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-17D",
+          "title": "Isomorphism dan ukuran contoh",
+          "source_line": 102,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: merekonstruksi chain3.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menggabungkan inverse maps.",
+            "Poin bahasan": "• menggabungkan inverse maps; • menghitung downsets chain2 sebanyak3; • merekonstruksi chain3",
+            "Definisi & notasi": "J=J(L) poset join-irreducibles; O(J) semua downsets,meet∩,join∪; L finite distributive.",
+            "Rumus & prosedur": "Rangka argumen: menggabungkan inverse maps. menghitung downsets chain2 sebanyak3. merekonstruksi chain3.",
+            "Contoh & latihan": "Distributive lattice finite tidak harus ukuran power2.",
+            "Batas & asumsi": "Ini Birkhoff finite proof lokal,bukan Boolean classification32 atau representation infinite.",
+            "Keterkaitan": "Alat: B33-16C, B33-16D; Pemakai: B33-22A, B33-22B, B33-22C, B33-22D, B33-22E; Orientasi: B33-17E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-16C",
+            "B33-16D"
+          ],
+          "users": [
+            "B33-22A",
+            "B33-22B",
+            "B33-22C",
+            "B33-22D",
+            "B33-22E"
+          ]
+        },
+        {
+          "id": "B33-17E",
+          "title": "Boolean sebagai kasus khusus",
+          "source_line": 103,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: merujuk equivalence Boolean32 untuk kesimpulan complement.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengidentifikasi antichain irreducibles sebagai kasus powerset.",
+            "Poin bahasan": "• jika J antichain maka setiap subset downset; • O(J)=P(J); • merujuk equivalence Boolean32 untuk kesimpulan complement",
+            "Definisi & notasi": "J=J(L) poset join-irreducibles; O(J) semua downsets,meet∩,join∪; L finite distributive.",
+            "Rumus & prosedur": "Rangka argumen: jika J antichain maka setiap subset downset. O(J)=P(J). merujuk equivalence Boolean32 untuk kesimpulan complement.",
+            "Contoh & latihan": "Tidak membuktikan ulang classification Boolean finite.",
+            "Batas & asumsi": "Ini Birkhoff finite proof lokal,bukan Boolean classification32 atau representation infinite.",
+            "Keterkaitan": "Alat: B32-12E, B33-16C, B33-16D; Pemakai: tidak dicatat; Orientasi: B33-18A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B32-12E",
+            "B33-16C",
+            "B33-16D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Representasi finite distributive oleh downsets",
+      "outcomes": [
+        "Pembaca mampu membangun embedding finite distributive lattice ke downsets irreducibles.",
+        "Pembaca mampu meet criterion langsung.",
+        "Pembaca mampu membuktikan setiap downset irreducibles adalah image suatu elemen lattice.",
+        "Pembaca mampu menggabungkan inverse maps.",
+        "Pembaca mampu mengidentifikasi antichain irreducibles sebagai kasus powerset."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Complete lattice dan arbitrary bounds",
+      "note": "Complete berarti semua subsets,bukan sekadar bounded.",
+      "definition": "L complete bila sup S dan inf S ada untuk setiap S⊆L,termasuk kosong.",
+      "bounds": "Set-sized orders saja; tanpa ordinal/kardinal course.",
+      "units": [
+        {
+          "id": "B33-18A",
+          "title": "Finite lattice complete",
+          "source_line": 105,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: dual gives all infima.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan finite nonempty lattice complete termasuk empty bounds.",
+            "Poin bahasan": "• finite subset join ditentukan associativity; • empty join bottom finite L; • dual gives all infima",
+            "Definisi & notasi": "L complete bila sup S dan inf S ada untuk setiap S⊆L,termasuk kosong.",
+            "Rumus & prosedur": "Rangka argumen: finite subset join ditentukan associativity. empty join bottom finite L. dual gives all infima.",
+            "Contoh & latihan": "Finite nonempty lattice selalu bounded complete.",
+            "Batas & asumsi": "Set-sized orders saja; tanpa ordinal/kardinal course.",
+            "Keterkaitan": "Alat: B33-02D, B33-11A; Pemakai: tidak dicatat; Orientasi: B33-18B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02D",
+            "B33-11A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-18B",
+          "title": "Powerset complete",
+          "source_line": 106,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: empty intersection universe.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan powerset memiliki arbitrary meets dan joins.",
+            "Poin bahasan": "• union arbitrary family least upper; • intersection arbitrary family greatest lower; • empty intersection universe",
+            "Definisi & notasi": "L complete bila sup S dan inf S ada untuk setiap S⊆L,termasuk kosong.",
+            "Rumus & prosedur": "Rangka argumen: union arbitrary family least upper. intersection arbitrary family greatest lower. empty intersection universe.",
+            "Contoh & latihan": "Ini struktur order,bukan logical normal forms.",
+            "Batas & asumsi": "Set-sized orders saja; tanpa ordinal/kardinal course.",
+            "Keterkaitan": "Alat: B33-02D, B33-11A; Pemakai: tidak dicatat; Orientasi: B33-18C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02D",
+            "B33-11A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-18C",
+          "title": "Bounded tetapi tidak complete",
+          "source_line": 107,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tidak ada least rational upper.",
+          "brief": {
+            "Tujuan": "Pembaca mampu mengambil Q∩[0,1],S={q:q²<1/2}.",
+            "Poin bahasan": "• mengambil Q∩[0,1],S={q:q²<1/2}; • supremum real irrational; • tidak ada least rational upper",
+            "Definisi & notasi": "L complete bila sup S dan inf S ada untuk setiap S⊆L,termasuk kosong.",
+            "Rumus & prosedur": "Rangka argumen: mengambil Q∩[0,1],S={q:q²<1/2}. supremum real irrational. tidak ada least rational upper.",
+            "Contoh & latihan": "Memakai density Q dan irrationality√2 sebagai bekal,bukan analisis baru.",
+            "Batas & asumsi": "Set-sized orders saja; tanpa ordinal/kardinal course.",
+            "Keterkaitan": "Alat: B33-02D, B33-11A; Pemakai: tidak dicatat; Orientasi: B33-18D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02D",
+            "B33-11A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-18D",
+          "title": "Sup semua memberi inf",
+          "source_line": 108,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: kosong menangani top.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun arbitrary infimum dari existence seluruh suprema.",
+            "Poin bahasan": "• definisikan inf S=sup lowerbounds(S); • periksa lower dan greatest; • kosong menangani top",
+            "Definisi & notasi": "L complete bila sup S dan inf S ada untuk setiap S⊆L,termasuk kosong.",
+            "Rumus & prosedur": "Rangka argumen: definisikan inf S=sup lowerbounds(S). periksa lower dan greatest. kosong menangani top.",
+            "Contoh & latihan": "Existence semua sups sudah cukup complete.",
+            "Batas & asumsi": "Set-sized orders saja; tanpa ordinal/kardinal course.",
+            "Keterkaitan": "Alat: B33-02D, B33-11A; Pemakai: B33-19A, B33-19B, B33-19C, B33-19D, B33-19E, B33-20A, B33-20B, B33-20C, B33-20D, B33-20E, B33-21A, B33-21B, B33-21C, B33-21D, B33-21E; Orientasi: B33-18E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02D",
+            "B33-11A"
+          ],
+          "users": [
+            "B33-19A",
+            "B33-19B",
+            "B33-19C",
+            "B33-19D",
+            "B33-19E",
+            "B33-20A",
+            "B33-20B",
+            "B33-20C",
+            "B33-20D",
+            "B33-20E",
+            "B33-21A",
+            "B33-21B",
+            "B33-21C",
+            "B33-21D",
+            "B33-21E"
+          ]
+        },
+        {
+          "id": "B33-18E",
+          "title": "Lattice infinite tanpa bounds",
+          "source_line": 109,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: bukan complete.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membedakan binary lattice infinite dari complete lattice.",
+            "Poin bahasan": "• Z dengan min/max memiliki semua binary operations; • tidak punya sup Z; • bukan complete",
+            "Definisi & notasi": "L complete bila sup S dan inf S ada untuk setiap S⊆L,termasuk kosong.",
+            "Rumus & prosedur": "Rangka argumen: Z dengan min/max memiliki semua binary operations. tidak punya sup Z. bukan complete.",
+            "Contoh & latihan": "Tidak menyamakan finite pair completeness dengan arbitrary completeness.",
+            "Batas & asumsi": "Set-sized orders saja; tanpa ordinal/kardinal course.",
+            "Keterkaitan": "Alat: B33-02D, B33-11A; Pemakai: tidak dicatat; Orientasi: B33-19A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-02D",
+            "B33-11A"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Complete lattice dan arbitrary bounds",
+      "outcomes": [
+        "Pembaca mampu membuktikan finite nonempty lattice complete termasuk empty bounds.",
+        "Pembaca mampu membuktikan powerset memiliki arbitrary meets dan joins.",
+        "Pembaca mampu mengambil Q∩[0,1],S={q:q²<1/2}.",
+        "Pembaca mampu membangun arbitrary infimum dari existence seluruh suprema.",
+        "Pembaca mampu membedakan binary lattice infinite dari complete lattice."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Closure operator dan fixed elements",
+      "note": "Closed elements complete dengan join yang mungkin berubah.",
+      "definition": "c:L→L monotone,extensive x≤cx,idempotent c²=c; L complete.",
+      "bounds": "Closed subposet belum tentu sublattice dengan inherited join.",
+      "units": [
+        {
+          "id": "B33-19A",
+          "title": "Uji tiga conditions closure",
+          "source_line": 111,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai finite powerset.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa monotonicity,extensive,idempotence terpisah.",
+            "Poin bahasan": "• memeriksa monotonicity,extensive,idempotence terpisah; • memberi failure witness; • memakai finite powerset",
+            "Definisi & notasi": "c:L→L monotone,extensive x≤cx,idempotent c²=c; L complete.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa monotonicity,extensive,idempotence terpisah. memberi failure witness. memakai finite powerset.",
+            "Contoh & latihan": "Saturation oleh equivalence relation contoh closure.",
+            "Batas & asumsi": "Closed subposet belum tentu sublattice dengan inherited join.",
+            "Keterkaitan": "Alat: B33-18D; Pemakai: tidak dicatat; Orientasi: B33-19B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-19B",
+          "title": "Fixed elements closed meets",
+          "source_line": 112,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: all meet fixed.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan fixed elements closure operator tertutup arbitrary meets.",
+            "Poin bahasan": "• untuk family closed xi,c(∧xi)≤cxi=xi; • extensive memberi reverse bound; • all meet fixed",
+            "Definisi & notasi": "c:L→L monotone,extensive x≤cx,idempotent c²=c; L complete.",
+            "Rumus & prosedur": "Rangka argumen: untuk family closed xi,c(∧xi)≤cxi=xi. extensive memberi reverse bound. all meet fixed.",
+            "Contoh & latihan": "Empty meet top juga fixed.",
+            "Batas & asumsi": "Closed subposet belum tentu sublattice dengan inherited join.",
+            "Keterkaitan": "Alat: B33-18D; Pemakai: tidak dicatat; Orientasi: B33-19C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-19C",
+          "title": "Join closed elements",
+          "source_line": 113,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan ordinary join.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menentukan join pada closed subposet sebagai closure ordinary join.",
+            "Poin bahasan": "• tetapkan join_c xi=c(∨xi); • closed dan least upper among closed; • membedakan ordinary join",
+            "Definisi & notasi": "c:L→L monotone,extensive x≤cx,idempotent c²=c; L complete.",
+            "Rumus & prosedur": "Rangka argumen: tetapkan join_c xi=c(∨xi). closed dan least upper among closed. membedakan ordinary join.",
+            "Contoh & latihan": "Subspace closure span:union dua lines belum subspace.",
+            "Batas & asumsi": "Closed subposet belum tentu sublattice dengan inherited join.",
+            "Keterkaitan": "Alat: B33-18D; Pemakai: tidak dicatat; Orientasi: B33-19D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-19D",
+          "title": "Closed-set reconstruction",
+          "source_line": 114,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: fixed family sama.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun closure operator dari intersection-closed family termasuk top.",
+            "Poin bahasan": "• dari family closed under arbitrary intersections termasuk top,tetapkan c(x)=meet closed supersets; • cek conditions; • fixed family sama",
+            "Definisi & notasi": "c:L→L monotone,extensive x≤cx,idempotent c²=c; L complete.",
+            "Rumus & prosedur": "Rangka argumen: dari family closed under arbitrary intersections termasuk top,tetapkan c(x)=meet closed supersets. cek conditions. fixed family sama.",
+            "Contoh & latihan": "Moore family finite sebagai model,tanpa topology axioms.",
+            "Batas & asumsi": "Closed subposet belum tentu sublattice dengan inherited join.",
+            "Keterkaitan": "Alat: B33-18D; Pemakai: tidak dicatat; Orientasi: B33-19E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-19E",
+          "title": "Image versus fixed",
+          "source_line": 115,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh induced complete lattice.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan image closure operator sama dengan fixed elements.",
+            "Poin bahasan": "• c²=c memberi image⊆fixed; • fixed x=cx memberi reverse; • identify image; • memperoleh induced complete lattice",
+            "Definisi & notasi": "c:L→L monotone,extensive x≤cx,idempotent c²=c; L complete.",
+            "Rumus & prosedur": "Rangka argumen: c²=c memberi image⊆fixed. fixed x=cx memberi reverse. identify image. memperoleh induced complete lattice.",
+            "Contoh & latihan": "Projection-like idempotence bukan linear projection umum.",
+            "Batas & asumsi": "Closed subposet belum tentu sublattice dengan inherited join.",
+            "Keterkaitan": "Alat: B33-18D; Pemakai: tidak dicatat; Orientasi: B33-20A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-18D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Closure operator dan fixed elements",
+      "outcomes": [
+        "Pembaca mampu memeriksa monotonicity,extensive,idempotence terpisah.",
+        "Pembaca mampu membuktikan fixed elements closure operator tertutup arbitrary meets.",
+        "Pembaca mampu menentukan join pada closed subposet sebagai closure ordinary join.",
+        "Pembaca mampu membangun closure operator dari intersection-closed family termasuk top.",
+        "Pembaca mampu membuktikan image closure operator sama dengan fixed elements."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Galois connection order",
+      "note": "Adjunction order memberi closure,bukan teori Galois field Buku21.",
+      "definition": "f:P→Q,g:Q→P monotone,f(x)≤y iff x≤g(y); unit x≤gf(x),counit fg(y)≤y.",
+      "bounds": "Galois connection monotone convention,bukan antitone convention yang dicampur.",
+      "units": [
+        {
+          "id": "B33-20A",
+          "title": "Membuktikan adjunction",
+          "source_line": 117,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh unit dan counit.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memeriksa dua implications untuk arbitrary x,y.",
+            "Poin bahasan": "• memeriksa dua implications untuk arbitrary x,y; • menulis domains; • memperoleh unit dan counit",
+            "Definisi & notasi": "f:P→Q,g:Q→P monotone,f(x)≤y iff x≤g(y); unit x≤gf(x),counit fg(y)≤y.",
+            "Rumus & prosedur": "Rangka argumen: memeriksa dua implications untuk arbitrary x,y. menulis domains. memperoleh unit dan counit.",
+            "Contoh & latihan": "Direct image u_!:P(X)→P(Y) left adjoint inverse image u⁻¹.",
+            "Batas & asumsi": "Galois connection monotone convention,bukan antitone convention yang dicampur.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: tidak dicatat; Orientasi: B33-20B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-20B",
+          "title": "Left preserves joins",
+          "source_line": 118,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: menyatakan existing bounds.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan left adjoint menjaga joins dengan universal property.",
+            "Poin bahasan": "• f(sup xi)≤y iff semua fxi≤y; • universal property memberi f(sup)=sup fxi; • menyatakan existing bounds",
+            "Definisi & notasi": "f:P→Q,g:Q→P monotone,f(x)≤y iff x≤g(y); unit x≤gf(x),counit fg(y)≤y.",
+            "Rumus & prosedur": "Rangka argumen: f(sup xi)≤y iff semua fxi≤y. universal property memberi f(sup)=sup fxi. menyatakan existing bounds.",
+            "Contoh & latihan": "Right adjoint dual preserves meets.",
+            "Batas & asumsi": "Galois connection monotone convention,bukan antitone convention yang dicampur.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: tidak dicatat; Orientasi: B33-20C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-20C",
+          "title": "Composite gf closure",
+          "source_line": 119,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memperoleh closure.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan composite gf closure dan fg interior.",
+            "Poin bahasan": "• unit memberi extensive; • maps monotone; • counit dan unit memberi gfgf=gf; • memperoleh closure",
+            "Definisi & notasi": "f:P→Q,g:Q→P monotone,f(x)≤y iff x≤g(y); unit x≤gf(x),counit fg(y)≤y.",
+            "Rumus & prosedur": "Rangka argumen: unit memberi extensive. maps monotone. counit dan unit memberi gfgf=gf. memperoleh closure.",
+            "Contoh & latihan": "fg interior contractive,idempotent.",
+            "Batas & asumsi": "Galois connection monotone convention,bukan antitone convention yang dicampur.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: tidak dicatat; Orientasi: B33-20D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-20D",
+          "title": "Image-preimage saturation",
+          "source_line": 120,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: fixed sets saturated.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung closure saturation dari image-preimage set map.",
+            "Poin bahasan": "• untuk set map u:X→Y,c(A)=u⁻¹(u(A)); • fibers union description; • fixed sets saturated",
+            "Definisi & notasi": "f:P→Q,g:Q→P monotone,f(x)≤y iff x≤g(y); unit x≤gf(x),counit fg(y)≤y.",
+            "Rumus & prosedur": "Rangka argumen: untuk set map u:X→Y,c(A)=u⁻¹(u(A)). fibers union description. fixed sets saturated.",
+            "Contoh & latihan": "u(a)=u(b) memaksa a,b muncul bersama pada closed subset.",
+            "Batas & asumsi": "Galois connection monotone convention,bukan antitone convention yang dicampur.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: tidak dicatat; Orientasi: B33-20E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-20E",
+          "title": "Adjoint uniqueness",
+          "source_line": 121,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memakai antisymmetry.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan uniqueness right adjoint pada orders tetap.",
+            "Poin bahasan": "• bila g,g′ right adjoints f,maka x≤gy iff x≤g′y untuk semua x; • choose x=gy dan g′y; • memakai antisymmetry",
+            "Definisi & notasi": "f:P→Q,g:Q→P monotone,f(x)≤y iff x≤g(y); unit x≤gf(x),counit fg(y)≤y.",
+            "Rumus & prosedur": "Rangka argumen: bila g,g′ right adjoints f,maka x≤gy iff x≤g′y untuk semua x. choose x=gy dan g′y. memakai antisymmetry.",
+            "Contoh & latihan": "Right adjoint unique on given orders.",
+            "Batas & asumsi": "Galois connection monotone convention,bukan antitone convention yang dicampur.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: tidak dicatat; Orientasi: B33-21A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Galois connection order",
+      "outcomes": [
+        "Pembaca mampu memeriksa dua implications untuk arbitrary x,y.",
+        "Pembaca mampu membuktikan left adjoint menjaga joins dengan universal property.",
+        "Pembaca mampu membuktikan composite gf closure dan fg interior.",
+        "Pembaca mampu menghitung closure saturation dari image-preimage set map.",
+        "Pembaca mampu membuktikan uniqueness right adjoint pada orders tetap."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Fixed point monotone pada complete lattice",
+      "note": "Tarski existence tidak memerlukan continuity atau numerical contraction.",
+      "definition": "f:L→L monotone,L complete; P={x:f(x)≤x},μ=∧P; Q={x:x≤f(x)}.",
+      "bounds": "Iterasi finite hanya finite L; tidak memakai transfinite iteration.",
+      "units": [
+        {
+          "id": "B33-21A",
+          "title": "Prefixed set nonempty",
+          "source_line": 123,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: conclude fμ≤μ.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan infimum prefixed elements tetap prefixed.",
+            "Poin bahasan": "• top selalu di P; • inf P ada; • memakai monotonicity fμ≤fp≤p; • conclude fμ≤μ",
+            "Definisi & notasi": "f:L→L monotone,L complete; P={x:f(x)≤x},μ=∧P; Q={x:x≤f(x)}.",
+            "Rumus & prosedur": "Rangka argumen: top selalu di P. inf P ada. memakai monotonicity fμ≤fp≤p. conclude fμ≤μ.",
+            "Contoh & latihan": "Ini pertama kali memperlihatkan μ prefixed.",
+            "Batas & asumsi": "Iterasi finite hanya finite L; tidak memakai transfinite iteration.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: B33-21B; Orientasi: B33-21B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": [
+            "B33-21B"
+          ]
+        },
+        {
+          "id": "B33-21B",
+          "title": "Least fixed point proof",
+          "source_line": 124,
+          "note": "Infimum prefixed elements perlu dibuktikan fixed dengan dua inequalities,tidak langsung disamakan dengan fixed point.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan least fixed point dari dua inequalities pada infimum prefixed elements.",
+            "Poin bahasan": "• monotonicity dari fμ≤μ memberi f(fμ)≤fμ; • jadi fμ∈P; • μ≤fμ; • memperoleh equality",
+            "Definisi & notasi": "f:L→L monotone,L complete; P={x:f(x)≤x},μ=∧P; Q={x:x≤f(x)}.",
+            "Rumus & prosedur": "Rangka argumen: monotonicity dari fμ≤μ memberi f(fμ)≤fμ. jadi fμ∈P. μ≤fμ. memperoleh equality.",
+            "Contoh & latihan": "Setiap fixed point termasuk P sehingga μ least fixed.",
+            "Batas & asumsi": "Iterasi finite hanya finite L; tidak memakai transfinite iteration.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D, B33-21A; Pemakai: tidak dicatat; Orientasi: B33-21C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D",
+            "B33-21A"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-21C",
+          "title": "Greatest fixed point dual",
+          "source_line": 125,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: setiap fixed≤ν.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memakai ν=∨Q.",
+            "Poin bahasan": "• memakai ν=∨Q; • membalik proof; • memperoleh fν=ν; • setiap fixed≤ν",
+            "Definisi & notasi": "f:L→L monotone,L complete; P={x:f(x)≤x},μ=∧P; Q={x:x≤f(x)}.",
+            "Rumus & prosedur": "Rangka argumen: memakai ν=∨Q. membalik proof. memperoleh fν=ν. setiap fixed≤ν.",
+            "Contoh & latihan": "Bottom menjamin Q nonempty.",
+            "Batas & asumsi": "Iterasi finite hanya finite L; tidak memakai transfinite iteration.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: tidak dicatat; Orientasi: B33-21D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-21D",
+          "title": "Finite monotone iteration",
+          "source_line": 126,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: finite forces stabilization fixed least.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membuktikan finite monotone iteration dari bottom mencapai least fixed point.",
+            "Poin bahasan": "• mulai x0=bottom,x_(n+1)=f(xn); • induction sequence increasing; • finite forces stabilization fixed least",
+            "Definisi & notasi": "f:L→L monotone,L complete; P={x:f(x)≤x},μ=∧P; Q={x:x≤f(x)}.",
+            "Rumus & prosedur": "Rangka argumen: mulai x0=bottom,x_(n+1)=f(xn). induction sequence increasing. finite forces stabilization fixed least.",
+            "Contoh & latihan": "Tidak mengklaim arbitrary infinite monotone map stabilizes padaω.",
+            "Batas & asumsi": "Iterasi finite hanya finite L; tidak memakai transfinite iteration.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: B33-22A, B33-22B, B33-22C, B33-22D, B33-22E; Orientasi: B33-21E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": [
+            "B33-22A",
+            "B33-22B",
+            "B33-22C",
+            "B33-22D",
+            "B33-22E"
+          ]
+        },
+        {
+          "id": "B33-21E",
+          "title": "Fixed points tidak semua prefixed",
+          "source_line": 127,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: memisahkan sets.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memberi monotone f pada chain3 dengan f(0)=0,f(a)=0,f(1)=1.",
+            "Poin bahasan": "• memberi monotone f pada chain3 dengan f(0)=0,f(a)=0,f(1)=1; • a prefixed tetapi bukan fixed; • memisahkan sets",
+            "Definisi & notasi": "f:L→L monotone,L complete; P={x:f(x)≤x},μ=∧P; Q={x:x≤f(x)}.",
+            "Rumus & prosedur": "Rangka argumen: memberi monotone f pada chain3 dengan f(0)=0,f(a)=0,f(1)=1. a prefixed tetapi bukan fixed. memisahkan sets.",
+            "Contoh & latihan": "Least fixed0,greatest1.",
+            "Batas & asumsi": "Iterasi finite hanya finite L; tidak memakai transfinite iteration.",
+            "Keterkaitan": "Alat: B33-04E, B33-18D; Pemakai: tidak dicatat; Orientasi: B33-22A; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-04E",
+            "B33-18D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Fixed point monotone pada complete lattice",
+      "outcomes": [
+        "Pembaca mampu membuktikan infimum prefixed elements tetap prefixed.",
+        "Pembaca mampu membuktikan least fixed point dari dua inequalities pada infimum prefixed elements.",
+        "Pembaca mampu memakai ν=∨Q.",
+        "Pembaca mampu membuktikan finite monotone iteration dari bottom mencapai least fixed point.",
+        "Pembaca mampu memberi monotone f pada chain3 dengan f(0)=0,f(a)=0,f(1)=1."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    },
+    {
+      "title": "Dossier kisi,sertifikat dan batas",
+      "note": "Counterexamples dan universal proofs tidak saling menggantikan.",
+      "definition": "D12 divisors12,M3,N5,chains dan powersets memakai order eksplisit.",
+      "bounds": "Tidak membuka Boolean ring32,logic normal forms,ordinal/kardinal atau crypto lattices37.",
+      "units": [
+        {
+          "id": "B33-22A",
+          "title": "Dossier divisor12",
+          "source_line": 129,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: cocokkan gcd/lcm dan prime exponents.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menyusun sertifikat distributive divisor lattice12.",
+            "Poin bahasan": "• bangun relation divisibility; • compute semua meets/joins; • cocokkan gcd/lcm dan prime exponents",
+            "Definisi & notasi": "D12 divisors12,M3,N5,chains dan powersets memakai order eksplisit.",
+            "Rumus & prosedur": "Rangka argumen: bangun relation divisibility. compute semua meets/joins. cocokkan gcd/lcm dan prime exponents.",
+            "Contoh & latihan": "D12≅chain3×chain2 sehingga distributive.",
+            "Batas & asumsi": "Tidak membuka Boolean ring32,logic normal forms,ordinal/kardinal atau crypto lattices37.",
+            "Keterkaitan": "Alat: B33-14C, B33-14D, B33-17D, B33-21D; Pemakai: tidak dicatat; Orientasi: B33-22B; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-14C",
+            "B33-14D",
+            "B33-17D",
+            "B33-21D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-22B",
+          "title": "Dossier tiga sifat",
+          "source_line": 130,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: nyatakan positive universal case.",
+          "brief": {
+            "Tujuan": "Pembaca mampu memisahkan tiga sifat lattice melalui chain3,M3 dan N5.",
+            "Poin bahasan": "• bandingkan chain3,M3,N5; • berikan witness complement/distributivity/modularity; • nyatakan positive universal case",
+            "Definisi & notasi": "D12 divisors12,M3,N5,chains dan powersets memakai order eksplisit.",
+            "Rumus & prosedur": "Rangka argumen: bandingkan chain3,M3,N5. berikan witness complement/distributivity/modularity. nyatakan positive universal case.",
+            "Contoh & latihan": "Chain3 distributive noncomplemented,M3 modular complemented nonD,N5 nonmodular.",
+            "Batas & asumsi": "Tidak membuka Boolean ring32,logic normal forms,ordinal/kardinal atau crypto lattices37.",
+            "Keterkaitan": "Alat: B33-14C, B33-14D, B33-17D, B33-21D; Pemakai: tidak dicatat; Orientasi: B33-22C; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-14C",
+            "B33-14D",
+            "B33-17D",
+            "B33-21D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-22C",
+          "title": "Dossier congruence quotient",
+          "source_line": 131,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: buktikan first iso map.",
+          "brief": {
+            "Tujuan": "Pembaca mampu membangun quotient congruence chain3 dan menguji nonconvex partition.",
+            "Poin bahasan": "• collapse interval chain3; • hitung classes dan operasi; • buktikan first iso map",
+            "Definisi & notasi": "D12 divisors12,M3,N5,chains dan powersets memakai order eksplisit.",
+            "Rumus & prosedur": "Rangka argumen: collapse interval chain3. hitung classes dan operasi. buktikan first iso map.",
+            "Contoh & latihan": "Nonconvex partition harus ditolak sebelum quotient.",
+            "Batas & asumsi": "Tidak membuka Boolean ring32,logic normal forms,ordinal/kardinal atau crypto lattices37.",
+            "Keterkaitan": "Alat: B33-14C, B33-14D, B33-17D, B33-21D; Pemakai: tidak dicatat; Orientasi: B33-22D; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-14C",
+            "B33-14D",
+            "B33-17D",
+            "B33-21D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-22D",
+          "title": "Dossier representasi finite",
+          "source_line": 132,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: membedakan dari Boolean powerset classification.",
+          "brief": {
+            "Tujuan": "Pembaca mampu menghitung J(chain3)={a,1} dengan a<1.",
+            "Poin bahasan": "• menghitung J(chain3)={a,1} dengan a<1; • menulis tiga downsets dan inverse join; • membedakan dari Boolean powerset classification",
+            "Definisi & notasi": "D12 divisors12,M3,N5,chains dan powersets memakai order eksplisit.",
+            "Rumus & prosedur": "Rangka argumen: menghitung J(chain3)={a,1} dengan a<1. menulis tiga downsets dan inverse join. membedakan dari Boolean powerset classification.",
+            "Contoh & latihan": "J berurutan menghasilkan3 downsets,bukan4.",
+            "Batas & asumsi": "Tidak membuka Boolean ring32,logic normal forms,ordinal/kardinal atau crypto lattices37.",
+            "Keterkaitan": "Alat: B33-14C, B33-14D, B33-17D, B33-21D; Pemakai: tidak dicatat; Orientasi: B33-22E; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-14C",
+            "B33-14D",
+            "B33-17D",
+            "B33-21D"
+          ],
+          "users": []
+        },
+        {
+          "id": "B33-22E",
+          "title": "Peta pemilik teori kisi",
+          "source_line": 133,
+          "note": "Langkah akhir yang perlu dipertanggungjawabkan: tandai lattice kripto berbeda.",
+          "brief": {
+            "Tujuan": "Pembaca mampu merujuk Boolean equivalence32 dan group sublattices sebagai examples saja.",
+            "Poin bahasan": "• merujuk Boolean equivalence32 dan group sublattices sebagai examples saja; • membatasi Galois connection sebagai order; • tandai lattice kripto berbeda",
+            "Definisi & notasi": "D12 divisors12,M3,N5,chains dan powersets memakai order eksplisit.",
+            "Rumus & prosedur": "Rangka argumen: merujuk Boolean equivalence32 dan group sublattices sebagai examples saja. membatasi Galois connection sebagai order. tandai lattice kripto berbeda.",
+            "Contoh & latihan": "Tidak menyamakan order lattice dengan discrete additive lattice Buku37.",
+            "Batas & asumsi": "Tidak membuka Boolean ring32,logic normal forms,ordinal/kardinal atau crypto lattices37.",
+            "Keterkaitan": "Alat: B33-14C, B33-14D, B33-17D, B33-21D; Pemakai: tidak dicatat; Orientasi: pemilik topik Buku34–38 sesuai batas; Catatan: bekal Bab dan tautan kritis,tidak mengklaim semua lemma prerequisite telah terdaftar"
+          },
+          "tools": [
+            "B33-14C",
+            "B33-14D",
+            "B33-17D",
+            "B33-21D"
+          ],
+          "users": []
+        }
+      ],
+      "focus": "Dossier kisi,sertifikat dan batas",
+      "outcomes": [
+        "Pembaca mampu menyusun sertifikat distributive divisor lattice12.",
+        "Pembaca mampu memisahkan tiga sifat lattice melalui chain3,M3 dan N5.",
+        "Pembaca mampu membangun quotient congruence chain3 dan menguji nonconvex partition.",
+        "Pembaca mampu menghitung J(chain3)={a,1} dengan a<1.",
+        "Pembaca mampu merujuk Boolean equivalence32 dan group sublattices sebagai examples saja."
+      ],
+      "evidence": {
+        "source_ids": [],
+        "local_proof": "penutupan_celah_bukti_r06_29_33.md §6",
+        "scope": "Source IDs only selected definitions/statements/proofs per ledger read scope,not proof of every claim in Bab. Remaining arguments authored locally from preceding results and declared prerequisites."
+      }
+    }
+  ]
+}
