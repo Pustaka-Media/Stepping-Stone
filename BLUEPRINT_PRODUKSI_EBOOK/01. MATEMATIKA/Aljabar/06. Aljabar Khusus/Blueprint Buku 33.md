@@ -1166,7 +1166,7 @@
 - **Rumus & prosedur:** 1) a∧b=a∧c=0 dan a∨b=a∨c=1, memberi two complements. 2) a∧(b∨c)=a sementara(a∧b)∨(a∧c)=0, menolak distributivity.
 - **Contoh & latihan:** Semua elements M3 complemented. Pada M3 distinct atoms always meet0/join1, sehingga semua complemented dan modular via comparable-case split. Pada N5, 0<a<b<1, c incomparable chain, modular lhs a∨(c∧b)=a tetapi rhs b. Labels tidak dipertukarkan.
 - **Batas & asumsi:** Hanya M3 di unit ini; semua atoms pairwise incomparable.
-- **Keterkaitan:** Alat: B32-03E, B33-11C, B33-13A, B33-14A; Pemakai: B33-14C, B33-14F; Orientasi: Pemeriksaan Bab pada B33-14F; Catatan: Titik verifikasi Bab: Compute(a∨c)∧b=1∧b=b≠a, sehingga nonmodular dan karenanya nonD.
+- **Keterkaitan:** Alat: B33-11C, B33-13A, B33-14A; Pemakai: B33-14C, B33-14F; Orientasi: Pemeriksaan Bab pada B33-14F; Catatan: Titik verifikasi Bab: Compute(a∨c)∧b=1∧b=b≠a, sehingga nonmodular dan karenanya nonD.
 
 </details>
 

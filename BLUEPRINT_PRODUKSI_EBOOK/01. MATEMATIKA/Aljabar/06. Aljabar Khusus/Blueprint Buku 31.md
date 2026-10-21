@@ -367,7 +367,7 @@
 - **Rumus & prosedur:** 1) Product TgTh=(ρgρh)⊗ (σgσh). 2) Homomorphism laws faktor memberi Tgh dan T1=I, sehingga tensor action well-defined.
 - **Contoh & latihan:** Sign⊗sign S3 menjadi trivial. Tensor sign⊗sign S3 trivial karena (−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
 - **Batas & asumsi:** G finite; V, W finite-dimensional atas C; aksi g pada tensor adalah product operator.
-- **Keterkaitan:** Alat: B29-06C, B29-08B, B30-16E, B31-04A; Pemakai: B31-05B, B31-05C, B31-05D; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B29-06A, B31-04A; Pemakai: B31-05B, B31-05C, B31-05D; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -383,7 +383,7 @@
 - **Rumus & prosedur:** 1) Compute g·(h·A)=σgσhAρ(h⁻¹)ρ(g⁻¹). 2) Product menjadi σ(gh)Aρ((gh)⁻¹); fixed A tepat intertwiner.
 - **Contoh & latihan:** HomG(V, W) adalah fixed vectors Hom. Tensor sign⊗sign S3 trivial karena (−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
 - **Batas & asumsi:** G finite; V, W complex finite-dimensional; Hom action memerlukan inverse ρ(g⁻¹).
-- **Keterkaitan:** Alat: B29-08B, B31-04A, B31-05A; Pemakai: B31-05C, B31-05E, B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B31-04A, B31-05A; Pemakai: B31-05C, B31-05E, B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -399,7 +399,7 @@
 - **Rumus & prosedur:** 1) Untukφ⊗w, apply dual-tensor action menghasilkan (φ∘ρ(g⁻¹))⊗σgw. 2) Φ mengubahnya ke σgΦ(φ⊗w)ρ(g⁻¹), sehingga isomorphism G-equivariant.
 - **Contoh & latihan:** Domain V finite-dimensional. Tensor sign⊗sign S3 trivial karena (−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
 - **Batas & asumsi:** G finite; V finite-dimensional untuk tensor-Hom onto; W complex finite-dimensional; aksi dual grup menggunakan inverse.
-- **Keterkaitan:** Alat: B29-08B, B29-08E, B31-04A, B31-05A, B31-05B; Pemakai: B31-05E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B29-08B, B31-04A, B31-05A, B31-05B; Pemakai: B31-05E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -415,7 +415,7 @@
 - **Rumus & prosedur:** 1) Nonzero vector sign tidak fixed transposition, jadi V^G=W^G=0. 2) Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 - **Contoh & latihan:** Sign mempunyai fixed0, tetapi sign⊗sign fixed line.
 - **Batas & asumsi:** G=S3; V=W=sign complex satu dimension; fixed berarti pointwise fixed, bukan sekadar invariant.
-- **Keterkaitan:** Alat: B29-08B, B31-03E, B31-04A, B31-05A; Pemakai: —; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B31-03E, B31-04A, B31-05A; Pemakai: —; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -431,7 +431,7 @@
 - **Rumus & prosedur:** 1) Reindex h g untuk memperoleh ρhE=E, sehingga image fixed. 2) Jika v fixed, Ev=v; akibatnya E²=E dan image tepat V^G.
 - **Contoh & latihan:** Trace E sama dim V^G di characteristic0.
 - **Batas & asumsi:** G finite; atas C bilangan ∣G∣ invertible; averaging finite sum, bukan group integration.
-- **Keterkaitan:** Alat: B29-08B, B31-04A, B31-05B, B31-05C; Pemakai: B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Integrasi hasil dan batas Bab: Tensor, Hom dan invariants; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B31-04A, B31-05B, B31-05C; Pemakai: B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Integrasi hasil dan batas Bab: Tensor, Hom dan invariants; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -1340,7 +1340,7 @@
 - **Rumus & prosedur:** 1) Quotient symbols linear di w oleh gh⊗w−g⊗hw. 2) Left multiplication a sends relation ke agh⊗w−ag⊗hw, sehingga aksi G turun.
 - **Contoh & latihan:** Left cosets gH dipakai. H=〈(12)〉≤S3 index3. Ind trivial mempunyai basis tiga cosets dan permutation action. Dimensions[G:H]·1=3; images generator memberi permutation matrices, dan character counts fixed cosets(3, 1, 0).
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B29-03B, B31-03B; Pemakai: B31-16B, B31-16C, B31-16D, B31-16E; Orientasi: Pemeriksaan Bab pada B31-16E; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
+- **Keterkaitan:** Alat: B31-03B; Pemakai: B31-16B, B31-16C, B31-16D, B31-16E; Orientasi: Pemeriksaan Bab pada B31-16E; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
 
 </details>
 
@@ -1356,7 +1356,7 @@
 - **Rumus & prosedur:** 1) Setiap g uniquely t h, sehingga C[G]=⊕t tC[H] sebagai right module. 2) Tensor tiap summand dengan W memberi⊕t W dan dimension[G:H]dim W.
 - **Contoh & latihan:** dim Ind=[G:H]dim W. H=〈(12)〉≤S3 index3. Ind trivial mempunyai basis tiga cosets dan permutation action. Dimensions[G:H]·1=3; images generator memberi permutation matrices, dan character counts fixed cosets(3, 1, 0).
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A; Pemakai: B31-16C, B31-16D, B31-16E, B31-17A, B31-17B, B31-17C, B31-17D, B31-17E; Orientasi: Pemeriksaan Bab pada B31-16E; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
+- **Keterkaitan:** Alat: B31-03B, B31-16A; Pemakai: B31-16C, B31-16D, B31-16E, B31-17A, B31-17B, B31-17C, B31-17D, B31-17E; Orientasi: Pemeriksaan Bab pada B31-16E; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
 
 </details>
 
@@ -1372,7 +1372,7 @@
 - **Rumus & prosedur:** 1) Apply g pada t⊗w menjadi t′h⊗w=t′⊗hw. 2) Masukkan matrix action h sebagai block dari column t ke row t′; relasi quotient menjamin multiplication.
 - **Contoh & latihan:** Ind trivial adalah permutation module G/H. H=〈(12)〉≤S3 index3. Ind trivial mempunyai basis tiga cosets dan permutation action. Dimensions[G:H]·1=3; images generator memberi permutation matrices, dan character counts fixed cosets(3, 1, 0).
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A, B31-16B; Pemakai: B31-16D, B31-16E; Orientasi: Pemeriksaan Bab pada B31-16E; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
+- **Keterkaitan:** Alat: B31-03B, B31-16A, B31-16B; Pemakai: B31-16D, B31-16E; Orientasi: Pemeriksaan Bab pada B31-16E; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
 
 </details>
 
@@ -1388,7 +1388,7 @@
 - **Rumus & prosedur:** 1) Balanced relations hanya scalars sehingga eg⊗1 menjadi basis indexed G. 2) Left action permutes basis via g′g, tepat left regular module.
 - **Contoh & latihan:** Contoh: Induksi dari subgroup identitas ke C3 memberi basis 1⊗1, g⊗1, g²⊗1 dan aksi g memutar ketiga basis, yakni regular representation. Latihan: Tulis matriks aksi generator pada basis coset tersebut dan hitung trace-nya pada 1, g, g².
 - **Batas & asumsi:** G finite dan field C; subgroup identitas mempunyai index ∣G∣ sehingga dimensi induksi ∣G∣.
-- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: —; Orientasi: Penggunaan hasil: Membuktikan induksi trivial dari subgroup identitas sama dengan regular representation melalui isomorfisme basis. Selanjutnya, tulis matriks aksi generator pada basis coset tersebut dan hitung trace-nya pada 1, g, g²; Catatan: Induksi dari seluruh G ke dirinya bukan konstruksi regular kecuali modul awal memang regular.
+- **Keterkaitan:** Alat: B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: —; Orientasi: Penggunaan hasil: Membuktikan induksi trivial dari subgroup identitas sama dengan regular representation melalui isomorfisme basis. Selanjutnya, tulis matriks aksi generator pada basis coset tersebut dan hitung trace-nya pada 1, g, g²; Catatan: Induksi dari seluruh G ke dirinya bukan konstruksi regular kecuali modul awal memang regular.
 
 </details>
 
@@ -1404,7 +1404,7 @@
 - **Rumus & prosedur:** 1) Map g⊗ (k⊗w)↦gk⊗w menghormati kedua balancing relations. 2) Inverse g⊗w↦g⊗ (1⊗w) mempunyai kedua compositions identity pada generators.
 - **Contoh & latihan:** Dimension indices multiply, tetapi proof map tetap diperlukan.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Induksi melalui cosets; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
+- **Keterkaitan:** Alat: B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Induksi melalui cosets; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
 
 </details>
 

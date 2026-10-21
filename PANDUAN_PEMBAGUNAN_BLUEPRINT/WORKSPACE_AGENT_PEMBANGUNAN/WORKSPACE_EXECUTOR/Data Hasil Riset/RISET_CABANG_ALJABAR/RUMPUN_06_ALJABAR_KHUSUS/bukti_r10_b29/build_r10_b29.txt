@@ -1,0 +1,1 @@
+PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN R10 B29 PACKAGE; new_full_authoring=65; new_text_bound_cases=82; graph_review=partial; total_registry= 836

@@ -257,7 +257,7 @@
 - **Rumus & prosedur:** 1) Compute a∧b=a∧c=0 dan a∨b=a∨c=1. 2) Karena b≠c, complements tidak unique dan distributivity hypothesis pada proof uniqueness esensial.
 - **Contoh & latihan:** Contoh: Pada M3 dengan atoms a, b, c, kedua b dan c memenuhi a∧b=a∧c=0 serta a∨b=a∨c=1, padahal b≠c. Latihan: Hitung a∧(b∨c) dan (a∧b)∨(a∧c), lalu tunjukkan tepat hipotesis uniqueness yang gagal.
 - **Batas & asumsi:** M3 bukan aljabar Boolean; simbol complement tunggal tidak dipilih sembarang untuk menutupi nonuniqueness.
-- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A; Pemakai: B33-14B; Orientasi: Penggunaan hasil: Menghasilkan counterexample uniqueness complement dan menghubungkannya dengan kegagalan distributivitas. Selanjutnya, hitung a∧(b∨c) dan (a∧b)∨(a∧c), lalu tunjukkan tepat hipotesis uniqueness yang gagal; Catatan: Dua pilihan complement sah pada M3 tidak membantah teorema uniqueness yang mensyaratkan distributivitas.
+- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A; Pemakai: —; Orientasi: Penggunaan hasil: Menghasilkan counterexample uniqueness complement dan menghubungkannya dengan kegagalan distributivitas. Selanjutnya, hitung a∧(b∨c) dan (a∧b)∨(a∧c), lalu tunjukkan tepat hipotesis uniqueness yang gagal; Catatan: Dua pilihan complement sah pada M3 tidak membantah teorema uniqueness yang mensyaratkan distributivitas.
 
 </details>
 

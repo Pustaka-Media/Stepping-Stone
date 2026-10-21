@@ -1340,7 +1340,7 @@
 - **Rumus & prosedur:** 1) Aplikasikan pada v⊗w untuk memberi ρVx(v)⊗w+v⊗ρWx(w). 2) Bilinear descent membuat well-defined dan linear dalam x.
 - **Contoh & latihan:** Untuk h natural sl2, eigenvalues tensor adalah 2, 0, 0, −2.
 - **Batas & asumsi:** k=Q atau C; vector spaces finite-dimensional. Bracket alternating dan Jacobi harus dipenuhi, bukan hanya skew.
-- **Keterkaitan:** Alat: B29-08B, B29-13D, B30-14A, B30-15D; Pemakai: B30-16B, B30-16C, B30-16D, B30-16E; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
+- **Keterkaitan:** Alat: B30-14A, B30-15D; Pemakai: B30-16B, B30-16C, B30-16D, B30-16E; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
 
 </details>
 
@@ -1356,7 +1356,7 @@
 - **Rumus & prosedur:** 1) Expand [Tx, Ty]; dua cross commutators nol karena operators bekerja pada factors berbeda. 2) Dua terms tersisaρV[x, y]⊗I+I⊗ρW[x, y]=T_[x, y].
 - **Contoh & latihan:** Bukan ρx⊗σx yang linear dalam x. Pada natural sl2, h=diag(1, −1). Aksi h di Q²⊗Q² mempunyai weights2, 0, 0, −2, sebagai sum weights faktor. Formula product h⊗h justru weights1, −1, −1, 1 dan tidak linear dalam h.
 - **Batas & asumsi:** k=Q atau C; vector spaces finite-dimensional. Bracket alternating dan Jacobi harus dipenuhi, bukan hanya skew.
-- **Keterkaitan:** Alat: B29-08B, B29-13D, B30-14A, B30-15D, B30-16A; Pemakai: B30-16C, B30-16D, B30-16E; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
+- **Keterkaitan:** Alat: B30-14A, B30-15D, B30-16A; Pemakai: B30-16C, B30-16D, B30-16E; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
 
 </details>
 
@@ -1372,7 +1372,7 @@
 - **Rumus & prosedur:** 1) Evaluasi aksi diagonal pada φ⊗w:−(φ∘ρx)⊗w+φ⊗σxw. 2) Tensor-Hom map mengubahnya menjadi σxA−Aρx, sehingga identification Lie-equivariant.
 - **Contoh & latihan:** Hom invariants tepat intertwiners Lie. Pada natural sl2, h=diag(1, −1). Aksi h di Q²⊗Q² mempunyai weights2, 0, 0, −2, sebagai sum weights faktor. Formula product h⊗h justru weights1, −1, −1, 1 dan tidak linear dalam h.
 - **Batas & asumsi:** k=Q atau C; vector spaces finite-dimensional. Bracket alternating dan Jacobi harus dipenuhi, bukan hanya skew.
-- **Keterkaitan:** Alat: B29-08B, B29-13D, B30-14A, B30-15D, B30-16A, B30-16B; Pemakai: B30-16E; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
+- **Keterkaitan:** Alat: B29-08B, B30-14A, B30-15D, B30-16A, B30-16B; Pemakai: B30-16E; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
 
 </details>
 
@@ -1388,7 +1388,7 @@
 - **Rumus & prosedur:** 1) Aksi x pada uv−vu tetap sum commutator relations. 2) Aksi x pada v² ialah (xv)v+v(xv), relasi exterior; ideals invariant sehingga aksi turun.
 - **Contoh & latihan:** Λ² natural sl2 trivial karena trace0. Pada natural sl2, h=diag(1, −1). Aksi h di Q²⊗Q² mempunyai weights2, 0, 0, −2, sebagai sum weights faktor. Formula product h⊗h justru weights1, −1, −1, 1 dan tidak linear dalam h.
 - **Batas & asumsi:** k=Q atau C; vector spaces finite-dimensional. Bracket alternating dan Jacobi harus dipenuhi, bukan hanya skew.
-- **Keterkaitan:** Alat: B29-08B, B29-13D, B30-14A, B30-15D, B30-16A, B30-16B; Pemakai: B30-17A; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
+- **Keterkaitan:** Alat: B29-13D, B30-14A, B30-15D, B30-16A, B30-16B; Pemakai: B30-17A; Orientasi: Pemeriksaan Bab pada B30-16E; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
 
 </details>
 
@@ -1404,7 +1404,7 @@
 - **Rumus & prosedur:** 1) Untuk grup, ρ(1)⊗σ(1)=I pada tensor. 2) Untuk Lie, Tx harus linear dalam x; formulaρx⊗σx quadratic, sedangkan operator sum linear.
 - **Contoh & latihan:** Tidak menurunkan Lie group lewat differentiating di buku ini.
 - **Batas & asumsi:** k=Q atau C; vector spaces finite-dimensional. Bracket alternating dan Jacobi harus dipenuhi, bukan hanya skew.
-- **Keterkaitan:** Alat: B29-08B, B29-13D, B30-14A, B30-15D, B30-16A, B30-16B, B30-16C; Pemakai: B31-05A; Orientasi: Integrasi hasil dan batas Bab: Tensor dan Hom representasi Lie; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
+- **Keterkaitan:** Alat: B30-14A, B30-15D, B30-16A, B30-16B, B30-16C; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Tensor dan Hom representasi Lie; Catatan: Titik verifikasi Bab: Aksi x pada v² ialah (xv)v+v(xv), relasi exterior / ideals invariant sehingga aksi turun.
 
 </details>
 

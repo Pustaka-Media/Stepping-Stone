@@ -1,0 +1,11 @@
+jumlah langkah per unit: {2: 505}
+total langkah: 1010 | median panjang langkah (char): 75.0
+langkah <30 char: 45 | <50: 244 / 1010
+unit yang SEMUA langkahnya tanpa simbol matematis/angka: 0 []
+langkah unik: 1010
+Tujuan: formulaik 'menjelaskan dasar dan konsekuensi langkah': 234
+Tujuan memuat kutip lengkung: 312 | berakhir kutip+titik: 312
+Tujuan memuat langkah R-1 verbatim: 217 / 505
+Definisi unik: 503 | <=5 kata: 186 | median kata: 7
+Definisi berawalan 'Notasi lokal:': 318
+unit dgn kata fungsi menempel angka: 0 | kemunculan: 0 {}

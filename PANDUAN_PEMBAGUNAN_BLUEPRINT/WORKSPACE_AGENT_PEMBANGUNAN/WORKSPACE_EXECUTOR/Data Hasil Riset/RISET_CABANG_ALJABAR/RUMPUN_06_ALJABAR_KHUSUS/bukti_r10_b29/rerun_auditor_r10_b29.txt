@@ -1,0 +1,11 @@
+parse_r07.py exit 0 raw parse_r10_b29.json
+parse_r07.py exit 0 raw parse_r07_b29.json
+parse_r07.py exit 0 raw parse_r08_b29.json
+cek_struktur_r07.py exit 0 raw cek_struktur_r10_b29.txt
+cek_graf_r07.py exit 0 raw cek_graf_r10_b29.txt
+ukur_prosedur_r07.py exit 0 raw ukur_prosedur_r10_b29.txt
+ukur_restate_r07.py exit 0 raw ukur_restate_r10_b29.txt
+ukur_amplifikasi_r07.py exit 0 raw amplifikasi_r08_ke_r10_b29.txt
+verifikasi_r07_69.py exit 0 raw verifikasi_historis_r10_b29.txt
+ukur_audit_r08.py exit 0 raw ukur_auditor_asli_r10_b29.txt
+cek_artefak_r08.py exit 0 raw cek_artefak_r08_pada_r10_b29.txt
