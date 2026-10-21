@@ -1,0 +1,157 @@
+{
+  "snapshot": "8d6c8f750a12fc7ed83721e921d36f96cab2b3bb",
+  "auditor_commit": "6dbec1258c4a736df294b250c1fde254dca54722",
+  "role": "Executor rerun, not independent audit",
+  "commands": [
+    {
+      "script": "parse_r07.py",
+      "sha256": "47c87666ac0ed6427469d94d068bd6a8ef9af6e4bf06fa3253a18663c3e5b626",
+      "arguments": [
+        "8d6c8f750a12fc7ed83721e921d36f96cab2b3bb"
+      ],
+      "exit_code": 0,
+      "raw": "parse_r09.json",
+      "output_sha256": "31062ccbcfdb3f7415ec5963365d4ed6e173fe16e26f84ad9aec059cb4cf4d65"
+    },
+    {
+      "script": "parse_r07.py",
+      "sha256": "47c87666ac0ed6427469d94d068bd6a8ef9af6e4bf06fa3253a18663c3e5b626",
+      "arguments": [
+        "1100d555657b3988b5fde0e9a150253d5bf1658f"
+      ],
+      "exit_code": 0,
+      "raw": "parse_r07_pembanding_r09.json",
+      "output_sha256": "2bdc9d07f9742329184d42f43265d6429c7c48ef077c12d27d04f17559b7dd02"
+    },
+    {
+      "script": "parse_r07.py",
+      "sha256": "47c87666ac0ed6427469d94d068bd6a8ef9af6e4bf06fa3253a18663c3e5b626",
+      "arguments": [
+        "efbf240fc3694f99fb8854a9651c4bc2df35ecca"
+      ],
+      "exit_code": 0,
+      "raw": "parse_r08_pembanding_r09.json",
+      "output_sha256": "f5411e41ef2bff17f298836cff8073bbfffe9dbd1948cf5e5a78a224e67ee3f8"
+    },
+    {
+      "script": "cek_struktur_r07.py",
+      "sha256": "3f781fd2611d141d4539d9cec32ea1bdaae744c6cfb062081496286cc73b0bad",
+      "arguments": [
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r09.json"
+      ],
+      "exit_code": 0,
+      "raw": "cek_struktur_r09.txt",
+      "output_sha256": "a660dc3d4e8c34ffcc9203ad80fb93567c51d315f59e147cd5190d5fcfd3bf3f"
+    },
+    {
+      "script": "cek_graf_r07.py",
+      "sha256": "e147cd3a73938a3ca74b1823a13198a5bc0ebd8774320f023bba3bae13abe7ae",
+      "arguments": [
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r09.json",
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/graf_keterkaitan_r06_29_33_r09.json"
+      ],
+      "exit_code": 0,
+      "raw": "cek_graf_r09.txt",
+      "output_sha256": "ad3485120cb97ed936749bab07f729cf46106bd080d5722c4227e91170c7a674"
+    },
+    {
+      "script": "ukur_prosedur_r07.py",
+      "sha256": "cb06e1a1d74109b801008abc5609251ca844134ece56c17fd2731aef6dda5aae",
+      "arguments": [
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r09.json"
+      ],
+      "exit_code": 0,
+      "raw": "ukur_prosedur_r09.txt",
+      "output_sha256": "f2a121a201956e2b3de32d42819fffd70dc36f128d5c654150ce816e5a42715f"
+    },
+    {
+      "script": "ukur_restate_r07.py",
+      "sha256": "06a64a2216883906bc63e8694c303cc46f2aeedb0130dc94724bf935277c1d80",
+      "arguments": [
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r09.json"
+      ],
+      "exit_code": 0,
+      "raw": "ukur_restate_r09.txt",
+      "output_sha256": "4a956723342b4a36213a58a337e448f3f956d7a0f5987b0b4c9becb6174af685"
+    },
+    {
+      "script": "ukur_amplifikasi_r07.py",
+      "sha256": "75d755fce73927d28faccbdded5465698f32f40c20c9fb097a693f23d040e465",
+      "arguments": [
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r08_pembanding_r09.json",
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r09.json"
+      ],
+      "exit_code": 0,
+      "raw": "amplifikasi_r08_ke_r09.txt",
+      "output_sha256": "65da3d575df1dff5b65d8ab86e51ae6a00a6c48c49413de410c97e4289dc8e25"
+    },
+    {
+      "script": "verifikasi_r07_69.py",
+      "sha256": "6058926d18d5e871761089e5e2597a9dc618c9805e932a3d18e7a3ee3c72dbbf",
+      "arguments": [],
+      "exit_code": 0,
+      "raw": "verifikasi_historis_r09.txt",
+      "output_sha256": "951a1e0a5500187c6987830cbbd1a97182ed5bc699cbe43e350e1af504fae0b4"
+    },
+    {
+      "script": "ukur_audit_r08.py",
+      "sha256": "f87af69dd025388236e22959db99d7b52e6a20f39f99558c838aca904edb5d1b",
+      "arguments": [
+        "/home/user/r09_audit_view",
+        "/home/user/r09_reference_r07",
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r09.json",
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r07_pembanding_r09.json",
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/ukur_auditor_asli_r09.json"
+      ],
+      "exit_code": 0,
+      "raw": "ukur_auditor_asli_r09.txt",
+      "output_sha256": "adbd9f1983007afcf774663f445432f9cb7cc892428c286a2c877a0d63072144"
+    },
+    {
+      "script": "cek_artefak_r08.py",
+      "sha256": "17f4cb4bd7e2c9997ffc483b32dd18ce6b4b16be95aadbc72356f2a0568397fa",
+      "arguments": [
+        "/home/user/r09_audit_view",
+        "/home/user/r09_reference_r06",
+        "/home/user/r09_reference_r07",
+        "/home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r09/parse_r09.json"
+      ],
+      "exit_code": 0,
+      "raw": "cek_artefak_kontrak_r08_pada_view_r09.txt",
+      "output_sha256": "614427187123078ca9b66c6478d23a81c172e8e61df1d0da21801aeba1b81510"
+    }
+  ],
+  "pinned_files": {
+    "LAPORAN_AUDIT_R08_29_33.md": "9cdf8df75996909a78f58cc08c665bb7268a78a058f5846f3f1ffc8a74233e95",
+    "bukti/cek_artefak_r08_kontrak.txt": "8ec2e97e71b38fb0030cc3b27d1b234c64cc9e330a4bfbc8be0ac0a5b03ce526",
+    "bukti/cek_graf_r08.txt": "80602a49f89fcef9e60ad5355627e3f12b0ca32fc824e110576ec351cb7eb8ce",
+    "bukti/cek_struktur_r08.txt": "5cdb48d8ed3bc1a1ad2ab87c0ec288c9520b266c96cbfab189ebd185028ff2be",
+    "bukti/reproduksi_build_r08.txt": "fcbda301d80631fb358349021b55b009706a60652a3db4cbdbf01850a803a62d",
+    "bukti/uji_mutan_r08.txt": "e74e8ecf3431b3d90da18ba939bc5bf10235cb6db3895db481a1c69939b62d04",
+    "bukti/ukur_amplifikasi_r06_ke_r08.txt": "774d12a83de76ad90dd8e7c88efe3021130dc5ce11601431b10dfda422ae12f5",
+    "bukti/ukur_amplifikasi_r07_ke_r08.txt": "0af40d74528b79155910d9c77684e8a3bfe41bde4f5fee46cca5e845085ae779",
+    "bukti/ukur_audit_r08.txt": "beb5384c044e326681279a5cbc9eb7710eff228b0f2964eac71a4c2faefbb365",
+    "bukti/ukur_prosedur_r08.txt": "0ddc272c3388b9a2aede72077175dfc3e0e95f454daf6d11f1f24b2cbf0dd206",
+    "bukti/ukur_restate_r08.txt": "32e5e3754d191070995b0a76e41a75e077074ed831937c98435df15207b64dad",
+    "bukti/verifikasi_69_r08.txt": "951a1e0a5500187c6987830cbbd1a97182ed5bc699cbe43e350e1af504fae0b4",
+    "metrik_audit_r08.json": "5efed2ea709483b43682bc2d0ff7c3665b86ad1ecdab14a26d457c6462156384",
+    "skrip/cek_artefak_r07.py": "791680ed9b6023e17f849560ea1cca7cb741e5eac4f598260c0faaf34d595943",
+    "skrip/cek_artefak_r08.py": "17f4cb4bd7e2c9997ffc483b32dd18ce6b4b16be95aadbc72356f2a0568397fa",
+    "skrip/cek_graf_r07.py": "e147cd3a73938a3ca74b1823a13198a5bc0ebd8774320f023bba3bae13abe7ae",
+    "skrip/cek_struktur_r07.py": "3f781fd2611d141d4539d9cec32ea1bdaae744c6cfb062081496286cc73b0bad",
+    "skrip/parse_r07.py": "47c87666ac0ed6427469d94d068bd6a8ef9af6e4bf06fa3253a18663c3e5b626",
+    "skrip/tampil_diff_r07.py": "dc00e4a381504230add20555b3d276a6f380f32e1b9c17f1d7f5a25e6949aeb6",
+    "skrip/tampil_r07.py": "4329eabc7a73805a9a330530d6d9e92238a2d253888baa7dca5b065044988f1c",
+    "skrip/tampil_ringkas_r07.py": "ee3bcd097e2201d174cf71131bf5aba0a75e39f837ae808588b4439848004531",
+    "skrip/ukur_amplifikasi_r07.py": "75d755fce73927d28faccbdded5465698f32f40c20c9fb097a693f23d040e465",
+    "skrip/ukur_audit_r08.py": "f87af69dd025388236e22959db99d7b52e6a20f39f99558c838aca904edb5d1b",
+    "skrip/ukur_prosedur_r07.py": "cb06e1a1d74109b801008abc5609251ca844134ece56c17fd2731aef6dda5aae",
+    "skrip/ukur_restate_r07.py": "06a64a2216883906bc63e8694c303cc46f2aeedb0130dc94724bf935277c1d80",
+    "skrip/verifikasi_r07_69.py": "6058926d18d5e871761089e5e2597a9dc618c9805e932a3d18e7a3ee3c72dbbf"
+  },
+  "limitations": [
+    "ukur_audit_r08 hardcodes registry.kasus_baru_untuk_contoh_authored=0; use new executed fixture proof for R09.",
+    "phase/count/status assertions specific to R08 remain unchanged; inspect raw failures, not exit status alone.",
+    "Mechanical relationship edits can make unchanged-unit count0 without completing substantive authoring."
+  ]
+}

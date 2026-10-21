@@ -1,0 +1,114 @@
+PASS B29-01D      B29-01D   bilinear k²×k³→k ditentukan enam angka | hitung=6 harap=6
+PASS B29-02A      B29-02A   ε2(3e1−4e2)=−4 | hitung=-4 harap=-4
+PASS B29-02B      B29-02B   ev(ε1+ε2,2e1+3e2)=5 | hitung=5 harap=5
+PASS B29-02D      B29-02D   A=[[1,2],[0,3]] → f* = Aᵀ | hitung=((Fraction(1, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(3, 1))) harap=((Fraction(1, 1), Fraction(0, 1)), (Fraction(2, 1), Fraction(3, 1)))
+PASS B29-03C      B29-03C   (2e1)⊗(3f1)=6(e1⊗f1) | hitung=6 harap=6
+PASS B29-05A      B29-05A   (e1+2e2)⊗(f1−f2) mempunyai empat suku | hitung=4 harap=4
+PASS B29-05C/D    B29-05C   k²⊗k³ berdimensi 6 | hitung=6 harap=6
+PASS B29-06C      B29-06C   diag(2,3)⊗B = dua blok 2B,3B | hitung=[((Fraction(2, 1), Fraction(2, 1)), (Fraction(0, 1), Fraction(2, 1))), ((Fraction(3, 1), Fraction(3, 1)), (Fraction(0, 1), Fraction(3, 1)))] harap=[((Fraction(2, 1), Fraction(2, 1)), (Fraction(0, 1), Fraction(2, 1))), ((Fraction(3, 1), Fraction(3, 1)), (Fraction(0, 1), Fraction(3, 1)))]
+PASS B29-06E      B29-06E   rank(f⊗id)=3 bila rank f=1,dim W=3 | hitung=3 harap=3
+PASS B29-07D      B29-07D   (k²⊕k)⊗k² berdimensi 6 | hitung=6 harap=6
+PASS B29-08A      B29-08A   ε1⊗(1,2)+ε2⊗(3,4) memberi [[1,3],[2,4]] | hitung=((Fraction(1, 1), Fraction(3, 1)), (Fraction(2, 1), Fraction(4, 1))) harap=((Fraction(1, 1), Fraction(3, 1)), (Fraction(2, 1), Fraction(4, 1)))
+PASS B29-08C      B29-08C   I2 rank2 bukan pure tensor | hitung=2 harap=2
+PASS B29-09B      B29-09B   Pᵀ I2 P = [[1,1],[1,2]] | hitung=((Fraction(1, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(2, 1))) harap=((Fraction(1, 1), Fraction(1, 1)), (Fraction(1, 1), Fraction(2, 1)))
+PASS B29-09C      B29-09C   radical kiri span e2, kanan span e1 | hitung=([1], [0]) harap=([1], [0])
+PASS B29-09D      B29-09D   I2 di F2 symmetric tetapi tidak alternating | hitung=(True, False) harap=(True, False)
+PASS B29-10B      B29-10B   (e1e2)e1=e1(e2e1) sebagai word | hitung=('1', '2', '1') harap=('1', '2', '1')
+PASS B29-11A      B29-11A   e2e1e2=e1e2² di S(V) | hitung=('1', '2', '2') harap=('1', '2', '2')
+PASS B29-11C      B29-11C   dim S³(k²)=4 | hitung=4 harap=4
+PASS B29-11E      B29-11E   S²(k²) dim3, Λ²(k²) dim1 | hitung=(3, 1) harap=(3, 1)
+PASS B29-12E      B29-12E   alternating 2-form k³ tiga angka | hitung=3 harap=3
+PASS B29-13E      B29-13E   Λ⁴(k³)=0 tetapi Λ(k³)≠0 | hitung=(0, 8) harap=(0, 8)
+PASS B29-14A      B29-14A   e3∧e1∧e2=e1∧e2∧e3 | hitung=1 harap=1
+PASS B29-14C      B29-14C   delapan subset basis Λ(k³) | hitung=8 harap=8
+PASS B29-14D      B29-14D   dim Λ²(k⁴)=6, total 16 | hitung=(6, 16) harap=(6, 16)
+PASS B29-14E      B29-14E   (e1+e2)∧(e2+e3)=e12+e13+e23 | hitung=[(1, 2, 1), (1, 3, 1), (2, 3, 1)] harap=[(1, 2, 1), (1, 3, 1), (2, 3, 1)]
+PASS B29-15B      B29-15B   A=[[1,2],[3,4]] memberi −2e12 | hitung=-2 harap=-2
+PASS B29-15D      B29-15D   rank2 di k³: Λ³f=0, Λ²f≠0 | hitung=(Fraction(0, 1), True) harap=(Fraction(0, 1), True)
+PASS B29-16B      B29-16B   iε2(e123)=−e13 | hitung=-1 harap=-1
+PASS B29-16C      B29-16C   iε1(e1∧e2)=e2 | hitung=1 harap=1
+PASS B29-16E      B29-16E   Λ²diag(2,3,5)=diag(6,10,15) | hitung=[6, 10, 15] harap=[6, 10, 15]
+PASS B29-17A      B29-17A   (1,2)⊗(3,4)=[[3,4],[6,8]] | hitung=((Fraction(3, 1), Fraction(4, 1)), (Fraction(6, 1), Fraction(8, 1))) harap=((Fraction(3, 1), Fraction(4, 1)), (Fraction(6, 1), Fraction(8, 1)))
+PASS B29-17C      B29-17C   [[1,2],[2,4]] pure nonzero, rank 1 | hitung=1 harap=1
+PASS B29-18D      B29-18D   A=[[2,1],[1,1]] memberi scalar 1 | hitung=1 harap=1
+PASS B29-07A      B29-07A   dimensi dua sisi asosiasi = mnr | hitung=24 harap=24
+PASS B30-02C      B30-02C   [E12,E21]=E11−E22 | hitung=((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))) harap=((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))
+PASS B30-02D      B30-02D   sl2 tertutup bracket, tidak tertutup ordinary product | hitung=(True, True) harap=(True, True)
+PASS B30-02E      B30-02E   [[h,e],f]=2h dan [h,[e,f]]=0 | hitung=(((Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))) harap=(((Fraction(2, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))))
+PASS B30-04C      B30-04C   upper triangular 2×2: [L,L] = span{E12} (bukan {0}) | hitung=(True, True) harap=(True, True)
+PASS B30-05E      B30-05E   e→2e,f→f/2 mempertahankan [e,f]=h | hitung=((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))) harap=((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))
+PASS B30-06B      B30-06B   H/Z abelian berdimensi 2 | hitung=2 harap=2
+PASS B30-07A      B30-07A   ad_h pada (e,f,h)=diag(2,−2,0) | hitung=(Fraction(2, 1), Fraction(-2, 1), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))) harap=(Fraction(2, 1), Fraction(-2, 1), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))))
+PASS B30-08C      B30-08C   ad_e(f)=h | hitung=((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))) harap=((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))
+PASS B30-09E      B30-09E   e=[h,e]/2, f=−[h,f]/2, h=[e,f] | hitung=(Fraction(1, 1), Fraction(1, 1), ((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))) harap=(Fraction(1, 1), Fraction(1, 1), ((Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(-1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))))
+PASS B30-11A      B30-11A   x=E12,y=E23,z=E13: [x,y]=z,[x,z]=[y,z]=0 | hitung=(((Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))) harap=(((Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))))
+PASS B30-11B      B30-11B   center H satu dimensi (Qz), abelianisasi 2 | hitung=(['z'], 2) harap=(['z'], 2)
+PASS B30-12D      B30-12D   φx=2x,φy=2y memberi z↦4z | hitung=4 harap=4
+PASS B30-13B      B30-13B   Z(sl2)=0 sehingga ad faithful | hitung=[] harap=[]
+PASS B30-13F      B30-13F   ad_h diag(2,−2,0), ad_e(f)=h, ad_e(h)=−2e | hitung=(((Fraction(0, 1), Fraction(-2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(-2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)))) harap=(((Fraction(0, 1), Fraction(-2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))), ((Fraction(0, 1), Fraction(-2, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(0, 1), Fraction(0, 1))))
+PASS B30-16A      B30-16A   eigenvalue h pada natural⊗natural = −2,0,0,2 | hitung=[-2, 0, 0, 2] harap=[-2, 0, 0, 2]
+PASS B30-16D      B30-16D   Λ²natural trivial karena jejak h=0 | hitung=0 harap=0
+PASS B30-17A      B30-17A   [x∂y,y∂x]=x∂x−y∂y: monomial x^a y^b → (a−b)x^a y^b | hitung=({}, {(2, 1): 1}, {(1, 2): -1}) harap=({}, {(2, 1): 1}, {(1, 2): -1})
+PASS B30-17B      B30-17B   m=2 weights 2,0,−2 | hitung=[2, 0, -2] harap=[2, 0, -2]
+PASS B30-17C      B30-17C   m=2: e v₂=2v₁, f v₀=2v₁ | hitung=((1, 1), (1, 1)) harap=((1, 1), (1, 1))
+PASS B30-14D      B30-14D   rep 1 dimensi sl2 trivial (ρ(sl2)=[ρ,ρ]=0) | hitung=True harap=True
+PASS B31-14A      B31-14A   S3 kelas e,(12),(123) berukuran 1,3,2 | hitung=(1, 3, 2) harap=(1, 3, 2)
+PASS B31-09C      B31-09C   karakter permutasi S3 = (3,1,0) | hitung=(3, 1, 0) harap=(3, 1, 0)
+PASS B31-14B      B31-14B   R=[[0,−1],[1,−1]], S=[[−1,1],[0,1]] memenuhi R³=S²=I,SRS=R⁻¹ | hitung=(((Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1))), ((Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1))), ((Fraction(-1, 1), Fraction(1, 1)), (Fraction(-1, 1), Fraction(0, 1)))) harap=(((Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1))), ((Fraction(1, 1), Fraction(0, 1)), (Fraction(0, 1), Fraction(1, 1))), ((Fraction(-1, 1), Fraction(1, 1)), (Fraction(-1, 1), Fraction(0, 1))))
+PASS B31-14A/C    B31-14A/C χ_standard=(2,0,−1) | hitung=(Fraction(2, 1), Fraction(0, 1), Fraction(-1, 1)) harap=(2, 0, -1)
+PASS B31-14D      B31-14D   Gram berbobot tiga baris S3 = I3 (weights (1,3,2)/6) | hitung=[[1.0, 0.0, 0.0], [0.0, 1.0, 0.0], [0.0, 0.0, 1.0]] harap=[[Fraction(1, 1), Fraction(0, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(1, 1), Fraction(0, 1)], [Fraction(0, 1), Fraction(0, 1), Fraction(1, 1)]]
+PASS B31-12D      B31-12D   Σdᵢ²=1+1+4=6=|S3| | hitung=6 harap=6
+PASS B31-14E      B31-14E   W⊗W: karakter (4,0,1), multiplisitas 1,1,1 | hitung=((4, 0, 1), {'triv': 1.0, 'sign': 1.0, 'std': 1.0}) harap=((4, 0, 1), {'triv': Fraction(1, 1), 'sign': Fraction(1, 1), 'std': Fraction(1, 1)})
+PASS B31-11B      B31-11B   permutasi S3: multiplisitas trivial,sign,standard = 1,0,1 | hitung={'triv': 1.0, 'sign': 0.0, 'std': 1.0} harap={'triv': Fraction(1, 1), 'sign': Fraction(0, 1), 'std': Fraction(1, 1)}
+PASS B31-13E      B31-13E   ortogonalitas kolom: δ(c,d)·|G|/size(C) | hitung=(True, 6, 2, 0) harap=(True, 6, 2, 0)
+PASS B31-05D      B31-05D   sign punya fixed 0, sign⊗sign fixed line | hitung=(0, 1) harap=(0, 1)
+PASS B31-06E      B31-06E   C2 atas F2 dengan J: eigenspace fixed hanya span e1 | hitung=[(0, 0), (1, 0)] harap=[(0, 0), (1, 0)]
+PASS B31-19E      B31-19E   regular S3: rank standard isotypic 4 = d·m = 2·2 | hitung=(4, Fraction(4, 1)) harap=(4, 4)
+PASS B31-17E      B31-17E   Ind_{C2}^{S3} 1 = 1⊕standard, dimensi 3 | hitung=(3, 3) harap=(3, 3)
+PASS B31-18A      B31-18A   Res standard ke C2 = 1⊕sign (dua eigenline) | hitung=(1, 1) harap=(1, 1)
+PASS B31-10C      B31-10C   tr E = rank E = dim Hom_G(V,W) untuk V=W=standard | hitung=(2, 2) harap=(2, 2)
+PASS B31-12C      B31-12C   regular S3 = 1⊕sign⊕2·standard | hitung=(1, 1, 2) harap=(1, 1, 2)
+PASS B31-15B      B31-15B   C3: tiga karakter j=0,1,2 dengan χ(g^a)=ζ^{ja} | hitung=(3, 0.0) harap=(3, 0.0)
+PASS B31-15C      B31-15C   Σa ζ^{(i−j)a}=0 bila i≠j | hitung=True harap=True
+PASS B32-12E      B32-12E   |P({1,2,3})|=8 | hitung=8 harap=8
+PASS B32-13A      B32-13A   |B|=2ⁿ dengan n=3 atoms | hitung=8 harap=8
+PASS B32-13A      B32-13A-6 ukuran 6 ditolak (bukan 2ⁿ) | hitung=False harap=False
+PASS B32-09E      B32-09E   P({1,2,3})/P({1}) punya 4 kelas | hitung=4 harap=4
+PASS B32-21B      B32-21B   zero class dua elemen, quotient empat elemen | hitung=(2, 4) harap=(2, 4)
+PASS B32-15C      B32-15C   Aut(B8)≅S3 berorde 6 | hitung=6 harap=6
+PASS B32-15D      B32-15D   orbit B8 menurut ukuran 0,1,2,3 = 4 orbit | hitung=4 harap=4
+PASS B32-15E      B32-15E   stabilizer singleton = S1×S2 berorde 2 | hitung=2 harap=2
+PASS B32-03D      B32-03D   De Morgan (a∧b)′=a′∨b′ pada P(3) | hitung=frozenset({1, 3}) harap=frozenset({1, 3})
+PASS B32-02E      B32-02E   a≤b iff a∧b′=0 pada P(3) | hitung=True harap=True
+PASS B32-08C      B32-08C   setiap ideal P(3) principal (8 ideal) | hitung=8 harap=8
+PASS B32-10C      B32-10C   ultrafilter P(3) = 3 filter utama di atom | hitung=3 harap=3
+PASS B32-17E      B32-17E   R=F2×F2, a=(1,0): a′=(0,1), dua faktor F2 | hitung=((0, 1), {(1, 0), (0, 0)}) harap=((0, 1), {(1, 0), (0, 0)})
+PASS B32-16C      B32-16C   semua elemen idempotent dan 2x=0 | hitung=(True, True) harap=(True, True)
+PASS B32-18D      B32-18D   absorpsi a∨(a∧b)=a | hitung=True harap=True
+PASS B32-19A      B32-19A   NAND(a,a)=NOT a | hitung=[(0, 1), (1, 0)] harap=[(0, 1), (1, 0)]
+PASS B32-19B      B32-19B   dua tahap NAND menghasilkan AND | hitung=[(0, 0, 0), (0, 1, 0), (1, 0, 0), (1, 1, 1)] harap=[(0, 0, 0), (0, 1, 0), (1, 0, 0), (1, 1, 1)]
+PASS B32-19C      B32-19C   tiga NAND menghasilkan OR | hitung=[(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)] harap=[(0, 0, 0), (0, 1, 1), (1, 0, 1), (1, 1, 1)]
+PASS B32-20A      B32-20A   MUX: s=1→a, s=0→b | hitung=([(0, 0), (0, 1), (1, 0), (1, 1)], [(0, 0), (0, 1), (1, 0), (1, 1)]) harap=([(0, 0), (0, 1), (1, 0), (1, 1)], [(0, 0), (0, 1), (1, 0), (1, 1)])
+PASS B32-20C      B32-20C   MUX dengan a=b menjadi wire a | hitung=True harap=True
+PASS B32-14D      B32-14D   u:{1,2,3}→{1,2} tidak mungkin injective, jadi hom tidak surjective | hitung=(0, True) harap=(0, True)
+PASS B32-03B      B32-03B   komplemen involutif (a′)′=a | hitung=True harap=True
+PASS B33-03C      B33-03C   D12 tertutup gcd/lcm; 4∨6=12, 4∧6=2 | hitung=(True, 12, 2) harap=(True, 12, 2)
+PASS B33-22A      B33-22A   |D12|=6=|chain3×chain2|; profil lebar sama | hitung=(6, [1, 2, 2, 3, 4, 6], 6) harap=(6, [1, 2, 2, 3, 4, 6], 6)
+PASS B33-14B      B33-14B   M3: a∧(b∨c)=a sedangkan (a∧b)∨(a∧c)=0 | hitung=('a', '0') harap=('a', '0')
+PASS B33-14C      B33-14C   M3 modular (semua triple comparable) | hitung=True harap=True
+PASS B33-14D      B33-14D   N5: c∧a=c∧b=0 dan c∨a=c∨b=1 | hitung=('0', '0', '1', '1') harap=('0', '0', '1', '1')
+PASS B33-14E      B33-14E   N5 nonmodular: a≤b, a∨(c∧b)=a tetapi (a∨c)∧b=b | hitung=('a', 'b') harap=('a', 'b')
+PASS B33-12C      B33-12C   chain3 distributive | hitung=True harap=True
+PASS B33-21A/B    B33-21B   chain3: μ=∧P=0 fixed, ν=∨Q=0 fixed (f(0)=0,f(1)=0,f(2)=1) | hitung=(0, 0, 2, 2, [0, 1, 2], [0, 2]) harap=(0, 0, 2, 2, [0, 1, 2], [0, 2])
+PASS B33-22D      B33-22D   J(chain3)={a,1} berurutan memberi 3 downset, bukan 4 | hitung=3 harap=3
+PASS B33-06B      B33-06B   subset {∅,{1},{2},{1,2,3}}: join internal=1 beda inherited={1,2} | hitung=(frozenset({1, 2, 3}), frozenset({1, 2})) harap=(frozenset({1, 2, 3}), frozenset({1, 2}))
+PASS B33-13D      B33-13D   tiga garis berbeda di Q²: L1∩(L2+L3)=L1, (L1∩L2)+(L1∩L3)=0 | hitung=('L1', None, None) harap=('L1', None, None)
+PASS B33-19A      B33-19A   closure c(S)=S∪{2} bila 1∈S: monotone, extensive, idempotent | hitung=(True,) harap=(True,)
+PASS B33-18C      B33-18C   tidak ada batas atas rasional terkecil untuk {q:q²<1/2} | hitung=(True, False) harap=(True, False)
+PASS B33-09D      B33-09D   chain3 punya empat congruence | hitung=4 harap=4
+PASS B33-02D      B33-02D   sup∅=bottom, inf∅=top pada chain3 | hitung=(0, 2) harap=(0, 2)
+PASS B33-12E      B33-12E   komplemen unik di Boolean, dua komplemen di M3 | hitung=(2, 1) harap=(2, 1)
+PASS B33-20D      B33-20D   saturasi u⁻¹(u(A)): {1}→{1,2}, {3}→{3} | hitung=(frozenset({1, 2}), frozenset({3})) harap=(frozenset({1, 2}), frozenset({3}))
+
+TOTAL 111 cek, lulus 111, gagal 0
+{"total": 111, "lulus": 111, "gagal": 0, "rincian_gagal": []}

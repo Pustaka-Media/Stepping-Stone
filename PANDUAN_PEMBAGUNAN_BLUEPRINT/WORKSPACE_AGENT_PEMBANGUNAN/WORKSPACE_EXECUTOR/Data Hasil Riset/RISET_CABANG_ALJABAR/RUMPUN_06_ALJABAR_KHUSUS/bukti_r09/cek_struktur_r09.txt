@@ -1,0 +1,97 @@
+## 1. Ukuran dasar
+B28: 18 Bab /  95 Brief / byte  92884 / baris 1650 / pola [5, 5, 6, 5, 5, 6, 5, 6, 5, 5, 5, 5, 6, 5, 5, 6, 5, 5]
+B29: 18 Bab /  91 Brief / byte 136386 / baris 1586 / pola [5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5]
+B30: 19 Bab /  96 Brief / byte 135693 / baris 1673 / pola [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5]
+B31: 20 Bab / 101 Brief / byte 146143 / baris 1760 / pola [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5]
+B32: 21 Bab / 106 Brief / byte 152401 / baris 1847 / pola [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5]
+B33: 22 Bab / 111 Brief / byte 163265 / baris 1934 / pola [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5, 5, 5]
+total Brief: 600 | B29-33: 505
+
+## 2. Kelengkapan label
+field kosong: 0 []
+Brief tanpa 7 label: 0
+field berakhir elipsis: 0 []
+Catatan Bab kosong: 0
+Catatan Subbab kosong: 0
+
+## 3. ID dan urutan
+ID duplikat: 0
+ID/urutan menyimpang: 0
+
+## 4. Poin bahasan
+jumlah butir: {3: 576, 4: 24}
+butir kosong: 0
+
+## 5. Entitas HTML dan tanda baca
+entitas HTML per buku: {'28': 7} total: 7
+Brief terdampak: {'28': 6}
+
+## 6. Spasi hilang setelah koma
+occurrences per buku: {'28': 1} total: 1
+field per buku: {'28': 1} Brief terdampak: {'28': 1}
+
+## 7. Slot Keterkaitan
+slot tidak lengkap/urutan: 0 []
+Alat tanpa ID: 6 ['B29-01A', 'B29-02A', 'B30-01A', 'B31-01A', 'B32-01A', 'B33-01A']
+Alat: string unik 423 | maks pengulangan [('—', 6)]
+Pemakai 'tidak dicatat': 0
+Pemakai string unik: 394 | maks [('—', 70)]
+Orientasi string unik: 267 | contoh [('Pemeriksaan Bab pada B31-14F', 5), ('Pemeriksaan Bab pada B32-16F', 5), ('Pemeriksaan Bab pada B29-03E', 4)]
+Orientasi = ID Brief berikutnya: 0 / 504
+Bab dengan Orientasi identik semua unit: 0 / 100
+Catatan slot: string unik 205 | maks [('Titik verifikasi Bab: Dimensional check1+1+2=4 cocok W⊗W.', 6)]
+Catatan slot memuat 'Titik verifikasi Bab': 383
+Bab dengan Catatan identik semua unit: 56 / 100
+Catatan Subbab = Catatan slot: 113
+
+## 8. Format Rumus & prosedur
+prefix 'Rangka argumen:': 0
+isi = gabungan Poin (detektor R06): 0
+jumlah langkah bernomor per Brief: {2: 505}
+Brief dengan <2 langkah bernomor: 0
+langkah bernomor identik dengan satu butir Poin: 0 []
+panjang langkah (kata): median 10.0 min 2
+kalimat langkah unik: 1010 dari 1010 | maks dipakai [('Tetapkan v dan tulis residual Rw=b(v, αw+βw′)−αb(v, w)−βb(v, w′); ekspansi rumus b harus membatalkan setiap suku untuk semua skalar α, β.', 1)]
+
+## 9. Definisi & notasi dan Batas & asumsi
+unit 'Notasi lokal:' 383
+Bab dengan Definisi identik: 0 []
+Bab dengan Batas identik: 40 ['29-3', '29-10', '29-13', '29-15', '29-17', '30-4', '30-6', '30-7', '30-14', '30-15', '30-16', '30-18', '30-19', '31-1', '31-9', '31-18', '31-19', '32-4', '32-5', '32-6', '32-8', '32-9', '32-13', '32-14', '32-15', '32-16', '32-19', '32-20', '32-21', '33-1', '33-2', '33-3', '33-7', '33-8', '33-9', '33-10', '33-12', '33-15', '33-19', '33-22']
+Definisi unik: 503 | maks dipakai [('Notasi lokal: q:V→V/W.', 2)]
+Batas unik: 179 | top [('k=Q atau C; vector spaces finite-dimensional. Bracket alternating dan Jacobi harus dipenuhi, bukan hanya skew.', 67), ('L nonempty lattice, atau P poset pada unit order; distributivity, modularity, dan completeness hanya bila dinyatakan.', 66), ('k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.', 57)]
+panjang Definisi kata: median 6 min 3
+panjang Batas kata: median 15 min 7
+Definisi lokal <=5 kata: 223
+
+## 10. Tujuan
+Tujuan = butir Poin pertama: 0
+pola 'Pembaca mampu': 505
+'merujuk': 0
+'meet criterion': 0
+gap verba-matematika: 0
+pola 'menjelaskan dasar dan konsekuensi langkah “…” pada “…”': 270 ['B29-03B', 'B29-03C', 'B29-03E', 'B29-05A']
+Tujuan dengan kutip lengkung: 377
+Tujuan memuat kata Inggris: 35 ['B29-04A', 'B29-06A', 'B29-06E', 'B29-07A', 'B29-10C', 'B29-10E']
+panjang Tujuan kata: median 16 min 10 max 29
+Tujuan duplikat: []
+verba pembuka: 54 | top [('menjelaskan', 271), ('membuktikan', 41), ('menghitung', 30), ('mengembangkan', 12), ('menurunkan', 11), ('menerapkan', 9)]
+
+## 11. Catatan Subbab
+default 'Langkah akhir...': 0
+Catatan Subbab 29-33: unik 211 | maks [('Matrix konkret dan character decomposition saling memverifikasi.', 6)]
+Catatan Subbab = 'Titik verifikasi Bab: …' 0
+panjang Catatan Subbab kata: median 9 min 5
+Catatan Bab: n 118 | unik 118
+
+## 12. Contoh & latihan
+contoh <=6 kata: 0 / 505
+panjang contoh kata: median 28 min 7 max 46
+contoh unik: 505 | maks [('Contoh: Bentuk bilinear b pada Q² diberikan b(x, y)=x1y2+2x2y1 sehingga b((1, 2), (3, 4))=16 dan b((2, 4), (3, 4))=32. Latihan: Tentukan b((1, 2), (0, 1)) lalu periksa linearitas slot kedua pada jumlah (3, 4)+(0, 1).', 1)]
+contoh memuat perintah 'Hitung': 35
+contoh memuat 'Pada Q²': 1 ['B29-11E']
+kalimat terakhir contoh yang dipakai >1 unit: 76 | maks [('Bandingkan generator formal [2, 3] sebelum quotient', 3)]
+
+## 13. Rujukan silang
+rujukan ID: {'maju': 2024}
+rujukan 'Buku NN' teratas: [('32', 4), ('26', 3), ('37', 2), ('09', 1), ('13', 1), ('30', 1), ('33', 1)]
+B28 disebut di B29-33: 0
