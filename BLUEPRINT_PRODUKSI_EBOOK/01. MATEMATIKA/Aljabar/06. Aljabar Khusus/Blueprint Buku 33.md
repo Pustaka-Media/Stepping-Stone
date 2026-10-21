@@ -451,7 +451,7 @@
 - **Tujuan:** Pembaca mampu menghitung gcd/lcm semua six unordered distinct pairs dan memeriksa alasannya pada “Closure sublattice”.
 - **Poin bahasan:** • menguji inherited operasi semua pairs; • restriction memenuhi laws; • membedakan order-only condition
 - **Definisi & notasi:** Notasi lokal: S={1, 2, 6, 12} divisors12.
-- **Rumus & prosedur:** 1) Untuk himpunan pembagi S yang diberikan, enumerasi pasangan x, y∈S dan hitung gcd(x, y), lcm(x, y); catat hasil di luar S sebagai saksi kegagalan ketertutupan. 2) Jika semua hasil berada di S, definisikan x∧S y=gcd(x, y), x∨S y=lcm(x, y); hukum lattice diwarisi dari lattice pembagi sehingga S sublattice dengan operasi yang sama.
+- **Rumus & prosedur:** 1) Untuk himpunan pembagi tak kosong S yang diberikan, enumerasi pasangan x, y∈S dan hitung gcd(x, y), lcm(x, y); catat hasil di luar S sebagai saksi kegagalan ketertutupan. 2) Jika semua hasil berada di S, definisikan x∧S y=gcd(x, y), x∨S y=lcm(x, y); hukum lattice diwarisi dari lattice pembagi sehingga S sublattice dengan operasi yang sama.
 - **Contoh & latihan:** {1, 2, 6, 12} tertutup gcd/lcm di divisors12.
 - **Batas & asumsi:** L nonempty lattice, atau P poset pada unit order; distributivity, modularity, dan completeness hanya bila dinyatakan.
 - **Keterkaitan:** Alat: B33-04C; Pemakai: B33-06B, B33-06C, B33-06D, B33-06E; Orientasi: Pemeriksaan Bab pada B33-06E; Catatan: Titik verifikasi Bab: Intersection candidates containing A ialah sublattice minimum / L candidate memastikan family tidak kosong.
@@ -501,7 +501,7 @@
 - **Definisi & notasi:** Notasi lokal: Family Si sublattices containing A.
 - **Rumus & prosedur:** 1) Untuk S=∩i Si dan x, y∈S, periksa x∧y, x∨y∈Si bagi setiap i karena Si sublattice; akibatnya kedua hasil operasi juga berada dalam irisan S. 2) Ambil S=∩{H:H sublattice L dan A⊆H}; keluarga ini memuat L sendiri, dan irisan S memuat A serta termuat setiap calon, sehingga S adalah sublattice terkecil pembangkit A.
 - **Contoh & latihan:** Empty intersection of containing family ditafsir L.
-- **Batas & asumsi:** L nonempty lattice, atau P poset pada unit order; distributivity, modularity, dan completeness hanya bila dinyatakan.
+- **Batas & asumsi:** L lattice tak kosong; A⊆L tak kosong dan setiap Si adalah sublattice yang memuat A. Irisan keluarga indeks kosong ditafsirkan sebagai L.
 - **Keterkaitan:** Alat: B33-04C, B33-06A, B33-06C; Pemakai: B33-06E; Orientasi: Pemeriksaan Bab pada B33-06E; Catatan: Titik verifikasi Bab: Intersection candidates containing A ialah sublattice minimum / L candidate memastikan family tidak kosong.
 
 </details>
@@ -1511,7 +1511,7 @@
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Binary associativity memberi join/meet setiap nonempty finite subset” pada “Finite lattice complete”.
 - **Poin bahasan:** • finite subset join ditentukan associativity; • empty join bottom finite L; • dual gives all infima
 - **Definisi & notasi:** Notasi lokal: Finite nonempty L.
-- **Rumus & prosedur:** 1) Dalam lattice hingga tak kosong, bentuk ∨A dan ∧A untuk A≠∅ dengan iterasi operasi biner; asosiativitas dan komutativitas membuat hasil bebas urutan penjumlahan. 2) Tetapkan 0=∧L dan 1=∨L; untuk keluarga kosong gunakan ∨∅=0, ∧∅=1, sehingga setiap A⊆L mempunyai supremum dan infimum karena semua subset L hingga.
+- **Rumus & prosedur:** 1) Dalam lattice hingga tak kosong, bentuk ∨A dan ∧A untuk A≠∅ dengan iterasi operasi biner; asosiativitas dan komutativitas membuat hasil bebas urutan penggabungan. 2) Tetapkan 0=∧L dan 1=∨L; untuk keluarga kosong gunakan ∨∅=0, ∧∅=1, sehingga setiap A⊆L mempunyai supremum dan infimum karena semua subset L hingga.
 - **Contoh & latihan:** Finite nonempty lattice selalu bounded complete. Q∩[0, 1] bounded lattice dengan min/max, tetapi rationals q²<1/2 tidak punya rational supremum. Sebaliknya powerset N complete dengan arbitrary unions/intersections. Binary pair bounds tidak menjamin bounds semua subsets.
 - **Batas & asumsi:** L finite nonempty lattice; bottom/top dibangun dengan iterated finite bounds.
 - **Keterkaitan:** Alat: B33-02D, B33-11A; Pemakai: B33-18B, B33-18C, B33-18D, B33-18E; Orientasi: Pemeriksaan Bab pada B33-18E; Catatan: Titik verifikasi Bab: Maka m lower S dan dominates every lower bound, sehingga inf S=m / empty S menghasilkan top=sup L.

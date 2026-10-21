@@ -59,6 +59,7 @@ def specs():
                 u['brief']['Keterkaitan']='; '.join(['Alat: '+tools,'Pemakai: '+users,
                     'Orientasi: '+u['orientation'],'Catatan: '+u['link_note']])
                 if uid=='B31-12D':u['brief']['Definisi & notasi']=u['brief']['Definisi & notasi'].replace('di=dim Vi','d_i = dim V_i')
+                if uid=='B33-06D':u['brief']['Batas & asumsi']='L lattice tak kosong; A⊆L tak kosong dan setiap Si adalah sublattice yang memuat A. Irisan keluarga indeks kosong ditafsirkan sebagai L.'
             c['outcomes']=[u['brief']['Tujuan'] for u in c['units']]
         s['metadata']['hasil_belajar']=[c['outcomes'] for c in s['chapters']]
     prior.old.check(ss)

@@ -22,7 +22,14 @@ def main():
         folder.mkdir(exist_ok=True)
         tarpath=Path('/home/user')/(name+'.tar')
         with tarpath.open('wb') as f:subprocess.run(['git','archive','--format=tar',ref],stdout=f,check=True,cwd=b.ROOT)
-        with tarfile.open(tarpath) as f:f.extractall(folder,filter='data')
+        with tarfile.open(tarpath) as f:
+            # Compatibility with Python lacking extractall(filter=...). Only regular
+            # files/directories from this local git archive may enter the scratch tree.
+            for member in f.getmembers():
+                dest=(folder/member.name).resolve()
+                assert dest==folder.resolve() or folder.resolve() in dest.parents
+                assert member.isfile() or member.isdir(),member.name
+            f.extractall(folder)
         return folder
     view=archive(commit,'r09_audit_view')
     old=archive(b.prior.SNAPSHOT,'r09_reference_r07')
