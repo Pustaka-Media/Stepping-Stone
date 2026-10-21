@@ -1,0 +1,13 @@
+PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN; R08 parsial; 117 unit authored;1026protected;745registry; anchors24; graph1698
+PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN; R08 parsial; 117 unit authored;1026protected;745registry; anchors24; graph1698
+PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN; R08 parsial; 117 unit authored;1026protected;745registry; anchors24; graph1698
+IDEMPOTENT_OUTPUTS 20
+MUTANT_REJECTED empty_goal
+MUTANT_REJECTED duplicate_goal
+MUTANT_REJECTED bad_id
+MUTANT_REJECTED missing_label
+MUTANT_REJECTED scope_changed
+MUTANT_REJECTED missing_source
+MUTANT_REJECTED critical_anchor
+MUTANT_REJECTED broken_backlink
+PASS1010unique;0glue;0short_examples;8new_mutants_rejected;historical56not_rerun

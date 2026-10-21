@@ -10,80 +10,80 @@
 <details>
 <summary><strong>A. Dua slot terpisah</strong></summary>
 
-**Catatan:** Uji setiap slot sebelum membangun ruang universal.
+**Catatan:** Menguji b pada satu pasangan v, w tidak membuktikan linearitas untuk seluruh masukan.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memeriksa linearitas tiap slot melalui dua residual dan membedakannya dari linearitas pada direct product.
+- **Tujuan:** Pembaca mampu menguji bilinearitas dengan residual pada masing-masing slot dan menolak uji linearitas gabungan yang tidak sesuai.
 - **Poin bahasan:** • memeriksa linearitas b(v, −) dan b(−, w); • skalar keluar dari satu slot; • b(0, w)=0
-- **Definisi & notasi:** Notasi lokal: b_v(w)=b(v, w), b^w(v)=b(v, w).
-- **Rumus & prosedur:** 1) Tahan v dan hitung b(v, αw+βw′)−αb(v, w)−βb(v, w′). 2) Ulangi pada slot v; kedua residual harus nol, sedangkan b(v, 0)=0 mengikuti linearitas.
-- **Contoh & latihan:** b(x, y)=xᵀAy pada k². Pada Q², b(x, y)=x1y2 memberi b((2, 3), (4, 5))=10. Jika x diganti 3x, hasil30; jika kedua inputs ditambah, empat cross terms muncul. Hitung residual linearitas gabungan pada x=y=(1, 1).
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: bekal metadata buku; Pemakai: B29-01B, B29-01C, B29-01D, B29-01E, B29-03A, B29-03B, B29-03C, B29-03D, B29-03E; Orientasi: Pemeriksaan Bab pada B29-01E; Catatan: Titik verifikasi Bab: Jika semua Bij=0 maka b=0 / sebaliknya b=0 memaksa Bij=0.
+- **Definisi & notasi:** Peta bilinear ialah fungsi dua masukan v∈V, w∈W yang linear terhadap setiap masukan ketika yang lain ditahan tetap. Notasi b_v adalah fungsi w↦b(v, w). Notasi lokal: b_v(w)=b(v, w), b^w(v)=b(v, w).
+- **Rumus & prosedur:** 1) Tetapkan v dan tulis residual Rw=b(v, αw+βw′)−αb(v, w)−βb(v, w′); ekspansi rumus b harus membatalkan setiap suku untuk semua skalar α, β. 2) Tetapkan w lalu evaluasi Rv=b(αv+βv′, w)−αb(v, w)−βb(v′, w); simpulkan bilinear hanya jika Rv=Rw=0 identik, termasuk pengujian b(0, w)=b(v, 0)=0.
+- **Contoh & latihan:** Contoh: Bentuk bilinear b pada Q² diberikan b(x, y)=x1y2+2x2y1 sehingga b((1, 2), (3, 4))=16 dan b((2, 4), (3, 4))=32. Latihan: Tentukan b((1, 2), (0, 1)) lalu periksa linearitas slot kedua pada jumlah (3, 4)+(0, 1).
+- **Batas & asumsi:** V=W=Q² pada perhitungan; linearitas setiap slot memakai skalar dalam field yang sama.
+- **Keterkaitan:** Alat: bekal metadata buku; Pemakai: B29-01B, B29-01C, B29-01D, B29-01E, B29-03A, B29-03B, B29-03C, B29-03D, B29-03E; Orientasi: Penggunaan hasil: Menguji bilinearitas dengan residual pada masing-masing slot dan menolak uji linearitas gabungan yang tidak sesuai. Lanjutkan dengan tentukan b((1, 2), (0, 1)) lalu periksa linearitas slot kedua pada jumlah (3, 4)+(0, 1).; Catatan: Menguji b pada satu pasangan v, w tidak membuktikan linearitas untuk seluruh masukan.
 
 </details>
 
 <details>
 <summary><strong>B. Peta universal bukan linear gabungan</strong></summary>
 
-**Catatan:** Uji setiap slot sebelum membangun ruang universal.
+**Catatan:** Penjumlahan dua pasangan mengubah kedua slot sehingga menghasilkan dua suku silang.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Ekspansi b(v+v′, w+w′) menghasilkan empat suku” pada “Peta universal bukan linear gabungan”.
+- **Tujuan:** Pembaca mampu membedakan sifat linear pada ruang hasil kali dengan sifat linear terpisah melalui suku silang.
 - **Poin bahasan:** • membandingkan b(v+v′, w+w′); • empat suku muncul; • cross terms tidak hilang
-- **Definisi & notasi:** Notasi lokal: v, v′∈V; w, w′∈W.
-- **Rumus & prosedur:** 1) Ekspansi b(v+v′, w+w′) menghasilkan empat suku. 2) Kurangi b(v, w)+b(v′, w′); b(v, w′)+b(v′, w) adalah penghalang linearitas gabungan.
-- **Contoh & latihan:** Perkalian k×k→k bilinear tetapi bukan linear pada direct sum.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-01A; Pemakai: B29-01E; Orientasi: Pemeriksaan Bab pada B29-01E; Catatan: Titik verifikasi Bab: Jika semua Bij=0 maka b=0 / sebaliknya b=0 memaksa Bij=0.
+- **Definisi & notasi:** Linearitas gabungan berarti f(u+v)=f(u)+f(v) pada ruang V×W dengan penjumlahan komponen. Bilinearitas tidak mensyaratkan persamaan ini karena kedua slot dapat berubah sekaligus. Notasi lokal: v, v′∈V; w, w′∈W.
+- **Rumus & prosedur:** 1) Ekspansi dengan linearitas terpisah memberi b(v+v′, w+w′)=b(v, w)+b(v, w′)+b(v′, w)+b(v′, w′); pertahankan kedua suku silang saat membandingkan penjumlahan pasangan. 2) Kurangkan b(v, w)+b(v′, w′) dan hitung R=b(v, w′)+b(v′, w); pada Q dengan b(x, y)=xy dan semua input 1, R=2≠0, jadi linearitas gabungan gagal.
+- **Contoh & latihan:** Contoh: Peta hasil kali b:Q×Q→Q, b(x, y)=xy, bersifat bilinear tetapi b((1, 0)+(0, 1))=1 sementara b(1, 0)+b(0, 1)=0. Latihan: Ulangi uji linearitas gabungan pada pasangan (2, 0) dan (0, 3), lalu jelaskan asal selisih 6.
+- **Batas & asumsi:** Ruang hasil kali menggunakan operasi komponen; b(x, y)=xy dihitung atas Q, bukan sebagai peta satu variabel.
+- **Keterkaitan:** Alat: B29-01A; Pemakai: B29-01E; Orientasi: Penggunaan hasil: Membedakan sifat linear pada ruang hasil kali dengan sifat linear terpisah melalui suku silang. Lanjutkan dengan ulangi uji linearitas gabungan pada pasangan (2, 0) dan (0, 3), lalu jelaskan asal selisih 6.; Catatan: Penjumlahan dua pasangan mengubah kedua slot sehingga menghasilkan dua suku silang.
 
 </details>
 
 <details>
 <summary><strong>C. Tiga slot</strong></summary>
 
-**Catatan:** Uji setiap slot sebelum membangun ruang universal.
+**Catatan:** Contoh dua slot tidak cukup untuk memeriksa koefisien pada slot ketiga.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menuliskan v=Σai ei, w=Σbj fj, u=Σcl gl dan memeriksa alasannya pada “Tiga slot”.
+- **Tujuan:** Pembaca mampu menentukan peta trilinear dari nilai basis dan membuktikan linearitas tiga slot secara terpisah.
 - **Poin bahasan:** • mengembangkan t(v₁+v₂, w, u); • slot lain tetap; • iterasikan ekspansi
-- **Definisi & notasi:** Notasi lokal: t:V×W×U→k.
-- **Rumus & prosedur:** 1) Tulis v=Σai ei, w=Σbj fj, u=Σcl gl. 2) Evaluasi t=Σai bj cl t(ei, fj, gl); jumlah ini linear pada setiap keluarga koefisien.
-- **Contoh & latihan:** t(x, y, z)=x1y2z1 pada k². Pada Q², b(x, y)=x1y2 memberi b((2, 3), (4, 5))=10. Jika x diganti 3x, hasil30; jika kedua inputs ditambah, empat cross terms muncul. Hitung residual linearitas gabungan pada x=y=(1, 1).
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-01A; Pemakai: B29-12A, B29-12B, B29-12C, B29-12D, B29-12E; Orientasi: Pemeriksaan Bab pada B29-01E; Catatan: Titik verifikasi Bab: Jika semua Bij=0 maka b=0 / sebaliknya b=0 memaksa Bij=0.
+- **Definisi & notasi:** Peta trilinear adalah fungsi tiga masukan yang linear pada masing-masing slot dengan dua slot lain tetap. Koefisien t(ei, ej, ek) menentukan seluruh nilai lewat ekspansi basis. Notasi lokal: t:V×W×U→k.
+- **Rumus & prosedur:** 1) Nyatakan v=Σi ai ei, w=Σj bj fj, u=Σl cl gl lalu kembangkan slot pertama t(v, w, u)=Σi ai t(ei, w, u), dengan dua slot lainnya tetap dan jumlah finite. 2) Kembangkan slot kedua dan ketiga menjadi t(v, w, u)=Σi, j, l ai bj cl t(ei, fj, gl); periksa masing-masing keluarga koefisien muncul berpangkat satu untuk membuktikan tiga linearitas terpisah.
+- **Contoh & latihan:** Contoh: Peta trilinear t:Q²×Q²×Q²→Q, t(x, y, z)=x1y2z1, bernilai 30 pada ((2, 1), (0, 3), (5, 4)). Latihan: Ganti z dengan (1, 0)+(4, 4) dan tunjukkan bahwa dua nilai trilinear yang dijumlahkan tetap menghasilkan 30.
+- **Batas & asumsi:** Ketiga ruang pada contoh Q²; tiga slot tidak digabung menjadi satu syarat linearitas pada Q⁶.
+- **Keterkaitan:** Alat: B29-01A; Pemakai: B29-12A, B29-12B, B29-12C, B29-12D, B29-12E; Orientasi: Penggunaan hasil: Menentukan peta trilinear dari nilai basis dan membuktikan linearitas tiga slot secara terpisah. Lanjutkan dengan ganti z dengan (1, 0)+(4, 4) dan tunjukkan bahwa dua nilai trilinear yang dijumlahkan tetap menghasilkan 30.; Catatan: Contoh dua slot tidak cukup untuk memeriksa koefisien pada slot ketiga.
 
 </details>
 
 <details>
 <summary><strong>D. Nilai pada basis</strong></summary>
 
-**Catatan:** Uji setiap slot sebelum membangun ruang universal.
+**Catatan:** Kesamaan satu nilai b(x, y) tidak menjamin kesamaan seluruh tabel koefisien.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Dari x=Σxi ei, y=Σyj fj peroleh b(x, y)=Σxi Bij yj” pada “Nilai pada basis”.
+- **Tujuan:** Pembaca mampu merekonstruksi bentuk bilinear secara unik dari tabel nilainya pada pasangan basis.
 - **Poin bahasan:** • menulis semua argumen dalam basis; • mengumpulkan product koefisien; • nilai basis menentukan map
-- **Definisi & notasi:** Notasi lokal: Bij=b(ei, fj).
-- **Rumus & prosedur:** 1) Dari x=Σxi ei, y=Σyj fj peroleh b(x, y)=Σxi Bij yj. 2) Jika semua Bij=0 maka b=0; sebaliknya b=0 memaksa Bij=0.
-- **Contoh & latihan:** Bilinear k²×k³→k ditentukan enam angka. Pada Q², b(x, y)=x1y2 memberi b((2, 3), (4, 5))=10. Jika x diganti 3x, hasil30; jika kedua inputs ditambah, empat cross terms muncul. Hitung residual linearitas gabungan pada x=y=(1, 1).
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-01A; Pemakai: B29-01E; Orientasi: Pemeriksaan Bab pada B29-01E; Catatan: Titik verifikasi Bab: Jika semua Bij=0 maka b=0 / sebaliknya b=0 memaksa Bij=0.
+- **Definisi & notasi:** Tabel koefisien bilinear adalah keluarga Bij=b(ei, fj) untuk dua basis yang ditentukan. Rumus b(x, y)=Σij xiBijyj memperluas tabel menjadi peta bilinear. Notasi lokal: Bij=b(ei, fj).
+- **Rumus & prosedur:** 1) Tetapkan Bij=b(ei, fj), lalu substitusi x=Σi xi ei, y=Σj yj fj agar ekspansi bilinear memberi b(x, y)=Σi, j xi Bij yj; cocokkan ukuran matrix dengan dua basis input. 2) Evaluasi kembali pada x=ei, y=fj untuk memperoleh Bij=b(ei, fj); jika seluruh Bij=0 maka ekspansi identik nol, dan sebaliknya b=0 memaksa setiap koefisien basis nol.
+- **Contoh & latihan:** Contoh: Dengan basis standar Q², matriks nilai bilinear B=[[1, 2], [0, 3]] memberi b((2, 1), (1, 4))=30 melalui xᵀBy. Latihan: Cari b((0, 1), (5, 2)) hanya dari empat nilai basis, kemudian ubah B22 menjadi 0 dan hitung perbedaannya.
+- **Batas & asumsi:** Basis domain kiri dan kanan harus disebut sebelum tabel B ditafsirkan; x, y adalah vektor kolom.
+- **Keterkaitan:** Alat: B29-01A; Pemakai: B29-01E; Orientasi: Penggunaan hasil: Merekonstruksi bentuk bilinear secara unik dari tabel nilainya pada pasangan basis. Lanjutkan dengan cari b((0, 1), (5, 2)) hanya dari empat nilai basis, kemudian ubah B22 menjadi 0 dan hitung perbedaannya.; Catatan: Kesamaan satu nilai b(x, y) tidak menjamin kesamaan seluruh tabel koefisien.
 
 </details>
 
 <details>
 <summary><strong>E. Sertifikat kegagalan multilinear</strong></summary>
 
-**Catatan:** Uji setiap slot sebelum membangun ruang universal.
+**Catatan:** Saksi penolakan bergantung field, sedangkan pembuktian linearitas memerlukan semua masukan.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Pada Q ambil x=x′=y=1 untuk b(x, y)=x²y” pada “Sertifikat kegagalan multilinear”.
+- **Tujuan:** Pembaca mampu menyajikan satu sertifikat numerik yang sah untuk membantah klaim multilinearitas.
 - **Poin bahasan:** • mencari satu slot nonlinear; • memilih input yang melanggar additivity; • menyatakan field
-- **Definisi & notasi:** Notasi lokal: r(x, x′; y)=b(x+x′, y)−b(x, y)−b(x′, y).
-- **Rumus & prosedur:** 1) Pada Q ambil x=x′=y=1 untuk b(x, y)=x²y. 2) Residualnya 4−1−1=2≠0; satu witness membatalkan bilinearitas.
-- **Contoh & latihan:** b(x, y)=x²y atas Q gagal, atas F2 fungsi x²=x berbeda konteks.
-- **Batas & asumsi:** Field Q untuk witness; perilaku fungsi di F2 diperiksa terpisah.
-- **Keterkaitan:** Alat: B29-01A, B29-01B, B29-01D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Multilinear bukan linear bersama; Catatan: Titik verifikasi Bab: Jika semua Bij=0 maka b=0 / sebaliknya b=0 memaksa Bij=0.
+- **Definisi & notasi:** Sertifikat kegagalan bilinearitas ialah pilihan masukan dan skalar yang membuat salah satu residual linearitas tidak nol. Residual r mengukur selisih nilai fungsi dengan nilai yang diwajibkan aksioma. Notasi lokal: r(x, x′; y)=b(x+x′, y)−b(x, y)−b(x′, y).
+- **Rumus & prosedur:** 1) Pada Q gunakan b(x, y)=x²y dan bekukan y=1; bandingkan b(1+1, 1)=4 dengan b(1, 1)+b(1, 1)=2 untuk menguji additivity slot pertama pada input terdefinisi. 2) Hitung residual 4−2=2≠0 di Q lalu simpulkan slot pertama bukan linear; satu pelanggaran cukup membantah bilinearitas walaupun b(x, −) linear untuk setiap x tetap.
+- **Contoh & latihan:** Contoh: Untuk c(x, y)=x²y di Q, residual penjumlahan slot pertama pada (1, 2; 3) adalah c(3, 3)−c(1, 3)−c(2, 3)=12. Latihan: Uji residual homogenitas c(2x, y)−2c(x, y) pada x=y=1 dan jelaskan mengapa satu kegagalan sudah cukup.
+- **Batas & asumsi:** Field Q untuk c(x, y)=x²y; pada F2 fungsi x² sama dengan x sehingga saksi ini tidak dipindahkan langsung.
+- **Keterkaitan:** Alat: B29-01A, B29-01B, B29-01D; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Menyajikan satu sertifikat numerik yang sah untuk membantah klaim multilinearitas. Lanjutkan dengan uji residual homogenitas c(2x, y)−2c(x, y) pada x=y=1 dan jelaskan mengapa satu kegagalan sudah cukup.; Catatan: Saksi penolakan bergantung field, sedangkan pembuktian linearitas memerlukan semua masukan.
 
 </details>
 
@@ -92,7 +92,7 @@
 <details>
 <summary><strong>Bab 2: Dual untuk evaluasi</strong></summary>
 
-**Catatan:** Dual dipakai sebagai alat koefisien tensor,bukan pengulangan kursus dual. Definisi Bab: V*=Homk(V, k); basis ei dan dual εi dengan εi(ej)=δij. Batas Bab: Dimensi hingga untuk identifikasi double dual onto.
+**Catatan:** Dual dipakai sebagai alat koefisien tensor, bukan pengulangan kursus dual. Definisi Bab: V*=Homk(V, k); basis ei dan dual εi dengan εi(ej)=δij. Batas Bab: Dimensi hingga untuk identifikasi double dual onto.
 
 <details>
 <summary><strong>A. Mengekstrak koordinat</strong></summary>
@@ -254,7 +254,7 @@
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Map ε1(v)η1(w) bilinear, maka turun melalui quotient” pada “Kelas nol versus simbol nol”.
 - **Poin bahasan:** • mengenali kombinasi relasi dalam kernel; • tidak membatalkan tensor sembarang; • memakai evaluasi linear sebagai saksi nonzero
 - **Definisi & notasi:** Notasi lokal: ℓij:T→k, ℓij(v⊗w)=εi(v)ηj(w).
-- **Rumus & prosedur:** 1) Map ε1(v)η1(w) bilinear, maka turun melalui quotient. 2) Nilainya pada e1⊗f1 adalah1, jadi kelas itu bukan nol.
+- **Rumus & prosedur:** 1) Map ε1(v)η1(w) bilinear, maka turun melalui quotient. 2) Nilainya pada e1⊗f1 adalah 1, jadi kelas itu bukan nol.
 - **Contoh & latihan:** e1⊗f1≠0 akan disaksikan ε1⊗η1. Dalam quotient tensor Q×Q, (2⊗3)=6(1⊗1) karena balancing dua kali. Functional ℓ(a⊗b)=ab memberi 6, memastikan class tersebut nonzero. Bandingkan generator formal [2, 3] sebelum quotient.
 - **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
 - **Keterkaitan:** Alat: B29-01A, B29-03A, B29-03B, B29-03C, B29-03D; Pemakai: B29-05E; Orientasi: Integrasi hasil dan batas Bab: Konstruksi tensor melalui quotient; Catatan: Titik verifikasi Bab: Keempat hasil nol membuktikan τ bilinear / q surjective membuat pure tensors span T.
@@ -319,32 +319,32 @@
 <details>
 <summary><strong>D. Memakai universal property untuk definisi</strong></summary>
 
-**Catatan:** Isomorfisme unik berarti kompatibel dengan peta universal.
+**Catatan:** Menentukan nilai simbol belum membuktikan rumus turun ke hasil bagi.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Linearitas f, g dan balancing tensor target membuat F bilinear” pada “Memakai universal property untuk definisi”.
+- **Tujuan:** Pembaca mampu mendefinisikan peta pada tensor melalui universal property dan membuktikan kebebasannya dari presentasi tensor.
 - **Poin bahasan:** • memulai dengan bilinear formula; • menyebut codomain; • baru menyatakan linear extension
-- **Definisi & notasi:** Notasi lokal: F(v, w)=f(v)⊗g(w).
+- **Definisi & notasi:** Universal property tensor mengubah peta bilinear dari V×W menjadi peta linear tunggal pada V⊗W. Formula pada simbol murni sah hanya setelah bilinearitas masukan dipastikan. Notasi lokal: F(v, w)=f(v)⊗g(w).
 - **Rumus & prosedur:** 1) Linearitas f, g dan balancing tensor target membuat F bilinear. 2) Universal property memberi satu map linear L dengan L(v⊗w)=F(v, w); jangan mendefinisikannya pada dekomposisi yang belum terbukti bebas.
-- **Contoh & latihan:** v⊗w↦f(v)⊗g(w) belum sah tanpa pemeriksaan.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-03D, B29-04A, B29-04B, B29-04C; Pemakai: B29-06A, B29-06B, B29-06C, B29-06D, B29-06E; Orientasi: Pemeriksaan Bab pada B29-04E; Catatan: Titik verifikasi Bab: Universal property memberi satu map linear L dengan L(v⊗w)=F(v, w) / jangan mendefinisikannya pada dekomposisi yang belum terbukti bebas.
+- **Contoh & latihan:** Contoh: Jika f:Q→Q, f(x)=2x dan g:Q→Q, g(y)=3y, peta tensor yang diturunkan mengirim 1⊗1 ke 6(1⊗1). Latihan: Buktikan bilinearitas (x, y)↦f(x)⊗g(y), lalu hitung citra 4⊗5 melalui faktor linear.
+- **Batas & asumsi:** f, g linear atas field Q pada contoh; nilai simbol murni harus kompatibel relasi tensor.
+- **Keterkaitan:** Alat: B29-03D, B29-04A, B29-04B, B29-04C; Pemakai: B29-06A, B29-06B, B29-06C, B29-06D, B29-06E; Orientasi: Penggunaan hasil: Mendefinisikan peta pada tensor melalui universal property dan membuktikan kebebasannya dari presentasi tensor. Lanjutkan dengan buktikan bilinearitas (x, y)↦f(x)⊗g(y), lalu hitung citra 4⊗5 melalui faktor linear.; Catatan: Menentukan nilai simbol belum membuktikan rumus turun ke hasil bagi.
 
 </details>
 
 <details>
 <summary><strong>E. Membedakan existence dan uniqueness</strong></summary>
 
-**Catatan:** Isomorfisme unik berarti kompatibel dengan peta universal.
+**Catatan:** Keunikan suatu faktor yang tidak ada bukan pemenuhan universal property.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Andaikan τ0 universal lalu faktor b(x, y)=xy melalui0” pada “Membedakan existence dan uniqueness”.
+- **Tujuan:** Pembaca mampu memisahkan syarat existence dan uniqueness pada objek universal melalui counterexample bertipe benar.
 - **Poin bahasan:** • memisahkan pembentukan quotient dan penentuan map; • menguji pasangan palsu; • menjelaskan mengapa T=0 gagal umum
-- **Definisi & notasi:** Notasi lokal: τ0:k×k→0.
+- **Definisi & notasi:** Pasangan universal terdiri dari ruang T dan peta bilinear τ sedemikian sehingga setiap b mempunyai tepat satu faktor linear T→U. Kata tepat satu memuat dua kewajiban, yaitu adanya faktor dan keunikannya. Notasi lokal: τ0:k×k→0.
 - **Rumus & prosedur:** 1) Andaikan τ0 universal lalu faktor b(x, y)=xy melalui0. 2) Setiap map0→k bernilai0, berlawanan dengan b(1,1)=1; existence objek universal bukan hanya klaim uniqueness.
-- **Contoh & latihan:** b:k×k→k, b(1,1)=1 menghalangi universal object nol.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-03D, B29-04A, B29-04B; Pemakai: B29-18A; Orientasi: Integrasi hasil dan batas Bab: Universal property dan keunikan; Catatan: Titik verifikasi Bab: Universal property memberi satu map linear L dengan L(v⊗w)=F(v, w) / jangan mendefinisikannya pada dekomposisi yang belum terbukti bebas.
+- **Contoh & latihan:** Contoh: Objek nol tidak universal bagi b:Q×Q→Q, b(x, y)=xy karena setiap peta linear dari 0 bernilai nol tetapi b(1,1)=1. Latihan: Jelaskan mengapa uniqueness faktor melalui 0 dapat berlaku tanpa existence, dengan memakai b yang sama.
+- **Batas & asumsi:** Counterexample atas Q dengan U=Q; universal property harus mencakup semua b dan semua kodomain U.
+- **Keterkaitan:** Alat: B29-03D, B29-04A, B29-04B; Pemakai: B29-18A; Orientasi: Penggunaan hasil: Memisahkan syarat existence dan uniqueness pada objek universal melalui counterexample bertipe benar. Lanjutkan dengan jelaskan mengapa uniqueness faktor melalui 0 dapat berlaku tanpa existence, dengan memakai b yang sama.; Catatan: Keunikan suatu faktor yang tidak ada bukan pemenuhan universal property.
 
 </details>
 
@@ -353,7 +353,7 @@
 <details>
 <summary><strong>Bab 5: Basis tensor dan dimensi</strong></summary>
 
-**Catatan:** Coordinate functionals membuktikan independence,tidak hanya spanning. Definisi Bab: dim V=m, dim W=n; ei, fj basis, εi, ηj dual. Batas Bab: Formula mn mencakup ruang nol.
+**Catatan:** Coordinate functionals membuktikan independence, tidak hanya spanning. Definisi Bab: dim V=m, dim W=n; ei, fj basis, εi, ηj dual. Batas Bab: Formula mn mencakup ruang nol.
 
 <details>
 <summary><strong>A. Ekspansi semua tensor</strong></summary>
@@ -365,9 +365,9 @@
 - **Poin bahasan:** • mengembangkan v⊗w menjadiΣij ai bj ei⊗fj; • menjumlahkan untuk tensor umum; • memperoleh spanning mn
 - **Definisi & notasi:** Notasi lokal: cij=ai bj untuk v=Σai ei, w=Σbj fj.
 - **Rumus & prosedur:** 1) Ekspansi slot pertama dan kedua memberi v⊗w=Σij ai bj ei⊗fj. 2) Karena tensor umum jumlah finite pure tensors, pasangan basis ini span seluruh T.
-- **Contoh & latihan:** (e1+2e2)⊗(f1−f2) mempunyai empat suku. Untuk v=e1+2e2, w=3f1−f2, ekspansi ialah3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2. Functional ε2⊗η1 mengambil6. Gunakan extraction empat coordinates untuk memeriksa equality tensor.
+- **Contoh & latihan:** (e1+2e2)⊗(f1−f2) mempunyai empat suku. Untuk v=e1+2e2, w=3f1−f2, ekspansi ialah 3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2. Functional ε2⊗η1 mengambil6. Gunakan extraction empat coordinates untuk memeriksa equality tensor.
 - **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-04B; Pemakai: B29-05B, B29-05C, B29-05D; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi1, sehingga tensor itu tidak nol.
+- **Keterkaitan:** Alat: B29-02A, B29-04B; Pemakai: B29-05B, B29-05C, B29-05D; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi 1, sehingga tensor itu tidak nol.
 
 </details>
 
@@ -381,9 +381,9 @@
 - **Poin bahasan:** • membentuk bij(v, w)=εi(v)ηj(w); • memfaktor melalui tensor; • membaca satu koefisien
 - **Definisi & notasi:** Notasi lokal: ℓij(ea⊗fb)=δiaδjb.
 - **Rumus & prosedur:** 1) Faktor bilinear εi(v)ηj(w) melalui τ. 2) Terapkan hasilnya pada Σcab ea⊗fb; semua kecuali cab dengan a=i, b=j gugur.
-- **Contoh & latihan:** b̃12(e1⊗f2)=1. Untuk v=e1+2e2, w=3f1−f2, ekspansi ialah3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2. Functional ε2⊗η1 mengambil6. Gunakan extraction empat coordinates untuk memeriksa equality tensor.
+- **Contoh & latihan:** b̃12(e1⊗f2)=1. Untuk v=e1+2e2, w=3f1−f2, ekspansi ialah 3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2. Functional ε2⊗η1 mengambil6. Gunakan extraction empat coordinates untuk memeriksa equality tensor.
 - **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05A; Pemakai: B29-05C, B29-05D, B29-05E, B29-05F; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi1, sehingga tensor itu tidak nol.
+- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05A; Pemakai: B29-05C, B29-05D, B29-05E, B29-05F; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi 1, sehingga tensor itu tidak nol.
 
 </details>
 
@@ -397,25 +397,25 @@
 - **Poin bahasan:** • mengandaikanΣcij ei⊗fj=0; • menerapkan setiap b̃ij; • semua cij nol
 - **Definisi & notasi:** Notasi lokal: Σcij ei⊗fj=0.
 - **Rumus & prosedur:** 1) Aplikasikan ℓab untuk setiap pasangan(a, b). 2) Diperoleh cab=0 untuk semua pasangan, yang membuktikan independence.
-- **Contoh & latihan:** Basis k²⊗k³ mempunyai enam elemen. Untuk v=e1+2e2, w=3f1−f2, ekspansi ialah3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2. Functional ε2⊗η1 mengambil6. Gunakan extraction empat coordinates untuk memeriksa equality tensor.
+- **Contoh & latihan:** Basis k²⊗k³ mempunyai enam elemen. Untuk v=e1+2e2, w=3f1−f2, ekspansi ialah 3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2. Functional ε2⊗η1 mengambil6. Gunakan extraction empat coordinates untuk memeriksa equality tensor.
 - **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05A, B29-05B; Pemakai: B29-05D, B29-05E, B29-05F, B29-06A, B29-06B, B29-06C, B29-06D, B29-06E, B29-08A, B29-08B, B29-08C, B29-08D, B29-08E, B29-14A, B29-14B, B29-14C, B29-14D, B29-14E; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi1, sehingga tensor itu tidak nol.
+- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05A, B29-05B; Pemakai: B29-05D, B29-05E, B29-05F, B29-06A, B29-06B, B29-06C, B29-06D, B29-06E, B29-08A, B29-08B, B29-08C, B29-08D, B29-08E, B29-14A, B29-14B, B29-14C, B29-14D, B29-14E; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi 1, sehingga tensor itu tidak nol.
 
 </details>
 
 <details>
 <summary><strong>D. Dimensi dan ruang nol</strong></summary>
 
-**Catatan:** Coordinate functionals membuktikan independence, tidak hanya spanning.
+**Catatan:** Ruang nol bukan faktor identitas tensor; faktor identitas adalah field k.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menghitung mn anggota basis pasangan yang telah terbukti independent dan memeriksa alasannya pada “Dimensi dan ruang nol”.
+- **Tujuan:** Pembaca mampu menghitung dimensi tensor dari basis pasangan termasuk kasus salah satu ruang nol.
 - **Poin bahasan:** • menggabungkan span dan independence; • menghitung mn; • membuktikan V⊗0=0
-- **Definisi & notasi:** Notasi lokal: m=dim V, n=dim W.
+- **Definisi & notasi:** Basis tensor diperoleh dari seluruh pasangan anggota dua basis melalui ei⊗fj. Jumlah anggota mn memberi dimensi tensor, dengan basis kosong ketika m=0 atau n=0. Notasi lokal: m=dim V, n=dim W.
 - **Rumus & prosedur:** 1) Hitung mn anggota basis pasangan yang telah terbukti independent. 2) Jika n=0, semua v⊗0=0 sehingga T=0 dan formula tetap berlaku.
-- **Contoh & latihan:** k²⊗k³ berdimensi6, bukan5.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05A, B29-05B, B29-05C; Pemakai: B29-11C; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi1, sehingga tensor itu tidak nol.
+- **Contoh & latihan:** Contoh: Basis tensor Q²⊗Q³ mempunyai enam anggota ei⊗fj dengan 1≤i≤2, 1≤j≤3 sehingga dimensinya 6. Latihan: Tentukan dimensi Q⁰⊗Q³ dan buktikan mengapa semua simbol 0⊗w nol.
+- **Batas & asumsi:** Kedua ruang finite-dimensional atas field sama; formula dimensi tidak memakai penjumlahan m+n.
+- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05A, B29-05B, B29-05C; Pemakai: B29-11C; Orientasi: Penggunaan hasil: Menghitung dimensi tensor dari basis pasangan termasuk kasus salah satu ruang nol. Lanjutkan dengan tentukan dimensi Q⁰⊗Q³ dan buktikan mengapa semua simbol 0⊗w nol.; Catatan: Ruang nol bukan faktor identitas tensor, faktor identitas adalah field k.
 
 </details>
 
@@ -428,26 +428,26 @@
 - **Tujuan:** Pembaca mampu memperluas v dan w ke basis untuk memilih φ, ψ dan memeriksa alasannya pada “Pure tensor nonzero”.
 - **Poin bahasan:** • memilih functional dengan φ(v)=ψ(w)=1 untuk v, w nonzero; • evaluasi tensor memberi 1; • menyimpulkan v⊗w nonzero
 - **Definisi & notasi:** Notasi lokal: v, w≠0; φ(v)=ψ(w)=1.
-- **Rumus & prosedur:** 1) Perluas v dan w ke basis untuk memilih φ, ψ. 2) Functional φ⊗ψ menilai v⊗w menjadi1, sehingga tensor itu tidak nol.
+- **Rumus & prosedur:** 1) Perluas v dan w ke basis untuk memilih φ, ψ. 2) Functional φ⊗ψ menilai v⊗w menjadi 1, sehingga tensor itu tidak nol.
 - **Contoh & latihan:** Di atas field tidak ada contoh v, w nonzero dengan pure tensor nol.
 - **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-03E, B29-04B, B29-05B, B29-05C; Pemakai: B29-05F; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi1, sehingga tensor itu tidak nol.
+- **Keterkaitan:** Alat: B29-02A, B29-03E, B29-04B, B29-05B, B29-05C; Pemakai: B29-05F; Orientasi: Pemeriksaan Bab pada B29-05F; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi 1, sehingga tensor itu tidak nol.
 
 </details>
 
 <details>
 <summary><strong>F. Pure tensor berskala</strong></summary>
 
-**Catatan:** Coordinate functionals membuktikan independence, tidak hanya spanning.
+**Catatan:** Menyamakan tensors tidak sama dengan menyamakan kedua faktor secara terpisah.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memilih ψ(w)=1; contraction memberi v=ψ(w′)v′ sehingga v′=av dengan a≠0 dan memeriksa alasannya pada “Pure tensor berskala”.
+- **Tujuan:** Pembaca mampu menentukan ketidakunikan pasangan faktor suatu tensor murni nonzero melalui penskalaan.
 - **Poin bahasan:** • membandingkan v⊗w=v′⊗w′ nonzero lewat functional; • membuktikan v′=av, w′=a⁻¹w; • membedakan penjumlahan
-- **Definisi & notasi:** Notasi lokal: v⊗w=v′⊗w′≠0.
+- **Definisi & notasi:** Tensor murni adalah elemen yang dapat ditulis v⊗w dengan satu pasangan faktor. Pada tensor murni nonzero, persamaan v⊗w=v′⊗w′ memaksa v′=av, w′=a⁻¹w untuk a≠0. Notasi lokal: v⊗w=v′⊗w′≠0.
 - **Rumus & prosedur:** 1) Pilih ψ(w)=1; contraction memberi v=ψ(w′)v′ sehingga v′=av dengan a≠0. 2) Pilih φ(v)=1 lalu contraction kedua memberi w=aw′, jadi w′=a⁻¹w.
-- **Contoh & latihan:** e1⊗2f1=2e1⊗f1.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05B, B29-05C, B29-05E; Pemakai: B29-17A; Orientasi: Integrasi hasil dan batas Bab: Basis tensor dan dimensi; Catatan: Titik verifikasi Bab: Functional φ⊗ψ menilai v⊗w menjadi1, sehingga tensor itu tidak nol.
+- **Contoh & latihan:** Contoh: Di Q²⊗Q², (3e1)⊗(2f1)=6e1⊗f1=e1⊗(6f1), sehingga tiga pilihan faktor menyatakan tensor yang sama. Latihan: Buktikan dua pasangan faktor nonzero untuk tensor murni yang sama harus berbeda oleh skalar nonzero yang saling invers.
+- **Batas & asumsi:** Semua faktor nonzero dalam pembuktian penskalaan; kasus tensor nol mempunyai kebebasan yang lebih besar.
+- **Keterkaitan:** Alat: B29-02A, B29-04B, B29-05B, B29-05C, B29-05E; Pemakai: B29-17A; Orientasi: Penggunaan hasil: Menentukan ketidakunikan pasangan faktor suatu tensor murni nonzero melalui penskalaan. Lanjutkan dengan buktikan dua pasangan faktor nonzero untuk tensor murni yang sama harus berbeda oleh skalar nonzero yang saling invers.; Catatan: Menyamakan tensors tidak sama dengan menyamakan kedua faktor secara terpisah.
 
 </details>
 
@@ -541,9 +541,9 @@
 </details>
 
 <details>
-<summary><strong>Bab 7: Asosiasi,flip dan direct sum</strong></summary>
+<summary><strong>Bab 7: Asosiasi, flip dan direct sum</strong></summary>
 
-**Catatan:** Isomorfisme kanonik ditentukan formula,bukan equality literal ruang. Definisi Bab: α:(V⊗W)⊗U→V⊗(W⊗U), s(v⊗w)=w⊗v. Batas Bab: Semua peta dibuktikan linear memakai universal property.
+**Catatan:** Isomorfisme kanonik ditentukan formula, bukan equality literal ruang. Definisi Bab: α:(V⊗W)⊗U→V⊗(W⊗U), s(v⊗w)=w⊗v. Batas Bab: Semua peta dibuktikan linear memakai universal property.
 
 <details>
 <summary><strong>A. Reassociation</strong></summary>
@@ -596,32 +596,32 @@
 <details>
 <summary><strong>D. Distributivitas direct sum</strong></summary>
 
-**Catatan:** Isomorfisme kanonik ditentukan formula, bukan equality literal ruang.
+**Catatan:** Kesamaan dimensi kedua ruang tidak menentukan isomorfisme kanonik yang dimaksud.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menetapkan D((v, w)⊗u)=(v⊗u, w⊗u) dan memeriksa alasannya pada “Distributivitas direct sum”.
+- **Tujuan:** Pembaca mampu mengonstruksi isomorfisme tensor dengan jumlah langsung serta invers eksplisitnya.
 - **Poin bahasan:** • memetakan (v, w)⊗u ke(v⊗u, w⊗u); • menyusun invers dari inclusions; • cek compositions
-- **Definisi & notasi:** Notasi lokal: D:(V⊕W)⊗U→(V⊗U)⊕(W⊗U).
+- **Definisi & notasi:** Distributivitas tensor adalah isomorfisme (V⊕W)⊗U→(V⊗U)⊕(W⊗U) yang mengirim (v, w)⊗u ke (v⊗u, w⊗u). Invers menjumlah citra dua penyisipan. Notasi lokal: D:(V⊕W)⊗U→(V⊗U)⊕(W⊗U).
 - **Rumus & prosedur:** 1) Tetapkan D((v, w)⊗u)=(v⊗u, w⊗u). 2) Jumlah map dari inclusions memberi inverse, diperiksa pada masing-masing summand generators.
-- **Contoh & latihan:** (k²⊕k)⊗k² berdimensi6.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-06B, B29-07A, B29-07C; Pemakai: B29-07E; Orientasi: Pemeriksaan Bab pada B29-07E; Catatan: Titik verifikasi Bab: Jumlah map dari inclusions memberi inverse, diperiksa pada masing-masing summand generators.
+- **Contoh & latihan:** Contoh: Peta distributivitas mengirim ((2, 3)⊗4) pada (Q⊕Q)⊗Q ke pasangan (8, 12) di Q⊗Q⊕Q⊗Q. Latihan: Tulis inverse menggunakan dua penyisipan jumlah langsung dan periksa kedua komposisi pada simbol murni.
+- **Batas & asumsi:** V, W, U atas field tetap; equality ruang tidak literal karena carrier dua konstruksi berbeda.
+- **Keterkaitan:** Alat: B29-06B, B29-07A, B29-07C; Pemakai: B29-07E; Orientasi: Penggunaan hasil: Mengonstruksi isomorfisme tensor dengan jumlah langsung serta invers eksplisitnya. Lanjutkan dengan tulis inverse menggunakan dua penyisipan jumlah langsung dan periksa kedua komposisi pada simbol murni.; Catatan: Kesamaan dimensi kedua ruang tidak menentukan isomorfisme kanonik yang dimaksud.
 
 </details>
 
 <details>
 <summary><strong>E. Coherence terukur</strong></summary>
 
-**Catatan:** Isomorfisme kanonik ditentukan formula, bukan equality literal ruang.
+**Catatan:** Menghapus tanda kurung pada notasi tidak menggantikan pemeriksaan equality dua komposisi.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memilih generator ((v⊗w)⊗u)⊗z dan telusuri kedua lintasan dan memeriksa alasannya pada “Coherence terukur”.
+- **Tujuan:** Pembaca mampu memverifikasi coherence reassociation empat faktor dengan membandingkan dua peta linear bertipe sama.
 - **Poin bahasan:** • membandingkan dua reassociation empat faktor; • keduanya sama pada pure tensors; • memakai spanning
-- **Definisi & notasi:** Notasi lokal: A, B dua map reassociation empat faktor.
+- **Definisi & notasi:** Coherence menyatakan komposisi peta reassociation yang mempunyai domain dan kodomain sama menghasilkan peta linear sama. Pemeriksaan dilakukan pada tensors murni yang merentang domain. Notasi lokal: A, B dua map reassociation empat faktor.
 - **Rumus & prosedur:** 1) Ambil generator ((v⊗w)⊗u)⊗z dan telusuri kedua lintasan. 2) Keduanya memberi v⊗(w⊗(u⊗z)); spanning membuktikan A=B.
-- **Contoh & latihan:** Tidak mengutip equality simbolik tanpa map.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-06B, B29-07A, B29-07B, B29-07C, B29-07D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Asosiasi, flip dan direct sum; Catatan: Titik verifikasi Bab: Jumlah map dari inclusions memberi inverse, diperiksa pada masing-masing summand generators.
+- **Contoh & latihan:** Contoh: Dua urutan reassociation pada (((e⊗f)⊗g)⊗h) sama-sama memberi e⊗(f⊗(g⊗h)), sehingga persamaan berlaku pada pembangkit murni. Latihan: Tuliskan dua komposisi dari empat faktor dan jelaskan mengapa equality pada pembangkit memperluas ke seluruh ruang.
+- **Batas & asumsi:** Empat ruang dan seluruh tanda kurung ditetapkan; hanya komposisi dengan domain-kodomain cocok yang dibandingkan.
+- **Keterkaitan:** Alat: B29-06B, B29-07A, B29-07B, B29-07C, B29-07D; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Memverifikasi coherence reassociation empat faktor dengan membandingkan dua peta linear bertipe sama. Lanjutkan dengan tuliskan dua komposisi dari empat faktor dan jelaskan mengapa equality pada pembangkit memperluas ke seluruh ruang.; Catatan: Menghapus tanda kurung pada notasi tidak menggantikan pemeriksaan equality dua komposisi.
 
 </details>
 
@@ -717,7 +717,7 @@
 <details>
 <summary><strong>Bab 9: Bentuk bilinear dan perubahan basis</strong></summary>
 
-**Catatan:** Bentuk adalah covariant tensor,bukan endomorphism tanpa identifikasi tambahan. Definisi Bab: b:V×V→k; B=(b(ei, ej)); V*⊗V*≅Bil(V×V, k). Batas Bab: Kongruensi matrix bukan similarity umum.
+**Catatan:** Bentuk adalah covariant tensor, bukan endomorphism tanpa identifikasi tambahan. Definisi Bab: b:V×V→k; B=(b(ei, ej)); V*⊗V*≅Bil(V×V, k). Batas Bab: Kongruensi matrix bukan similarity umum.
 
 <details>
 <summary><strong>A. Bilinear form sebagai tensor dual</strong></summary>
@@ -790,7 +790,7 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membentuk b+=(b+bᵗ)/2, b−=(b−bᵗ)/2 dan memeriksa alasannya pada “Transposisi bentuk”.
-- **Poin bahasan:** • mengirim b ke bᵗ(x, y)=b(y, x); • mengidentifikasi flip dua dual factors; • memisahkan dua eigenspaces bila2 invertible
+- **Poin bahasan:** • mengirim b ke bᵗ(x, y)=b(y, x); • mengidentifikasi flip dua dual factors; • memisahkan dua eigenspaces bila 2 invertible
 - **Definisi & notasi:** Notasi lokal: bᵗ(x, y)=b(y, x).
 - **Rumus & prosedur:** 1) Bentuk b+=(b+bᵗ)/2, b−=(b−bᵗ)/2. 2) Periksa b+ᵗ=b+, b−ᵗ=−b− dan b=b++b−.
 - **Contoh & latihan:** b=(b+bᵗ)/2+(b−bᵗ)/2 atas Q. B=diag(1, 2), P=[[1, 1], [0, 1]] memberi PᵀBP=[[1, 1], [1, 3]]. Hitung radical dengan solving Bx=0, yang hanya zero. Bandingkan determinant kongruensi det(P)²det(B)=2.
@@ -891,7 +891,7 @@
 <details>
 <summary><strong>Bab 11: Symmetric algebra sebagai pembanding</strong></summary>
 
-**Catatan:** Commutativity dipaksakan melalui ideal,tidak melalui pembagian factorial. Definisi Bab: S(V)=T(V)/(vw−wv), Sr grade r. Batas Bab: Field arbitrary; symmetrizer(1/r!) hanya bila r! invertible.
+**Catatan:** Commutativity dipaksakan melalui ideal, tidak melalui pembagian factorial. Definisi Bab: S(V)=T(V)/(vw−wv), Sr grade r. Batas Bab: Field arbitrary; symmetrizer(1/r!) hanya bila r! invertible.
 
 <details>
 <summary><strong>A. Relasi symmetric</strong></summary>
@@ -951,7 +951,7 @@
 - **Poin bahasan:** • merata-ratakan permutasi r factors bila r! invertible; • memeriksa projection; • menolak formula di characteristic pembagi r!
 - **Definisi & notasi:** Notasi lokal: Er=(1/r!)Σπ Pπ pada V⊗r.
 - **Rumus & prosedur:** 1) Reindex sum menunjukkan PσEr=Er dan Er²=Er. 2) Er mematikan permutation differences dan mengidentifikasi quotient symmetric dengan image Er.
-- **Contoh & latihan:** Untuk r=2 atas F2 tidak membagi dengan2.
+- **Contoh & latihan:** Untuk r=2 atas F2 tidak membagi dengan 2.
 - **Batas & asumsi:** r! invertible di k; quotient S(V) sendiri tetap terdefinisi di semua characteristic.
 - **Keterkaitan:** Alat: B29-10C, B29-11A, B29-11B; Pemakai: B29-11E; Orientasi: Pemeriksaan Bab pada B29-11E; Catatan: Titik verifikasi Bab: Er mematikan permutation differences dan mengidentifikasi quotient symmetric dengan image Er.
 
@@ -960,16 +960,16 @@
 <details>
 <summary><strong>E. Symmetric bukan exterior</strong></summary>
 
-**Catatan:** Commutativity dipaksakan melalui ideal, tidak melalui pembagian factorial.
+**Catatan:** Persamaan commutativity tidak memaksa square semua vektor menjadi nol.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Basis symmetric adalah e1², e1e2, e2²” pada “Symmetric bukan exterior”.
+- **Tujuan:** Pembaca mampu membedakan relasi symmetric dan exterior melalui square vektor serta dimensi komponen homogen.
 - **Poin bahasan:** • membandingkan relasi v² pada dua quotient; • menghitung degree2 dimensions; • menyatakan apa yang hilang
-- **Definisi & notasi:** Notasi lokal: S²(k²) dan Λ²(k²).
+- **Definisi & notasi:** Aljabar symmetric memaksakan uv=vu, sedangkan aljabar exterior memaksakan v²=0 untuk setiap v. Kedua hasil bagi tensor algebra mempunyai komponen homogen yang umumnya berbeda. Notasi lokal: S²(k²) dan Λ²(k²).
 - **Rumus & prosedur:** 1) Basis symmetric adalah e1², e1e2, e2². 2) Exterior membunuh kedua squares dan mengidentifikasi e2e1=−e1e2, menyisakan satu basis.
-- **Contoh & latihan:** S2(k²) dim3, Λ²(k²) dim1.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-10C, B29-11A, B29-11B, B29-11C, B29-11D; Pemakai: B29-18C; Orientasi: Integrasi hasil dan batas Bab: Symmetric algebra sebagai pembanding; Catatan: Titik verifikasi Bab: Er mematikan permutation differences dan mengidentifikasi quotient symmetric dengan image Er.
+- **Contoh & latihan:** Contoh: Pada Q², basis S² adalah e1², e1e2, e2² sedangkan basis Λ² hanya e1∧e2, sehingga dimensi 3 dan 1 berbeda. Latihan: Hitung citra (e1+e2)² pada masing-masing hasil bagi dan jelaskan mengapa tidak ada isomorfisme linear antar dua ruang derajat dua ini.
+- **Batas & asumsi:** V=Q² pada perhitungan dimensi; kedua konstruksi juga didefinisikan pada characteristic dua dengan relasi masing-masing.
+- **Keterkaitan:** Alat: B29-10C, B29-11A, B29-11B, B29-11C, B29-11D; Pemakai: B29-18C; Orientasi: Penggunaan hasil: Membedakan relasi symmetric dan exterior melalui square vektor serta dimensi komponen homogen. Lanjutkan dengan hitung citra (e1+e2)² pada masing-masing hasil bagi dan jelaskan mengapa tidak ada isomorfisme linear antar dua ruang derajat dua ini.; Catatan: Persamaan commutativity tidak memaksa square semua vektor menjadi nol.
 
 </details>
 
@@ -1031,32 +1031,32 @@
 <details>
 <summary><strong>D. Char2 counterexample</strong></summary>
 
-**Catatan:** Skew saja tidak memaksa diagonal nol ketika characteristic2; counterexample scalar product menutup kekeliruan itu.
+**Catatan:** Mengganti istilah alternating dengan antisymmetric tanpa memeriksa diagonal menghilangkan hipotesis pokok.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Di F2 nilai−b(y, x)=b(x, y) karena−1=1” pada “Char2 counterexample”.
+- **Tujuan:** Pembaca mampu membantah identifikasi skew dengan alternating ketika karakteristik field dua.
 - **Poin bahasan:** • mengambil b(x, y)=xy pada F2; • skew karena−1=1; • diagonal b(1,1)=1 melanggar alternating
-- **Definisi & notasi:** Notasi lokal: b:F2×F2→F2, b(x, y)=xy.
+- **Definisi & notasi:** Bentuk alternating harus bernilai nol saat dua argumen sama. Skew hanya mensyaratkan perubahan tanda pada pertukaran argumen, yang di karakteristik dua tidak lagi memaksa diagonal nol. Notasi lokal: b:F2×F2→F2, b(x, y)=xy.
 - **Rumus & prosedur:** 1) Di F2 nilai−b(y, x)=b(x, y) karena−1=1. 2) Akan tetapi b(1,1)=1, jadi skew tidak cukup menjadi alternating.
-- **Contoh & latihan:** Anti-symmetric wording tanpa diagonal tidak cukup.
-- **Batas & asumsi:** Field F2 untuk counterexample; syarat diagonal tetap eksplisit.
-- **Keterkaitan:** Alat: B29-01C, B29-09E, B29-12A, B29-12B; Pemakai: B29-12E; Orientasi: Pemeriksaan Bab pada B29-12E; Catatan: Titik verifikasi Bab: Akan tetapi b(1,1)=1, jadi skew tidak cukup menjadi alternating.
+- **Contoh & latihan:** Contoh: Di F2, bentuk b(x, y)=xy memenuhi b(x, y)=−b(y, x) tetapi b(1,1)=1 sehingga tidak alternating. Latihan: Tuliskan tabel keempat nilai b dan periksa secara terpisah sifat bilinear, skew, dan diagonal nol.
+- **Batas & asumsi:** Field F2 untuk counterexample; inferensi diagonal dari pembagian 2 tidak tersedia.
+- **Keterkaitan:** Alat: B29-01C, B29-09E, B29-12A, B29-12B; Pemakai: B29-12E; Orientasi: Penggunaan hasil: Membantah identifikasi skew dengan alternating ketika karakteristik field dua. Lanjutkan dengan tuliskan tabel keempat nilai b dan periksa secara terpisah sifat bilinear, skew, dan diagonal nol.; Catatan: Mengganti istilah alternating dengan antisymmetric tanpa memeriksa diagonal menghilangkan hipotesis pokok.
 
 </details>
 
 <details>
 <summary><strong>E. Faktorisasi bentuk alternating</strong></summary>
 
-**Catatan:** Relasi v∧v=0 adalah aksioma yang aman pada characteristic2.
+**Catatan:** Menghitung jumlah koefisien tidak menggantikan pemeriksaan bahwa faktor linear memenuhi rumus semula.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu mengembangkan semua arguments dalam basis dan hapus terms repeated index dan memeriksa alasannya pada “Faktorisasi bentuk alternating”.
+- **Tujuan:** Pembaca mampu merekonstruksi peta alternating dari nilai pada indeks basis meningkat dan memfaktorkannya melalui wedge.
 - **Poin bahasan:** • menentukan nilai pada tuple basis meningkat; • mengembangkan melalui signed permutations; • membuktikan uniqueness
-- **Definisi & notasi:** Notasi lokal: aI=a(e_i1, …, e_ir) untuk index meningkat.
+- **Definisi & notasi:** Nilai peta alternating pada repeated basis indices nol dan pada urutan berbeda ditentukan tanda permutasi. Karena itu koefisien pada indeks meningkat memberi peta linear tunggal pada ΛrV. Notasi lokal: aI=a(e_i1, …, e_ir) untuk index meningkat.
 - **Rumus & prosedur:** 1) Expand semua arguments dalam basis dan hapus terms repeated index. 2) Sort sisa terms dengan signs permutasi; nilai aI menentukan seluruh map secara unik.
-- **Contoh & latihan:** Alternating2-form pada k³ ditentukan tiga angka.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-01C, B29-12A, B29-12B, B29-12C, B29-12D; Pemakai: B29-13C; Orientasi: Integrasi hasil dan batas Bab: Alternating multilinear; Catatan: Titik verifikasi Bab: Akan tetapi b(1,1)=1, jadi skew tidak cukup menjadi alternating.
+- **Contoh & latihan:** Contoh: Bentuk alternating dua slot pada Q³ dengan a(e1, e2)=2, a(e1, e3)=−1, a(e2, e3)=4 memberi a(e1+e2, e3)=3. Latihan: Hitung a(e2+e3, e1−e2) melalui ekspansi basis dan tunjukkan bagaimana tiga koefisien menentukan semua nilainya.
+- **Batas & asumsi:** Basis finite V tetap dan field Q pada angka contoh; diagonal nol tetap ditetapkan bila karakteristik berubah.
+- **Keterkaitan:** Alat: B29-01C, B29-12A, B29-12B, B29-12C, B29-12D; Pemakai: B29-13C; Orientasi: Penggunaan hasil: Merekonstruksi peta alternating dari nilai pada indeks basis meningkat dan memfaktorkannya melalui wedge. Lanjutkan dengan hitung a(e2+e3, e1−e2) melalui ekspansi basis dan tunjukkan bagaimana tiga koefisien menentukan semua nilainya.; Catatan: Menghitung jumlah koefisien tidak menggantikan pemeriksaan bahwa faktor linear memenuhi rumus semula.
 
 </details>
 
@@ -1065,7 +1065,7 @@
 <details>
 <summary><strong>Bab 13: Exterior algebra dari ideal kuadrat</strong></summary>
 
-**Catatan:** Quotient homogeneous memaksakan square zero semua vector,bukan hanya basis tanpa cross relations. Definisi Bab: Λ(V)=T(V)/(v²:v∈V); wedge ditulis ∧; Λr grade r. Batas Bab: Untuk semua characteristic, pure v∧v=0.
+**Catatan:** Quotient homogeneous memaksakan square zero semua vector, bukan hanya basis tanpa cross relations. Definisi Bab: Λ(V)=T(V)/(v²:v∈V); wedge ditulis ∧; Λr grade r. Batas Bab: Untuk semua characteristic, pure v∧v=0.
 
 <details>
 <summary><strong>A. Ideal diagonal</strong></summary>
@@ -1205,32 +1205,32 @@
 <details>
 <summary><strong>D. Dimensi grade dan total</strong></summary>
 
-**Catatan:** Model subset membuktikan independence yang tidak diberi bukti di dokumentasi software.
+**Catatan:** Basis wedge diindeks subset, bukan urutan semua r-tuple yang akan menghitung ulang tanda permutasi.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menghitung subsets I ukuran r pada basis exterior dan memeriksa alasannya pada “Dimensi grade dan total”.
-- **Poin bahasan:** • menghitung subsets ukuran r; • memperoleh binomial(n, r); • menjumlahkan menjadi2ⁿ
-- **Definisi & notasi:** Notasi lokal: dim ΛrV=binomial(n, r).
+- **Tujuan:** Pembaca mampu menghitung dimensi setiap derajat exterior dan jumlah seluruh derajat dari model subset.
+- **Poin bahasan:** • menghitung subsets ukuran r; • memperoleh binomial(n, r); • menjumlahkan menjadi 2ⁿ
+- **Definisi & notasi:** Basis ΛrV diindeks subset ukuran r dari basis V, sehingga dimensinya binomial(n, r). Aljabar exterior total adalah jumlah langsung semua derajat, dengan dimensi 2^n jika dim V=n. Notasi lokal: dim ΛrV=binomial(n, r).
 - **Rumus & prosedur:** 1) Hitung subsets I ukuran r pada basis exterior. 2) Jumlahkan semua r:Σr binomial(n, r)=2ⁿ; untuk n=4, grade2 mempunyai6 basis.
-- **Contoh & latihan:** dim Λ²(k⁴)=6, total16.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-05C, B29-13B, B29-14A, B29-14B, B29-14C; Pemakai: B29-14E, B29-15A, B29-15B, B29-15C, B29-15D, B29-15E, B29-16A, B29-16B, B29-16C, B29-16D, B29-16E; Orientasi: Pemeriksaan Bab pada B29-14E; Catatan: Titik verifikasi Bab: Jumlahkan semua r:Σr binomial(n, r)=2ⁿ / untuk n=4, grade2 mempunyai6 basis.
+- **Contoh & latihan:** Contoh: Untuk V=Q⁴, dimensi exterior pada derajat 0 hingga 4 adalah 1, 4, 6, 4, 1 sehingga dimensi total 16. Latihan: Daftar keenam wedge basis derajat dua dan jelaskan mengapa derajat lima tidak mempunyai anggota basis.
+- **Batas & asumsi:** n finite dan 0≤r≤n untuk koefisien nonzero; derajat nol memiliki basis scalar 1.
+- **Keterkaitan:** Alat: B29-05C, B29-13B, B29-14A, B29-14B, B29-14C; Pemakai: B29-14E, B29-15A, B29-15B, B29-15C, B29-15D, B29-15E, B29-16A, B29-16B, B29-16C, B29-16D, B29-16E; Orientasi: Penggunaan hasil: Menghitung dimensi setiap derajat exterior dan jumlah seluruh derajat dari model subset. Lanjutkan dengan daftar keenam wedge basis derajat dua dan jelaskan mengapa derajat lima tidak mempunyai anggota basis.; Catatan: Basis wedge diindeks subset, bukan urutan semua r-tuple yang akan menghitung ulang tanda permutasi.
 
 </details>
 
 <details>
 <summary><strong>E. Ekspansi wedge eksplisit</strong></summary>
 
-**Catatan:** Model subset membuktikan independence yang tidak diberi bukti di dokumentasi software.
+**Catatan:** Suku repeated index dihapus, sedangkan suku urutan terbalik dipindah dengan tanda dan tidak dihapus.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu mengembangkan (e1+e2)∧(e2+e3) menjadi e12+e13+e22+e23 dan memeriksa alasannya pada “Ekspansi wedge eksplisit”.
+- **Tujuan:** Pembaca mampu mengekspansi wedge kombinasi linear dan mengurutkan indeks dengan tanda yang tepat.
 - **Poin bahasan:** • mengalikan bilinear; • menghapus diagonal; • mengumpulkan signs
-- **Definisi & notasi:** Notasi lokal: e12=e1∧e2, e13, e23.
+- **Definisi & notasi:** Ekspansi wedge memakai bilinearitas kemudian relasi ei∧ei=0 dan ej∧ei=−ei∧ej. Basis eij selalu diambil dengan i<j agar setiap koefisien dapat dibandingkan. Notasi lokal: e12=e1∧e2, e13, e23.
 - **Rumus & prosedur:** 1) Expand (e1+e2)∧(e2+e3) menjadi e12+e13+e22+e23. 2) e22=0, maka coefficient tiga basis tersisa semuanya1.
-- **Contoh & latihan:** (e1+e2)∧(e2+e3)=e12+e13+e23.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-05C, B29-13B, B29-14A, B29-14B, B29-14C, B29-14D; Pemakai: B29-16B; Orientasi: Integrasi hasil dan batas Bab: Basis wedge dan sign model; Catatan: Titik verifikasi Bab: Jumlahkan semua r:Σr binomial(n, r)=2ⁿ / untuk n=4, grade2 mempunyai6 basis.
+- **Contoh & latihan:** Contoh: Ekspansi (2e1+e2)∧(e1+3e3) memberi −e12+6e13+3e23 setelah square nol dan pertukaran urutan digunakan. Latihan: Hitung (e1−e3)∧(e2+e3) dan tulis hasil dalam basis e12, e13, e23 yang sama.
+- **Batas & asumsi:** V=Q³ dan derajat dua pada contoh; tanda minus dipahami sebagai skalar field, bukan urutan baru pada basis.
+- **Keterkaitan:** Alat: B29-05C, B29-13B, B29-14A, B29-14B, B29-14C, B29-14D; Pemakai: B29-16B; Orientasi: Penggunaan hasil: Mengekspansi wedge kombinasi linear dan mengurutkan indeks dengan tanda yang tepat. Lanjutkan dengan hitung (e1−e3)∧(e2+e3) dan tulis hasil dalam basis e12, e13, e23 yang sama.; Catatan: Suku repeated index dihapus, sedangkan suku urutan terbalik dipindah dengan tanda dan tidak dihapus.
 
 </details>
 
@@ -1326,85 +1326,85 @@
 <details>
 <summary><strong>Bab 16: Dual wedge dan contraction</strong></summary>
 
-**Catatan:** Pairing determinant dan interior product adalah operasi aljabar,tanpa differential forms. Definisi Bab: φ∈V*, iφ(v₁∧...∧vr)=Σj(−1)^(j−1)φ(vj)v₁∧...omit vj...∧vr. Batas Bab: Tidak ada exterior derivative/manifold.
+**Catatan:** Pairing determinant dan interior product adalah operasi aljabar, tanpa differential forms. Definisi Bab: φ∈V*, iφ(v₁∧...∧vr)=Σj(−1)^(j−1)φ(vj)v₁∧...omit vj...∧vr. Batas Bab: Tidak ada exterior derivative/manifold.
 
 <details>
 <summary><strong>A. Pairing exterior dual</strong></summary>
 
-**Catatan:** Pairing determinant dan interior product adalah operasi aljabar, tanpa differential forms.
+**Catatan:** Baris matriks berasal dari kovektor dan kolom dari vektor; menukar keduanya tanpa penjelasan mengaburkan konvensi.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Determinant alternating kedua keluarga sehingga pairing turun ke exterior powers” pada “Pairing exterior dual”.
+- **Tujuan:** Pembaca mampu menghitung pasangan dual exterior melalui determinan evaluasi serta menjelaskan perubahan tanda akibat pertukaran faktor.
 - **Poin bahasan:** • mendefinisikan pairing determinant φi(vj); • alternating menjamin descent; • dual bases memberi nondegenerate
-- **Definisi & notasi:** Notasi lokal: 〈φ1∧…∧φr, v1∧…∧vr〉=det(φi(vj)).
+- **Definisi & notasi:** Pasangan exterior dual memperluas evaluasi V*×V secara alternating ke Λr(V*)×Λr(V). Pada masukan murni nilainya det(φi(vj)) dengan urutan faktor tetap. Notasi lokal: 〈φ1∧…∧φr, v1∧…∧vr〉=det(φi(vj)).
 - **Rumus & prosedur:** 1) Determinant alternating kedua keluarga sehingga pairing turun ke exterior powers. 2) Pada dual wedge bases matrix pairing identity, maka nondegenerate.
-- **Contoh & latihan:** Λr(V*)≅(ΛrV)* finite-dimensional. Dengan φ=ε2, pada e1∧e2∧e3, contraction iφ memberi−e1∧e3. Terapkan iε1 lagi menghasilkan−e3; urutan sebaliknya memberi+e3. Jumlah kedua compositions0 sesuai anticommutation.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-14D; Pemakai: B29-16B, B29-16C, B29-16E; Orientasi: Pemeriksaan Bab pada B29-16E; Catatan: Titik verifikasi Bab: Sign-nya opposite / sum iφiψ+iψiφ nol, dan untuk φ=ψ pasangan cancel tanpa membagi2.
+- **Contoh & latihan:** Contoh: Pada Λ²(Q³), pasangan ε1∧ε3 dengan e1∧e3 bernilai det[[1, 0], [0, 1]]=1, sedangkan dengan e3∧e1 bernilai −1. Latihan: Hitung pasangan (ε1+ε2)∧ε3 dengan e2∧(e1+e3) memakai matriks evaluasi dua kali dua.
+- **Batas & asumsi:** V=Q³ pada contoh dan r=2; pasangan ditentukan oleh evaluasi dual, bukan oleh pilihan hasil kali dalam.
+- **Keterkaitan:** Alat: B29-02A, B29-14D; Pemakai: B29-16B, B29-16C, B29-16E; Orientasi: Penggunaan hasil: Menghitung pasangan dual exterior melalui determinan evaluasi serta menjelaskan perubahan tanda akibat pertukaran faktor. Lanjutkan dengan hitung pasangan (ε1+ε2)∧ε3 dengan e2∧(e1+e3) memakai matriks evaluasi dua kali dua.; Catatan: Baris matriks berasal dari kovektor dan kolom dari vektor, menukar keduanya tanpa penjelasan mengaburkan konvensi.
 
 </details>
 
 <details>
 <summary><strong>B. Contraction well-defined</strong></summary>
 
-**Catatan:** Pairing determinant dan interior product adalah operasi aljabar, tanpa differential forms.
+**Catatan:** Menghapus faktor tengah mempunyai tanda minus sebelum tanda disederhanakan menurut karakteristik field.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Pada pure wedge jumlahkan penghapusan slot j dengan coefficient(−1)^(j−1)φ(vj)” pada “Contraction well-defined”.
+- **Tujuan:** Pembaca mampu menurunkan kontraksi pada hasil bagi exterior dan menghitung tanda setiap suku yang dihapus.
 - **Poin bahasan:** • memeriksa repeated-slot cancellation; • menurunkan formula ke quotient; • menurunkan grade satu
-- **Definisi & notasi:** Notasi lokal: iφ:ΛrV→Λ^(r−1)V.
+- **Definisi & notasi:** Kontraksi oleh φ∈V* adalah peta iφ:ΛrV→Λ^(r−1)V yang mengevaluasi satu faktor lalu menghapusnya dengan tanda (−1)^(j−1). Rumus ini harus mematikan relasi alternating. Notasi lokal: iφ:ΛrV→Λ^(r−1)V.
 - **Rumus & prosedur:** 1) Pada pure wedge jumlahkan penghapusan slot j dengan coefficient(−1)^(j−1)φ(vj). 2) Repeated-slot input menghasilkan pasangan terms berlawanan sign; karena itu formula turun ke quotient.
-- **Contoh & latihan:** iε2(e123)=−e13. Dengan φ=ε2, pada e1∧e2∧e3, contraction iφ memberi−e1∧e3. Terapkan iε1 lagi menghasilkan−e3; urutan sebaliknya memberi+e3. Jumlah kedua compositions0 sesuai anticommutation.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-14D, B29-14E, B29-16A; Pemakai: B29-16C, B29-16D, B29-16E; Orientasi: Pemeriksaan Bab pada B29-16E; Catatan: Titik verifikasi Bab: Sign-nya opposite / sum iφiψ+iψiφ nol, dan untuk φ=ψ pasangan cancel tanpa membagi2.
+- **Contoh & latihan:** Contoh: Kontraksi iε2 pada e1∧e2∧e3 menghasilkan −e1∧e3 karena hanya suku indeks kedua yang bertahan. Latihan: Hitung i_(ε1+ε3)(e1∧e2∧e3) dan periksa hasilnya berada pada Λ²(Q³).
+- **Batas & asumsi:** r≥1; untuk derajat nol kontraksi didefinisikan nol dan bukan menghasilkan derajat negatif.
+- **Keterkaitan:** Alat: B29-02A, B29-14D, B29-14E, B29-16A; Pemakai: B29-16C, B29-16D, B29-16E; Orientasi: Penggunaan hasil: Menurunkan kontraksi pada hasil bagi exterior dan menghitung tanda setiap suku yang dihapus. Lanjutkan dengan hitung i_(ε1+ε3)(e1∧e2∧e3) dan periksa hasilnya berada pada Λ²(Q³).; Catatan: Menghapus faktor tengah mempunyai tanda minus sebelum tanda disederhanakan menurut karakteristik field.
 
 </details>
 
 <details>
 <summary><strong>C. Graded Leibniz contraction</strong></summary>
 
-**Catatan:** Pairing determinant dan interior product adalah operasi aljabar, tanpa differential forms.
+**Catatan:** Tanda pada suku kedua mengikuti derajat a, bukan derajat b atau derajat hasil kontraksi.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memisahkan removal sum menjadi slot di a dan di b dan memeriksa alasannya pada “Graded Leibniz contraction”.
+- **Tujuan:** Pembaca mampu membuktikan aturan Leibniz kontraksi dengan tanda yang ditentukan derajat faktor kiri.
 - **Poin bahasan:** • membagi sum menurut dua blocks; • menghitung sign crossing; • memperoleh iφ(a∧b)=iφ(a)∧b+(−1)^deg a a∧iφ(b)
-- **Definisi & notasi:** Notasi lokal: a∈ΛpV, b∈ΛqV.
+- **Definisi & notasi:** Aturan Leibniz berderajat untuk kontraksi menyatakan iφ(a∧b)=iφ(a)∧b+(−1)^p a∧iφ(b) bagi a homogen berderajat p. Homogen berarti seluruh sukunya berada pada satu derajat exterior. Notasi lokal: a∈ΛpV, b∈ΛqV.
 - **Rumus & prosedur:** 1) Pisahkan removal sum menjadi slot di a dan di b. 2) Slot b melewati p slots sehingga sign tambahan(−1)^p; hasil iφ(a∧b)=iφ(a)∧b+(−1)^p a∧iφ(b).
-- **Contoh & latihan:** iε1(e1∧e2)=e2. Dengan φ=ε2, pada e1∧e2∧e3, contraction iφ memberi−e1∧e3. Terapkan iε1 lagi menghasilkan−e3; urutan sebaliknya memberi+e3. Jumlah kedua compositions0 sesuai anticommutation.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-14D, B29-16A, B29-16B; Pemakai: B29-16D; Orientasi: Pemeriksaan Bab pada B29-16E; Catatan: Titik verifikasi Bab: Sign-nya opposite / sum iφiψ+iψiφ nol, dan untuk φ=ψ pasangan cancel tanpa membagi2.
+- **Contoh & latihan:** Contoh: Dengan a=e1∧e2, b=e3 dan φ=ε2, aturan bertanda memberi iφ(a∧b)=−e1∧e3=(iφa)∧b+(−1)²a∧iφb. Latihan: Ambil a=e1, b=e2∧e3 dan φ=ε3, lalu cocokkan kedua sisi aturan Leibniz berderajat.
+- **Batas & asumsi:** a dan b homogen ketika tanda (−1)^p dipakai; perluas linear untuk jumlah komponen berderajat berbeda.
+- **Keterkaitan:** Alat: B29-02A, B29-14D, B29-16A, B29-16B; Pemakai: B29-16D; Orientasi: Penggunaan hasil: Membuktikan aturan Leibniz kontraksi dengan tanda yang ditentukan derajat faktor kiri. Lanjutkan dengan ambil a=e1, b=e2∧e3 dan φ=ε3, lalu cocokkan kedua sisi aturan Leibniz berderajat.; Catatan: Tanda pada suku kedua mengikuti derajat a, bukan derajat b atau derajat hasil kontraksi.
 
 </details>
 
 <details>
 <summary><strong>D. Dua contractions</strong></summary>
 
-**Catatan:** Pairing determinant dan interior product adalah operasi aljabar, tanpa differential forms.
+**Catatan:** Persamaan 2iφ²=0 saja tidak memaksa iφ²=0 jika 2=0 di field.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Untuk setiap dua index terhapus i<j, bandingkan dua urutan removal” pada “Dua contractions”.
+- **Tujuan:** Pembaca mampu membuktikan antikomutasi dua kontraksi dan menangani kuadrat kontraksi tanpa asumsi karakteristik keliru.
 - **Poin bahasan:** • mengurutkan penghapusan dua index; • pasangan terms beda tanda; • memperoleh iφ iψ+iψ iφ=0
-- **Definisi & notasi:** Notasi lokal: iφ iψ pada wedge basis.
+- **Definisi & notasi:** Komposisi dua kontraksi menurunkan derajat dua kali. Identitas iφiψ+iψiφ=0 berasal dari pembatalan dua urutan penghapusan indeks berbeda, sementara iφ²=0 dibuktikan langsung. Notasi lokal: iφ iψ pada wedge basis.
 - **Rumus & prosedur:** 1) Untuk setiap dua index terhapus i<j, bandingkan dua urutan removal. 2) Sign-nya opposite; sum iφiψ+iψiφ nol, dan untuk φ=ψ pasangan cancel tanpa membagi2.
-- **Contoh & latihan:** iε1²=0 juga di char2.
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-14D, B29-16B, B29-16C; Pemakai: tidak dicatat; Orientasi: Pemeriksaan Bab pada B29-16E; Catatan: Titik verifikasi Bab: Sign-nya opposite / sum iφiψ+iψiφ nol, dan untuk φ=ψ pasangan cancel tanpa membagi2.
+- **Contoh & latihan:** Contoh: Pada ω=e1∧e2∧e3, komposisi iε1iε2 memberi −e3 sedangkan iε2iε1 memberi e3 sehingga jumlahnya nol. Latihan: Periksa iε1²(ω)=0 langsung dari rumus penghapusan, tanpa membagi persamaan antikomutasi dengan 2.
+- **Batas & asumsi:** Perhitungan contoh atas Q; pembuktian kuadrat nol tidak boleh hanya membagi 2 pada field berkarakteristik dua.
+- **Keterkaitan:** Alat: B29-02A, B29-14D, B29-16B, B29-16C; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Membuktikan antikomutasi dua kontraksi dan menangani kuadrat kontraksi tanpa asumsi karakteristik keliru. Lanjutkan dengan periksa iε1²(ω)=0 langsung dari rumus penghapusan, tanpa membagi persamaan antikomutasi dengan 2.; Catatan: Persamaan 2iφ²=0 saja tidak memaksa iφ²=0 jika 2=0 di field.
 
 </details>
 
 <details>
 <summary><strong>E. Dual matrix minors</strong></summary>
 
-**Catatan:** Pairing determinant dan interior product adalah operasi aljabar, tanpa differential forms.
+**Catatan:** Transpose pada peta dual tidak berarti seluruh minor harus dihitung dari pasangan indeks terbalik tanpa konvensi basis.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu mengembangkan image basis wedge berindex J dan ambil coefficient basis I dan memeriksa alasannya pada “Dual matrix minors”.
+- **Tujuan:** Pembaca mampu menghitung matriks peta exterior dan peta dualnya dari minor dengan urutan indeks yang konsisten.
 - **Poin bahasan:** • mengevaluasi induced map pada dual wedge basis; • memakai determinant submatrices; • memeriksa transpose convention
-- **Definisi & notasi:** Notasi lokal: (ΛrA)I, J=det A_I, J.
+- **Definisi & notasi:** Matriks exterior ΛrA mempunyai entri determinan submatriks A_I, J untuk himpunan indeks meningkat I, J. Peta dual menarik kovektor melalui komposisi sehingga matriksnya merupakan transpose sesuai basis dual. Notasi lokal: (ΛrA)I, J=det A_I, J.
 - **Rumus & prosedur:** 1) Expand image basis wedge berindex J dan ambil coefficient basis I. 2) Signed permutations di expansion memberi minor tersebut; diag(2, 3, 5) pada grade2 memberi 6, 10, 15.
-- **Contoh & latihan:** Λ² diag(2, 3, 5) diagonal(6, 10, 15).
-- **Batas & asumsi:** k field; ruang input berdimensi hingga, kecuali free space konstruksi; scalars dan semua maps k-linear pada slot yang dinyatakan.
-- **Keterkaitan:** Alat: B29-02A, B29-02D, B29-14D, B29-16A, B29-16B; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Dual wedge dan contraction; Catatan: Titik verifikasi Bab: Sign-nya opposite / sum iφiψ+iψiφ nol, dan untuk φ=ψ pasangan cancel tanpa membagi2.
+- **Contoh & latihan:** Contoh: Untuk A=diag(2, 3, 5), matriks Λ²A pada basis e12, e13, e23 adalah diag(6, 10, 15), sesuai minor utama ukuran dua. Latihan: Tambahkan entri A12=1 lalu hitung koefisien e13 pada Λ²A(e2∧e3) dari minor baris {1, 3}, kolom {2, 3}.
+- **Batas & asumsi:** Basis wedge domain dan kodomain diurutkan sama; field Q dan r=2 pada contoh.
+- **Keterkaitan:** Alat: B29-02A, B29-02D, B29-14D, B29-16A, B29-16B; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Menghitung matriks peta exterior dan peta dualnya dari minor dengan urutan indeks yang konsisten. Lanjutkan dengan tambahkan entri A12=1 lalu hitung koefisien e13 pada Λ²A(e2∧e3) dari minor baris {1, 3}, kolom {2, 3}.; Catatan: Transpose pada peta dual tidak berarti seluruh minor harus dihitung dari pasangan indeks terbalik tanpa konvensi basis.
 
 </details>
 
@@ -1413,7 +1413,7 @@
 <details>
 <summary><strong>Bab 17: Rank tensor dua faktor</strong></summary>
 
-**Catatan:** Matrix rank berlaku dua faktor,tidak digeneralisasi menjadi teori tensor rank semua order. Definisi Bab: t=Σcij ei⊗fj; matrix C; rank tensor minimum jumlah pure summands. Batas Bab: Hanya order2 finite-dimensional untuk equality dengan matrix rank.
+**Catatan:** Matrix rank berlaku dua faktor, tidak digeneralisasi menjadi teori tensor rank semua order. Definisi Bab: t=Σcij ei⊗fj; matrix C; rank tensor minimum jumlah pure summands. Batas Bab: Hanya order2 finite-dimensional untuk equality dengan matrix rank.
 
 <details>
 <summary><strong>A. Outer product coefficients</strong></summary>
@@ -1500,7 +1500,7 @@
 <details>
 <summary><strong>Bab 18: Dossier tensor tanpa koordinat tersembunyi</strong></summary>
 
-**Catatan:** Satukan universal map,coefficient dan operasi quotient dengan hypothesis tertulis. Definisi Bab: Semua ruang finite-dimensional atas field k kecuali counterexample yang diberi label. Batas Bab: Tanpa Tor, manifold, metric atau aplikasi medan fisika.
+**Catatan:** Satukan universal map, coefficient dan operasi quotient dengan hypothesis tertulis. Definisi Bab: Semua ruang finite-dimensional atas field k kecuali counterexample yang diberi label. Batas Bab: Tanpa Tor, manifold, metric atau aplikasi medan fisika.
 
 <details>
 <summary><strong>A. Dossier map universal</strong></summary>
