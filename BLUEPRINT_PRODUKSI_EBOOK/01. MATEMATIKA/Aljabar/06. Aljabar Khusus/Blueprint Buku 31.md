@@ -113,7 +113,7 @@
 <details>
 <summary><strong>B. Kernel dan image invariant</strong></summary>
 
-**Catatan:** Kernel linear sembarang map tidak otomatis invariant tanpa equivariance.
+**Catatan:** Kernel linear sembarang peta tidak otomatis invariant tanpa equivariance.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan kernel dan citra peta equivariant invariant dan mengidentifikasi representasi pada keduanya.
@@ -122,7 +122,7 @@
 - **Rumus & prosedur:** 1) Jika Tv=0, maka Tρgv=σgTv=0. 2) Jika w=Tv, makaσgw=Tρgv∈Im T; kernel dan image invariant.
 - **Contoh & latihan:** Contoh: Proyeksi T:1⊕sign→1, T(a, b)=a, mempunyai kernel garis kedua dan citra seluruh representasi trivial yang keduanya invariant. Latihan: Uji apakah garis span(1, 1) invariant pada aksi s=diag(1, −1), lalu bandingkan dengan kernel T.
 - **Batas & asumsi:** Representasi finite-dimensional kompleks; T linear dan equivariant, tidak harus bijektif.
-- **Keterkaitan:** Alat: B31-01A, B31-02A; Pemakai: B31-02C, B31-02D, B31-02E, B31-03A, B31-03B, B31-03C, B31-03D, B31-03E, B31-08A, B31-08B, B31-08C, B31-08D, B31-08E; Orientasi: Penggunaan hasil: Membuktikan kernel dan citra peta equivariant invariant dan mengidentifikasi representasi pada keduanya. Lanjutkan dengan uji apakah garis span(1, 1) invariant pada aksi s=diag(1, −1), lalu bandingkan dengan kernel T.; Catatan: Kernel linear sembarang map tidak otomatis invariant tanpa equivariance.
+- **Keterkaitan:** Alat: B31-01A, B31-02A; Pemakai: B31-02C, B31-02D, B31-02E, B31-03A, B31-03B, B31-03C, B31-03D, B31-03E, B31-08A, B31-08B, B31-08C, B31-08D, B31-08E; Orientasi: Penggunaan hasil: Membuktikan kernel dan citra peta equivariant invariant dan mengidentifikasi representasi pada keduanya. Lanjutkan dengan uji apakah garis span(1, 1) invariant pada aksi s=diag(1, −1), lalu bandingkan dengan kernel T.; Catatan: Kernel linear sembarang peta tidak otomatis invariant tanpa equivariance.
 
 </details>
 
@@ -1039,7 +1039,7 @@
 - **Definisi & notasi:** A-linearity pada modul kiri A memaksa T(x)=xT(1). Oleh karena itu setiap endomorfisme adalah right multiplication dan komposisi berkorespondensi perkalian terbalik pada A^op. Notasi lokal: T∈End_A(A), b=T(1).
 - **Rumus & prosedur:** 1) A-linearity memberi T(a)=aT(1)=ab. 2) Rb∘Rc=R_cb, maka correspondence b↦Rb anti-isomorphism A→End_A(A).
 - **Contoh & latihan:** Contoh: Untuk A=C[C2], endomorfisme A-linear T ditentukan T(1)=a+bs dan T(s)=as+b, sehingga ada dua parameter bebas. Latihan: Buktikan Rb∘Rc=R_(cb) untuk right multiplication pada algebra umum dan jelaskan munculnya opposite algebra.
-- **Batas & asumsi:** A associative unital; commutativity contoh C[C2] tidak dipakai untuk menyembunyikan urutan terbalik proof umum.
+- **Batas & asumsi:** A associative unital; commutativity contoh C[C2] tidak dipakai untuk menyembunyikan urutan terbalik bukti umum.
 - **Keterkaitan:** Alat: B31-11B, B31-12A, B31-12B, B31-12C, B31-12D; Pemakai: B31-13A, B31-13B, B31-13C, B31-13D, B31-13E; Orientasi: Penggunaan hasil: Mengidentifikasi endomorfisme modul regular kiri dengan right multiplication dan membuktikan orientasi komposisinya. Lanjutkan dengan buktikan Rb∘Rc=R_(cb) untuk right multiplication pada algebra umum dan jelaskan munculnya opposite algebra.; Catatan: Left multiplication oleh elemen arbitrary bukan otomatis endomorfisme modul kiri A.
 
 </details>

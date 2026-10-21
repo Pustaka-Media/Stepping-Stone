@@ -53,7 +53,7 @@
         5,
         5
       ],
-      "target_sha256": "aae48fe2aa1c3cb627336d413312bb8915b481976aeecec72422eba91531cf38",
+      "target_sha256": "fc74f5fb5d67a38919f976d7318e7e385efe38eada4ca22618ae99a585162bbe",
       "cards_sha256": "f7da3e1bde8837930c0ac8a3112cb8eceabdf1ad85e3571d2a38e676e8387db2"
     },
     "31": {
@@ -81,7 +81,7 @@
         5,
         5
       ],
-      "target_sha256": "98f67d95376edd9c89821e95a3952ce4e422e0b15876b46e46b17331694b40c8",
+      "target_sha256": "5ae766770af465171c90b77703c38abd0c7c74f49bec69db89cf3452ec60fc27",
       "cards_sha256": "a900dfb3ea8fdd563545223510c5adebd9f22b635cdacd9fc6d210073e6ff1b8"
     },
     "32": {
@@ -110,7 +110,7 @@
         5,
         5
       ],
-      "target_sha256": "0528fda25e35dae073dd7d515203242b306486489d086de5512940dc6b0ac564",
+      "target_sha256": "a4577f7970ffa3571d650aa1567f637592c2e3a7606b6a4a5b69e13dc75d0c50",
       "cards_sha256": "d677dc7f280ee7a426881ffa36f6e4f59ff81d2fadfeccf1db2bb38737beb108"
     },
     "33": {
@@ -140,7 +140,7 @@
         5,
         5
       ],
-      "target_sha256": "1addf2fca33f1403f1f0287475d6118282c142ae971aef47365baf15f072bd6a",
+      "target_sha256": "2e7dc0e20b60ee9656ff3d062ea36b1428fcca21be5cf48626d3ebb8498cd79c",
       "cards_sha256": "71d1b5f27bf9bff0e8aae592fd770b778e89497726a622d834a3fc4884e2e85b"
     }
   },
@@ -168,16 +168,16 @@
   "historical_snapshot": "riwayat_artefak_r06_sebelum_r07.json",
   "audit_status": "BELUM_LULUS; status temuan diputuskan Auditor independen",
   "repair_cards_hashes": {
-    "cards_prioritas_r08.txt": "84e5b63a76b7400eae4a9292845cd4514fdb3a3242c41ffbc6d480097d8a5e9a",
-    "cards_prosedur_r08.json": "b96371b75b912781fc1ae40e663a71eb86a9833843aef2ce011bba59603f8dfd"
+    "cards_prioritas_r08.txt": "31933985bf020fef34ce3a26e448eda7da362b39fcc96fae2f23b45cb938b76a",
+    "cards_prosedur_r08.json": "01db227d98ee60cba621b258b02059b8d47ca153b19c66d1fb69b8619c477da2"
   },
   "generator_sha256": "006dd4bae7a64acabc326e9aa70b7e63eea45f1cb8a3335a649569da89fc01b9",
   "target_hashes": {
     "29": "670c0cc5a9ae494bdfd6f3b81cb6b9fc0a75917adc33d273a43fd1206b5545d7",
-    "30": "aae48fe2aa1c3cb627336d413312bb8915b481976aeecec72422eba91531cf38",
-    "31": "98f67d95376edd9c89821e95a3952ce4e422e0b15876b46e46b17331694b40c8",
-    "32": "0528fda25e35dae073dd7d515203242b306486489d086de5512940dc6b0ac564",
-    "33": "1addf2fca33f1403f1f0287475d6118282c142ae971aef47365baf15f072bd6a"
+    "30": "fc74f5fb5d67a38919f976d7318e7e385efe38eada4ca22618ae99a585162bbe",
+    "31": "5ae766770af465171c90b77703c38abd0c7c74f49bec69db89cf3452ec60fc27",
+    "32": "a4577f7970ffa3571d650aa1567f637592c2e3a7606b6a4a5b69e13dc75d0c50",
+    "33": "2e7dc0e20b60ee9656ff3d062ea36b1428fcca21be5cf48626d3ebb8498cd79c"
   },
   "repair_phase": "R08_EXECUTOR_PARSIAL_BELUM_AUDIT",
   "input_snapshot": "1100d555657b3988b5fde0e9a150253d5bf1658f",

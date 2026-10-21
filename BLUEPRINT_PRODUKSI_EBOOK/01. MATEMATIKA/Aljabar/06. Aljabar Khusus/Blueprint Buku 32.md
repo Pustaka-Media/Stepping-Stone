@@ -100,13 +100,13 @@
 **Catatan:** Bukti ekuivalensi tidak boleh memakai dua kriteria sebagai definisi bersamaan sebelum kesetaraannya ditunjukkan.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan ekuivalensi kriteria order melalui meet dan join tanpa mengasumsikan kesimpulan pada awal argumen.
+- **Tujuan:** Pembaca mampu membuktikan ekuivalensi kriteria order melalui temu dan join tanpa mengasumsikan kesimpulan pada awal argumen.
 - **Poin bahasan:** • memakai absorption untuk dua implications; • menghindari circularity; • memperoleh relation sama
 - **Definisi & notasi:** Order Boolean ditetapkan a≤b bila a∧b=a. Hukum absorpsi menunjukkan syarat ini setara a∨b=b, sehingga dua operasi mendefinisikan relasi yang sama. Notasi lokal: a∧b=a versus a∨b=b.
 - **Rumus & prosedur:** 1) Jika a∧b=a, maka a∨b=(a∧b)∨b=b oleh absorption. 2) Jika a∨b=b, maka a∧b=a∧(a∨b)=a.
 - **Contoh & latihan:** Contoh: Pada P({1, 2, 3}), A={1}, B={1, 3} memenuhi A∩B=A dan A∪B=B sehingga kedua rumus order menyatakan A≤B. Latihan: Gunakan A={1, 2}, B={2, 3} untuk memeriksa bahwa kedua kriteria order sama-sama gagal.
 - **Batas & asumsi:** B aljabar Boolean tetap; 0 dan 1 adalah elemen carrier, bukan bilangan pembanding numerik.
-- **Keterkaitan:** Alat: B32-01B; Pemakai: B32-02B, B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Membuktikan ekuivalensi kriteria order melalui meet dan join tanpa mengasumsikan kesimpulan pada awal argumen. Lanjutkan dengan gunakan A={1, 2}, B={2, 3} untuk memeriksa bahwa kedua kriteria order sama-sama gagal.; Catatan: Bukti ekuivalensi tidak boleh memakai dua kriteria sebagai definisi bersamaan sebelum kesetaraannya ditunjukkan.
+- **Keterkaitan:** Alat: B32-01B; Pemakai: B32-02B, B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Membuktikan ekuivalensi kriteria order melalui temu dan join tanpa mengasumsikan kesimpulan pada awal argumen. Lanjutkan dengan gunakan A={1, 2}, B={2, 3} untuk memeriksa bahwa kedua kriteria order sama-sama gagal.; Catatan: Bukti ekuivalensi tidak boleh memakai dua kriteria sebagai definisi bersamaan sebelum kesetaraannya ditunjukkan.
 
 </details>
 
@@ -116,29 +116,29 @@
 **Catatan:** Antisimetri berbeda dari simetri relasi dan harus menggunakan dua arah pertidaksamaan.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menurunkan tiga aksioma poset dari hukum idempoten, komutatif, dan asosiatif meet.
+- **Tujuan:** Pembaca mampu menurunkan tiga aksioma poset dari hukum idempoten, komutatif, dan asosiatif temu.
 - **Poin bahasan:** • membuktikan reflexive dari idempotence; • antisymmetric dari commutativity; • transitive dari associativity
 - **Definisi & notasi:** Poset ialah himpunan dengan relasi refleksif, antisimetri, dan transitif. Pada aljabar Boolean, persamaan a∧b=a memberikan ketiga aksioma melalui identitas operasi. Notasi lokal: a≤b defined a∧b=a.
 - **Rumus & prosedur:** 1) Idempotence memberi reflexive; commutativity memberi a=b ketika a≤b≤a. 2) Jika a≤b≤c, a∧c=(a∧b)∧c=a∧(b∧c)=a, sehingga transitive.
-- **Contoh & latihan:** Contoh: Dalam P({p, q}), relasi meet A∩B=A memenuhi antisimetri karena A⊆B dan B⊆A memaksa anggota kedua himpunan sama. Latihan: Buktikan transitivitas relasi meet langsung dari A∩B=A, B∩C=B menggunakan asosiasi, bukan gambar himpunan.
+- **Contoh & latihan:** Contoh: Dalam P({p, q}), relasi temu A∩B=A memenuhi antisimetri karena A⊆B dan B⊆A memaksa anggota kedua himpunan sama. Latihan: Buktikan transitivitas relasi temu langsung dari A∩B=A, B∩C=B menggunakan asosiasi, bukan gambar himpunan.
 - **Batas & asumsi:** Tidak memerlukan interpretasi elemen sebagai angka atau himpunan; contoh powerset hanya model konkret.
-- **Keterkaitan:** Alat: B32-01B, B32-02A; Pemakai: B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Menurunkan tiga aksioma poset dari hukum idempoten, komutatif, dan asosiatif meet. Lanjutkan dengan buktikan transitivitas relasi meet langsung dari A∩B=A, B∩C=B menggunakan asosiasi, bukan gambar himpunan.; Catatan: Antisimetri berbeda dari simetri relasi dan harus menggunakan dua arah pertidaksamaan.
+- **Keterkaitan:** Alat: B32-01B, B32-02A; Pemakai: B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Menurunkan tiga aksioma poset dari hukum idempoten, komutatif, dan asosiatif temu. Lanjutkan dengan buktikan transitivitas relasi temu langsung dari A∩B=A, B∩C=B menggunakan asosiasi, bukan gambar himpunan.; Catatan: Antisimetri berbeda dari simetri relasi dan harus menggunakan dua arah pertidaksamaan.
 
 </details>
 
 <details>
 <summary><strong>C. Meet dan join sebagai bounds</strong></summary>
 
-**Catatan:** Anggota terkecil atau terbesar dari carrier tidak otomatis meet atau join setiap pasangan.
+**Catatan:** Anggota terkecil atau terbesar dari carrier tidak otomatis temu atau join setiap pasangan.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu mengidentifikasi operasi Boolean sebagai batas bawah terbesar dan batas atas terkecil dalam order yang diturunkan.
 - **Poin bahasan:** • memeriksa a∧b lower bound; • membuktikan greatest property; • dual untuk join
-- **Definisi & notasi:** Batas bawah bersama x dari a, b memenuhi x≤a dan x≤b, sedangkan meet adalah yang terbesar di antaranya. Join didefinisikan secara dual sebagai batas atas bersama terkecil. Notasi lokal: m=a∧b, j=a∨b.
+- **Definisi & notasi:** Batas bawah bersama x dari a, b memenuhi x≤a dan x≤b, sedangkan temu adalah yang terbesar di antaranya. Join didefinisikan secara dual sebagai batas atas bersama terkecil. Notasi lokal: m=a∧b, j=a∨b.
 - **Rumus & prosedur:** 1) m∧a=m, m∧b=m, jadi m lower bound; setiap x≤a, b memberi x∧m=x. 2) Dual computation menunjukkan j least upper bound.
-- **Contoh & latihan:** Contoh: Untuk A={1, 2}, B={2, 3}, meet A∩B={2} memuat setiap batas bawah bersama, sedangkan join A∪B={1, 2, 3} terkandung pada setiap batas atas bersama. Latihan: Daftarkan seluruh batas bawah dan batas atas A, B pada P({1, 2, 3, 4}), lalu temukan yang ekstrem.
+- **Contoh & latihan:** Contoh: Untuk A={1, 2}, B={2, 3}, temu A∩B={2} memuat setiap batas bawah bersama, sedangkan join A∪B={1, 2, 3} terkandung pada setiap batas atas bersama. Latihan: Daftarkan seluruh batas bawah dan batas atas A, B pada P({1, 2, 3, 4}), lalu temukan yang ekstrem.
 - **Batas & asumsi:** Bounds diperiksa dalam aljabar B yang sama; memperbesar carrier dapat menambah kandidat batas.
-- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B; Pemakai: B32-02D, B32-02E, B33-03E; Orientasi: Penggunaan hasil: Mengidentifikasi operasi Boolean sebagai batas bawah terbesar dan batas atas terkecil dalam order yang diturunkan. Lanjutkan dengan daftarkan seluruh batas bawah dan batas atas A, B pada P({1, 2, 3, 4}), lalu temukan yang ekstrem.; Catatan: Anggota terkecil atau terbesar dari carrier tidak otomatis meet atau join setiap pasangan.
+- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B; Pemakai: B32-02D, B32-02E, B33-03E; Orientasi: Penggunaan hasil: Mengidentifikasi operasi Boolean sebagai batas bawah terbesar dan batas atas terkecil dalam order yang diturunkan. Lanjutkan dengan daftarkan seluruh batas bawah dan batas atas A, B pada P({1, 2, 3, 4}), lalu temukan yang ekstrem.; Catatan: Anggota terkecil atau terbesar dari carrier tidak otomatis temu atau join setiap pasangan.
 
 </details>
 
@@ -148,13 +148,13 @@
 **Catatan:** Penambahan cabang yang sama dapat menyamakan keluaran dua elemen yang semula berbeda.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan monotonicity meet dan join serta membedakannya dari preservasi pertidaksamaan ketat.
+- **Tujuan:** Pembaca mampu membuktikan monotonicity temu dan join serta membedakannya dari preservasi pertidaksamaan ketat.
 - **Poin bahasan:** • memakai order definitions dan distributivity/absorption; • membuktikan a∧c≤b∧c bila a≤b; • dual untuk join
 - **Definisi & notasi:** Operasi monoton menjaga a≤b ketika argumen lain ditahan tetap, yakni a∧c≤b∧c dan a∨c≤b∨c. Kesamaan keluaran masih diperbolehkan meskipun masukan berbeda. Notasi lokal: a≤b, c∈B.
 - **Rumus & prosedur:** 1) a∧c≤a≤b dan≤c, maka a∧c≤b∧c. 2) b∨c upper bound a, c, sehingga a∨c≤b∨c.
 - **Contoh & latihan:** Contoh: Dengan A={1}⊆B={1, 2} dan C={2, 3}, diperoleh A∩C=∅⊆{2}=B∩C serta A∪C={1, 2, 3}=B∪C. Latihan: Cari contoh A⊊B yang tetap menghasilkan A∩C=B∩C, lalu jelaskan mengapa monoton tidak berarti ketat.
 - **Batas & asumsi:** c elemen tetap dalam B; tidak mengasumsikan peta a↦a∧c injektif.
-- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B, B32-02C; Pemakai: B32-02E, B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B32-08A, B32-08B, B32-08C, B32-08D, B32-08E; Orientasi: Penggunaan hasil: Membuktikan monotonicity meet dan join serta membedakannya dari preservasi pertidaksamaan ketat. Lanjutkan dengan cari contoh A⊊B yang tetap menghasilkan A∩C=B∩C, lalu jelaskan mengapa monoton tidak berarti ketat.; Catatan: Penambahan cabang yang sama dapat menyamakan keluaran dua elemen yang semula berbeda.
+- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B, B32-02C; Pemakai: B32-02E, B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B32-08A, B32-08B, B32-08C, B32-08D, B32-08E; Orientasi: Penggunaan hasil: Membuktikan monotonicity temu dan join serta membedakannya dari preservasi pertidaksamaan ketat. Lanjutkan dengan cari contoh A⊊B yang tetap menghasilkan A∩C=B∩C, lalu jelaskan mengapa monoton tidak berarti ketat.; Catatan: Penambahan cabang yang sama dapat menyamakan keluaran dua elemen yang semula berbeda.
 
 </details>
 
@@ -232,16 +232,16 @@
 <details>
 <summary><strong>D. De Morgan meet</strong></summary>
 
-**Catatan:** Cukup menunjukkan salah satu dari meet nol atau join satu belum membuktikan calon complement.
+**Catatan:** Cukup menunjukkan salah satu dari temu nol atau join satu belum membuktikan calon complement.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan hukum De Morgan dengan memeriksa dua syarat complement pada calon hasil.
 - **Poin bahasan:** • membuktikan a′∨b′ complement a∧b dengan dua equations; • uniqueness complement; • dual formula
-- **Definisi & notasi:** Hukum De Morgan menyatakan (a∧b)′=a′∨b′ dan (a∨b)′=a′∧b′. Pembuktiannya mengidentifikasi calon complement melalui meet nol, join satu, lalu memakai uniqueness. Notasi lokal: c=a′∨b′.
+- **Definisi & notasi:** Hukum De Morgan menyatakan (a∧b)′=a′∨b′ dan (a∨b)′=a′∧b′. Pembuktiannya mengidentifikasi calon complement melalui temu nol, join satu, lalu memakai uniqueness. Notasi lokal: c=a′∨b′.
 - **Rumus & prosedur:** 1) Distribute (a∧b)∧c=(a∧b∧a′)∨(a∧b∧b′)=0. 2) Dual expansion(a∧b)∨c=(a∨c)∧(b∨c)=1, sehingga c=(a∧b)′.
 - **Contoh & latihan:** Contoh: Untuk A={u, v}, B={v, w} dalam P({u, v, w, z}), (A∩B)′={u, w, z}=A′∪B′. Latihan: Hitung kedua sisi formula dual (A∪B)′=A′∩B′ untuk pasangan yang sama dan verifikasi endpoints.
 - **Batas & asumsi:** Distributivitas Boolean diperlukan dalam pembuktian; tanda prime tidak diperlakukan sebagai operator linear.
-- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A, B32-03B, B32-03C; Pemakai: B32-04A, B32-04B, B32-04C, B32-04D, B32-04E, B32-07A, B32-07B, B32-07C, B32-07D, B32-07E, B32-09A, B32-09B, B32-09C, B32-09D, B32-09E, B32-10A, B32-10B, B32-10C, B32-10D, B32-10E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E, B32-16A, B32-16B, B32-16C, B32-16D, B32-16E, B32-16F, B32-18A, B32-18B, B32-18C, B32-18D, B32-18E, B32-19A, B32-19B, B32-19C, B32-19D, B32-19E; Orientasi: Penggunaan hasil: Membuktikan hukum De Morgan dengan memeriksa dua syarat complement pada calon hasil. Lanjutkan dengan hitung kedua sisi formula dual (A∪B)′=A′∩B′ untuk pasangan yang sama dan verifikasi endpoints.; Catatan: Cukup menunjukkan salah satu dari meet nol atau join satu belum membuktikan calon complement.
+- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A, B32-03B, B32-03C; Pemakai: B32-04A, B32-04B, B32-04C, B32-04D, B32-04E, B32-07A, B32-07B, B32-07C, B32-07D, B32-07E, B32-09A, B32-09B, B32-09C, B32-09D, B32-09E, B32-10A, B32-10B, B32-10C, B32-10D, B32-10E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E, B32-16A, B32-16B, B32-16C, B32-16D, B32-16E, B32-16F, B32-18A, B32-18B, B32-18C, B32-18D, B32-18E, B32-19A, B32-19B, B32-19C, B32-19D, B32-19E; Orientasi: Penggunaan hasil: Membuktikan hukum De Morgan dengan memeriksa dua syarat complement pada calon hasil. Lanjutkan dengan hitung kedua sisi formula dual (A∪B)′=A′∩B′ untuk pasangan yang sama dan verifikasi endpoints.; Catatan: Cukup menunjukkan salah satu dari temu nol atau join satu belum membuktikan calon complement.
 
 </details>
 
@@ -253,7 +253,7 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu menghasilkan counterexample uniqueness complement dan menghubungkannya dengan kegagalan distributivitas.
 - **Poin bahasan:** • mengambil atom a di M3 dengan atom b, c lain; • meet0 dan join1 untuk keduanya; • menunjukkan distributivity hilang
-- **Definisi & notasi:** M3 adalah lattice lima elemen berbatas dengan tiga atoms incomparable yang tiap pasangan berbeda mempunyai meet 0 dan join 1. Model ini complemented tetapi tidak distributif. Notasi lokal: M3 atom a, others b, c.
+- **Definisi & notasi:** M3 adalah lattice lima elemen berbatas dengan tiga atoms incomparable yang tiap pasangan berbeda mempunyai temu 0 dan join 1. Model ini complemented tetapi tidak distributif. Notasi lokal: M3 atom a, others b, c.
 - **Rumus & prosedur:** 1) Compute a∧b=a∧c=0 dan a∨b=a∨c=1. 2) Karena b≠c, complements tidak unique dan distributivity hypothesis pada proof uniqueness esensial.
 - **Contoh & latihan:** Contoh: Pada M3 dengan atoms a, b, c, kedua b dan c memenuhi a∧b=a∧c=0 serta a∨b=a∨c=1, padahal b≠c. Latihan: Hitung a∧(b∨c) dan (a∧b)∨(a∧c), lalu tunjukkan tepat hipotesis uniqueness yang gagal.
 - **Batas & asumsi:** M3 bukan aljabar Boolean; simbol complement tunggal tidak dipilih sembarang untuk menutupi nonuniqueness.
@@ -901,9 +901,9 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan dua atoms berbeda saling disjoint melalui minimalitas nonzero.
 - **Poin bahasan:** • p∧q≤p; • bila nonzero sama p; • symmetric memaksa p=q; • conclude distinct meet0
-- **Definisi & notasi:** Dua elemen disjoint berarti meet keduanya nol. Jika p, q atoms dan p∧q nonzero, minimalitas p memberi p∧q=p dan minimalitas q memberi p∧q=q. Notasi lokal: p, q distinct atoms.
+- **Definisi & notasi:** Dua elemen disjoint berarti temu keduanya nol. Jika p, q atoms dan p∧q nonzero, minimalitas p memberi p∧q=p dan minimalitas q memberi p∧q=q. Notasi lokal: p, q distinct atoms.
 - **Rumus & prosedur:** 1) r=p∧q≤p, dan jika r≠0 maka r=p. 2) Maka p≤q; atom q memaksa p=q, contradiction, sehingga r=0.
-- **Contoh & latihan:** Contoh: Dua atom berbeda {r} dan {s} pada P({r, s, t}) mempunyai meet ∅; meet nonzero akan memaksa kedua singleton sama. Latihan: Buktikan secara simbolik bahwa p∧q≠0 memaksa p=q bagi atoms p, q, tanpa menggunakan model himpunan.
+- **Contoh & latihan:** Contoh: Dua atom berbeda {r} dan {s} pada P({r, s, t}) mempunyai temu ∅; temu nonzero akan memaksa kedua singleton sama. Latihan: Buktikan secara simbolik bahwa p∧q≠0 memaksa p=q bagi atoms p, q, tanpa menggunakan model himpunan.
 - **Batas & asumsi:** p, q atoms dalam Boolean yang sama; pembuktian disjointness tidak memerlukan seluruh carrier finite.
 - **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A; Pemakai: B32-11C, B32-11D, B32-11E; Orientasi: Penggunaan hasil: Membuktikan dua atoms berbeda saling disjoint melalui minimalitas nonzero. Lanjutkan dengan buktikan secara simbolik bahwa p∧q≠0 memaksa p=q bagi atoms p, q, tanpa menggunakan model himpunan.; Catatan: Sifat dua atoms ini bukan sifat semua elemen join-irreducible pada lattice umum.
 
@@ -933,7 +933,7 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan atom Boolean join-prime untuk keluarga finite dengan distributivitas.
 - **Poin bahasan:** • memakai distributivity p=p∧∨ai; • tiap p∧ai bernilai0 atau p; • setidaknya satu p≤ai
-- **Definisi & notasi:** Atom join-prime berarti p≤a∨b memaksa p≤a atau p≤b. Pada Boolean, distributivitas memecah p menjadi dua meet yang masing-masing nol atau p melalui minimalitas atom. Notasi lokal: p atom, p≤∨i ai finite.
+- **Definisi & notasi:** Atom join-prime berarti p≤a∨b memaksa p≤a atau p≤b. Pada Boolean, distributivitas memecah p menjadi dua temu yang masing-masing nol atau p melalui minimalitas atom. Notasi lokal: p atom, p≤∨i ai finite.
 - **Rumus & prosedur:** 1) Distribute p=∨i(p∧ai). 2) Tiap meet0 atau p; karena p≠0, satu term p, sehingga p≤ai untuk salah satu index.
 - **Contoh & latihan:** Contoh: Atom {s} berada di bawah join {r}∨{s, t}={r, s, t} dan sudah berada di bawah salah satu sukunya, yaitu {s, t}. Latihan: Buktikan p≤a∨b⇒p≤a atau p≤b melalui p=(p∧a)∨(p∧b), lalu perluas ke tiga suku.
 - **Batas & asumsi:** Keluarga join finite; tidak mengklaim complete primeness untuk join arbitrary pada Boolean infinite.
@@ -999,16 +999,16 @@
 <details>
 <summary><strong>C. Preservation join atom</strong></summary>
 
-**Catatan:** Kriteria join memerlukan disjungsi dua kondisi membership, bukan konjungsi seperti kriteria meet.
+**Catatan:** Kriteria join memerlukan disjungsi dua kondisi membership, bukan konjungsi seperti kriteria temu.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan representasi atom menjaga join dengan memakai primality, bukan menukar join dengan meet.
+- **Tujuan:** Pembaca mampu membuktikan representasi atom menjaga join dengan memakai primality, bukan menukar join dengan temu.
 - **Poin bahasan:** • memakai atom join-prime; • memperoleh Φ(a∨b)=Φa∪Φb; • tidak mencampur meet dalam formula
 - **Definisi & notasi:** Peta atom Φ(b) mengumpulkan atoms p dengan p≤b. Atom Boolean join-prime membuat membership pada Φ(a∨b) setara membership pada salah satu dari Φ(a), Φ(b). Notasi lokal: Φ(a∨b).
 - **Rumus & prosedur:** 1) Join-prime atom memberi p≤a∨b iff p≤a atau p≤b. 2) Membership equivalence memberi union, bukan intersection.
 - **Contoh & latihan:** Contoh: Pada B=P({p, q, r}), Φ({p}∨{r})={{p}, {r}}=Φ({p})∪Φ({r}), sehingga join-preservation terlihat pada dua atom berbeda. Latihan: Buktikan equality Φ(a∨b)=Φ(a)∪Φ(b) melalui atom join-prime dan cari bagian bukti yang gagal pada M3.
 - **Batas & asumsi:** B Boolean finite pada representasi penuh; join-primality untuk pasangan tidak memerlukan daftar semua atoms lebih dahulu.
-- **Keterkaitan:** Alat: B32-11C, B32-12A, B32-12B; Pemakai: B32-12D, B32-12E; Orientasi: Penggunaan hasil: Membuktikan representasi atom menjaga join dengan memakai primality, bukan menukar join dengan meet. Lanjutkan dengan buktikan equality Φ(a∨b)=Φ(a)∪Φ(b) melalui atom join-prime dan cari bagian bukti yang gagal pada M3.; Catatan: Kriteria join memerlukan disjungsi dua kondisi membership, bukan konjungsi seperti kriteria meet.
+- **Keterkaitan:** Alat: B32-11C, B32-12A, B32-12B; Pemakai: B32-12D, B32-12E; Orientasi: Penggunaan hasil: Membuktikan representasi atom menjaga join dengan memakai primality, bukan menukar join dengan temu. Lanjutkan dengan buktikan equality Φ(a∨b)=Φ(a)∪Φ(b) melalui atom join-prime dan cari bagian bukti yang gagal pada M3.; Catatan: Kriteria join memerlukan disjungsi dua kondisi membership, bukan konjungsi seperti kriteria temu.
 
 </details>
 
@@ -1020,8 +1020,8 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan representasi atom menjaga complement dengan memisahkan existence dan exclusivity membership.
 - **Poin bahasan:** • atom p berada tepat salah satu a, a′; • memakai distributivity dan p≠0; • complement menjadi X\Φa
-- **Definisi & notasi:** Complement pada powerset atom adalah selisih relatif X, dengan X=At(B). Atom p berada di bawah tepat salah satu a atau a′ karena p=(p∧a)∨(p∧a′) dan kedua meet tidak mungkin nonzero bersama. Notasi lokal: Φ(a′).
-- **Rumus & prosedur:** 1) Untuk atom p pakai p=p∧1=p∧(a∨a′)=(p∧a)∨(p∧a′); setiap meet berada antara 0 dan p sehingga minimalitas atom membuat setiap suku sama 0 atau p. 2) Kedua suku tidak dapat sama p karena p≤a∧a′=0, dan tidak dapat keduanya nol karena p≠0; jadi p≤a′ iff p≰a dan Φ(a′)=At(B)∖Φ(a), termasuk Φ(1)=At(B).
+- **Definisi & notasi:** Complement pada powerset atom adalah selisih relatif X, dengan X=At(B). Atom p berada di bawah tepat salah satu a atau a′ karena p=(p∧a)∨(p∧a′) dan kedua temu tidak mungkin nonzero bersama. Notasi lokal: Φ(a′).
+- **Rumus & prosedur:** 1) Untuk atom p pakai p=p∧1=p∧(a∨a′)=(p∧a)∨(p∧a′); setiap temu berada antara 0 dan p sehingga minimalitas atom membuat setiap suku sama 0 atau p. 2) Kedua suku tidak dapat sama p karena p≤a∧a′=0, dan tidak dapat keduanya nol karena p≠0; jadi p≤a′ iff p≰a dan Φ(a′)=At(B)∖Φ(a), termasuk Φ(1)=At(B).
 - **Contoh & latihan:** Contoh: Dengan X={{p}, {q}} sebagai atom set P({p, q}), Φ({p}′)=Φ({q})={{q}}=X\{{p}}, sehingga complement-preservation menghitung atom yang tidak dipilih. Latihan: Tunjukkan setiap atom berada tepat di salah satu a, a′ memakai distributivitas, lalu periksa Φ(0)=∅ dan Φ(1)=X.
 - **Batas & asumsi:** B finite nontrivial dan semua complement relatif pada top B; atom p berbeda tipe dari singleton {p} pada powerset X.
 - **Keterkaitan:** Alat: B32-11C, B32-12A, B32-12B, B32-12C; Pemakai: B32-12E; Orientasi: Penggunaan hasil: Membuktikan representasi atom menjaga complement dengan memisahkan existence dan exclusivity membership. Lanjutkan dengan tunjukkan setiap atom berada tepat di salah satu a, a′ memakai distributivitas, lalu periksa Φ(0)=∅ dan Φ(1)=X.; Catatan: Persamaan Φ(1)=X saja tidak membuktikan preservation complement untuk elemen a umum.

@@ -175,10 +175,10 @@
   ],
   "target_hashes": {
     "29": "670c0cc5a9ae494bdfd6f3b81cb6b9fc0a75917adc33d273a43fd1206b5545d7",
-    "30": "aae48fe2aa1c3cb627336d413312bb8915b481976aeecec72422eba91531cf38",
-    "31": "98f67d95376edd9c89821e95a3952ce4e422e0b15876b46e46b17331694b40c8",
-    "32": "0528fda25e35dae073dd7d515203242b306486489d086de5512940dc6b0ac564",
-    "33": "1addf2fca33f1403f1f0287475d6118282c142ae971aef47365baf15f072bd6a"
+    "30": "fc74f5fb5d67a38919f976d7318e7e385efe38eada4ca22618ae99a585162bbe",
+    "31": "5ae766770af465171c90b77703c38abd0c7c74f49bec69db89cf3452ec60fc27",
+    "32": "a4577f7970ffa3571d650aa1567f637592c2e3a7606b6a4a5b69e13dc75d0c50",
+    "33": "2e7dc0e20b60ee9656ff3d062ea36b1428fcca21be5cf48626d3ebb8498cd79c"
   },
   "cards_hashes": {
     "29": "afc34c68786e5aed65bd2bebcbde16168d04f8249f1de2e348edc6efa4a3d6f3",
@@ -195,8 +195,8 @@
   },
   "historic_research_not_overwritten": true,
   "repair_cards_hashes": {
-    "cards_prioritas_r08.txt": "84e5b63a76b7400eae4a9292845cd4514fdb3a3242c41ffbc6d480097d8a5e9a",
-    "cards_prosedur_r08.json": "b96371b75b912781fc1ae40e663a71eb86a9833843aef2ce011bba59603f8dfd"
+    "cards_prioritas_r08.txt": "31933985bf020fef34ce3a26e448eda7da362b39fcc96fae2f23b45cb938b76a",
+    "cards_prosedur_r08.json": "01db227d98ee60cba621b258b02059b8d47ca153b19c66d1fb69b8619c477da2"
   },
   "repair_phase": "R08_EXECUTOR_PARSIAL_BELUM_AUDIT",
   "historical_snapshot": "riwayat_artefak_r06_sebelum_r07.json",

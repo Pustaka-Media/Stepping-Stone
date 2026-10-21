@@ -340,11 +340,11 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu membedakan monotonicity operasi lattice dari preservation operasi oleh peta antar lattice.
 - **Poin bahasan:** • a≤b memberi a∧c≤b∧c dan a∨c≤b∨c; • memakai bounds; • membedakan equality
-- **Definisi & notasi:** Operasi meet dan join monoton terhadap setiap argumen melalui universal bounds. Lattice homomorphism lebih kuat karena menuntut equality f(a∧b)=fa∧fb dan f(a∨b)=fa∨fb. Notasi lokal: a≤b, c fixed.
+- **Definisi & notasi:** Operasi temu dan join monoton terhadap setiap argumen melalui universal bounds. Lattice homomorphism lebih kuat karena menuntut equality f(a∧b)=fa∧fb dan f(a∨b)=fa∨fb. Notasi lokal: a≤b, c fixed.
 - **Rumus & prosedur:** 1) a∧c lower bound b, c, maka a∧c≤b∧c. 2) b∨c upper bound a, c, maka a∨c≤b∨c; inequalities tidak harus equalities.
-- **Contoh & latihan:** Contoh: Pada powerset dua titik, map monoton f ke chain2 dengan f(∅)=f({p})=f({q})=0, f({p, q})=1 gagal menjaga join dua singletons. Latihan: Buktikan monotonicity meet x↦x∧c pada lattice umum dan tentukan apakah map itu selalu menjaga join.
-- **Batas & asumsi:** L arbitrary lattice; distributivitas tidak diasumsikan untuk map x↦x∧c yang diuji.
-- **Keterkaitan:** Alat: B33-03A, B33-04A, B33-04B, B33-04C, B33-04D; Pemakai: B33-12A, B33-12B, B33-12C, B33-12D, B33-12E, B33-15A, B33-15B, B33-15C, B33-15D, B33-15E, B33-20A, B33-20B, B33-20C, B33-20D, B33-20E, B33-21A, B33-21B, B33-21C, B33-21D, B33-21E; Orientasi: Penggunaan hasil: Membedakan monotonicity operasi lattice dari preservation operasi oleh peta antar lattice. Lanjutkan dengan buktikan monotonicity meet x↦x∧c pada lattice umum dan tentukan apakah map itu selalu menjaga join.; Catatan: Monotonicity memberi satu inequality pada join images dan bukan equality otomatis.
+- **Contoh & latihan:** Contoh: Pada powerset dua titik, peta monoton f ke chain2 dengan f(∅)=f({p})=f({q})=0, f({p, q})=1 gagal menjaga join dua singletons. Latihan: Buktikan monotonicity temu x↦x∧c pada lattice umum dan tentukan apakah peta itu selalu menjaga join.
+- **Batas & asumsi:** L arbitrary lattice; distributivitas tidak diasumsikan untuk peta x↦x∧c yang diuji.
+- **Keterkaitan:** Alat: B33-03A, B33-04A, B33-04B, B33-04C, B33-04D; Pemakai: B33-12A, B33-12B, B33-12C, B33-12D, B33-12E, B33-15A, B33-15B, B33-15C, B33-15D, B33-15E, B33-20A, B33-20B, B33-20C, B33-20D, B33-20E, B33-21A, B33-21B, B33-21C, B33-21D, B33-21E; Orientasi: Penggunaan hasil: Membedakan monotonicity operasi lattice dari preservation operasi oleh peta antar lattice. Lanjutkan dengan buktikan monotonicity temu x↦x∧c pada lattice umum dan tentukan apakah peta itu selalu menjaga join.; Catatan: Monotonicity memberi satu inequality pada join images dan bukan equality otomatis.
 
 </details>
 
@@ -379,27 +379,27 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan operasi lattice dual dari pertukaran batas atas dan batas bawah.
 - **Poin bahasan:** • menunjukkan bounds dual memberi operasi tertukar; • menurunkan dual laws; • mempertahankan carrier
-- **Definisi & notasi:** Lattice dual L^op menukar meet dan join karena batas bawah pada order terbalik adalah batas atas pada order asal. Carrier tetap, tetapi syarat greatest dan least juga ikut berbalik. Notasi lokal: L^op bounds.
+- **Definisi & notasi:** Lattice dual L^op menukar temu dan join karena batas bawah pada order terbalik adalah batas atas pada order asal. Carrier tetap, tetapi syarat greatest dan least juga ikut berbalik. Notasi lokal: L^op bounds.
 - **Rumus & prosedur:** 1) Common lowers di opposite ialah common uppers original. 2) Jadi meet_op=join_L dan join_op=meet_L; d↦12/d reverses divisibility pada divisors12.
-- **Contoh & latihan:** Contoh: Pada pembagi 18, join 2 dan 3 adalah 6 sehingga meet_op(2, 3)=6, sedangkan join_op(2, 3)=1 dari gcd asal. Latihan: Hitung meet dan join dual untuk pasangan 6, 9, kemudian uji hukum absorpsi pada dual.
+- **Contoh & latihan:** Contoh: Pada pembagi 18, join 2 dan 3 adalah 6 sehingga meet_op(2, 3)=6, sedangkan join_op(2, 3)=1 dari gcd asal. Latihan: Hitung temu dan join dual untuk pasangan 6, 9, kemudian uji hukum absorpsi pada dual.
 - **Batas & asumsi:** L nonempty lattice; rumus berlaku untuk operasi binary dan tidak mengasumsikan completeness.
-- **Keterkaitan:** Alat: B33-04D, B33-05A; Pemakai: B33-05C, B33-05D, B33-05E; Orientasi: Penggunaan hasil: Menurunkan operasi lattice dual dari pertukaran batas atas dan batas bawah. Lanjutkan dengan hitung meet dan join dual untuk pasangan 6, 9, kemudian uji hukum absorpsi pada dual.; Catatan: Menukar tanda operasi saja tanpa menukar arti order menghasilkan pemeriksaan bounds yang salah.
+- **Keterkaitan:** Alat: B33-04D, B33-05A; Pemakai: B33-05C, B33-05D, B33-05E; Orientasi: Penggunaan hasil: Menurunkan operasi lattice dual dari pertukaran batas atas dan batas bawah. Lanjutkan dengan hitung temu dan join dual untuk pasangan 6, 9, kemudian uji hukum absorpsi pada dual.; Catatan: Menukar tanda operasi saja tanpa menukar arti order menghasilkan pemeriksaan bounds yang salah.
 
 </details>
 
 <details>
 <summary><strong>C. Proof dual yang sah</strong></summary>
 
-**Catatan:** Mengganti hanya simbol kesimpulan tanpa menelusuri lemma yang dipakai bukan proof dual yang sah.
+**Catatan:** Mengganti hanya simbol kesimpulan tanpa menelusuri lemma yang dipakai bukan bukti dual yang sah.
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menerapkan prinsip dualitas pada seluruh rangkaian argumen beserta quantifier dan hipotesisnya.
 - **Poin bahasan:** • menukar inequalities, meet/join, upper/lower; • menjaga quantifiers; • menghasilkan theorem dual
-- **Definisi & notasi:** Prinsip dualitas lattice membawa teorema tentang meet, join, dan order ke teorema pada order terbalik dengan operasi tertukar. Quantifier dan carrier tidak berubah, sedangkan arah pertidaksamaan berubah. Notasi lokal: Dual transformation proof.
+- **Definisi & notasi:** Prinsip dualitas lattice membawa teorema tentang temu, join, dan order ke teorema pada order terbalik dengan operasi tertukar. Quantifier dan carrier tidak berubah, sedangkan arah pertidaksamaan berubah. Notasi lokal: Dual transformation proof.
 - **Rumus & prosedur:** 1) Replace setiap≤ dengan≥, ∧ dengan∨, dan lower/greatest dengan upper/least. 2) Quantifiers dan domains tetap; apply theorem di opposite lattice untuk membuktikan dual statement.
-- **Contoh & latihan:** Contoh: Bukti a≤a∨b berubah pada order dual menjadi a≥a∧b, yakni sifat batas bawah yang sesuai untuk meet. Latihan: Dualkan bukti bahwa join tiga elemen asosiatif, dengan menyebut setiap pertukaran upper bound menjadi lower bound.
+- **Contoh & latihan:** Contoh: Bukti a≤a∨b berubah pada order dual menjadi a≥a∧b, yakni sifat batas bawah yang sesuai untuk temu. Latihan: Dualkan bukti bahwa join tiga elemen asosiatif, dengan menyebut setiap pertukaran upper bound menjadi lower bound.
 - **Batas & asumsi:** Setiap lemma yang digunakan juga harus didualkan; hipotesis tambahan seperti kelengkapan tetap harus dinyatakan.
-- **Keterkaitan:** Alat: B33-04D, B33-05A, B33-05B; Pemakai: B33-05E; Orientasi: Penggunaan hasil: Menerapkan prinsip dualitas pada seluruh rangkaian argumen beserta quantifier dan hipotesisnya. Lanjutkan dengan dualkan bukti bahwa join tiga elemen asosiatif, dengan menyebut setiap pertukaran upper bound menjadi lower bound.; Catatan: Mengganti hanya simbol kesimpulan tanpa menelusuri lemma yang dipakai bukan proof dual yang sah.
+- **Keterkaitan:** Alat: B33-04D, B33-05A, B33-05B; Pemakai: B33-05E; Orientasi: Penggunaan hasil: Menerapkan prinsip dualitas pada seluruh rangkaian argumen beserta quantifier dan hipotesisnya. Lanjutkan dengan dualkan bukti bahwa join tiga elemen asosiatif, dengan menyebut setiap pertukaran upper bound menjadi lower bound.; Catatan: Mengganti hanya simbol kesimpulan tanpa menelusuri lemma yang dipakai bukan bukti dual yang sah.
 
 </details>
 
@@ -413,9 +413,9 @@
 - **Poin bahasan:** • memberi explicit anti-isomorphism pada powerset via complement; • menyatakan map di antara orders; • tidak mengulang equivalence Boolean32
 - **Definisi & notasi:** Anti-isomorfisme order adalah bijeksi f dengan x≤y tepat ketika f(y)≤f(x). Complement powerset adalah contoh karena involusi dan membalik inclusion serta menukar union dengan intersection. Notasi lokal: C:P(X)→P(X), C(A)=X\A.
 - **Rumus & prosedur:** 1) Inclusion A⊆B iff C(B)⊆C(A). 2) Double complement memberi bijection inverse dirinya, sehingga explicit order anti-isomorphism; tidak menyatakan setiap lattice self-dual.
-- **Contoh & latihan:** Contoh: Pada P({u, v, w}), peta A↦{u, v, w}\A adalah involusi dan mengirim {u}⊆{u, v} ke {w}⊆{v, w}. Latihan: Verifikasi bahwa complement mengirim join dua himpunan menjadi meet kedua citra, lalu tulis inverse map-nya.
+- **Contoh & latihan:** Contoh: Pada P({u, v, w}), peta A↦{u, v, w}\A adalah involusi dan mengirim {u}⊆{u, v} ke {w}⊆{v, w}. Latihan: Verifikasi bahwa complement mengirim join dua himpunan menjadi temu kedua citra, lalu tulis inverse peta-nya.
 - **Batas & asumsi:** Universe powerset tetap selama complement dihitung; klaim hanya untuk contoh self-dual ini.
-- **Keterkaitan:** Alat: B33-04D, B33-05A, B33-05B; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Menyajikan anti-isomorfisme eksplisit pada powerset tanpa menyimpulkan semua lattice self-dual. Lanjutkan dengan verifikasi bahwa complement mengirim join dua himpunan menjadi meet kedua citra, lalu tulis inverse map-nya.; Catatan: Bijection yang hanya monoton satu arah tidak otomatis anti-isomorfisme.
+- **Keterkaitan:** Alat: B33-04D, B33-05A, B33-05B; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Menyajikan anti-isomorfisme eksplisit pada powerset tanpa menyimpulkan semua lattice self-dual. Lanjutkan dengan verifikasi bahwa complement mengirim join dua himpunan menjadi temu kedua citra, lalu tulis inverse peta-nya.; Catatan: Bijection yang hanya monoton satu arah tidak otomatis anti-isomorfisme.
 
 </details>
 
@@ -425,13 +425,13 @@
 **Catatan:** Counterexample harus mempertahankan carrier dan labels, bukan mengganti poset saat arah dibalik.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu memindahkan counterexample ketiadaan join menjadi counterexample ketiadaan meet dengan label elemen yang tetap.
+- **Tujuan:** Pembaca mampu memindahkan counterexample ketiadaan join menjadi counterexample ketiadaan temu dengan label elemen yang tetap.
 - **Poin bahasan:** • membalik poset tanpa join menjadi tanpa meet; • witness tetap dilabeli; • memisahkan dua failures
-- **Definisi & notasi:** Ketiadaan least upper bound berarti himpunan upper bounds tidak mempunyai anggota least. Dalam dual, himpunan yang sama menjadi lower bounds tanpa greatest, sehingga kegagalan join berubah menjadi kegagalan meet. Notasi lokal: P={a, b<c, d}.
+- **Definisi & notasi:** Ketiadaan least upper bound berarti himpunan upper bounds tidak mempunyai anggota least. Dalam dual, himpunan yang sama menjadi lower bounds tanpa greatest, sehingga kegagalan join berubah menjadi kegagalan temu. Notasi lokal: P={a, b<c, d}.
 - **Rumus & prosedur:** 1) Original pair a, b tanpa join karena incomparable minimal uppers c, d. 2) Reverse order membuat a, b tanpa meet; labels sama tetapi arah relation reversed.
-- **Contoh & latihan:** Contoh: Pada poset empat elemen p, q<r, s, pasangan p, q tidak mempunyai join; pada dual pasangan yang sama tidak mempunyai meet karena dua lower bounds incomparable. Latihan: Jelaskan kegagalan meet(r, s) pada poset asal dan tunjukkan kegagalan join(r, s) yang bersesuaian di dual.
+- **Contoh & latihan:** Contoh: Pada poset empat elemen p, q<r, s, pasangan p, q tidak mempunyai join; pada dual pasangan yang sama tidak mempunyai temu karena dua lower bounds incomparable. Latihan: Jelaskan kegagalan temu(r, s) pada poset asal dan tunjukkan kegagalan join(r, s) yang bersesuaian di dual.
 - **Batas & asumsi:** Keempat titik hanya mempunyai relasi p, q<r, s beserta reflexivity dan transitivity; tidak ada relasi r≤s.
-- **Keterkaitan:** Alat: B33-04D, B33-05A, B33-05B, B33-05C; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Memindahkan counterexample ketiadaan join menjadi counterexample ketiadaan meet dengan label elemen yang tetap. Lanjutkan dengan jelaskan kegagalan meet(r, s) pada poset asal dan tunjukkan kegagalan join(r, s) yang bersesuaian di dual.; Catatan: Counterexample harus mempertahankan carrier dan labels, bukan mengganti poset saat arah dibalik.
+- **Keterkaitan:** Alat: B33-04D, B33-05A, B33-05B, B33-05C; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Memindahkan counterexample ketiadaan join menjadi counterexample ketiadaan temu dengan label elemen yang tetap. Lanjutkan dengan jelaskan kegagalan temu(r, s) pada poset asal dan tunjukkan kegagalan join(r, s) yang bersesuaian di dual.; Catatan: Counterexample harus mempertahankan carrier dan labels, bukan mengganti poset saat arah dibalik.
 
 </details>
 
@@ -933,9 +933,9 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan bounded distributive lattice belum tentu complemented melalui eliminasi seluruh kandidat contoh finite.
 - **Poin bahasan:** • menguji candidates0, a, 1 untuk complement a; • meet0 memaksa candidate0; • join tetap a
-- **Definisi & notasi:** Complement x dari a pada lattice berbatas harus memenuhi a∧x=0, a∨x=1. Pada chain dengan elemen interior, meet nol memaksa x=0 tetapi join dengan 0 tetap a<1. Notasi lokal: C3={0<a<1}.
+- **Definisi & notasi:** Complement x dari a pada lattice berbatas harus memenuhi a∧x=0, a∨x=1. Pada chain dengan elemen interior, temu nol memaksa x=0 tetapi join dengan 0 tetap a<1. Notasi lokal: C3={0<a<1}.
 - **Rumus & prosedur:** 1) a∧b=0 memaksa b=0 karena min operation. 2) Lalu a∨0=a≠1, sehingga a tidak punya complement.
-- **Contoh & latihan:** Contoh: Pada chain 0<a<1, kandidat complement middle a hanya 0, a, 1; ketiganya gagal memenuhi meet 0 sekaligus join 1. Latihan: Tuliskan pasangan nilai (a∧x, a∨x) untuk ketiga kandidat dan bandingkan dengan complement endpoints.
+- **Contoh & latihan:** Contoh: Pada chain 0<a<1, kandidat complement middle a hanya 0, a, 1; ketiganya gagal memenuhi temu 0 sekaligus join 1. Latihan: Tuliskan pasangan nilai (a∧x, a∨x) untuk ketiga kandidat dan bandingkan dengan complement endpoints.
 - **Batas & asumsi:** Chain3 nontrivial dengan a interior; contoh menolak existence complement, bukan hukum distributive chain.
 - **Keterkaitan:** Alat: B33-03A, B33-11A, B33-11B, B33-11C; Pemakai: B33-11E; Orientasi: Penggunaan hasil: Membuktikan bounded distributive lattice belum tentu complemented melalui eliminasi seluruh kandidat contoh finite. Lanjutkan dengan tuliskan pasangan nilai (a∧x, a∨x) untuk ketiga kandidat dan bandingkan dengan complement endpoints.; Catatan: Ketidakadaan complement elemen interior tidak menolak bahwa 0 dan 1 saling complement.
 
@@ -1075,7 +1075,7 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu membuktikan arah inequality modular yang selalu sah dan menunjukkan strictness tidak membantah hukum lattice.
 - **Poin bahasan:** • memakai a≤c; • lhs≤c dan lhs≤a∨b; • memperoleh lhs≤rhs; • missing inequality adalah isi modularity
-- **Definisi & notasi:** Inequality modular universal menyatakan a∨(d∧c)≤(a∨d)∧c bila a≤c. Kedua komponen di kiri berada di bawah c dan di bawah a∨d, sehingga joinnya di bawah meet kedua batas. Notasi lokal: r=a∨(b∧c), a≤c.
+- **Definisi & notasi:** Inequality modular universal menyatakan a∨(d∧c)≤(a∨d)∧c bila a≤c. Kedua komponen di kiri berada di bawah c dan di bawah a∨d, sehingga joinnya di bawah temu kedua batas. Notasi lokal: r=a∨(b∧c), a≤c.
 - **Rumus & prosedur:** 1) a dan b∧c≤c, sehingga r≤c. 2) Kedua terms≤a∨b, jadi r≤(a∨b)∧c; missing opposite inequality adalah isi modularity.
 - **Contoh & latihan:** Contoh: Pada N5 dengan 0<a<b<1 dan c incomparable a, b, inequality modular memberi a∨(c∧b)=a<b=(a∨c)∧b, sehingga inequality universal dapat ketat. Latihan: Buktikan a∨(d∧b)≤(a∨d)∧b untuk setiap a≤b dengan memeriksa dua sifat batas atas-kiri.
 - **Batas & asumsi:** L arbitrary lattice dengan a≤c; equality tambahan adalah modularity, bukan aksioma lattice umum.
@@ -1434,16 +1434,16 @@
 <details>
 <summary><strong>B. Preserve meet dan join</strong></summary>
 
-**Catatan:** Menyalin kriteria meet ke join tanpa join-primality mengasumsikan kesimpulan yang perlu dibuktikan.
+**Catatan:** Menyalin kriteria temu ke join tanpa join-primality mengasumsikan kesimpulan yang perlu dibuktikan.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu membuktikan preservation meet dan join peta irreducible dengan memisahkan peran batas dan join-primality.
+- **Tujuan:** Pembaca mampu membuktikan preservation temu dan join peta irreducible dengan memisahkan peran batas dan join-primality.
 - **Poin bahasan:** • meet criterion langsung; • join-prime memberi join union; • memperoleh lattice hom
 - **Definisi & notasi:** Meet-preservation Φ(x∧y)=Φ(x)∩Φ(y) berasal dari kriteria batas bawah. Join-preservation Φ(x∨y)=Φ(x)∪Φ(y) memakai bahwa irreducibles finite distributive menjadi join-prime. Notasi lokal: Φ(x∧y), Φ(x∨y).
-- **Rumus & prosedur:** 1) Untuk j∈J, universal property meet memberi j≤x∧y iff j≤x dan j≤y; terjemahkan membership tersebut menjadi Φ(x∧y)=Φ(x)∩Φ(y) untuk seluruh x, y. 2) Pada join gunakan join-primality j≤x∨y iff j≤x atau j≤y, yang diperoleh dari distributivity dan irreducibility; membership memberi Φ(x∨y)=Φ(x)∪Φ(y).
-- **Contoh & latihan:** Contoh: Pada chain empat elemen 0<a<b<1, Φ(a)∩Φ(b)={a}=Φ(a∧b) dan Φ(a)∪Φ(b)={a, b}=Φ(a∨b). Latihan: Untuk x, y tidak harus comparable, buktikan preservation join memakai lemma join-prime dan jelaskan mengapa bukti meet tidak memerlukan lemma itu.
-- **Batas & asumsi:** L finite distributive pada arah join; argumen meet masih sah untuk irreducibles pada lattice yang lebih umum.
-- **Keterkaitan:** Alat: B33-16C, B33-16D, B33-17A; Pemakai: B33-17C, B33-17D, B33-17E; Orientasi: Penggunaan hasil: Membuktikan preservation meet dan join peta irreducible dengan memisahkan peran batas dan join-primality. Lanjutkan dengan untuk x, y tidak harus comparable, buktikan preservation join memakai lemma join-prime dan jelaskan mengapa bukti meet tidak memerlukan lemma itu.; Catatan: Menyalin kriteria meet ke join tanpa join-primality mengasumsikan kesimpulan yang perlu dibuktikan.
+- **Rumus & prosedur:** 1) Untuk j∈J, universal property temu memberi j≤x∧y iff j≤x dan j≤y; terjemahkan membership tersebut menjadi Φ(x∧y)=Φ(x)∩Φ(y) untuk seluruh x, y. 2) Pada join gunakan join-primality j≤x∨y iff j≤x atau j≤y, yang diperoleh dari distributivity dan irreducibility; membership memberi Φ(x∨y)=Φ(x)∪Φ(y).
+- **Contoh & latihan:** Contoh: Pada chain empat elemen 0<a<b<1, Φ(a)∩Φ(b)={a}=Φ(a∧b) dan Φ(a)∪Φ(b)={a, b}=Φ(a∨b). Latihan: Untuk x, y tidak harus comparable, buktikan preservation join memakai lemma join-prime dan jelaskan mengapa bukti temu tidak memerlukan lemma itu.
+- **Batas & asumsi:** L finite distributive pada arah join; argumen temu masih sah untuk irreducibles pada lattice yang lebih umum.
+- **Keterkaitan:** Alat: B33-16C, B33-16D, B33-17A; Pemakai: B33-17C, B33-17D, B33-17E; Orientasi: Penggunaan hasil: Membuktikan preservation temu dan join peta irreducible dengan memisahkan peran batas dan join-primality. Lanjutkan dengan untuk x, y tidak harus comparable, buktikan preservation join memakai lemma join-prime dan jelaskan mengapa bukti temu tidak memerlukan lemma itu.; Catatan: Menyalin kriteria temu ke join tanpa join-primality mengasumsikan kesimpulan yang perlu dibuktikan.
 
 </details>
 
@@ -1471,8 +1471,8 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu menghitung representasi finite pada contoh dan membedakan banyak downsets dari banyak seluruh subsets.
 - **Poin bahasan:** • menggabungkan inverse maps; • menghitung downsets chain2 sebanyak3; • merekonstruksi chain3
-- **Definisi & notasi:** Isomorfisme lattice ialah bijeksi yang menjaga meet dan join beserta inversnya. Pada representasi Birkhoff finite, invers Φ adalah peta D↦∨D, yang hanya menerima downsets di J. Notasi lokal: L=C3={0<a<1}.
-- **Rumus & prosedur:** 1) Untuk chain3 L={0<a<1}, hitung J={a, 1} dan tiga downsets ∅, {a}, {a, 1}; map Φ mengirim 0, a, 1 ke ketiganya secara berurutan sehingga carrier representation cocok. 2) Hitung inverse Ψ(D)=∨D: Ψ(∅)=0, Ψ({a})=a, Ψ({a, 1})=1; periksa ΦΨ dan ΨΦ identitas pada ketiga inputs serta union/intersection cocok dengan max/min chain.
+- **Definisi & notasi:** Isomorfisme lattice ialah bijeksi yang menjaga temu dan join beserta inversnya. Pada representasi Birkhoff finite, invers Φ adalah peta D↦∨D, yang hanya menerima downsets di J. Notasi lokal: L=C3={0<a<1}.
+- **Rumus & prosedur:** 1) Untuk chain3 L={0<a<1}, hitung J={a, 1} dan tiga downsets ∅, {a}, {a, 1}; peta Φ mengirim 0, a, 1 ke ketiganya secara berurutan sehingga carrier representation cocok. 2) Hitung inverse Ψ(D)=∨D: Ψ(∅)=0, Ψ({a})=a, Ψ({a, 1})=1; periksa ΦΨ dan ΨΦ identitas pada ketiga inputs serta union/intersection cocok dengan max/min chain.
 - **Contoh & latihan:** Contoh: Chain tiga elemen mempunyai tepat tiga downsets irreducible, bukan empat, karena subset {1} menghilangkan predecessor a. Latihan: Tuliskan inverse join untuk ketiga downsets itu lalu verifikasi komposisi kedua maps pada setiap elemen.
 - **Batas & asumsi:** Contoh chain3 dengan J berurutan dua titik; tidak mengganti domain inverse dengan powerset arbitrary J.
 - **Keterkaitan:** Alat: B33-16C, B33-16D, B33-17A, B33-17B, B33-17C; Pemakai: B33-17E, B33-22A, B33-22B, B33-22C, B33-22D, B33-22E; Orientasi: Penggunaan hasil: Menghitung representasi finite pada contoh dan membedakan banyak downsets dari banyak seluruh subsets. Lanjutkan dengan tuliskan inverse join untuk ketiga downsets itu lalu verifikasi komposisi kedua maps pada setiap elemen.; Catatan: Jumlah dua irreducibles tidak otomatis berarti lattice asal mempunyai empat elemen.
@@ -1702,9 +1702,9 @@
 - **Poin bahasan:** • f(sup xi)≤y iff semua fxi≤y; • universal property memberi f(sup)=sup fxi; • menyatakan existing bounds
 - **Definisi & notasi:** Left adjoint f menjaga supremum keluarga xi bila supremum domain itu ada, karena upper bounds f(xi) setara upper bounds xi setelah memakai right adjoint g. Secara dual g menjaga meets yang ada. Notasi lokal: s=sup xi existing in P.
 - **Rumus & prosedur:** 1) f(s) upper each fxi by monotonicity. 2) Jika y upper all fxi, adjunction memberi xi≤gy semua i, maka s≤gy dan fs≤y, sehingga fs=sup fxi.
-- **Contoh & latihan:** Contoh: Direct image u! pada u:{p, q, r}→{0, 1}, up=uq=0, ur=1 mengirim union {p}∪{r} ke {0, 1}, sama dengan union dua citra. Latihan: Turunkan preservation join arbitrary left adjoint dari universal upper-bound criterion dan tangani keluarga kosong.
+- **Contoh & latihan:** Contoh: Direct image u! pada u:{p, q, r}→{0, 1}, up=uq=0, ur=1 mengirim union {p}∪{r} ke {0, 1}, sama dengan union dua citra. Latihan: Turunkan preservation join arbitrary left adjoint dari universal upper-bound kriteria dan tangani keluarga kosong.
 - **Batas & asumsi:** Supremum pada domain harus exist; preservation menghasilkan supremum pada kodomain, bukan mengasumsikan semua poset complete.
-- **Keterkaitan:** Alat: B33-04E, B33-18D, B33-20A; Pemakai: B33-20C; Orientasi: Penggunaan hasil: Membuktikan left adjoint menjaga semua joins yang ada dan menyatakan teorema dual right adjoint. Lanjutkan dengan turunkan preservation join arbitrary left adjoint dari universal upper-bound criterion dan tangani keluarga kosong.; Catatan: Monotone saja tidak cukup untuk preservation join, adjunction memberi inclusion yang hilang.
+- **Keterkaitan:** Alat: B33-04E, B33-18D, B33-20A; Pemakai: B33-20C; Orientasi: Penggunaan hasil: Membuktikan left adjoint menjaga semua joins yang ada dan menyatakan teorema dual right adjoint. Lanjutkan dengan turunkan preservation join arbitrary left adjoint dari universal upper-bound kriteria dan tangani keluarga kosong.; Catatan: Monotone saja tidak cukup untuk preservation join, adjunction memberi inclusion yang hilang.
 
 </details>
 
@@ -1716,7 +1716,7 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan closure gf dan interior fg dari unit-counit tanpa mengasumsikan kedua maps saling invers.
 - **Poin bahasan:** • unit memberi extensive; • maps monotone; • counit dan unit memberi gfgf=gf; • memperoleh closure
-- **Definisi & notasi:** Closure adalah map monoton extensive idempoten, sedangkan interior monoton contractive idempoten. Komposisi gf pada adjunction menjadi closure dan fg menjadi interior melalui unit serta counit. Notasi lokal: c=gf, i=fg.
+- **Definisi & notasi:** Closure adalah peta monoton extensive idempoten, sedangkan interior monoton contractive idempoten. Komposisi gf pada adjunction menjadi closure dan fg menjadi interior melalui unit serta counit. Notasi lokal: c=gf, i=fg.
 - **Rumus & prosedur:** 1) Unit gives x≤cx, c monotone; apply g pada counit untuk c²x≤cx. 2) Unit pada cx gives reverse, sehingga closure; dual reasoning memberi i contractive idempotent interior.
 - **Contoh & latihan:** Contoh: Pada adjunction direct-image/preimage di atas, gf({q})={p, q} dan gf(gf({q}))={p, q} sehingga komposisinya idempoten. Latihan: Gunakan unit x≤gfx dan counit fgy≤y untuk membuktikan dua inequalities gfgfx≤gfx dan kebalikannya.
 - **Batas & asumsi:** Komposisi harus sesuai domain:gf:P→P, fg:Q→Q; tidak tertukar saat idempotence dibuktikan.
