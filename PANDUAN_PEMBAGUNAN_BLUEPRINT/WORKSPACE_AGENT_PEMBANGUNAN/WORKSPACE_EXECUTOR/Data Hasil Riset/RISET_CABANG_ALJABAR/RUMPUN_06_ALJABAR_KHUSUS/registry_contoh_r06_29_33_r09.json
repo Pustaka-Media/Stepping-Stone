@@ -1,0 +1,9250 @@
+{
+  "cases": [
+    {
+      "id": "tensor-basis-dim",
+      "actual": 6,
+      "expected": 6,
+      "scope": "B29-05D"
+    },
+    {
+      "id": "nonpure-I2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B29-08C/17B"
+    },
+    {
+      "id": "form-congruence",
+      "actual": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "scope": "B29-09B"
+    },
+    {
+      "id": "outer-product",
+      "actual": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "expected": [
+        [
+          3,
+          4
+        ],
+        [
+          6,
+          8
+        ]
+      ],
+      "scope": "B29-17A"
+    },
+    {
+      "id": "symmetric-cubic",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B29-11C"
+    },
+    {
+      "id": "wedge-assoc-n1-p0",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n1-p0",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n1-p0-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n1-p0-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n1-p0-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-assoc-n1-p2",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n1-p2",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n1-p2-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n1-p2-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n1-p2-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-assoc-n2-p0",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n2-p0",
+      "actual": [
+        1,
+        2,
+        1
+      ],
+      "expected": [
+        1,
+        2,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n2-p0-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p0-v8",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-assoc-n2-p2",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n2-p2",
+      "actual": [
+        1,
+        2,
+        1
+      ],
+      "expected": [
+        1,
+        2,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n2-p2-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n2-p2-v8",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-assoc-n3-p0",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n3-p0",
+      "actual": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "expected": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n3-p0-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v8",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v9",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v10",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v11",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v12",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v13",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v14",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v15",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v16",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v17",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v18",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v19",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v20",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v21",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v22",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v23",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v24",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v25",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p0-v26",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-assoc-n3-p2",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n3-p2",
+      "actual": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "expected": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n3-p2-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v8",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v9",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v10",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v11",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v12",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v13",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v14",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v15",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v16",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v17",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v18",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v19",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v20",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v21",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v22",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v23",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v24",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v25",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n3-p2-v26",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-assoc-n4-p0",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n4-p0",
+      "actual": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "expected": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n4-p0-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v8",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v9",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v10",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v11",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v12",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v13",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v14",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v15",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v16",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v17",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v18",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v19",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v20",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v21",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v22",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v23",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v24",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v25",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v26",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v27",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v28",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v29",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v30",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v31",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v32",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v33",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v34",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v35",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v36",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v37",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v38",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v39",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v40",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v41",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v42",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v43",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v44",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v45",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v46",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v47",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v48",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v49",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v50",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v51",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v52",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v53",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v54",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v55",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v56",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v57",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v58",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v59",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v60",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v61",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v62",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v63",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v64",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v65",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v66",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v67",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v68",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v69",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v70",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v71",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v72",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v73",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v74",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v75",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v76",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v77",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v78",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v79",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p0-v80",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-assoc-n4-p2",
+      "actual": true,
+      "expected": true,
+      "scope": "B29-14B finite basis models"
+    },
+    {
+      "id": "wedge-dimension-n4-p2",
+      "actual": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "expected": [
+        1,
+        4,
+        6,
+        4,
+        1
+      ],
+      "scope": "B29-14D finite models"
+    },
+    {
+      "id": "wedge-square-n4-p2-v0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v8",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v9",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v10",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v11",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v12",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v13",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v14",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v15",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v16",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v17",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v18",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v19",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v20",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v21",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v22",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v23",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v24",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v25",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v26",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v27",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v28",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v29",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v30",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v31",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v32",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v33",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v34",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v35",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v36",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v37",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v38",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v39",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v40",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v41",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v42",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v43",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v44",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v45",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v46",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v47",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v48",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v49",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v50",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v51",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v52",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v53",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v54",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v55",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v56",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v57",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v58",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v59",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v60",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v61",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v62",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v63",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v64",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v65",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v66",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v67",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v68",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v69",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v70",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v71",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v72",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v73",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v74",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v75",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v76",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v77",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v78",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v79",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-square-n4-p2-v80",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-13A/14C finite vector samples"
+    },
+    {
+      "id": "wedge-expansion",
+      "actual": {
+        "3": 1,
+        "5": 1,
+        "6": 1
+      },
+      "expected": {
+        "3": 1,
+        "5": 1,
+        "6": 1
+      },
+      "scope": "B29-14E"
+    },
+    {
+      "id": "contraction-epsilon2",
+      "actual": {
+        "5": -1
+      },
+      "expected": {
+        "5": -1
+      },
+      "scope": "B29-16B"
+    },
+    {
+      "id": "contraction-square-0-0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-0-1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-0-2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-0-3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-0-4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-0-5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-0-6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-0-7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-1-7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-0",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-1",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-2",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-3",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-4",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-5",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-6",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "contraction-square-2-7",
+      "actual": {},
+      "expected": {},
+      "scope": "B29-16D"
+    },
+    {
+      "id": "Jacobi-formal-words",
+      "actual": {},
+      "expected": {},
+      "scope": "B30-02B formal polynomial cancellation"
+    },
+    {
+      "id": "sl2-he",
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13A"
+    },
+    {
+      "id": "sl2-hf",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ]
+      ],
+      "scope": "B30-13A"
+    },
+    {
+      "id": "sl2-ef",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "scope": "B30-13A"
+    },
+    {
+      "id": "sl2-Jacobi-0",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-1",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-2",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-3",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-4",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-5",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-6",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-7",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-8",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-9",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-10",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-11",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-12",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-13",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-14",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-15",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-16",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-17",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-18",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-19",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-20",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-21",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-22",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-23",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-24",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-25",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "sl2-Jacobi-26",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-13F basis check,char0"
+    },
+    {
+      "id": "poly0-he",
+      "actual": [
+        [
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly0-hf",
+      "actual": [
+        [
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly0-ef",
+      "actual": [
+        [
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly1-he",
+      "actual": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly1-hf",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          -2,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly1-ef",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly2-he",
+      "actual": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly2-hf",
+      "actual": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          -2,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly2-ef",
+      "actual": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -2
+        ]
+      ],
+      "expected": [
+        [
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -2
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly3-he",
+      "actual": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly3-hf",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly3-ef",
+      "actual": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -3
+        ]
+      ],
+      "expected": [
+        [
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -3
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly4-he",
+      "actual": [
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly4-hf",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly4-ef",
+      "actual": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -4
+        ]
+      ],
+      "expected": [
+        [
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -4
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly5-he",
+      "actual": [
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly5-hf",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly5-ef",
+      "actual": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -5
+        ]
+      ],
+      "expected": [
+        [
+          5,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -3,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -5
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly6-he",
+      "actual": [
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          4,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          8,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          12
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly6-hf",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          -12,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -10,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          -8,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          -6,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -4,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "poly6-ef",
+      "actual": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -6
+        ]
+      ],
+      "expected": [
+        [
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -2,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          -6
+        ]
+      ],
+      "scope": "B30-17D"
+    },
+    {
+      "id": "H-derivation-0",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-1",
+      "actual": [
+        0,
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        0,
+        2
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-2",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-3",
+      "actual": [
+        0,
+        0,
+        -2
+      ],
+      "expected": [
+        0,
+        0,
+        -2
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-4",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-5",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-6",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-7",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "H-derivation-8",
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "scope": "B30-11E"
+    },
+    {
+      "id": "S3-hom-0",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-1",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-2",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-3",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-4",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-5",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-6",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-7",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-8",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-9",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-10",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-11",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-12",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-13",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-14",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-15",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-16",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-17",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-18",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-19",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-20",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-21",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-22",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-23",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-24",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-25",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-26",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-27",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-28",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-29",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-30",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-31",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-32",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-33",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-34",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "S3-hom-35",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14C"
+    },
+    {
+      "id": "standard-R",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          -1
+        ]
+      ],
+      "scope": "B31-14B"
+    },
+    {
+      "id": "standard-S",
+      "actual": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          -1,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-14B"
+    },
+    {
+      "id": "S3-inner-0-0",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-0-1",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-0-2",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-1-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-1-2",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-2-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-2-1",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-inner-2-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-11A actual real-valued rows"
+    },
+    {
+      "id": "S3-perm-decomposition",
+      "actual": [
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        0,
+        1
+      ],
+      "scope": "B31-11B"
+    },
+    {
+      "id": "S3-reg-decomposition",
+      "actual": [
+        1,
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        1,
+        2
+      ],
+      "scope": "B31-12C"
+    },
+    {
+      "id": "S3-tensor-decomposition",
+      "actual": [
+        1,
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1,
+        1
+      ],
+      "scope": "B31-14E"
+    },
+    {
+      "id": "Maschke-average-plane",
+      "actual": [
+        [
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          }
+        ]
+      ],
+      "expected": [
+        [
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          }
+        ]
+      ],
+      "scope": "B31-06B/D"
+    },
+    {
+      "id": "central-idempotent-0",
+      "actual": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ]
+      ],
+      "expected": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ]
+      ],
+      "scope": "B31-19B"
+    },
+    {
+      "id": "central-rank-0",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-19E"
+    },
+    {
+      "id": "central-idempotent-1",
+      "actual": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ]
+      ],
+      "expected": [
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": -1,
+            "denominator": 6
+          },
+          {
+            "numerator": 1,
+            "denominator": 6
+          }
+        ]
+      ],
+      "scope": "B31-19B"
+    },
+    {
+      "id": "central-rank-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-19E"
+    },
+    {
+      "id": "central-idempotent-2",
+      "actual": [
+        [
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0
+        ],
+        [
+          0,
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          0
+        ],
+        [
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": 2,
+            "denominator": 3
+          }
+        ]
+      ],
+      "expected": [
+        [
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0
+        ],
+        [
+          0,
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          }
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0
+        ],
+        [
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": 2,
+            "denominator": 3
+          },
+          0
+        ],
+        [
+          0,
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          {
+            "numerator": -1,
+            "denominator": 3
+          },
+          0,
+          0,
+          {
+            "numerator": 2,
+            "denominator": 3
+          }
+        ]
+      ],
+      "scope": "B31-19B"
+    },
+    {
+      "id": "central-rank-2",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B31-19E"
+    },
+    {
+      "id": "central-sum",
+      "actual": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-19C"
+    },
+    {
+      "id": "central-orthogonal-0-1",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B31-19C"
+    },
+    {
+      "id": "central-orthogonal-0-2",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B31-19C"
+    },
+    {
+      "id": "central-orthogonal-1-0",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B31-19C"
+    },
+    {
+      "id": "central-orthogonal-1-2",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B31-19C"
+    },
+    {
+      "id": "central-orthogonal-2-0",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B31-19C"
+    },
+    {
+      "id": "central-orthogonal-2-1",
+      "actual": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "scope": "B31-19C"
+    },
+    {
+      "id": "Ind-C2-False",
+      "actual": [
+        1,
+        0,
+        1
+      ],
+      "expected": [
+        1,
+        0,
+        1
+      ],
+      "scope": "B31-17E actual coset matrices"
+    },
+    {
+      "id": "reciprocity-False-0",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-17D S3/C2 example"
+    },
+    {
+      "id": "reciprocity-False-1",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-17D S3/C2 example"
+    },
+    {
+      "id": "reciprocity-False-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-17D S3/C2 example"
+    },
+    {
+      "id": "Ind-C2-True",
+      "actual": [
+        0,
+        1,
+        1
+      ],
+      "expected": [
+        0,
+        1,
+        1
+      ],
+      "scope": "B31-17E actual coset matrices"
+    },
+    {
+      "id": "reciprocity-True-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B31-17D S3/C2 example"
+    },
+    {
+      "id": "reciprocity-True-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-17D S3/C2 example"
+    },
+    {
+      "id": "reciprocity-True-2",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B31-17D S3/C2 example"
+    },
+    {
+      "id": "modular-C2-square",
+      "actual": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "scope": "B31-06E"
+    },
+    {
+      "id": "modular-C2-fixed",
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "scope": "B31-06E no independent fixed complement"
+    },
+    {
+      "id": "Boolean-D-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-01D finite models"
+    },
+    {
+      "id": "Boolean-ring-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-16B finite models"
+    },
+    {
+      "id": "quotient-card-1-0",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "Boolean-D-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-01D finite models"
+    },
+    {
+      "id": "Boolean-ring-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-16B finite models"
+    },
+    {
+      "id": "quotient-card-2-0",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-2-1",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-2-2",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-2-3",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-2-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "Boolean-D-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-01D finite models"
+    },
+    {
+      "id": "Boolean-ring-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-16B finite models"
+    },
+    {
+      "id": "quotient-card-3-0",
+      "actual": 8,
+      "expected": 8,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-3-1",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-3-2",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-3-3",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-3-4",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-3-5",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-3-6",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-3-7",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-3-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "Boolean-D-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-01D finite models"
+    },
+    {
+      "id": "Boolean-ring-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-16B finite models"
+    },
+    {
+      "id": "quotient-card-4-0",
+      "actual": 16,
+      "expected": 16,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-1",
+      "actual": 8,
+      "expected": 8,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-2",
+      "actual": 8,
+      "expected": 8,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-3",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-4",
+      "actual": 8,
+      "expected": 8,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-5",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-6",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-7",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-8",
+      "actual": 8,
+      "expected": 8,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-8",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-9",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-9",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-10",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-10",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-11",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-11",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-12",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-12",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-13",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-13",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-14",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-14",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "quotient-card-4-15",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-09E includes singleton quotient"
+    },
+    {
+      "id": "quotient-rel-4-15",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-09A/E"
+    },
+    {
+      "id": "inverse-image-hom-1-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-1-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-1-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-1-2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-1-2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-1-2-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-1-3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-1-3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-1-3-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-1-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-1-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-2-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-2-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-2-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-2-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-2-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-2",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-4",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-5",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-6",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-2-3-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-2-3-7",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-2-3-7",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-1-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-1-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-1-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-1-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-1-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-1-2",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-1-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-2",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-4",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-4",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-5",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-6",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-7",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-2-8",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-2-8",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-2-8",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-0",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-0",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-1",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-1",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-2",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-2",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-2",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-3",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-3",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-4",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-4",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-4",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-5",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-6",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-6",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-6",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-7",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-8",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-8",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-8",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-9",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-9",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-9",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-10",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-10",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-10",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-11",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-11",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-11",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-12",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-12",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-12",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-13",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-13",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-13",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-14",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-14",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-14",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-15",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-15",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-15",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-16",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-16",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-16",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-17",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-17",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-17",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-18",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-18",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-18",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-19",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-19",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-19",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-20",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-20",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-20",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-21",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-21",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-21",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-22",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-22",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-22",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-23",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-23",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-23",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-24",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-24",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-24",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-25",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-25",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-25",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "inverse-image-hom-3-3-26",
+      "actual": true,
+      "expected": true,
+      "scope": "B32-14A/B small models"
+    },
+    {
+      "id": "inverse-image-inj-3-3-26",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14D"
+    },
+    {
+      "id": "inverse-image-surj-3-3-26",
+      "actual": false,
+      "expected": false,
+      "scope": "B32-14E"
+    },
+    {
+      "id": "NAND-OR-0-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B32-19C"
+    },
+    {
+      "id": "switch-reduction-0-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B32-18E"
+    },
+    {
+      "id": "NAND-OR-0-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-19C"
+    },
+    {
+      "id": "switch-reduction-0-1",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B32-18E"
+    },
+    {
+      "id": "NAND-OR-1-0",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-19C"
+    },
+    {
+      "id": "switch-reduction-1-0",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-18E"
+    },
+    {
+      "id": "NAND-OR-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-19C"
+    },
+    {
+      "id": "switch-reduction-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-18E"
+    },
+    {
+      "id": "MUX-0-0-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "MUX-0-0-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "MUX-0-1-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "MUX-0-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "MUX-1-0-0",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "MUX-1-0-1",
+      "actual": 0,
+      "expected": 0,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "MUX-1-1-0",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "MUX-1-1-1",
+      "actual": 1,
+      "expected": 1,
+      "scope": "B32-20A"
+    },
+    {
+      "id": "chain3-distributive",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-12/14 finite models"
+    },
+    {
+      "id": "chain3-modular",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-13/14 finite models"
+    },
+    {
+      "id": "chain3-Birkhoff-onto",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-17 finite models"
+    },
+    {
+      "id": "chain3-complement-a",
+      "actual": [],
+      "expected": [],
+      "scope": "B33-11D"
+    },
+    {
+      "id": "D12-distributive",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-12/14 finite models"
+    },
+    {
+      "id": "D12-modular",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-13/14 finite models"
+    },
+    {
+      "id": "D12-Birkhoff-onto",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-17 finite models"
+    },
+    {
+      "id": "M3-distributive",
+      "actual": false,
+      "expected": false,
+      "scope": "B33-12/14 finite models"
+    },
+    {
+      "id": "M3-modular",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-13/14 finite models"
+    },
+    {
+      "id": "M3-complement-a",
+      "actual": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ],
+      "scope": "B33-14B"
+    },
+    {
+      "id": "N5-distributive",
+      "actual": false,
+      "expected": false,
+      "scope": "B33-12/14 finite models"
+    },
+    {
+      "id": "N5-modular",
+      "actual": false,
+      "expected": false,
+      "scope": "B33-13/14 finite models"
+    },
+    {
+      "id": "chain3-partition-count",
+      "actual": 5,
+      "expected": 5,
+      "scope": "B33-09 finite partition enumeration"
+    },
+    {
+      "id": "chain3-congruence-count",
+      "actual": 4,
+      "expected": 4,
+      "scope": "B33-09/10 exact models only"
+    },
+    {
+      "id": "chain-nonconvex-rejected",
+      "actual": false,
+      "expected": false,
+      "scope": "B33-09B"
+    },
+    {
+      "id": "M3-partition-count",
+      "actual": 52,
+      "expected": 52,
+      "scope": "B33-09 finite partition enumeration"
+    },
+    {
+      "id": "M3-congruence-count",
+      "actual": 2,
+      "expected": 2,
+      "scope": "B33-09/10 exact models only"
+    },
+    {
+      "id": "chain-zero-kernel-hom",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-08E"
+    },
+    {
+      "id": "chain-zero-kernel-noninjective",
+      "actual": [
+        [
+          0
+        ],
+        2
+      ],
+      "expected": [
+        [
+          0
+        ],
+        2
+      ],
+      "scope": "B33-08E"
+    },
+    {
+      "id": "closure-extensive-idempotent",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-19A/20D"
+    },
+    {
+      "id": "closure-monotone",
+      "actual": true,
+      "expected": true,
+      "scope": "B33-19A/20D"
+    },
+    {
+      "id": "closure-fixed",
+      "actual": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "expected": [
+        0,
+        3,
+        4,
+        7
+      ],
+      "scope": "B33-19E/20D"
+    },
+    {
+      "id": "Tarski-1-0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-2-0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-2-1",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-2-3",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-2",
+      "actual": [
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-4",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-5",
+      "actual": [
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-8",
+      "actual": [
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-13",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-14",
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-17",
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-3-26",
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-0",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-1",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-2",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-3",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-5",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-6",
+      "actual": [
+        0,
+        0
+      ],
+      "expected": [
+        0,
+        0
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-7",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-10",
+      "actual": [
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-11",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-15",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-21",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-22",
+      "actual": [
+        0,
+        1
+      ],
+      "expected": [
+        0,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-23",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-26",
+      "actual": [
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-27",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-31",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-42",
+      "actual": [
+        0,
+        2
+      ],
+      "expected": [
+        0,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-43",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-47",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-63",
+      "actual": [
+        0,
+        3
+      ],
+      "expected": [
+        0,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-85",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-86",
+      "actual": [
+        1,
+        1
+      ],
+      "expected": [
+        1,
+        1
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-87",
+      "actual": [
+        1,
+        3
+      ],
+      "expected": [
+        1,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-90",
+      "actual": [
+        1,
+        2
+      ],
+      "expected": [
+        1,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-91",
+      "actual": [
+        1,
+        3
+      ],
+      "expected": [
+        1,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-95",
+      "actual": [
+        1,
+        3
+      ],
+      "expected": [
+        1,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-106",
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-107",
+      "actual": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-111",
+      "actual": [
+        3,
+        3
+      ],
+      "expected": [
+        3,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-127",
+      "actual": [
+        3,
+        3
+      ],
+      "expected": [
+        3,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-170",
+      "actual": [
+        2,
+        2
+      ],
+      "expected": [
+        2,
+        2
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-171",
+      "actual": [
+        2,
+        3
+      ],
+      "expected": [
+        2,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-175",
+      "actual": [
+        3,
+        3
+      ],
+      "expected": [
+        3,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-191",
+      "actual": [
+        3,
+        3
+      ],
+      "expected": [
+        3,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "Tarski-4-255",
+      "actual": [
+        3,
+        3
+      ],
+      "expected": [
+        3,
+        3
+      ],
+      "scope": "B33-21 finite chains only"
+    },
+    {
+      "id": "B29-01A-bilinear-value",
+      "scope": "B29-01A",
+      "actual": [
+        16
+      ],
+      "expected": [
+        16
+      ],
+      "example_sha256": "f99047d4447a6bf40440be055afed00018806c7f7065e2f45834be01ae534d41",
+      "claim_regex": "b\\(\\(1,\\s*2\\),\\s*\\(3,\\s*4\\)\\)=(\\d+)",
+      "expected_derivation": "b(x,y)=x1*y2+2*x2*y1, x=(1,2), y=(3,4)"
+    },
+    {
+      "id": "B29-01B-joint-additivity",
+      "scope": "B29-01B",
+      "actual": [
+        1
+      ],
+      "expected": [
+        1
+      ],
+      "example_sha256": "d587cc241a30d568edb12276c3a1b3570dd0747bb28b34d2171dd71840488ada",
+      "claim_regex": "b\\(\\(1,\\s*0\\)\\+\\(0,\\s*1\\)\\)=(\\d+)",
+      "expected_derivation": "Multiply the coordinates of (1,0)+(0,1)"
+    },
+    {
+      "id": "B29-01C-trilinear-value",
+      "scope": "B29-01C",
+      "actual": [
+        30
+      ],
+      "expected": [
+        30
+      ],
+      "example_sha256": "8b54ae46fc61592cac96bcd7a7547a12a2fea6815bd9147b87164c36292f77ff",
+      "claim_regex": "bernilai (\\d+) pada",
+      "expected_derivation": "t(x,y,z)=x1*y2*z1, x=(2,1), y=(0,3), z=(5,4)"
+    },
+    {
+      "id": "B29-01D-matrix-bilinear",
+      "scope": "B29-01D",
+      "actual": [
+        30
+      ],
+      "expected": [
+        30
+      ],
+      "example_sha256": "09f9a22506691a8f6a89e43c0f0be1a5d4475d8a9342e05fc7db11774f3be0a9",
+      "claim_regex": "\\)=(\\d+) melalui",
+      "expected_derivation": "Double sum x_i*A_ij*y_j over two coordinates"
+    },
+    {
+      "id": "B29-02A-dual-coordinates",
+      "scope": "B29-02A",
+      "actual": [
+        -7,
+        12
+      ],
+      "expected": [
+        -7,
+        12
+      ],
+      "example_sha256": "e9e4a8eab83cb872152811318d39f87db4a37710e818d4fa03aff82cf30a8ce9",
+      "claim_regex": "ε2\\(v\\)=(−?\\d+) dan 2ε1\\(v\\)\\+ε3\\(v\\)=(\\d+)",
+      "expected_derivation": "Coordinate functional ε_i(v)=v_i on Q^3"
+    },
+    {
+      "id": "B29-02B-evaluation-scaling",
+      "scope": "B29-02B",
+      "actual": [
+        1,
+        3
+      ],
+      "expected": [
+        1,
+        3
+      ],
+      "example_sha256": "f61d27d491e9bcf9f21dfb6f2e2fbba57b457f4db2ac1189b6e148a77b7aa25e",
+      "claim_regex": "ev\\(φ,\\s*v\\)=(\\d+), sedangkan ev\\(3φ,\\s*v\\)=(\\d+)",
+      "expected_derivation": "Exact dot product of covector coefficients and vector coordinates"
+    },
+    {
+      "id": "B29-02C-double-dual",
+      "scope": "B29-02C",
+      "actual": [
+        2
+      ],
+      "expected": [
+        2
+      ],
+      "example_sha256": "21ef512bab686065b0484445f2b2ce1bf3a447ae0e433ba07be8b0211cb5c5ef",
+      "claim_regex": "J\\(v\\)\\(3ε1\\+4ε2\\)=(\\d+)",
+      "expected_derivation": "J(v)(phi)=phi(v), using phi=(3,4) and v=(2,-1)"
+    },
+    {
+      "id": "B29-02D-transpose-pullback",
+      "scope": "B29-02D",
+      "actual": [
+        3,
+        2
+      ],
+      "expected": [
+        3,
+        2
+      ],
+      "example_sha256": "7c71cb256b11d64e5f33fb8fe08c3d6f0bd0613c75304f6172e6e2d4ef04e424",
+      "claim_regex": "f\\*\\(ε2\\)=(\\d+)ε2 dan f\\*\\(ε1\\)=ε1\\+(\\d+)ε2",
+      "expected_derivation": "Entries of A transpose from evaluation on standard basis vectors"
+    },
+    {
+      "id": "B29-02E-Hermitian-versus-linear",
+      "scope": "B29-02E",
+      "actual": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "expected": [
+        [
+          0,
+          -1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "example_sha256": "f95d180424b3aa8e07fd3489e774521bcaf7fc3fca221c136a02af1c7fac3692",
+      "expected_derivation": "h(z,1)=conj(z), phi(z)=z at Gaussian integer z=(0,1)",
+      "claim_regex": "h\\(i,\\s*1\\)=−i tetapi φ\\(i\\)=i"
+    }
+  ],
+  "encoding": "Exact rationals: denominator-one rationals and integers both JSON int; other rationals numerator/denominator. Same canonical encoder on actual and expected; no floating point. Dictionary keys stringified; exterior keys bitmasks.",
+  "limits": "Selected finite models and formula evaluations,not all505 examples. Formal associative-word cancellation is a proof schema under word evaluation,not general theorem proving. No Sage/GAP/Lean execution.",
+  "coverage_limit": "Only appended scoped cases test selected R08/R09 worked claims. Historical745 are not coverage of all authored examples."
+}

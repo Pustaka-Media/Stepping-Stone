@@ -19,7 +19,7 @@
 - **Rumus & prosedur:** 1) Daftar∅, {1}, {2}, U sebagai carrier. 2) Intersection, union, relative complement tetap carrier, sementara0=∅ dan 1=U; ini model struktur, bukan strings formulas.
 - **Contoh & latihan:** P({1, 2}) dengan intersection, union, relative complement.
 - **Batas & asumsi:** B bounded distributive complemented, nontrivial; contoh yang menolak salah satu aksioma diberi nama model terpisah.
-- **Keterkaitan:** Alat: bekal metadata buku; Pemakai: B32-01B, B32-01C, B32-01D, B32-01E; Orientasi: Pemeriksaan Bab pada B32-01E; Catatan: Titik verifikasi Bab: p∧(q∨r)=p tetapi(p∧q)∨(p∧r)=0, sehingga complemented saja tidak Boolean.
+- **Keterkaitan:** Alat: —; Pemakai: B32-01B, B32-01C, B32-01D, B32-01E; Orientasi: Pemeriksaan Bab pada B32-01E; Catatan: Titik verifikasi Bab: p∧(q∨r)=p tetapi(p∧q)∨(p∧r)=0, sehingga complemented saja tidak Boolean.
 
 </details>
 
@@ -106,7 +106,7 @@
 - **Rumus & prosedur:** 1) Jika a∧b=a, maka a∨b=(a∧b)∨b=b oleh absorption. 2) Jika a∨b=b, maka a∧b=a∧(a∨b)=a.
 - **Contoh & latihan:** Contoh: Pada P({1, 2, 3}), A={1}, B={1, 3} memenuhi A∩B=A dan A∪B=B sehingga kedua rumus order menyatakan A≤B. Latihan: Gunakan A={1, 2}, B={2, 3} untuk memeriksa bahwa kedua kriteria order sama-sama gagal.
 - **Batas & asumsi:** B aljabar Boolean tetap; 0 dan 1 adalah elemen carrier, bukan bilangan pembanding numerik.
-- **Keterkaitan:** Alat: B32-01B; Pemakai: B32-02B, B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Membuktikan ekuivalensi kriteria order melalui temu dan join tanpa mengasumsikan kesimpulan pada awal argumen. Lanjutkan dengan gunakan A={1, 2}, B={2, 3} untuk memeriksa bahwa kedua kriteria order sama-sama gagal.; Catatan: Bukti ekuivalensi tidak boleh memakai dua kriteria sebagai definisi bersamaan sebelum kesetaraannya ditunjukkan.
+- **Keterkaitan:** Alat: B32-01B; Pemakai: B32-02B, B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Membuktikan ekuivalensi kriteria order melalui temu dan join tanpa mengasumsikan kesimpulan pada awal argumen. Selanjutnya, gunakan A={1, 2}, B={2, 3} untuk memeriksa bahwa kedua kriteria order sama-sama gagal; Catatan: Bukti ekuivalensi tidak boleh memakai dua kriteria sebagai definisi bersamaan sebelum kesetaraannya ditunjukkan.
 
 </details>
 
@@ -122,7 +122,7 @@
 - **Rumus & prosedur:** 1) Idempotence memberi reflexive; commutativity memberi a=b ketika a≤b≤a. 2) Jika a≤b≤c, a∧c=(a∧b)∧c=a∧(b∧c)=a, sehingga transitive.
 - **Contoh & latihan:** Contoh: Dalam P({p, q}), relasi temu A∩B=A memenuhi antisimetri karena A⊆B dan B⊆A memaksa anggota kedua himpunan sama. Latihan: Buktikan transitivitas relasi temu langsung dari A∩B=A, B∩C=B menggunakan asosiasi, bukan gambar himpunan.
 - **Batas & asumsi:** Tidak memerlukan interpretasi elemen sebagai angka atau himpunan; contoh powerset hanya model konkret.
-- **Keterkaitan:** Alat: B32-01B, B32-02A; Pemakai: B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Menurunkan tiga aksioma poset dari hukum idempoten, komutatif, dan asosiatif temu. Lanjutkan dengan buktikan transitivitas relasi temu langsung dari A∩B=A, B∩C=B menggunakan asosiasi, bukan gambar himpunan.; Catatan: Antisimetri berbeda dari simetri relasi dan harus menggunakan dua arah pertidaksamaan.
+- **Keterkaitan:** Alat: B32-01B, B32-02A; Pemakai: B32-02C, B32-02D, B32-02E; Orientasi: Penggunaan hasil: Menurunkan tiga aksioma poset dari hukum idempoten, komutatif, dan asosiatif temu. Selanjutnya, buktikan transitivitas relasi temu langsung dari A∩B=A, B∩C=B menggunakan asosiasi, bukan gambar himpunan; Catatan: Antisimetri berbeda dari simetri relasi dan harus menggunakan dua arah pertidaksamaan.
 
 </details>
 
@@ -138,7 +138,7 @@
 - **Rumus & prosedur:** 1) m∧a=m, m∧b=m, jadi m lower bound; setiap x≤a, b memberi x∧m=x. 2) Dual computation menunjukkan j least upper bound.
 - **Contoh & latihan:** Contoh: Untuk A={1, 2}, B={2, 3}, temu A∩B={2} memuat setiap batas bawah bersama, sedangkan join A∪B={1, 2, 3} terkandung pada setiap batas atas bersama. Latihan: Daftarkan seluruh batas bawah dan batas atas A, B pada P({1, 2, 3, 4}), lalu temukan yang ekstrem.
 - **Batas & asumsi:** Bounds diperiksa dalam aljabar B yang sama; memperbesar carrier dapat menambah kandidat batas.
-- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B; Pemakai: B32-02D, B32-02E, B33-03E; Orientasi: Penggunaan hasil: Mengidentifikasi operasi Boolean sebagai batas bawah terbesar dan batas atas terkecil dalam order yang diturunkan. Lanjutkan dengan daftarkan seluruh batas bawah dan batas atas A, B pada P({1, 2, 3, 4}), lalu temukan yang ekstrem.; Catatan: Anggota terkecil atau terbesar dari carrier tidak otomatis temu atau join setiap pasangan.
+- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B; Pemakai: B32-02D, B32-02E, B33-03E; Orientasi: Penggunaan hasil: Mengidentifikasi operasi Boolean sebagai batas bawah terbesar dan batas atas terkecil dalam order yang diturunkan. Selanjutnya, daftarkan seluruh batas bawah dan batas atas A, B pada P({1, 2, 3, 4}), lalu temukan yang ekstrem; Catatan: Anggota terkecil atau terbesar dari carrier tidak otomatis temu atau join setiap pasangan.
 
 </details>
 
@@ -154,7 +154,7 @@
 - **Rumus & prosedur:** 1) a∧c≤a≤b dan≤c, maka a∧c≤b∧c. 2) b∨c upper bound a, c, sehingga a∨c≤b∨c.
 - **Contoh & latihan:** Contoh: Dengan A={1}⊆B={1, 2} dan C={2, 3}, diperoleh A∩C=∅⊆{2}=B∩C serta A∪C={1, 2, 3}=B∪C. Latihan: Cari contoh A⊊B yang tetap menghasilkan A∩C=B∩C, lalu jelaskan mengapa monoton tidak berarti ketat.
 - **Batas & asumsi:** c elemen tetap dalam B; tidak mengasumsikan peta a↦a∧c injektif.
-- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B, B32-02C; Pemakai: B32-02E, B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B32-08A, B32-08B, B32-08C, B32-08D, B32-08E; Orientasi: Penggunaan hasil: Membuktikan monotonicity temu dan join serta membedakannya dari preservasi pertidaksamaan ketat. Lanjutkan dengan cari contoh A⊊B yang tetap menghasilkan A∩C=B∩C, lalu jelaskan mengapa monoton tidak berarti ketat.; Catatan: Penambahan cabang yang sama dapat menyamakan keluaran dua elemen yang semula berbeda.
+- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B, B32-02C; Pemakai: B32-02E, B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B32-08A, B32-08B, B32-08C, B32-08D, B32-08E; Orientasi: Penggunaan hasil: Membuktikan monotonicity temu dan join serta membedakannya dari preservasi pertidaksamaan ketat. Selanjutnya, cari contoh A⊊B yang tetap menghasilkan A∩C=B∩C, lalu jelaskan mengapa monoton tidak berarti ketat; Catatan: Penambahan cabang yang sama dapat menyamakan keluaran dua elemen yang semula berbeda.
 
 </details>
 
@@ -170,7 +170,7 @@
 - **Rumus & prosedur:** 1) Expand a=a∧(b∨b′)=(a∧b)∨(a∧b′). 2) Jika second term0, a=a∧b; sebaliknya a≤b memaksa a∧b′≤b∧b′=0.
 - **Contoh & latihan:** Contoh: Pada universe {1, 2, 3, 4}, A={2}, B={1, 2} memenuhi A∩Bᶜ=∅ sehingga A≤B, sedangkan C={2, 4} memberi C∩Bᶜ={4}≠∅. Latihan: Turunkan A≤B dari dekomposisi A=(A∩B)∪(A∩Bᶜ) dan uji kriterianya pada C.
 - **Batas & asumsi:** Complement b′ selalu relatif pada top 1 dari B; perubahan universe harus dinyatakan.
-- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B, B32-02C, B32-02D; Pemakai: B32-03A, B32-03B, B32-03C, B32-03D, B32-03E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E; Orientasi: Penggunaan hasil: Membuktikan kriteria order Boolean melalui annihilation terhadap complement lawan. Lanjutkan dengan turunkan A≤B dari dekomposisi A=(A∩B)∪(A∩Bᶜ) dan uji kriterianya pada C.; Catatan: Menghitung complement terhadap universe yang berbeda mengubah hasil pengujian order.
+- **Keterkaitan:** Alat: B32-01B, B32-02A, B32-02B, B32-02C, B32-02D; Pemakai: B32-03A, B32-03B, B32-03C, B32-03D, B32-03E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E; Orientasi: Penggunaan hasil: Membuktikan kriteria order Boolean melalui annihilation terhadap complement lawan. Selanjutnya, turunkan A≤B dari dekomposisi A=(A∩B)∪(A∩Bᶜ) dan uji kriterianya pada C; Catatan: Menghitung complement terhadap universe yang berbeda mengubah hasil pengujian order.
 
 </details>
 
@@ -193,7 +193,7 @@
 - **Rumus & prosedur:** 1) Expand b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c. 2) Swap b, c untuk c=b∧c, sehingga b=c.
 - **Contoh & latihan:** Contoh: Pada P({u, v, w}), complement A={u, w} harus {v}; jika C juga complement, maka C=C∩(A∪{v})=C∩{v} sehingga C⊆{v}. Latihan: Tuliskan inklusi sebaliknya dan simpulkan C={v}, lalu pindahkan argumen itu ke simbol ∧ dan ∨.
 - **Batas & asumsi:** Eksistensi complements telah diasumsikan pada Boolean; uniqueness dibuktikan, bukan ditambahkan sebagai aksioma baru.
-- **Keterkaitan:** Alat: B32-01D, B32-01E, B32-02E; Pemakai: B32-03B, B32-03C, B32-03D, B32-03E, B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B33-12E; Orientasi: Penggunaan hasil: Membuktikan uniqueness complement menggunakan distributivitas dan dua persamaan complement. Lanjutkan dengan tuliskan inklusi sebaliknya dan simpulkan C={v}, lalu pindahkan argumen itu ke simbol ∧ dan ∨.; Catatan: Boundedness dan existence saja tidak menjamin uniqueness pada lattice nondistributif.
+- **Keterkaitan:** Alat: B32-01D, B32-01E, B32-02E; Pemakai: B32-03B, B32-03C, B32-03D, B32-03E, B32-05A, B32-05B, B32-05C, B32-05D, B32-05E, B33-12E; Orientasi: Penggunaan hasil: Membuktikan uniqueness complement menggunakan distributivitas dan dua persamaan complement. Selanjutnya, tuliskan inklusi sebaliknya dan simpulkan C={v}, lalu pindahkan argumen itu ke simbol ∧ dan ∨; Catatan: Boundedness dan existence saja tidak menjamin uniqueness pada lattice nondistributif.
 
 </details>
 
@@ -209,7 +209,7 @@
 - **Rumus & prosedur:** 1) Commutativity memberi a′∧a=0, a′∨a=1. 2) Uniqueness complement a′ memaksa(a′)′=a; endpoints memberi 0′=1, 1′=0.
 - **Contoh & latihan:** Contoh: Untuk A={u} dalam P({u, v}), diperoleh A′={v}, A″={u}, ∅′={u, v}, dan {u, v}′=∅. Latihan: Buktikan a merupakan complement a′ hanya dari persamaan semula, lalu gunakan uniqueness untuk involusi.
 - **Batas & asumsi:** Uniqueness complement dipakai dari unit sebelumnya; contoh dua titik tidak menggantikan bukti simbolik.
-- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A; Pemakai: B32-03C, B32-03D; Orientasi: Penggunaan hasil: Menurunkan involusi complement dan pertukaran endpoints dari uniqueness yang telah dibuktikan. Lanjutkan dengan buktikan a merupakan complement a′ hanya dari persamaan semula, lalu gunakan uniqueness untuk involusi.; Catatan: Involusi tidak dibuktikan hanya dengan memeriksa endpoints 0 dan 1.
+- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A; Pemakai: B32-03C, B32-03D; Orientasi: Penggunaan hasil: Menurunkan involusi complement dan pertukaran endpoints dari uniqueness yang telah dibuktikan. Selanjutnya, buktikan a merupakan complement a′ hanya dari persamaan semula, lalu gunakan uniqueness untuk involusi; Catatan: Involusi tidak dibuktikan hanya dengan memeriksa endpoints 0 dan 1.
 
 </details>
 
@@ -225,7 +225,7 @@
 - **Rumus & prosedur:** 1) Monotonicity memberi b′∧a≤b′∧b=0. 2) Annihilation criterion pada b′ dan a′ memberi b′≤a′; converse dengan involution.
 - **Contoh & latihan:** Contoh: Pada universe {u, v, w}, A={u}⊆B={u, v} memberi B′={w}⊆A′={v, w}, memperlihatkan arah order berbalik. Latihan: Buktikan converse B′≤A′⇒A≤B menggunakan involusi, lalu cari saksi bila arah complement tidak dibalik.
 - **Batas & asumsi:** B Boolean dan complement relatif pada elemen top tetap; bukan homomorfisme monoton biasa.
-- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A, B32-03B; Pemakai: B32-03D; Orientasi: Penggunaan hasil: Membuktikan complement merupakan bijeksi pembalik order beserta arah balik implikasinya. Lanjutkan dengan buktikan converse B′≤A′⇒A≤B menggunakan involusi, lalu cari saksi bila arah complement tidak dibalik.; Catatan: Membalik nilai complement tanpa membalik arah pertidaksamaan memberi pernyataan salah.
+- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A, B32-03B; Pemakai: B32-03D; Orientasi: Penggunaan hasil: Membuktikan complement merupakan bijeksi pembalik order beserta arah balik implikasinya. Selanjutnya, buktikan converse B′≤A′⇒A≤B menggunakan involusi, lalu cari saksi bila arah complement tidak dibalik; Catatan: Membalik nilai complement tanpa membalik arah pertidaksamaan memberi pernyataan salah.
 
 </details>
 
@@ -241,7 +241,7 @@
 - **Rumus & prosedur:** 1) Distribute (a∧b)∧c=(a∧b∧a′)∨(a∧b∧b′)=0. 2) Dual expansion(a∧b)∨c=(a∨c)∧(b∨c)=1, sehingga c=(a∧b)′.
 - **Contoh & latihan:** Contoh: Untuk A={u, v}, B={v, w} dalam P({u, v, w, z}), (A∩B)′={u, w, z}=A′∪B′. Latihan: Hitung kedua sisi formula dual (A∪B)′=A′∩B′ untuk pasangan yang sama dan verifikasi endpoints.
 - **Batas & asumsi:** Distributivitas Boolean diperlukan dalam pembuktian; tanda prime tidak diperlakukan sebagai operator linear.
-- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A, B32-03B, B32-03C; Pemakai: B32-04A, B32-04B, B32-04C, B32-04D, B32-04E, B32-07A, B32-07B, B32-07C, B32-07D, B32-07E, B32-09A, B32-09B, B32-09C, B32-09D, B32-09E, B32-10A, B32-10B, B32-10C, B32-10D, B32-10E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E, B32-16A, B32-16B, B32-16C, B32-16D, B32-16E, B32-16F, B32-18A, B32-18B, B32-18C, B32-18D, B32-18E, B32-19A, B32-19B, B32-19C, B32-19D, B32-19E; Orientasi: Penggunaan hasil: Membuktikan hukum De Morgan dengan memeriksa dua syarat complement pada calon hasil. Lanjutkan dengan hitung kedua sisi formula dual (A∪B)′=A′∩B′ untuk pasangan yang sama dan verifikasi endpoints.; Catatan: Cukup menunjukkan salah satu dari temu nol atau join satu belum membuktikan calon complement.
+- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A, B32-03B, B32-03C; Pemakai: B32-04A, B32-04B, B32-04C, B32-04D, B32-04E, B32-07A, B32-07B, B32-07C, B32-07D, B32-07E, B32-09A, B32-09B, B32-09C, B32-09D, B32-09E, B32-10A, B32-10B, B32-10C, B32-10D, B32-10E, B32-11A, B32-11B, B32-11C, B32-11D, B32-11E, B32-16A, B32-16B, B32-16C, B32-16D, B32-16E, B32-16F, B32-18A, B32-18B, B32-18C, B32-18D, B32-18E, B32-19A, B32-19B, B32-19C, B32-19D, B32-19E; Orientasi: Penggunaan hasil: Membuktikan hukum De Morgan dengan memeriksa dua syarat complement pada calon hasil. Selanjutnya, hitung kedua sisi formula dual (A∪B)′=A′∩B′ untuk pasangan yang sama dan verifikasi endpoints; Catatan: Cukup menunjukkan salah satu dari temu nol atau join satu belum membuktikan calon complement.
 
 </details>
 
@@ -257,7 +257,7 @@
 - **Rumus & prosedur:** 1) Compute a∧b=a∧c=0 dan a∨b=a∨c=1. 2) Karena b≠c, complements tidak unique dan distributivity hypothesis pada proof uniqueness esensial.
 - **Contoh & latihan:** Contoh: Pada M3 dengan atoms a, b, c, kedua b dan c memenuhi a∧b=a∧c=0 serta a∨b=a∨c=1, padahal b≠c. Latihan: Hitung a∧(b∨c) dan (a∧b)∨(a∧c), lalu tunjukkan tepat hipotesis uniqueness yang gagal.
 - **Batas & asumsi:** M3 bukan aljabar Boolean; simbol complement tunggal tidak dipilih sembarang untuk menutupi nonuniqueness.
-- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A; Pemakai: B33-14B; Orientasi: Penggunaan hasil: Menghasilkan counterexample uniqueness complement dan menghubungkannya dengan kegagalan distributivitas. Lanjutkan dengan hitung a∧(b∨c) dan (a∧b)∨(a∧c), lalu tunjukkan tepat hipotesis uniqueness yang gagal.; Catatan: Dua pilihan complement sah pada M3 tidak membantah teorema uniqueness yang mensyaratkan distributivitas.
+- **Keterkaitan:** Alat: B32-01D, B32-02E, B32-03A; Pemakai: B33-14B; Orientasi: Penggunaan hasil: Menghasilkan counterexample uniqueness complement dan menghubungkannya dengan kegagalan distributivitas. Selanjutnya, hitung a∧(b∨c) dan (a∧b)∨(a∧c), lalu tunjukkan tepat hipotesis uniqueness yang gagal; Catatan: Dua pilihan complement sah pada M3 tidak membantah teorema uniqueness yang mensyaratkan distributivitas.
 
 </details>
 
@@ -344,7 +344,7 @@
 - **Rumus & prosedur:** 1) Transform b=b∧(a∨c) menjadi b=b∨(a∧c). 2) Distributivity dual memberi b=(b∨a)∧(b∨c)=b∨c; swap memberi equality, mengecek setiap transformed lemma.
 - **Contoh & latihan:** Proof uniqueness complement tetap memerlukan distributivity dual.
 - **Batas & asumsi:** B bounded distributive complemented, nontrivial; contoh yang menolak salah satu aksioma diberi nama model terpisah.
-- **Keterkaitan:** Alat: B32-03D, B32-04A, B32-04B, B32-04C, B32-04D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Dualitas Boolean; Catatan: Titik verifikasi Bab: Reverse inclusion diperoleh dari complement dua kali, menunjukkan direction inequality harus dibalik.
+- **Keterkaitan:** Alat: B32-03D, B32-04A, B32-04B, B32-04C, B32-04D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Dualitas Boolean; Catatan: Titik verifikasi Bab: Reverse inclusion diperoleh dari complement dua kali, menunjukkan direction inequality harus dibalik.
 
 </details>
 
@@ -518,7 +518,7 @@
 - **Rumus & prosedur:** 1) S harus memuat 1, sedangkan1∉I. 2) Pada P({1, 2}), {∅, {1}} downward/join closed tetapi missing top dan complement{2}, memberi witness ideal bukan subalgebra.
 - **Contoh & latihan:** P({1}) sebagai subsets di P({1, 2}) adalah ideal, tetapi bukan unital subalgebra.
 - **Batas & asumsi:** B bounded distributive complemented, nontrivial; contoh yang menolak salah satu aksioma diberi nama model terpisah.
-- **Keterkaitan:** Alat: B32-05A, B32-06A, B32-06B; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Subaljabar dan generated structure; Catatan: Titik verifikasi Bab: Unions blocks closed Boolean dan memuat generators / setiap generated expression tetap union blocks, sehingga tepat generated subalgebra.
+- **Keterkaitan:** Alat: B32-05A, B32-06A, B32-06B; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Subaljabar dan generated structure; Catatan: Titik verifikasi Bab: Unions blocks closed Boolean dan memuat generators / setiap generated expression tetap union blocks, sehingga tepat generated subalgebra.
 
 </details>
 
@@ -539,7 +539,7 @@
 - **Poin bahasan:** • memeriksa axioms per coordinate; • constants product(0, 0), (1, 1); • complement(a, b)=(a′, b′)
 - **Definisi & notasi:** Notasi lokal: B×C.
 - **Rumus & prosedur:** 1) Evaluate meet, join, complement per coordinate. 2) Semua Boolean identities berlaku karena equality tiap coordinate; bottom(0, 0), top(1, 1).
-- **Contoh & latihan:** Dua Boolean2 elemen product mempunyai4 elemen. Pada U={1, 2, 3}, a={1, 2}, splitting S↦(S∩a, S∩{3}) mengirim{2, 3} ke({2}, {3}). Inverse union mengembalikan{2, 3}. Interval[0, a] top a dengan complement relatif{1}↦{2}.
+- **Contoh & latihan:** Dua Boolean2 elemen product mempunyai4 elemen. Pada U={1, 2, 3}, a={1, 2}, splitting S↦(S∩a, S∩{3}) mengirim{2, 3} ke ({2}, {3}). Inverse union mengembalikan{2, 3}. Interval[0, a] top a dengan complement relatif{1}↦{2}.
 - **Batas & asumsi:** B bounded distributive complemented, nontrivial; contoh yang menolak salah satu aksioma diberi nama model terpisah.
 - **Keterkaitan:** Alat: B32-03D; Pemakai: B32-07B, B32-07C, B32-07D, B32-07E; Orientasi: Pemeriksaan Bab pada B32-07E; Catatan: Titik verifikasi Bab: FGu, v=(u, v) karena cross meets0 dan u≤a, v≤a′ / operations preserved coordinatewise.
 
@@ -571,7 +571,7 @@
 - **Poin bahasan:** • membatasi meet/join pada≤a; • menguji relative complement x∧(a∧x′)=0, x∨(a∧x′)=a; • identity top relatif
 - **Definisi & notasi:** Notasi lokal: x≤a, relative complement r=a∧x′.
 - **Rumus & prosedur:** 1) x∧r=0 dan r≤a. 2) x∨r=(x∨a)∧(x∨x′)=a∧1=a, sehingga[0, a] Boolean dengan relative top a.
-- **Contoh & latihan:** Pada powerset, [0, A]≅P(A). Pada U={1, 2, 3}, a={1, 2}, splitting S↦(S∩a, S∩{3}) mengirim{2, 3} ke({2}, {3}). Inverse union mengembalikan{2, 3}. Interval[0, a] top a dengan complement relatif{1}↦{2}.
+- **Contoh & latihan:** Pada powerset, [0, A]≅P(A). Pada U={1, 2, 3}, a={1, 2}, splitting S↦(S∩a, S∩{3}) mengirim{2, 3} ke ({2}, {3}). Inverse union mengembalikan{2, 3}. Interval[0, a] top a dengan complement relatif{1}↦{2}.
 - **Batas & asumsi:** B bounded distributive complemented, nontrivial; contoh yang menolak salah satu aksioma diberi nama model terpisah.
 - **Keterkaitan:** Alat: B32-03D, B32-07A; Pemakai: B32-07D, B32-07E, B32-08A, B32-08B, B32-08C, B32-08D, B32-08E; Orientasi: Pemeriksaan Bab pada B32-07E; Catatan: Titik verifikasi Bab: FGu, v=(u, v) karena cross meets0 dan u≤a, v≤a′ / operations preserved coordinatewise.
 
@@ -587,7 +587,7 @@
 - **Poin bahasan:** • memetakan x↦(x∧a, x∧a′); • inverse(u, v)↦u∨v; • memakai distributivity dan disjointness
 - **Definisi & notasi:** Notasi lokal: F(x)=(x∧a, x∧a′).
 - **Rumus & prosedur:** 1) Inverse G(u, v)=u∨v memberi GFx=x∧(a∨a′)=x. 2) FGu, v=(u, v) karena cross meets0 dan u≤a, v≤a′; operations preserved coordinatewise.
-- **Contoh & latihan:** B≅[0, a]×[0, a′]. Pada U={1, 2, 3}, a={1, 2}, splitting S↦(S∩a, S∩{3}) mengirim{2, 3} ke({2}, {3}). Inverse union mengembalikan{2, 3}. Interval[0, a] top a dengan complement relatif{1}↦{2}.
+- **Contoh & latihan:** B≅[0, a]×[0, a′]. Pada U={1, 2, 3}, a={1, 2}, splitting S↦(S∩a, S∩{3}) mengirim{2, 3} ke ({2}, {3}). Inverse union mengembalikan{2, 3}. Interval[0, a] top a dengan complement relatif{1}↦{2}.
 - **Batas & asumsi:** B bounded distributive complemented, nontrivial; contoh yang menolak salah satu aksioma diberi nama model terpisah.
 - **Keterkaitan:** Alat: B32-03D, B32-07A, B32-07B, B32-07C; Pemakai: B32-07E, B32-17A, B32-17B, B32-17C, B32-17D, B32-17E; Orientasi: Pemeriksaan Bab pada B32-07E; Catatan: Titik verifikasi Bab: FGu, v=(u, v) karena cross meets0 dan u≤a, v≤a′ / operations preserved coordinatewise.
 
@@ -602,10 +602,10 @@
 - **Tujuan:** Pembaca mampu menghitung cardinality serta atoms product Boolean melalui pemisahan universe disjoint.
 - **Poin bahasan:** • menghitung cardinality product; • atoms berasal satu coordinate; • menghubungkan dua disjoint universes
 - **Definisi & notasi:** Product Boolean memakai operasi komponen dan mempunyai atom (p, 0) atau (0, q) dari atom masing-masing faktor. Powerset disjoint union isomorphic product powersets melalui pembatasan dan inverse union. Notasi lokal: Finite B, C.
-- **Rumus & prosedur:** 1) Product carrier cardinality∣B∣∣C∣. 2) Nonzero atom product harus exactly satu coordinate nonzero atom; power sets disjoint universes memberi restriction bijection.
+- **Rumus & prosedur:** 1) Untuk B, C Boolean hingga, daftarkan pasangan (b, c)∈B×C untuk memperoleh ∣B×C∣=∣B∣∣C∣; bagi himpunan lepas X, Y, evaluasi S↦(S∩X, S∩Y) dengan invers pasangan↦gabungan. 2) Jika (b, c) atom dan b, c≠0, maka 0<(b, 0)<(b, c) memberi kontradiksi; jadi atom berbentuk (p, 0) atau (0, q), dengan p, q atom pada faktor terkait dan setiap bentuk itu memang minimal.
 - **Contoh & latihan:** Contoh: Untuk X={p, q}, Y={r}, peta pembatasan S↦(S∩X, S∩Y) memberi bijeksi 8 subsets X⊔Y dengan 4·2 pasangan subsets. Latihan: Tentukan atoms pada product P(X)×P(Y) dan jelaskan mengapa satu atom hanya nonzero pada satu komponen.
 - **Batas & asumsi:** X, Y finite dan disjoint pada perhitungan 8=4·2; jika tidak disjoint harus memakai tagged disjoint union.
-- **Keterkaitan:** Alat: B32-03D, B32-07A, B32-07B, B32-07C, B32-07D; Pemakai: B32-13A; Orientasi: Penggunaan hasil: Menghitung cardinality serta atoms product Boolean melalui pemisahan universe disjoint. Lanjutkan dengan tentukan atoms pada product P(X)×P(Y) dan jelaskan mengapa satu atom hanya nonzero pada satu komponen.; Catatan: Menjumlah cardinality carrier faktor tidak memberi cardinality product aljabar.
+- **Keterkaitan:** Alat: B32-03D, B32-07A, B32-07B, B32-07C, B32-07D; Pemakai: B32-13A; Orientasi: Penggunaan hasil: Menghitung cardinality serta atoms product Boolean melalui pemisahan universe disjoint. Selanjutnya, tentukan atoms pada product P(X)×P(Y) dan jelaskan mengapa satu atom hanya nonzero pada satu komponen; Catatan: Menjumlah cardinality carrier faktor tidak memberi cardinality product aljabar.
 
 </details>
 
@@ -863,10 +863,10 @@
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Finite intersections cofinite, tetapi intersection seluruh cofinite subsets empty” pada “Failure infinite atomic shortcut”.
 - **Poin bahasan:** • menolak finite meet semua members untuk infinite filter; • memberi cofinite filter sebagai nonprincipal; • membatasi conclusion
 - **Definisi & notasi:** Notasi lokal: Cofinite filter di P(N).
-- **Rumus & prosedur:** 1) Finite intersections cofinite, tetapi intersection seluruh cofinite subsets empty. 2) Tidak ada nonzero generator a yang included semua cofinite sets; finite principal-filter proof tidak digeneralisasi.
+- **Rumus & prosedur:** 1) Ambil Fn=N∖{n}; setiap irisan hingga Fn masih kofinit dan tak kosong, sedangkan ∩n Fn=∅ karena setiap bilangan n dihapus oleh salah satu anggota keluarga. 2) Jika filter kofinit utama dengan pembangkit A≠∅, maka A⊆Fn untuk semua n sehingga A⊆∩n Fn=∅, kontradiksi; argumen filter utama hingga tidak meluas ke keluarga ini.
 - **Contoh & latihan:** Tidak menggunakan choice untuk existence ultrafilter di buku ini.
 - **Batas & asumsi:** Hanya cofinite filter sebagai counterexample; tidak memakai ultrafilter lemma infinite.
-- **Keterkaitan:** Alat: B32-03D, B32-08C, B32-10A, B32-10B; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Filter dan maximal ideal finite; Catatan: Titik verifikasi Bab: Evaluation ep(x)=1 iff p≤x preserves Boolean operations / kernel Ip dan image2 membuktikan quotient2 serta maximality.
+- **Keterkaitan:** Alat: B32-03D, B32-08C, B32-10A, B32-10B; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Filter dan maximal ideal finite; Catatan: Titik verifikasi Bab: Evaluation ep(x)=1 iff p≤x preserves Boolean operations / kernel Ip dan image2 membuktikan quotient2 serta maximality.
 
 </details>
 
@@ -889,7 +889,7 @@
 - **Rumus & prosedur:** 1) Pilih minimal member p dari finite nonempty set{x:0<x≤b}. 2) Jika0<y<p, maka y ada set yang sama, contradiction; sehingga p atom≤b.
 - **Contoh & latihan:** Contoh: Dalam P({r, s, t}), elemen b={r, t} nonzero memuat atom {r}; interval di bawah {r} hanya ∅ dan {r}. Latihan: Daftarkan semua elemen minimal nonzero di bawah b dan jelaskan di mana finiteness menjamin pemilihan minimal.
 - **Batas & asumsi:** B finite dan b>0; minimal bukan berarti satu atom terpilih menjadi least seluruh kandidat.
-- **Keterkaitan:** Alat: B32-02E, B32-03D; Pemakai: B32-11B, B32-11C, B32-11D, B32-11E; Orientasi: Penggunaan hasil: Membuktikan setiap elemen Boolean finite nonzero mempunyai atom di bawahnya. Lanjutkan dengan daftarkan semua elemen minimal nonzero di bawah b dan jelaskan di mana finiteness menjamin pemilihan minimal.; Catatan: B infinite dapat tidak memiliki atom, sehingga argumen pemilihan minimal tidak digeneralisasi.
+- **Keterkaitan:** Alat: B32-02E, B32-03D; Pemakai: B32-11B, B32-11C, B32-11D, B32-11E; Orientasi: Penggunaan hasil: Membuktikan setiap elemen Boolean finite nonzero mempunyai atom di bawahnya. Selanjutnya, daftarkan semua elemen minimal nonzero di bawah b dan jelaskan di mana finiteness menjamin pemilihan minimal; Catatan: B infinite dapat tidak memiliki atom, sehingga argumen pemilihan minimal tidak digeneralisasi.
 
 </details>
 
@@ -905,7 +905,7 @@
 - **Rumus & prosedur:** 1) r=p∧q≤p, dan jika r≠0 maka r=p. 2) Maka p≤q; atom q memaksa p=q, contradiction, sehingga r=0.
 - **Contoh & latihan:** Contoh: Dua atom berbeda {r} dan {s} pada P({r, s, t}) mempunyai temu ∅; temu nonzero akan memaksa kedua singleton sama. Latihan: Buktikan secara simbolik bahwa p∧q≠0 memaksa p=q bagi atoms p, q, tanpa menggunakan model himpunan.
 - **Batas & asumsi:** p, q atoms dalam Boolean yang sama; pembuktian disjointness tidak memerlukan seluruh carrier finite.
-- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A; Pemakai: B32-11C, B32-11D, B32-11E; Orientasi: Penggunaan hasil: Membuktikan dua atoms berbeda saling disjoint melalui minimalitas nonzero. Lanjutkan dengan buktikan secara simbolik bahwa p∧q≠0 memaksa p=q bagi atoms p, q, tanpa menggunakan model himpunan.; Catatan: Sifat dua atoms ini bukan sifat semua elemen join-irreducible pada lattice umum.
+- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A; Pemakai: B32-11C, B32-11D, B32-11E; Orientasi: Penggunaan hasil: Membuktikan dua atoms berbeda saling disjoint melalui minimalitas nonzero. Selanjutnya, buktikan secara simbolik bahwa p∧q≠0 memaksa p=q bagi atoms p, q, tanpa menggunakan model himpunan; Catatan: Sifat dua atoms ini bukan sifat semua elemen join-irreducible pada lattice umum.
 
 </details>
 
@@ -921,7 +921,7 @@
 - **Rumus & prosedur:** 1) s≤b; jika b∧s′=0, annihilation criterion memberi b≤s. 2) Jika residual nonzero, existence atom memberi q≤b∧s′; q≤b⇒q≤s, contradiction q≠0; jadi b=s.
 - **Contoh & latihan:** Contoh: Untuk b={r, s, t}, gunakan s0={r, s}; residual b∩s0′={t} menyediakan atom yang belum dihitung sehingga s0 belum join semua atoms di bawah b. Latihan: Dalam B finite umum, andaikan s adalah join seluruh atoms di bawah b dan b∧s′>0, lalu tunjukkan kontradiksi dengan atom residual.
 - **Batas & asumsi:** Finiteness diperlukan untuk join keluarga atoms dan lemma atom residual; notasi s0 contoh dibedakan dari seluruh join s.
-- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A, B32-11B; Pemakai: B32-11D, B32-11E, B32-12A, B32-12B, B32-12C, B32-12D, B32-12E; Orientasi: Penggunaan hasil: Menutup pembuktian dekomposisi atom melalui residual nonzero, bukan sekadar menyatakan spanning. Lanjutkan dengan dalam B finite umum, andaikan s adalah join seluruh atoms di bawah b dan b∧s′>0, lalu tunjukkan kontradiksi dengan atom residual.; Catatan: Daftar sebagian atoms tidak boleh langsung disebut seluruh atoms di bawah b.
+- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A, B32-11B; Pemakai: B32-11D, B32-11E, B32-12A, B32-12B, B32-12C, B32-12D, B32-12E; Orientasi: Penggunaan hasil: Menutup pembuktian dekomposisi atom melalui residual nonzero, bukan sekadar menyatakan spanning. Selanjutnya, dalam B finite umum, andaikan s adalah join seluruh atoms di bawah b dan b∧s′>0, lalu tunjukkan kontradiksi dengan atom residual; Catatan: Daftar sebagian atoms tidak boleh langsung disebut seluruh atoms di bawah b.
 
 </details>
 
@@ -937,7 +937,7 @@
 - **Rumus & prosedur:** 1) Distribute p=∨i(p∧ai). 2) Tiap meet0 atau p; karena p≠0, satu term p, sehingga p≤ai untuk salah satu index.
 - **Contoh & latihan:** Contoh: Atom {s} berada di bawah join {r}∨{s, t}={r, s, t} dan sudah berada di bawah salah satu sukunya, yaitu {s, t}. Latihan: Buktikan p≤a∨b⇒p≤a atau p≤b melalui p=(p∧a)∨(p∧b), lalu perluas ke tiga suku.
 - **Batas & asumsi:** Keluarga join finite; tidak mengklaim complete primeness untuk join arbitrary pada Boolean infinite.
-- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A, B32-11B, B32-11C; Pemakai: B32-11E, B32-12A; Orientasi: Penggunaan hasil: Membuktikan atom Boolean join-prime untuk keluarga finite dengan distributivitas. Lanjutkan dengan buktikan p≤a∨b⇒p≤a atau p≤b melalui p=(p∧a)∨(p∧b), lalu perluas ke tiga suku.; Catatan: Langkah memilih salah satu suku p menggunakan p≠0 dan ketertutupan distributif, bukan cardinality saja.
+- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A, B32-11B, B32-11C; Pemakai: B32-11E, B32-12A; Orientasi: Penggunaan hasil: Membuktikan atom Boolean join-prime untuk keluarga finite dengan distributivitas. Selanjutnya, buktikan p≤a∨b⇒p≤a atau p≤b melalui p=(p∧a)∨(p∧b), lalu perluas ke tiga suku; Catatan: Langkah memilih salah satu suku p menggunakan p≠0 dan ketertutupan distributif, bukan cardinality saja.
 
 </details>
 
@@ -953,7 +953,7 @@
 - **Rumus & prosedur:** 1) Jika p∈S\T, join-prime memberi p≤q untuk satu q∈T. 2) Distinct-atom lemma memaksa p=q, contradiction; swap sets memberi S=T.
 - **Contoh & latihan:** Contoh: Join singleton {r} dan {t} menghasilkan {r, t}; memasukkan atom {s} mengubah join menjadi {r, s, t}, sehingga dua subset atom ini tidak sama nilainya. Latihan: Andaikan dua subset atoms mempunyai join sama dan pilih p pada selisih kedua subset, lalu pakai join-primality untuk kontradiksi.
 - **Batas & asumsi:** B finite dan subset atoms tidak mengandung pengulangan; join kosong menghasilkan 0.
-- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A, B32-11B, B32-11C, B32-11D; Pemakai: B32-12A; Orientasi: Penggunaan hasil: Membuktikan keunikan subset atom dalam dekomposisi elemen Boolean finite. Lanjutkan dengan andaikan dua subset atoms mempunyai join sama dan pilih p pada selisih kedua subset, lalu pakai join-primality untuk kontradiksi.; Catatan: Keunikan subset berbeda dari keunikan urutan penulisan join, karena join komutatif dan idempoten.
+- **Keterkaitan:** Alat: B32-02E, B32-03D, B32-11A, B32-11B, B32-11C, B32-11D; Pemakai: B32-12A; Orientasi: Penggunaan hasil: Membuktikan keunikan subset atom dalam dekomposisi elemen Boolean finite. Selanjutnya, andaikan dua subset atoms mempunyai join sama dan pilih p pada selisih kedua subset, lalu pakai join-primality untuk kontradiksi; Catatan: Keunikan subset berbeda dari keunikan urutan penulisan join, karena join komutatif dan idempoten.
 
 </details>
 
@@ -1008,7 +1008,7 @@
 - **Rumus & prosedur:** 1) Join-prime atom memberi p≤a∨b iff p≤a atau p≤b. 2) Membership equivalence memberi union, bukan intersection.
 - **Contoh & latihan:** Contoh: Pada B=P({p, q, r}), Φ({p}∨{r})={{p}, {r}}=Φ({p})∪Φ({r}), sehingga join-preservation terlihat pada dua atom berbeda. Latihan: Buktikan equality Φ(a∨b)=Φ(a)∪Φ(b) melalui atom join-prime dan cari bagian bukti yang gagal pada M3.
 - **Batas & asumsi:** B Boolean finite pada representasi penuh; join-primality untuk pasangan tidak memerlukan daftar semua atoms lebih dahulu.
-- **Keterkaitan:** Alat: B32-11C, B32-12A, B32-12B; Pemakai: B32-12D, B32-12E; Orientasi: Penggunaan hasil: Membuktikan representasi atom menjaga join dengan memakai primality, bukan menukar join dengan temu. Lanjutkan dengan buktikan equality Φ(a∨b)=Φ(a)∪Φ(b) melalui atom join-prime dan cari bagian bukti yang gagal pada M3.; Catatan: Kriteria join memerlukan disjungsi dua kondisi membership, bukan konjungsi seperti kriteria temu.
+- **Keterkaitan:** Alat: B32-11C, B32-12A, B32-12B; Pemakai: B32-12D, B32-12E; Orientasi: Penggunaan hasil: Membuktikan representasi atom menjaga join dengan memakai primality, bukan menukar join dengan temu. Selanjutnya, buktikan equality Φ(a∨b)=Φ(a)∪Φ(b) melalui atom join-prime dan cari bagian bukti yang gagal pada M3; Catatan: Kriteria join memerlukan disjungsi dua kondisi membership, bukan konjungsi seperti kriteria temu.
 
 </details>
 
@@ -1024,7 +1024,7 @@
 - **Rumus & prosedur:** 1) Untuk atom p pakai p=p∧1=p∧(a∨a′)=(p∧a)∨(p∧a′); setiap temu berada antara 0 dan p sehingga minimalitas atom membuat setiap suku sama 0 atau p. 2) Kedua suku tidak dapat sama p karena p≤a∧a′=0, dan tidak dapat keduanya nol karena p≠0; jadi p≤a′ iff p≰a dan Φ(a′)=At(B)∖Φ(a), termasuk Φ(1)=At(B).
 - **Contoh & latihan:** Contoh: Dengan X={{p}, {q}} sebagai atom set P({p, q}), Φ({p}′)=Φ({q})={{q}}=X\{{p}}, sehingga complement-preservation menghitung atom yang tidak dipilih. Latihan: Tunjukkan setiap atom berada tepat di salah satu a, a′ memakai distributivitas, lalu periksa Φ(0)=∅ dan Φ(1)=X.
 - **Batas & asumsi:** B finite nontrivial dan semua complement relatif pada top B; atom p berbeda tipe dari singleton {p} pada powerset X.
-- **Keterkaitan:** Alat: B32-11C, B32-12A, B32-12B, B32-12C; Pemakai: B32-12E; Orientasi: Penggunaan hasil: Membuktikan representasi atom menjaga complement dengan memisahkan existence dan exclusivity membership. Lanjutkan dengan tunjukkan setiap atom berada tepat di salah satu a, a′ memakai distributivitas, lalu periksa Φ(0)=∅ dan Φ(1)=X.; Catatan: Persamaan Φ(1)=X saja tidak membuktikan preservation complement untuk elemen a umum.
+- **Keterkaitan:** Alat: B32-11C, B32-12A, B32-12B, B32-12C; Pemakai: B32-12E; Orientasi: Penggunaan hasil: Membuktikan representasi atom menjaga complement dengan memisahkan existence dan exclusivity membership. Selanjutnya, tunjukkan setiap atom berada tepat di salah satu a, a′ memakai distributivitas, lalu periksa Φ(0)=∅ dan Φ(1)=X; Catatan: Persamaan Φ(1)=X saja tidak membuktikan preservation complement untuk elemen a umum.
 
 </details>
 
@@ -1127,7 +1127,7 @@
 - **Rumus & prosedur:** 1) Setiap Σ-block union Π-blocks, sehingga setiap Σ-union juga Π-union. 2) Maka SΣ⊆SΠ; converse inclusion memberi decomposition Σ-blocks oleh atoms SΠ, menentukan refinement direction.
 - **Contoh & latihan:** Partition singleton menghasilkan seluruh P(X). Partition{{1, 2}, {3}} pada X123 memberi subalgebra∅, {1, 2}, {3}, X size4. Refine ke singleton partition memberi ambient size8. Arah refinement lebih halus menghasilkan lebih besar subalgebra, bukan sebaliknya.
 - **Batas & asumsi:** B finite nontrivial untuk classification; sets pada powerset examples finite; semua hom unital.
-- **Keterkaitan:** Alat: B32-12E, B32-13A, B32-13C, B32-13D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Cardinality dan subalgebra partition; Catatan: Titik verifikasi Bab: Finite atom decomposition di S menulis setiap member union blocks, sehingga memulihkan S dari Π.
+- **Keterkaitan:** Alat: B32-12E, B32-13A, B32-13C, B32-13D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Cardinality dan subalgebra partition; Catatan: Titik verifikasi Bab: Finite atom decomposition di S menulis setiap member union blocks, sehingga memulihkan S dari Π.
 
 </details>
 
@@ -1182,7 +1182,7 @@
 - **Rumus & prosedur:** 1) Untuk A⊆Z, y∈(v∘u)⁻¹A iff v(uy)∈A. 2) Ini iff y∈u⁻¹(v⁻¹A), sehingga order composition reversed pada homs.
 - **Contoh & latihan:** Jangan menyamakan bijections tanpa map arah. u:{a, b, c}→{1, 2}, ua=ub=1, uc=2. Pullback{1}={a, b}, pullback{2}={c}; hom injective karena u onto. Hom tidak onto karena singleton{a} tidak union fibers.
 - **Batas & asumsi:** B finite nontrivial untuk classification; sets pada powerset examples finite; semua hom unital.
-- **Keterkaitan:** Alat: B32-12B, B32-14A, B32-14B; Pemakai: tidak dicatat; Orientasi: Pemeriksaan Bab pada B32-14E; Catatan: Titik verifikasi Bab: Jika u miss x, preimage{x}=preimage∅, sehingga f tidak injective.
+- **Keterkaitan:** Alat: B32-12B, B32-14A, B32-14B; Pemakai: —; Orientasi: Pemeriksaan Bab pada B32-14E; Catatan: Titik verifikasi Bab: Jika u miss x, preimage{x}=preimage∅, sehingga f tidak injective.
 
 </details>
 
@@ -1301,7 +1301,7 @@
 - **Rumus & prosedur:** 1) Stabilizer harus preserve subset Φ(a) dan complement setwise. 2) Restrictions independent memberi Sr×S_(n−r); index n!/(r!(n−r)!) cocok number r-subsets.
 - **Contoh & latihan:** B8, singleton stabilizer2, orbit3. B dengan three atoms mempunyai Aut(B)=S3 size6. Element dengan two atoms punya stabilizer S2×S1 size2, sehingga orbit size3. Concretely three two-element subsets saling terhubung permutations atoms.
 - **Batas & asumsi:** B finite nontrivial untuk classification; sets pada powerset examples finite; semua hom unital.
-- **Keterkaitan:** Alat: B32-12E, B32-15A, B32-15B, B32-15C, B32-15D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Automorfisme dan simetri atom; Catatan: Titik verifikasi Bab: Extension memberi f(a)=b / jumlah atoms invariant, sehingga orbits indexed r.
+- **Keterkaitan:** Alat: B32-12E, B32-15A, B32-15B, B32-15C, B32-15D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Automorfisme dan simetri atom; Catatan: Titik verifikasi Bab: Extension memberi f(a)=b / jumlah atoms invariant, sehingga orbits indexed r.
 
 </details>
 
@@ -1369,7 +1369,7 @@
 - **Tujuan:** Pembaca mampu mengembangkan x²+xy+yx+y²=x+y memberi xy+yx=0 dan memeriksa alasannya pada “Commutativity Boolean ring”.
 - **Poin bahasan:** • mengembangkan(x+y)²=x+y; • memperoleh xy+yx=0; • dengan 2=0 memperoleh xy=yx
 - **Definisi & notasi:** Notasi lokal: (x+y)²=x+y.
-- **Rumus & prosedur:** 1) Expand x²+xy+yx+y²=x+y memberi xy+yx=0. 2) Char2 memberi−yx=yx, sehingga xy=yx; commutativity bukan diasumsikan pada awal derivation.
+- **Rumus & prosedur:** 1) Expand x²+xy+yx+y²=x+y memberi xy+yx=0. 2) Char2 memberi −yx=yx, sehingga xy=yx; commutativity bukan diasumsikan pada awal derivation.
 - **Contoh & latihan:** Tidak mengasumsikan commutative sebelum membuktikannya. Pada P({1, 2}), A={1}, B={1, 2}, ring sum A△B={2}, product A∩B={1}. A+A=∅ dan A²=A. Recover join A+B+AB={2}△{1}={1, 2}, dengan addition symmetric difference.
 - **Batas & asumsi:** Ring Boolean unital; multiplication associative, x²=x; zero ring hanya sebagai quotient degenerat yang ditandai.
 - **Keterkaitan:** Alat: B32-03D, B32-16A, B32-16C; Pemakai: B32-16E, B32-16F; Orientasi: Pemeriksaan Bab pada B32-16F; Catatan: Titik verifikasi Bab: Expand lattice expressions dengan ring distributivity/idempotence / absorptions dan distributive laws hold, dan symmetric difference recovered addition.
@@ -1491,7 +1491,7 @@
 - **Rumus & prosedur:** 1) a′=1+a=(0, 1), dan aR=F2×{0}, a′R={0}×F2. 2) Product map(r1, r2)↦((r1, 0), (0, r2)) mempunyai inverse sum, concrete splitting.
 - **Contoh & latihan:** Contoh: Dalam F2×F2, a=(1, 0), a′=(0, 1) memenuhi aa′=0 dan a+a′=(1, 1), dengan aR dan a′R masing-masing dua elemen. Latihan: Tulis product isomorphism r↦(ar, a′r) pada keempat elemen R dan periksa inverse melalui penjumlahan.
 - **Batas & asumsi:** R=F2×F2 pada contoh; penjumlahan di setiap koordinat modulo 2.
-- **Keterkaitan:** Alat: B32-07D, B32-16C, B32-17A, B32-17B, B32-17C, B32-17D; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Memeriksa pemecahan Boolean ring dua koordinat beserta relative units tiap faktor. Lanjutkan dengan tulis product isomorphism r↦(ar, a′r) pada keempat elemen R dan periksa inverse melalui penjumlahan.; Catatan: Unit faktor aR adalah a, bukan identity ambient kecuali a=1.
+- **Keterkaitan:** Alat: B32-07D, B32-16C, B32-17A, B32-17B, B32-17C, B32-17D; Pemakai: —; Orientasi: Penggunaan hasil: Memeriksa pemecahan Boolean ring dua koordinat beserta relative units tiap faktor. Selanjutnya, tulis product isomorphism r↦(ar, a′r) pada keempat elemen R dan periksa inverse melalui penjumlahan; Catatan: Unit faktor aR adalah a, bukan identity ambient kecuali a=1.
 
 </details>
 
@@ -1543,7 +1543,7 @@
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Equality functions reflexive, symmetric, transitive, jadi diagram equivalence” pada “Quotient diagrams”.
 - **Poin bahasan:** • mendefinisikan evaluation tiap diagram; • equality fungsi equivalence; • composition respects equivalence
 - **Definisi & notasi:** Notasi lokal: E(D):input assignments→{0, 1}.
-- **Rumus & prosedur:** 1) Equality functions reflexive, symmetric, transitive, jadi diagram equivalence. 2) Composition gates memakai functions outputs, sehingga replacing equal subfunction preserves global function.
+- **Rumus & prosedur:** 1) Definisikan D∼E bila fD=fE pada seluruh penetapan bit; equality fungsi memberi fD=fD, simetri, dan transitivitas sehingga ∼ adalah relasi ekuivalensi diagram. 2) Jika fD=fE, substitusikan ke fungsi lingkungan h untuk mendapat h(fD(x), y)=h(fE(x), y) pada seluruh masukan; penggantian subdiagram mempertahankan fungsi, tanpa klaim waktu atau biaya fisik.
 - **Contoh & latihan:** Diagram berbeda dapat satu elemen algebra functions.
 - **Batas & asumsi:** Inputs two-valued dan circuits ideal combinational; Tanpa delay, hazards, atau klaim optimality fisik.
 - **Keterkaitan:** Alat: B32-01B, B32-03D, B32-18A, B32-18B; Pemakai: B32-18D, B32-18E, B32-19A, B32-19B, B32-19C, B32-19D, B32-19E, B32-20A, B32-20B, B32-20C, B32-20D, B32-20E; Orientasi: Pemeriksaan Bab pada B32-18E; Catatan: Titik verifikasi Bab: Jika a=1, first branch already closed, jadi D=1 terlepas b / hapus redundant branch sebagai identity ideal, bukan cost theorem.
@@ -1578,7 +1578,7 @@
 - **Rumus & prosedur:** 1) Dua factors pertama menjadi a∨(b∧b′)=a oleh distributivity dual. 2) Remaining a∧(a∨b)=a; four-input-row check confirms behavior only.
 - **Contoh & latihan:** Contoh: Identitas switching (a∨b)∧(a∨b′)∧(a∨b)=a terverifikasi pada empat pasangan bits karena dua faktor pertama menjadi a∨(b∧b′)=a. Latihan: Buat tabel output lengkap pada (0, 0), (0, 1), (1, 0), (1, 1) dan tentukan cabang redundant melalui absorpsi.
 - **Batas & asumsi:** Contacts dua-valued combinational; tanpa delay, hazard, tegangan, atau klaim minimum implementasi.
-- **Keterkaitan:** Alat: B32-01B, B32-03D, B32-18A, B32-18B, B32-18C, B32-18D; Pemakai: B32-21D; Orientasi: Penggunaan hasil: Menyusun sertifikat kesetaraan perilaku circuit ideal melalui identitas dan tabel masukan lengkap. Lanjutkan dengan buat tabel output lengkap pada (0, 0), (0, 1), (1, 0), (1, 1) dan tentukan cabang redundant melalui absorpsi.; Catatan: Mengurangi jumlah simbol pada rumus bukan bukti optimalitas engineering seluruh rangkaian.
+- **Keterkaitan:** Alat: B32-01B, B32-03D, B32-18A, B32-18B, B32-18C, B32-18D; Pemakai: B32-21D; Orientasi: Penggunaan hasil: Menyusun sertifikat kesetaraan perilaku circuit ideal melalui identitas dan tabel masukan lengkap. Selanjutnya, buat tabel output lengkap pada (0, 0), (0, 1), (1, 0), (1, 1) dan tentukan cabang redundant melalui absorpsi; Catatan: Mengurangi jumlah simbol pada rumus bukan bukti optimalitas engineering seluruh rangkaian.
 
 </details>
 
@@ -1646,7 +1646,7 @@
 - **Tujuan:** Pembaca mampu menghitung node output z hanya sekali sebagai shared wire dan memeriksa alasannya pada “Menilai fanout”.
 - **Poin bahasan:** • membedakan satu output dibagi ke dua inputs dan dua gate terpisah; • menghitung gates model; • menulis assumptions
 - **Definisi & notasi:** Notasi lokal: N(z, z) tied inputs.
-- **Rumus & prosedur:** 1) Hitung node output z hanya sekali sebagai shared wire. 2) Distinguish penggunaan wire dua kali dari duplication gate penghasil z; gate count memerlukan ideal fanout assumption.
+- **Rumus & prosedur:** 1) Untuk dua keluaran y1=z∧a dan y2=z∨b yang berbagi z, hitung satu simpul pembentuk z dan dua sambungan keluar; jumlah pemakaian sinyal z adalah 2 tanpa membentuk ulang sumbernya. 2) Bandingkan dengan dua salinan terpisah z1=z2=z yang memerlukan dua simpul sumber; hitung simpul dan sambungan secara terpisah dengan asumsi pencabangan ideal, bukan menyimpulkan biaya fisik sama.
 - **Contoh & latihan:** Fanout ideal tidak membawa delay/drive-current guarantee. NAND(a, a)=a′; NAND(NAND(a, b), NAND(a, b))=a∧b bila first NAND output shared. Hitung dua gates, bukan tiga, karena satu node shared. Fanout ideal diperlukan dalam gate-count model ini.
 - **Batas & asumsi:** Inputs two-valued dan circuits ideal combinational; Tanpa delay, hazards, atau klaim optimality fisik.
 - **Keterkaitan:** Alat: B32-03D, B32-18C, B32-19A, B32-19B, B32-19C; Pemakai: B32-21D; Orientasi: Pemeriksaan Bab pada B32-19E; Catatan: Titik verifikasi Bab: Distinguish penggunaan wire dua kali dari duplication gate penghasil z / gate count memerlukan ideal fanout assumption.
@@ -1804,7 +1804,7 @@
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Preimages singletons ialah{a, b} dan{c}; u onto, sehingga hom injective” pada “Dossier hom contravariant”.
 - **Poin bahasan:** • memilih u:{a, b, c}→{1, 2}, u(a)=u(b)=1, u(c)=2; • menulis inverse-image hom; • menguji injectivity/non-surjectivity
 - **Definisi & notasi:** Notasi lokal: u:{a, b, c}→{1, 2}, ua=ub=1, uc=2.
-- **Rumus & prosedur:** 1) Preimages singletons ialah{a, b} dan{c}; u onto, sehingga hom injective. 2) Tidak ada preimage singleton{a} karena fiber a, b tak terpisah, jadi bukan surjective.
+- **Rumus & prosedur:** 1) Tetapkan u:{a, b, c}→{p, q} dengan u(a)=u(b)=p, u(c)=q; hitung u⁻¹({p})={a, b}, u⁻¹({q})={c} sehingga keempat himpunan sasaran menghasilkan empat prabayang berbeda. 2) Gunakan a∈u⁻¹(T) iff b∈u⁻¹(T) untuk setiap T⊆{p, q}, jadi {a} tidak termasuk citra peta u⁻¹; akibatnya homomorfisme Boolean prabayang injektif tetapi tidak surjektif.
 - **Contoh & latihan:** Hom P2→P3 inj tetapi tidak onto. P({1, 2, 3}) punya eight elements; ideal P({1}) dua members tetapi quotient four classes. Pullback dari surjection3→2 injective hom4→8, tetapi tidak surjective. Pisahkan ketiga counts sebelum menguji wiring ideal.
 - **Batas & asumsi:** B finite nontrivial untuk classification; sets pada powerset examples finite; semua hom unital.
 - **Keterkaitan:** Alat: B32-09E, B32-12E, B32-14D, B32-14E, B32-20C, B32-21A; Pemakai: B32-21E; Orientasi: Pemeriksaan Bab pada B32-21E; Catatan: Titik verifikasi Bab: Cocokkan tables dengan simplified expressions / laporkan gate count construction, tanpa optimality atau physics claim.
@@ -1820,7 +1820,7 @@
 - **Tujuan:** Pembaca mampu mengevaluasi NAND AND/OR constructions pada empat input pairs dan mux-data-sama pada semua(s, a) dan memeriksa alasannya pada “Dossier wiring certificate”.
 - **Poin bahasan:** • membandingkan NAND constructions dan M(s, a, a); • menyusun table input lengkap; • membatasi klaim ke ideal behavior
 - **Definisi & notasi:** Notasi lokal: Ideal gate certificates.
-- **Rumus & prosedur:** 1) Evaluate NAND AND/OR constructions pada empat input pairs dan mux-data-sama pada semua(s, a). 2) Cocokkan tables dengan simplified expressions; laporkan gate count construction, tanpa optimality atau physics claim.
+- **Rumus & prosedur:** 1) Hitung N(a, b)=1−ab pada empat pasangan bit; evaluasi N(N(a, b), N(a, b))=ab dan N(N(a, a), N(b, b))=a∨b untuk memeriksa konstruksi gerbang dasar. 2) Evaluasi pemilih m(s, a, a)=sa+(1−s)a=a pada seluruh s, a∈{0, 1}; hitung simpul pada konstruksi yang dipilih tanpa menyimpulkan minimalitas atau mengabaikan batas model ideal.
 - **Contoh & latihan:** Mengurangi gate count bukan bukti minimal semua implementations.
 - **Batas & asumsi:** B finite nontrivial untuk classification; sets pada powerset examples finite; semua hom unital.
 - **Keterkaitan:** Alat: B32-09E, B32-12E, B32-18E, B32-19D, B32-20C, B32-20E, B32-21A; Pemakai: B32-21E; Orientasi: Pemeriksaan Bab pada B32-21E; Catatan: Titik verifikasi Bab: Cocokkan tables dengan simplified expressions / laporkan gate count construction, tanpa optimality atau physics claim.
@@ -1839,7 +1839,7 @@
 - **Rumus & prosedur:** 1) Nyatakan equivalence Boolean dengan bounded distributive complemented lattice sebagai hasil struktur buku ini. 2) Pisahkan kisi umum Buku33, normal forms di Logika, dan switching hanya model ideal; tidak menarik Stone infinite conclusion.
 - **Contoh & latihan:** Equivalence algebra Boolean dengan bounded complemented distributive lattice dimiliki32.
 - **Batas & asumsi:** B finite nontrivial untuk classification; sets pada powerset examples finite; semua hom unital.
-- **Keterkaitan:** Alat: B32-09E, B32-12E, B32-20C, B32-21A, B32-21B, B32-21C, B32-21D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Dossier struktur dan switching; Catatan: Titik verifikasi Bab: Cocokkan tables dengan simplified expressions / laporkan gate count construction, tanpa optimality atau physics claim.
+- **Keterkaitan:** Alat: B32-09E, B32-12E, B32-20C, B32-21A, B32-21B, B32-21C, B32-21D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Dossier struktur dan switching; Catatan: Titik verifikasi Bab: Cocokkan tables dengan simplified expressions / laporkan gate count construction, tanpa optimality atau physics claim.
 
 </details>
 

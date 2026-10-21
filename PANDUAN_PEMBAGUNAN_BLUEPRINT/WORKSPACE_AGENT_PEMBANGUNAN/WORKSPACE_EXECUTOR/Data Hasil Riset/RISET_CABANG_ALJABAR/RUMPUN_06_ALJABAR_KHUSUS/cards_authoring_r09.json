@@ -1,0 +1,52 @@
+{
+ "B29-02A": {
+  "Tujuan":"Pembaca mampu mengekstrak dan merekonstruksi koordinat vektor melalui basis dual serta membuktikan keunikan koefisiennya.",
+  "Definisi & notasi":"Fungsional koordinat terhadap suatu basis adalah peta linear yang mengembalikan koefisien satu anggota basis dalam ekspansi unik setiap vektor. Notasi lokal: εi(ej)=δij dan εi(Σj aj ej)=ai.",
+  "Rumus & prosedur":"1) Untuk v=Σj aj ej, gunakan linearitas εi agar εi(v)=Σj aj εi(ej)=Σj aj δij; periksa bahwa semua suku kecuali j=i lenyap. 2) Kumpulkan nilai ai=εi(v) pada seluruh indeks lalu bentuk kembali Σi εi(v)ei=v; jika semua evaluasi nol maka seluruh koefisien nol dan v=0.",
+  "Contoh & latihan":"Contoh: Di Q³ dengan basis standar, v=5e1−7e2+2e3 mempunyai ε2(v)=−7 dan 2ε1(v)+ε3(v)=12. Latihan: Tentukan koordinat w jika ε1(w)=−2, ε2(w)=4, ε3(w)=1, lalu hitung (ε1−3ε3)(w).",
+  "Batas & asumsi":"V=Q³ untuk angka contoh; secara umum basis e1,…,en pada ruang berdimensi hingga atas satu field k ditetapkan sebelum εi didefinisikan.",
+  "orientation":"Evaluasi koordinat menyediakan cara memisahkan vektor yang dipakai dalam bukti injektivitas peta kanonik B29-02C.",
+  "check":"Substitusi v=5e1−7e2+2e3 harus memberi kembali v ketika tiga nilai εi(v) dikalikan anggota basis masing-masing.",
+  "note":"Fungsional koordinat bergantung pada basis; vektor yang direkonstruksi tidak berubah bila seluruh data ditransformasikan secara konsisten."
+ },
+ "B29-02B": {
+  "Tujuan":"Pembaca mampu membuktikan dua linearitas pasangan evaluasi sambil menjaga tipe vektor, kovektor, dan nilai scalar tetap terpisah.",
+  "Definisi & notasi":"Pasangan evaluasi adalah peta bilinear dari ruang dual dan ruang asal yang menerapkan suatu fungsional linear kepada sebuah vektor. Notasi lokal: ev:V*×V→k, ev(φ,v)=φ(v).",
+  "Rumus & prosedur":"1) Untuk φ,ψ∈V* dan a,b∈k, hitung ev(aφ+bψ,v)=(aφ+bψ)(v)=aφ(v)+bψ(v), sehingga slot kovektor linear dengan v tetap. 2) Dengan φ tetap, terapkan linearitas φ pada av+bw untuk memperoleh ev(φ,av+bw)=aφ(v)+bφ(w); kedua residual nol membuktikan bilinearitas evaluasi.",
+  "Contoh & latihan":"Contoh: Di Q², φ=2ε1−ε2 dan v=3e1+5e2 memberi ev(φ,v)=1, sedangkan ev(3φ,v)=3. Latihan: Ambil ψ=ε1+ε2 dan w=e1−e2, lalu periksa linearitas kedua slot pada ev(φ+ψ,v+w).",
+  "Batas & asumsi":"V=Q² dalam contoh; untuk pembuktian, V adalah ruang vektor atas k dan V*=Hom_k(V,k), tanpa memilih hasil kali dalam.",
+  "orientation":"Pembedaan slot vektor dan kovektor menghindari salah domain saat memasangkan dua exterior powers pada B29-16A.",
+  "check":"Evaluasi langsung (2ε1−ε2)(3e1+5e2)=2·3−5=1 harus sama dengan penjumlahan nilai pada dua suku vektor.",
+  "note":"Evaluasi V*×V tidak boleh diganti evaluasi V×V sebelum tersedia peta yang mengidentifikasi vektor dengan kovektor."
+ },
+ "B29-02C": {
+  "Tujuan":"Pembaca mampu membuktikan peta evaluasi menuju dual ganda injektif dan mengidentifikasi peran dimensi hingga dalam kesimpulan bijektif.",
+  "Definisi & notasi":"Peta kanonik menuju dual ganda mengirim setiap vektor menjadi fungsional pada ruang dual yang mengevaluasi kovektor di vektor tersebut. Notasi lokal: J:V→V**, J(v)(φ)=φ(v).",
+  "Rumus & prosedur":"1) Verifikasi J(av+bw)(φ)=aφ(v)+bφ(w) bagi setiap φ∈V* sehingga J linear; jika J(v)=0, evaluasi pada setiap εi untuk memperoleh seluruh koordinat v nol. 2) Simpulkan ker J={0}; untuk dim V=n<∞ gunakan dim V**=n dan rank-nullity sehingga rank J=n dan J surjektif, tanpa menggunakan dimensi pada langkah injeksi.",
+  "Contoh & latihan":"Contoh: Untuk V=Q² dan v=2e1−e2, J(v)(3ε1+4ε2)=2 karena 3·2+4·(−1)=2. Latihan: Hitung J(e1+3e2)(ε1−ε2) lalu tentukan kernel J melalui evaluasi pada ε1 dan ε2.",
+  "Batas & asumsi":"V berdimensi hingga atas field k untuk kesimpulan J bijektif; contoh numerik memakai Q² dan basis standar beserta basis dualnya.",
+  "orientation":"Dual ganda memisahkan identifikasi kanonik V→V** dari pilihan hasil kali dalam yang dibahas pada B29-02E.",
+  "check":"Vektor 2e1−e2 tidak berada di kernel J karena J(2e1−e2)(ε1)=2≠0, walaupun beberapa kovektor lain dapat mengevaluasinya menjadi nol.",
+  "note":"Definisi J tidak memilih basis; basis dual dipakai sebagai alat pembuktian, bukan sebagai data tambahan definisinya."
+ },
+ "B29-02D": {
+  "Tujuan":"Pembaca mampu menghitung peta dual dari matriks dan membuktikan bahwa dualisasi membalik urutan komposisi.",
+  "Definisi & notasi":"Peta dual suatu transformasi linear adalah prapenyusunan kovektor kodomain dengan transformasi itu, sehingga arah domain dan kodomain berbalik. Notasi lokal: f*:W*→V*, f*(ψ)=ψ∘f.",
+  "Rumus & prosedur":"1) Untuk f:V→W dan ψ∈W*, hitung f*(ψ)(v)=ψ(f(v)); jika matriks f adalah A, evaluasi pada anggota basis memberi matriks f* sama Aᵀ terhadap basis dual terkait. 2) Untuk g:W→U dan χ∈U*, evaluasi (g∘f)*(χ)(v)=χ(g(f(v)))=f*(g*(χ))(v); equality seluruh evaluasi membuktikan (g∘f)*=f*∘g*.",
+  "Contoh & latihan":"Contoh: Jika f:Q²→Q² bermatriks [[1,2],[0,3]], maka f*(ε2)=3ε2 dan f*(ε1)=ε1+2ε2. Latihan: Hitung f*(2ε1−ε2), kemudian periksa nilainya pada v=e1+e2 dengan evaluasi sesudah f.",
+  "Batas & asumsi":"V,W,U berdimensi hingga atas field k untuk penyajian matriks; pada contoh seluruh ruang Q² dan matriks memakai koordinat kolom.",
+  "orientation":"Arah berlawanan peta dual menjadi bekal untuk menafsirkan peta terinduksi pada exterior dual di B29-16E.",
+  "check":"Dari f(e1+e2)=3e1+3e2, kovektor 2ε1−ε2 bernilai 3; hasil pullback yang dihitung juga harus bernilai 3 pada e1+e2.",
+  "note":"Transposisi berlaku terhadap dua basis dual yang sesuai; perubahan basis sembarang tidak boleh dicampur dengan transposisi koordinat lama."
+ },
+ "B29-02E": {
+  "Tujuan":"Pembaca mampu membedakan dual linear kompleks dari identifikasi melalui bentuk Hermitian dan menunjukkan ketergantungan identifikasi itu pada data tambahan.",
+  "Definisi & notasi":"Bentuk Hermitian kompleks adalah fungsi dua vektor yang konjugat-linear pada slot pertama, linear pada slot kedua, dan simetris setelah konjugasi. Notasi lokal: h(av,w)=conj(a)h(v,w), sedangkan φ(av)=aφ(v) untuk φ∈V*.",
+  "Rumus & prosedur":"1) Pada V=C dengan h(v,w)=conj(v)w, hitung h(iv,w)=−i h(v,w), lalu bandingkan dengan φ(iv)=iφ(v) bagi fungsional linear φ; tanda membedakan dua jenis linearitas. 2) Definisikan R(v)(w)=h(v,w); periksa R(av)=conj(a)R(v), sehingga R:V→V* konjugat-linear dan memakai pilihan h, berbeda dari peta linear kanonik J:V→V**.",
+  "Contoh & latihan":"Contoh: Dengan h(v,w)=conj(v)w pada C, h(i,1)=−i tetapi φ(i)=i untuk φ(z)=z, sehingga kedua aturan memberi tanda berlawanan. Latihan: Ganti h dengan h2(v,w)=2conj(v)w dan hitung perubahan kovektor R(1).",
+  "Batas & asumsi":"V=C pada perhitungan; h positif definit dengan konvensi konjugat-linear pada slot pertama. Identifikasi R memerlukan bentuk h yang dipilih.",
+  "orientation":"Perbedaan dual linear dan Hermitian mencegah masuknya konjugasi yang tidak semestinya ketika memakai pasangan exterior dual pada B29-16A.",
+  "check":"Untuk a=i, nilai R(i)(1)=−i harus sesuai conj(i)R(1)(1), bukan iR(1)(1); pergantian h menjadi 2h menggandakan nilai itu.",
+  "note":"Peta menuju dual yang berasal dari bentuk Hermitian bukan pilihan kanonik bebas data, meskipun menjadi bijeksi pada ruang hingga berdimensi."
+ }
+}

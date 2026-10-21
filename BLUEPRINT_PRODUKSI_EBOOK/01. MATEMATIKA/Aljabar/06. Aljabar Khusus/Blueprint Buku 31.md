@@ -19,7 +19,7 @@
 - **Rumus & prosedur:** 1) Uji ρ1=I danρ(gh)=ρgρh pada presentation generators/relations. 2) Substitusi h=g⁻¹ memberi ρ(g⁻¹)=ρg⁻¹, jadi aksi setiap elemen invertible.
 - **Contoh & latihan:** Generator C3 harus memenuhi A³=I. Sign representation S3 memberi ρ((12))=−1, ρ((123))=1. Kernel A3, maka bukan faithful. Permutation representation C³ justru faithful karena permutation yang fixes setiap basis harus identity.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: bekal metadata buku; Pemakai: B31-01B, B31-01C, B31-01D, B31-01E, B31-02A, B31-02B, B31-02C, B31-02D, B31-02E, B31-04A, B31-04B, B31-04C, B31-04D, B31-04E; Orientasi: Pemeriksaan Bab pada B31-01E; Catatan: Titik verifikasi Bab: ρgρh ex=e_(gh)x membuktikan group law pada basis, sehingga pada seluruh span.
+- **Keterkaitan:** Alat: —; Pemakai: B31-01B, B31-01C, B31-01D, B31-01E, B31-02A, B31-02B, B31-02C, B31-02D, B31-02E, B31-04A, B31-04B, B31-04C, B31-04D, B31-04E; Orientasi: Pemeriksaan Bab pada B31-01E; Catatan: Titik verifikasi Bab: ρgρh ex=e_(gh)x membuktikan group law pada basis, sehingga pada seluruh span.
 
 </details>
 
@@ -83,7 +83,7 @@
 - **Rumus & prosedur:** 1) Uji map pada identity group dan zero vector Lie algebra. 2) Zero operator tidak dapat image1 pada V≠0, tetapi trivial Lie action mengirim semua x ke0.
 - **Contoh & latihan:** Zero operator bukan image identity group pada V nonzero.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B31-01A, B31-01C, B31-01D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Representasi grup sebagai aksi linear; Catatan: Titik verifikasi Bab: ρgρh ex=e_(gh)x membuktikan group law pada basis, sehingga pada seluruh span.
+- **Keterkaitan:** Alat: B31-01A, B31-01C, B31-01D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Representasi grup sebagai aksi linear; Catatan: Titik verifikasi Bab: ρgρh ex=e_(gh)x membuktikan group law pada basis, sehingga pada seluruh span.
 
 </details>
 
@@ -106,7 +106,7 @@
 - **Rumus & prosedur:** 1) Equality ini juga memberi Tρ(s⁻¹)=σ(s⁻¹)T. 2) Induksi panjang word memberi equivariance seluruh g; entries T diperoleh dari sistem linear ini.
 - **Contoh & latihan:** Contoh: Untuk generator s dari C2 dengan ρs=diag(1, −1), persamaan Tρs=ρsT memaksa entri T12=T21=0 atas C. Latihan: Tentukan intertwiners dari representasi trivial satu dimensi ke representasi diagonal tersebut dan hitung dimensinya.
 - **Batas & asumsi:** C2 finite dan field C pada contoh; satu matriks T yang sama harus dipakai untuk setiap pembangkit.
-- **Keterkaitan:** Alat: B31-01A; Pemakai: B31-02B, B31-02C, B31-02D, B31-02E; Orientasi: Penggunaan hasil: Menyelesaikan sistem linear intertwiner pada generator lalu memperluas equivariance ke seluruh grup. Lanjutkan dengan tentukan intertwiners dari representasi trivial satu dimensi ke representasi diagonal tersebut dan hitung dimensinya.; Catatan: Mencari matriks berbeda untuk tiap g tidak memberikan intertwiner.
+- **Keterkaitan:** Alat: B31-01A; Pemakai: B31-02B, B31-02C, B31-02D, B31-02E; Orientasi: Penggunaan hasil: Menyelesaikan sistem linear intertwiner pada generator lalu memperluas equivariance ke seluruh grup. Selanjutnya, tentukan intertwiners dari representasi trivial satu dimensi ke representasi diagonal tersebut dan hitung dimensinya; Catatan: Mencari matriks berbeda untuk tiap g tidak memberikan intertwiner.
 
 </details>
 
@@ -119,10 +119,10 @@
 - **Tujuan:** Pembaca mampu membuktikan kernel dan citra peta equivariant invariant dan mengidentifikasi representasi pada keduanya.
 - **Poin bahasan:** • menerapkan equivariance pada kernel dan image; • menutup invariant subspaces; • memakai induced map
 - **Definisi & notasi:** Kernel T memuat v dengan Tv=0, sedangkan citra T memuat semua Tv di kodomain. Equivariance mengirim kernel ke kernel dan citra ke citra melalui persamaan Tρg=σgT. Notasi lokal: T:V→W equivariant.
-- **Rumus & prosedur:** 1) Jika Tv=0, maka Tρgv=σgTv=0. 2) Jika w=Tv, makaσgw=Tρgv∈Im T; kernel dan image invariant.
+- **Rumus & prosedur:** 1) Jika Tv=0, maka Tρgv=σgTv=0. 2) Jika w=Tv, maka σgw=Tρgv∈Im T; kernel dan image invariant.
 - **Contoh & latihan:** Contoh: Proyeksi T:1⊕sign→1, T(a, b)=a, mempunyai kernel garis kedua dan citra seluruh representasi trivial yang keduanya invariant. Latihan: Uji apakah garis span(1, 1) invariant pada aksi s=diag(1, −1), lalu bandingkan dengan kernel T.
 - **Batas & asumsi:** Representasi finite-dimensional kompleks; T linear dan equivariant, tidak harus bijektif.
-- **Keterkaitan:** Alat: B31-01A, B31-02A; Pemakai: B31-02C, B31-02D, B31-02E, B31-03A, B31-03B, B31-03C, B31-03D, B31-03E, B31-08A, B31-08B, B31-08C, B31-08D, B31-08E; Orientasi: Penggunaan hasil: Membuktikan kernel dan citra peta equivariant invariant dan mengidentifikasi representasi pada keduanya. Lanjutkan dengan uji apakah garis span(1, 1) invariant pada aksi s=diag(1, −1), lalu bandingkan dengan kernel T.; Catatan: Kernel linear sembarang peta tidak otomatis invariant tanpa equivariance.
+- **Keterkaitan:** Alat: B31-01A, B31-02A; Pemakai: B31-02C, B31-02D, B31-02E, B31-03A, B31-03B, B31-03C, B31-03D, B31-03E, B31-08A, B31-08B, B31-08C, B31-08D, B31-08E; Orientasi: Penggunaan hasil: Membuktikan kernel dan citra peta equivariant invariant dan mengidentifikasi representasi pada keduanya. Selanjutnya, uji apakah garis span(1, 1) invariant pada aksi s=diag(1, −1), lalu bandingkan dengan kernel T; Catatan: Kernel linear sembarang peta tidak otomatis invariant tanpa equivariance.
 
 </details>
 
@@ -138,7 +138,7 @@
 - **Rumus & prosedur:** 1) Dari Tρg=σgT, kalikan kiri/kanan T⁻¹ untukρgT⁻¹=T⁻¹σg. 2) Inverse juga equivariant, sehingga equivalence membutuhkan satu simultaneous intertwiner.
 - **Contoh & latihan:** Contoh: Pada C2, matriks P=[[0, 1], [1, 0]] mengintertwine diag(1, −1) dengan diag(−1, 1) dan P⁻¹=P. Latihan: Cari semua intertwiner invertibel untuk kedua representasi ini dan jelaskan syarat pada dua entri nonzero-nya.
 - **Batas & asumsi:** Domain dan kodomain kompleks berdimensi sama; kesamaan karakter belum dipakai sebagai kriteria pada unit ini.
-- **Keterkaitan:** Alat: B31-01A, B31-02A, B31-02B; Pemakai: B31-02E; Orientasi: Penggunaan hasil: Menentukan equivalence dua representasi melalui satu intertwiner invertibel dan membuktikan inversnya equivariant. Lanjutkan dengan cari semua intertwiner invertibel untuk kedua representasi ini dan jelaskan syarat pada dua entri nonzero-nya.; Catatan: Similaritas masing-masing matriks secara terpisah bukan equivalence simultan seluruh aksi.
+- **Keterkaitan:** Alat: B31-01A, B31-02A, B31-02B; Pemakai: B31-02E; Orientasi: Penggunaan hasil: Menentukan equivalence dua representasi melalui satu intertwiner invertibel dan membuktikan inversnya equivariant. Selanjutnya, cari semua intertwiner invertibel untuk kedua representasi ini dan jelaskan syarat pada dua entri nonzero-nya; Catatan: Similaritas masing-masing matriks secara terpisah bukan equivalence simultan seluruh aksi.
 
 </details>
 
@@ -154,7 +154,7 @@
 - **Rumus & prosedur:** 1) Susun blocks diag(ρg, σg). 2) Block multiplication menjaga gh, dan projections/inclusions commute dengan tiap block, sehingga summands invariant.
 - **Contoh & latihan:** Contoh: Jumlah langsung trivial dan sign C2 mempunyai aksi diag(1, −1), dengan dua penyisipan koordinat yang equivariant. Latihan: Bentuk matriks jumlah langsung dua salinan sign dan hitung aksi generator pada vektor (2, 3).
 - **Batas & asumsi:** Ruang finite-dimensional di C; blok berhubungan dengan dekomposisi yang dipilih, bukan semua subruang sembarang.
-- **Keterkaitan:** Alat: B31-01A, B31-02A, B31-02B; Pemakai: B31-02E; Orientasi: Penggunaan hasil: Membangun representasi jumlah langsung dan memeriksa peta penyisipan serta proyeksi komponen. Lanjutkan dengan bentuk matriks jumlah langsung dua salinan sign dan hitung aksi generator pada vektor (2, 3).; Catatan: Dua subruang komplementer linear belum tentu memberikan jumlah langsung representasi bila tidak invariant.
+- **Keterkaitan:** Alat: B31-01A, B31-02A, B31-02B; Pemakai: B31-02E; Orientasi: Penggunaan hasil: Membangun representasi jumlah langsung dan memeriksa peta penyisipan serta proyeksi komponen. Selanjutnya, bentuk matriks jumlah langsung dua salinan sign dan hitung aksi generator pada vektor (2, 3); Catatan: Dua subruang komplementer linear belum tentu memberikan jumlah langsung representasi bila tidak invariant.
 
 </details>
 
@@ -170,7 +170,7 @@
 - **Rumus & prosedur:** 1) Untuk T, U commuting denganρg, hitung(TU)ρg=TρgU=ρgTU. 2) Linearity serupa memberi closure sum/scalar dan identity ada, sehingga algebra.
 - **Contoh & latihan:** Contoh: Pada trivial⊕sign C2, aljabar EndG berisi diag(a, d) dan memiliki dimensi 2 karena persamaan komutasi mematikan dua entri luar diagonal. Latihan: Tentukan EndG untuk dua salinan trivial C2 dan jelaskan mengapa dimensinya naik menjadi 4.
 - **Batas & asumsi:** Field C; komposisi operator adalah perkalian aljabar, bukan braket Lie.
-- **Keterkaitan:** Alat: B31-01A, B31-02A, B31-02B, B31-02C, B31-02D; Pemakai: B31-08E; Orientasi: Penggunaan hasil: Menghitung aljabar endomorfisme equivariant dan membedakan dimensinya menurut pengulangan tipe representasi. Lanjutkan dengan tentukan EndG untuk dua salinan trivial C2 dan jelaskan mengapa dimensinya naik menjadi 4.; Catatan: EndG(V) tidak selalu hanya skalar ketika representasi reducible atau mempunyai tipe berulang.
+- **Keterkaitan:** Alat: B31-01A, B31-02A, B31-02B, B31-02C, B31-02D; Pemakai: B31-08E; Orientasi: Penggunaan hasil: Menghitung aljabar endomorfisme equivariant dan membedakan dimensinya menurut pengulangan tipe representasi. Selanjutnya, tentukan EndG untuk dua salinan trivial C2 dan jelaskan mengapa dimensinya naik menjadi 4; Catatan: EndG(V) tidak selalu hanya skalar ketika representasi reducible atau mempunyai tipe berulang.
 
 </details>
 
@@ -251,10 +251,10 @@
 **Catatan:** Invariant complement adalah hasil, tidak boleh diasumsikan pada semua field.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Transposition mengalikan semua vectors W dengan−1, sehinggaρgW=W” pada “Invariant versus pointwise fixed”.
+- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Transposition mengalikan semua vectors W dengan −1, sehinggaρgW=W” pada “Invariant versus pointwise fixed”.
 - **Poin bahasan:** • membedakanρgW=W danρgw=w untuk semua w; • memakai sign line; • menghindari istilah ambigu
 - **Definisi & notasi:** Notasi lokal: W sign line di S3.
-- **Rumus & prosedur:** 1) Transposition mengalikan semua vectors W dengan−1, sehinggaρgW=W. 2) Untuk w≠0, ρg w≠w; invariance set bukan pointwise fixing.
+- **Rumus & prosedur:** 1) Transposition mengalikan semua vectors W dengan −1, sehinggaρgW=W. 2) Untuk w≠0, ρg w≠w; invariance set bukan pointwise fixing.
 - **Contoh & latihan:** Sign line invariant tetapi bukan fixed pointwise oleh transposition.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-02B, B31-03A; Pemakai: B31-05D; Orientasi: Integrasi hasil dan batas Bab: Subrepresentasi dan quotient; Catatan: Titik verifikasi Bab: Complement span e1 harus invariant line lain, tetapi setiap invariant line F2 fixed dan hanya line e1 tersedia.
@@ -280,7 +280,7 @@
 - **Rumus & prosedur:** 1) Evaluasi ρ*(g)ρ*(h)φ pada v menjadiφ(ρ(h⁻¹)ρ(g⁻¹)v). 2) Product samaρ((gh)⁻¹), jadi dual group law benar.
 - **Contoh & latihan:** Contoh: Pada C3 dengan ρ(g)=ζ untuk ζ³=1, dual satu dimensi mempunyai ρ*(g)=ζ⁻¹=ζ² sehingga ρ*(g)ρ*(g²)=1. Latihan: Hitung dual untuk aksi diag(ζ, 1) dan periksa langsung hukum perkalian pada g·g²=1.
 - **Batas & asumsi:** G=C3 dan ruang kompleks pada contoh; ζ akar satuan primitif derajat tiga.
-- **Keterkaitan:** Alat: B31-01A; Pemakai: B31-04B, B31-04C, B31-04D, B31-05A, B31-05B, B31-05C, B31-05D, B31-05E; Orientasi: Penggunaan hasil: Membangun aksi contragredient dan membuktikan perlunya invers grup pada rumus dual. Lanjutkan dengan hitung dual untuk aksi diag(ζ, 1) dan periksa langsung hukum perkalian pada g·g²=1.; Catatan: Memakai transpose ρ(g) tanpa invers membalik urutan perkalian pada dual.
+- **Keterkaitan:** Alat: B31-01A; Pemakai: B31-04B, B31-04C, B31-04D, B31-05A, B31-05B, B31-05C, B31-05D, B31-05E; Orientasi: Penggunaan hasil: Membangun aksi contragredient dan membuktikan perlunya invers grup pada rumus dual. Selanjutnya, hitung dual untuk aksi diag(ζ, 1) dan periksa langsung hukum perkalian pada g·g²=1; Catatan: Memakai transpose ρ(g) tanpa invers membalik urutan perkalian pada dual.
 
 </details>
 
@@ -296,7 +296,7 @@
 - **Rumus & prosedur:** 1) Evaluate ev(ρ*gφ, ρgv)=φ(ρ(g⁻¹)ρgv). 2) Product operators identity, maka pairing invariant bernilaiφ(v).
 - **Contoh & latihan:** Contoh: Pada C2 dengan ρs=diag(1, −1), pasangan φ=(2, 3), v=(4, 5) bernilai 23 dan setelah aksi dual serta vektor tetap 2·4+(−3)(−5)=23. Latihan: Uji pasangan evaluasi yang sama bila hanya kovektornya dikenai aksi, lalu jelaskan mengapa invariansi gagal.
 - **Batas & asumsi:** Kovektor dipandang fungsional linear; pasangan ini bilinear, bukan hasil kali Hermitian sesquilinear.
-- **Keterkaitan:** Alat: B31-01A, B31-04A; Pemakai: B31-04C, B31-04E; Orientasi: Penggunaan hasil: Membuktikan pasangan evaluasi dual-vektor invariant di bawah aksi simultan grup. Lanjutkan dengan uji pasangan evaluasi yang sama bila hanya kovektornya dikenai aksi, lalu jelaskan mengapa invariansi gagal.; Catatan: Invariansi menuntut transformasi pada kedua argumen sekaligus.
+- **Keterkaitan:** Alat: B31-01A, B31-04A; Pemakai: B31-04C, B31-04E; Orientasi: Penggunaan hasil: Membuktikan pasangan evaluasi dual-vektor invariant di bawah aksi simultan grup. Selanjutnya, uji pasangan evaluasi yang sama bila hanya kovektornya dikenai aksi, lalu jelaskan mengapa invariansi gagal; Catatan: Invariansi menuntut transformasi pada kedua argumen sekaligus.
 
 </details>
 
@@ -312,7 +312,7 @@
 - **Rumus & prosedur:** 1) Reindex g↦gh untuk membuktikan invariance terhadap h. 2) Untuk v≠0, setiapρgv≠0 sehingga positive sum tetap strict positive.
 - **Contoh & latihan:** Contoh: Grup C2 menukar koordinat C² dan rata-rata bentuk positif diag(1, 5) memberi diag(3, 3), yang invariant terhadap matriks pertukaran. Latihan: Mulai dari bentuk diag(2, 8), hitung rata-rata dua konjugatnya dan periksa nilai positif pada v=(1, i).
 - **Batas & asumsi:** Field C dan bentuk awal positif definit; faktor 1/∣G∣ terdefinisi karena G finite.
-- **Keterkaitan:** Alat: B31-01A, B31-04A, B31-04B; Pemakai: B31-04D, B31-04E; Orientasi: Penggunaan hasil: Mengonstruksi hasil kali dalam invariant melalui perataan dan membuktikan sifat positif definitnya. Lanjutkan dengan mulai dari bentuk diag(2, 8), hitung rata-rata dua konjugatnya dan periksa nilai positif pada v=(1, i).; Catatan: Perataan bentuk bilinear sembarang tidak otomatis menghasilkan bentuk positif definit.
+- **Keterkaitan:** Alat: B31-01A, B31-04A, B31-04B; Pemakai: B31-04D, B31-04E; Orientasi: Penggunaan hasil: Mengonstruksi hasil kali dalam invariant melalui perataan dan membuktikan sifat positif definitnya. Selanjutnya, mulai dari bentuk diag(2, 8), hitung rata-rata dua konjugatnya dan periksa nilai positif pada v=(1, i); Catatan: Perataan bentuk bilinear sembarang tidak otomatis menghasilkan bentuk positif definit.
 
 </details>
 
@@ -328,7 +328,7 @@
 - **Rumus & prosedur:** 1) A^m=I membuat minimal polynomial membagi X^m−1, squarefree atas C. 2) Eigenvalues roots unity mempunyai modulus1; trace inverse adalah conjugate trace.
 - **Contoh & latihan:** Contoh: Pada C4 dengan ρg=diag(i, −1), eigenvalues akar satuan memberi χ(g)=i−1 dan χ(g⁻¹)=−i−1=conjχ(g). Latihan: Ganti g dengan g², hitung kedua karakter, lalu periksa relasi konjugasi untuk elemen itu.
 - **Batas & asumsi:** Orde elemen finite dan field C; kesimpulan modulus tidak dipindahkan ke field umum.
-- **Keterkaitan:** Alat: B31-01A, B31-04A, B31-04C; Pemakai: B31-09D; Orientasi: Penggunaan hasil: Menurunkan relasi karakter elemen invers dari eigenvalues akar satuan pada grup finite. Lanjutkan dengan ganti g dengan g², hitung kedua karakter, lalu periksa relasi konjugasi untuk elemen itu.; Catatan: Invers operator tidak dihitung dengan membalik tanda semua entri matriks.
+- **Keterkaitan:** Alat: B31-01A, B31-04A, B31-04C; Pemakai: B31-09D; Orientasi: Penggunaan hasil: Menurunkan relasi karakter elemen invers dari eigenvalues akar satuan pada grup finite. Selanjutnya, ganti g dengan g², hitung kedua karakter, lalu periksa relasi konjugasi untuk elemen itu; Catatan: Invers operator tidak dihitung dengan membalik tanda semua entri matriks.
 
 </details>
 
@@ -344,7 +344,7 @@
 - **Rumus & prosedur:** 1) Untuk v∈W⊥, w∈W, hitung〈ρgv, w〉=〈v, ρ(g⁻¹)w〉. 2) Right member0 karena W invariant, jadi W⊥ invariant complement.
 - **Contoh & latihan:** Contoh: Untuk C2 yang menukar koordinat, W=span(1, 1) dan W⊥=span(1, −1) sama-sama invariant terhadap hasil kali dalam standar. Latihan: Tentukan komplemen ortogonal garis diagonal pada C³ dengan aksi permutasi S3 dan periksa invariansinya memakai jumlah koordinat.
 - **Batas & asumsi:** Hasil kali dalam harus positif definit dan invariant; komplemen sembarang sebelum perataan tidak diasumsikan invariant.
-- **Keterkaitan:** Alat: B31-01A, B31-04B, B31-04C; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Membuktikan komplemen ortogonal subrepresentasi invariant pada representasi uniter. Lanjutkan dengan tentukan komplemen ortogonal garis diagonal pada C³ dengan aksi permutasi S3 dan periksa invariansinya memakai jumlah koordinat.; Catatan: Ortogonal terhadap satu vektor basis cukup hanya setelah seluruh W dinyatakan sebagai rentangnya.
+- **Keterkaitan:** Alat: B31-01A, B31-04B, B31-04C; Pemakai: —; Orientasi: Penggunaan hasil: Membuktikan komplemen ortogonal subrepresentasi invariant pada representasi uniter. Selanjutnya, tentukan komplemen ortogonal garis diagonal pada C³ dengan aksi permutasi S3 dan periksa invariansinya memakai jumlah koordinat; Catatan: Ortogonal terhadap satu vektor basis cukup hanya setelah seluruh W dinyatakan sebagai rentangnya.
 
 </details>
 
@@ -361,13 +361,13 @@
 **Catatan:** Tensor product action grup adalah product dua operators.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Product TgTh=(ρgρh)⊗(σgσh)” pada “Tensor action well-defined”.
+- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Product TgTh=(ρgρh)⊗ (σgσh)” pada “Tensor action well-defined”.
 - **Poin bahasan:** • memakai induced map ρg⊗σg; • memeriksa group composition; • dimension product
 - **Definisi & notasi:** Notasi lokal: Tg=ρg⊗σg pada V⊗W.
-- **Rumus & prosedur:** 1) Product TgTh=(ρgρh)⊗(σgσh). 2) Homomorphism laws faktor memberi Tgh dan T1=I, sehingga tensor action well-defined.
-- **Contoh & latihan:** Sign⊗sign S3 menjadi trivial. Tensor sign⊗sign S3 trivial karena(−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
+- **Rumus & prosedur:** 1) Product TgTh=(ρgρh)⊗ (σgσh). 2) Homomorphism laws faktor memberi Tgh dan T1=I, sehingga tensor action well-defined.
+- **Contoh & latihan:** Sign⊗sign S3 menjadi trivial. Tensor sign⊗sign S3 trivial karena (−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
 - **Batas & asumsi:** G finite; V, W finite-dimensional atas C; aksi g pada tensor adalah product operator.
-- **Keterkaitan:** Alat: B29-06C, B29-08B, B30-16E, B31-04A; Pemakai: B31-05B, B31-05C, B31-05D; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga(V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B29-06C, B29-08B, B30-16E, B31-04A; Pemakai: B31-05B, B31-05C, B31-05D; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -380,10 +380,10 @@
 - **Tujuan:** Pembaca mampu menghitung g·(h·A)=σgσhAρ(h⁻¹)ρ(g⁻¹) dan memeriksa alasannya pada “Hom action sebagai conjugation”.
 - **Poin bahasan:** • menghitung g·(h·T); • memakai inverse product; • mendapatkan gh action
 - **Definisi & notasi:** Notasi lokal: g·A=σgAρ(g⁻¹) pada Hom(V, W).
-- **Rumus & prosedur:** 1) Compute g·(h·A)=σgσhAρ(h⁻¹)ρ(g⁻¹). 2) Product menjadiσ(gh)Aρ((gh)⁻¹); fixed A tepat intertwiner.
-- **Contoh & latihan:** HomG(V, W) adalah fixed vectors Hom. Tensor sign⊗sign S3 trivial karena(−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
+- **Rumus & prosedur:** 1) Compute g·(h·A)=σgσhAρ(h⁻¹)ρ(g⁻¹). 2) Product menjadi σ(gh)Aρ((gh)⁻¹); fixed A tepat intertwiner.
+- **Contoh & latihan:** HomG(V, W) adalah fixed vectors Hom. Tensor sign⊗sign S3 trivial karena (−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
 - **Batas & asumsi:** G finite; V, W complex finite-dimensional; Hom action memerlukan inverse ρ(g⁻¹).
-- **Keterkaitan:** Alat: B29-08B, B31-04A, B31-05A; Pemakai: B31-05C, B31-05E, B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga(V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B29-08B, B31-04A, B31-05A; Pemakai: B31-05C, B31-05E, B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -396,10 +396,10 @@
 - **Tujuan:** Pembaca mampu membuktikan bahwa Φ:V*⊗W→Hom(V, W) mengintertwine aksi grup g·T=σgTρ(g⁻¹).
 - **Poin bahasan:** • memakai V*⊗W≅Hom; • menunjukkan equivariance formula; • menjaga dual inverse
 - **Definisi & notasi:** Notasi lokal: Φ:V*⊗W→Hom(V, W).
-- **Rumus & prosedur:** 1) Untukφ⊗w, apply dual-tensor action menghasilkan (φ∘ρ(g⁻¹))⊗σgw. 2) Φ mengubahnya keσgΦ(φ⊗w)ρ(g⁻¹), sehingga isomorphism G-equivariant.
-- **Contoh & latihan:** Domain V finite-dimensional. Tensor sign⊗sign S3 trivial karena(−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
+- **Rumus & prosedur:** 1) Untukφ⊗w, apply dual-tensor action menghasilkan (φ∘ρ(g⁻¹))⊗σgw. 2) Φ mengubahnya ke σgΦ(φ⊗w)ρ(g⁻¹), sehingga isomorphism G-equivariant.
+- **Contoh & latihan:** Domain V finite-dimensional. Tensor sign⊗sign S3 trivial karena (−1)(−1)=1 pada transposition. Kedua factors tidak punya fixed vector nonzero, tetapi tensor line seluruhnya fixed. Hom(sign, sign) fixed dimension1, cocok dual-tensor identification.
 - **Batas & asumsi:** G finite; V finite-dimensional untuk tensor-Hom onto; W complex finite-dimensional; aksi dual grup menggunakan inverse.
-- **Keterkaitan:** Alat: B29-08B, B29-08E, B31-04A, B31-05A, B31-05B; Pemakai: B31-05E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga(V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B29-08B, B29-08E, B31-04A, B31-05A, B31-05B; Pemakai: B31-05E; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -410,12 +410,12 @@
 
 **Brief:**
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Nonzero vector sign tidak fixed transposition, jadi V^G=W^G=0” pada “Fixed vectors tensor”.
-- **Poin bahasan:** • membedakan V^G⊗W^G dan(V⊗W)^G; • memberi proper inclusion; • memakai sign pair
+- **Poin bahasan:** • membedakan V^G⊗W^G dan (V⊗W)^G; • memberi proper inclusion; • memakai sign pair
 - **Definisi & notasi:** Notasi lokal: V=W=sign S3.
-- **Rumus & prosedur:** 1) Nonzero vector sign tidak fixed transposition, jadi V^G=W^G=0. 2) Pada tensor, dua signs multiply menjadi 1, sehingga(V⊗W)^G seluruh line.
+- **Rumus & prosedur:** 1) Nonzero vector sign tidak fixed transposition, jadi V^G=W^G=0. 2) Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 - **Contoh & latihan:** Sign mempunyai fixed0, tetapi sign⊗sign fixed line.
 - **Batas & asumsi:** G=S3; V=W=sign complex satu dimension; fixed berarti pointwise fixed, bukan sekadar invariant.
-- **Keterkaitan:** Alat: B29-08B, B31-03E, B31-04A, B31-05A; Pemakai: tidak dicatat; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga(V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B29-08B, B31-03E, B31-04A, B31-05A; Pemakai: —; Orientasi: Pemeriksaan Bab pada B31-05E; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -431,7 +431,7 @@
 - **Rumus & prosedur:** 1) Reindex h g untuk memperoleh ρhE=E, sehingga image fixed. 2) Jika v fixed, Ev=v; akibatnya E²=E dan image tepat V^G.
 - **Contoh & latihan:** Trace E sama dim V^G di characteristic0.
 - **Batas & asumsi:** G finite; atas C bilangan ∣G∣ invertible; averaging finite sum, bukan group integration.
-- **Keterkaitan:** Alat: B29-08B, B31-04A, B31-05B, B31-05C; Pemakai: B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Integrasi hasil dan batas Bab: Tensor, Hom dan invariants; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga(V⊗W)^G seluruh line.
+- **Keterkaitan:** Alat: B29-08B, B31-04A, B31-05B, B31-05C; Pemakai: B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Integrasi hasil dan batas Bab: Tensor, Hom dan invariants; Catatan: Titik verifikasi Bab: Pada tensor, dua signs multiply menjadi 1, sehingga (V⊗W)^G seluruh line.
 
 </details>
 
@@ -518,7 +518,7 @@
 - **Rumus & prosedur:** 1) Hitung (J−I)(x, y)=(y, 0); kernel hanya span e1. 2) Invariant complement line harus fixed karena GL1(F2)={1}, bertentangan dengan kernel tunggal.
 - **Contoh & latihan:** Contoh: Di F2², J=[[1, 1], [0, 1]] memenuhi J²=I dan fixed vectors hanya span e1, sehingga tidak ada invariant complement bagi line tersebut. Latihan: Enumerasi tiga garis di F2² dan uji mana yang invariant, lalu hubungkan hasilnya dengan denominator ∣C2∣=0.
 - **Batas & asumsi:** G=C2 dan k=F2; averaging dengan 1/2 tidak didefinisikan dan tidak dipakai.
-- **Keterkaitan:** Alat: B31-03A, B31-03D, B31-06A, B31-06B, B31-06C, B31-06D; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Menunjukkan kegagalan Maschke pada characteristic pembagi orde grup melalui modul Jordan konkret. Lanjutkan dengan enumerasi tiga garis di F2² dan uji mana yang invariant, lalu hubungkan hasilnya dengan denominator ∣C2∣=0.; Catatan: Komplemen linear memang ada, tetapi invariansinya tidak mengikuti dari pilihan basis sembarang.
+- **Keterkaitan:** Alat: B31-03A, B31-03D, B31-06A, B31-06B, B31-06C, B31-06D; Pemakai: —; Orientasi: Penggunaan hasil: Menunjukkan kegagalan Maschke pada characteristic pembagi orde grup melalui modul Jordan konkret. Selanjutnya, enumerasi tiga garis di F2² dan uji mana yang invariant, lalu hubungkan hasilnya dengan denominator ∣C2∣=0; Catatan: Komplemen linear memang ada, tetapi invariansinya tidak mengikuti dari pilihan basis sembarang.
 
 </details>
 
@@ -538,7 +538,7 @@
 - **Tujuan:** Pembaca mampu memilih invariant S dengan dimensi positif minimum dan memeriksa alasannya pada “Memilih submodule minimal”.
 - **Poin bahasan:** • memilih nonzero invariant subspace berdimensi minimum; • ia irreducible; • memakai finite dimension
 - **Definisi & notasi:** Notasi lokal: S minimal nonzero invariant subspace.
-- **Rumus & prosedur:** 1) Pilih invariant S dengan dimensi positif minimum. 2) Proper nonzero invariant U⊂S akan lebih kecil, kontradiksi; jadi S irreducible.
+- **Rumus & prosedur:** 1) Dalam modul V≠0 berdimensi hingga, pilih submodul S dengan dim S minimum di antara bilangan bulat positif yang terjadi; himpunan pilihan tidak kosong karena V sendiri memenuhi. 2) Jika terdapat submodul 0≠U⊊S, maka 0<dim U<dim S bertentangan dengan minimalitas; jadi S tidak memiliki submodul sejati tak nol dan merupakan modul tak tereduksi.
 - **Contoh & latihan:** Representasi nol adalah empty direct sum, bukan irrep.
 - **Batas & asumsi:** G finite, k field nonmodular, representasi finite-dimensional.
 - **Keterkaitan:** Alat: B31-06D; Pemakai: B31-07B, B31-07C, B31-07D; Orientasi: Pemeriksaan Bab pada B31-07E; Catatan: Titik verifikasi Bab: Schur membuat setiap equivariant map menghormati jenis, meskipun pilihan individual copies tidak canonical.
@@ -586,7 +586,7 @@
 - **Tujuan:** Pembaca mampu mengelompokkan seluruh summands equivalent Vi menjadi sum isotypic V[i] dan memeriksa alasannya pada “Isotypic components”.
 - **Poin bahasan:** • mengelompokkan semua copies satu irrep; • sum submodule terdefinisi; • membedakan component canonical dan basis copies
 - **Definisi & notasi:** Notasi lokal: Vi irreps pairwise nonisomorphic.
-- **Rumus & prosedur:** 1) Kelompokkan seluruh summands equivalent Vi menjadi sum isotypic V[i]. 2) Schur membuat setiap equivariant map menghormati jenis, meskipun pilihan individual copies tidak canonical.
+- **Rumus & prosedur:** 1) Tulis dekomposisi semisederhana V=⊕i⊕a V_ia dengan V_ia≅Vi, lalu definisikan V[i] sebagai jumlah semua submodul yang isomorfik dengan Vi, bukan satu pilihan salinan. 2) Untuk peta ekuivarian T, komponen V_ia→V_jb bernilai 0 bila i≠j menurut Schur; maka T(V[i])⊆V[i] dan pengelompokan menurut tipe tidak tergantung pemilihan salinan individual.
 - **Contoh & latihan:** Dua trivial lines dalam C² tidak punya pemisahan garis kanonik.
 - **Batas & asumsi:** k=C untuk scalar Schur dan ordinary isotypic interpretation.
 - **Keterkaitan:** Alat: B31-03C, B31-06D, B31-07A, B31-07B, B31-07C; Pemakai: B31-19E; Orientasi: Pemeriksaan Bab pada B31-07E; Catatan: Titik verifikasi Bab: Schur membuat setiap equivariant map menghormati jenis, meskipun pilihan individual copies tidak canonical.
@@ -605,7 +605,7 @@
 - **Rumus & prosedur:** 1) Pada C2/F2, average tidak terdefinisi dan Jordan block tidak split. 2) Pada Lie line/C, tidak ada averaging finite group yang memaksa splitting; kedua failures punya hypotheses berbeda.
 - **Contoh & latihan:** Tidak memindahkan averaging grup finite ke semua Lie representations.
 - **Batas & asumsi:** Bedakan C2/F2 dari Lie algebra berdimensi1 atas C; bukan ordinary Maschke.
-- **Keterkaitan:** Alat: B30-15E, B31-06D, B31-07B, B31-07C; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Maschke dan complete reducibility; Catatan: Titik verifikasi Bab: Schur membuat setiap equivariant map menghormati jenis, meskipun pilihan individual copies tidak canonical.
+- **Keterkaitan:** Alat: B30-15E, B31-06D, B31-07B, B31-07C; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Maschke dan complete reducibility; Catatan: Titik verifikasi Bab: Schur membuat setiap equivariant map menghormati jenis, meskipun pilihan individual copies tidak canonical.
 
 </details>
 
@@ -676,7 +676,7 @@
 - **Rumus & prosedur:** 1) R minimal polynomial X²+X+1 tidak punya real root, sehingga representation real irreducible. 2) Complex structure J commute dengan R tetapi bukan scalar real; scalar Schur tidak berlaku.
 - **Contoh & latihan:** Rotation120° punya tidak ada invariant real line.
 - **Batas & asumsi:** k=R, G=C3; algebraically closed hypothesis sengaja tidak dipenuhi.
-- **Keterkaitan:** Alat: B31-02B, B31-08A, B31-08B; Pemakai: tidak dicatat; Orientasi: Pemeriksaan Bab pada B31-08E; Catatan: Titik verifikasi Bab: Complex structure J commute dengan R tetapi bukan scalar real / scalar Schur tidak berlaku.
+- **Keterkaitan:** Alat: B31-02B, B31-08A, B31-08B; Pemakai: —; Orientasi: Pemeriksaan Bab pada B31-08E; Catatan: Titik verifikasi Bab: Complex structure J commute dengan R tetapi bukan scalar real / scalar Schur tidak berlaku.
 
 </details>
 
@@ -689,10 +689,10 @@
 - **Tujuan:** Pembaca mampu menghitung commutant representasi reducible dengan mengelompokkan salinan irrep yang setipe.
 - **Poin bahasan:** • memakai decomposition copiesVi^mi; • Schur membuat off-type blocks nol dan same-type scalar blocks; • memperoleh∏M_mi(C)
 - **Definisi & notasi:** Commutant representasi adalah algebra EndG yang terdiri dari operator yang komutatif dengan seluruh aksi. Schur membuat blok antartipe nol dan blok pada mi salinan tipe sama berbentuk M_mi(C). Notasi lokal: V=⊕i Vi^mi.
-- **Rumus & prosedur:** 1) Matrix blocks T_ij intertwine tiap copy; Schur membuat blocks antar types nol. 2) Blocks sesama type scalar, memberi EndG(V)≅∏i M_mi(C).
+- **Rumus & prosedur:** 1) Tulis V=⊕i Vi^mi dan pisahkan T∈EndG(V) menjadi blok T_ij antar salinan; Schur memberi T_ij=0 antartipe dan satu skalar kompleks bagi setiap pasangan salinan setipe. 2) Kumpulkan mi² skalar tiap tipe menjadi matriks mi kali mi; komposisi mengikuti perkalian matriks sehingga EndG(V)≅∏i M_mi(C) dan dimensinya Σi mi².
 - **Contoh & latihan:** Contoh: Pada dua salinan trivial C2, semua T∈M2(C) mengintertwine sehingga dim EndG=4, berbeda dari trivial⊕sign yang commutant-nya berdimensi 2. Latihan: Hitung dimensi EndG untuk tiga salinan trivial dan bandingkan dengan jumlah kuadrat multiplisitas.
 - **Batas & asumsi:** Representasi finite-dimensional semisederhana atas C; pernyataan scalar Schur hanya untuk satu irrep.
-- **Keterkaitan:** Alat: B31-02B, B31-02E, B31-08A, B31-08B, B31-08C; Pemakai: B31-13A, B31-13B, B31-13C, B31-13D, B31-13E; Orientasi: Penggunaan hasil: Menghitung commutant representasi reducible dengan mengelompokkan salinan irrep yang setipe. Lanjutkan dengan hitung dimensi EndG untuk tiga salinan trivial dan bandingkan dengan jumlah kuadrat multiplisitas.; Catatan: Menjumlah mi saja tidak memberi dimensi commutant, karena blok mempunyai mi² parameter.
+- **Keterkaitan:** Alat: B31-02B, B31-02E, B31-08A, B31-08B, B31-08C; Pemakai: B31-13A, B31-13B, B31-13C, B31-13D, B31-13E; Orientasi: Penggunaan hasil: Menghitung commutant representasi reducible dengan mengelompokkan salinan irrep yang setipe. Selanjutnya, hitung dimensi EndG untuk tiga salinan trivial dan bandingkan dengan jumlah kuadrat multiplisitas; Catatan: Menjumlah mi saja tidak memberi dimensi commutant, karena blok mempunyai mi² parameter.
 
 </details>
 
@@ -776,7 +776,7 @@
 - **Tujuan:** Pembaca mampu memilih A dan P⁻¹AP dengan P nontrivial; traces sama tetapi coordinate eigenvectors berubah dan memeriksa alasannya pada “Character bukan vector eigenbasis”.
 - **Poin bahasan:** • membedakan trace values dan eigenvectors; • memberi dua matrices conjugate dengan basis berbeda; • menyebut finite complex equivalence theorem belum dibuktikan
 - **Definisi & notasi:** Notasi lokal: Trace versus eigenvectors.
-- **Rumus & prosedur:** 1) Ambil A dan P⁻¹AP dengan P nontrivial; traces sama tetapi coordinate eigenvectors berubah. 2) Jadi character bukan daftar eigenvectors; equivalence ditentukan setelah multiplicity theorem.
+- **Rumus & prosedur:** 1) Ambil A=diag(1, −1), P=[[1, 1], [0, 1]], lalu hitung P⁻¹AP dan jejak kedua matriks; keduanya berjejak 0 meskipun koordinat garis eigennya berubah. 2) Terapkan tr(P⁻¹ρ(g)P)=tr ρ(g) untuk setiap g; karakter menyimpan jejak yang bebas basis, sedangkan koordinat vektor eigen memerlukan pilihan basis dan tidak dapat dipulihkan dari jejak itu.
 - **Contoh & latihan:** Claim karakter menentukan representation ditunda sampai orthogonality.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-01B, B31-09A, B31-09C, B31-09D; Pemakai: B31-10A, B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Integrasi hasil dan batas Bab: Karakter sebagai class function; Catatan: Titik verifikasi Bab: Dual inverse transpose memberi tr A⁻¹=conj tr A pada finite-order complex matrices.
@@ -802,7 +802,7 @@
 - **Rumus & prosedur:** 1) Pecah G menjadi disjoint conjugacy classes. 2) Class functions constant pada tiap class, sehingga kontribusi class C ialah size(C)conjχ(c)ψ(c).
 - **Contoh & latihan:** Contoh: Pada kelas S3 berukuran 1, 3, 2, pasangan karakter trivial dengan standar adalah (2+3·0+2·(−1))/6=0. Latihan: Hitung norm berbobot karakter permutasi (3, 1, 0) dan tentukan apakah ia irreducible berdasarkan hasilnya.
 - **Batas & asumsi:** Urutan kelas identitas, transposisi, siklus tiga dan ukurannya 1, 3, 2 harus dipasangkan konsisten.
-- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E; Pemakai: B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Penggunaan hasil: Menghitung hasil kali dalam karakter dengan bobot kelas konjugasi yang tepat. Lanjutkan dengan hitung norm berbobot karakter permutasi (3, 1, 0) dan tentukan apakah ia irreducible berdasarkan hasilnya.; Catatan: Menggunakan jumlah tak berbobot tiga nilai kelas bukan hasil kali dalam karakter S3.
+- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E; Pemakai: B31-10B, B31-10C, B31-10D, B31-10E; Orientasi: Penggunaan hasil: Menghitung hasil kali dalam karakter dengan bobot kelas konjugasi yang tepat. Selanjutnya, hitung norm berbobot karakter permutasi (3, 1, 0) dan tentukan apakah ia irreducible berdasarkan hasilnya; Catatan: Menggunakan jumlah tak berbobot tiga nilai kelas bukan hasil kali dalam karakter S3.
 
 </details>
 
@@ -818,7 +818,7 @@
 - **Rumus & prosedur:** 1) Character aksi Hom ialahχV(g⁻¹)χW(g). 2) Atas C, χV(g⁻¹)=conjχV(g), memberi integrand inner product.
 - **Contoh & latihan:** Contoh: Untuk V=trivial dan W=standar S3, karakter Hom(V, W) sama dengan (2, 0, −1) karena χV(g⁻¹)=1 pada setiap kelas. Latihan: Ambil V=W=standar, hitung karakter Hom pada transposisi dan siklus tiga dari hasil kali karakter dual.
 - **Batas & asumsi:** V, W kompleks finite-dimensional dan G finite; konjugasi karakter domain menggunakan orde finite.
-- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A; Pemakai: B31-10C, B31-10D, B31-10E; Orientasi: Penggunaan hasil: Menurunkan karakter ruang Hom sebagai hasil kali karakter dual domain dan karakter kodomain. Lanjutkan dengan ambil V=W=standar, hitung karakter Hom pada transposisi dan siklus tiga dari hasil kali karakter dual.; Catatan: Menukar domain dan kodomain mengubah faktor dual dan dapat mengubah karakter Hom.
+- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A; Pemakai: B31-10C, B31-10D, B31-10E; Orientasi: Penggunaan hasil: Menurunkan karakter ruang Hom sebagai hasil kali karakter dual domain dan karakter kodomain. Selanjutnya, ambil V=W=standar, hitung karakter Hom pada transposisi dan siklus tiga dari hasil kali karakter dual; Catatan: Menukar domain dan kodomain mengubah faktor dual dan dapat mengubah karakter Hom.
 
 </details>
 
@@ -834,7 +834,7 @@
 - **Rumus & prosedur:** 1) EH²=EH sehingga Hom=Im EH⊕ker EH, diagonal eigenvalues1, 0. 2) Trace EH=rank EH=dim HomG(V, W); gunakan linearitas trace untuk character sum.
 - **Contoh & latihan:** Contoh: Untuk C2 pada V=trivial⊕sign, perataan konjugasi T↦(T+STS)/2 mematikan entri luar diagonal dan menyisakan ruang HomG berdimensi 2. Latihan: Susun matriks operator perataan pada basis E11, E12, E21, E22 dan hitung trace serta rank-nya.
 - **Batas & asumsi:** G finite dan field C; E adalah operator pada ruang Hom, bukan matriks T yang sedang dirata-ratakan.
-- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A, B31-10B; Pemakai: B31-10D, B31-10E, B31-11A, B31-11B, B31-11C, B31-11D, B31-11E, B31-17A, B31-17B, B31-17C, B31-17D, B31-17E; Orientasi: Penggunaan hasil: Membuktikan trace proyektor perataan sama dengan dimensi ruang intertwiner tanpa memakai daftar irreps lengkap. Lanjutkan dengan susun matriks operator perataan pada basis E11, E12, E21, E22 dan hitung trace serta rank-nya.; Catatan: Trace E tidak boleh disamakan dengan trace suatu T di dalam ruang Hom.
+- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A, B31-10B; Pemakai: B31-10D, B31-10E, B31-11A, B31-11B, B31-11C, B31-11D, B31-11E, B31-17A, B31-17B, B31-17C, B31-17D, B31-17E; Orientasi: Penggunaan hasil: Membuktikan trace proyektor perataan sama dengan dimensi ruang intertwiner tanpa memakai daftar irreps lengkap. Selanjutnya, susun matriks operator perataan pada basis E11, E12, E21, E22 dan hitung trace serta rank-nya; Catatan: Trace E tidak boleh disamakan dengan trace suatu T di dalam ruang Hom.
 
 </details>
 
@@ -850,7 +850,7 @@
 - **Rumus & prosedur:** 1) Hom trace formula memberi dim EndG(V). 2) Untuk trivial⊕sign C2, commutant diagonal dimension2; untuk irrep dimension1 oleh Schur.
 - **Contoh & latihan:** Contoh: Karakter trivial⊕sign C2 bernilai (2, 0), sehingga norm kuadratnya (4+0)/2=2, sesuai dua parameter diagonal di commutant. Latihan: Hitung norm karakter dua salinan trivial, lalu bandingkan dengan dimensi aljabar matriks dua kali dua.
 - **Batas & asumsi:** Penafsiran melalui multiplisitas dipakai setelah semisimplicity tersedia; V bukan ruang nol pada kriteria norm satu.
-- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A, B31-10B, B31-10C; Pemakai: B31-11D; Orientasi: Penggunaan hasil: Mengaitkan norm karakter dengan dimensi aljabar endomorfisme dan mendeteksi representasi yang belum irreducible. Lanjutkan dengan hitung norm karakter dua salinan trivial, lalu bandingkan dengan dimensi aljabar matriks dua kali dua.; Catatan: Dua salinan irrep menghasilkan norm empat, bukan dua, karena seluruh matriks antarsalinan turut dihitung.
+- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A, B31-10B, B31-10C; Pemakai: B31-11D; Orientasi: Penggunaan hasil: Mengaitkan norm karakter dengan dimensi aljabar endomorfisme dan mendeteksi representasi yang belum irreducible. Selanjutnya, hitung norm karakter dua salinan trivial, lalu bandingkan dengan dimensi aljabar matriks dua kali dua; Catatan: Dua salinan irrep menghasilkan norm empat, bukan dua, karena seluruh matriks antarsalinan turut dihitung.
 
 </details>
 
@@ -866,7 +866,7 @@
 - **Rumus & prosedur:** 1) Raw sum trivial×standard=2+0−1=1. 2) Weighted sum=1·2+3·0+2·(−1)=0; division6 memberi orthogonality.
 - **Contoh & latihan:** Contoh: Jumlah tak berbobot trivial×standar S3 adalah 2+0−1=1, tetapi jumlah berbobot 2+3·0−2=0 menunjukkan keduanya ortogonal. Latihan: Hitung norm standar dengan dan tanpa bobot kelas, lalu tunjukkan metode mana yang menghasilkan 1.
 - **Batas & asumsi:** Tabel ordinary S3 atas C; jumlah kelas bukan pengganti orde grup 6 dalam denominator.
-- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A, B31-10B, B31-10C; Pemakai: B31-14D; Orientasi: Penggunaan hasil: Mendiagnosis kesalahan perhitungan karakter akibat penghilangan ukuran kelas atau faktor normalisasi. Lanjutkan dengan hitung norm standar dengan dan tanpa bobot kelas, lalu tunjukkan metode mana yang menghasilkan 1.; Catatan: Hasil positif dari jumlah tak berbobot tidak membuktikan ada intertwiner antar dua irrep berbeda.
+- **Keterkaitan:** Alat: B31-05B, B31-05E, B31-09E, B31-10A, B31-10B, B31-10C; Pemakai: B31-14D; Orientasi: Penggunaan hasil: Mendiagnosis kesalahan perhitungan karakter akibat penghilangan ukuran kelas atau faktor normalisasi. Selanjutnya, hitung norm standar dengan dan tanpa bobot kelas, lalu tunjukkan metode mana yang menghasilkan 1; Catatan: Hasil positif dari jumlah tak berbobot tidak membuktikan ada intertwiner antar dua irrep berbeda.
 
 </details>
 
@@ -937,7 +937,7 @@
 - **Rumus & prosedur:** 1) Decompose V dan hitung norm²χV=Σmi². 2) Jika norm²1, tepat satu mi=1 dan lainnya0, sehingga V irreducible.
 - **Contoh & latihan:** Contoh: Karakter standar S3=(2, 0, −1) mempunyai norm (4+2)/6=1 sehingga representasi standarnya irreducible. Latihan: Buktikan norm satu memaksa tepat satu multiplisitas bernilai 1 dengan menulis norm sebagai Σmi².
 - **Batas & asumsi:** V tidak nol dan representasi kompleks finite group; fungsi kelas tanpa realisasi representasi tidak memenuhi syarat kriteria.
-- **Keterkaitan:** Alat: B31-07B, B31-08A, B31-10C, B31-10D, B31-11A, B31-11B, B31-11C; Pemakai: B31-14D; Orientasi: Penggunaan hasil: Membuktikan kriteria irreducibility norm satu dengan membatasi objek pada karakter representasi aktual. Lanjutkan dengan buktikan norm satu memaksa tepat satu multiplisitas bernilai 1 dengan menulis norm sebagai Σmi².; Catatan: Norm satu pada fungsi kelas buatan belum menjamin bahwa fungsi tersebut karakter irrep.
+- **Keterkaitan:** Alat: B31-07B, B31-08A, B31-10C, B31-10D, B31-11A, B31-11B, B31-11C; Pemakai: B31-14D; Orientasi: Penggunaan hasil: Membuktikan kriteria irreducibility norm satu dengan membatasi objek pada karakter representasi aktual. Selanjutnya, buktikan norm satu memaksa tepat satu multiplisitas bernilai 1 dengan menulis norm sebagai Σmi²; Catatan: Norm satu pada fungsi kelas buatan belum menjamin bahwa fungsi tersebut karakter irrep.
 
 </details>
 
@@ -950,10 +950,10 @@
 - **Tujuan:** Pembaca mampu mendekomposisi tensor representasi menggunakan karakter hasil kali dan orthogonality berbobot.
 - **Poin bahasan:** • mengalikan characters; • mengambil weighted products; • memeriksa dimension sum
 - **Definisi & notasi:** Karakter tensor memenuhi χ_(V⊗W)(g)=χV(g)χW(g). Multiplisitas irreps dihitung melalui hasil kali dalam dengan karakter produk, lalu dimensi hasil harus cocok dengan dim V dim W. Notasi lokal: χ_(V⊗W)=χVχW.
-- **Rumus & prosedur:** 1) Multiply class values entrywise. 2) Ambil weighted inner products dengan tiap irrep dan cekΣmi di=dim V dim W untuk decomposition.
+- **Rumus & prosedur:** 1) Multiply class values entrywise. 2) Ambil weighted inner products dengan tiap irrep dan cek Σmi di=dim V dim W untuk decomposition.
 - **Contoh & latihan:** Contoh: Kuadrat karakter standar S3 menghasilkan (4, 0, 1), yang mempunyai hasil kali dalam 1 dengan masing-masing karakter trivial, sign, standar. Latihan: Periksa identitas dimensi 1+1+2=4 dan tentukan karakter dual standar sebelum menghitung tensor square lagi.
 - **Batas & asumsi:** Ordinary character atas C dan ukuran kelas S3 1, 3, 2; tidak mereduksi tabel ini modulo 2 atau 3.
-- **Keterkaitan:** Alat: B31-07B, B31-08A, B31-10C, B31-11A, B31-11B; Pemakai: B31-14E; Orientasi: Penggunaan hasil: Mendekomposisi tensor representasi menggunakan karakter hasil kali dan orthogonality berbobot. Lanjutkan dengan periksa identitas dimensi 1+1+2=4 dan tentukan karakter dual standar sebelum menghitung tensor square lagi.; Catatan: Mengalikan dimensi saja tidak mengidentifikasi tipe irreducible yang muncul.
+- **Keterkaitan:** Alat: B31-07B, B31-08A, B31-10C, B31-11A, B31-11B; Pemakai: B31-14E; Orientasi: Penggunaan hasil: Mendekomposisi tensor representasi menggunakan karakter hasil kali dan orthogonality berbobot. Selanjutnya, periksa identitas dimensi 1+1+2=4 dan tentukan karakter dual standar sebelum menghitung tensor square lagi; Catatan: Mengalikan dimensi saja tidak mengidentifikasi tipe irreducible yang muncul.
 
 </details>
 
@@ -976,7 +976,7 @@
 - **Rumus & prosedur:** 1) Lh eg=e_hg fixed iff h=1. 2) Trace permutation matrix∣G∣ pada 1 dan 0 selainnya, memberi regular character.
 - **Contoh & latihan:** S3 row(6, 0, 0). Regular S3 row(6, 0, 0) memberi multiplicities1, 1, 2 melalui identity-only weighted sum. Dimensions1²+1²+2²=6. Setiap irrep muncul karena cyclic image C[G]→V onto dan Maschke splits kernel.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B31-11B; Pemakai: B31-12B, B31-12C, B31-12D, B31-12E; Orientasi: Pemeriksaan Bab pada B31-12E; Catatan: Titik verifikasi Bab: Dim A=∣G∣ dan tiap block dimension di², sehinggaΣdi²=∣G∣.
+- **Keterkaitan:** Alat: B31-11B; Pemakai: B31-12B, B31-12C, B31-12D, B31-12E; Orientasi: Pemeriksaan Bab pada B31-12E; Catatan: Titik verifikasi Bab: Dim A=∣G∣ dan tiap block dimension di², sehingga Σdi²=∣G∣.
 
 </details>
 
@@ -989,10 +989,10 @@
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Image F invariant nonzero sehingga seluruh V” pada “Setiap irrep quotient regular”.
 - **Poin bahasan:** • memilih v≠0 di irrep V; • map A→V, a↦av onto; • Maschke memberi summand
 - **Definisi & notasi:** Notasi lokal: v≠0 di irrep V, F:A→V, a↦av.
-- **Rumus & prosedur:** 1) Image F invariant nonzero sehingga seluruh V. 2) Maschke memisah kernel, jadi V muncul sebagai summand regular; jumlah types finite.
+- **Rumus & prosedur:** 1) Untuk irrep V dan v≠0, definisikan F:C[G]→V oleh F(Σg ag g)=Σg ag ρ(g)v; citranya invariant dan memuat v sehingga ketaktereduksian memberi im F=V. 2) Karena karakteristik nol, Maschke memberi C[G]=ker F⊕U dengan U invariant; pembatasan F|U adalah isomorfisme ke V, sehingga setiap tipe irrep muncul dalam modul regular hingga.
 - **Contoh & latihan:** Finite list irreps karena regular finite-dimensional. Regular S3 row(6, 0, 0) memberi multiplicities1, 1, 2 melalui identity-only weighted sum. Dimensions1²+1²+2²=6. Setiap irrep muncul karena cyclic image C[G]→V onto dan Maschke splits kernel.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B31-11B, B31-12A; Pemakai: B31-12C, B31-12D, B31-12E; Orientasi: Pemeriksaan Bab pada B31-12E; Catatan: Titik verifikasi Bab: Dim A=∣G∣ dan tiap block dimension di², sehinggaΣdi²=∣G∣.
+- **Keterkaitan:** Alat: B31-11B, B31-12A; Pemakai: B31-12C, B31-12D, B31-12E; Orientasi: Pemeriksaan Bab pada B31-12E; Catatan: Titik verifikasi Bab: Dim A=∣G∣ dan tiap block dimension di², sehingga Σdi²=∣G∣.
 
 </details>
 
@@ -1008,7 +1008,7 @@
 - **Rumus & prosedur:** 1) Inner product denganχi hanya kontribusi identity. 2) Multiplicity=(∣G∣/∣G∣)χi(1)=di.
 - **Contoh & latihan:** S3 regular=1⊕sign⊕2standard. Regular S3 row(6, 0, 0) memberi multiplicities1, 1, 2 melalui identity-only weighted sum. Dimensions1²+1²+2²=6. Setiap irrep muncul karena cyclic image C[G]→V onto dan Maschke splits kernel.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B31-11B, B31-12A, B31-12B; Pemakai: B31-12D, B31-12E; Orientasi: Pemeriksaan Bab pada B31-12E; Catatan: Titik verifikasi Bab: Dim A=∣G∣ dan tiap block dimension di², sehinggaΣdi²=∣G∣.
+- **Keterkaitan:** Alat: B31-11B, B31-12A, B31-12B; Pemakai: B31-12D, B31-12E; Orientasi: Pemeriksaan Bab pada B31-12E; Catatan: Titik verifikasi Bab: Dim A=∣G∣ dan tiap block dimension di², sehingga Σdi²=∣G∣.
 
 </details>
 
@@ -1020,11 +1020,11 @@
 **Brief:**
 - **Tujuan:** Pembaca mampu menurunkan identitas jumlah kuadrat dimensi dari dekomposisi regular yang lengkap.
 - **Poin bahasan:** • mengevaluasi regular character di1; • memperoleh Σdi²=∣G∣; • memakai sebagai consistency check
-- **Definisi & notasi:** Regular representation C[G] memuat setiap irrep Vi dengan multiplisitas di=dim Vi. Menghitung dimensi dekomposisinya memberi ∣G∣=Σi di², bukan sekadar persamaan numerik kandidat. Notasi lokal: A≅⊕i Vi^di.
-- **Rumus & prosedur:** 1) Evaluasi dimension decomposition regular. 2) Dim A=∣G∣ dan tiap block dimension di², sehinggaΣdi²=∣G∣.
+- **Definisi & notasi:** Regular representation C[G] memuat setiap irrep Vi dengan multiplisitas d_i = dim V_i. Menghitung dimensi dekomposisinya memberi ∣G∣=Σi di², bukan sekadar persamaan numerik kandidat. Notasi lokal: A≅⊕i Vi^di.
+- **Rumus & prosedur:** 1) Evaluasi dimension decomposition regular. 2) Dim A=∣G∣ dan tiap block dimension di², sehingga Σdi²=∣G∣.
 - **Contoh & latihan:** Contoh: Pada S3, dimensi irreps 1, 1, 2 memberi 1²+1²+2²=6, sama dengan dimensi regular C[S3]. Latihan: Untuk C4, gunakan empat irreps satu dimensi untuk memeriksa jumlah kuadrat dan jelaskan asal multiplicity degree.
 - **Batas & asumsi:** G finite di C dan kelengkapan daftar irreps harus dibuktikan sebelum jumlah diambil sebagai daftar exhaustive.
-- **Keterkaitan:** Alat: B31-11B, B31-12A, B31-12B, B31-12C; Pemakai: B31-12E; Orientasi: Penggunaan hasil: Menurunkan identitas jumlah kuadrat dimensi dari dekomposisi regular yang lengkap. Lanjutkan dengan untuk C4, gunakan empat irreps satu dimensi untuk memeriksa jumlah kuadrat dan jelaskan asal multiplicity degree.; Catatan: Kesesuaian jumlah kuadrat calon degree tidak sendiri membuktikan keberadaan semua calon representasi.
+- **Keterkaitan:** Alat: B31-11B, B31-12A, B31-12B, B31-12C; Pemakai: B31-12E; Orientasi: Penggunaan hasil: Menurunkan identitas jumlah kuadrat dimensi dari dekomposisi regular yang lengkap. Selanjutnya, untuk C4, gunakan empat irreps satu dimensi untuk memeriksa jumlah kuadrat dan jelaskan asal multiplicity degree; Catatan: Kesesuaian jumlah kuadrat calon degree tidak sendiri membuktikan keberadaan semua calon representasi.
 
 </details>
 
@@ -1040,7 +1040,7 @@
 - **Rumus & prosedur:** 1) A-linearity memberi T(a)=aT(1)=ab. 2) Rb∘Rc=R_cb, maka correspondence b↦Rb anti-isomorphism A→End_A(A).
 - **Contoh & latihan:** Contoh: Untuk A=C[C2], endomorfisme A-linear T ditentukan T(1)=a+bs dan T(s)=as+b, sehingga ada dua parameter bebas. Latihan: Buktikan Rb∘Rc=R_(cb) untuk right multiplication pada algebra umum dan jelaskan munculnya opposite algebra.
 - **Batas & asumsi:** A associative unital; commutativity contoh C[C2] tidak dipakai untuk menyembunyikan urutan terbalik bukti umum.
-- **Keterkaitan:** Alat: B31-11B, B31-12A, B31-12B, B31-12C, B31-12D; Pemakai: B31-13A, B31-13B, B31-13C, B31-13D, B31-13E; Orientasi: Penggunaan hasil: Mengidentifikasi endomorfisme modul regular kiri dengan right multiplication dan membuktikan orientasi komposisinya. Lanjutkan dengan buktikan Rb∘Rc=R_(cb) untuk right multiplication pada algebra umum dan jelaskan munculnya opposite algebra.; Catatan: Left multiplication oleh elemen arbitrary bukan otomatis endomorfisme modul kiri A.
+- **Keterkaitan:** Alat: B31-11B, B31-12A, B31-12B, B31-12C, B31-12D; Pemakai: B31-13A, B31-13B, B31-13C, B31-13D, B31-13E; Orientasi: Penggunaan hasil: Mengidentifikasi endomorfisme modul regular kiri dengan right multiplication dan membuktikan orientasi komposisinya. Selanjutnya, buktikan Rb∘Rc=R_(cb) untuk right multiplication pada algebra umum dan jelaskan munculnya opposite algebra; Catatan: Left multiplication oleh elemen arbitrary bukan otomatis endomorfisme modul kiri A.
 
 </details>
 
@@ -1076,7 +1076,7 @@
 - **Tujuan:** Pembaca mampu menggunakan regular decomposition dan block form Schur dan memeriksa alasannya pada “Center commutant regular”.
 - **Poin bahasan:** • memakai A^op≅End_A(A); • dekomposisi regular dan Schur memberi∏M_di(C); • center tiap block satu dimensi
 - **Definisi & notasi:** Notasi lokal: End_A(A)≅∏i M_di(C).
-- **Rumus & prosedur:** 1) Gunakan regular decomposition dan block form Schur. 2) Center setiap matrix block scalar, jadi dimension center r, sama center A^op.
+- **Rumus & prosedur:** 1) Gunakan C[G]≅⊕i Vi^di dan bentuk blok Schur untuk memperoleh EndG(C[G])≅∏i M_di(C); pusat setiap blok terdiri dari λI_di karena harus komutatif dengan semua matriks elementer. 2) Setiap pusat blok berdimensi 1 sehingga dim Z(EndG(C[G]))=r; identifikasi endomorfisme regular dengan perkalian kanan memberi algebra berlawanan dan dim Z(C[G])=r.
 - **Contoh & latihan:** Maka dim Z(A)=r. S3 punya tiga conjugacy classes, jadi class sums memberi center dimension3. Regular decomposition memberi commutant C×C×M2(C), center dimension3. Equality ini menjustifikasi tiga irreps exhaustive, bukan mengasumsikan rows tabel lengkap.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-08E, B31-12E, B31-13A; Pemakai: B31-13C, B31-13D, B31-19A, B31-19B, B31-19C, B31-19D, B31-19E; Orientasi: Pemeriksaan Bab pada B31-13E; Catatan: Titik verifikasi Bab: r=k orthonormal characters independent, sehingga basis CF(G).
@@ -1127,7 +1127,7 @@
 - **Rumus & prosedur:** 1) Row orthogonality memberi UU*=I pada square matrix U. 2) Maka U*U=I; expand entries untuk column orthogonality dengan centralizer weights.
 - **Contoh & latihan:** Contoh: Untuk kolom identitas dan transposisi S3, jumlah 1·1+1·(−1)+2·0=0, sedangkan norm kolom transposisi 1+1+0=2=6/3. Latihan: Hitung norm kolom siklus tiga dari nilai 1, 1, −1 lalu cocokkan dengan ukuran centralizer 3.
 - **Batas & asumsi:** Kelengkapan character basis dan kesamaan jumlah irreps dengan kelas telah tersedia; tidak memakai column orthogonality untuk membuktikan premisnya sendiri.
-- **Keterkaitan:** Alat: B31-08E, B31-12E, B31-13C, B31-13D; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Menurunkan orthogonality kolom dari matriks karakter ternormalisasi setelah jumlah baris dan kolom terbukti sama. Lanjutkan dengan hitung norm kolom siklus tiga dari nilai 1, 1, −1 lalu cocokkan dengan ukuran centralizer 3.; Catatan: Bobot kelas pada normalisasi baris menghasilkan faktor kebalikan pada norm kolom.
+- **Keterkaitan:** Alat: B31-08E, B31-12E, B31-13C, B31-13D; Pemakai: —; Orientasi: Penggunaan hasil: Menurunkan orthogonality kolom dari matriks karakter ternormalisasi setelah jumlah baris dan kolom terbukti sama. Selanjutnya, hitung norm kolom siklus tiga dari nilai 1, 1, −1 lalu cocokkan dengan ukuran centralizer 3; Catatan: Bobot kelas pada normalisasi baris menghasilkan faktor kebalikan pada norm kolom.
 
 </details>
 
@@ -1144,10 +1144,10 @@
 **Catatan:** Matrix konkret dan character decomposition saling memverifikasi.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Projection ke diagonal ialah(Σxi/3)(1, 1, 1)” pada “Plane sum-zero”.
+- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Projection ke diagonal ialah (Σxi/3)(1, 1, 1)” pada “Plane sum-zero”.
 - **Poin bahasan:** • memisahkan C³=diagonal⊕W; • W invariant; • menghitung character subtraction
 - **Definisi & notasi:** Notasi lokal: W={(x1, x2, x3):Σxi=0}.
-- **Rumus & prosedur:** 1) Projection ke diagonal ialah(Σxi/3)(1, 1, 1). 2) Kernel W invariant dan complement diagonal; trace subtraction memberi (3, 1, 0)−(1, 1, 1)=(2, 0, −1).
+- **Rumus & prosedur:** 1) Projection ke diagonal ialah (Σxi/3)(1, 1, 1). 2) Kernel W invariant dan complement diagonal; trace subtraction memberi (3, 1, 0)−(1, 1, 1)=(2, 0, −1).
 - **Contoh & latihan:** χW=(2, 0, −1). R=[[0, −1], [1, −1]], S=[[-1, 1], [0, 1]] satisfy R³=S²=I, SRS=R². Traces2, 0, −1 pada identity, transposition, 3-cycle. Weighted norm1 membuktikan standard irrep actual representation.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-09C, B31-11A, B31-13C; Pemakai: B31-14B, B31-14C, B31-14D, B31-14E, B31-14F; Orientasi: Pemeriksaan Bab pada B31-14F; Catatan: Titik verifikasi Bab: Dimensional check1+1+2=4 cocok W⊗W.
@@ -1214,7 +1214,7 @@
 - **Rumus & prosedur:** 1) Weighted products dengan 1, ε, W masing-masing(4+2)/6=1, (4+2)/6=1, (8−2)/6=1. 2) Dimensional check1+1+2=4 cocok W⊗W.
 - **Contoh & latihan:** W⊗W≅1⊕sign⊕W. R=[[0, −1], [1, −1]], S=[[-1, 1], [0, 1]] satisfy R³=S²=I, SRS=R². Traces2, 0, −1 pada identity, transposition, 3-cycle. Weighted norm1 membuktikan standard irrep actual representation.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B31-09C, B31-11A, B31-11E, B31-13C, B31-14A, B31-14D; Pemakai: tidak dicatat; Orientasi: Pemeriksaan Bab pada B31-14F; Catatan: Titik verifikasi Bab: Dimensional check1+1+2=4 cocok W⊗W.
+- **Keterkaitan:** Alat: B31-09C, B31-11A, B31-11E, B31-13C, B31-14A, B31-14D; Pemakai: —; Orientasi: Pemeriksaan Bab pada B31-14F; Catatan: Titik verifikasi Bab: Dimensional check1+1+2=4 cocok W⊗W.
 
 </details>
 
@@ -1230,7 +1230,7 @@
 - **Rumus & prosedur:** 1) Maschke menggunakan denominator6, yang tidak invertible di char2 atau 3. 2) Oleh sebab itu decomposition ordinary tidak diwariskan hanya dengan mereduksi entries tabel.
 - **Contoh & latihan:** Tidak mereduksi nilai tabel begitu saja untuk decomposition modular.
 - **Batas & asumsi:** Ordinary tabel atas C; contrast hanya field characteristic2 atau 3, tanpa teori modular penuh.
-- **Keterkaitan:** Alat: B31-09C, B31-11A, B31-13C, B31-14A, B31-14C, B31-14D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Tabel dan matrix S3; Catatan: Titik verifikasi Bab: Dimensional check1+1+2=4 cocok W⊗W.
+- **Keterkaitan:** Alat: B31-09C, B31-11A, B31-13C, B31-14A, B31-14C, B31-14D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Tabel dan matrix S3; Catatan: Titik verifikasi Bab: Dimensional check1+1+2=4 cocok W⊗W.
 
 </details>
 
@@ -1253,7 +1253,7 @@
 - **Rumus & prosedur:** 1) Semua ρg commute denganρh, sehinggaρg∈EndG(Vi)=CI. 2) Setiap line invariant; irreducibility memaksa dim Vi=1.
 - **Contoh & latihan:** Contoh: Pada C2 setiap irrep kompleks berdimensi satu, dengan dua kemungkinan ρ(s)=1 atau −1 karena operator generator harus skalar dan kuadratnya identitas. Latihan: Gunakan Schur untuk menjelaskan mengapa representasi dua dimensi trivial⊕sign bukan irrep meskipun grupnya abelian.
 - **Batas & asumsi:** Field C untuk kesimpulan skalar; irreducible mensyaratkan V tidak nol.
-- **Keterkaitan:** Alat: B31-07B, B31-08B; Pemakai: B31-15B, B31-15C, B31-15D, B31-15E; Orientasi: Penggunaan hasil: Membuktikan irreps kompleks grup abelian finite berdimensi satu melalui komutasi aksi dan lemma Schur. Lanjutkan dengan gunakan Schur untuk menjelaskan mengapa representasi dua dimensi trivial⊕sign bukan irrep meskipun grupnya abelian.; Catatan: Kesimpulan satu dimensi dapat gagal atas field yang tidak tertutup aljabar.
+- **Keterkaitan:** Alat: B31-07B, B31-08B; Pemakai: B31-15B, B31-15C, B31-15D, B31-15E; Orientasi: Penggunaan hasil: Membuktikan irreps kompleks grup abelian finite berdimensi satu melalui komutasi aksi dan lemma Schur. Selanjutnya, gunakan Schur untuk menjelaskan mengapa representasi dua dimensi trivial⊕sign bukan irrep meskipun grupnya abelian; Catatan: Kesimpulan satu dimensi dapat gagal atas field yang tidak tertutup aljabar.
 
 </details>
 
@@ -1269,7 +1269,7 @@
 - **Rumus & prosedur:** 1) Set ρj(g)=ζj; relation gⁿ=1 terpenuhi. 2) Homomorphism memberiχj(g^a)=ζ^(ja), untuk j modulo n.
 - **Contoh & latihan:** Contoh: Untuk C4, karakter χ1 mempunyai nilai (1, i, −1, −i) pada 1, g, g², g³ dan menghormati relasi g⁴=1. Latihan: Tuliskan empat nilai χ2 dan tentukan kernel representasi satu dimensinya.
 - **Batas & asumsi:** Field C dan n≥1; urutan pangkat g^a ditetapkan sebelum menulis baris karakter.
-- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A; Pemakai: B31-15C, B31-15D, B31-15E, B31-18A, B31-18B, B31-18C, B31-18D, B31-18E; Orientasi: Penggunaan hasil: Menuliskan seluruh karakter grup siklik dari pilihan akar satuan dan menentukan kernel masing-masing. Lanjutkan dengan tuliskan empat nilai χ2 dan tentukan kernel representasi satu dimensinya.; Catatan: Akar satuan yang tidak primitif tidak menghasilkan semua karakter berbeda ketika indeks diulang modulo n.
+- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A; Pemakai: B31-15C, B31-15D, B31-15E, B31-18A, B31-18B, B31-18C, B31-18D, B31-18E; Orientasi: Penggunaan hasil: Menuliskan seluruh karakter grup siklik dari pilihan akar satuan dan menentukan kernel masing-masing. Selanjutnya, tuliskan empat nilai χ2 dan tentukan kernel representasi satu dimensinya; Catatan: Akar satuan yang tidak primitif tidak menghasilkan semua karakter berbeda ketika indeks diulang modulo n.
 
 </details>
 
@@ -1282,10 +1282,10 @@
 - **Tujuan:** Pembaca mampu membuktikan ortogonalitas karakter siklik dengan pemisahan rasio geometrik satu dan bukan satu.
 - **Poin bahasan:** • menghitung Σa ζ^((i−j)a); • nol bila i≠j; • memperoleh norm1
 - **Definisi & notasi:** Jumlah geometrik Σa=0..n−1 q^a bernilai nol ketika qⁿ=1 dan q≠1 karena dikalikan 1−q menghasilkan 1−qⁿ. Jika q=1, jumlahnya n. Notasi lokal: q=ζ^(i−j).
-- **Rumus & prosedur:** 1) Jika i≠j, q≠1 dan(1−q)Σa=0..n−1 q^a=1−qⁿ=0. 2) Maka sum0; jika i=j, sum n, memberi normalized inner productδij.
+- **Rumus & prosedur:** 1) Jika i≠j, q≠1 dan (1−q)Σa=0..n−1 q^a=1−qⁿ=0. 2) Maka sum0; jika i=j, sum n, memberi normalized inner productδij.
 - **Contoh & latihan:** Contoh: Pada C4, jumlah 1+i+i²+i³=0 membuktikan pasangan χ0, χ1 ortogonal setelah dibagi 4. Latihan: Hitung hasil kali dalam χ1 dengan χ3 memakai jumlah geometrik dan jelaskan mengapa hasilnya nol.
 - **Batas & asumsi:** q di C dan n finite; pembagian oleh 1−q hanya pada kasus q≠1.
-- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A, B31-15B; Pemakai: B31-15D; Orientasi: Penggunaan hasil: Membuktikan ortogonalitas karakter siklik dengan pemisahan rasio geometrik satu dan bukan satu. Lanjutkan dengan hitung hasil kali dalam χ1 dengan χ3 memakai jumlah geometrik dan jelaskan mengapa hasilnya nol.; Catatan: Membagi oleh 1−q ketika dua indeks karakter sama menghilangkan kasus diagonal.
+- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A, B31-15B; Pemakai: B31-15D; Orientasi: Penggunaan hasil: Membuktikan ortogonalitas karakter siklik dengan pemisahan rasio geometrik satu dan bukan satu. Selanjutnya, hitung hasil kali dalam χ1 dengan χ3 memakai jumlah geometrik dan jelaskan mengapa hasilnya nol; Catatan: Membagi oleh 1−q ketika dua indeks karakter sama menghilangkan kasus diagonal.
 
 </details>
 
@@ -1301,7 +1301,7 @@
 - **Rumus & prosedur:** 1) Maschke memberi decomposition irreps. 2) Tiap irrep line, memilih basis satu vector per line membuat semuaρg diagonal sekaligus.
 - **Contoh & latihan:** Contoh: Representasi C3 dengan aksi diag(1, ζ, ζ²) sudah terurai menjadi tiga garis eigen generator yang invariant terhadap seluruh pangkatnya. Latihan: Diberi matriks basis baru P invertibel, jelaskan cara memperoleh basis diagonal serentak untuk P⁻¹diag(1, ζ, ζ²)P.
 - **Batas & asumsi:** Grup finite abelian dan ruang kompleks finite-dimensional; satu basis digunakan untuk semua elemen grup.
-- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A, B31-15B, B31-15C; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Mengonstruksi basis diagonal serentak representasi kompleks grup abelian finite dari dekomposisi garis invariant. Lanjutkan dengan diberi matriks basis baru P invertibel, jelaskan cara memperoleh basis diagonal serentak untuk P⁻¹diag(1, ζ, ζ²)P.; Catatan: Mendiagonalkan setiap matriks dengan basis berbeda belum memberikan diagonalisasi serentak.
+- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A, B31-15B, B31-15C; Pemakai: —; Orientasi: Penggunaan hasil: Mengonstruksi basis diagonal serentak representasi kompleks grup abelian finite dari dekomposisi garis invariant. Selanjutnya, diberi matriks basis baru P invertibel, jelaskan cara memperoleh basis diagonal serentak untuk P⁻¹diag(1, ζ, ζ²)P; Catatan: Mendiagonalkan setiap matriks dengan basis berbeda belum memberikan diagonalisasi serentak.
 
 </details>
 
@@ -1317,7 +1317,7 @@
 - **Rumus & prosedur:** 1) Product valuesζ^(ia)ζ^(ja)=ζ^((i+j)a). 2) Inverse element givesζ^(−ia); indices tensor ditambah dan dual dinegasi modulo n.
 - **Contoh & latihan:** Contoh: Pada C5, χ2⊗χ4=χ1 karena 2+4≡1 mod 5, sedangkan dual χ2 adalah χ3 karena 2+3≡0. Latihan: Tentukan χ3⊗χ3 dan dual χ4, lalu periksa nilai kedua identitas pada generator g.
 - **Batas & asumsi:** Contoh n=5 di C; penambahan indeks dilakukan modulo 5, bukan sebagai dimensi representasi.
-- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A, B31-15B; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Menghitung operasi tensor dan dual karakter siklik melalui aritmetika indeks modulo orde grup. Lanjutkan dengan tentukan χ3⊗χ3 dan dual χ4, lalu periksa nilai kedua identitas pada generator g.; Catatan: Tensor dua garis tetap berdimensi satu walaupun indeks karakternya bertambah.
+- **Keterkaitan:** Alat: B31-07B, B31-08B, B31-15A, B31-15B; Pemakai: —; Orientasi: Penggunaan hasil: Menghitung operasi tensor dan dual karakter siklik melalui aritmetika indeks modulo orde grup. Selanjutnya, tentukan χ3⊗χ3 dan dual χ4, lalu periksa nilai kedua identitas pada generator g; Catatan: Tensor dua garis tetap berdimensi satu walaupun indeks karakternya bertambah.
 
 </details>
 
@@ -1388,7 +1388,7 @@
 - **Rumus & prosedur:** 1) Balanced relations hanya scalars sehingga eg⊗1 menjadi basis indexed G. 2) Left action permutes basis via g′g, tepat left regular module.
 - **Contoh & latihan:** Contoh: Induksi dari subgroup identitas ke C3 memberi basis 1⊗1, g⊗1, g²⊗1 dan aksi g memutar ketiga basis, yakni regular representation. Latihan: Tulis matriks aksi generator pada basis coset tersebut dan hitung trace-nya pada 1, g, g².
 - **Batas & asumsi:** G finite dan field C; subgroup identitas mempunyai index ∣G∣ sehingga dimensi induksi ∣G∣.
-- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: tidak dicatat; Orientasi: Penggunaan hasil: Membuktikan induksi trivial dari subgroup identitas sama dengan regular representation melalui isomorfisme basis. Lanjutkan dengan tulis matriks aksi generator pada basis coset tersebut dan hitung trace-nya pada 1, g, g².; Catatan: Induksi dari seluruh G ke dirinya bukan konstruksi regular kecuali modul awal memang regular.
+- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: —; Orientasi: Penggunaan hasil: Membuktikan induksi trivial dari subgroup identitas sama dengan regular representation melalui isomorfisme basis. Selanjutnya, tulis matriks aksi generator pada basis coset tersebut dan hitung trace-nya pada 1, g, g²; Catatan: Induksi dari seluruh G ke dirinya bukan konstruksi regular kecuali modul awal memang regular.
 
 </details>
 
@@ -1398,13 +1398,13 @@
 **Catatan:** Induced representation dibangun sebagai balanced tensor, bukan formula karakter tanpa ruang.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Map g⊗(k⊗w)↦gk⊗w menghormati kedua balancing relations” pada “Transitivity induction”.
-- **Poin bahasan:** • memetakan g⊗(k⊗w) ke gk⊗w untuk H≤K≤G; • memeriksa balancing; • membangun inverse
+- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Map g⊗ (k⊗w)↦gk⊗w menghormati kedua balancing relations” pada “Transitivity induction”.
+- **Poin bahasan:** • memetakan g⊗ (k⊗w) ke gk⊗w untuk H≤K≤G; • memeriksa balancing; • membangun inverse
 - **Definisi & notasi:** Notasi lokal: H≤K≤G.
-- **Rumus & prosedur:** 1) Map g⊗(k⊗w)↦gk⊗w menghormati kedua balancing relations. 2) Inverse g⊗w↦g⊗(1⊗w) mempunyai kedua compositions identity pada generators.
+- **Rumus & prosedur:** 1) Map g⊗ (k⊗w)↦gk⊗w menghormati kedua balancing relations. 2) Inverse g⊗w↦g⊗ (1⊗w) mempunyai kedua compositions identity pada generators.
 - **Contoh & latihan:** Dimension indices multiply, tetapi proof map tetap diperlukan.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Induksi melalui cosets; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
+- **Keterkaitan:** Alat: B29-03B, B31-03B, B31-16A, B31-16B, B31-16C; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Induksi melalui cosets; Catatan: Titik verifikasi Bab: Left action permutes basis via g′g, tepat left regular module.
 
 </details>
 
@@ -1441,7 +1441,7 @@
 - **Poin bahasan:** • dari f H-linear tetapkan F(g⊗w)=g f(w); • memeriksa balanced relation; • memperoleh G-linearity
 - **Definisi & notasi:** Notasi lokal: f:W→Res V H-linear.
 - **Rumus & prosedur:** 1) Tetapkan F(g⊗w)=g f(w); gh f(w)=g f(hw) membuktikan balanced relation. 2) Formula F(a g⊗w)=aF(g⊗w) memberi G-equivariance.
-- **Contoh & latihan:** F(gh⊗w)=gh f(w)=g f(hw). Restrict standard ke C2 menjadi eigenlines+1 dan−1. Reciprocity memberi multiplicity standard dalam Ind1 dan Indsign masing-masing1. Lengkapi dengan trivial/sign S3 untuk Ind1=1⊕W dan Indsign=sign⊕W.
+- **Contoh & latihan:** F(gh⊗w)=gh f(w)=g f(hw). Restrict standard ke C2 menjadi eigenlines+1 dan −1. Reciprocity memberi multiplicity standard dalam Ind1 dan Indsign masing-masing1. Lengkapi dengan trivial/sign S3 untuk Ind1=1⊕W dan Indsign=sign⊕W.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-10C, B31-16B, B31-17A; Pemakai: B31-17C, B31-17D, B31-17E; Orientasi: Pemeriksaan Bab pada B31-17E; Catatan: Titik verifikasi Bab: Reciprocity Hom menyamakannya dengan dim HomH(W, Res V), lalu ke inner product H.
 
@@ -1457,7 +1457,7 @@
 - **Poin bahasan:** • menghitung pada 1⊗w dan g⊗w; • memakai generators spanning; • memperoleh isomorphism ruang Hom
 - **Definisi & notasi:** Notasi lokal: Maps F↦f dan f↦F.
 - **Rumus & prosedur:** 1) Starting f, evaluation F(1⊗w)=f(w). 2) Starting F, G-linearity memberi gF(1⊗w)=F(g⊗w); generators span sehingga recovered F.
-- **Contoh & latihan:** Tidak sekadar equality dimensions. Restrict standard ke C2 menjadi eigenlines+1 dan−1. Reciprocity memberi multiplicity standard dalam Ind1 dan Indsign masing-masing1. Lengkapi dengan trivial/sign S3 untuk Ind1=1⊕W dan Indsign=sign⊕W.
+- **Contoh & latihan:** Tidak sekadar equality dimensions. Restrict standard ke C2 menjadi eigenlines+1 dan −1. Reciprocity memberi multiplicity standard dalam Ind1 dan Indsign masing-masing1. Lengkapi dengan trivial/sign S3 untuk Ind1=1⊕W dan Indsign=sign⊕W.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-10C, B31-16B, B31-17A, B31-17B; Pemakai: B31-17D, B31-17E; Orientasi: Pemeriksaan Bab pada B31-17E; Catatan: Titik verifikasi Bab: Reciprocity Hom menyamakannya dengan dim HomH(W, Res V), lalu ke inner product H.
 
@@ -1472,8 +1472,8 @@
 - **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Hom trace formula mengubah left member ke dim HomG(Ind W, V)” pada “Character reciprocity”.
 - **Poin bahasan:** • menerapkan Hom inner product formula; • memperoleh〈χIndW, χV〉G=〈χW, χResV〉H; • menulis bobot masing-masing
 - **Definisi & notasi:** Notasi lokal: 〈χIndW, χV〉G.
-- **Rumus & prosedur:** 1) Hom trace formula mengubah left member ke dim HomG(Ind W, V). 2) Reciprocity Hom menyamakannya dengan dim HomH(W, Res V), lalu ke inner product H.
-- **Contoh & latihan:** Ordinary complex representation saja. Restrict standard ke C2 menjadi eigenlines+1 dan−1. Reciprocity memberi multiplicity standard dalam Ind1 dan Indsign masing-masing1. Lengkapi dengan trivial/sign S3 untuk Ind1=1⊕W dan Indsign=sign⊕W.
+- **Rumus & prosedur:** 1) Nyatakan 〈χ_Ind W, χV〉G sebagai dim HomG(Ind_H^G W, V) melalui formula jejak ruang Hom, dengan representasi kompleks hingga dan bobot kelas yang benar. 2) Terapkan isomorfisme reciprocity HomG(Ind W, V)≅HomH(W, Res V), lalu formula jejak H memberi 〈χW, χ_Res V〉H sehingga kedua hasil kali dalam sama.
+- **Contoh & latihan:** Ordinary complex representation saja. Restrict standard ke C2 menjadi eigenlines+1 dan −1. Reciprocity memberi multiplicity standard dalam Ind1 dan Indsign masing-masing1. Lengkapi dengan trivial/sign S3 untuk Ind1=1⊕W dan Indsign=sign⊕W.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-10C, B31-16B, B31-17A, B31-17B, B31-17C; Pemakai: B31-17E; Orientasi: Pemeriksaan Bab pada B31-17E; Catatan: Titik verifikasi Bab: Reciprocity Hom menyamakannya dengan dim HomH(W, Res V), lalu ke inner product H.
 
@@ -1491,7 +1491,7 @@
 - **Rumus & prosedur:** 1) Restrict standard memakai S eigenvalues1, −1, sehingga Res W=1⊕εH. 2) Reciprocity memberi Ind1=1⊕W, IndεH=ε⊕W, dengan dimensions3.
 - **Contoh & latihan:** Contoh: Untuk H=〈(12)〉≤S3, restriksi standar ke H memuat eigenline tanda dan trivial sekali, sehingga Ind_H sign=sign⊕standar berdimensi 3. Latihan: Pakai reciprocity untuk menghitung multiplicity trivial S3 dalam Ind_H sign, lalu cocokkan jumlah dimensinya.
 - **Batas & asumsi:** H subgroup transposisi berorde 2 dan seluruh karakter ordinary kompleks; index S3:H=3.
-- **Keterkaitan:** Alat: B31-10C, B31-16B, B31-17A, B31-17B, B31-17C, B31-17D; Pemakai: B31-18A, B31-18B, B31-18C, B31-18D, B31-18E; Orientasi: Penggunaan hasil: Menghitung dekomposisi induksi tanda C2 ke S3 menggunakan Frobenius reciprocity. Lanjutkan dengan pakai reciprocity untuk menghitung multiplicity trivial S3 dalam Ind_H sign, lalu cocokkan jumlah dimensinya.; Catatan: Induksi tanda subgroup tidak sama dengan induksi trivial, meskipun keduanya berdimensi tiga.
+- **Keterkaitan:** Alat: B31-10C, B31-16B, B31-17A, B31-17B, B31-17C, B31-17D; Pemakai: B31-18A, B31-18B, B31-18C, B31-18D, B31-18E; Orientasi: Penggunaan hasil: Menghitung dekomposisi induksi tanda C2 ke S3 menggunakan Frobenius reciprocity. Selanjutnya, pakai reciprocity untuk menghitung multiplicity trivial S3 dalam Ind_H sign, lalu cocokkan jumlah dimensinya; Catatan: Induksi tanda subgroup tidak sama dengan induksi trivial, meskipun keduanya berdimensi tiga.
 
 </details>
 
@@ -1578,7 +1578,7 @@
 - **Rumus & prosedur:** 1) Hitung mj melalui inner products H. 2) Evaluasi identity character:dim V=Σmj dim Wj; noninteger/negative multiplicity membatalkan calon branching actual representation.
 - **Contoh & latihan:** Standard dim2 tetap2 pada semua restriction. Standard restricted C3 mempunyai eigenvaluesζ, ζ² dari R minimal polynomial X²+X+1. Sum dimensions1+1=2. Restricted sign S3 ke A3 trivial, memperlihatkan restriction dapat menambah kernel relatif subgroup.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B31-14B, B31-15B, B31-17E, B31-18A, B31-18B, B31-18C, B31-18D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Restriksi dan branching S3; Catatan: Titik verifikasi Bab: Linear extension mengidentifikasi Ind_H1 dengan permutation module C³.
+- **Keterkaitan:** Alat: B31-14B, B31-15B, B31-17E, B31-18A, B31-18B, B31-18C, B31-18D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Restriksi dan branching S3; Catatan: Titik verifikasi Bab: Linear extension mengidentifikasi Ind_H1 dengan permutation module C³.
 
 </details>
 
@@ -1627,10 +1627,10 @@
 **Catatan:** Projector dihitung dari averaging dan orthogonality, bukan perintah software.
 
 **Brief:**
-- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Setiap ei ej danΣei acts menurut scalarsδij dan 1 pada semua regular blocks” pada “Resolusi identitas projector”.
+- **Tujuan:** Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Setiap ei ej dan Σei acts menurut scalarsδij dan 1 pada semua regular blocks” pada “Resolusi identitas projector”.
 - **Poin bahasan:** • semua irreps exhausted; • Σi ei acts identity pada regular; • memperoleh Σei=1
 - **Definisi & notasi:** Notasi lokal: Regular module faithful.
-- **Rumus & prosedur:** 1) Setiap ei ej danΣei acts menurut scalarsδij dan 1 pada semua regular blocks. 2) Faithfulness left multiplication memberi ei ej=δij ei, Σei=1 dalam algebra.
+- **Rumus & prosedur:** 1) Setiap ei ej dan Σei acts menurut scalarsδij dan 1 pada semua regular blocks. 2) Faithfulness left multiplication memberi ei ej=δij ei, Σei=1 dalam algebra.
 - **Contoh & latihan:** PiPj=δijPi dan image type i. Trivial central idempotent e1=(1/6)Σg g memberi all-ones/3 pada permutation C³. Rank1 adalah multiplicity trivial karena degree1. Standard projector I−e1 rank2, tetapi multiplicity standard1 karena degree2.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
 - **Keterkaitan:** Alat: B31-11A, B31-13B, B31-19A, B31-19B; Pemakai: B31-19D, B31-19E; Orientasi: Pemeriksaan Bab pada B31-19E; Catatan: Titik verifikasi Bab: Image fixed V^G / pada permutation3 S3, Ev=(Σvi/3)(1, 1, 1), matrix all-ones/3.
@@ -1752,7 +1752,7 @@
 - **Rumus & prosedur:** 1) Pisahkan equations ρ(gh)=ρgρh dariρ[x, y]=[ρx, ρy]. 2) Jelaskan bahwa class functions dan average finite G menjadi alat decomposition di sini, sedangkan Lie brackets tetap Buku30.
 - **Contoh & latihan:** Tidak mengulang construction quotient group atau algebraic Lie theory.
 - **Batas & asumsi:** G finite; representasi finite-dimensional atas C; dual grup memakai inverse, bukan minus aksi Lie.
-- **Keterkaitan:** Alat: B31-14C, B31-19E, B31-20A, B31-20B, B31-20C, B31-20D; Pemakai: tidak dicatat; Orientasi: Integrasi hasil dan batas Bab: Dossier representasi finite; Catatan: Titik verifikasi Bab: Complement invariant ke line e1 membutuhkan nonzero fixed vector lain, tidak ada / hipotesis nonmodular gagal.
+- **Keterkaitan:** Alat: B31-14C, B31-19E, B31-20A, B31-20B, B31-20C, B31-20D; Pemakai: —; Orientasi: Integrasi hasil dan batas Bab: Dossier representasi finite; Catatan: Titik verifikasi Bab: Complement invariant ke line e1 membutuhkan nonzero fixed vector lain, tidak ada / hipotesis nonmodular gagal.
 
 </details>
 
