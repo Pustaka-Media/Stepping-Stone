@@ -1,0 +1,81 @@
+{
+  "status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "audit_status": "BELUM_LULUS",
+  "phase": "R12_B31_33_EXECUTOR_LOCAL",
+  "generator": "bangun_perbaikan_r12_b31_33.py",
+  "generator_sha256": "93e73f903ee5b0d34f566fe2fc05020e880dc6bc55f84837bd7d7d06e87381a5",
+  "input_snapshot": "9cc245e749fa85ff366250105fbb23fde7718922",
+  "target_hashes": {
+    "29": "6547cd45aae440c31767eaf1399e1ced0d1573fa6eb3fcba31df3afd34cd5beb",
+    "30": "68f646b7890d7d5fcede0f76f805c3fe1d77d92329a777cac4ade079a33c07ab",
+    "31": "2857912d364f149068b0a865e4c1eb559a1da73d78dc28f75bb58445dfad35b1",
+    "32": "9fcf6e1febae1e338f7a33e7a0886b41a590cf6ea67c101f0856bc6318245a65",
+    "33": "b2e66924ecd977346df804655d101c25aa3197d454a52c27d0ebf63f821e6594"
+  },
+  "books": {
+    "29": {
+      "briefs": 91,
+      "chapters": 18
+    },
+    "30": {
+      "briefs": 96,
+      "chapters": 19
+    },
+    "31": {
+      "briefs": 101,
+      "chapters": 20
+    },
+    "32": {
+      "briefs": 106,
+      "chapters": 21
+    },
+    "33": {
+      "briefs": 111,
+      "chapters": 22
+    }
+  },
+  "briefs": 505,
+  "authored_units": 505,
+  "new_authoring_units": 318,
+  "mandate_completed": false,
+  "findings_closed_by_executor": [],
+  "t3_text_bound_cases": 187,
+  "t3_legacy_unbound_cases": 745,
+  "t2_reviewed_candidates": 1515,
+  "t2_unreviewed_candidates": 0,
+  "t2_retained_edges": 860,
+  "t2_removed_edges": 655,
+  "t2_added_edges": 0,
+  "t2_status": "EXECUTOR_REVIEWED_PENDING_INDEPENDENT_AUDIT",
+  "t3_status": "PARTIAL_LEGACY_CASES_REMAIN_UNBOUND",
+  "t5_status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "t9_status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "protected_book28_sha256": "3619e762cd6eb15386bb65f2318c29cce2bb9c874c8b21e387eb582d60cd7cdd",
+  "full_brief_units": 505,
+  "authored_brief_fields": [
+    "Tujuan",
+    "Poin bahasan",
+    "Definisi & notasi",
+    "Rumus & prosedur",
+    "Contoh & latihan",
+    "Batas & asumsi",
+    "Keterkaitan"
+  ],
+  "minimum_discussion_points_per_unit": 3,
+  "procedure_steps": 1010,
+  "procedure_all_over_90": true,
+  "procedure_all_symbolic": true,
+  "unique_procedure_steps": 1010,
+  "orientation_unique_units": 505,
+  "subchapter_notes_unique_units": 505,
+  "link_notes_unique": 505,
+  "registry_total": 932,
+  "registry_all_actual_expected": true,
+  "text_bound_cases": 187,
+  "legacy_unbound_cases": 745,
+  "t1_status": "PASS_LOKAL_STRUKTURAL; MUTU_SEMANTIK_MENUNGGU_AUDIT",
+  "t4_status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "t6_status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "t7_status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "t8_status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN"
+}

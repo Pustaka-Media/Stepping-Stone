@@ -1,0 +1,279 @@
+{
+  "phase": "PEMBANGUNAN_BUKU29_33",
+  "baseline_commit": "566f37591e9c1fab7e333119f3db7fc337e51127",
+  "acquisition": "gh api contents,pin immutable,decode base64 atau Accept application/vnd.github.raw+json jika content kosong;SHA256 diverifikasi sebelum authoring.",
+  "sources": [
+    {
+      "id": "R06-S03",
+      "karya": "The Stacks Project — Tensor products",
+      "jenis": "Buku/referensi matematika",
+      "url": "https://github.com/stacks/stacks-project/blob/a04446e57ec1fbc252a871afcec7752fb2807b14/algebra.tex",
+      "jalur_akses": "https://api.github.com/repos/stacks/stacks-project/contents/algebra.tex?ref=a04446e57ec1fbc252a871afcec7752fb2807b14",
+      "commit_sumber": "a04446e57ec1fbc252a871afcec7752fb2807b14",
+      "sha256": "fa8bb92e58a4f78a2bd01b3b6a4a87de0a0d279f5dd90641b574dd5fbfffa4f3",
+      "read_this_phase": "lemma-tensor-product: statement,konstruksi dan proof uniqueness dibaca ulang; lemma-flip-tensor-product dan lemma-multilinear statement/proof Omitted dibaca. Bukan seluruh algebra.tex.",
+      "execution": false,
+      "used_by_chapters": [
+        "B29-03",
+        "B29-04",
+        "B29-07"
+      ]
+    },
+    {
+      "id": "R06-S04",
+      "karya": "SageMath — ExteriorAlgebra",
+      "jenis": "Dokumentasi upstream perangkat lunak; bukan pengganti bukti",
+      "url": "https://github.com/sagemath/sage/blob/93682d1f51a6a0568dae1f75e25bd05e4af02dff/src/sage/algebras/clifford_algebra.py",
+      "jalur_akses": "https://api.github.com/repos/sagemath/sage/contents/src/sage/algebras/clifford_algebra.py?ref=93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "commit_sumber": "93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "sha256": "476b9aeef8ccc2e75b9caf186025f7dc511112e98bb3f0a19dd6bc8abd4e2417",
+      "read_this_phase": "Docstring class ExteriorAlgebra:quotient square,basis subsets,rank2^n dan grading. Implementasi Clifford/Hopf tidak dibaca/dipakai.",
+      "execution": false,
+      "used_by_chapters": [
+        "B29-13",
+        "B29-14"
+      ]
+    },
+    {
+      "id": "R06-S05",
+      "karya": "SageMath — LieAlgebras",
+      "jenis": "Dokumentasi upstream perangkat lunak; bukan pengganti bukti",
+      "url": "https://github.com/sagemath/sage/blob/93682d1f51a6a0568dae1f75e25bd05e4af02dff/src/sage/categories/lie_algebras.py",
+      "jalur_akses": "https://api.github.com/repos/sagemath/sage/contents/src/sage/categories/lie_algebras.py?ref=93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "commit_sumber": "93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "sha256": "0fe657da0245ef04a37fa3e42a50083f38b7c6419d0574dd357c07937147eb3f",
+      "read_this_phase": "Docstring LieAlgebras contoh dan _test_jacobi_identity sampling warning. Bukan sumber proof umum Jacobi atau teori representation.",
+      "execution": false,
+      "used_by_chapters": [
+        "B30-02"
+      ]
+    },
+    {
+      "id": "R06-S06",
+      "karya": "SageMath — representations",
+      "jenis": "Dokumentasi upstream perangkat lunak; bukan pengganti bukti",
+      "url": "https://github.com/sagemath/sage/blob/93682d1f51a6a0568dae1f75e25bd05e4af02dff/src/sage/modules/with_basis/representation.py",
+      "jalur_akses": "https://api.github.com/repos/sagemath/sage/contents/src/sage/modules/with_basis/representation.py?ref=93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "commit_sumber": "93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "sha256": "58e2453373919b761458fd99ff81ef6d51220653d1b4b1cbc744e7bf8c40b76c",
+      "read_this_phase": "Docstrings character() dan invariant_module():examples/conventions,tidak theorem Maschke/Schur/orthogonality. Implementasi tidak diaudit.",
+      "execution": false,
+      "used_by_chapters": [
+        "B31-03",
+        "B31-09"
+      ]
+    },
+    {
+      "id": "R06-S07",
+      "karya": "GAP — character tables",
+      "jenis": "Dokumentasi upstream perangkat lunak; bukan pengganti bukti",
+      "url": "https://github.com/gap-system/gap/blob/06ae44cb6f9d4586d27635ac4b60933eeb1d6756/doc/ref/ctbl.xml",
+      "jalur_akses": "https://api.github.com/repos/gap-system/gap/contents/doc/ref/ctbl.xml?ref=06ae44cb6f9d4586d27635ac4b60933eeb1d6756",
+      "commit_sumber": "06ae44cb6f9d4586d27635ac4b60933eeb1d6756",
+      "sha256": "a78e20b464aff29fa0295213660a16b3d341fedfff9dd5881047dfc217d4aad3",
+      "read_this_phase": "ctbl.xml168–190:conventions identity class first,trivial character tidak harus first irrep. Tidak menelusuri includes atau menjalankan GAP.",
+      "execution": false,
+      "used_by_chapters": [
+        "B31-09",
+        "B31-14"
+      ]
+    },
+    {
+      "id": "R06-S08",
+      "karya": "Judson — Boolean algebras/lattices",
+      "jenis": "Buku/referensi matematika",
+      "url": "https://github.com/twjudson/aata/blob/3069910e3ded72ff5e18837a97a0e810c92790e2/src/boolean.xml",
+      "jalur_akses": "https://api.github.com/repos/twjudson/aata/contents/src/boolean.xml?ref=3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "commit_sumber": "3069910e3ded72ff5e18837a97a0e810c92790e2",
+      "sha256": "daee268abfea23ff73f8fc3a274f12337c11985d75e612872f04d0d9c8c7c413",
+      "read_this_phase": "XML nodes boolean-theorem-partial-order,boolean-theorem-distributive-lattice,boolean-lemma-partial-order-equivalence,lemma-atoms,boolean-theorem-classification-boolean-algebra termasuk proof yang tampil. Bukti greatest-lower source exercise dan residual atom dilengkapi lokal.",
+      "execution": false,
+      "used_by_chapters": [
+        "B32-01",
+        "B32-02",
+        "B32-03",
+        "B32-04",
+        "B32-11",
+        "B32-12",
+        "B33-03",
+        "B33-04",
+        "B33-12"
+      ]
+    },
+    {
+      "id": "R06-S09",
+      "karya": "SageMath — finite lattices",
+      "jenis": "Dokumentasi upstream perangkat lunak; bukan pengganti bukti",
+      "url": "https://github.com/sagemath/sage/blob/93682d1f51a6a0568dae1f75e25bd05e4af02dff/src/sage/combinat/posets/lattices.py",
+      "jalur_akses": "https://api.github.com/repos/sagemath/sage/contents/src/sage/combinat/posets/lattices.py?ref=93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "commit_sumber": "93682d1f51a6a0568dae1f75e25bd05e4af02dff",
+      "sha256": "105c6740f153cc24a581308bf11a33ed56459af5513473f035a7ec0658b64dcc",
+      "read_this_phase": "Docstrings is_distributive(certificate),is_complemented(certificate):definition dan witness examples. Bukan seluruh algorithm/classification lattice.",
+      "execution": false,
+      "used_by_chapters": [
+        "B33-12",
+        "B33-14"
+      ]
+    },
+    {
+      "id": "R06C-S10",
+      "karya": "mathlib4 — RepresentationTheory/Maschke.lean",
+      "jenis": "Formalisasi pembanding,tidak dijalankan sebagai verifier",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/4dc3912c3394dbf46f97c6fe75494ae9197b230f/Mathlib/RepresentationTheory/Maschke.lean",
+      "jalur_akses": "https://api.github.com/repos/leanprover-community/mathlib4/contents/Mathlib/RepresentationTheory/Maschke.lean?ref=4dc3912c3394dbf46f97c6fe75494ae9197b230f",
+      "commit_sumber": "4dc3912c3394dbf46f97c6fe75494ae9197b230f",
+      "sha256": "c8600c361c3765a98038c0d4ed8e9a589b1f9cdeb1757477be94c33eb021d24c",
+      "read_this_phase": "File statement/conjugate,sumOfConjugatesEquivariant,equivariantProjection_condition,exists_leftInverse_of_injective,exists_isCompl dan semisimple instance. Imported modules/helper basis machinery tidak dibaca penuh.",
+      "execution": false,
+      "used_by_chapters": [
+        "B31-06",
+        "B31-07"
+      ]
+    },
+    {
+      "id": "R06C-S11",
+      "karya": "mathlib4 — RepresentationTheory/Character.lean",
+      "jenis": "Formalisasi pembanding,tidak dijalankan sebagai verifier",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/4dc3912c3394dbf46f97c6fe75494ae9197b230f/Mathlib/RepresentationTheory/Character.lean",
+      "jalur_akses": "https://api.github.com/repos/leanprover-community/mathlib4/contents/Mathlib/RepresentationTheory/Character.lean?ref=4dc3912c3394dbf46f97c6fe75494ae9197b230f",
+      "commit_sumber": "4dc3912c3394dbf46f97c6fe75494ae9197b230f",
+      "sha256": "b08ba91df4c4590d3cd1248e9e66ea4317c85c0cd0f2865d31a43895e21f696a",
+      "read_this_phase": "Lines40–158:character,char_tensor,char_iso,char_conj,char_dual,char_linHom,average trace/Hom formula,char_orthonormal proof yang tampil. Imports Schur/invariants/trace helper tidak diurai;bagian FDRep setelah158 hanya index grep,bukan dibaca bukti.",
+      "execution": false,
+      "used_by_chapters": [
+        "B31-09",
+        "B31-10",
+        "B31-11"
+      ]
+    },
+    {
+      "id": "R06C-S12",
+      "karya": "mathlib4 — Algebra/Lie/Basic.lean",
+      "jenis": "Formalisasi pembanding,tidak dijalankan sebagai verifier",
+      "url": "https://github.com/leanprover-community/mathlib4/blob/4dc3912c3394dbf46f97c6fe75494ae9197b230f/Mathlib/Algebra/Lie/Basic.lean",
+      "jalur_akses": "https://api.github.com/repos/leanprover-community/mathlib4/contents/Mathlib/Algebra/Lie/Basic.lean?ref=4dc3912c3394dbf46f97c6fe75494ae9197b230f",
+      "commit_sumber": "4dc3912c3394dbf46f97c6fe75494ae9197b230f",
+      "sha256": "5796f05e61653ca6850829dcf864fce67ccd06ddac5fbd36b8643dfc0a437282",
+      "read_this_phase": "Lines1–160 definitions LieRing/LieAlgebra/LieModule;166–275 lie_skew,lie_lie,lie_jacobi dan Hom Lie action yang tampil. Tidak seluruh Lie theory atau file imports.",
+      "execution": false,
+      "used_by_chapters": [
+        "B30-01",
+        "B30-07",
+        "B30-14",
+        "B30-15",
+        "B30-16"
+      ]
+    }
+  ],
+  "independence": "Berkas satu proyek bukan independent triangulation;software docs bukan pengganti buku/proof. Stacks/Judson dipakai selektif,mathlib sebagai formal statement/proof pembanding dengan imported helpers tidak diaudit.",
+  "local_proofs": "penutupan_celah_bukti_r06_29_33.md §2–6: exterior subset basis,Lie examples/poly irreducibility,Schur/completeness/induction,Boolean residual atom/quotient/ring,finite Birkhoff,closure/adjunction/Tarski. Jangan mengatribusi seluruhnya ke sumber yang dibaca.",
+  "source_corrections": [
+    "Stacks uniqueness compositions j′j pada T,jj′ pada T′; proof flip/multilinear Omitted dilengkapi lokal.",
+    "Judson classification join line memakai semua joins;bukan meet salah ketik.",
+    "Lemma atoms needs residual b∧s′ untuk existence atom pembeda.",
+    "GAP row order bukan mathematical label tetap."
+  ],
+  "target_hashes": {
+    "29": "6547cd45aae440c31767eaf1399e1ced0d1573fa6eb3fcba31df3afd34cd5beb",
+    "30": "68f646b7890d7d5fcede0f76f805c3fe1d77d92329a777cac4ade079a33c07ab",
+    "31": "2857912d364f149068b0a865e4c1eb559a1da73d78dc28f75bb58445dfad35b1",
+    "32": "9fcf6e1febae1e338f7a33e7a0886b41a590cf6ea67c101f0856bc6318245a65",
+    "33": "b2e66924ecd977346df804655d101c25aa3197d454a52c27d0ebf63f821e6594"
+  },
+  "cards_hashes": {
+    "29": "afc34c68786e5aed65bd2bebcbde16168d04f8249f1de2e348edc6efa4a3d6f3",
+    "30": "f7da3e1bde8837930c0ac8a3112cb8eceabdf1ad85e3571d2a38e676e8387db2",
+    "31": "a900dfb3ea8fdd563545223510c5adebd9f22b635cdacd9fc6d210073e6ff1b8",
+    "32": "d677dc7f280ee7a426881ffa36f6e4f59ff81d2fadfeccf1db2bb38737beb108",
+    "33": "71d1b5f27bf9bff0e8aae592fd770b778e89497726a622d834a3fc4884e2e85b"
+  },
+  "software": {
+    "Python_exact": true,
+    "Sage": false,
+    "GAP": false,
+    "Lean": false
+  },
+  "historic_research_not_overwritten": true,
+  "repair_cards_hashes": {
+    "cards_authoring_r09.json": "3fb967b5b9dbd29e7e1113e7e6f773b6e4414ec1197059ad9ab200344d22c5a7",
+    "cards_prosedur_r09.txt": "1f389697766a5ff0da8c4028d3dca2f406b4e7170daed2d70a561c4b904eb111",
+    "cards_authoring_b30_r11.json": "5e10a0b49839fd592d75810decba0445e064b5ff54a2900faab7895d1c8e5c52"
+  },
+  "repair_phase": "R12_B31_33_EXECUTOR_LOCAL",
+  "historical_snapshot": "riwayat_artefak_r06_sebelum_r07.json",
+  "generator_sha256": "93e73f903ee5b0d34f566fe2fc05020e880dc6bc55f84837bd7d7d06e87381a5",
+  "input_snapshot": "9cc245e749fa85ff366250105fbb23fde7718922",
+  "audit_reference_commit": "6dbec1258c4a736df294b250c1fde254dca54722",
+  "verification_phases": [
+    {
+      "phase": "INPUT_R07_IMMUTABLE",
+      "commit": "1100d555657b3988b5fde0e9a150253d5bf1658f",
+      "artifacts": {
+        "sumber_pembangunan_r06_29_33.json": "3c11958818934f4847d2fa343c6a37f6537b5649d5d9e11c3f9aef2b03d0d3e6",
+        "review_authoring_r06_29_33.json": "8f440d4fc26dd0c671383d9de4701f98da3e4a5c5a40515c2745710f6c4c50af",
+        "hasil_pembangunan_r06_29_33.json": "dfdc9e79e554652596b55c91aa829b438f029ed90bc77251dc9412a2642bc1bd"
+      }
+    },
+    {
+      "phase": "R08_EXECUTOR_PARSIAL",
+      "mathematical_source_downloads": false,
+      "software_execution": "Python exact fixture only, no Sage/GAP/Lean",
+      "content_support": "Local authored examples; inherited source ledger records selective historical reading only."
+    },
+    {
+      "phase": "R09_PARSIAL",
+      "input_commit": "efbf240fc3694f99fb8854a9651c4bc2df35ecca",
+      "historical_input_sha256": "f77a87823e577004db16a95ef14d2762872a4c1ac65f1666176042c144f70cb0",
+      "new_mathematical_source_downloads": false,
+      "limitations": "No completed graph review; only incremental authoring and selected new numeric tests."
+    },
+    {
+      "phase": "R10_B29_PAKET",
+      "input_commit": "540b66053f20746262481ec8cc31ec9ae3e13652",
+      "new_mathematical_source_downloads": false,
+      "limitations": "Only B29 authoring and partial graph review; no new sources and books30-33 remain incomplete."
+    },
+    {
+      "phase": "R11_B30_PAKET",
+      "input_snapshot": "9cc245e749fa85ff366250105fbb23fde7718922",
+      "generator_sha256": "7cd326ed227c7f2c9759799b4e0a0345dc34a7e6d07f25a656ebc414ac78e56a",
+      "target_hashes": {
+        "29": "0c79655a9ebc0344d16218e881a1b7ad81d5d3acd71858be7a4e81b47d4e569a",
+        "30": "1646b16d57e3ec40c1517f39e82575fc46ab17222baea300f48618fbc0abb98c",
+        "31": "988ef05e706223741d95a8bfe0828064efe39aeac1395afd59c7eedebf8cea05",
+        "32": "2e270c3d3d2b122de3e409de9aab0fa91c972e698ef4935cb4f69b35b6ef36ae",
+        "33": "83e0709e9d08de79ed58650f073048645fc841aa70202fac030d358af2782340"
+      },
+      "audit_status": "BELUM_LULUS_MENUNGGU_AUDIT_INDEPENDEN_R11"
+    },
+    {
+      "phase": "R12_B31_33_EXECUTOR_LOCAL",
+      "input_snapshot": "9cc245e749fa85ff366250105fbb23fde7718922",
+      "generator_sha256": "93e73f903ee5b0d34f566fe2fc05020e880dc6bc55f84837bd7d7d06e87381a5",
+      "target_hashes": {
+        "29": "6547cd45aae440c31767eaf1399e1ced0d1573fa6eb3fcba31df3afd34cd5beb",
+        "30": "68f646b7890d7d5fcede0f76f805c3fe1d77d92329a777cac4ade079a33c07ab",
+        "31": "2857912d364f149068b0a865e4c1eb559a1da73d78dc28f75bb58445dfad35b1",
+        "32": "9fcf6e1febae1e338f7a33e7a0886b41a590cf6ea67c101f0856bc6318245a65",
+        "33": "b2e66924ecd977346df804655d101c25aa3197d454a52c27d0ebf63f821e6594"
+      },
+      "new_mathematical_sources": [],
+      "audit_status": "BELUM_LULUS_MENUNGGU_AUDIT_INDEPENDEN"
+    }
+  ],
+  "new_mathematical_sources": [],
+  "authoring_cards_sha256": {
+    "cards_buku_31.txt": "a900dfb3ea8fdd563545223510c5adebd9f22b635cdacd9fc6d210073e6ff1b8",
+    "cards_buku_32.txt": "d677dc7f280ee7a426881ffa36f6e4f59ff81d2fadfeccf1db2bb38737beb108",
+    "cards_buku_33.txt": "71d1b5f27bf9bff0e8aae592fd770b778e89497726a622d834a3fc4884e2e85b"
+  },
+  "procedure_cards_sha256": {
+    "cards_r07_operasional_31.txt": "c0814d509e610951a141cb7a1f76203845abee03c581d9e5c87741c1a6b642f4",
+    "cards_r07_operasional_32.txt": "d7d2ee3f35aa942ce997f264b6ec4937ff5338a2ebd4c78584becadaf315e6cc",
+    "cards_r07_operasional_33.txt": "0ca74bd8e2c5c5333fec72095357a3c999d480ee6cc605af1e4f58216e1fdf43"
+  },
+  "dependency_cards_sha256": {
+    "cards_r07_dependensi.txt": "067865df80cfcaaf709eb18fed60a1cb29c9630ba81b4d31ff96830b926f351f",
+    "cards_r07_pemakai_lintas_bab.txt": "9c9d0e9e196868954a64e55fb7ebb7df06ea76582c0d2602d1c9660d1b2d9f48"
+  }
+}
