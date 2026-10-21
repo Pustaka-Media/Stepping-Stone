@@ -97,6 +97,16 @@ def specs():
     return ss
 
 
+def graph_candidate(ss):
+    graph = old.check(ss)
+    graph.update(role='Legacy candidate edges, NOT a verified prerequisite graph. Orientasi is learning guidance, not additional prerequisite edges.',
+                 edge_classification='UNREVIEWED_LEGACY_CANDIDATES',
+                 verified_prerequisite_edge_count=None,
+                 reading_order_review_status='NOT_COMPLETED',
+                 unreviewed_legacy_edge_count=len(graph['edges']))
+    return graph
+
+
 def outputs(ss):
     paths = [ROOT / s['target'] for s in ss]
     paths += [D / f'{kind}_buku_{n}_r08.json' for n in BOOKS for kind in ('spec', 'export')]
@@ -109,7 +119,7 @@ def outputs(ss):
 def build():
     old.protected()
     ss = specs()
-    graph = old.check(ss)
+    graph = graph_candidate(ss)
     for s in ss:
         for kind in ('spec', 'export'):
             dump(D / f'{kind}_buku_{s["number"]}_r08.json', s)
@@ -164,7 +174,7 @@ def build():
 def validate():
     ss = specs()
     old.protected()
-    graph = old.check(ss)
+    graph = graph_candidate(ss)
     for s in ss:
         assert (ROOT / s['target']).read_text() == old.render(s)
         for kind in ('spec', 'export'):

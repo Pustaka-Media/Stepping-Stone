@@ -200,7 +200,7 @@
   },
   "repair_phase": "R08_EXECUTOR_PARSIAL_BELUM_AUDIT",
   "historical_snapshot": "riwayat_artefak_r06_sebelum_r07.json",
-  "generator_sha256": "006dd4bae7a64acabc326e9aa70b7e63eea45f1cb8a3335a649569da89fc01b9",
+  "generator_sha256": "edb8f72639869c1e507cab74018289381f679ade2c5041ac5354c7c85ae857cf",
   "input_snapshot": "1100d555657b3988b5fde0e9a150253d5bf1658f",
   "audit_reference_commit": "347ee5fb8b69f36a1e1d30ffb61eb5e555f4cbfc",
   "verification_phases": [

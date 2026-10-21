@@ -6796,5 +6796,9 @@
   ],
   "missing_backlinks": 0,
   "forward_tools": 0,
-  "role": "Bekal Bab authored dan dependencies intraBab kritis;bukan graf lengkap/minimal semua lemma."
+  "role": "Legacy candidate edges, NOT a verified prerequisite graph. Orientasi is learning guidance, not additional prerequisite edges.",
+  "edge_classification": "UNREVIEWED_LEGACY_CANDIDATES",
+  "verified_prerequisite_edge_count": null,
+  "reading_order_review_status": "NOT_COMPLETED",
+  "unreviewed_legacy_edge_count": 1698
 }
