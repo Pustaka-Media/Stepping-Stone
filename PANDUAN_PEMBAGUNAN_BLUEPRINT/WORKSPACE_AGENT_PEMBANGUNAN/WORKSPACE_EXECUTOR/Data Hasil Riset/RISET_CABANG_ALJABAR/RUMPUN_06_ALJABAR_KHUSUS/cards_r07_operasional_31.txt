@@ -1,0 +1,101 @@
+ρ:G→GL(V) :: 1) Ujiρ1=I danρ(gh)=ρgρh pada presentation generators/relations. 2) Substitusi h=g⁻¹ memberiρ(g⁻¹)=ρg⁻¹,jadi aksi setiap elemen invertible.
+P basis-change invertible :: 1) Coordinates baru vnew=P⁻¹vold. 2) Image baru P⁻¹ρgPvnew menunjukkan conjugation satu P yang sama bagi seluruh g.
+kerρ={g:ρg=I} :: 1) Cari seluruh g yang bertindak identity. 2) Pada sign S3,kernel adalah permutations genap A3; karena bukan{1},representation tidak faithful.
+ex basis indexed finite G-set X :: 1) Tetapkanρg ex=e_gx. 2) ρgρh ex=e_(gh)x membuktikan group law pada basis,sehingga pada seluruh span.
+ρ1=I versusρLie(0)=0 :: 1) Uji map pada identity group dan zero vector Lie algebra. 2) Zero operator tidak dapat image1 pada V≠0,tetapi trivial Lie action mengirim semua x ke0.
+Tρs=σsT pada generators s :: 1) Equality ini juga memberi Tρ(s⁻¹)=σ(s⁻¹)T. 2) Induksi panjang word memberi equivariance seluruh g; entries T diperoleh dari sistem linear ini.
+T:V→W equivariant :: 1) Jika Tv=0,maka Tρgv=σgTv=0. 2) Jika w=Tv,makaσgw=Tρgv∈Im T; kernel dan image invariant.
+T bijective equivariant :: 1) Dari Tρg=σgT,kalikan kiri/kanan T⁻¹ untukρgT⁻¹=T⁻¹σg. 2) Inverse juga equivariant,sehingga equivalence membutuhkan satu simultaneous intertwiner.
+ρ⊕σ pada V⊕W :: 1) Susun blocks diag(ρg,σg). 2) Block multiplication menjaga gh,dan projections/inclusions commute dengan tiap block,sehingga summands invariant.
+EndG(V)={T:Tρg=ρgT} :: 1) Untuk T,U commuting denganρg,hitung(TU)ρg=TρgU=ρgTU. 2) Linearity serupa memberi closure sum/scalar dan identity ada,sehingga algebra.
+W=span(wi)⊆V :: 1) Hitungρs(wi) untuk setiap generating s dan inverse. 2) Jika semua masuk W,word products menjaga W dan action restriction menjadi representation.
+q:V→V/W :: 1) Wakil v+w menghasilkan differenceρgw∈W,sehingga quotient action bebas wakil. 2) qρgρh=qρgh menurunkan group law.
+W,U invariant :: 1) ρg(w+u)=ρgw+ρgu∈W+U. 2) Untuk v∈W∩U,ρgv berada keduanya; inverse g memberi equality subspaces.
+G=C2,k=F2,J=[[1,1],[0,1]] :: 1) J²=I dan fixed vectors memenuhi y=0. 2) Complement span e1 harus invariant line lain,tetapi setiap invariant line F2 fixed dan hanya line e1 tersedia. :: Field F2; characteristic membagi order C2,tidak mengklaim Maschke.
+W sign line di S3 :: 1) Transposition mengalikan semua vectors W dengan−1,sehinggaρgW=W. 2) Untuk w≠0,ρg w≠w; invariance set bukan pointwise fixing.
+ρ*(g)φ=φ∘ρ(g⁻¹) :: 1) Evaluasiρ*(g)ρ*(h)φ pada v menjadiφ(ρ(h⁻¹)ρ(g⁻¹)v). 2) Product samaρ((gh)⁻¹),jadi dual group law benar.
+ev:V*×V→C :: 1) Evaluate ev(ρ*gφ,ρgv)=φ(ρ(g⁻¹)ρgv). 2) Product operators identity,maka pairing invariant bernilaiφ(v).
+〈v,w〉G=Σg〈ρgv,ρgw〉0/∣G∣ :: 1) Reindex g↦gh untuk membuktikan invariance terhadap h. 2) Untuk v≠0,setiapρgv≠0 sehingga positive sum tetap strict positive.
+g order m, A=ρg :: 1) A^m=I membuat minimal polynomial membagi X^m−1,squarefree atas C. 2) Eigenvalues roots unity mempunyai modulus1; trace inverse adalah conjugate trace.
+W⊥ relatif invariant inner product :: 1) Untuk v∈W⊥,w∈W,hitung〈ρgv,w〉=〈v,ρ(g⁻¹)w〉. 2) Right member0 karena W invariant,jadi W⊥ invariant complement.
+Tg=ρg⊗σg pada V⊗W :: 1) Product TgTh=(ρgρh)⊗(σgσh). 2) Homomorphism laws faktor memberi Tgh dan T1=I,sehingga tensor action well-defined.
+g·A=σgAρ(g⁻¹) pada Hom(V,W) :: 1) Compute g·(h·A)=σgσhAρ(h⁻¹)ρ(g⁻¹). 2) Product menjadiσ(gh)Aρ((gh)⁻¹); fixed A tepat intertwiner.
+Φ:V*⊗W→Hom(V,W) :: 1) Untukφ⊗w,apply dual-tensor action menghasilkan(φ∘ρ(g⁻¹))⊗σgw. 2) Φ mengubahnya keσgΦ(φ⊗w)ρ(g⁻¹),sehingga isomorphism G-equivariant.
+V=W=sign S3 :: 1) Nonzero vector sign tidak fixed transposition,jadi V^G=W^G=0. 2) Pada tensor,dua signs multiply menjadi1,sehingga(V⊗W)^G seluruh line.
+E=Σgρg/∣G∣ :: 1) Reindex h g untuk memperolehρhE=E,sehingga image fixed. 2) Jika v fixed,Ev=v; akibatnya E²=E dan image tepat V^G.
+P:V→W linear retraction :: 1) Extend basis W menjadi basis V. 2) Tetapkan P identity pada basis W dan nol pada tambahan basis; P|W=id meski belum equivariant. :: G finite,k field dan∣G∣ invertible; W invariant.
+Pg=ρgPρ(g⁻¹) :: 1) Invariance W membuat Im Pg⊆W dan Pg(w)=w untuk w∈W. 2) Average Pbar tetap dua properties itu,sehingga Pbar²=Pbar. :: ∣G∣ invertible dalam k dan W invariant; P semula retraction linear.
+Pbar=ΣgPg/∣G∣ :: 1) ConjugateρhPbarρ(h⁻¹)=ΣgP_hg/∣G∣. 2) Permutasi index hg menjaga sum,maka Pbar commute dengan semuaρh. :: G finite dan∣G∣ invertible dalam k untuk normalization sum.
+U=ker Pbar :: 1) Equivariance memberi Pbarρgu=ρgPbaru=0,sehingga U invariant. 2) v=Pbarv+(v−Pbarv) dengan intersection W∩U=0,maka direct sum. :: W invariant; Pbar equivariant retraction;∣G∣ invertible dalam k pada konstruksinya.
+J:C2→GL2(F2) :: 1) Hitung(J−I)(x,y)=(y,0); kernel hanya span e1. 2) Invariant complement line harus fixed karena GL1(F2)={1},bertentangan dengan kernel tunggal. :: k=F2,G=C2; division∣G∣ tidak tersedia.
+S minimal nonzero invariant subspace :: 1) Pilih invariant S dengan dimensi positif minimum. 2) Proper nonzero invariant U⊂S akan lebih kecil,kontradiksi; jadi S irreducible. :: G finite,k field nonmodular,representasi finite-dimensional.
+V nonzero, S irreducible summand :: 1) Maschke menyediakan invariant U dengan V=S⊕U. 2) Induksi dim U<dim V memberi finite decomposition; V=0 menjadi empty sum. :: char k tidak membagi∣G∣ dan dim V finite.
+V=W⊕U equivariant :: 1) Map U→V/W,u↦u+W injective karena intersection0. 2) Onto karena setiap v=w+u,dan action preserved; quotient isomorphic U. :: Nonmodular Maschke memberi invariant complement,tidak hanya complement linear.
+Vi irreps pairwise nonisomorphic :: 1) Kelompokkan seluruh summands equivalent Vi menjadi sum isotypic V[i]. 2) Schur membuat setiap equivariant map menghormati jenis,meskipun pilihan individual copies tidak canonical. :: k=C untuk scalar Schur dan ordinary isotypic interpretation.
+Jordan modules untuk grup/Lie :: 1) Pada C2/F2,average tidak terdefinisi dan Jordan block tidak split. 2) Pada Lie line/C,tidak ada averaging finite group yang memaksa splitting; kedua failures punya hypotheses berbeda. :: Bedakan C2/F2 dari Lie algebra berdimensi1 atas C; bukan ordinary Maschke.
+T:V→W nonzero antara irreps :: 1) Kernel invariant tidak mungkin V, maka0. 2) Image invariant nonzero harus W; T bijective.
+T∈EndG(V), λ eigenvalue di C :: 1) T−λI equivariant dan singular. 2) Schur nonzero intertwiner harus bijective; singular memaksa T−λI=0,sehingga T scalar.
+S:V→W fixed isomorphism irreps :: 1) S⁻¹T∈EndG(V)=CI. 2) Jadi T=cS untuk unique c,memberi dim HomG(V,W)=1.
+R rotation120° pada R² :: 1) R minimal polynomial X²+X+1 tidak punya real root,sehingga representation real irreducible. 2) Complex structure J commute dengan R tetapi bukan scalar real; scalar Schur tidak berlaku. :: k=R,G=C3; algebraically closed hypothesis sengaja tidak dipenuhi.
+V=⊕i Vi^mi :: 1) Matrix blocks T_ij intertwine tiap copy; Schur membuat blocks antar types nol. 2) Blocks sesama type scalar,memberi EndG(V)≅∏i M_mi(C).
+χρ(g)=trρg :: 1) Ganti basis oleh P dan gunakan tr(P⁻¹AP)=tr(APP⁻¹). 2) Hasil tr A,menunjukkan character tidak berubah basis.
+χ(hgh⁻¹) :: 1) Homomorphism menulis image sebagaiρhρgρh⁻¹. 2) Cyclic trace mereduksi ke trρg,sehingga χ class function.
+χ_(V⊕W) dan χ(1) :: 1) Trace block diagonal ialah jumlah traces kedua blocks. 2) Pada identity,tr I=dim V; untuk permutation S3 trace adalah jumlah fixed points.
+χtensor dan χdual :: 1) Trace A⊗B=Σij AiiBjj=tr A tr B. 2) Dual inverse transpose memberi tr A⁻¹=conj tr A pada finite-order complex matrices.
+Trace versus eigenvectors :: 1) Ambil A dan P⁻¹AP dengan P nontrivial; traces sama tetapi coordinate eigenvectors berubah. 2) Jadi character bukan daftar eigenvectors; equivalence ditentukan setelah multiplicity theorem.
+〈χ,ψ〉=Σg conjχ(g)ψ(g)/∣G∣ :: 1) Pecah G menjadi disjoint conjugacy classes. 2) Class functions constant pada tiap class,sehingga kontribusi class C ialah size(C)conjχ(c)ψ(c).
+Hom(V,W)≅V*⊗W :: 1) Character aksi Hom ialahχV(g⁻¹)χW(g). 2) Atas C,χV(g⁻¹)=conjχV(g),memberi integrand inner product.
+EH average di Hom :: 1) EH²=EH sehingga Hom=Im EH⊕ker EH,diagonal eigenvalues1,0. 2) Trace EH=rank EH=dim HomG(V,W); gunakan linearitas trace untuk character sum.
+〈χV,χV〉 :: 1) Hom trace formula memberi dim EndG(V). 2) Untuk trivial⊕sign C2,commutant diagonal dimension2; untuk irrep dimension1 oleh Schur.
+S3 weights(1,3,2) :: 1) Raw sum trivial×standard=2+0−1=1. 2) Weighted sum=1·2+3·0+2·(−1)=0; division6 memberi orthogonality.
+Vi,Vj irreps :: 1) Schur memberi Hom dimension0 jika nonisomorphic dan1 jika same type. 2) Hom trace formula mengubah dimensions itu menjadi〈χi,χj〉=δij.
+χV=Σi miχi :: 1) Ambil inner product denganχj dan pakai linearitas. 2) Orthogonality membuat semua terms kecuali j nol,sehingga mj=〈χj,χV〉.
+V,W semisimple denganχV=χW :: 1) Inner product tiapχi memberi multiplicities sama. 2) Pairkan copies Vi lewat isomorphisms dan direct sum maps; V≅W tanpa canonical embedded splitting.
+V≠0 actual representation :: 1) Decompose V dan hitung norm²χV=Σmi². 2) Jika norm²1,tepat satu mi=1 dan lainnya0,sehingga V irreducible.
+χ_(V⊗W)=χVχW :: 1) Multiply class values entrywise. 2) Ambil weighted inner products dengan tiap irrep dan cekΣmi di=dim V dim W untuk decomposition.
+A=C[G] left regular :: 1) Lh eg=e_hg fixed iff h=1. 2) Trace permutation matrix∣G∣ pada1 dan0 selainnya,memberi regular character.
+v≠0 di irrep V, F:A→V,a↦av :: 1) Image F invariant nonzero sehingga seluruh V. 2) Maschke memisah kernel,jadi V muncul sebagai summand regular; jumlah types finite.
+χreg=(∣G∣,0,…,0) :: 1) Inner product denganχi hanya kontribusi identity. 2) Multiplicity=(∣G∣/∣G∣)χi(1)=di.
+A≅⊕i Vi^di :: 1) Evaluasi dimension decomposition regular. 2) Dim A=∣G∣ dan tiap block dimension di²,sehinggaΣdi²=∣G∣.
+T∈End_A(A),b=T(1) :: 1) A-linearity memberi T(a)=aT(1)=ab. 2) Rb∘Rc=R_cb,maka correspondence b↦Rb anti-isomorphism A→End_A(A).
+a=Σg ag g central :: 1) Equality hah⁻¹=a memaksa coefficients constant tiap conjugacy orbit. 2) Class sums disjoint supports memberi independent spanning basis Z(A).
+End_A(A)≅∏i M_di(C) :: 1) Gunakan regular decomposition dan block form Schur. 2) Center setiap matrix block scalar,jadi dimension center r,sama center A^op.
+r jumlah irreps,k jumlah classes :: 1) Class sums memberi dim Z(A)=k. 2) Opposite-algebra/commutant computation memberi dimension r,sehingga r=k tanpa asumsi completeness sebelumnya.
+CF(G) complex class functions :: 1) Nilai per class membuat dim CF(G)=k. 2) r=k orthonormal characters independent,sehingga basis CF(G).
+U_iC=√(size(C)/∣G∣)χi(c) :: 1) Row orthogonality memberi UU*=I pada square matrix U. 2) Maka U*U=I; expand entries untuk column orthogonality dengan centralizer weights.
+W={(x1,x2,x3):Σxi=0} :: 1) Projection ke diagonal ialah(Σxi/3)(1,1,1). 2) Kernel W invariant dan complement diagonal; trace subtraction memberi(3,1,0)−(1,1,1)=(2,0,−1).
+u=e1−e2,v=e2−e3 :: 1) Apply r=(123):ru=v,rv=−u−v; apply s=(12):su=−u,sv=u+v. 2) Masukkan coordinates sebagai columns R,S,bukan rows.
+R=[[0,−1],[1,−1]],S=[[-1,1],[0,1]] :: 1) Multiply untuk R³=I,S²=I. 2) Compute SRS=R²=R⁻¹,sehingga presentation S3 terpenuhi.
+Rows1,ε,W pada classes e,t,r :: 1) Hitung weighted Gram memakai sizes1,3,2; diagonal1 dan off-diagonal0. 2) Karena classes tiga dan rows tiga,tabel exhaustive oleh completeness theorem.
+χW²=(4,0,1) :: 1) Weighted products dengan1,ε,W masing-masing(4+2)/6=1,(4+2)/6=1,(8−2)/6=1. 2) Dimensional check1+1+2=4 cocok W⊗W.
+χordinary S3 dan modular reduction :: 1) Maschke menggunakan denominator6,yang tidak invertible di char2 atau3. 2) Oleh sebab itu decomposition ordinary tidak diwariskan hanya dengan mereduksi entries tabel. :: Ordinary tabel atas C; contrast hanya field characteristic2 atau3,tanpa teori modular penuh.
+G abelian,Vi complex irrep :: 1) Semuaρg commute denganρh,sehinggaρg∈EndG(Vi)=CI. 2) Setiap line invariant; irreducibility memaksa dim Vi=1.
+Cn=〈g〉,ζ primitive n :: 1) Set ρj(g)=ζj; relation gⁿ=1 terpenuhi. 2) Homomorphism memberiχj(g^a)=ζ^(ja),untuk j modulo n.
+q=ζ^(i−j) :: 1) Jika i≠j,q≠1 dan(1−q)Σa=0..n−1 q^a=1−qⁿ=0. 2) Maka sum0; jika i=j,sum n,memberi normalized inner productδij.
+V complex rep finite abelian :: 1) Maschke memberi decomposition irreps. 2) Tiap irrep line,memilih basis satu vector per line membuat semuaρg diagonal sekaligus.
+χi⊗χj, χi* untuk Cn :: 1) Product valuesζ^(ia)ζ^(ja)=ζ^((i+j)a). 2) Inverse element givesζ^(−ia); indices tensor ditambah dan dual dinegasi modulo n.
+Ind W=C[G]⊗_(C[H])W :: 1) Quotient symbols linear di w oleh gh⊗w−g⊗hw. 2) Left multiplication a sends relation ke agh⊗w−ag⊗hw,sehingga aksi G turun.
+t representatives left cosets G/H :: 1) Setiap g uniquely t h,sehingga C[G]=⊕t tC[H] sebagai right module. 2) Tensor tiap summand dengan W memberi⊕t W dan dimension[G:H]dim W.
+gt=t′h dengan h∈H :: 1) Apply g pada t⊗w menjadi t′h⊗w=t′⊗hw. 2) Masukkan matrix action h sebagai block dari column t ke row t′; relasi quotient menjamin multiplication.
+H={1},W=C :: 1) Balanced relations hanya scalars sehingga eg⊗1 menjadi basis indexed G. 2) Left action permutes basis via g′g,tepat left regular module.
+H≤K≤G :: 1) Map g⊗(k⊗w)↦gk⊗w menghormati kedua balancing relations. 2) Inverse g⊗w↦g⊗(1⊗w) mempunyai kedua compositions identity pada generators.
+F:Ind W→V G-linear :: 1) f(w)=F(1⊗w); f(hw)=F(h⊗w)=hF(1⊗w). 2) Jadi f H-linear,memberi restriction Hom map.
+f:W→Res V H-linear :: 1) Tetapkan F(g⊗w)=g f(w); gh f(w)=g f(hw) membuktikan balanced relation. 2) Formula F(a g⊗w)=aF(g⊗w) memberi G-equivariance.
+Maps F↦f dan f↦F :: 1) Starting f,evaluation F(1⊗w)=f(w). 2) Starting F,G-linearity memberi gF(1⊗w)=F(g⊗w); generators span sehingga recovered F.
+〈χIndW,χV〉G :: 1) Hom trace formula mengubah left member ke dim HomG(Ind W,V). 2) Reciprocity Hom menyamakannya dengan dim HomH(W,Res V),lalu ke inner product H.
+H=〈(12)〉≤S3 :: 1) Restrict standard memakai S eigenvalues1,−1,sehingga Res W=1⊕εH. 2) Reciprocity memberi Ind1=1⊕W,IndεH=ε⊕W,dengan dimensions3.
+S=[[-1,1],[0,1]] :: 1) Solve(S−I)(a,b)=0 untuk b=2a,sehingga eigenline+1 span(u+2v). 2) Solve(S+I)(a,b)=0 memberi b=0,eigenline−1 span u.
+R²+R+I=0 :: 1) Over C roots X²+X+1 adalahζ,ζ² distinct. 2) Decompose W menjadi dua eigenlines,memberi Res_C3 W=χ1⊕χ2.
+ker(Res_Hρ)=H∩kerρ :: 1) Definition restriction membuat ρh=I iff h∈kerρ. 2) Pada sign S3,H=A3 seluruh subgroup di kernel,sehingga restriction trivial.
+S3/H tiga cosets,H point stabilizer :: 1) Map gH↦g(point0) well-defined dan bijective equivariant. 2) Linear extension mengidentifikasi Ind_H1 dengan permutation module C³.
+Res V≅⊕j mjWj :: 1) Hitung mj melalui inner products H. 2) Evaluasi identity character:dim V=Σmj dim Wj; noninteger/negative multiplicity membatalkan calon branching actual representation.
+ei=(di/∣G∣)Σgχi(g⁻¹)g :: 1) Conjugate h ei h⁻¹ dan reindex g↦hgh⁻¹. 2) Class-function coefficients tidak berubah,sehingga ei central dan acts scalar pada irrep.
+ei acting pada Vj :: 1) Trace action equals di〈χi,χj〉=diδij. 2) Schur scalar times dj equals trace; jika i=j,scalar1,selainnya0.
+Regular module faithful :: 1) Setiap ei ej danΣei acts menurut scalarsδij dan1 pada semua regular blocks. 2) Faithfulness left multiplication memberi ei ej=δij ei,Σei=1 dalam algebra.
+e_triv=Σg g/∣G∣ :: 1) Applyρ untuk memperoleh average E. 2) Image fixed V^G; pada permutation3 S3,Ev=(Σvi/3)(1,1,1),matrix all-ones/3.
+Pi=ρ(ei),V[i]≅Vi^mi :: 1) Pi identity pada type i dan nol pada types lain. 2) Rank Pi=dim V[i]=mi di; divide di untuk multiplicity,bukan menyamakannya dengan rank.
+Presentation r³=s²=1,srs=r⁻¹ :: 1) Hitung R,S standard lalu tiga relations. 2) Trace pada I,S,R memberi(2,0,−1); weighted Gram menguji tabel contoh,tanpa menggantikan proof general.
+Pdiag(v)=(Σvi/3)(1,1,1) :: 1) Verify Pdiag²=Pdiag dan commute dengan permutation matrices. 2) Image diagonal trivial dan kernel sum-zero standard,memberi C³≅1⊕W.
+Regular S3,classes sizes1,3,2 :: 1) Inner products reg row(6,0,0) memberi multiplicities1,1,2. 2) Dimension sum6 dan class-count theorem membuktikan tiga irrep exhaustive.
+J di F2 :: 1) Enumerasi vectors fixed J menghasilkan0,e1. 2) Complement invariant ke line e1 membutuhkan nonzero fixed vector lain,tidak ada; hipotesis nonmodular gagal. :: k=F2,G=C2; tidak mengklaim tabel ordinary sebagai modular decomposition.
+Domain group,Liemodule dan tensor :: 1) Pisahkan equations ρ(gh)=ρgρh dariρ[x,y]=[ρx,ρy]. 2) Jelaskan bahwa class functions dan average finite G menjadi alat decomposition di sini,sedangkan Lie brackets tetap Buku30.

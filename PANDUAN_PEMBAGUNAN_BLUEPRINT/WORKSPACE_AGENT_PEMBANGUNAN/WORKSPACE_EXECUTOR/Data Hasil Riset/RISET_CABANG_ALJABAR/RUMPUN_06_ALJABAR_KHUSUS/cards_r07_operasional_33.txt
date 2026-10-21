@@ -1,0 +1,111 @@
+P positive integers,a≤b iff a∣b :: 1) a∣a;dua divisibilities a∣b,b∣a memaksa a=b oleh positivity. 2) a∣b∣c memberi a∣c dengan multiplying quotients;untuk all integers,1 dan−1 melanggar antisymmetry.
+a,b divisors12 :: 1) Uji apakah a∣b atau b∣a. 2) Pada2,3,keduanya gagal sehingga incomparable;chain adalah subset dengan setiap pair comparable,bukan seluruh poset otomatis.
+P={a,b},a,b incomparable :: 1) Tidak ada element strictly below a maupun b,jadi keduanya minimal. 2) Least harus≤keduanya,tetapi tidak ada candidate;least bila ada unique oleh antisymmetry.
+x≺y cover di finite P :: 1) Simpan edge x→y ketika x<y tanpa z satisfying x<z<y. 2) Setiap relation strict dapat dipulihkan via finite cover paths;hilangkan loops dan transitive edges pada diagram.
+f antichain2→chain2 bijection :: 1) Monotonicity domain hanya mensyaratkan reflexive pairs,sehingga f monotone. 2) Inverse memetakan strict chain pair ke incomparable points,jadi tidak monotone;bijection monotone belum iso.
+Ub{2,3} di divisors12 :: 1) Scan1,2,3,4,6,12 untuk divisibility oleh2 dan3. 2) Candidates6,12;least6 karena6∣12,sementara members input tidak perlu upper bounds.
+u,v least upper bounds S :: 1) Karena u least dan v upper,u≤v. 2) Karena v least dan u upper,v≤u;antisymmetry memberi equality tanpa mengklaim existence.
+Lb{4,6} di divisors12 :: 1) Common divisors1,2 ialah seluruh lower bounds. 2) Karena1∣2,greatest2 dan inf{4,6}=2.
+S=∅⊆P :: 1) Setiap u satisfies semua s≤u secara vacuous,sehingga Ub∅=P dan Lb∅=P. 2) Sup∅ ialah least P,inf∅ greatest P,bila endpoints exist.
+P={a,b,c,d},a,b<c,d :: 1) Ub{a,b}={c,d}. 2) c,d incomparable sehingga tidak ada least upper bound;poset ini bukan lattice.
+Finite P dan pair(x,y) :: 1) Enumerasi shared lower/upper bounds dan cari greatest/least candidates. 2) Jika semua pairs punya dua bounds unik,P lattice;pair gagal menjadi certificate terlabel.
+Chain C :: 1) Untuk x≤y,min(x,y)=x dan max(x,y)=y. 2) Semua lower bounds pair≤x dan semua upper bounds≥y,sehingga binary lattice bahkan C=Z tanpa endpoints.
+Positive divisors N :: 1) Gcd(a,b) divides keduanya dan setiap common divisor divides gcd. 2) Lcm(a,b) multiple keduanya dan divides setiap common multiple;karena a,b∣N,lcm juga∣N,sehingga closure.
+Subspaces U,W≤V :: 1) Intersection memuat setiap common lower subspace dan contained U,W. 2) Sum U+W contained setiap common upper subspace dan contains U,W,sehingga join,bukan plain union.
+Subsets A,B⊆X :: 1) Membership memberi A∩B greatest common subset. 2) Membership memberi A∪B least common superset;struktur Boolean lanjut tetap Buku32.
+GLB(a,b) dan LUB(a,b) :: 1) Pair unordered mempunyai set bounds sama saat input ditukar,sehingga commutative oleh uniqueness. 2) Singleton pair(a,a) punya greatest lower dan least upper sama a,sehingga idempotent.
+(a∨b)∨c :: 1) Upper bound grouping iff upper bound a,b,c. 2) a∨(b∨c) punya same upper-bound set dan least property,sehingga equality;reverse order memberi meet associativity.
+a∧b≤a≤a∨b :: 1) a greatest lower bound dirinya dengan a∨b,sehingga a∧(a∨b)=a. 2) a least upper bound dirinya dengan a∧b,sehingga a∨(a∧b)=a.
+a≤b iff a∧b=a :: 1) Idempotence,commutativity,associativity membuktikan reflexive,antisymmetric,transitive relation. 2) Absorption memberi equivalent join criterion;setiap x≤a,b satisfies x∧(a∧b)=x,sehingga operations recover bounds.
+a≤b,c fixed :: 1) a∧c lower bound b,c,maka a∧c≤b∧c. 2) b∨c upper bound a,c,maka a∨c≤b∨c;inequalities tidak harus equalities.
+P^op relation x≤op y iff y≤P x :: 1) Reverse reflexive pair,antisymmetry pair,dan transitive triple untuk mendapat aksioma yang sama. 2) Elements maximal P menjadi minimal P^op;carrier tidak berubah.
+L^op bounds :: 1) Common lowers di opposite ialah common uppers original. 2) Jadi meet_op=join_L dan join_op=meet_L;d↦12/d reverses divisibility pada divisors12.
+Dual transformation proof :: 1) Replace setiap≤ dengan≥,∧ dengan∨,dan lower/greatest dengan upper/least. 2) Quantifiers dan domains tetap;apply theorem di opposite lattice untuk membuktikan dual statement.
+C:P(X)→P(X),C(A)=X\A :: 1) Inclusion A⊆B iff C(B)⊆C(A). 2) Double complement memberi bijection inverse dirinya,sehingga explicit order anti-isomorphism;tidak menyatakan setiap lattice self-dual.
+P={a,b<c,d} :: 1) Original pair a,b tanpa join karena incomparable minimal uppers c,d. 2) Reverse order membuat a,b tanpa meet;labels sama tetapi arah relation reversed.
+S={1,2,6,12} divisors12 :: 1) Compute gcd/lcm semua six unordered distinct pairs. 2) Semua results di S,sehingga inherited operations closed dan identities lattice restricted.
+S={∅,{1},{2},{1,2,3}}⊆P({1,2,3}) :: 1) Internal join singleton1,singleton2 ialah top{1,2,3}. 2) Ambient join{1,2} tidak di S,sehingga induced-poset lattice bukan sublattice.
+[a,b] interval L :: 1) Untuk x,y interval,a lower bound pair memberi a≤x∧y,dan x∧y≤b. 2) b upper bound pair memberi x∨y≤b,dan a≤x∨y,sehingga interval closed,bottom a/top b.
+Family Si sublattices containing A :: 1) x,y di intersection membuat operations berada setiap Si,sehingga closed. 2) Intersection candidates containing A ialah sublattice minimum;L candidate memastikan family tidak kosong.
+S={∅,{1}},T={∅,{2}} di P({1,2}) :: 1) Masing-masing chain closed inherited∩,∪. 2) Cross join{1}∨{2}={1,2} tidak di union,sehingga union gagal sublattice.
+L×M coordinate order :: 1) (a∧b,c∧d) greatest lower bound pairs karena properties tiap coordinate. 2) Join coordinatewise dual;finite carrier size∣L∣∣M∣.
+πL:L×M→L :: 1) Apply projection ke coordinate meet/join dan dapat operations images. 2) Setiap a punya preimage(a,m0),sehingga onto;fiber a ialah{a}×M,bukan singleton umumnya.
+Δ:L→L×L,x↦(x,x) :: 1) Δ(a∧b)=Δa∧Δb,join serupa. 2) Δa≤Δb iff a≤b,sehingga injective order-reflecting hom dan image diagonal sublattice.
+f:diamond4→chain2,f0=fa=fb=0,f1=1 :: 1) Comparable pairs memiliki monotone images,sehingga f monotone. 2) f(a∨b)=1 tetapi fa∨fb=0,menolak hom;bound inequalities saja belum equalities.
+f injective lattice hom :: 1) fa≤fb memberi f(a∧b)=fa∧fb=fa. 2) Injectivity memaksa a∧b=a,sehingga a≤b;image closed operations,maka embedding.
+aθb iff fa=fb :: 1) Equality images equivalence relation. 2) If aθa′,bθb′,f(a∧b)=fa∧fb=fa′∧fb′ dan join serupa;θ congruence.
+Im f :: 1) Untuk u=fa,v=fb,u∧v=f(a∧b) dan u∨v=f(a∨b). 2) Kedua results dalam image,sehingga image sublattice dengan inherited order.
+f bijective lattice hom :: 1) Pilih a=f⁻¹u,b=f⁻¹v dan gunakan f(a∧b)=u∧v. 2) Inverse memberi f⁻¹(u∧v)=a∧b,join serupa;inverse hom.
+f(x)=c constant :: 1) f(x∧y)=c=c∧c dan f(x∨y)=c=c∨c. 2) Jadi binary hom meski f0=f1=c,tidak preserving two distinct target bounds.
+f:C3→C2,f0=0,fa=f1=1 :: 1) Monotone chain map preserves min/max,sehingga lattice hom. 2) Zero kernel{0},tetapi fa=f1 dengan a≠1;criterion Boolean tidak berlaku di lattice umum.
+ΔL identity,∇L universal relations :: 1) Equal pairs compatible karena operations functions;all pairs compatible trivially. 2) Quotients respective L dan singleton,yang tetap lattice.
+a≤b≤c,aθc :: 1) Compatibility join b memberi a∨b=b θc∨b=c. 2) Transitivity dengan aθc memberi aθb,sehingga class convex.
+Family θi congruences :: 1) Intersection equivalence relations tetap equivalence. 2) Compatibility berlaku di setiap θi,jadi intersection congruence;generated pairs gunakan intersection containing candidates,universal candidate ada.
+Finite chain partition convex blocks :: 1) Jika x≤y,min/max images blocks mengikuti block order,independent representatives. 2) Nonconvex partition{{0,1},{a}} C3 fails:0θ1 tetapi0∧a=0 tidakθ1∧a=a.
+θ pada L×M same first coordinate :: 1) Equality first coordinate equivalence. 2) Operations first-coordinate only depend first inputs,sehingga θ congruence dan projection kernel pair.
+[a]θ operasi :: 1) Bila aθa′ dan bθb′,compatibility memberi[a∧b]=[a′∧b′] dan join analogous. 2) Identities lattice descend classwise,sehingga quotient well-defined lattice.
+[A]≤[B] iff[A]∧[B]=[A] :: 1) Lattice-to-order theorem memberi quotient partial order. 2) Jika a≤b,maka q(a)∧q(b)=q(a),jadi projection monotone;tidak menguji arbitrary representatives.
+f̄:L/kerpair f→Im f :: 1) Set f̄([a])=fa;kernelpair definition memberi well-defined/injective. 2) Onto image dan hom dari class operations,sehingga first isomorphism.
+L bounded,q:L→L/θ :: 1) q0∧qa=q0 dan q1∨qa=q1,sehingga bounds images. 2) Jika q0=q1,maka setiap qa di antara same bounds,sehingga seluruh quotient singleton dan θ universal.
+θ⊆φ congruences L :: 1) Relation[a]θ~[b]θ iff aφb independent representatives karena θ⊆φ. 2) Pullback congruence quotient melalui q mengembalikan φ;inverse construction memberi correspondence.
+Finite nonempty L :: 1) Iterated join seluruh elements ialah upper bound semua,jadi greatest1. 2) Iterated meet memberi least0;empty join/meet kemudian0/1,bukan assume sejak awal.
+Atom p,coatom q :: 1) Atom satisfies p>0 tanpa x strictly0<x<p. 2) Reverse order criterion untuk coatom q<1;chain4 mempunyai join-irreducibles yang bukan atoms,sehingga notions berbeda.
+b complement0 :: 1) Equation0∨b=1 memaksa b=1. 2) Untuk complement1,equation1∧b=0 memaksa b=0;endpoints unique tanpa distributivity.
+C3={0<a<1} :: 1) a∧b=0 memaksa b=0 karena min operation. 2) Lalu a∨0=a≠1,sehingga a tidak punya complement.
+Interval[a,b],x∈[a,b] :: 1) Relative complement y perlu x∧y=a,x∨y=b. 2) Pada chain[a,b] dengan a<x<b,meet condition memaksa y=a dan join gagal;global0,1 tidak dipakai mengganti interval bounds.
+r=(a∧b)∨(a∧c) :: 1) Tiap term≤a dan≤b∨c. 2) Karena join juga lower bound a,b∨c,r≤a∧(b∨c);reverse inequality tambahan distributivity.
+Assume meet distributes over join :: 1) Expand(a∨b)∧(a∨c)=((a∨b)∧a)∨((a∨b)∧c). 2) Absorption dan expansion kedua memberi a∨(b∧c);opposite proof memberi converse dual identity.
+Chain,b≤c case :: 1) b∨c=c dan a∧b≤a∧c. 2) Maka(a∧b)∨(a∧c)=a∧c=left;case c≤b symmetric,sehingga distributive.
+Distributive L :: 1) Closed sublattice inherits identity,product identity berlaku coordinatewise. 2) Homomorphic image satisfies identity dengan choosing preimages setiap triple;surjectivity hanya ke image.
+b,c complements a di distributive L :: 1) b=b∧(a∨c)=(b∧a)∨(b∧c)=b∧c. 2) Swap memberi c=b∧c,sehingga unique bila exists;tidak menyimpulkan every element complemented.
+a≤c di distributive L :: 1) Distribute(a∨b)∧c=(a∧c)∨(b∧c). 2) a∧c=a,sehingga modular equality a∨(b∧c).
+r=a∨(b∧c),a≤c :: 1) a dan b∧c≤c,sehingga r≤c. 2) Kedua terms≤a∨b,jadi r≤(a∨b)∧c;missing opposite inequality adalah isi modularity.
+Subspaces A⊆C :: 1) A+(B∩C) contained(A+B)∩C langsung. 2) v=a+b dalam right side memberi b=v−a∈B∩C,sehingga reverse inclusion.
+Three distinct lines U,V,W⊂Q² :: 1) V+W=Q² sehingga U∩(V+W)=U. 2) U∩V=U∩W=0,sehingga sum intersections0≠U;subspace lattice nonD.
+Modular law in L^op :: 1) Reverse order hypothesis menjadi x≥z dan operations exchanged:x∧(y∨z)=(x∧y)∨z. 2) Rename x=c,z=a dan commute sides untuk original a≤c identity;modularity self-dual.
+M3={0,a,b,c,1},atoms a,b,c :: 1) Comparable pairs meet=min/join=max. 2) Distinct atoms have sole common lower0 dan sole common upper1,sehingga table complete. :: M3: a,b,c three incomparable atoms;tidak memakai chain N5.
+M3 three atoms :: 1) a∧b=a∧c=0 dan a∨b=a∨c=1,memberi two complements. 2) a∧(b∨c)=a sementara(a∧b)∨(a∧c)=0,menolak distributivity. :: Hanya M3 di unit ini;semua atoms pairwise incomparable.
+M3 comparable x≤z :: 1) Jika x=0,identity becomes y∧z=y∧z;jika z=1,becomes x∨y=x∨y. 2) Sisa comparable pair x=z,maka absorption membuat kedua sides x;seluruh cases modular. :: M3 dengan bounds0,1 dan three atoms;modularity diuji tanpa assume distributivity.
+N5 chain0<a<b<1 dan0<c<1 :: 1) Comparable chain pairs pakai min/max. 2) Cross pairs c,a dan c,b punya meet0/join1,sehingga seluruh table lattice terisi. :: N5: c incomparable dengan a,b;M3 tidak digunakan sebagai definisi lokal.
+a≤b di N5 :: 1) Compute a∨(c∧b)=a∨0=a. 2) Compute(a∨c)∧b=1∧b=b≠a,sehingga nonmodular dan karenanya nonD. :: N5 pentagon dengan0<a<b<1,c di luar chain.
+M3 dan N5 separately labeled :: 1) Gunakan M3 case split comparable pairs untuk certificate modular dan triple atoms untuk nonD. 2) Pada N5 gunakan a≤b,c witness modular failure;dua five-element models tidak isomorphic karena modularity berbeda. :: Dua model dibedakan eksplisit: M3 three atoms;N5 chain0<a<b<1 dan0<c<1.
+↓a lattice principal ideal :: 1) y≤x≤a memberi downward closure. 2) Jika x,y≤a,join x∨y≤a dan ideal nonempty karena a∈↓a.
+S={0,a,b} di M3 :: 1) Elements below a atau b hanyalah endpoints yang sudah S,sehingga downset. 2) a∨b=1 tidak di S,sehingga bukan lattice ideal.
+〈A〉={x:x≤∨ finite F,F⊆A} :: 1) Family downward closed dan join witnesses digabung finite unions. 2) Setiap ideal containing A memuat joins witnesses beserta lower elements,sehingga least;empty F memberi0 bila bounded.
+Finite ideal I :: 1) Join s seluruh members belongs I karena nonempty dan finite join closed. 2) Semua members≤s,dan downward closure memberi seluruh↓s masuk I,sehingga I=↓s.
+Ideals bounded L :: 1) Arbitrary intersections contain0 dan closed downward/joins. 2) Least upper bound family ideals ialah ideal generated union;plain union dapat gagal memuat cross joins.
+j≠0 join-prime,j=a∨b :: 1) Prime property memberi j≤a atau j≤b. 2) Karena a,b≤j,antisymmetry memberi j=a atau j=b,sehingga irreducible.
+Finite j unique lower cover c :: 1) Setiap x<j extends maximal proper element di bawah j,yang harus c;join dua proper elements≤c<j. 2) Converse:join semua proper elements tetap<j bila irreducible,sehingga greatest proper c dan unique cover. :: L finite bounded,j≠0;join-irreducibility,tidak assume distributivity pada cover criterion.
+x finite L :: 1) Jika x=0,empty join;kalau irreducible,singleton decomposition. 2) Otherwise x=a∨b dengan a,b<x;induksi cardinality lower intervals memberi finite joins irreducibles.
+j irreducible,L distributive :: 1) j≤a∨b memberi j=j∧(a∨b)=(j∧a)∨(j∧b). 2) Irreducibility memaksa satu term j,sehingga j≤a atau j≤b.
+M3 distinct atoms a,b,c :: 1) a join-irreducible karena proper lowers hanya0. 2) a≤b∨c=1 tetapi a tidak≤b,c,sehingga bukan join-prime. :: Model M3 nondistributive,tidak memakai prime lemma distributive.
+L finite distributive,J=J(L),Φx={j≤x} :: 1) Jika i≤j≤x dengan i,j∈J,maka i∈Φx,jadi downset. 2) Decomposition x=∨Φx memberi equality images imply equality x,sehingga injective.
+Φ(x∧y),Φ(x∨y) :: 1) j≤meet iff j≤x dan j≤y,sehingga intersection. 2) Distributive irreducible⇒prime memberi j≤join iff salah satu,sehingga union dan hom property.
+D downset J,x=∨D :: 1) D⊆Φx;untuk j≤x,finite join-primality memberi j≤d salah satu d∈D. 2) Downward closure memaksa j∈D;D=∅ gives x=0 tanpa irreducibles below0,sehingga onto. :: L finite distributive;downset D pada poset J,bukan lattice ideal asal.
+L=C3={0<a<1} :: 1) J={a,1} chain dan downsets∅,{a},{a,1}. 2) Join inverse memberi0,a,1;Φ dan inverse preserve operations,menunjukkan size3,bukan wajib power2.
+J antichain :: 1) Semua subsets J downward closed sehingga O(J)=P(J). 2) Representation finite distributive mengidentifikasi L dengan powerset;Boolean equivalence/complement mengikuti Buku32,tanpa ulang classification.
+Finite nonempty L :: 1) Binary associativity memberi join/meet setiap nonempty finite subset. 2) Bottom/top dari join/meet seluruh finite L memberi empty cases;semua subsets finite,sehingga complete.
+P(X),family Ai :: 1) Set inclusion membuktikan arbitrary union least upper bound dan intersection greatest lower bound. 2) Empty family union∅ dan intersection X,sehingga seluruh subset families terlayani.
+L=Q∩[0,1],S={q∈L:q²<1/2} :: 1) S bounded rational upper1 tetapi real supremum1/√2 irrational. 2) Density Q membuat setiap rational upper bound mempunyai strictly smaller rational upper bound,sehingga tidak ada least. :: L bounded infinite lattice;bekal density Q dan irrationality√2,tanpa assume complete.
+All subsets L have sup :: 1) Let T=lowerbounds S,m=sup T;setiap s∈S upper T,sehingga m≤s. 2) Maka m lower S dan dominates every lower bound,sehingga inf S=m;empty S menghasilkan top=sup L.
+Z usual order :: 1) Min/max setiap finite pair memberi lattice. 2) Tidak ada upper bound seluruh Z,sehingga sup Z tidak exist;binary lattice tidak complete.
+c:P(X)→P(X) saturation equivalence :: 1) A⊆cA dan A⊆B gives every class meeting A also meeting B,sehingga monotone. 2) Saturating union full classes lagi tidak menambah elements,sehingga idempotent;uji ketiga conditions terpisah.
+xi fixed c,m=∧i xi :: 1) Monotonicity memberi cm≤cxi=xi setiap i,sehingga cm≤m. 2) Extensivity memberi m≤cm,sehingga m fixed;empty meet top juga fixed.
+j=c(∨i xi),xi fixed :: 1) Idempotence memberi cj=j dan xi≤j. 2) Fixed upper bound y memberi∨xi≤y,lalu j≤cy=y,sehingga least upper di closed subposet,bukan inherited join selalu.
+M⊆L closed arbitrary meets,top∈M :: 1) Define cx=∧{m∈M:x≤m};meet closed membuat cx∈M dan x≤cx. 2) Inclusion candidate sets memberi monotone;cx already M memberi c(cx)=cx dan fixed family exactly M.
+c closure operator :: 1) y=cx implies cy=c²x=cx=y,sehingga image⊆fixed. 2) y fixed implies y=cy∈image,sehingga equality;closed lattice operations memakai meet dan closure join.
+f:P→Q,g:Q→P adjoints :: 1) Uji f(x)≤y iff x≤g(y);substitusi y=fx memberi unit x≤gfx. 2) Substitusi x=gy memberi counit fgy≤y;direct-image/preimage follows membership.
+s=sup xi existing in P :: 1) f(s) upper each fxi by monotonicity. 2) Jika y upper all fxi,adjunction memberi xi≤gy semua i,maka s≤gy dan fs≤y,sehingga fs=sup fxi.
+c=gf,i=fg :: 1) Unit gives x≤cx,c monotone;apply g pada counit untuk c²x≤cx. 2) Unit pada cx gives reverse,sehingga closure;dual reasoning memberi i contractive idempotent interior.
+u:X→Y,cA=u⁻¹u(A) :: 1) x∈cA iff ada a∈A dengan ux=ua,jadi cA union fibers meeting A. 2) Saturated sets precisely unions fibers dan c(cA)=cA;example two points same image harus muncul bersama.
+g,g′ right adjoints same f :: 1) Untuk setiap x,x≤gy iff fx≤y iff x≤g′y. 2) Ambil x=gy dan x=g′y memberi two inequalities,sehingga equality tiap y.
+P={x:fx≤x},μ=∧P :: 1) Top∈P karena ftop≤top,sehingga P nonempty dan μ exist. 2) Untuk p∈P,μ≤p memberi fμ≤fp≤p,sehingga fμ≤μ.
+fμ≤μ :: 1) Monotonicity memberi f(fμ)≤fμ,sehingga fμ∈P. 2) Definition inf P gives μ≤fμ;gabung equality dan setiap fixed x∈P memberi μ≤x,sehingga least fixed.
+Q={x:x≤fx},ν=∨Q :: 1) Bottom∈Q dan setiap q≤fq≤fν memberi ν≤fν. 2) Monotonicity memberi fν≤f(fν),jadi fν∈Q dan fν≤ν;fixed equality,dan setiap fixed≤ν.
+x0=bottom,x_(r+1)=f(xr),L finite :: 1) x0≤x1 dan monotonicity menginduksi increasing sequence. 2) Finiteness forces adjacent equality setelah finitely many strict increases;induksi xr≤p tiap fixed p memberi limit least fixed. :: L finite complete,f monotone;tidak mengekstrapolasi stabilizationω pada infinite L.
+f:C3→C3,f0=0,fa=0,f1=1 :: 1) Images ordered0≤0≤1,sehingga monotone. 2) a prefixed karena fa=0≤a,tetapi bukan fixed;fixed set{0,1},least0/greatest1.
+D12 positive divisors12 :: 1) Encode d=2^α3^β dengan0≤α≤2,0≤β≤1;divisibility coordinatewise. 2) Gcd/lcm coordinate min/max memberi iso chain3×chain2,sehingga distributive dan explicit tables cocok.
+Chain3,M3,N5 :: 1) Chain3 min/max distributive tetapi middle tidak complemented;M3 table modular/complemented dengan D witness gagal. 2) N5 witness a≤b,c memberi modular failure,sehingga tiga sifat terpisah.
+C3 quotient partition{{0,a},{1}} :: 1) Min/max class operations independent representatives karena convex blocks. 2) Map0,a↦0 dan1↦1 hom,kernelpair partition dan first iso quotient C2;nonconvex{{0,1},{a}} ditolak dengan meet a.
+J(C3)={a,1},a<1 :: 1) Enumerasi downsets∅,{a},{a,1}. 2) Inverse join mengirimnya0,a,1 dan operations union/intersection cocok min/max,sehingga representation size3 bukan powerset4.
+Order lattice versus additive lattice :: 1) Pisahkan GLB/LUB posets dari discrete additive subgroup Euclidean yang dipakai lattice kripto Buku37. 2) Boolean equivalence tetap32,Galois connection memakai adjunction order,bukan field Galois classification.

@@ -47,3 +47,11 @@ Hasil lokal745 fixtures,56 mutants,16 file idempotent,824 edges reciprocal tanpa
 ## 6. Laporan dan penutupan
 
 Laporkan coverage seluruh505 Brief,masing-masing buku,kedua lensa dan aspek generik/duplikat/kualitas/kelayakan. Tiap finding:ID,lensa,priority,path/Brief/label/baris,minimum quote,saksi/alasan,dampak,repair dan cara verifikasi. Nyatakan apa yang belum terverifikasi dan boundary95 Brief28. Jangan menutup temuan lama atau status audit28 hanya karena no-change hash. Jangan mengubah PASS lokal menjadi independent audit lulus atau menandai seluruh Aljabar selesai. Serahkan path lengkap laporan Auditor,branch,commit dan bagian sesuai Pasal40,tanpa salinan laporan ke chat.
+
+## 7. Audit lanjutan R07 — bukan penutupan Executor
+
+Mandat§1–6 dan riwayat98916e3 tetap disimpan. Audit independen R06 commit89f181b491975be554da8a1aab3c2231f0f96f0b menjadi baseline temuan: Rumpun06 BELUM_LULUS,kelima buku LAYAK_DENGAN_PERBAIKAN. Gunakan `laporan_perbaikan_r07.md`§1–7,metrik/hash dan log raw untuk snapshot repair yang ditunjuk pada handoff branch arena/b05be8bf-panduan-kerja-arena-agent.
+
+Audit dua lensa tetap wajib: (1) kebenaran matematis beserta hipotesis dan proof, (2) overlap/pemilik materi serta mutu generik/editorial. Telusuri R06-L2-01–03 dan R06-L3-01–07 satu per satu. Periksa bukan hanya turunnya angka: apakah dua langkah benar operasional,notasi lokal tepat,Catatan sungguh membantu,Alat benar-benar dipakai,dan contoh tambahan relevan meski beberapa merupakan latihan pengikat Bab yang berulang. Encoding registry wajib actual==expected pada JSON langsung,tanpa normalisasi sesudah baca.
+
+Jangan mengubah Buku28/1026protected,jangan menyamakan rerun skrip Auditor oleh Executor dengan audit independen,jangan memakai expected=5 hardcoded di checker historis sebagai target format baru. Temuan ditutup hanya oleh Auditor setelah review snapshot baru;tidak ada keputusan lulus dari laporan ini.

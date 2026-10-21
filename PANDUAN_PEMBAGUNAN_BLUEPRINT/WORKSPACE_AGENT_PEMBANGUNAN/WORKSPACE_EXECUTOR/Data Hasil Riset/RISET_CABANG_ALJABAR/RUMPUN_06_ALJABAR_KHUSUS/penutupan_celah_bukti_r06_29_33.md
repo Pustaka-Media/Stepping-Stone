@@ -123,3 +123,15 @@ Tarski existence: P={x:f(x)≤x} nonempty karena top,μ=∧P. Untuk semua p∈P,
 ## 7. Batas verifikasi
 
 Registry fixture berisi model exact terpilih,bukan semua505 examples atau seluruh proof. Formal associative-word cancellation adalah schema universal untuk komutator; finite matrix/exterior/powerset/lattice models tidak membuktikan seluruh generalisasi. Parser/layout,roundtrip dan anchor hipotesis hanya konsistensi/editorial. Prosa Tujuan/default Catatan/kerangka Rumus sebagian diturunkan dari taskcard; notasi/batas dibagi per Bab. Review ini tidak mengklaim independent prose review semua unit atau pairwise overlap seluruh seri. Auditor tetap memeriksa seluruh505 Brief dan boundary dengan95 Brief Buku28 serta lintas pemilik.
+
+## 8. Tambahan operasional R07 — masih objek audit
+
+Bagian terdahulu adalah bukti lokal historis, bukan klaim temuan R06 ditutup. `cards_r07_operasional_29.txt`–`33.txt` memuat505 records berurutan sesuai ID canonical: notasi lokal,dua langkah operasi,dan asumsi khusus bila berbeda. Generator memeriksa cardinality/alignment dan guard lama tetap berlaku. Sumber tambahan adalah authoring lokal,tidak ada pembacaan sumber baru atau eksekusi Sage/GAP/Lean.
+
+Khusus B29-06E,pilih V=ker(f)⊕C atas field. Restriction f|C punya left inverse pada image yang diperluas linear, sehingga f|C⊗idW injective. Direct-sum tensor decomposition membuat kernel tepat ker(f)⊗W;syarat lexicographic hanya berlaku pada representasi matrix B29-06C,bukan proof kernel.
+
+B30-16C memakai dual Lie x·φ=−φ∘ρx, sehingga φ⊗w dipetakan menjadi σxT−Tρx. B31-05C sebaliknya memakai dual grup g·φ=φ∘ρ(g⁻¹), sehingga identifikasi memberi σgTρ(g⁻¹). Kedua tujuan dan operasi dibedakan secara eksplisit.
+
+Pada M3,three distinct atoms memberi pairwise meet0/join1 dan distributivity failure;N5 memakai chain0<a<b<1 serta atom c yang incomparable a,b. Unit33-14A–C hanya menotasikan M3,14D–E hanya N5,14F membandingkan keduanya. Join-irreducible⇒prime membutuhkan distributivity;finite decomposition saja tidak. Bab18 memisahkan finite lattice,powerset arbitrary,bounded rational counterexample,all-sups criterion dan Z tanpa bounds.
+
+Graf R07 menambah dependensi intraBab dan67 bekal lintasBab dengan alasan di `cards_r07_pemakai_lintas_bab.txt`. Inverse users dibangkitkan dari Alat;bukan edges Orientasi. Periksa necessity/kecukupan setiap edge secara independen. Bab-level calculations di `cards_r07_latihan_bab.txt` melengkapi maksimal tiga contoh pendek per Bab dan tidak berarti semua contoh telah diuji mesin.

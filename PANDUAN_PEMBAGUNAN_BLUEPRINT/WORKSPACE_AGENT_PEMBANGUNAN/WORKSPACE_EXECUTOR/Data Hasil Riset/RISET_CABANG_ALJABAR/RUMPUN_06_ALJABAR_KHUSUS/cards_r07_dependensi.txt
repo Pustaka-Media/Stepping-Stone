@@ -1,0 +1,101 @@
+# Lima/enam kolom sesuai A–E/F; '-' berarti tiada tambahan intraBab; references lain tetap berasal TOOLS/LOCAL.
+B29-01 | - | A | A | A | A B D
+B29-02 | - | A | A B | A B | B
+B29-03 | - | A | A | A B C | A B C D
+B29-04 | - | A | A B | A B C | A B
+B29-05 | - | A | A B | A B C | B C | B C E
+B29-06 | - | A | A | A B | A B D
+B29-07 | - | A | A | A C | A B C D
+B29-08 | - | A | A B | A B | A B C
+B29-09 | - | A | A B | A B | A D
+B29-10 | - | A | A B | A B | A B C
+B29-11 | - | A | A B | A B | A B C D
+B29-12 | - | A | A B | A B | A B C D
+B29-13 | - | A | A B | A B C | A B D
+B29-14 | - | A | A B | A B C | A B C D
+B29-15 | - | A | A B | A B | A B D
+B29-16 | - | A | A B | B C | A B
+B29-17 | - | A | A B | A B C | A B
+B29-18 | - | A | A | A B | A B C D
+B30-01 | - | A | A B | A B C | A B C
+B30-02 | - | A | A B | A C | A C
+B30-03 | - | A | A B | A C | A
+B30-04 | - | A | A | A | A
+B30-05 | - | A | A B | A C | A D
+B30-06 | - | A | A B | A B C | A
+B30-07 | - | A | A B | A C | A C
+B30-08 | - | A | A | A B C | A C D
+B30-09 | - | A | A B | A C | A
+B30-10 | - | A | A B | A | A B
+B30-11 | - | A | A B | A B | A B
+B30-12 | - | A | A B | A B C | A B C D
+B30-13 | - | A | A B | A | A B C | A B C
+B30-14 | - | A | A | A | A B C D
+B30-15 | - | A | A | A B | A B C
+B30-16 | - | A | A B | A B | A B C
+B30-17 | - | A | A B | A B C | B C D
+B30-18 | - | A | A B | A B | A B C D
+B30-19 | - | A | A | A | A B C D
+B31-01 | - | A | A | A B | A C D
+B31-02 | - | A | A B | A B | A B C D
+B31-03 | - | A | A B | A B | A
+B31-04 | - | A | A B | A C | B C
+B31-05 | - | A | A B | A | B C
+B31-06 | - | A | A B | A B C | A B C D
+B31-07 | - | A | A B | A B C | B C
+B31-08 | - | A | A B | A B | A B C
+B31-09 | - | A | A B | A B C | A C D
+B31-10 | - | A | A B | A B C | A B C
+B31-11 | - | A | A B | A B C | A B
+B31-12 | - | A | A B | A B C | A B C D
+B31-13 | - | A | A B | A B C | C D
+B31-14 | - | A | A B | A B C | A D | A C D
+B31-15 | - | A | A B | A B C | A B
+B31-16 | - | A | A B | A B C | A B C
+B31-17 | - | A | A B | A B C | A B C D
+B31-18 | - | A | A | A | A B C D
+B31-19 | - | A | A B | A B C | A B C D
+B31-20 | - | A | A B | A | A B C D
+B32-01 | - | A | A B | A B C | A B C
+B32-02 | - | A | A B | A B C | A B C D
+B32-03 | - | A | A B | A B C | A
+B32-04 | - | A | A B | A C | A B C D
+B32-05 | - | A | A B | A B C | A B C
+B32-06 | - | A | A B | A B C | A B
+B32-07 | - | A | A | A B C | A B C D
+B32-08 | - | A | A B | A | A B C
+B32-09 | - | A | A B | A B C | A B C D
+B32-10 | - | A | A B | A B C | A B
+B32-11 | - | A | A B | A B C | A B C D
+B32-12 | - | A | A B | A B C | A B C D
+B32-13 | - | A | A B | A B C | A C D
+B32-14 | - | A | A B | A B | A B
+B32-15 | - | A | A B | A B C | A B C D
+B32-16 | - | A | A | A C | A B C D | A B C D E
+B32-17 | - | A | A B | A | A B C D
+B32-18 | - | A | A B | A B C | A B C D
+B32-19 | - | A | A B | A B C | A B C
+B32-20 | - | A | A B | A B | A B C D
+B32-21 | - | A | A | A | A B C D
+B33-01 | - | A | A B | A B C | A B
+B33-02 | - | A | A B | A B C | A B C
+B33-03 | - | A | A B | A | A
+B33-04 | - | A | A B | A B C | A B C D
+B33-05 | - | A | A B | A B | A B C
+B33-06 | - | A | A | A C | A B D
+B33-07 | - | A | A B | A | A B C D
+B33-08 | - | A | A B | A B | A B C
+B33-09 | - | A | A B | A B | A B C
+B33-10 | - | A | A B | A B | A B C D
+B33-11 | - | A | A | A B C | A B C D
+B33-12 | - | A | A B | A B C | A B
+B33-13 | - | A | A B | A C | A B
+B33-14 | - | A | A B | - | D | A B C D E
+B33-15 | - | A | A B | A C | A B C D
+B33-16 | - | A | A B | A C | A B C D
+B33-17 | - | A | A B | A B C | A B C D
+B33-18 | - | A | A B | A B C | A B C
+B33-19 | - | A | A B | A B C | A B C D
+B33-20 | - | A | A B | A C | A
+B33-21 | - | A | A B | A B C | A B C D
+B33-22 | - | A | A | A | A B C D

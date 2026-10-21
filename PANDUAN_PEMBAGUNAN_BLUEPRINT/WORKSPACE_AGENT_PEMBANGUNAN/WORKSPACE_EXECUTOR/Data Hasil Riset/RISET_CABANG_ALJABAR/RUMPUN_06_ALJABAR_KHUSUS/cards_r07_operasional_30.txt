@@ -1,0 +1,96 @@
+[ei,ej]=Σr cijr er :: 1) Hitung bracket pada pasangan basis. 2) Definisikan[x,y]=Σij xi yj[ei,ej]; ekspansi coefficients membuktikan bilinearitas.
+x,y∈L, [x,x]=0 :: 1) Expand[x+y,x+y]=[x,y]+[y,x]. 2) Karena diagonal nol,sum ini nol,maka[x,y]=−[y,x]. :: k field arbitrary; termasuk characteristic2,alternating tetap aksioma.
+J(x,y,z) cyclic Jacobi :: 1) Ganti[y,[z,x]] dengan−[y,[x,z]] dan[z,[x,y]] dengan−[[x,y],z]. 2) Pindah suku dalam J=0 untuk memperoleh bentuk derivation.
+L=k²,[x,y]=0 :: 1) Setiap bilinear bracket nol memenuhi[x,x]=0. 2) Tiap nested bracket juga nol,sehingga Jacobi tanpa menuntut L=0.
+a,b,c independent, [a,b]=a,[b,c]=b,[c,a]=c :: 1) Evaluasi nested brackets pada triple(a,b,c):hasil a,b,c. 2) Jumlah a+b+c≠0 membantah Jacobi meskipun bracket alternating.
+A associative,[x,y]=xy−yx :: 1) Gunakan distributivity multiplication untuk linearitas dua slot. 2) Substitusi y=x menghasilkan xx−xx=0.
+words xyz di free associative algebra :: 1) Expand[x,[y,z]]=xyz−xzy−yzx+zyx dan dua cyclic shifts. 2) Setiap word muncul dengan coefficients+1 dan−1,sehingga total identik nol.
+Eij matrix units :: 1) Dari multiplication matrix hitung EijEkl=δjkEil. 2) Kurangi product reversed untuk bracket; khusus[E12,E21]=E11−E22.
+tr X=Σi Xii :: 1) Hitung tr(XY)=Σij XijYji dan tr(YX)=Σij YijXji. 2) Tukar dummy indices dan commutativity scalars untuk equality,kemudian tr[X,Y]=0.
+e,f,h basis sl2 :: 1) Hitung[[h,e],f]=[2e,f]=2h. 2) Hitung[h,[e,f]]=[h,h]=0; karena h≠0,bracket tidak associative.
+S=span(s1,…,sr) :: 1) Selesaikan coordinates[si,sj] dalam basis S untuk setiap pair. 2) Jika semua masuk S,bilinear expansion menjaga bracket arbitrary members S.
+Si subalgebras :: 1) Untuk x,y∈∩Si,masing-masing Si memuat[x,y] dan semua linear combinations. 2) Maka intersection subalgebra; intersection seluruh candidates adalah generated subalgebra.
+S0=span A, S_(n+1)=Sn+[Sn,Sn] :: 1) Iterasikan penambahan brackets sampai rank span tidak bertambah. 2) Subspace stabil tertutup bracket dan terkandung setiap subalgebra containing A,sehingga generated.
+S=ke,T=kf di sl2 :: 1) S,T tertutup bracket karena[e,e]=[f,f]=0. 2) [e,f]=h di luar span(e,f),maka S+T gagal closure.
+S=kh di sl2 :: 1) Internal bracket S nol sehingga S subalgebra. 2) [e,h]=−2e di luar kh,maka S bukan ideal.
+φ:L→M Lie hom,I=kerφ :: 1) Untuk i∈I,x∈L,hitungφ[x,i]=[φx,0]=0. 2) Jadi[x,i]∈I; linear kernel memberi closure addition/scalar.
+I,J ideals :: 1) Expand[x,i+j]=[x,i]+[x,j]∈I+J. 2) Untuk intersection,setiap[x,u] berada kedua ideals; ini membuktikan dua closures.
+D=[L,L]=span{[x,y]} :: 1) Jacobi memberi[z,[x,y]]=[[z,x],y]+[x,[z,y]],keduanya dalam D. 2) Extend linear ke generator span,sehingga[L,D]⊆D.
+Z(L)={z:[x,z]=0 semua x} :: 1) Untuk az+bw,bracket[x,az+bw]=a[x,z]+b[x,w]=0. 2) Jadi Z subspace dan[L,Z]=0⊆Z.
+C_L(S)={x:[x,s]=0 semua s∈S} :: 1) Jika x,y commute dengan s,Jacobi memberi[[x,y],s]=[x,[y,s]]−[y,[x,s]]=0. 2) Jadi centralizer subalgebra; contoh C(h)=kh menunjukkan tidak selalu ideal.
+φ linear,L dan M Lie :: 1) Uji φ[ei,ej]=[φei,φej] semua basis pairs. 2) Expand[x,y] bilinear untuk memperluas equality ke seluruh L.
+Imφ={φx:x∈L} :: 1) Ambil u=φx,v=φy lalu[u,v]=φ[x,y]. 2) Hasil kembali di image; linearity juga menjaga subspace.
+kerφ dan Imφ :: 1) Selesaikanφx=0 untuk menentukan kernel. 2) Kernel0 memberi injective dan rankφ=dim M memberi onto; kedua conditions bersama memberi isomorphism.
+φ bijective Lie hom :: 1) Untuk u=φx,v=φy,hitungφ⁻¹[u,v]=φ⁻¹φ[x,y]. 2) Hasil[x,y]=[φ⁻¹u,φ⁻¹v],jadi inverse menjaga bracket.
+P basis-change invertible :: 1) Tetapkan bracket baru[x,y]new=P⁻¹[Px,Py]old. 2) Nested Jacobi baru sama P⁻¹ kali Jacobi lama,sehingga nol; constants ditransformasikan dua input,satu output.
+I ideal,[x+I,y+I] :: 1) Ganti wakil x+i,y+j; residual[i,y]+[x,j]+[i,j]∈I. 2) Maka kelas bracket bebas wakil dan projection menjaga bracket.
+q:L→L/I :: 1) Alternating turun karena[qx,qx]=q[x,x]=0. 2) Jacobi quotient sama q dari Jacobi L,jadi nol oleh surjectivity q.
+φ̄:L/kerφ→Imφ :: 1) Tetapkanφ̄(x+kerφ)=φx; equality images tepat equality classes. 2) Map onto image dan injective,sertaφ̄[qx,qy]=[φx,φy].
+J ideal L containing I :: 1) qJ ideal quotient karena[qx,qj]=q[x,j]∈qJ. 2) Preimage ideal quotient mengandung I; q⁻¹(qJ)=J dan q(q⁻¹K)=K memberi inverse correspondence.
+S=kh⊂sl2 :: 1) Dalam vector quotient,S membuat h+S=0. 2) Bracket memakai wakil h memberi[e,h]+S=−2e+S≠0,sedangkan wakil0 memberi0; formula gagal.
+ad_x(y)=[x,y] :: 1) Evaluasi ad_(ax+by)(z)=a[x,z]+b[y,z]. 2) Equality semua z memberi linearitas x↦ad_x; columns ad_h dibaca dari[h,e],[h,f],[h,h].
+ad:L→End(L) :: 1) Evaluasi[ad_x,ad_y]z=[x,[y,z]]−[y,[x,z]]. 2) Jacobi mereduksi hasil ke[[x,y],z]=ad_[x,y]z,sehingga ad Lie hom.
+ker ad dan Z(L) :: 1) ad_x=0 tepat ketika[x,y]=0 setiap y. 2) Ini definisi center; first iso memberi L/Z(L)≅ad(L).
+X=(xij) commute semua Eij :: 1) [X,Eii]=0 memaksa seluruh entries off-diagonal X nol. 2) [diag(di),Eij]=(di−dj)Eij memaksa semua di sama,sehingga X scalar.
+L abelian nonzero :: 1) Untuk setiap x,y,hitung ad_x(y)=0. 2) Kernel ad seluruh L,sehingga adjoint tidak injective walau L mempunyai representasi faithful lain.
+D matrix unknown,D[ei,ej] :: 1) Substitusi entries D ke equality D[ei,ej]=[Dei,ej]+[ei,Dej]. 2) Selesaikan linear equations entries; bilinearity menjamin cukup basis pairs.
+D,E∈Der(L) :: 1) Expand DE[x,y] dan ED[x,y] dua kali Leibniz. 2) Mixed terms cancel sehingga[D,E][x,y]=[[D,E]x,y]+[x,[D,E]y].
+ad_x bracket operator :: 1) Jacobi memberi[x,[y,z]]=[[x,y],z]+[y,[x,z]]. 2) Ini persis Leibniz ad_x; substitusi y=f dalam sl2 memberi ad_e(f)=h.
+D∈Der(L),[D,ad_x] :: 1) Evaluasi pada y:D[x,y]−[x,Dy]. 2) Leibniz mengubah hasil menjadi[Dx,y]=ad_Dx(y),maka inner derivations ideal.
+L=k abelian,D=id :: 1) Kedua sisi Leibniz nol untuk semua input,so D derivation. 2) Semua ad_x=0 tetapi id≠0,sehingga D bukan inner.
+L^(r+1)=[L^(r),L^(r)] :: 1) Mulai L^(0)=L dan gunakan derived ideal closure. 2) Karena tiap term subalgebra,bracket-nya term berikut berada di term sebelumnya,sehingga series menurun.
+L=span(h,e),[h,e]=e :: 1) Semua brackets linear combination e dan[h,e]=e menjamin L′=ke. 2) Karena[e,e]=0,L″=0 dan L tidak abelian,length2.
+S≤L, q:L→L/I :: 1) Induksi brackets memberi S^(r)⊆L^(r) dan q(L^(r))=(L/I)^(r). 2) Jika L^(m)=0,kedua projected/subseries juga nol pada m.
+I solvable length a,L/I length b :: 1) q(L^(b))=0 memberi L^(b)⊆I. 2) Turunkan a kali lagi:L^(a+b)⊆I^(a)=0.
+L=sl2 pada characteristic0 :: 1) Relasi e=[h,e]/2,f=−[h,f]/2,h=[e,f] memberi[L,L]=L. 2) Derived terms tetap L≠0 sehingga tidak solvable.
+γ1=L,γ_(r+1)=[L,γr] :: 1) Jacobi menjaga ideal property saat γr ideal. 2) Induksi memberi γr ideals dan γ_(r+1)⊆γr.
+L^(r)⊆γ_(r+1) :: 1) Base r=0 ialah L=γ1. 2) Jika inclusion berlaku,bracket dua members L^(r) berada[L,γ_(r+1)]=γ_(r+2); termination γ memaksa derived termination.
+Borel2[h,e]=e :: 1) Hitung γ2=ke. 2) Karena[L,ke]=ke,semua γr untuk r≥2 tetap ke≠0; ini tidak nilpotent meski derived length2.
+γc≠0,γ_(c+1)=0 :: 1) Ambil0≠z∈γc. 2) Karena[L,γc]=0,z commute dengan seluruh L,sehingga center nonzero.
+Un strictly upper triangular n×n :: 1) Product entries pada superdiagonal distance≥r dan≥s berada distance≥r+s. 2) Iterasi brackets memberi γr distance≥r; γn=0 dan chain matrix units memberi class n−1 untuk n≥2.
+H span(x,y,z),[x,y]=z central :: 1) Inner bracket selalu dalam kz. 2) Outer bracket dengan kz nol,sehingga setiap term Jacobi nol terpisah.
+v=ax+by+cz di H :: 1) Hitung[v,x]=−bz dan[v,y]=az. 2) Center memaksa a=b=0; semua brackets span z,memberi Z(H)=H′=kz.
+γ2(H)=kz :: 1) [x,y]=z menunjukkan γ2 nonzero. 2) Karena[L,z]=0,γ3=0 sehingga nilpotency class2.
+I=span(x,z) di H :: 1) [y,x]=−z,[x,x]=[z,x]=0 dan brackets dengan z nol. 2) Jadi[L,I]⊆I; quotient dimension1 mempunyai bracket nol.
+Dx=ax,Dy=by,Dz=cz :: 1) Terapkan Leibniz pada[x,y]=z untuk memperoleh c=a+b. 2) Pairs yang memuat z tetap nol; karena itu condition tersebut cukup.
+φ automorphism H :: 1) z central implies[φz,φv]=φ[z,v]=0 semua v. 2) Surjectivity φ memberi φz∈kz dan injectivity memaksa coefficient λ≠0.
+φx=ax+cy+pz,φy=bx+dy+qz :: 1) Bracket kedua images ialah(ad−bc)z karena central shifts lenyap. 2) Equality φz=φ[x,y] memaksa λ=det A.
+p,q central shifts :: 1) Tetapkanφx=x+pz,φy=y+qz,φz=z. 2) Bracket preserved dan inverse mengganti p,q dengan−p,−q,sehingga automorphism.
+M columns(a,c,p),(b,d,q),(0,0,det A) :: 1) Expand determinant lewat column ketiga:det M=(det A)². 2) Jika det A≠0,map bijective dan menjaga bracket generator,sehingga Lie automorphism.
+φx=x+z,φy=y :: 1) Pada quotient H/kz,kedua x dan y classes tetap. 2) Namunφx≠x di H,jadi action quotient tidak faithful.
+e=E12,f=E21,h=E11−E22 :: 1) Gunakan EijEkl=δjkEil untuk tiga products reversed. 2) Diperoleh[h,e]=2e,[h,f]=−2f,[e,f]=h dan sisanya oleh alternating/skew.
+v=ae+bf+ch di sl2 :: 1) [h,v]=2ae−2bf=0 memberi a=b=0. 2) Lalu[e,ch]=−2ce=0 memberi c=0,jadi center nol.
+I nonzero ideal sl2,k char0 :: 1) Polynomial projections ad_h pada eigenvalues2,−2,0 mengambil satu basis component nonzero dalam I. 2) Bracket e atau f atau h dengan seluruh L menghasilkan tiga basis,sehingga I=L.
+h=diag(1,−1) :: 1) h∈sl2 tetapi h²=I. 2) tr I=2≠0 pada char0,sehingga ordinary multiplication tidak closed.
+sl2(F2),I=diag(1,1) :: 1) tr I=0 pada F2,sehingga I∈sl2. 2) I commute semua matrices dan bukan nol; center nonzero membantah simplicity. :: Field F2; division2 dan distinct-weight proof char0 tidak dipakai.
+ad_e,ad_f,ad_h dalam basis(e,f,h) :: 1) Susun columns dari images brackets; khusus ad_h=diag(2,−2,0). 2) Multiplikasikan operator matrices untuk memeriksa[ad_e,ad_f]=ad_h.
+ρ:L→End(V),x·v=ρx(v) :: 1) Hitung(ρxρy−ρyρx)v=x·(y·v)−y·(x·v). 2) Equality denganρ[x,y] pada setiap v adalah criterion representation Lie.
+ρx=0 pada V :: 1) Semua commutator operator nol,sama denganρ[x,y]. 2) Setiap subspace V invariant karena semua images nol; irreducible hanya bila dim V=1.
+ρ:sl2↪M2(k) :: 1) Inclusion menjaga bracket karena bracket ambient komutator yang sama. 2) Matrix units e,f,h independent sehingga kernel0 dan natural representation faithful.
+ρ:L→gl1(k)=k :: 1) Scalar operators commute,makaρ[x,y]=0. 2) Karena linearity,ρ mematikan[L,L] dan factor melalui abelianization; untuk sl2 hasilnyaρ=0.
+T:V→W intertwiner Lie :: 1) Uji Tρ(ei)=σ(ei)T pada basis L. 2) Linearity memperluas ke semua x; jika v di kernel,maka Tρxv=0 sehingga kernel invariant.
+W invariant subspace V :: 1) Hitungρ(ei)wj untuk basis W dan L. 2) Jika seluruh images dalam W,linear combinations memberiρ(L)W⊆W.
+q:V→V/W :: 1) Wakil v+w memberi difference ρxw∈W sehingga quotient action bebas wakil. 2) Commutator identity quotient ialah q diterapkan identity di V.
+ρ⊕σ pada V⊕W :: 1) Tetapkan block diag(ρx,σx). 2) Komutator block diagonal ialah diag(ρ[x,y],σ[x,y]),maka direct sum representation.
+ρ*(x)φ=−φ∘ρ(x) :: 1) Dual operator matrix−ρxᵀ. 2) Hitung[−ρxᵀ,−ρyᵀ]=−[ρx,ρy]ᵀ=ρ*([x,y]).
+L=kx,ρx=J2 satu Jordan block :: 1) Eigenspace J2 satu line invariant,sehingga reducible. 2) Complement invariant line harus eigenline berbeda,tetapi eigenspace hanya satu; module indecomposable.
+Tx=ρVx⊗I+I⊗ρWx :: 1) Aplikasikan pada v⊗w untuk memberiρVx(v)⊗w+v⊗ρWx(w). 2) Bilinear descent membuat well-defined dan linear dalam x.
+Tx pada tensor :: 1) Expand[Tx,Ty]; dua cross commutators nol karena operators bekerja pada factors berbeda. 2) Dua terms tersisaρV[x,y]⊗I+I⊗ρW[x,y]=T_[x,y].
+x·A=σxA−Aρx pada Hom(V,W) :: 1) Evaluasi aksi diagonal pada φ⊗w:−(φ∘ρx)⊗w+φ⊗σxw. 2) Tensor-Hom map mengubahnya menjadiσxA−Aρx,sehingga identification Lie-equivariant.
+Tr aksi induced pada quotient symmetric/exterior :: 1) Aksi x pada uv−vu tetap sum commutator relations. 2) Aksi x pada v² ialah(xv)v+v(xv),relasi exterior; ideals invariant sehingga aksi turun.
+Group tensor product vs Lie tensor sum :: 1) Untuk grup,ρ(1)⊗σ(1)=I pada tensor. 2) Untuk Lie,Tx harus linear dalam x; formulaρx⊗σx quadratic,sedangkan operator sum linear.
+∂x(x^ay^b)=a x^(a−1)y^b :: 1) Pada product monomials,coefficient(a+c) terpisah menjadi a+c untuk Leibniz. 2) Extend linear ke polynomials; formal derivative tidak memakai limit.
+vi=x^(m−i)y^i :: 1) Apply x∂x memberi(m−i)vi dan y∂y memberi i vi. 2) Selisihnya hvi=(m−2i)vi,dengan weights distinct di char0.
+e=x∂y,f=y∂x :: 1) Differentiate vi untuk evi=i v_(i−1),fvi=(m−i)v_(i+1). 2) Pada endpoints coefficients0 menjamin aksi tetap dalam Pm.
+E,F,H matrices basis vi :: 1) Pada vi,hitung(EF−FE)vi=((m−i)(i+1)−i(m−i+1))vi=(m−2i)vi. 2) Weight difference memberi[H,E]=2E,[H,F]=−2F pada seluruh basis.
+W⊆Pm nonzero invariant :: 1) Polynomial projections H mengisolasi satu vi dari nonzero member W. 2) Iterasi E,F dengan coefficients interior nonzero menjangkau semua vj,sehingga W=Pm. :: k=C,m≥0; finite dimension dan characteristic0 untuk distinct weights/nonzero coefficients.
+Lψ=L⊕kz,ψ alternating :: 1) Expand Jacobi dan pisahkan L-component dengan central component. 2) L-component nol; central componentΣcyc ψ([x,y],z) harus nol dan condition ini juga cukup.
+p:Lψ→L, z=(0,1) :: 1) Formula bracket memberi[z,(x,a)]=0,sehingga kernel p central. 2) p menjaga bracket dan onto,memberi central extension tepat.
+L=k² abelian,ψ((a,b),(c,d))=ad−bc :: 1) Cocycle condition otomatis karena semua brackets base nol. 2) Lift basis x,y menghasilkanψ(x,y)=1,sehingga[x,y]=z,algebra Heisenberg.
+T(x,a)=(x,a+λx) :: 1) Hitung T bracket di Lψ:([x,y],ψ(x,y)+λ[x,y]). 2) Bracket images di Lψ′ bernilai([x,y],ψ′(x,y)); equality iffψ′−ψ=λ[,].
+ψ=0 dan section s(x)=(x,0) :: 1) s[x,y]=[sx,sy] bilaψ=0,memberi splitting Lie. 2) Untuk abelian base denganψ≠0,bracket lifts tetapψz tidak nol,sehingga tidak ada Lie splitting.
+H basis x,y,z :: 1) Hitung table brackets lalu center dari equations[v,x]=[v,y]=0. 2) Projection H→H/kz memberi abelian2 dimension dan γ3=0,sebagai certificate lengkap.
+Borel2 dan H :: 1) Tulis derived masing-masing ke lalu0,dan kz lalu0. 2) Lower central Borel stabil ke,sedangkan H mencapai0,sehingga dua notions terpisah.
+Pm untuk m=2 :: 1) Susun E,F,H pada(v0,v1,v₂) memakai coefficients i dan2−i. 2) Periksa commutator EF−FE=H dan weights2,0,−2; projections dan raising/lowering membuktikan irreducibility.
+D=diag(1,1,2) pada H :: 1) Leibniz[x,y] memberi Dz=2z=[x,y]+[x,y]. 2) Semua inner derivations image-nya central,tetapi Dx=x tidak central,sehingga D outer.
+Aksi Lie linear versus aksi grup :: 1) Klasifikasikan equationρ[x,y]=[ρx,ρy] sebagai representation Lie danρ(gh)=ρgρh sebagai representation grup. 2) Tensor construction29 dipakai pada kedua domain dengan rumus berbeda; tidak menyimpulkan integrasi Lie group.
