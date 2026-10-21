@@ -1,0 +1,43 @@
+## 1. Cakupan blok C+
+unit B29-33: 505 | C+ berubah: 98 | C+ tidak berubah: 407
+C+ berubah per buku: {'B29': 84, 'B30': 3, 'B31': 6, 'B32': 3, 'B33': 2}
+C+ tidak berubah per buku: {'B29': 7, 'B30': 93, 'B31': 95, 'B32': 103, 'B33': 109}
+median panjang C+ R06/R07 (semua unit): 202 -> 196
+median panjang C+ berubah: 179.0
+median panjang C+ tidak berubah: 205
+total karakter C+ R06: 82646 R07: 84452
+unit tidak berubah dengan C+ <120 karakter: 154 / 407
+
+## 2. Fragmen tambahan tanpa irisan kosakata
+fragmen baru: 190
+fragmen baru tanpa irisan dgn Poin/judul/Definisi: 55 | unit terdampak: 48
+    B29-02B | Contoh: Di Q², φ=2ε1−ε2 dan v=3e1+5e2 memberi ev(φ, v)=1, sedangkan ev(3φ, v)=3
+    B29-02C | Contoh: Untuk V=Q² dan v=2e1−e2, J(v)(3ε1+4ε2)=2 karena 3·2+4·(−1)=2
+    B29-02D | Contoh: Jika f:Q²→Q² bermatriks [[1, 2], [0, 3]], maka f*(ε2)=3ε2 dan f*(ε1)=ε1+2ε2
+    B29-02D | Latihan: Hitung f*(2ε1−ε2), kemudian periksa nilainya pada v=e1+e2 dengan evaluasi sesudah
+    B29-03B | Contoh: Pada hasil bagi, q([e1+e2,f1])=e1⊗f1+e2⊗f1 sehingga koefisien e2⊗f1 ialah 1+0=1
+    B29-03D | Contoh: Untuk r=[e1+e2,f1]−[e1,f1]−[e2,f1] di N, koefisien q(r) adalah 1+1−2=0
+    B29-03E | Contoh: Fungsional ε1⊗η1 turun ke hasil bagi dan memberi (ε1⊗η1)(e1⊗f1)=1·1=1
+    B29-04A | Contoh: Untuk b(x,y)=x1y1+x2y2, nilai b((2,1), (3,4))=2·3+1·4=10
+    B29-04D | dengan klaim akhir 2·3=6
+    B29-05C | Contoh: Pada kombinasi t=3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2, ℓ21(t)=6
+dari jumlah itu, fragmen dgn >=2 kata isi: 52 | unit terdampak: 45
+    B29-02B | Contoh: Di Q², φ=2ε1−ε2 dan v=3e1+5e2 memberi ev(φ, v)=1, sedangkan ev(3φ, v)=3
+    B29-02C | Contoh: Untuk V=Q² dan v=2e1−e2, J(v)(3ε1+4ε2)=2 karena 3·2+4·(−1)=2
+    B29-02D | Contoh: Jika f:Q²→Q² bermatriks [[1, 2], [0, 3]], maka f*(ε2)=3ε2 dan f*(ε1)=ε1+2ε2
+    B29-02D | Latihan: Hitung f*(2ε1−ε2), kemudian periksa nilainya pada v=e1+e2 dengan evaluasi sesudah
+    B29-03B | Contoh: Pada hasil bagi, q([e1+e2,f1])=e1⊗f1+e2⊗f1 sehingga koefisien e2⊗f1 ialah 1+0=1
+    B29-03D | Contoh: Untuk r=[e1+e2,f1]−[e1,f1]−[e2,f1] di N, koefisien q(r) adalah 1+1−2=0
+    B29-03E | Contoh: Fungsional ε1⊗η1 turun ke hasil bagi dan memberi (ε1⊗η1)(e1⊗f1)=1·1=1
+    B29-04A | Contoh: Untuk b(x,y)=x1y1+x2y2, nilai b((2,1), (3,4))=2·3+1·4=10
+    B29-04D | dengan klaim akhir 2·3=6
+    B29-05C | Contoh: Pada kombinasi t=3e1⊗f1−e1⊗f2+6e2⊗f1−2e2⊗f2, ℓ21(t)=6
+
+## 3. Duplikasi fragmen lintas unit
+fragmen dipakai >1 unit: 185 | unit terdampak: 160 | maks unit per fragmen: 3
+    3 unit | E12E21=E11 dan E21E12=E22, sehingga[E12, E21]=diag(1, −1)
+    3 unit | Hitung [h, E12]=2E12 untuk h diagonal tersebut, lalu bandingkan nested bracket associative yang gaga
+    3 unit | Centralizer h=kh bukan ideal
+    3 unit | Center solve[ah+be, h]=−be, [ah+be, e]=ae memberi a=b=0
+    3 unit | Pada Borel2 dengan[h, e]=e, derived ideal ke closed bracket dengan h dan e
+    3 unit | Pada Heisenberg H, ad_x(y)=z, ad_y(x)=−z, ad_z=0

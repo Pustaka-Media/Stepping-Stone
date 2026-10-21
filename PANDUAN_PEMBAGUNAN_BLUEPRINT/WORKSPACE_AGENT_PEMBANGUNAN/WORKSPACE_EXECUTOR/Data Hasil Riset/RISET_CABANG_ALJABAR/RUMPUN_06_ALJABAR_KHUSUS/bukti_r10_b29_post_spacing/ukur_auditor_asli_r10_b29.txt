@@ -1,0 +1,20 @@
+=== RINGKASAN UKUR AUDIT R08 ===
+populasi: 505 | authored: 187 | sisa: 318
+per buku: {"B29": {"authored": 91, "sisa": 0}, "B30": {"authored": 27, "sisa": 69}, "B31": {"authored": 29, "sisa": 72}, "B32": {"authored": 20, "sisa": 86}, "B33": {"authored": 20, "sisa": 91}}
+unit berubah >=1 field: 319 | substantif di luar authored: 132
+restatement Tujuan->Orientasi: 96 (authored 96 )
+cacat mekanis: '.;' = 0 | 'Lanjutkan dengan <verb>' = 0
+  tujuan_formulaik: total 234 (authored 0, sisa 234)
+  tujuan_berkutip: total 312 (authored 0, sisa 312)
+  tujuan_memuat_langkah_pertama_verbatim: total 217 (authored 0, sisa 217)
+  definisi_hanya_notasi: total 318 (authored 0, sisa 318)
+  langkah_tanpa_simbol: total 0 (authored 0, sisa 0)
+  contoh_kalimat_pertama_le6_kata: total 172 (authored 7, sisa 165)
+  contoh_diawali_negasi_atau_meta: total 6 (authored 0, sisa 6)
+  token_inggris_inti: total 291 (authored 75, sisa 216)
+  token_inggris: total 209 (authored 51, sisa 158)
+duplikasi: fragmen 185 di 160 unit; authored terlibat 0
+graf: 1515 edge; identik R07: False | dalam Bab 755 | antar Bab 760
+registry: 836 kasus; unit 125 (authored 98 ); byte-identik R07: False
+prosedur: {'jumlah_langkah': 1010, 'langkah_unik': 1010, 'median_panjang_char': 75.0, 'langkah_kurang_30_char': 45, 'unit_semua_langkah_tanpa_simbol': 0}
+JSON ditulis ke /home/user/PANDUAN_KERJA_ARENA_AGENT/PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_ALJABAR/RUMPUN_06_ALJABAR_KHUSUS/bukti_r10_b29_post_spacing/ukur_auditor_asli_r10_b29.json
