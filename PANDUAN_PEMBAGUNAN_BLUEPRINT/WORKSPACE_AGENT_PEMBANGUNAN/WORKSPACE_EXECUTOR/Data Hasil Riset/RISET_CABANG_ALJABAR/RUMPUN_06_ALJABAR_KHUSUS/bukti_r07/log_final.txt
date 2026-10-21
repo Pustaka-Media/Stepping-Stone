@@ -1,0 +1,34 @@
+$ python3 -B bangun_r06_lanjutan.py validate
+PASS [(29, 18, 91), (30, 19, 96), (31, 20, 101), (32, 21, 106), (33, 22, 111)] 1026
+EXIT_CODE=0
+
+$ python3 -B bangun_r06_lanjutan.py build
+run 29 78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341
+run 30 7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b
+run 31 a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064
+run 32 fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca
+run 33 c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9
+PASS [(29, 18, 91), (30, 19, 96), (31, 20, 101), (32, 21, 106), (33, 22, 111)] 1026
+EXIT_CODE=0
+
+$ python3 -B bangun_r06_lanjutan.py validate
+PASS [(29, 18, 91), (30, 19, 96), (31, 20, 101), (32, 21, 106), (33, 22, 111)] 1026
+EXIT_CODE=0
+
+$ python3 -B uji_r06_lanjutan.py
+run 29 78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341
+run 30 7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b
+run 31 a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064
+run 32 fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca
+run 33 c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9
+PASS [(29, 18, 91), (30, 19, 96), (31, 20, 101), (32, 21, 106), (33, 22, 111)] 1026
+PASS [(29, 18, 91), (30, 19, 96), (31, 20, 101), (32, 21, 106), (33, 22, 111)] 1026
+{"status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN", "phase": "PERBAIKAN_R07_BUKU29_33", "baseline_commit": "566f37591e9c1fab7e333119f3db7fc337e51127", "books": {"29": {"chapters": 18, "briefs": 91, "pattern": [5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5], "target_sha256": "78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341", "cards_sha256": "afc34c68786e5aed65bd2bebcbde16168d04f8249f1de2e348edc6efa4a3d6f3"}, "30": {"chapters": 19, "briefs": 96, "pattern": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5], "target_sha256": "7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b", "cards_sha256": "f7da3e1bde8837930c0ac8a3112cb8eceabdf1ad85e3571d2a38e676e8387db2"}, "31": {"chapters": 20, "briefs": 101, "pattern": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5], "target_sha256": "a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064", "cards_sha256": "a900dfb3ea8fdd563545223510c5adebd9f22b635cdacd9fc6d210073e6ff1b8"}, "32": {"chapters": 21, "briefs": 106, "pattern": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5], "target_sha256": "fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca", "cards_sha256": "d677dc7f280ee7a426881ffa36f6e4f59ff81d2fadfeccf1db2bb38737beb108"}, "33": {"chapters": 22, "briefs": 111, "pattern": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5, 5, 5, 5, 5, 5], "target_sha256": "c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9", "cards_sha256": "71d1b5f27bf9bff0e8aae592fd770b778e89497726a622d834a3fc4884e2e85b"}}, "briefs": 505, "fixtures": 745, "negative_mutants_rejected": ["bab_duplicate", "metadata_hilang", "sumber_palsu", "label_hilang", "batas_asli_salah", "catatan_kosong", "subbab_kurang", "bab_kurang", "id_palsu", "poin_truncated", "poin_kurang", "tujuan_duplicate", "alat_maju", "backlink_hilang", "urutan_label", "anchor-B29-03C", "anchor-B29-04C", "anchor-B29-08E", "anchor-B29-12D", "anchor-B29-14C", "anchor-B30-01A", "anchor-B30-02B", "anchor-B30-13C", "anchor-B30-15D", "anchor-B30-17E", "anchor-B31-06A", "anchor-B31-08B", "anchor-B31-10C", "anchor-B31-13B", "anchor-B31-17B", "anchor-B32-03A", "anchor-B32-09A", "anchor-B32-11C", "anchor-B32-14B", "anchor-B32-18C", "anchor-B33-10A", "anchor-B33-16D", "anchor-B33-17C", "anchor-B33-21B", "29-wrapper", "29-nesting", "29-h2", "30-wrapper", "30-nesting", "30-h2", "31-wrapper", "31-nesting", "31-h2", "32-wrapper", "32-nesting", "32-h2", "33-wrapper", "33-nesting", "33-h2", "CLI-foreign-path", "CLI-edited-spec"], "idempotent_files": 16, "protected_existing_files": 1026, "graph_edges": 1698, "graph_role": "Bekal Bab authored dan dependencies intraBab kritis;bukan graf lengkap/minimal semua lemma.", "missing_backlinks": 0, "forward_tools": 0, "layout_parser": "Reused generic parse in uji_r04_lanjutan.py; no historical tools edited. Syntax equality only.", "export_independent": false, "limits": "Not all propositions/examples tested. Manual proof additions still audit objects. Hypothesis anchors lexical,not mathematical theorem prover. Complete pairwise overlap review and independent audit not performed.", "historical_snapshot": "riwayat_artefak_r06_sebelum_r07.json", "audit_status": "BELUM_LULUS; status temuan diputuskan Auditor independen", "repair_cards_hashes": {"cards_r07_dependensi.txt": "067865df80cfcaaf709eb18fed60a1cb29c9630ba81b4d31ff96830b926f351f", "cards_r07_latihan_bab.txt": "2f365d8f7684f7c3816b4d39d2c2f0174eb7f7eaa73051089ff9a80fe3f214f3", "cards_r07_operasional_29.txt": "f389cd73e65aba75ed32cdcc7d801d5d86f2d9275e52baf47955f7a081c38f03", "cards_r07_operasional_30.txt": "5c32a4d617279f312b14af070510c9442b95a6a2a952ada601a887596b08acb2", "cards_r07_operasional_31.txt": "c0814d509e610951a141cb7a1f76203845abee03c581d9e5c87741c1a6b642f4", "cards_r07_operasional_32.txt": "d7d2ee3f35aa942ce997f264b6ec4937ff5338a2ebd4c78584becadaf315e6cc", "cards_r07_operasional_33.txt": "0ca74bd8e2c5c5333fec72095357a3c999d480ee6cc605af1e4f58216e1fdf43", "cards_r07_pemakai_lintas_bab.txt": "9c9d0e9e196868954a64e55fb7ebb7df06ea76582c0d2602d1c9660d1b2d9f48"}, "generator_sha256": "fcfb433bc439f7abbabb0757634ecbd46d74d698c0f69a2dde546e76965ab6eb"}
+EXIT_CODE=0
+
+PASS expanded idempotence: 20 artifacts byte-identical
+$ git diff --check
+EXIT_CODE=0
+PASS protected_existing_files=1026
+PASS deleted status list remains absent
+PASS historical R06 test driver, fixtures, CLI unchanged vs98916e3

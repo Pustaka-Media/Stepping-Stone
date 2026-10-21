@@ -1,0 +1,28 @@
+## 1. Graf rekonsiliasi dari Brief
+Brief: 600 | edge unik (alat→pemakai): 1922
+edge per buku konsumen: {'B28': 224, 'B29': 308, 'B30': 325, 'B31': 341, 'B32': 369, 'B33': 355}
+rujukan alat ganda dalam satu Brief: 0 []
+Brief tanpa alat (bekal metadata): 7
+Brief tanpa pemakai: 89
+
+## 2. Bandingkan dengan graf Executor
+edge Executor: 1698 | edge audit: 1922
+edge audit murni B29-33: 1698
+identik sebagai himpunan (B29-33): True
+hanya di Executor: []
+hanya di audit: [('B28-01A', 'B28-01B'), ('B28-01A', 'B28-01E'), ('B28-01B', 'B28-01C'), ('B28-01B', 'B28-01D'), ('B28-01B', 'B28-02A'), ('B28-01B', 'B28-02C'), ('B28-01B', 'B28-03A'), ('B28-01B', 'B28-04A'), ('B28-01B', 'B28-04C'), ('B28-01B', 'B28-05C')]
+  semuanya edge B28: True | jumlah: 224
+identik sebagai himpunan (600): False
+jumlah duplikat di Executor: 0
+klaim graf: {'briefs': 505, 'missing_backlinks': 0, 'forward_tools': 0}
+
+## 3. Timbal balik dan arah
+edge ke Brief tak dikenal atau maju: [] jumlah 0
+klaim 'missing_backlinks' dihitung ulang: 0
+Pemakai yang tidak tercatat sebagai Alat di sisi sebaliknya: 0 []
+
+## 4. Cakupan bekal per Bab
+Bab tanpa satu pun Alat: 0
+edge murni B29-33: 1698 | sama dengan graf Executor: True
+edge yang menyentuh B28: 224
+Batas graf: rol Executor = Bekal Bab authored dan dependencies intraBab kritis;bukan graf lengkap/minimal semua lemma.
