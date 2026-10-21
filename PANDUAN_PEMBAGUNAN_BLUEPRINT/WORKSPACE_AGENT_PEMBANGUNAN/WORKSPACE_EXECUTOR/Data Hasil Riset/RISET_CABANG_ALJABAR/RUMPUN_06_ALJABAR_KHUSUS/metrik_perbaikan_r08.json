@@ -3,7 +3,7 @@
   "review_status": "BELUM_LULUS_MENUNGGU_AUDIT_INDEPENDEN_R08",
   "mandate_completion": false,
   "export_independent": false,
-  "target_snapshot_commit": "1ac703721f98b8e9de53ae7a61158b7826b07ee6",
+  "target_snapshot_commit": "1a152de73ae5640cad555235f0ccd5c57c96529d",
   "authoring_units": 117,
   "procedure_units": 11,
   "before_auditor": {
@@ -680,8 +680,8 @@
     "goals_formulaic": 271,
     "goals_quote_r1": 268,
     "goals_semicolon": 37,
-    "goals_english": 41,
-    "units_english": 156,
+    "goals_english": 35,
+    "units_english": 139,
     "definition_median": 6,
     "definition_leq5": 227,
     "definition_notation_only": 388,
@@ -701,8 +701,8 @@
     "glued_units": 0,
     "graph_total600": 1922,
     "graph_pure29_33": 1698,
-    "graph_weak_all600": 781,
-    "graph_weak_pure29_33": 737,
+    "graph_weak_all600": 782,
+    "graph_weak_pure29_33": 738,
     "graph_no_id_tools": 6,
     "graph_no_users": 70,
     "graph_middle_no_users": 21,
@@ -1117,8 +1117,8 @@
     "goals_formulaic": 271,
     "goals_quote_r1": 268,
     "goals_semicolon": 37,
-    "goals_english": 41,
-    "units_english": 156,
+    "goals_english": 35,
+    "units_english": 139,
     "definition_median": 6,
     "definition_leq5": 227,
     "definition_notation_only": 388,
@@ -1138,8 +1138,8 @@
     "glued_units": 0,
     "graph_total600": 1922,
     "graph_pure29_33": 1698,
-    "graph_weak_all600": 781,
-    "graph_weak_pure29_33": 737,
+    "graph_weak_all600": 782,
+    "graph_weak_pure29_33": 738,
     "graph_no_id_tools": 6,
     "graph_no_users": 70,
     "graph_middle_no_users": 21,
@@ -1178,19 +1178,19 @@
     },
     "30": {
       "before": "7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b",
-      "after": "aae48fe2aa1c3cb627336d413312bb8915b481976aeecec72422eba91531cf38"
+      "after": "fc74f5fb5d67a38919f976d7318e7e385efe38eada4ca22618ae99a585162bbe"
     },
     "31": {
       "before": "a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064",
-      "after": "98f67d95376edd9c89821e95a3952ce4e422e0b15876b46e46b17331694b40c8"
+      "after": "5ae766770af465171c90b77703c38abd0c7c74f49bec69db89cf3452ec60fc27"
     },
     "32": {
       "before": "fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca",
-      "after": "0528fda25e35dae073dd7d515203242b306486489d086de5512940dc6b0ac564"
+      "after": "a4577f7970ffa3571d650aa1567f637592c2e3a7606b6a4a5b69e13dc75d0c50"
     },
     "33": {
       "before": "c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9",
-      "after": "1addf2fca33f1403f1f0287475d6118282c142ae971aef47365baf15f072bd6a"
+      "after": "2e7dc0e20b60ee9656ff3d062ea36b1428fcca21be5cf48626d3ebb8498cd79c"
     }
   },
   "commands_manifest": "bukti_r08/manifest_skrip_r08.json",
@@ -1203,5 +1203,228 @@
     "111 numeric checks do not prove all1010 steps",
     "Legacy68/68 is not claimed for R08; all raw failures retained",
     "Historical56 mutants not rerun; R08 eight only"
-  ]
+  ],
+  "findings": {
+    "R07-L2-01": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "fragments_duplicate": 296,
+        "fragments_no_overlap": 601
+      },
+      "after": {
+        "fragments_duplicate": 233,
+        "fragments_no_overlap": 446
+      },
+      "targets": {
+        "fragments_duplicate": "==0",
+        "fragments_no_overlap": "<=50"
+      },
+      "reason_unfinished": "Unrewritten reused chapter fragments remain.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L2-02": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "examples_unchanged": 145,
+        "examples_leq6": 42,
+        "examples_with_explicit_example_and_exercise": 0
+      },
+      "after": {
+        "examples_unchanged": 101,
+        "examples_leq6": 0,
+        "examples_with_explicit_example_and_exercise": 117
+      },
+      "targets": {
+        "examples_unchanged": "==0",
+        "examples_leq6": "==0",
+        "semantic_example_and_exercise_units": "==505"
+      },
+      "reason_unfinished": "Partial per-unit authoring; explicit-prefix coverage is only a lower bound on semantic coverage.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L2-03": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "graph_weak_all600": 798,
+        "graph_weak_pure29_33": 754,
+        "graph_middle_no_users": 21,
+        "graph_no_id_tools": 6
+      },
+      "after": {
+        "graph_weak_all600": 782,
+        "graph_weak_pure29_33": 738,
+        "graph_middle_no_users": 21,
+        "graph_no_id_tools": 6
+      },
+      "targets": {
+        "graph_weak_pure29_33": "<200",
+        "graph_middle_no_users": "==0",
+        "graph_no_id_tools": "==0"
+      },
+      "reason_unfinished": "Necessity/reading-order review not performed; root/boundary design unresolved.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L2-04": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "negation_led": 42,
+        "process_notes_supplemental": 132,
+        "leaked_editor_phrases": 3
+      },
+      "after": {
+        "negation_led": 38,
+        "process_notes_supplemental": 118,
+        "leaked_editor_phrases": 0
+      },
+      "targets": {
+        "negation_led": "==0",
+        "leaked_editor_phrases": "==0"
+      },
+      "reason_unfinished": "Remaining old restrictions/meta prose; equivalent manual45/51 after counts unavailable.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L2-05": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "goals_formulaic": 346,
+        "goals_quote_r1": 343,
+        "goals_semicolon": 48,
+        "goals_english": 40
+      },
+      "after": {
+        "goals_formulaic": 271,
+        "goals_quote_r1": 268,
+        "goals_semicolon": 37,
+        "goals_english": 35
+      },
+      "targets": {
+        "goals_formulaic": "<100",
+        "goals_quote_r1": "==0",
+        "goals_semicolon": "==0",
+        "goals_english": "<=20"
+      },
+      "reason_unfinished": "Goals outside authored cards retained.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L2-06": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "definition_median": 5,
+        "definition_leq5": 307,
+        "definition_notation_only": 505,
+        "identical_bounds_chapters": 73
+      },
+      "after": {
+        "definition_median": 6,
+        "definition_leq5": 227,
+        "definition_notation_only": 388,
+        "identical_bounds_chapters": 41
+      },
+      "targets": {
+        "definition_median": ">12",
+        "definition_leq5": "<50",
+        "identical_bounds_chapters": "<20"
+      },
+      "reason_unfinished": "Remaining units still notation-only; no generic padding.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L2-07": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "steps_without_symbol_units": 42,
+        "individual_steps_without_symbol": 239,
+        "steps_median_chars": 64.0,
+        "steps_total": 1010,
+        "steps_unique": 1010
+      },
+      "after": {
+        "steps_without_symbol_units": 41,
+        "individual_steps_without_symbol": 237,
+        "steps_median_chars": 64.0,
+        "steps_total": 1010,
+        "steps_unique": 1010
+      },
+      "targets": {
+        "steps_without_symbol_units": "==0",
+        "individual_steps_without_symbol": "==0",
+        "steps_median_chars": ">90"
+      },
+      "reason_unfinished": "Only selected procedures substantively rewritten; all-step semantic verification absent.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L3-01": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "glued_occurrences": 123,
+        "glued_units": 75
+      },
+      "after": {
+        "glued_occurrences": 0,
+        "glued_units": 0
+      },
+      "targets": {
+        "glued_occurrences": "==0"
+      },
+      "reason_unfinished": "Local numeric target met, Auditor closure still pending.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L3-02": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "units_english": 155,
+        "goals_english": 40
+      },
+      "after": {
+        "units_english": 139,
+        "goals_english": 35
+      },
+      "targets": {
+        "manual_equivalent_english_units": "<40"
+      },
+      "reason_unfinished": "Proxy fields count not equivalent to manual187; remaining prose not fully edited.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    },
+    "R07-L3-03": {
+      "status": "TERBUKA_MENUNGGU_AUDITOR",
+      "before": {
+        "identical_notes_chapters": 100,
+        "orientation_unique": 200
+      },
+      "after": {
+        "identical_notes_chapters": 57,
+        "orientation_unique": 264
+      },
+      "targets": {
+        "identical_notes_chapters": "==0",
+        "orientation_unique": ">=480"
+      },
+      "reason_unfinished": "Repeated legacy notes/orientations outside cards remain.",
+      "attempt": "Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.",
+      "script": "PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/ukur_perbaikan_r08.py",
+      "raw_proof": "bukti_r08/pengukuran_tambahan_r08.json"
+    }
+  },
+  "not_reproduced_manual_after": {
+    "negation_meta45": null,
+    "process_notes51": null,
+    "english_units187": null
+  }
 }

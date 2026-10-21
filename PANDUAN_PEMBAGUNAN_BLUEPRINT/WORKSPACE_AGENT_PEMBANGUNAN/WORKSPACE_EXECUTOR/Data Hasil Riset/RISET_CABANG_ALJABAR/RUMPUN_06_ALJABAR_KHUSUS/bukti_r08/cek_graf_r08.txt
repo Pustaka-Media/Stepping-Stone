@@ -1,0 +1,38 @@
+## 1. Rekonstruksi
+Brief: 600 | edge unik: 1922
+per buku konsumen: {'B28': 224, 'B29': 308, 'B30': 325, 'B31': 341, 'B32': 369, 'B33': 355}
+edge murni B29-33: 1698
+edge Executor: 1698 | himpunan sama (B29-33): True
+hanya Executor: [] | hanya audit: []
+
+## 2. Arah dan kelengkapan
+edge maju (Alat menunjuk Brief sesudahnya): 0 []
+backlink hilang: 0 []
+Pemakai tanpa edge Alat pasangan: 0 []
+Alat ganda dalam satu Brief: 0
+Brief tanpa Alat: 7
+Brief tanpa Pemakai: 89
+
+## 3. Kewajaran edge: jarak dan jenis
+edge intra-Bab: 912 | intra-Buku: 1893 | lintas Buku: 29
+jarak indeks edge: [(1, 354), (2, 285), (3, 227), (4, 162), (5, 72), (6, 60)] ... maks 256
+edge dengan jarak >1 Bab (>=6 unit): 822
+edge berjarak tepat 1 unit (rantai berurutan): 354
+
+## 4. Relevansi topikal edge (proxy)
+edge dengan kata judul alat muncul di teks konsumen: 1140 | tanpa irisan leksikal: 782
+    ('B28-01B', 'B28-01D', 'Asosiativitas tanpa komutativita')
+    ('B28-01B', 'B28-02A', 'Asosiativitas tanpa komutativita')
+    ('B28-01B', 'B28-03A', 'Asosiativitas tanpa komutativita')
+    ('B28-01B', 'B28-04A', 'Asosiativitas tanpa komutativita')
+    ('B28-01B', 'B28-04C', 'Asosiativitas tanpa komutativita')
+    ('B28-01B', 'B28-06A', 'Asosiativitas tanpa komutativita')
+    ('B28-01B', 'B28-08E', 'Asosiativitas tanpa komutativita')
+    ('B28-01B', 'B28-12A', 'Asosiativitas tanpa komutativita')
+Bab dengan daftar Alat identik semua unit: 0 / 100
+Brief dengan Alat terbanyak: [(8, 'B33-22E'), (8, 'B32-09D'), (8, 'B31-14D'), (7, 'B33-17E'), (7, 'B33-14F')]
+Pemakai 'tidak dicatat' padahal dipakai unit lain: 0 []
+
+## 5. Cakupan material
+Brief yang tidak dipakai siapa pun: 6
+Brief tanpa alat & tanpa pemakai: []

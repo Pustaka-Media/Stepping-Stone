@@ -1,0 +1,26 @@
+{
+  "targets": {
+    "29": {
+      "before": "78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341",
+      "after": "670c0cc5a9ae494bdfd6f3b81cb6b9fc0a75917adc33d273a43fd1206b5545d7"
+    },
+    "30": {
+      "before": "7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b",
+      "after": "fc74f5fb5d67a38919f976d7318e7e385efe38eada4ca22618ae99a585162bbe"
+    },
+    "31": {
+      "before": "a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064",
+      "after": "5ae766770af465171c90b77703c38abd0c7c74f49bec69db89cf3452ec60fc27"
+    },
+    "32": {
+      "before": "fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca",
+      "after": "a4577f7970ffa3571d650aa1567f637592c2e3a7606b6a4a5b69e13dc75d0c50"
+    },
+    "33": {
+      "before": "c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9",
+      "after": "2e7dc0e20b60ee9656ff3d062ea36b1428fcca21be5cf48626d3ebb8498cd79c"
+    }
+  },
+  "book28": "3619e762cd6eb15386bb65f2318c29cce2bb9c874c8b21e387eb582d60cd7cdd",
+  "three_way_agreement": true
+}

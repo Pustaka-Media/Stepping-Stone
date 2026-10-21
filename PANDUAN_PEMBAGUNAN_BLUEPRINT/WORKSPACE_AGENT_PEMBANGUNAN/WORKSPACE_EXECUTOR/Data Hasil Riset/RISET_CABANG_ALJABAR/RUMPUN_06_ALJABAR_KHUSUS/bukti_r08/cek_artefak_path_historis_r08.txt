@@ -1,0 +1,92 @@
+## 1. Hash target tiga tempat
+FAIL target B29 ledger                                              got=78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341
+FAIL target B30 ledger                                              got=7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b
+FAIL target B31 ledger                                              got=a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064
+FAIL target B32 ledger                                              got=fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca
+FAIL target B33 ledger                                              got=c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9
+FAIL hasil books[29].target_sha256 == sha target                    got=78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341
+FAIL review target_hashes 31                                        got=a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064
+FAIL review 5 hash == target                                        got={'29': '78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341', '30': '7ad6430c3451388946
+FAIL hasil 5 hash == target                                         got={'29': '78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341', '30': '7ad6430c3451388946
+
+## 2. Spec / export / target
+PASS B29 export == spec                                             got={'number': 29, 'title': 'Aljabar Multilinear dan Tensor: Ruang Dual, Produk Luar, dan Ruang Tensor',
+PASS B30 export == spec                                             got={'number': 30, 'title': 'Aljabar Lie: Komutator, Homomorfisme, dan Representasi Dasar', 'target': 'B
+PASS B31 export == spec                                             got={'number': 31, 'title': 'Teori Representasi: Representasi Grup Terhingga, Karakter, dan Dekomposisi'
+PASS B32 export == spec                                             got={'number': 32, 'title': 'Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital', 'target': 'BLUEP
+PASS B33 export == spec                                             got={'number': 33, 'title': 'Teori Kisi: Kisi Terurut, Kisi Distributif, dan Kisi Boolean', 'target': 'B
+PASS spec ↔ target: unit diperiksa                                  got=505
+FAIL spec ↔ target: ketidakcocokan                                  got=[('B29-01A', 'brief'), ('B29-01A', 'judul/note'), ('B29-01A', 'keterkaitan'), ('B29-01B', 'brief'), 
+FAIL spec bab: definisi/batas == target                             got=2
+
+## 3. Registry 745 kasus
+PASS jumlah kasus                                                   got=745
+PASS id unik                                                        got=745
+PASS actual == expected langsung (tanpa normalisasi)                got=[]
+     (info) kasus dengan Fraction nonintegral: 4 ['Maschke-average-plane', 'central-idempotent-0', 'central-idempotent-1', 'central-idempotent-2']
+PASS bentuk elemen actual vs expected berbeda                       got=[]
+PASS 5 kasus R06 kini punya pasangan                                got=[]
+PASS 5 kasus R06 actual == expected                                 got=[]
+
+## 4. Graf
+PASS edges                                                          got=1698
+PASS edge unik                                                      got=1698
+PASS briefs                                                         got=505
+PASS missing_backlinks                                              got=0
+PASS forward_tools                                                  got=0
+
+## 5. Baseline perlindungan 1026
+PASS berkas lindung hilang                                          got=[]
+PASS berkas lindung berubah                                         got=[]
+PASS jumlah berkas lindung                                          got=1026
+PASS berkas lindung berbeda dari 98916e3                            got=[]
+
+## 6. Boundary Buku28
+PASS target B28 byte-identik                                        got=3619e762cd6eb15386bb65f2318c29cce2bb9c874c8b21e387eb582d60cd7cdd
+PASS B28 spec_buku_28.json tetap                                    got=6b7b41bdaf8dc57b3d05278230982bd95ff37f2bbb5722d1777b568b9c7c0073
+PASS B28 export_buku_28.json tetap                                  got=6b7b41bdaf8dc57b3d05278230982bd95ff37f2bbb5722d1777b568b9c7c0073
+PASS B28 registry_contoh_buku_28.json tetap                         got=7be53af83d117a0822aae3c262fbfd641bc6e7c78a57cbd9c72e1441e94b0d26
+PASS B28 graf_keterkaitan_buku_28.json tetap                        got=9c409048c108e2d6034b6da41e75a70e5dbbcd763701c0b6f6c13560e737848d
+PASS B28 review_authoring_buku_28.json tetap                        got=0ce92b3a83770e023e5306299ef8bca7dff542d2ace695d21cafd79997b7cbd4
+PASS B28 hasil_pembangunan_buku_28.json tetap                       got=1579017e2b9645cc8056c422a498de0857dbd0ce9b2d261a7bde70cc0c3107e7
+PASS B28 field_brief_buku_28.txt tetap                              got=b3d4b4239421085a1c764226c1ed0cf3970af5ab24fd5d7108791b8d33940a8f
+PASS B28 penutupan_celah_bukti_buku_28.md tetap                     got=d49911d0d99f9054726f3fa75366c0235a33dbb4bfc8b0f64babbe825918c51a
+PASS B28 instruksi_audit_buku_28.md tetap                           got=f7c87bd97cf4e01f7347246da5e080698d62108eecdf0d47e9971b2c3ca5fef2
+PASS B28 95 Brief                                                   got=95
+PASS DAFTAR_STATUS_BRIEF_ALJABAR.md tidak ada                       got=False
+
+## 7. Klaim hasil pembangunan
+PASS status                                                         got=PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN
+PASS phase                                                          got=PERBAIKAN_R07_BUKU29_33
+PASS briefs                                                         got=505
+PASS fixtures                                                       got=745
+PASS mutan negatif                                                  got=56
+PASS mutan unik                                                     got=56
+PASS idempotent_files                                               got=16
+PASS protected_existing_files                                       got=1026
+PASS graph_edges                                                    got=1698
+PASS export_independent                                             got=False
+PASS audit_status                                                   got=BELUM_LULUS; status temuan diputuskan Auditor independen
+PASS baseline                                                       got=566f37591e9c1fab7e333119f3db7fc337e51127
+PASS review status                                                  got=BELUM_LULUS_MENUNGGU_AUDIT_INDEPENDEN_R07
+PASS review repair_phase                                            got=R07_EXECUTOR_BELUM_AUDIT
+     (info) kunci 'verdict' tidak dipakai lagi; status dinyatakan di field 'status'
+
+## 8. Riwayat artefak pra-R07
+PASS riwayat sumber_pembangunan_r06_29_33.json == 98916e3           got={'phase': 'PEMBANGUNAN_BUKU29_33', 'baseline_commit': '566f37591e9c1fab7e333119f3db7fc337e51127', 'a
+PASS riwayat review_authoring_r06_29_33.json == 98916e3             got={'phase': 'REVIEW_EXECUTOR_BUKAN_AUDIT', 'target_hashes': {'29': '9f770fbb6e0bc6f9d6ef5df35b94be22c3
+PASS riwayat hasil_pembangunan_r06_29_33.json == 98916e3            got={'status': 'PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN', 'phase': 'PEMBANGUNAN_BUKU29_33', 'baseline_commit':
+PASS riwayat snapshot                                               got=98916e31fca51c1ac65a6ed4c29106aeecd9f9ee
+PASS riwayat audit                                                  got=89f181b491975be554da8a1aab3c2231f0f96f0b
+
+## 9. Identitas snapshot bukti vs handoff
+PASS target+generator 2ca12cb == 1100d55                            got=
+PASS snapshot bukti resolve                                         got=2ca12cbb9f89750441d5bd82e036bea831bc9740
+
+## 10. Parameter uji
+PASS fixture dari eksekusi uji                                      got=745
+PASS jumlah anchor kritis review                                    got=24
+PASS jumlah bab review                                              got=100
+
+RINGKASAN: 68 cek, gagal 11
+{"gagal": ["target B29 ledger", "target B30 ledger", "target B31 ledger", "target B32 ledger", "target B33 ledger", "hasil books[29].target_sha256 == sha target", "review target_hashes 31", "review 5 hash == target", "hasil 5 hash == target", "spec ↔ target: ketidakcocokan", "spec bab: definisi/batas == target"]}

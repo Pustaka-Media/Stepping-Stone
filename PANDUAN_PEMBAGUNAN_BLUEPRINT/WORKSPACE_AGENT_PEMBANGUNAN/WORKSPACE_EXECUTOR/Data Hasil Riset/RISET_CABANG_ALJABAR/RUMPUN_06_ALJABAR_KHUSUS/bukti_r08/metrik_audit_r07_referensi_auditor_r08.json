@@ -1,0 +1,338 @@
+{
+  "audit": "AUDIT_RUMPUN_06_R07",
+  "snapshot_diaudit": "1100d555657b3988b5fde0e9a150253d5bf1658f",
+  "snapshot_sebelum": "98916e31fca51c1ac65a6ed4c29106aeecd9f9ee",
+  "snapshot_audit_r06": "89f181b491975be554da8a1aab3c2231f0f96f0b",
+  "baseline_pembangunan": "566f37591e9c1fab7e333119f3db7fc337e51127",
+  "branch_sumber": "arena/b05be8bf-panduan-kerja-arena-agent",
+  "branch_audit": "arena/c120a18b-panduan-kerja-arena-agent",
+  "tanggal": "2026-10-21",
+  "cakupan": {
+    "buku": {
+      "28": {
+        "bab": 18,
+        "brief": 95,
+        "diaudit": false
+      },
+      "29": {
+        "bab": 18,
+        "brief": 91,
+        "diaudit": true
+      },
+      "30": {
+        "bab": 19,
+        "brief": 96,
+        "diaudit": true
+      },
+      "31": {
+        "bab": 20,
+        "brief": 101,
+        "diaudit": true
+      },
+      "32": {
+        "bab": 21,
+        "brief": 106,
+        "diaudit": true
+      },
+      "33": {
+        "bab": 22,
+        "brief": 111,
+        "diaudit": true
+      }
+    },
+    "bab_diaudit": 100,
+    "brief_dibaca_penuh": 505,
+    "brief_b29_33": 505,
+    "boundary_b28": 95,
+    "persen_brief_baru_dibaca": 100
+  },
+  "pemeriksaan_mandiri": {
+    "cek_struktur": {
+      "skrip": "skrip/cek_struktur_r07.py",
+      "exit": 0,
+      "bukti": "bukti/cek_struktur.txt"
+    },
+    "cek_graf": {
+      "skrip": "skrip/cek_graf_r07.py",
+      "exit": 0,
+      "bukti": "bukti/cek_graf.txt"
+    },
+    "cek_artefak": {
+      "skrip": "skrip/cek_artefak_r07.py",
+      "pass": 68,
+      "fail": 0,
+      "bukti": "bukti/cek_artefak.txt"
+    },
+    "verifikasi_numerik": {
+      "skrip": "skrip/verifikasi_r07_69.py",
+      "cek": 111,
+      "lulus": 111,
+      "gagal": 0,
+      "bukti": "bukti/verifikasi_69.txt"
+    },
+    "ukur_amplifikasi": {
+      "skrip": "skrip/ukur_amplifikasi_r07.py",
+      "exit": 0,
+      "bukti": "bukti/ukur_amplifikasi.txt"
+    },
+    "ukur_prosedur": {
+      "skrip": "skrip/ukur_prosedur_r07.py",
+      "exit": 0,
+      "bukti": "bukti/ukur_prosedur.txt"
+    },
+    "pembanding_r06": {
+      "skrip": "../AUDIT_RUMPUN_06_R06/skrip/cek_artefak_r06.py",
+      "pass": 97,
+      "fail": 2,
+      "bukti": "bukti/cek_artefak_pembanding_r06.txt"
+    }
+  },
+  "reproduksi": {
+    "clone": "/tmp/r07clone",
+    "commit": "1100d555657b3988b5fde0e9a150253d5bf1658f",
+    "validate": "PASS",
+    "build": "PASS",
+    "uji": "PASS",
+    "hash_5_buku_cocok": true,
+    "tree_bersih": true,
+    "mutan_negatif_ditolak": 56,
+    "idempotent_files": 16,
+    "berkas_lindung": 1026
+  },
+  "hash_target": {
+    "29": "78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341",
+    "30": "7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b",
+    "31": "a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064",
+    "32": "fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca",
+    "33": "c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9"
+  },
+  "metrik_struktur": {
+    "brief_b29_33": 505,
+    "label_kosong": 0,
+    "id_duplikat": 0,
+    "poin_butir": {
+      "3": 576,
+      "4": 24
+    },
+    "entitas_html_b29_33": 0,
+    "entitas_html_b28": 7,
+    "langkah_per_brief": {
+      "2": 505
+    },
+    "total_langkah": 1010,
+    "langkah_unik": 1010,
+    "langkah_kurang_30_char": 53,
+    "unit_semua_langkah_tanpa_simbol": 42,
+    "langkah_identik_butir_poin": 0,
+    "prefix_rangka_argumen": 0,
+    "concat_poin_detektor_r06": 0,
+    "definisi_unik": 501,
+    "definisi_notasi_lokal": 505,
+    "definisi_kurang_sama_dengan_5_kata": 307,
+    "median_kata_definisi": 5,
+    "batas_unik": 70,
+    "bab_batas_identik": 73,
+    "bab_definisi_identik": 0,
+    "catatan_slot_unik": 100,
+    "bab_catatan_identik": 100,
+    "orientasi_unik": 200,
+    "orientasi_sama_id_berikut": 0,
+    "tujuan_formulaik_langkah": 346,
+    "tujuan_memuat_langkah_r1_verbatim": 343,
+    "tujuan_kutip_lengkung": 497,
+    "tujuan_kata_inggris": 40,
+    "tujuan_duplikat": 0,
+    "contoh_kurang_sama_dengan_6_kata": 42,
+    "contoh_median_kata": 20,
+    "median_panjang_langkah_char": 64.0,
+    "langkah_kurang_50_char": 303
+  },
+  "metrik_graf": {
+    "edge_total_600": 1922,
+    "edge_b29_33": 1698,
+    "edge_maju": 0,
+    "backlink_hilang": 0,
+    "alat_ganda": 0,
+    "brief_tanpa_alat_b29_33": 6,
+    "brief_tanpa_alat_600": 7,
+    "pemakai_tidak_dicatat_b29_33": 70,
+    "brief_tanpa_pemakai_600": 89,
+    "tidak_dipakai_siapa_pun": 6,
+    "intra_bab": 912,
+    "lintas_buku": 29,
+    "jarak_indeks_maks": 256,
+    "rantai_jarak_1": 354,
+    "edge_tanpa_irisan_leksikal": 798,
+    "edge_dengan_irisan_leksikal": 1124,
+    "bab_terdampak_fragmen_duplikat": 93,
+    "unit_tidak_dicatat_bukan_akhir_bab": 21
+  },
+  "metrik_amplifikasi": {
+    "unit_cplus_berubah": 360,
+    "unit_cplus_tidak_berubah": 145,
+    "median_char_cplus_r06": 42,
+    "median_char_cplus_r07": 166,
+    "median_char_berubah": 204.5,
+    "median_char_tidak_berubah": 52,
+    "total_char_cplus_r06": 21416,
+    "total_char_cplus_r07": 69478,
+    "fragmen_baru": 999,
+    "fragmen_baru_tanpa_irisan": 601,
+    "unit_fragmen_tanpa_irisan": 282,
+    "fragmen_baru_tanpa_irisan_berkata_isi": 446,
+    "fragmen_dipakai_lebih_1_unit": 296,
+    "unit_terdampak_duplikasi": 255,
+    "maks_unit_per_fragmen": 5,
+    "unit_cplus_bermata_negasi": 45,
+    "unit_cplus_memuat_catatan_proses": 51
+  },
+  "metrik_tipografi": {
+    "unit_kata_fungsi_menempel_angka": 75,
+    "kemunculan_kata_fungsi_menempel_angka": 123,
+    "unit_memuat_kata_inggris_semua_field": 187,
+    "tujuan_kalimat_tempel_titik_koma": 48
+  },
+  "penutupan_temuan_r06": {
+    "R06-L2-01": {
+      "status": "TERTUTUP_MESIN",
+      "bukti": "concat 0; 1010 langkah unik; tidak ada langkah identik butir Poin",
+      "sisa": "42 unit langkah tanpa simbol, median 10 kata"
+    },
+    "R06-L2-02": {
+      "status": "SEBAGIAN",
+      "bukti": "Definisi identik 100->0; Batas identik 100->73",
+      "sisa": "Definisi menyusut jadi 'Notasi lokal' 505/505, median 5 kata, 307 <=5 kata"
+    },
+    "R06-L2-03": {
+      "status": "SEBAGIAN",
+      "bukti": "Pemakai kosong 379->70; Catatan 505->100 unik; Orientasi 500->200",
+      "sisa": "798/1698 edge tanpa irisan leksikal; 21 unit tengah 'tidak dicatat'"
+    },
+    "R06-L3-01": {
+      "status": "PINDAH_TARGET",
+      "bukti": "Tujuan = butir Poin pertama 0/505",
+      "sisa": "343/505 Tujuan memuat langkah R-1 verbatim; 346 formulaik"
+    },
+    "R06-L3-02": {
+      "status": "TERTUTUP",
+      "bukti": "default 'Langkah akhir...' 0",
+      "sisa": "Catatan Bab identik seluruh unit 100/100 Bab"
+    },
+    "R06-L3-03": {
+      "status": "TERTUTUP",
+      "bukti": "entitas HTML B29-33 0 (B28 7, di luar cakupan)"
+    },
+    "R06-L3-04": {
+      "status": "TERTUTUP",
+      "bukti": "Tujuan duplikat 0"
+    },
+    "R06-L3-05": {
+      "status": "TERTUTUP_SEBAGIAN",
+      "bukti": "spasi-hilang-setelah-koma 1 kejadian (B28)",
+      "sisa": "spasi hilang sebelum angka 75 unit/123 kejadian"
+    },
+    "R06-L3-06": {
+      "status": "TERTUTUP",
+      "bukti": "745/745 actual == expected langsung; 4 kasus Fraction nonintegral sah"
+    },
+    "R06-L3-07": {
+      "status": "SEBAGIAN",
+      "bukti": "contoh <=6 kata 340->42",
+      "sisa": "145 unit tanpa enrichment; 42 masih <=6 kata"
+    }
+  },
+  "temuan": {
+    "KRITIS": 0,
+    "TINGGI": 3,
+    "SEDANG": 4,
+    "RENDAH": 3,
+    "daftar": [
+      {
+        "id": "R07-L2-01",
+        "prioritas": "TINGGI",
+        "judul": "Boilerplate 'Contoh & latihan' dipakai lintas unit: 296 fragmen di >1 unit (255 unit), 601 fragmen tanpa irisan kosakata (282 unit), 93/100 Bab terdampak",
+        "unit_terdampak": "255 + 282 dari 505",
+        "bukti": "bukti/ukur_amplifikasi.txt"
+      },
+      {
+        "id": "R07-L2-02",
+        "prioritas": "TINGGI",
+        "judul": "Amplifikasi contoh tidak merata dan sebagian degenerat: 145/505 unit tidak berubah (median 52 char), 42 contoh <=6 kata, B32-12D = 'Phi1=X.'",
+        "unit_terdampak": "145/505",
+        "bukti": "bukti/ukur_amplifikasi.txt; bukti/cek_struktur.txt §12"
+      },
+      {
+        "id": "R07-L2-03",
+        "prioritas": "TINGGI",
+        "judul": "Kewajaran graf: 798/1698 edge tanpa irisan topik, 912 intra-Bab, 354 rantai jarak-1, 21 unit tengah berlabel 'tidak dicatat', 6 Alat tanpa ID ('bekal metadata buku')",
+        "unit_terdampak": "798 edge; 21 unit; 6 unit",
+        "bukti": "bukti/cek_graf.txt §2-§4"
+      },
+      {
+        "id": "R07-L2-04",
+        "prioritas": "SEDANG",
+        "judul": "'Contoh & latihan' dipakai sebagai slot batas/peringatan: 45 unit diawali negasi, 51 unit memuat catatan proses, 2 catatan authoring mentah ('Witness strict N5 akan diuji', 'Koreksi typographic ... proof sumber')",
+        "unit_terdampak": "51/505",
+        "bukti": "laporan §3.1"
+      },
+      {
+        "id": "R07-L2-05",
+        "prioritas": "SEDANG",
+        "judul": "Tujuan formulaik: 346/505 satu pola, 343 memuat langkah R-1 verbatim, 48 klausa tempel '; ', 40 memuat kata Inggris",
+        "unit_terdampak": "343/505",
+        "bukti": "bukti/cek_struktur.txt §10; bukti/ukur_prosedur.txt"
+      },
+      {
+        "id": "R07-L2-06",
+        "prioritas": "SEDANG",
+        "judul": "Definisi & notasi menyusut menjadi 'Notasi lokal' (505/505, median 5 kata, 307 <=5 kata, 4 definisi dobel) dan Batas identik 73/100 Bab",
+        "unit_terdampak": "505; 73 Bab",
+        "bukti": "bukti/cek_struktur.txt §9"
+      },
+      {
+        "id": "R07-L2-07",
+        "prioritas": "SEDANG",
+        "judul": "Prosedur 2 langkah masih tipis: 42 unit tanpa simbol/angka, 53 langkah <30 char, 72 unit tanpa irisan kata dengan Poin, 11 unit Jaccard 0,3-0,5",
+        "unit_terdampak": "72/505",
+        "bukti": "bukti/ukur_restate.txt; bukti/ukur_prosedur.txt"
+      },
+      {
+        "id": "R07-L3-01",
+        "prioritas": "RENDAH",
+        "judul": "Kata fungsi menempel angka (hasil30, ialah3e1, memberi0): 75 unit, 123 kejadian",
+        "unit_terdampak": "75/505",
+        "bukti": "bukti/ukur_prosedur.txt"
+      },
+      {
+        "id": "R07-L3-02",
+        "prioritas": "RENDAH",
+        "judul": "Istilah Inggris tak diterjemahkan dalam prosa Indonesia: 187 unit (40 di Tujuan)",
+        "unit_terdampak": "187/505",
+        "bukti": "bukti/cek_struktur.txt §10"
+      },
+      {
+        "id": "R07-L3-03",
+        "prioritas": "RENDAH",
+        "judul": "Catatan Bab dan Orientasi dipakai ulang identik: 100/100 Bab, Orientasi hanya 200 string unik (100 'Pemeriksaan Bab pada Bxx-yyE', 100 'Integrasi hasil dan batas Bab')",
+        "unit_terdampak": "100/100 Bab",
+        "bukti": "bukti/cek_struktur.txt §7"
+      }
+    ]
+  },
+  "keputusan": {
+    "B29": "BELUM_LULUS",
+    "B30": "BELUM_LULUS",
+    "B31": "BELUM_LULUS",
+    "B32": "BELUM_LULUS",
+    "B33": "BELUM_LULUS",
+    "rumpun_06": "BELUM_LULUS",
+    "alasan": "Tiga temuan TINGGI menyentuh >50% unit; 6 dari 10 temuan R06 tertutup mesin, 3 tertutup sebagian dengan efek samping baru, 1 berpindah target",
+    "syarat_r08": "Isi C+ ke-145 unit; larang fragmen C+ dipakai lintas unit; tulis ulang Tujuan tanpa menyalin langkah R; pulihkan Definisi per unit; rapikan 798 edge bertopik lemah; perbaiki 123 gluing spasi"
+  },
+  "batas_klaim": [
+    "Buku28 (95 Brief) tidak diaudit; hash byte-identik dengan baseline dan tidak ditutup laporan ini",
+    "111 cek numerik bukan verifikasi seluruh 1010 langkah bukti dan bukan penilaian kebenaran matematis menyeluruh",
+    "Sage, GAP, Lean tidak dijalankan; tidak ada sumber baru diunduh pada R07",
+    "pembanding cek_artefak_r06: 2 FAIL adalah ekspektasi historis yang sengaja berubah, bukan kerusakan artefak"
+  ]
+}

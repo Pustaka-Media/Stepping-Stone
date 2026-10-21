@@ -1,0 +1,119 @@
+## 1. Hash target, cards, spec/export
+PASS target B29 sha256 == hasil                                 got=78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341
+PASS target B29 sha256 == review                                got=78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341
+PASS target B29 sha256 == sumber                                got=78c78c77625e5bb8610e4f12a650978c833a7c344f8d72cb98c6c9b4b2a10341
+PASS cards B29 sha256 == hasil                                  got=afc34c68786e5aed65bd2bebcbde16168d04f8249f1de2e348edc6efa4a3d6f3
+PASS cards B29 sha256 == sumber                                 got=afc34c68786e5aed65bd2bebcbde16168d04f8249f1de2e348edc6efa4a3d6f3
+PASS spec_buku_29 == export_buku_29 (mirror)                    got={'number': 29, 'title': 'Aljabar Multilinear dan Tensor: Ruang Dual, Produk Luar, dan Ruang Tensor', 'target':
+PASS target B30 sha256 == hasil                                 got=7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b
+PASS target B30 sha256 == review                                got=7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b
+PASS target B30 sha256 == sumber                                got=7ad6430c345138894626c78e4595e565f2b69c0afc49e55e7c12d2e3b7c11e1b
+PASS cards B30 sha256 == hasil                                  got=f7da3e1bde8837930c0ac8a3112cb8eceabdf1ad85e3571d2a38e676e8387db2
+PASS cards B30 sha256 == sumber                                 got=f7da3e1bde8837930c0ac8a3112cb8eceabdf1ad85e3571d2a38e676e8387db2
+PASS spec_buku_30 == export_buku_30 (mirror)                    got={'number': 30, 'title': 'Aljabar Lie: Komutator, Homomorfisme, dan Representasi Dasar', 'target': 'BLUEPRINT_P
+PASS target B31 sha256 == hasil                                 got=a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064
+PASS target B31 sha256 == review                                got=a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064
+PASS target B31 sha256 == sumber                                got=a0afabc89d3d7f477a2584c5cf5736d521d5b6ae8da2cc062d61922a4c32f064
+PASS cards B31 sha256 == hasil                                  got=a900dfb3ea8fdd563545223510c5adebd9f22b635cdacd9fc6d210073e6ff1b8
+PASS cards B31 sha256 == sumber                                 got=a900dfb3ea8fdd563545223510c5adebd9f22b635cdacd9fc6d210073e6ff1b8
+PASS spec_buku_31 == export_buku_31 (mirror)                    got={'number': 31, 'title': 'Teori Representasi: Representasi Grup Terhingga, Karakter, dan Dekomposisi', 'target'
+PASS target B32 sha256 == hasil                                 got=fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca
+PASS target B32 sha256 == review                                got=fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca
+PASS target B32 sha256 == sumber                                got=fefa91dbfc3004fd68cd22e625285c12da723fd1dc7d632e23a07e54f0bed5ca
+PASS cards B32 sha256 == hasil                                  got=d677dc7f280ee7a426881ffa36f6e4f59ff81d2fadfeccf1db2bb38737beb108
+PASS cards B32 sha256 == sumber                                 got=d677dc7f280ee7a426881ffa36f6e4f59ff81d2fadfeccf1db2bb38737beb108
+PASS spec_buku_32 == export_buku_32 (mirror)                    got={'number': 32, 'title': 'Aljabar Boolean: Logika, Himpunan, dan Rangkaian Digital', 'target': 'BLUEPRINT_PRODU
+PASS target B33 sha256 == hasil                                 got=c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9
+PASS target B33 sha256 == review                                got=c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9
+PASS target B33 sha256 == sumber                                got=c8b4faad220f0f75eaf70318cdbd12cb6d3b4ba11cc102a7e460deee230168b9
+PASS cards B33 sha256 == hasil                                  got=71d1b5f27bf9bff0e8aae592fd770b778e89497726a622d834a3fc4884e2e85b
+PASS cards B33 sha256 == sumber                                 got=71d1b5f27bf9bff0e8aae592fd770b778e89497726a622d834a3fc4884e2e85b
+PASS spec_buku_33 == export_buku_33 (mirror)                    got={'number': 33, 'title': 'Teori Kisi: Kisi Terurut, Kisi Distributif, dan Kisi Boolean', 'target': 'BLUEPRINT_P
+
+## 2. Struktur spec vs parse
+PASS B29 jumlah Bab                                             got=18
+PASS B29 jumlah Brief                                           got=91
+PASS B29 urutan ID spec == parse                                got=['B29-01A', 'B29-01B', 'B29-01C', 'B29-01D', 'B29-01E', 'B29-02A', 'B29-02B', 'B29-02C', 'B29-02D', 'B29-02E',
+PASS B29 label urut 7                                           got=True
+PASS B29 isi Brief spec == parse                                got={'B29-01A': ('Dua slot terpisah', {'Tujuan': 'Pembaca mampu memeriksa linearitas tiap slot melalui dua residua
+PASS B30 jumlah Bab                                             got=19
+PASS B30 jumlah Brief                                           got=96
+PASS B30 urutan ID spec == parse                                got=['B30-01A', 'B30-01B', 'B30-01C', 'B30-01D', 'B30-01E', 'B30-02A', 'B30-02B', 'B30-02C', 'B30-02D', 'B30-02E',
+PASS B30 label urut 7                                           got=True
+PASS B30 isi Brief spec == parse                                got={'B30-01A': ('Bilinear bracket', {'Tujuan': 'Pembaca mampu menghitung bracket pada pasangan basis dan memeriks
+PASS B31 jumlah Bab                                             got=20
+PASS B31 jumlah Brief                                           got=101
+PASS B31 urutan ID spec == parse                                got=['B31-01A', 'B31-01B', 'B31-01C', 'B31-01D', 'B31-01E', 'B31-02A', 'B31-02B', 'B31-02C', 'B31-02D', 'B31-02E',
+PASS B31 label urut 7                                           got=True
+PASS B31 isi Brief spec == parse                                got={'B31-01A': ('Homomorfisme aksi', {'Tujuan': 'Pembaca mampu menguji ρ1=I danρ(gh)=ρgρh pada presentation gener
+PASS B32 jumlah Bab                                             got=21
+PASS B32 jumlah Brief                                           got=106
+PASS B32 urutan ID spec == parse                                got=['B32-01A', 'B32-01B', 'B32-01C', 'B32-01D', 'B32-01E', 'B32-02A', 'B32-02B', 'B32-02C', 'B32-02D', 'B32-02E',
+PASS B32 label urut 7                                           got=True
+PASS B32 isi Brief spec == parse                                got={'B32-01A': ('Data struktur Boolean', {'Tujuan': 'Pembaca mampu menjelaskan dasar dan konsekuensi langkah “Daf
+PASS B33 jumlah Bab                                             got=22
+PASS B33 jumlah Brief                                           got=111
+PASS B33 urutan ID spec == parse                                got=['B33-01A', 'B33-01B', 'B33-01C', 'B33-01D', 'B33-01E', 'B33-02A', 'B33-02B', 'B33-02C', 'B33-02D', 'B33-02E',
+PASS B33 label urut 7                                           got=True
+PASS B33 isi Brief spec == parse                                got={'B33-01A': ('Uji tiga aksioma order', {'Tujuan': 'Pembaca mampu menjelaskan dasar dan konsekuensi langkah “a∣
+
+## 3. Registry contoh
+PASS jumlah fixtures                                            got=745
+PASS id fixture unik                                            got=745
+PASS semua actual == expected (nilai, bukan bentuk)             got=[]
+FAIL kasus actual berupa dict Fraction != bentuk expected (temuan format) got=0
+     contoh: []
+PASS scope fixture yang tidak ada di parse                      got=[]
+     cakupan fixture: 45/505 Brief B29-33 (8.9%)
+
+## 4. Graf dan klaim hasil
+PASS briefs graf                                                got=505
+PASS edges graf                                                 got=1698
+PASS missing_backlinks                                          got=0
+PASS forward_tools                                              got=0
+PASS idempotent_files                                           got=16
+PASS mutan ditolak (jumlah)                                     got=56
+PASS mutan unik                                                 got=56
+PASS status hasil                                               got=PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN
+PASS export_independent                                         got=False
+
+## 5. Baseline 1026 berkas lindung
+PASS jumlah protected                                           got=1026
+PASS klaim protected hasil                                      got=1026
+PASS protected hilang                                           got=[]
+PASS protected berubah vs baseline dict                         got=[]
+PASS protected berubah vs checkout 566f375                      got=[]
+
+## 6. Boundary Buku28 (tidak mengklaim audit B28 tertutup)
+PASS B28 target sha sama 566f375 vs snapshot                    got=3619e762cd6eb15386bb65f2318c29cce2bb9c874c8b21e387eb582d60cd7cdd
+PASS B28 jumlah Brief                                           got=95
+PASS B28 Bab                                                    got=18
+PASS B28 spec identik baseline                                  got=6b7b41bdaf8dc57b3d05278230982bd95ff37f2bbb5722d1777b568b9c7c0073
+PASS B28 export identik baseline                                got=6b7b41bdaf8dc57b3d05278230982bd95ff37f2bbb5722d1777b568b9c7c0073
+PASS DAFTAR_STATUS_BRIEF_ALJABAR.md tidak ada                   got=False
+
+## 7. Review dan sumber
+FAIL review status                                              got=BELUM_LULUS_MENUNGGU_AUDIT_INDEPENDEN_R07
+PASS review chapter_index                                       got=100
+PASS review units = 505                                         got=505
+PASS review units unik                                          got=505
+PASS review units == ID parse B29-33                            got={'B33-12A', 'B33-10D', 'B33-19D', 'B32-19D', 'B33-06C', 'B29-15A', 'B32-18A', 'B31-07E', 'B32-13D', 'B31-09D',
+PASS review units == 505 Brief B29-33                           got=505
+PASS critical_focus 24 anchor ada di label                      got=[]
+PASS jumlah sumber ledger build                                 got=10
+PASS jumlah sumber riset r06 (fase riset)                       got=9
+PASS format commit/sha sumber                                   got=True
+PASS baseline commit                                            got=566f37591e9c1fab7e333119f3db7fc337e51127
+PASS sumber ledger menyatakan tidak menjalankan Sage/GAP/Lean   got=True
+
+## 8. Berkas pendukung riset
+PASS ada penutupan_celah_bukti_r06_29_33.md                     got=True
+PASS ada indeks_riset_r06.md                                    got=True
+PASS ada hasil_validasi_riset_r06.json                          got=True
+PASS ada sumber_riset_r06.json                                  got=True
+PASS hasil_validasi status                                      got=PASS_BEKAL_DAN_CONTOH_TERPILIH_BUKAN_AUDIT
+PASS hasil_validasi izin_membangun                              got=False
+PASS hasil_validasi contoh                                      got=27
+
+RINGKASAN: 99 cek, gagal 2
+{"gagal": ["kasus actual berupa dict Fraction != bentuk expected (temuan format)", "review status"]}

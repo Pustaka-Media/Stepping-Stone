@@ -187,6 +187,23 @@ def main():
         process_not_comparable_to_manual51=True, negation_not_comparable_to_manual45=True, english_units_not_comparable_to_manual187=True, graph_798_reference='all600 edges, not pure29_33; both counters disclosed',
         example_coverage='Explicit prefixes only, not a semantic classifier',
         empty_median_rule='No median for an empty comparison group, not applicable to current nonempty groups.')))
+    example_map = lambda d: {u['id']: u['fields']['Contoh & latihan'] for u in units(d)}
+    prev, now = example_map(old), example_map(new)
+    authored = set(b.cards())
+    changed_ids = {uid for uid in now if now[uid] != prev[uid]}
+    priority_plan = {29: [1,16], 30: [5,11,12,17], 31: [2,4,10,15], 32: [2,3,11], 33: [5,17,20]}
+    priority_ids = {u['id'] for s in b.specs() for i,c in enumerate(s['chapters'],1)
+                    if i in priority_plan[s['number']] for u in c['units']}
+    assert priority_ids <= authored <= changed_ids
+    assert all(b.clean(prev[uid]) == now[uid] for uid in changed_ids - authored)
+    b.dump(E / 'cakupan_authoring_r08.json', dict(script=str(Path(__file__).relative_to(b.ROOT)),
+        script_sha256=b.sha(__file__), authored_ids=sorted(authored), authored_units=len(authored),
+        priority_ids=sorted(priority_ids), priority_count=len(priority_ids),
+        new_procedure_ids=sorted(load(b.D / 'cards_prosedur_r08.json')),
+        unchanged_content_example_ids=sorted(set(now) - authored),
+        content_untouched_count=len(set(now) - authored),
+        whitespace_only_cplus_changed_ids=sorted(changed_ids - authored),
+        whitespace_only_cplus_changed_count=len(changed_ids - authored)))
     metric = dict(status='PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN', review_status='BELUM_LULUS_MENUNGGU_AUDIT_INDEPENDEN_R08',
         mandate_completion=False, export_independent=False, target_snapshot_commit=snap,
         authoring_units=len(b.cards()), procedure_units=len(load(b.D / 'cards_prosedur_r08.json')),
@@ -196,6 +213,24 @@ def main():
         nonclaims=['No finding closed by Executor', 'No complete505-unit repair', 'No substantive graph necessity review',
                    'No Sage/GAP/Lean execution or new mathematical sources', '111 numeric checks do not prove all1010 steps',
                    'Legacy68/68 is not claimed for R08; all raw failures retained', 'Historical56 mutants not rerun; R08 eight only'])
+    groups = {
+        'R07-L2-01': (['fragments_duplicate', 'fragments_no_overlap'], {'fragments_duplicate': '==0', 'fragments_no_overlap': '<=50'}, 'Unrewritten reused chapter fragments remain.'),
+        'R07-L2-02': (['examples_unchanged', 'examples_leq6', 'examples_with_explicit_example_and_exercise'], {'examples_unchanged': '==0', 'examples_leq6': '==0', 'semantic_example_and_exercise_units': '==505'}, 'Partial per-unit authoring; explicit-prefix coverage is only a lower bound on semantic coverage.'),
+        'R07-L2-03': (['graph_weak_all600', 'graph_weak_pure29_33', 'graph_middle_no_users', 'graph_no_id_tools'], {'graph_weak_pure29_33': '<200', 'graph_middle_no_users': '==0', 'graph_no_id_tools': '==0'}, 'Necessity/reading-order review not performed; root/boundary design unresolved.'),
+        'R07-L2-04': (['negation_led', 'process_notes_supplemental', 'leaked_editor_phrases'], {'negation_led': '==0', 'leaked_editor_phrases': '==0'}, 'Remaining old restrictions/meta prose; equivalent manual45/51 after counts unavailable.'),
+        'R07-L2-05': (['goals_formulaic', 'goals_quote_r1', 'goals_semicolon', 'goals_english'], {'goals_formulaic': '<100', 'goals_quote_r1': '==0', 'goals_semicolon': '==0', 'goals_english': '<=20'}, 'Goals outside authored cards retained.'),
+        'R07-L2-06': (['definition_median', 'definition_leq5', 'definition_notation_only', 'identical_bounds_chapters'], {'definition_median': '>12', 'definition_leq5': '<50', 'identical_bounds_chapters': '<20'}, 'Remaining units still notation-only; no generic padding.'),
+        'R07-L2-07': (['steps_without_symbol_units', 'individual_steps_without_symbol', 'steps_median_chars', 'steps_total', 'steps_unique'], {'steps_without_symbol_units': '==0', 'individual_steps_without_symbol': '==0', 'steps_median_chars': '>90'}, 'Only selected procedures substantively rewritten; all-step semantic verification absent.'),
+        'R07-L3-01': (['glued_occurrences', 'glued_units'], {'glued_occurrences': '==0'}, 'Local numeric target met, Auditor closure still pending.'),
+        'R07-L3-02': (['units_english', 'goals_english'], {'manual_equivalent_english_units': '<40'}, 'Proxy fields count not equivalent to manual187; remaining prose not fully edited.'),
+        'R07-L3-03': (['identical_notes_chapters', 'orientation_unique'], {'identical_notes_chapters': '==0', 'orientation_unique': '>=480'}, 'Repeated legacy notes/orientations outside cards remain.'),
+    }
+    metric['findings'] = {fid: dict(status='TERBUKA_MENUNGGU_AUDITOR',
+        before={k: before[k] for k in keys}, after={k: after[k] for k in keys}, targets=targets,
+        reason_unfinished=reason, attempt='Prioritized per-unit cards and disclosed whitespace normalization; graph classification remains unreviewed.',
+        script=str(Path(__file__).relative_to(b.ROOT)), raw_proof='bukti_r08/pengukuran_tambahan_r08.json')
+        for fid, (keys, targets, reason) in groups.items()}
+    metric['not_reproduced_manual_after'] = {'negation_meta45': None, 'process_notes51': None, 'english_units187': None}
     b.dump(b.D / 'metrik_perbaikan_r08.json', metric)
     print(json.dumps(dict(before=before, after=after), ensure_ascii=False, indent=2))
 

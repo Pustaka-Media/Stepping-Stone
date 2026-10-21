@@ -1,0 +1,43 @@
+## 1. Cakupan blok C+
+unit B29-33: 505 | C+ berubah: 360 | C+ tidak berubah: 145
+C+ berubah per buku: {'B29': 68, 'B30': 70, 'B31': 67, 'B32': 76, 'B33': 79}
+C+ tidak berubah per buku: {'B29': 23, 'B30': 26, 'B31': 34, 'B32': 30, 'B33': 32}
+median panjang C+ R06/R07 (semua unit): 42 -> 166
+median panjang C+ berubah: 204.5
+median panjang C+ tidak berubah: 52
+total karakter C+ R06: 21416 R07: 69478
+unit tidak berubah dengan C+ <120 karakter: 145 / 145
+
+## 2. Fragmen tambahan tanpa irisan kosakata
+fragmen baru: 999
+fragmen baru tanpa irisan dgn Poin/judul/Definisi: 601 | unit terdampak: 282
+    B29-01A | b(x, y)=xᵀAy pada k²
+    B29-01A | Pada Q², b(x, y)=x1y2 memberi b((2, 3), (4, 5))=10
+    B29-01A | Jika x diganti 3x, hasil30
+    B29-01A | jika kedua inputs ditambah, empat cross terms muncul
+    B29-01C | t(x, y, z)=x1y2z1 pada k²
+    B29-01C | Pada Q², b(x, y)=x1y2 memberi b((2, 3), (4, 5))=10
+    B29-01C | Jika x diganti 3x, hasil30
+    B29-01C | jika kedua inputs ditambah, empat cross terms muncul
+    B29-01C | Hitung residual linearitas gabungan pada x=y=(1, 1)
+    B29-01D | Pada Q², b(x, y)=x1y2 memberi b((2, 3), (4, 5))=10
+dari jumlah itu, fragmen dgn >=2 kata isi: 446 | unit terdampak: 245
+    B29-01A | Jika x diganti 3x, hasil30
+    B29-01A | jika kedua inputs ditambah, empat cross terms muncul
+    B29-01C | Jika x diganti 3x, hasil30
+    B29-01C | jika kedua inputs ditambah, empat cross terms muncul
+    B29-01C | Hitung residual linearitas gabungan pada x=y=(1, 1)
+    B29-01D | Jika x diganti 3x, hasil30
+    B29-01D | jika kedua inputs ditambah, empat cross terms muncul
+    B29-01D | Hitung residual linearitas gabungan pada x=y=(1, 1)
+    B29-01E | b(x, y)=x²y atas Q gagal, atas F2 fungsi x²=x berbeda konteks
+    B29-02A | Periksa dengan evaluasi pada v yang memberi 4
+
+## 3. Duplikasi fragmen lintas unit
+fragmen dipakai >1 unit: 296 | unit terdampak: 255 | maks unit per fragmen: 5
+    5 unit | u:{a, b, c}→{1, 2}, ua=ub=1, uc=2
+    3 unit | jika kedua inputs ditambah, empat cross terms muncul
+    3 unit | Jika x diganti 3x, hasil30
+    3 unit | Hitung residual linearitas gabungan pada x=y=(1, 1)
+    3 unit | Pada Q², b(x, y)=x1y2 memberi b((2, 3), (4, 5))=10
+    3 unit | Untuk v=3e1−2e2, ε1(v)=3 dan ε2(v)=−2
