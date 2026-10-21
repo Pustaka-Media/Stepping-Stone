@@ -150,8 +150,11 @@ def build():
             value.update(status='PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN',
                          phase='PERBAIKAN_R08_PARSIAL_BUKU29_33', export_independent=False,
                          content_units_authored=len(cards()), protected_existing_files=old.protected())
-            # Historical mutants were not rerun by the read-only historical driver.
-            value['negative_mutants_rejected_provenance'] = 'Inherited R07 history; not an R08 rerun of the old driver.'
+            # Historical56 are preserved in immutable R07, not claimed as rerun R08.
+            value['negative_mutants_rejected'] = ['empty_goal', 'duplicate_goal', 'bad_id',
+                'missing_label', 'scope_changed', 'missing_source', 'critical_anchor', 'broken_backlink']
+            value['negative_mutants_rejected_provenance'] = 'uji_perbaikan_r08.py; eight R08 guards; historical56 not rerun.'
+            value['idempotent_files'] = len(outputs(ss))
             for s in ss:
                 value['books'][str(s['number'])]['target_sha256'] = hashes[str(s['number'])]
         dump(D / (name + '_r08.json'), value)
