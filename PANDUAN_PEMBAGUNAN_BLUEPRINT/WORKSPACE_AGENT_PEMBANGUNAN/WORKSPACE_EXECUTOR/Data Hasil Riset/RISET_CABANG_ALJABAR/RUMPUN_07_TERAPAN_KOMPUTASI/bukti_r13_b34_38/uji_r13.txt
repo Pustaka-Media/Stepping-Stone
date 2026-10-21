@@ -1,0 +1,4 @@
+R13 local build; generator_sha256=6b1e1d5ec8bd48149c7e4eb142df9834c9b3e60b4cf7c73dbccdd904270a521d
+books=5 chapters=96 briefs=487 cases=487
+actual_equals_expected=True
+status=PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN; audit_status=BELUM_LULUS; mandate_completed=false

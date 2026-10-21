@@ -1,0 +1,1742 @@
+{
+  "status": "RANCANGAN_AUTHORING_SETELAH_IZIN_OPERATOR; bukan audit independen",
+  "unit_roles": [
+    "Definisi dan notasi",
+    "Perhitungan dan prosedur",
+    "Sertifikat pemeriksaan",
+    "Batas dan tandingan",
+    "Sintesis dan transfer"
+  ],
+  "books": {
+    "34": {
+      "case_family": "coding",
+      "sources_default": [
+        "R07-S01",
+        "R07-S14"
+      ],
+      "chapters": [
+        {
+          "title": "Alfabet berhingga dan kata kode",
+          "concept": "Sebuah code C adalah himpunan kata dengan panjang n atas alfabet hingga F_q; encoder memilih kata yang sah.",
+          "notation": "C⊆F_q^n; q=|F_q|; n panjang kata.",
+          "limit": "Kanal, peluang noise, dan implementasi transmisi berada di luar batas Buku 34.",
+          "pitfall": "Himpunan kata sah tidak dengan sendirinya menentukan model probabilitas kanal.",
+          "sources": [
+            "R07-S01",
+            "R07-S14"
+          ],
+          "terms": [
+            "Alfabet simbol dan panjang kata",
+            "Keanggotaan kata pada C⊆F_q^n",
+            "Encoder injektif dari pesan",
+            "Ukuran codeword dan ruang pesan",
+            "Pemisahan code dari model kanal"
+          ]
+        },
+        {
+          "title": "Kode blok dan parameter",
+          "concept": "Kode blok q-ary dengan panjang n dan ukuran M memuat M kata sepanjang n; parameter k hanya bermakna sebagai dimensi bila C linear.",
+          "notation": "(n,M,d)_q; untuk kode linear ditulis [n,k,d]_q.",
+          "limit": "Jangan menyebut k=log_q M sebagai dimensi tanpa asumsi linearitas dan ukuran pangkat q.",
+          "pitfall": "Parameter linear [n,k,d] tidak identik dengan parameter kode nonlinear.",
+          "sources": [
+            "R07-S01",
+            "R07-S14"
+          ],
+          "terms": [
+            "Panjang blok n",
+            "Ukuran code M",
+            "Jarak minimum d",
+            "Parameter linear [n,k,d]_q",
+            "Perbandingan nonlinear dan linear"
+          ]
+        },
+        {
+          "title": "Bobot dan jarak Hamming",
+          "concept": "Bobot Hamming menghitung koordinat tak nol, sedangkan jarak Hamming menghitung posisi koordinat berbeda.",
+          "notation": "wt_H(x)=|{i:x_i≠0}|; d_H(x,y)=wt_H(x−y).",
+          "limit": "Kesamaan jarak dengan bobot selisih memerlukan alfabet dan operasi kata yang dinyatakan.",
+          "pitfall": "Jarak Hamming bukan jarak Euclidean pada representasi digit.",
+          "sources": [
+            "R07-S01",
+            "R07-S14"
+          ],
+          "terms": [
+            "Bobot kata biner",
+            "Bobot kata q-ary",
+            "Jarak sebagai bobot selisih",
+            "Invariansi translasi jarak",
+            "Segitiga untuk jarak Hamming"
+          ]
+        },
+        {
+          "title": "Deteksi dan koreksi dari jarak minimum",
+          "concept": "Jarak minimum d_min menentukan pemisahan kata; koreksi semua pola hingga t error dijamin bila 2t<d_min.",
+          "notation": "t_corr=floor((d_min−1)/2); t_det≤d_min−1.",
+          "limit": "Jaminan berlaku untuk semua pola bobot yang dibatasi; bukan probabilitas kanal atau kinerja decoder tertentu.",
+          "pitfall": "Kode yang mendeteksi t error tidak otomatis mengoreksi t error.",
+          "sources": [
+            "R07-S01"
+          ],
+          "terms": [
+            "Syarat koreksi radius t",
+            "Syarat deteksi radius s",
+            "Bola Hamming yang terpisah",
+            "Nearest-neighbor dan tie",
+            "Sertifikat jarak minimum",
+            "Batas radius koreksi unik t_max=floor((d_min−1)/2)"
+          ]
+        },
+        {
+          "title": "Kode linear sebagai subruang",
+          "concept": "Kode linear q-ary adalah subruang F_q^n; karena itu ia tertutup terhadap penjumlahan dan perkalian skalar.",
+          "notation": "C≤F_q^n; k=dim_Fq C; |C|=q^k.",
+          "limit": "Aksioma subruang memakai field F_q dan operasi koordinat yang sama.",
+          "pitfall": "Linear code tidak berarti setiap encoder yang ditulis sebagai matriks sudah injektif.",
+          "sources": [
+            "R07-S01",
+            "R07-S14"
+          ],
+          "terms": [
+            "Uji penutupan penjumlahan",
+            "Uji penutupan skalar",
+            "Dimensi code linear",
+            "Kardinalitas q^k",
+            "Kode linear dibanding subset umum"
+          ]
+        },
+        {
+          "title": "Matriks generator dan encoding",
+          "concept": "Baris-baris matriks generator G merentang code linear; encoding pesan baris m dapat ditulis c=mG.",
+          "notation": "G∈F_q^{k×n}; C=rowspan(G); rank(G)=k bila baris bebas.",
+          "limit": "Representasi pesan mG injektif bila baris G bebas linear.",
+          "pitfall": "Jumlah baris G tidak sama dengan dimensi jika barisnya bergantung.",
+          "sources": [
+            "R07-S01",
+            "R07-S14"
+          ],
+          "terms": [
+            "Ruang baris generator",
+            "Peringkat dan dimensi",
+            "Encoding mG",
+            "Kernel encoder",
+            "Perubahan basis baris"
+          ]
+        },
+        {
+          "title": "Bentuk sistematik dan pemulihan pesan",
+          "concept": "Bentuk sistematik menempatkan koordinat pesan eksplisit, misalnya G=[I_k|P], jika row operations serta permutasi koordinat mengizinkan bentuk itu.",
+          "notation": "G_sys=[I_k|P]; c=(m,mP) untuk konvensi baris.",
+          "limit": "Tidak setiap susunan koordinat memberi blok identitas tanpa operasi/permutasi yang sesuai.",
+          "pitfall": "Mengubah baris G menjaga row space, tetapi mengubah kolom dapat mengubah urutan koordinat.",
+          "sources": [
+            "R07-S01",
+            "R07-S14"
+          ],
+          "terms": [
+            "Blok identitas pada G",
+            "Penyusunan koordinat pesan",
+            "Reduksi baris ekuivalen",
+            "Permutasi koordinat",
+            "Batas bentuk sistematik"
+          ]
+        },
+        {
+          "title": "Matriks pemeriksa paritas",
+          "concept": "Matriks parity-check H mendeskripsikan code linear sebagai kernel kanan C={c:Hc^T=0}.",
+          "notation": "H∈F_q^{(n−k)×n}; GH^T=0 untuk konvensi baris.",
+          "limit": "Rumus rank dan ukuran nullspace mensyaratkan H berperingkat penuh pada konteks yang dinyatakan.",
+          "pitfall": "Hc^T=0 adalah syarat membership, bukan jaminan kata yang diterima bebas error.",
+          "sources": [
+            "R07-S01"
+          ],
+          "terms": [
+            "Kernel matriks H",
+            "Pemeriksaan GH^T=0",
+            "Rank H dan redundansi",
+            "Kolom pemeriksa paritas",
+            "Membership sebagai sertifikat"
+          ]
+        },
+        {
+          "title": "Syndrome sebagai kelas error",
+          "concept": "Untuk r=c+e dan Hc^T=0, syndrome Hr^T=He^T bergantung pada error e, bukan codeword c.",
+          "notation": "s(r)=Hr^T; aritmetika dilakukan di F_q.",
+          "limit": "Syndrome mengidentifikasi kelas coset; tidak selalu menentukan pola error tunggal.",
+          "pitfall": "Syndrome nol hanya menyatakan r∈C, tidak membuktikan error tidak terjadi.",
+          "sources": [
+            "R07-S01"
+          ],
+          "terms": [
+            "Syndrome sebuah kata diterima",
+            "Invariansi terhadap codeword",
+            "Kolom H sebagai single-error label",
+            "Tabrakan syndrome",
+            "Makna syndrome nol"
+          ]
+        },
+        {
+          "title": "Coset, coset leader, dan decoding",
+          "concept": "Dua kata berada pada coset C yang sama tepat bila selisihnya di C; untuk H full-rank kondisi itu setara dengan syndrome yang sama.",
+          "notation": "r+C; leader dipilih sebagai wakil berbobot minimum pada coset.",
+          "limit": "Leader unik hanya bila pilihan minimizer unik; decoding dengan tabel besar dapat tidak praktis.",
+          "pitfall": "Coset leader bukan kata kode yang telah dikirim.",
+          "sources": [
+            "R07-S01"
+          ],
+          "terms": [
+            "Kesamaan coset dan selisih",
+            "Pemetaan syndrome ke coset",
+            "Pemilihan leader minimum",
+            "Koreksi setelah menemukan leader",
+            "Batas tabel decoding",
+            "Tie coset leader dan decoding tidak unik"
+          ]
+        },
+        {
+          "title": "Batas packing Hamming",
+          "concept": "Bola Hamming radius t yang saling lepas mengharuskan |C|Σ_{i=0}^t binom(n,i)(q−1)^i≤q^n.",
+          "notation": "V_q(n,t)=Σ_{i=0}^t binom(n,i)(q−1)^i.",
+          "limit": "Inequality ini adalah syarat packing; kesamaan tidak otomatis membangun decoder tertentu.",
+          "pitfall": "Menghitung bola hanya dengan binom(n,t) mengabaikan radius yang lebih kecil dan pilihan simbol nonnol.",
+          "sources": [
+            "R07-S01"
+          ],
+          "terms": [
+            "Ukuran bola radius t",
+            "Bola di sekitar codeword",
+            "Inequality packing",
+            "Kasus kesamaan dan perfect code",
+            "Keterbatasan bound sebagai perlu-syarat"
+          ]
+        },
+        {
+          "title": "Kode Hamming biner sebagai sertifikat",
+          "concept": "Matriks H berkolom tujuh vektor tak nol berbeda di F_2^3 memberi kode kernel berparameter [7,4,3].",
+          "notation": "C=ker H; kolom j mewakili syndrome untuk error posisi j.",
+          "limit": "Contoh ini memverifikasi satu kode konkret; bukan bukti setiap kode linear memiliki jarak tiga.",
+          "pitfall": "Syndrome berbeda untuk satu error tidak membuat semua pola multi-error teridentifikasi.",
+          "sources": [
+            "R07-S01"
+          ],
+          "terms": [
+            "Kolom H sebagai label posisi",
+            "Dimensi kernel H",
+            "Jarak minimum dari bobot nonnol",
+            "Radius koreksi satu bit",
+            "Kesamaan packing bound"
+          ]
+        },
+        {
+          "title": "Dual code dan ortogonalitas",
+          "concept": "Dual C^⊥ terdiri atas vektor yang hasil kali dalamnya nol terhadap setiap codeword; baris H merepresentasikan elemen dual.",
+          "notation": "C^⊥={y:y·c=0 untuk semua c∈C}; dim C+dim C^⊥=n.",
+          "limit": "Orthogonality dan dimensi memakai hasil kali dalam koordinat atas field yang dinyatakan.",
+          "pitfall": "Dual code bukan komplemen himpunan codeword.",
+          "sources": [
+            "R07-S01"
+          ],
+          "terms": [
+            "Definisi orthogonal complement",
+            "Baris H berada di C^⊥",
+            "Dimensi dual",
+            "Self-orthogonal code",
+            "Beda dual dan set complement"
+          ]
+        },
+        {
+          "title": "Cyclic shift dan quotient polynomial ring",
+          "concept": "Kata panjang n dipetakan ke polinomial derajat kurang dari n; cyclic shift sesuai perkalian x modulo x^n−1.",
+          "notation": "(c_0,…,c_{n−1})↔c_0+c_1x+…+c_{n−1}x^{n−1}.",
+          "limit": "Identifikasi koefisien dan arah shift harus dinyatakan; siklik berarti tertutup di bawah shift koordinat.",
+          "pitfall": "Syarat gcd(n,q)=1 pada implementasi single-root Sage bukan definisi universal kode siklik.",
+          "sources": [
+            "R07-S02"
+          ],
+          "terms": [
+            "Pemetaan kata ke polinomial",
+            "Perkalian x modulo x^n−1",
+            "Uji satu cyclic shift",
+            "Iterasi shift dan penutupan",
+            "Batas asumsi single-root software"
+          ]
+        },
+        {
+          "title": "Generator polynomial kode siklik",
+          "concept": "Di F_q[x]/(x^n−1), code siklik direpresentasikan oleh ideal; generator monik g membagi x^n−1 pada bentuk yang dibahas.",
+          "notation": "C=⟨g⟩; h=(x^n−1)/g; untuk contoh single-root Sage, k=n−deg g.",
+          "limit": "Penggunaan formula software harus menyebut finite field dan batas single-root; kasus repeated-root tidak disimpulkan dari contoh.",
+          "pitfall": "Polinomial sembarang berderajat di bawah n tidak otomatis memberi code siklik berdimensi n−deg g.",
+          "sources": [
+            "R07-S02"
+          ],
+          "terms": [
+            "Divisibilitas g terhadap x^n−1",
+            "Normalisasi generator monik",
+            "Derajat g dan dimensi",
+            "Representasi ideal quotient",
+            "Repeated-root sebagai batas"
+          ]
+        },
+        {
+          "title": "Check polynomial, roots, dan syndrome siklik",
+          "concept": "Check polynomial h=(x^n−1)/g menyatakan relasi pembagi; akar generator di extension field dapat dipakai untuk menyajikan defining set.",
+          "notation": "g·h=x^n−1; akar diperlakukan di field pemisah yang sesuai.",
+          "limit": "Akar generator harus berada di extension field dan multiplicity tidak boleh diabaikan pada repeated-root cases.",
+          "pitfall": "Akar yang diuji dalam F_q saja mungkin tidak mencakup seluruh defining set.",
+          "sources": [
+            "R07-S02"
+          ],
+          "terms": [
+            "Identitas generator dan check polynomial",
+            "Akar di extension field",
+            "Defining set secara eksplisit",
+            "Evaluasi polynomial codeword",
+            "Batas multiplicity akar"
+          ]
+        },
+        {
+          "title": "Encoding dan decoding kode siklik",
+          "concept": "Encoding dapat dibangun dari kelipatan m(x)g(x) modulo relasi panjang; pilihan sistematik menambahkan remainder pembagi.",
+          "notation": "deg m<k; divisi Euclidean polynomial dilakukan atas F_q.",
+          "limit": "Metode encoding mengikuti konvensi posisi koefisien; decoding bergantung kode dan algoritma yang dipilih.",
+          "pitfall": "Satu prosedur syndrome tidak berarti seluruh decoder siklik memiliki kompleksitas atau jaminan identik.",
+          "sources": [
+            "R07-S02",
+            "R07-S14"
+          ],
+          "terms": [
+            "Kelipatan m(x)g(x)",
+            "Pembagian dengan check polynomial",
+            "Pemeriksaan codeword hasil encode",
+            "Syndrome polynomial",
+            "Batas decoding yang dipilih"
+          ]
+        },
+        {
+          "title": "Generalized Reed–Solomon sebagai pembanding",
+          "concept": "GRS dibentuk dari evaluasi polinomial berbatas derajat pada titik berbeda dengan pengali kolom; d=n−k+1 pada syarat yang dinyatakan.",
+          "notation": "GRS_k(a,v)={ (v_i f(a_i))_i : deg f<k }.",
+          "limit": "GRS adalah keluarga linear berbasis evaluasi; tidak diasumsikan cyclic dan titik evaluasi harus berbeda.",
+          "pitfall": "Rumus jarak GRS tidak boleh dipindahkan otomatis ke code evaluasi dengan titik berulang atau definisi lain.",
+          "sources": [
+            "R07-S14"
+          ],
+          "terms": [
+            "Titik evaluasi berbeda",
+            "Pengali koordinat v_i",
+            "Batas derajat polinomial",
+            "Jarak n−k+1",
+            "GRS dibanding cyclic code"
+          ]
+        },
+        {
+          "title": "Batas ruang lingkup kode aljabar",
+          "concept": "Blueprint ini menekankan kode linear dan siklik, jarak Hamming, syndrome, serta bound lokal yang sumber dan hipotesisnya dicantumkan.",
+          "notation": "Setiap klaim dibatasi oleh field, panjang, rank, dan metric yang tertulis.",
+          "limit": "Shannon theory, probabilitas kanal, parameter produksi, dan implementasi sistem tidak dibangun sebagai klaim di sini.",
+          "pitfall": "Lolos satu enumerasi lokal bukan bukti keamanan atau generalisasi semua keluarga kode.",
+          "sources": [
+            "R07-S01",
+            "R07-S02",
+            "R07-S14"
+          ],
+          "terms": [
+            "Daftar hipotesis yang diperlukan",
+            "Pemisahan theorem dan contoh toy",
+            "Pembacaan source scope",
+            "Audit klaim terhadap metric",
+            "Rencana verifikasi lanjutan"
+          ]
+        }
+      ]
+    },
+    "35": {
+      "case_family": "rsa",
+      "sources_default": [
+        "R07-S03",
+        "R07-S04"
+      ],
+      "chapters": [
+        {
+          "title": "Model kunci publik RSA",
+          "concept": "RSA textbook memakai modulus n=pq dan eksponen publik e serta privat d yang dipilih dari relasi kongruensi.",
+          "notation": "Enc(m)=m^e mod n; Dec(c)=c^d mod n.",
+          "limit": "Ruang pesan harus direpresentasikan sebagai residu mod n; ini bukan skema enkripsi lengkap untuk produksi.",
+          "pitfall": "Mengetahui fungsi eksponen publik tidak dengan sendirinya memberi padding atau keamanan skema.",
+          "sources": [
+            "R07-S03",
+            "R07-S04"
+          ],
+          "terms": [
+            "Modulus semiprime n",
+            "Eksponen publik e",
+            "Eksponen privat d",
+            "Residu pesan modulo n",
+            "Fungsi RSA textbook"
+          ]
+        },
+        {
+          "title": "Residu dan unit modulo n",
+          "concept": "Unit di Z/nZ adalah kelas residu yang memiliki invers perkalian; untuk n=pq dengan p,q prima berbeda, unit berarti relatif prima terhadap n.",
+          "notation": "(Z/nZ)^×; gcd(m,n)=1.",
+          "limit": "Argumen Euler hanya langsung berlaku pada unit; residu nonunit harus ditangani terpisah.",
+          "pitfall": "Tidak semua residu modulo komposit memiliki invers.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Kelas residu",
+            "Uji gcd dan unit",
+            "Invers perkalian modulo n",
+            "Residu nonunit",
+            "Pemisahan kasus unit"
+          ]
+        },
+        {
+          "title": "Fungsi totien untuk dua prima",
+          "concept": "Untuk n=pq dengan p,q prima berbeda, φ(n)=(p−1)(q−1), yang menghitung unit modulo n.",
+          "notation": "φ(pq)=φ(p)φ(q)=(p−1)(q−1).",
+          "limit": "Rumus ini memakai distinct primes; faktor berulang memerlukan rumus yang berbeda.",
+          "pitfall": "φ(n) bukan n−1 untuk modulus komposit umum.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Unit modulo prima",
+            "Perkalian faktor totien",
+            "Rumus φ(pq)",
+            "Pengaruh distinct primes",
+            "Pemeriksaan faktor modulus"
+          ]
+        },
+        {
+          "title": "CRT untuk modulus semiprime",
+          "concept": "Chinese remainder theorem mengidentifikasi residu modulo pq dengan pasangan residu modulo p dan q ketika p dan q coprime.",
+          "notation": "Z/pqZ≅Z/pZ×Z/qZ bila gcd(p,q)=1.",
+          "limit": "Penyatuan pasangan residu memakai coprimality; jangan terapkan bentuk produk tanpa syarat.",
+          "pitfall": "Kesetaraan residu modulo p dan modulo q secara terpisah harus disatukan dengan CRT, bukan diasumsikan otomatis.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Reduksi modulo p",
+            "Reduksi modulo q",
+            "Pasangan residu CRT",
+            "Keunikan kelas modulo pq",
+            "Syarat coprimality"
+          ]
+        },
+        {
+          "title": "Pemilihan eksponen dan relasi kunci",
+          "concept": "RSA textbook memilih gcd(e,φ(n))=1 dan d sebagai invers e modulo φ(n), sehingga ed=1+kφ(n) untuk suatu integer k.",
+          "notation": "ed≡1 mod φ(n); d=e^{-1} mod φ(n).",
+          "limit": "Relasi key hanya memberi correctness aljabar di ruang residu yang dinyatakan; ia tidak menetapkan ukuran aman.",
+          "pitfall": "Memilih e tanpa invers modulo φ(n) membuat eksponen dekripsi yang didefinisikan ini tidak tersedia.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Syarat gcd(e,φ(n))=1",
+            "Extended Euclid untuk d",
+            "Persamaan ed=1+kφ(n)",
+            "Makna invers eksponen",
+            "Batas pemilihan toy key"
+          ]
+        },
+        {
+          "title": "Correctness RSA pada unit",
+          "concept": "Untuk m unit modulo n=pq, teorema Euler bersama ed≡1 mod φ(n) memberi m^{ed}≡m mod n.",
+          "notation": "m^{φ(n)}≡1 mod n bila gcd(m,n)=1.",
+          "limit": "Bukti ini hanya menutup residu yang coprime dengan n.",
+          "pitfall": "Menggunakan teorema Euler pada m yang bukan unit adalah lompatan yang tidak sah.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Hipotesis unit",
+            "Pangkat ed",
+            "Penerapan Euler",
+            "Substitusi kφ(n)+1",
+            "Kesimpulan untuk unit",
+            "Batas penerapan argumen Euler pada residu nonunit"
+          ]
+        },
+        {
+          "title": "Correctness RSA untuk seluruh residu",
+          "concept": "Untuk modulus pq dan eksponen yang sama, reduksi modulo p dan q serta CRT menangani residu yang habis dibagi faktor; residu nol ditangani eksplisit.",
+          "notation": "m^{ed}≡m mod p dan mod q ⇒ m^{ed}≡m mod pq.",
+          "limit": "Argumen memakai dua faktor prima berbeda dan relasi eksponen modulo φ(pq).",
+          "pitfall": "Kasus m=0 tidak perlu dipaksa menjadi unit untuk membuktikan identitas.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Pemisahan p|m dan p∤m",
+            "Pemisahan q|m dan q∤m",
+            "Kasus residu nol",
+            "Kesesuaian eksponen modulo faktor",
+            "Penggabungan CRT"
+          ]
+        },
+        {
+          "title": "Eksponensiasi modular dan repeated squaring",
+          "concept": "Eksponensiasi biner menghitung a^e mod n dengan kuadrat berulang dan reduksi modulo n pada setiap tahap.",
+          "notation": "a^{2r}=(a^r)^2; a^{2r+1}=a(a^r)^2.",
+          "limit": "Prosedur ini menghitung operasi modular textbook, bukan operasi padding atau protokol.",
+          "pitfall": "Menghitung pangkat integer penuh sebelum mereduksi dapat memperbesar bilangan tanpa perlu.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Ekspansi eksponen biner",
+            "Kuadrat berulang",
+            "Reduksi modulo n",
+            "Jejak residu antara",
+            "Pemeriksaan hasil akhir"
+          ]
+        },
+        {
+          "title": "Enkripsi dan dekripsi toy RSA",
+          "concept": "Contoh kecil menguji relasi enc/dec pada residu eksplisit; keberhasilan contoh hanya memeriksa aritmetika toy.",
+          "notation": "c=m^e mod n; m'=c^d mod n.",
+          "limit": "Angka kecil bukan ukuran kunci, rekomendasi parameter, atau bukti keamanan.",
+          "pitfall": "Satu pasangan m,c yang berhasil tidak membuktikan correctness seluruh skema.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Pemilihan residu m",
+            "Pangkat publik",
+            "Ciphertext residu",
+            "Pangkat privat",
+            "Perbandingan m' dan m"
+          ]
+        },
+        {
+          "title": "Faktorisasi dan perolehan kunci privat",
+          "concept": "Jika faktor p,q diketahui, nilai φ(pq) dapat dihitung dan invers e memberi d pada model textbook.",
+          "notation": "(p,q)⇒φ(n)⇒d=e^{-1} mod φ(n).",
+          "limit": "Implikasi ini bukan klaim ekuivalensi umum antara RSA inversion dan factoring.",
+          "pitfall": "Jangan mengganti hubungan satu arah ini dengan klaim bahwa semua cara membalik RSA sama dengan factoring.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Faktor menjadi totien",
+            "Totien menjadi invers",
+            "Extended Euclid setelah faktorisasi n",
+            "Arah implikasi factoring",
+            "Batas klaim ekuivalensi"
+          ]
+        },
+        {
+          "title": "Raw RSA bersifat deterministik",
+          "concept": "Pemetaan raw E(m)=m^e mod n memberi ciphertext yang sama untuk input residu yang sama karena tidak menambahkan randomness atau encoding.",
+          "notation": "E(m)=m^e mod n.",
+          "limit": "Kesimpulan berlaku pada textbook raw mapping, bukan OAEP.",
+          "pitfall": "Determinisme raw RSA tidak sama dengan probabilistic encryption padding.",
+          "sources": [
+            "R07-S03",
+            "R07-S04"
+          ],
+          "terms": [
+            "Fungsi ciphertext raw",
+            "Input sama dan keluaran sama",
+            "Tidak ada randomness pada raw map",
+            "Batas perbandingan dengan OAEP",
+            "Contoh textbook bukan skema produksi"
+          ]
+        },
+        {
+          "title": "Multiplikativitas raw RSA",
+          "concept": "Raw RSA mempertahankan perkalian: E(m_1)E(m_2)≡E(m_1m_2) mod n.",
+          "notation": "(m_1^e)(m_2^e)≡(m_1m_2)^e mod n.",
+          "limit": "Sifat aljabar ini menunjukkan struktur raw map; dampak keamanan skema perlu model yang tepat.",
+          "pitfall": "Kesesuaian produk tidak otomatis membuktikan serangan terhadap setiap skema ber-padding.",
+          "sources": [
+            "R07-S03"
+          ],
+          "terms": [
+            "Homomorfisme perkalian raw",
+            "Produk ciphertext",
+            "Produk plaintext",
+            "Pemeriksaan modulo n",
+            "Perbandingan dengan encoding"
+          ]
+        },
+        {
+          "title": "Representasi pesan dan domain plaintext",
+          "concept": "Sebelum pemangkatan RSA, pesan harus dipetakan ke residu yang memenuhi domain modulus; pemetaan karakter contoh buku ajar bukan format aman.",
+          "notation": "m∈Z/nZ; encoding(message)=m.",
+          "limit": "Blueprint tidak menetapkan format pesan, padding, protokol, atau parameter produksi.",
+          "pitfall": "Menganggap pemetaan alfabet toy sebagai encoding kriptografi modern.",
+          "sources": [
+            "R07-S03",
+            "R07-S04"
+          ],
+          "terms": [
+            "Pesan sebagai residu",
+            "Batas rentang m",
+            "Injectivity representasi",
+            "Encoding terpisah dari exponentiation",
+            "Klaim yang tidak dibuat"
+          ]
+        },
+        {
+          "title": "OAEP sebagai skema encryption",
+          "concept": "Dokumentasi pyca menempatkan OAEP sebagai padding probabilistik untuk RSA encryption; konfigurasi hash/encoding adalah bagian skema.",
+          "notation": "Public-key encryption: pk,m↦ct; private-key decryption: sk,ct↦m.",
+          "limit": "Dokumentasi role bukan bukti IND-CCA atau pembacaan standar lengkap; parameter produksi tidak ditetapkan.",
+          "pitfall": "Raw RSA deterministik dan OAEP tidak boleh ditulis sebagai operasi yang sama.",
+          "sources": [
+            "R07-S04"
+          ],
+          "terms": [
+            "Encrypt dengan public key",
+            "Decrypt dengan private key",
+            "Randomized encoding role",
+            "Hash sebagai bagian skema",
+            "Batas source dokumentasi"
+          ]
+        },
+        {
+          "title": "Tanda tangan berbeda dari encryption",
+          "concept": "RSA signing dan verification mempunyai tipe tujuan berbeda dari public-key encryption; tanda tangan bukan sekadar menamai ulang enkripsi.",
+          "notation": "Sign(sk,m)→σ; Verify(pk,m,σ)→accept/reject.",
+          "limit": "Blueprint membahas pembedaan peran; tidak mengklaim bukti keamanan skema dari dokumentasi API.",
+          "pitfall": "Menyebut operasi private-exponent mentah sebagai signature modern yang lengkap.",
+          "sources": [
+            "R07-S04"
+          ],
+          "terms": [
+            "Secret key pada signing",
+            "Public key pada verification",
+            "Pesan dan signature sebagai pasangan",
+            "Perbedaan tujuan encryption",
+            "Batas model textbook"
+          ]
+        },
+        {
+          "title": "PSS sebagai skema signature",
+          "concept": "Dokumentasi pyca menempatkan PSS sebagai padding untuk RSA signatures dan membedakannya dari OAEP encryption.",
+          "notation": "Sign(sk,m)→σ; Verify(pk,m,σ)→boolean.",
+          "limit": "Tidak mengklaim formal proof, standar lengkap, atau rekomendasi parameter terkini.",
+          "pitfall": "Menggunakan nama OAEP/PSS secara saling tukar mengaburkan tujuan keamanan.",
+          "sources": [
+            "R07-S04"
+          ],
+          "terms": [
+            "Role PSS untuk signing",
+            "Role verification",
+            "Pemisahan PSS dan OAEP",
+            "Hash/encoding dalam signature API",
+            "Batas dokumentasi engineering"
+          ]
+        },
+        {
+          "title": "Asumsi keamanan dan reduksi",
+          "concept": "Kesulitan factoring adalah konteks asumsi yang relevan bagi RSA, tetapi setiap klaim keamanan harus menyebut skema, model dan reduksinya.",
+          "notation": "Assumption≠proof; reduction harus menyatakan game, adversary dan loss.",
+          "limit": "Security reductions OAEP/PSS dan ekuivalensi inversion/factoring tidak dibaca lengkap [PERLU VERIFIKASI].",
+          "pitfall": "Hardness satu problem tidak otomatis membuktikan semua penggunaan RSA aman.",
+          "sources": [
+            "R07-S03",
+            "R07-S04"
+          ],
+          "terms": [
+            "Problem factoring",
+            "Asumsi dan teorema berbeda",
+            "Game keamanan",
+            "Arah reduction",
+            "Daftar klaim terbuka"
+          ]
+        },
+        {
+          "title": "Pemeriksaan kunci sebagai struktur aljabar",
+          "concept": "Kunci textbook perlu konsistensi n=pq, faktor prima berbeda, dan invers eksponen sesuai modulus totien.",
+          "notation": "n=pq; p≠q; gcd(e,φ(n))=1.",
+          "limit": "Blueprint tidak mengeluarkan ukuran kunci, sumber randomness, atau resep deployment.",
+          "pitfall": "Pemeriksaan konsistensi aljabar bukan audit kualitas kunci.",
+          "sources": [
+            "R07-S03",
+            "R07-S04"
+          ],
+          "terms": [
+            "Konsistensi faktor n",
+            "Distinctness p dan q",
+            "Konsistensi totien",
+            "Validitas invers e",
+            "Batas pemeriksaan toy"
+          ]
+        },
+        {
+          "title": "Audit klaim contoh RSA",
+          "concept": "Setiap contoh RSA lokal harus menyatakan p,q,n,φ(n),e,d,m dan hasil residu yang benar-benar dihitung.",
+          "notation": "Contoh mengikat input dan hasil melalui hash teks dan fixture exact.",
+          "limit": "Fixture bukan benchmark, uji kriptanalisis, atau bukti keamanan produksi.",
+          "pitfall": "Angka sejarah sumber tidak dipakai sebagai estimasi waktu factoring masa kini.",
+          "sources": [
+            "R07-S03",
+            "R07-S04"
+          ],
+          "terms": [
+            "Daftar input contoh",
+            "Pemeriksaan relasi kunci",
+            "Pengikatan hasil ke teks",
+            "Pemisahan contoh dan security claim",
+            "Status verifikasi yang jujur"
+          ]
+        }
+      ]
+    },
+    "36": {
+      "case_family": "ec",
+      "sources_default": [
+        "R07-S05",
+        "R07-S06",
+        "R07-S16"
+      ],
+      "chapters": [
+        {
+          "title": "Medan hingga dan bentuk Weierstrass pendek",
+          "concept": "Pada karakteristik p>3, model y²=x³+ax+b mendefinisikan titik affine yang memenuhi persamaan beserta titik infinity O.",
+          "notation": "E/F_p: y²=x³+ax+b; p>3.",
+          "limit": "Rumus ini tidak dipindah mentah ke characteristic 2/3 atau modulus composite.",
+          "pitfall": "Penyebut inversible pada field tidak berarti inversible pada setiap ring komposit.",
+          "sources": [
+            "R07-S05"
+          ],
+          "terms": [
+            "Koordinat di F_p",
+            "Uji persamaan affine",
+            "Titik infinity O",
+            "Karakteristik medan",
+            "Batas short Weierstrass"
+          ]
+        },
+        {
+          "title": "Nonsingularitas dan discriminant",
+          "concept": "Syarat 4a³+27b²≠0 pada field characteristic bukan 2 atau 3 mencegah model short Weierstrass memiliki singularitas.",
+          "notation": "Δ=−16(4a³+27b²); Δ≠0.",
+          "limit": "Kriteria tersebut dinyatakan untuk bentuk persamaan dan karakteristik yang tertulis.",
+          "pitfall": "Memeriksa titik sample saja tidak membuktikan nonsingularitas kurva.",
+          "sources": [
+            "R07-S05"
+          ],
+          "terms": [
+            "Nilai discriminant",
+            "Syarat nonsingular",
+            "Peran characteristic",
+            "Contoh singular yang dilarang",
+            "Batas formula discriminant"
+          ]
+        },
+        {
+          "title": "Identitas dan invers titik",
+          "concept": "O bertindak sebagai identitas penjumlahan; untuk P=(x,y), inversnya −P=(x,−y) pada model yang dinyatakan.",
+          "notation": "P+O=P; P+(−P)=O.",
+          "limit": "Koordinat y dihitung di field; notasi −y merujuk invers aditif field.",
+          "pitfall": "O bukan titik affine (0,0).",
+          "sources": [
+            "R07-S05"
+          ],
+          "terms": [
+            "Peran O",
+            "Negasi koordinat y",
+            "Pasangan titik invers",
+            "Titik berorde dua dengan y=0",
+            "Identitas bukan koordinat affine"
+          ]
+        },
+        {
+          "title": "Penjumlahan dua titik berbeda",
+          "concept": "Jika dua titik affine mempunyai x berbeda, slope chord menentukan koordinat jumlah melalui formula Weierstrass.",
+          "notation": "λ=(y_2−y_1)/(x_2−x_1); x_3=λ²−x_1−x_2; y_3=λ(x_1−x_3)−y_1.",
+          "limit": "Penyebut harus nonzero di field; kasus titik invers memakai O secara terpisah.",
+          "pitfall": "Formula chord tidak dipakai saat x_1=x_2.",
+          "sources": [
+            "R07-S05"
+          ],
+          "terms": [
+            "Slope chord",
+            "Koordinat x jumlah",
+            "Koordinat y jumlah",
+            "Pemeriksaan hasil di kurva",
+            "Kasus penyebut nol"
+          ]
+        },
+        {
+          "title": "Doubling titik",
+          "concept": "Untuk P=Q pada titik affine, tangent slope memakai (3x_1²+a)/(2y_1) bila penyebut tidak nol.",
+          "notation": "λ=(3x_1²+a)/(2y_1); 2P=P+P.",
+          "limit": "Jika 2y_1=0, hasilnya O dan formula pembagian tidak digunakan.",
+          "pitfall": "Menyalin formula chord ke doubling memberi slope yang salah.",
+          "sources": [
+            "R07-S05"
+          ],
+          "terms": [
+            "Tangent slope",
+            "Koordinat 2P",
+            "Doubling y=0 langsung ke O",
+            "Substitusi modular",
+            "Pemeriksaan doubling"
+          ]
+        },
+        {
+          "title": "Hukum grup dan associativity",
+          "concept": "Titik kurva nonsingular dengan O dan hukum chord-tangent membentuk grup; associativity adalah teorema umum yang tidak dibuktikan oleh enumerasi finite toy.",
+          "notation": "(P+Q)+R=P+(Q+R).",
+          "limit": "Bukti associativity umum [PERLU VERIFIKASI]; cek semua tuple pada satu kurva hanya bukti terbatas.",
+          "pitfall": "Closure dan invers saja tidak cukup untuk menyatakan grup tanpa associativity.",
+          "sources": [
+            "R07-S05"
+          ],
+          "terms": [
+            "Aksioma grup",
+            "Associativity sebagai theorem",
+            "Closure pada contoh finite",
+            "Identitas dan invers",
+            "Batas enumerasi toy"
+          ]
+        },
+        {
+          "title": "Scalar multiplication",
+          "concept": "Scalar multiplication kP didefinisikan sebagai penjumlahan berulang yang menggunakan hukum grup; double-and-add mempercepat perhitungan aritmetika.",
+          "notation": "kP=P+…+P; (a+b)P=aP+bP.",
+          "limit": "Identitas skalar bergantung pada group law yang sah; algoritma implementasi tidak diaudit.",
+          "pitfall": "kP bukan perkalian koordinat kx,ky di field.",
+          "sources": [
+            "R07-S05"
+          ],
+          "terms": [
+            "Penjumlahan berulang",
+            "Negatif scalar",
+            "Double-and-add trace",
+            "Distributivitas skalar",
+            "Beda skalar dan koordinat"
+          ]
+        },
+        {
+          "title": "Order titik dan subgroup",
+          "concept": "Order P adalah bilangan positif terkecil r dengan rP=O bila order hingga; kelipatan P membentuk subgroup cyclic.",
+          "notation": "ord(P)=r; ⟨P⟩={kP:k∈Z}.",
+          "limit": "Order toy tidak memberi parameter keamanan; subgroup validation dan cofactor tidak direduksi ke on-curve test.",
+          "pitfall": "Titik di kurva tidak otomatis berada pada subgroup yang diinginkan.",
+          "sources": [
+            "R07-S05",
+            "R07-S06"
+          ],
+          "terms": [
+            "Pemeriksaan rP=O",
+            "Kelipatan sebagai subgroup",
+            "Order generator",
+            "Cofactor sebagai istilah",
+            "Batas on-curve check"
+          ]
+        },
+        {
+          "title": "Elliptic-curve discrete logarithm",
+          "concept": "ECDLP meminta skalar k dari titik P dan Q=kP; kesulitan asumsi ini menjadi konteks skema EC, bukan konsekuensi dari operasi grup saja.",
+          "notation": "P,Q∈⟨G⟩; find k with Q=kG.",
+          "limit": "Tidak ada klaim estimasi keamanan, parameter curve atau kekerasan universal.",
+          "pitfall": "Dapat menghitung k pada group toy bukan bukti problem sulit pada group besar.",
+          "sources": [
+            "R07-S05",
+            "R07-S06"
+          ],
+          "terms": [
+            "Input generator dan target",
+            "Keunikan modulo order",
+            "Pemeriksaan kandidat k",
+            "Toy discrete log",
+            "Batas klaim hardness"
+          ]
+        },
+        {
+          "title": "Pertukaran kunci ECDH",
+          "concept": "Dengan A=aG dan B=bG, kedua pihak menghitung aB=bA=abG pada subgroup yang sama.",
+          "notation": "A=aG; B=bG; K=aB=bA=abG.",
+          "limit": "ECDH menghasilkan shared point/value, bukan autentikasi lawan bicara.",
+          "pitfall": "Persamaan sama tidak mencegah man-in-the-middle tanpa protokol autentikasi.",
+          "sources": [
+            "R07-S06"
+          ],
+          "terms": [
+            "Kunci publik A",
+            "Kunci publik B",
+            "Kesamaan shared point",
+            "Fresh scalar sebagai syarat protokol",
+            "Batas autentikasi"
+          ]
+        },
+        {
+          "title": "Shared secret dan KDF",
+          "concept": "Dokumentasi pyca menganjurkan KDF untuk memproses output exchange menjadi material kunci dan memisahkan key agreement dari key use.",
+          "notation": "shared value→KDF(context)→derived key; not an identity map.",
+          "limit": "KDF dan parameter tidak dieksekusi atau direkomendasikan sebagai konfigurasi produksi.",
+          "pitfall": "Menganggap satu koordinat shared point otomatis application key aman.",
+          "sources": [
+            "R07-S06"
+          ],
+          "terms": [
+            "Output exchange",
+            "Peran KDF",
+            "Context separation",
+            "Pemisahan key agreement dan encryption",
+            "Batas panduan engineering"
+          ]
+        },
+        {
+          "title": "Autentikasi dan batas ECDH",
+          "concept": "ECDH tanpa autentikasi tidak mengikat public point yang diterima ke identitas peer; key confirmation dan protokol memerlukan langkah tambahan.",
+          "notation": "K=abG does not imply peer identity authenticated.",
+          "limit": "Analisis handshake jaringan dan sertifikat berada di luar batas aljabar buku.",
+          "pitfall": "Ephemeral scalar sendiri tidak membuktikan forward secrecy pada seluruh sistem.",
+          "sources": [
+            "R07-S06"
+          ],
+          "terms": [
+            "Pihak yang memiliki scalar",
+            "Binding identitas dan public point",
+            "MITM sebagai batas model",
+            "Ephemeral versus static key",
+            "Syarat forward-secrecy claim"
+          ]
+        },
+        {
+          "title": "ECDSA sebagai model signature",
+          "concept": "Model ECDSA memakai subgroup order n, private scalar d, nonce k, r dari koordinat kG dan s=k^{-1}(z+rd) mod n.",
+          "notation": "Q=dG; r=x(kG) mod n; s=k^{-1}(z+rd) mod n.",
+          "limit": "Rumus toy mengasumsikan invers ada dan r,s nonzero; standar lengkap/RFC6979 tidak dibaca penuh.",
+          "pitfall": "ECDSA bukan ECDH dan bukan tanda tangan RSA dengan nama kurva.",
+          "sources": [
+            "R07-S06",
+            "R07-S16"
+          ],
+          "terms": [
+            "Public point Q",
+            "Representative z",
+            "Nonce point kG",
+            "Komponen r dan s",
+            "Batas model tanda tangan",
+            "Rentang dan nilai nol r,s pada model ECDSA"
+          ]
+        },
+        {
+          "title": "Pemeriksaan tanda tangan ECDSA",
+          "concept": "Verifikasi menghitung kombinasi titik dari z, r, s dan Q, lalu membandingkan koordinat x modulo n sesuai formula yang dinyatakan.",
+          "notation": "w=s^{-1}; X=(zw)G+(rw)Q; accept if x(X) mod n=r.",
+          "limit": "Equation check toy bukan validasi sertifikat, canonical encoding atau proof security.",
+          "pitfall": "Menerima signature hanya karena r,s berada pada rentang belum cukup untuk semua input validation.",
+          "sources": [
+            "R07-S06",
+            "R07-S16"
+          ],
+          "terms": [
+            "Invers s",
+            "Dua scalar pada verification",
+            "Titik X hasil verifikasi",
+            "Perbandingan modulo n",
+            "Batas equation-only test"
+          ]
+        },
+        {
+          "title": "Nonce reuse dan pemulihan scalar toy",
+          "concept": "Pada model ECDSA dengan nonce sama, dua signature untuk z berbeda memberi persamaan yang dapat dipakai menyelesaikan k lalu d jika invers yang diperlukan ada.",
+          "notation": "k=(z_1−z_2)(s_1−s_2)^{-1}; d=(s_1k−z_1)r^{-1} mod n.",
+          "limit": "Toy algebraic demonstration, bukan tutorial serangan terhadap sistem nyata atau bukti skema lengkap.",
+          "pitfall": "Nonce tetap tidak sama dengan deterministic nonce yang dirancang dan dianalisis standar.",
+          "sources": [
+            "R07-S06",
+            "R07-S16"
+          ],
+          "terms": [
+            "Dua persamaan signature",
+            "Eliminasi private scalar",
+            "Syarat invers",
+            "Rekonstruksi toy",
+            "Batas generalisasi",
+            "Substitusi ulang untuk memeriksa pemulihan nonce"
+          ]
+        },
+        {
+          "title": "Nonce deterministic dan pemisahan tujuan key",
+          "concept": "Dokumentasi membedakan deterministic signing option dari fixed nonce; key signing dan key exchange harus dipisahkan menurut peran yang dinyatakan.",
+          "notation": "k=DeterministicSignNonce(sk,message,context) is not a constant k.",
+          "limit": "RFC6979/FIPS full text tidak dibaca; tidak memberi resep parameter nonce produksi.",
+          "pitfall": "Mengulang satu nonce konstan membocorkan hubungan aljabar antar signature.",
+          "sources": [
+            "R07-S06",
+            "R07-S16"
+          ],
+          "terms": [
+            "Deterministic input-dependent nonce",
+            "Fixed nonce counterexample",
+            "Pemisahan signing dan ECDH key",
+            "Scope dokumentasi",
+            "Batas rekomendasi produksi"
+          ]
+        },
+        {
+          "title": "Validasi titik dan subgroup",
+          "concept": "On-curve check menguji persamaan titik; validasi protokol dapat juga memerlukan subgroup/order checks dan penanganan titik identitas.",
+          "notation": "P∈E(F_p) is a necessary check, not every protocol check.",
+          "limit": "Daftar validasi bergantung standar, curve dan protokol; full standard tidak dibaca.",
+          "pitfall": "Valid point check tidak otomatis sama dengan seluruh validasi subgroup/protokol.",
+          "sources": [
+            "R07-S05",
+            "R07-S06"
+          ],
+          "terms": [
+            "Substitusi titik pada kurva",
+            "Pemeriksaan identity point",
+            "Uji subgroup yang relevan",
+            "Input encoding boundary",
+            "Batas scope standard"
+          ]
+        },
+        {
+          "title": "Parameter toy dan klaim keamanan",
+          "concept": "Kurva toy F_17 memudahkan aritmetika exact, tetapi group order kecil membuatnya contoh pedagogis dan bukan parameter kriptografi.",
+          "notation": "Toy E/F_17: y²=x³+2x+2; G=(5,1); ord(G)=19.",
+          "limit": "Tidak memberi rekomendasi production curve atau estimasi security bits.",
+          "pitfall": "Keberhasilan operasi dan enumerasi toy tidak membuktikan keamanan sistem real.",
+          "sources": [
+            "R07-S05",
+            "R07-S06"
+          ],
+          "terms": [
+            "Input kurva toy",
+            "Enumerasi titik terbatas",
+            "Perbandingan order toy",
+            "Label non-production",
+            "Daftar klaim keamanan yang tidak dibuat"
+          ]
+        }
+      ]
+    },
+    "37": {
+      "case_family": "lattice",
+      "sources_default": [
+        "R07-S07",
+        "R07-S08"
+      ],
+      "chapters": [
+        {
+          "title": "Lattice Euclidean sebagai integer span",
+          "concept": "Lattice penuh-rank di R^n adalah himpunan kombinasi integer dari basis vektor yang bebas linear.",
+          "notation": "L(B)={Bz:z∈Z^n}.",
+          "limit": "Objek ini memakai integer span dan norm Euclidean; bukan lattice terurut Buku 33.",
+          "pitfall": "Membolehkan koefisien real mengubah lattice diskret menjadi span real.",
+          "sources": [
+            "R07-S08",
+            "R07-S17"
+          ],
+          "terms": [
+            "Integer coefficients",
+            "Basis matrix B",
+            "Titik lattice",
+            "Pembedaan span real",
+            "Contoh Z^2"
+          ]
+        },
+        {
+          "title": "Basis dan representasi lattice",
+          "concept": "Basis berbeda dapat menghasilkan lattice yang sama bila perubahan basisnya unimodular pada basis integer.",
+          "notation": "B'=BU dengan U∈GL_n(Z), det U=±1.",
+          "limit": "Kesamaan lattice memerlukan transformasi integer invertible, bukan sembarang matriks invertible real.",
+          "pitfall": "Determinant bukan ±1 pada perubahan integer umum dapat mengubah sublattice.",
+          "sources": [
+            "R07-S08",
+            "R07-S14",
+            "R07-S17"
+          ],
+          "terms": [
+            "Kolom basis",
+            "Koordinat integer",
+            "Transformasi unimodular",
+            "Determinant ±1",
+            "Basis buruk dan baik"
+          ]
+        },
+        {
+          "title": "Rank, determinant, dan covolume",
+          "concept": "Untuk basis persegi full-rank, nilai absolut determinant mengukur covolume fundamental parallelepiped lattice.",
+          "notation": "det(L)=|det B|.",
+          "limit": "Interpretasi ini memerlukan basis full-rank pada ruang yang dinyatakan.",
+          "pitfall": "Volume satu cell tidak menyatakan panjang shortest vector secara sendiri.",
+          "sources": [
+            "R07-S08",
+            "R07-S17"
+          ],
+          "terms": [
+            "Rank basis",
+            "Fundamental parallelepiped",
+            "Nilai determinant",
+            "Invariansi basis",
+            "Beda volume dan shortest vector"
+          ]
+        },
+        {
+          "title": "Norm dan vektor pendek",
+          "concept": "Norm mengukur panjang vektor; SIS menyatakan batas norm secara eksplisit agar solusi nol atau q-vector trivial tidak disamakan dengan witness bermakna.",
+          "notation": "||x||_2=(Σx_i²)^{1/2}; ||x||_∞=max_i|x_i|.",
+          "limit": "Syarat β, nonzero dan pilihan norm adalah bagian definisi problem.",
+          "pitfall": "Menghilangkan syarat nonzero atau bound β mengubah problem SIS.",
+          "sources": [
+            "R07-S08",
+            "R07-S17"
+          ],
+          "terms": [
+            "Norm Euclidean",
+            "Norm infinity",
+            "Bound β",
+            "Nonzero witness",
+            "Perbandingan norm pada contoh"
+          ]
+        },
+        {
+          "title": "SVP dan CVP sebagai problem geometri",
+          "concept": "SVP mencari vektor lattice nonzero terpendek; CVP mencari titik lattice terdekat terhadap target yang diberikan.",
+          "notation": "λ_1(L)=min{||v||:v∈L,v≠0}; CVP input t dan L.",
+          "limit": "Definisi problem tidak menyatakan tingkat kesulitan untuk semua dimensi atau parameter.",
+          "pitfall": "Mencari titik terdekat ke target tidak identik dengan mencari shortest vector.",
+          "sources": [
+            "R07-S08",
+            "R07-S17"
+          ],
+          "terms": [
+            "Short vector nonzero",
+            "Target CVP",
+            "Objective SVP",
+            "Objective CVP",
+            "Batas contoh dimensi kecil"
+          ]
+        },
+        {
+          "title": "Lattice q-ary",
+          "concept": "Kernel modulo q dan qZ^m menghasilkan keluarga lattice q-ary; representasi integer harus dipisahkan dari kelas residu.",
+          "notation": "Λ_q^⊥(A)={x∈Z^m:Ax≡0 mod q}.",
+          "limit": "Konvensi dimensi dan row/column orientation harus tertulis untuk setiap A.",
+          "pitfall": "Solusi congruence adalah kelas residu; witness SIS memerlukan integer lift dengan norm yang memenuhi bound.",
+          "sources": [
+            "R07-S07",
+            "R07-S08"
+          ],
+          "terms": [
+            "Matriks A modulo q",
+            "Kernel kongruensi",
+            "Integer lift x",
+            "Vektor q e_i",
+            "Orientasi row dan column"
+          ]
+        },
+        {
+          "title": "Definisi SIS",
+          "concept": "SIS meminta x∈Z^m nonzero dengan Ax≡0 mod q dan ||x||≤β pada parameter yang dinyatakan.",
+          "notation": "A∈(Z/qZ)^{n×m}; x≠0; Ax=0 mod q; ||x||≤β.",
+          "limit": "Hardness reductions untuk SIS [PERLU VERIFIKASI]; definisi dan toy witness bukan bukti hardness.",
+          "pitfall": "Gaussian elimination modulo q tidak otomatis menghasilkan integer witness yang pendek.",
+          "sources": [
+            "R07-S08"
+          ],
+          "terms": [
+            "Domain matriks A",
+            "Kongruensi Ax=0",
+            "Nonzero x",
+            "Norm bound β",
+            "Parameter problem SIS"
+          ]
+        },
+        {
+          "title": "Witness SIS dan sertifikat exact",
+          "concept": "Sebuah witness SIS dapat diverifikasi dengan dua cek terpisah: kongruensi dan norm terhadap bound.",
+          "notation": "Check_1:Ax≡0 mod q; Check_2:0<||x||≤β.",
+          "limit": "Satu witness membuktikan instance toy memiliki solusi, bukan klaim rata-rata atau keamanan.",
+          "pitfall": "Memeriksa Ax=0 saja melewatkan batas norm dan nonzero.",
+          "sources": [
+            "R07-S08"
+          ],
+          "terms": [
+            "Evaluasi residual modulo q",
+            "Norm squared exact",
+            "Kriteria nonzero",
+            "Bound inclusivity",
+            "Sertifikat witness"
+          ]
+        },
+        {
+          "title": "Solusi trivial q-vector dan bound",
+          "concept": "q e_i selalu memenuhi A(qe_i)≡0 mod q; norm-nya menunjukkan mengapa parameter bound harus mengecualikan solusi trivial.",
+          "notation": "A(qe_i)≡0 mod q; ||qe_i||_2=q.",
+          "limit": "Pernyataan memberi upper-bound witness, bukan estimasi hardness untuk semua β.",
+          "pitfall": "Mengabaikan q-vector dapat salah mengkarakterisasi instance dengan β≥q.",
+          "sources": [
+            "R07-S08"
+          ],
+          "terms": [
+            "Vektor basis e_i",
+            "Kongruensi q e_i",
+            "Norm q-vector",
+            "Kasus β≥q",
+            "Arti bound yang ketat"
+          ]
+        },
+        {
+          "title": "Model Learning With Errors",
+          "concept": "Sampel LWE berbentuk b_i=⟨a_i,s⟩+e_i mod q dengan secret s, vector a_i dan error dari distribusi yang ditetapkan.",
+          "notation": "b=A s+e mod q.",
+          "limit": "Distribusi secret/error, modulus dan jumlah sampel harus dinyatakan; contoh fixed error bukan sampler aman.",
+          "pitfall": "LWE bukan sistem linear exact karena error adalah bagian model.",
+          "sources": [
+            "R07-S07"
+          ],
+          "terms": [
+            "Public sample a_i",
+            "Secret vector s",
+            "Error e_i",
+            "Modulus q",
+            "Persamaan b=As+e"
+          ]
+        },
+        {
+          "title": "Error centered modulo q",
+          "concept": "Residue error sering direpresentasikan sebagai centered small integer; representatif q−1 dapat berarti −1, bukan error besar.",
+          "notation": "center_q(r)∈[−⌊q/2⌋,⌈q/2⌉).",
+          "limit": "Centered convention mesti disebut dan interval boundary bergantung paritas q.",
+          "pitfall": "Membaca residue 16 mod 17 sebagai integer error +16 tanpa centering.",
+          "sources": [
+            "R07-S07"
+          ],
+          "terms": [
+            "Kelas residu b_i",
+            "Centered representative",
+            "Error negatif",
+            "Pemetaan kembali modulo q",
+            "Batas konvensi representasi"
+          ]
+        },
+        {
+          "title": "Sistem exact versus noisy samples",
+          "concept": "Sistem As=b mod q tanpa error dapat dipulihkan dengan aljabar linear; menambah error mengubah model dan dapat membuat fit semua baris gagal.",
+          "notation": "b=As+e mod q; exact case e=0.",
+          "limit": "Contoh kecil menunjukkan perbedaan model, bukan klaim kompleksitas atau hardness.",
+          "pitfall": "Menyelesaikan beberapa baris exact lalu menganggap residu noise sebagai solusi LWE.",
+          "sources": [
+            "R07-S07"
+          ],
+          "terms": [
+            "Kasus e=0",
+            "Baris untuk solve",
+            "Residual baris tambahan",
+            "Peran noise",
+            "Batas contoh berdimensi kecil"
+          ]
+        },
+        {
+          "title": "Search-LWE dan Decision-LWE",
+          "concept": "Search form meminta secret yang menjelaskan sampel; decision form membedakan distribusi sampel LWE dari distribusi acak pada domain yang dinyatakan.",
+          "notation": "Search: recover s; Decision: distinguish (A,As+e) from uniform.",
+          "limit": "Reduksi antarvarian bergantung parameter dan theorem yang tepat [PERLU VERIFIKASI].",
+          "pitfall": "Kemiripan nama tidak membuat kedua game identik tanpa reduksi.",
+          "sources": [
+            "R07-S07"
+          ],
+          "terms": [
+            "Tujuan recovery secret",
+            "Tujuan distinguish",
+            "Distribusi pembanding uniform",
+            "Parameter game",
+            "Batas reduksi"
+          ]
+        },
+        {
+          "title": "Distribusi secret dan noise",
+          "concept": "LWE didefinisikan relatif terhadap distribusi secret dan error; bentuk distribusi mempengaruhi statement problem.",
+          "notation": "s←χ_s^n; e←χ_e^m; b=As+e mod q.",
+          "limit": "Gaussian/centered distributions dibahas hanya pada definisi yang dirujuk; parameter security tidak direkomendasikan.",
+          "pitfall": "Noise arbitrary bukan sinonim distribusi LWE yang ditetapkan.",
+          "sources": [
+            "R07-S07",
+            "R07-S08"
+          ],
+          "terms": [
+            "Distribusi secret",
+            "Distribusi error",
+            "Independensi sample bila disyaratkan",
+            "Support distribution",
+            "Batas definisi yang dipakai"
+          ]
+        },
+        {
+          "title": "Worst-case dan average-case reductions",
+          "concept": "Reduksi worst-case/average-case adalah theorem yang menghubungkan jenis instance dan harus menyebut parameter, arah serta model komputasi.",
+          "notation": "Worst-case problem ⇒ average-case problem, with stated loss/conditions.",
+          "limit": "Pernyataan reduksi SIS/LWE umum dan quantum [PERLU VERIFIKASI]; estimator heuristic bukan proof reduction.",
+          "pitfall": "Mengutip kata reduction tanpa arah atau hipotesis memberi klaim keamanan berlebih.",
+          "sources": [
+            "R07-S08"
+          ],
+          "terms": [
+            "Worst-case source problem",
+            "Average-case target distribution",
+            "Arah transformasi",
+            "Classical versus quantum model",
+            "Informasi theorem yang belum diverifikasi",
+            "Checklist hipotesis sebelum menerima klaim reduksi"
+          ]
+        },
+        {
+          "title": "Ring-LWE dan struktur polynomial",
+          "concept": "Ring-LWE mengganti vector space dengan ring polinomial quotient dan menambahkan struktur perkalian; definisi spesifik menentukan model.",
+          "notation": "R_q=Z_q[x]/(f(x)); sample b=a·s+e in R_q.",
+          "limit": "Reduction/security properties untuk Ring-LWE [PERLU VERIFIKASI]; tidak semua ring polynomial valid atau ekuivalen.",
+          "pitfall": "Menganggap struktur ring hanya optimasi implementasi tanpa konsekuensi asumsi.",
+          "sources": [
+            "R07-S07"
+          ],
+          "terms": [
+            "Quotient polynomial ring",
+            "Perkalian di R_q",
+            "Secret dan error polynomial",
+            "Bentuk sample ring",
+            "Batas transfer theorem"
+          ]
+        },
+        {
+          "title": "Module-LWE sebagai struktur antara",
+          "concept": "Module-LWE menggunakan module atas ring polinomial dan menggeneralisasi bentuk vector/ring pada parameter tertentu.",
+          "notation": "R_q^k; b=A s+e over module coordinates.",
+          "limit": "Parameter module dan reduction full-text tidak dibaca [PERLU VERIFIKASI].",
+          "pitfall": "Module rank bukan label security level atau bukti keamanan sendiri.",
+          "sources": [
+            "R07-S07",
+            "R07-S09"
+          ],
+          "terms": [
+            "Module coordinate",
+            "Ring action",
+            "Rank k",
+            "Perbedaan ring dan module",
+            "Batas klaim keamanan"
+          ]
+        },
+        {
+          "title": "KEM sebagai antarmuka kriptografi",
+          "concept": "Key encapsulation menghasilkan ciphertext dan shared secret dari public key; decapsulation dengan secret key mengembalikan shared secret yang seharusnya cocok.",
+          "notation": "KeyGen→(pk,sk); Encaps(pk)→(ct,ss); Decaps(sk,ct)→ss'.",
+          "limit": "KEM bukan digital signature dan tidak langsung mengenkripsi arbitrary file; AEAD/protokol berada di luar.",
+          "pitfall": "Menyamakan shared secret dengan ciphertext atau message payload.",
+          "sources": [
+            "R07-S09",
+            "R07-S11"
+          ],
+          "terms": [
+            "Pasangan pk dan sk",
+            "Encapsulation output ct",
+            "Shared secret ss",
+            "Decapsulation check",
+            "Beda KEM dan signature"
+          ]
+        },
+        {
+          "title": "ML-KEM dan identitas FIPS 203",
+          "concept": "Metadata NIST ACVP dan README upstream mengidentifikasi ML-KEM sebagai Module-Lattice-Based Key-Encapsulation Mechanism terkait FIPS 203 dan sets 512/768/1024.",
+          "notation": "ML-KEM-512/768/1024 are parameter-set names, not direct bit lengths of secret keys.",
+          "limit": "PDF FIPS203 final/errata tidak dibaca; status metadata bukan pembuktian keamanan atau tinjauan standar lengkap.",
+          "pitfall": "Tidak semua algorithm post-quantum masih sekadar kandidat; tidak pula menganggap standar menjamin aman selamanya.",
+          "sources": [
+            "R07-S09",
+            "R07-S10"
+          ],
+          "terms": [
+            "Nama ML-KEM",
+            "FIPS203 identifier",
+            "Parameter-set labels",
+            "Metadata versus standard text",
+            "Batas klaim status"
+          ]
+        },
+        {
+          "title": "Korektness decryption dan noise budget",
+          "concept": "Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini.",
+          "notation": "Correctness condition depends on construction and bounded-noise inequality.",
+          "limit": "Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE.",
+          "pitfall": "Keberhasilan toy modular example bukan bukti decryption failure probability suatu standar.",
+          "sources": [
+            "R07-S07",
+            "R07-S09"
+          ],
+          "terms": [
+            "Error term dalam ciphertext",
+            "Batas noise yang dibutuhkan",
+            "Correctness inequality",
+            "Pemisahan toy dan ML-KEM",
+            "Perlunya verifikasi standar"
+          ]
+        },
+        {
+          "title": "Batas keamanan dan parameter",
+          "concept": "Estimator lattice menghitung heuristic/model attacks dengan input dan scope tertentu; hasilnya bukan lower bound keamanan formal.",
+          "notation": "Estimated cost depends on q,n,m,β,norm and attack model.",
+          "limit": "Tidak menjalankan estimator; tidak memberi security bits atau rekomendasi parameter produksi.",
+          "pitfall": "Mengubah parameter set menjadi klaim hardness tanpa model attack, reduction dan margin.",
+          "sources": [
+            "R07-S08",
+            "R07-S10"
+          ],
+          "terms": [
+            "Input estimator",
+            "Model attack",
+            "Heuristic versus proof",
+            "Metadata parameter set",
+            "Klaim produksi yang dihindari"
+          ]
+        }
+      ]
+    },
+    "38": {
+      "case_family": "poly",
+      "sources_default": [
+        "R07-S12",
+        "R07-S13",
+        "R07-S15"
+      ],
+      "chapters": [
+        {
+          "title": "Polynomial ring dan coefficient domain",
+          "concept": "Polynomial f(x) mempunyai koefisien di ring R; aturan pembagian dan factorization bergantung sifat koefisien R.",
+          "notation": "R[x]; f=Σ a_i x^i.",
+          "limit": "R dipilih eksplisit sebelum membagi atau menyatakan irreducibility.",
+          "pitfall": "Menggunakan pembagian 1/2 di Z[x] seolah-olah 1/2 berada di coefficient ring.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Koefisien dan variabel",
+            "Degree polynomial",
+            "Zero polynomial",
+            "Ring versus field",
+            "Batas operasi koefisien"
+          ]
+        },
+        {
+          "title": "Degree dan leading term",
+          "concept": "Degree nonzero polynomial adalah eksponen terbesar dengan koefisien nonzero; leading coefficient mengendalikan langkah division.",
+          "notation": "deg f=m; lc(f)=a_m.",
+          "limit": "Degree arithmetic memerlukan coefficient domain dan nonzero divisor conditions yang dinyatakan.",
+          "pitfall": "Degree produk dapat berperilaku berbeda pada ring dengan zero divisors.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Degree nonzero f",
+            "Leading coefficient",
+            "Monic normalization",
+            "Degree sum over field",
+            "Zero polynomial boundary"
+          ]
+        },
+        {
+          "title": "Euclidean division atas field",
+          "concept": "Untuk f,g∈K[x], K field dan g≠0, terdapat q,r dengan f=qg+r serta r=0 atau deg r<deg g.",
+          "notation": "quo_rem(f,g)=(q,r).",
+          "limit": "Koefisien quotient dapat memerlukan invers leading coefficient; pada Z[x] hal itu tidak selalu tersedia.",
+          "pitfall": "Membaca kegagalan pembagian dalam coefficient ring sebagai kontradiksi teorema atas field.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Syarat divisor g≠0",
+            "Pembentukan quotient q",
+            "Remainder degree bound",
+            "Uniqueness atas field",
+            "Contoh kegagalan di Z[x]"
+          ]
+        },
+        {
+          "title": "Euclidean algorithm untuk gcd",
+          "concept": "Mengulangi division-remainder menurunkan degree sampai remainder nol; gcd dinormalisasi hingga asosiasi, biasanya monik di K[x].",
+          "notation": "f=q_0g+r_1; g=q_1r_1+r_2; …; gcd monic.",
+          "limit": "Termination memakai penurunan degree pada K[x]; normalisasi unit harus disebut.",
+          "pitfall": "Gcd di ring ditentukan hingga associate, bukan selalu satu representasi literal.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Urutan remainder",
+            "Penurunan degree",
+            "Remainder terakhir nonzero",
+            "Normalisasi monik",
+            "Sertifikat gcd"
+          ]
+        },
+        {
+          "title": "Extended Euclid dan Bezout certificate",
+          "concept": "Extended Euclid melacak kombinasi u f+v g yang sama dengan gcd ketika operasi dilakukan di domain Euclidean yang sesuai.",
+          "notation": "u(x)f(x)+v(x)g(x)=d(x).",
+          "limit": "Identitas perlu diverifikasi dengan ekspansi; normalisasi d mempengaruhi u,v.",
+          "pitfall": "Menunjukkan d membagi f dan g saja belum cukup tanpa identitas Bezout untuk semua klaim.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Koefisien Bezout u,v",
+            "Identitas linear combination",
+            "Pembagian gcd",
+            "Penskalaan identitas Bezout ke bentuk monik",
+            "Pemeriksaan ekspansi exact"
+          ]
+        },
+        {
+          "title": "Factorization exact di Q[x]",
+          "concept": "Faktorisasi over Q memisahkan unit/content dan faktor irreducible; mengalikan faktor kembali memeriksa identity, bukan irreducibility.",
+          "notation": "f=u·∏ p_i^{e_i} over specified domain.",
+          "limit": "Irreducibility perlu argumen domain-specific; product certificate sendiri tidak membuktikannya.",
+          "pitfall": "Menganggap hasil perkalian faktor sebagai bukti bahwa tiap faktor irreducible.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Unit dan content",
+            "Faktor polinomial exact",
+            "Multiplicity faktor",
+            "Perkalian balik certificate",
+            "Bukti irreducibility terpisah"
+          ]
+        },
+        {
+          "title": "Faktorisasi di finite field",
+          "concept": "Reducibility polynomial dapat berubah ketika coefficient field berubah; pembagian dan irreducibility diuji pada F_p[x] yang dinyatakan.",
+          "notation": "F_p[x]; coefficients reduced modulo p.",
+          "limit": "Faktor modulo p tidak otomatis terangkat menjadi faktor atas Q tanpa syarat/algoritma tambahan.",
+          "pitfall": "Menyalin faktorisasi di F_2 ke Q[x] sebagai faktorisasi yang sama.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Reduksi koefisien modulo p",
+            "Unit over F_p",
+            "Contoh x^4−1",
+            "Perubahan irreducibility",
+            "Batas lifting ke characteristic zero"
+          ]
+        },
+        {
+          "title": "Square-free dan multiplicity",
+          "concept": "Multiplicity akar dan repeated factors mempengaruhi bentuk factorization; characteristic dan gcd(f,f') relevan pada kasus yang memenuhi syarat.",
+          "notation": "square-free test uses gcd(f,f')=1 under stated characteristic conditions.",
+          "limit": "Kriteria perlu dinyatakan dengan kondisi coefficient field/characteristic; special characteristic cases tidak digeneralisasi.",
+          "pitfall": "Faktor berulang dapat hilang dari daftar jika multiplicity diabaikan.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Turunan formal f'",
+            "Gcd dengan derivative",
+            "Multiplicity e_i",
+            "Characteristic boundary",
+            "Pemisahan square-free parts"
+          ]
+        },
+        {
+          "title": "Exact algebra dan akar numerik",
+          "concept": "Exact factorization menyatakan identitas aljabar pada coefficient domain; approximate roots adalah data numerik dan bukan sertifikat irreducibility.",
+          "notation": "Exact coefficients∈Q or F_p; approximation∈R/C numeric model.",
+          "limit": "Analisis error numerik dan root isolation berada di luar batas algoritma simbolik buku ini.",
+          "pitfall": "Akar floating-point tidak membuktikan factorization exact.",
+          "sources": [
+            "R07-S12"
+          ],
+          "terms": [
+            "Representasi koefisien exact",
+            "Faktor exact",
+            "Akar approximate",
+            "Perkalian ulang",
+            "Batas sertifikat numerik"
+          ]
+        },
+        {
+          "title": "Ideal dan membership",
+          "concept": "Ideal I⊂K[x_1,…,x_n] tertutup terhadap penjumlahan dan perkalian oleh polynomial; membership meminta menentukan apakah f∈I.",
+          "notation": "I=⟨f_1,…,f_s⟩; f=Σh_i f_i.",
+          "limit": "Field, variabel, generators dan term order ditetapkan sebelum algoritma membership.",
+          "pitfall": "Sisa bukan nol terhadap generating set sembarang tidak membuktikan nonmembership.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "Ideal generated set",
+            "Polynomial combination",
+            "Pertanyaan membership",
+            "Pentingnya chosen generators",
+            "Counterexample remainder sembarang"
+          ]
+        },
+        {
+          "title": "Monomial order",
+          "concept": "Monomial order mengurutkan monomial secara well-order dan kompatibel dengan perkalian; lex adalah salah satu pilihan.",
+          "notation": "x^α≺x^β under declared order; lex x>y must be stated.",
+          "limit": "Definisi dan contoh memakai order yang disebut; basis berubah saat order berubah.",
+          "pitfall": "Menghilangkan term order membuat leading monomial dan reduction tidak terdefinisi tunggal.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "Monomial sebagai exponent vector",
+            "Lex order",
+            "Order compatibility",
+            "Leading monomial",
+            "Pemisahan order berbeda"
+          ]
+        },
+        {
+          "title": "Leading term ideal",
+          "concept": "Leading ideal dibangkitkan oleh leading monomials; Gröbner basis G untuk I memiliki leading ideal yang sama dengan I.",
+          "notation": "LT(I)=⟨LT(f):f∈I⟩; LT(I)=⟨LT(g):g∈G⟩.",
+          "limit": "Statement memerlukan polynomial ring dan term order tetap.",
+          "pitfall": "Generating set sembarang belum tentu memenuhi kesamaan leading ideals.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "Leading monomial LT(f)",
+            "Ideal awal LT(I)",
+            "Kondisi Groebner basis",
+            "Pemeriksaan generator",
+            "Batas terhadap order"
+          ]
+        },
+        {
+          "title": "Multivariate division dan normal form",
+          "concept": "Reduction membatalkan leading term menggunakan generator yang leading monomial-nya membagi; normal form bergantung set/order bila bukan GB.",
+          "notation": "f→_G r; no LT(g) divides any term of r.",
+          "limit": "Remainder unik dan membership iff remainder nol memerlukan Groebner basis serta fixed order.",
+          "pitfall": "Sisa tak nol terhadap generators biasa bukan sertifikat nonmembership.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "Pembagian multivariabel",
+            "Term yang dapat direduksi",
+            "Term remainder",
+            "Ketergantungan pada G",
+            "Syarat normal form unik"
+          ]
+        },
+        {
+          "title": "S-polynomial dan cancellation",
+          "concept": "S-polynomial menyamakan leading monomial dua polynomials melalui lcm untuk membatalkan leading terms.",
+          "notation": "S(f,g)=lcm(LM f,LM g)/LT(f)·f−lcm(...)/LT(g)·g.",
+          "limit": "Coefficient normalization dan term order harus tetap; cancellation di awal bukan bukti pasangan lain tereduksi.",
+          "pitfall": "Menganggap satu S-polynomial nol menyertifikasi seluruh set.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "LCM leading monomials",
+            "Normalisasi leading terms",
+            "Cancellation",
+            "Reduction of S-pair",
+            "Contoh pasangan tertentu"
+          ]
+        },
+        {
+          "title": "Buchberger criterion",
+          "concept": "Buchberger criterion menyatakan syarat pasangan S-polynomial mereduksi nol untuk menguji apakah finite generating set adalah Gröbner basis.",
+          "notation": "All relevant S(g_i,g_j) reduce to 0 under G.",
+          "limit": "Criterion dipakai untuk term order/polynomial domain yang memenuhi asumsi theorem; proof detail dirujuk Rocq formalization.",
+          "pitfall": "Menguji subset pasangan tanpa kriteria simplification yang dibuktikan dapat melewatkan syarat.",
+          "sources": [
+            "R07-S15"
+          ],
+          "terms": [
+            "Daftar pasangan generator",
+            "Reduksi S-pair",
+            "Kriteria iff",
+            "Pemeriksaan coverage pasangan",
+            "Batas algoritma yang diverifikasi",
+            "Hipotesis field dan order tetap pada kriteria Buchberger"
+          ]
+        },
+        {
+          "title": "Termination dan Dickson lemma",
+          "concept": "Buchberger completion berhenti ketika tidak ada pasangan baru yang memperbesar leading ideal; termination bergantung pada well-founded monomial order/Dickson lemma.",
+          "notation": "Strict chain of monomial ideals cannot continue indefinitely.",
+          "limit": "Static formalization dibaca, tidak dikompilasi; rincian dependency proof tidak direproduksi.",
+          "pitfall": "Menganggap iterasi pasti berhenti hanya dari eksperimen finite.",
+          "sources": [
+            "R07-S15"
+          ],
+          "terms": [
+            "Penambahan remainder baru",
+            "Kenaikan leading ideal",
+            "Dickson lemma role",
+            "Termination versus observed run",
+            "Batas reproduksi formal proof"
+          ]
+        },
+        {
+          "title": "Reduced Gröbner basis",
+          "concept": "Reduced basis menormalkan leading coefficients dan menghapus reducible nonleading terms; untuk fixed ideal, field dan order ia memiliki bentuk kanonik yang dinyatakan sumber.",
+          "notation": "monic G; no term of g_i reducible by leading terms of G excluding g_i.",
+          "limit": "Keunikan reduced basis bergantung field/order dan definisi reduced yang dipakai.",
+          "pitfall": "Satu ideal tidak memiliki satu basis polinomial tanpa menyebut term order.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "Monic normalization of Gröbner basis elements",
+            "Reduced tail",
+            "Minimal leading terms",
+            "Uniqueness under fixed order",
+            "Batas canonical form"
+          ]
+        },
+        {
+          "title": "Sertifikat membership dengan Gröbner basis",
+          "concept": "Untuk fixed global term order, f∈I iff normal form f terhadap Gröbner basis I adalah nol; kombinasi polynomial dapat memberi witness membership.",
+          "notation": "NF_G(f)=0 ⇔ f∈I when G is a GB of I.",
+          "limit": "Theorem membutuhkan G benar-benar basis dan order tetap; nonzero remainder dari generators biasa tidak cukup.",
+          "pitfall": "Menerima sisa nol dari set incomplete sebagai bukti umum tanpa memeriksa GB.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "Normal form nol",
+            "Kombinasi membership",
+            "Nonmembership certificate conditions",
+            "Contoh generators awal",
+            "Proof obligation GB"
+          ]
+        },
+        {
+          "title": "Elimination dan sistem polinomial",
+          "concept": "Elimination order dan Gröbner basis dapat mengekstrak relasi pada subset variabel; interpreting zero set memerlukan coefficient field dan theorem conditions.",
+          "notation": "I∩K[y_1,…,y_m] is an elimination ideal under a suitable order.",
+          "limit": "Elimination theorem proof/use conditions [PERLU VERIFIKASI] beyond the selected implementation and formalization excerpts.",
+          "pitfall": "Membaca solusi titik dari contoh sebagai klasifikasi semua variety atau akar multiplicity.",
+          "sources": [
+            "R07-S13",
+            "R07-S15"
+          ],
+          "terms": [
+            "Variabel eliminasi",
+            "Elimination order",
+            "Ideal intersection",
+            "Solusi rational versus algebraic closure",
+            "Batas geometri afin"
+          ]
+        }
+      ]
+    }
+  }
+}

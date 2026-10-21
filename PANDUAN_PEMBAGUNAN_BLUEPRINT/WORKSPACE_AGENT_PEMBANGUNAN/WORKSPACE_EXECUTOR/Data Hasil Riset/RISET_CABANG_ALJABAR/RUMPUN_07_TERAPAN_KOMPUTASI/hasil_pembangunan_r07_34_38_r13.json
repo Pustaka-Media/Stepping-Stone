@@ -1,0 +1,1539 @@
+{
+  "status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "phase": "R13",
+  "audit_status": "BELUM_LULUS",
+  "mandate_completed": false,
+  "findings_closed_by_executor": [],
+  "books": 5,
+  "chapters": 96,
+  "brief_units": 487,
+  "authored_fields": [
+    "Tujuan",
+    "Poin bahasan",
+    "Definisi & notasi",
+    "Rumus & prosedur",
+    "Contoh & latihan",
+    "Batas & asumsi",
+    "Keterkaitan"
+  ],
+  "optional_field": "Kesalahan umum",
+  "case_count": 487,
+  "all_cases_actual_expected_equal": true,
+  "graph_review": {
+    "status": "REVIEW_URUTAN_PEDAGOGIS_DAN_AUTHORING_LOKAL; AUDITOR_BELUM_LULUS",
+    "candidate_edges": 482,
+    "reviewed_edges": 482,
+    "retained_edges": 482,
+    "removed_edges": 0,
+    "added_edges": 0,
+    "unreviewed_edges": 0,
+    "findings_closed_by_executor": [],
+    "mandate_completed": false,
+    "chapter_index": [
+      {
+        "book": 34,
+        "chapter": 1,
+        "title": "Alfabet berhingga dan kata kode",
+        "units": [
+          "B34-01A",
+          "B34-01B",
+          "B34-01C",
+          "B34-01D",
+          "B34-01E"
+        ],
+        "sources": [
+          "R07-S01",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 2,
+        "title": "Kode blok dan parameter",
+        "units": [
+          "B34-02A",
+          "B34-02B",
+          "B34-02C",
+          "B34-02D",
+          "B34-02E"
+        ],
+        "sources": [
+          "R07-S01",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 3,
+        "title": "Bobot dan jarak Hamming",
+        "units": [
+          "B34-03A",
+          "B34-03B",
+          "B34-03C",
+          "B34-03D",
+          "B34-03E"
+        ],
+        "sources": [
+          "R07-S01",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 4,
+        "title": "Deteksi dan koreksi dari jarak minimum",
+        "units": [
+          "B34-04A",
+          "B34-04B",
+          "B34-04C",
+          "B34-04D",
+          "B34-04E",
+          "B34-04F"
+        ],
+        "sources": [
+          "R07-S01"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 5,
+        "title": "Kode linear sebagai subruang",
+        "units": [
+          "B34-05A",
+          "B34-05B",
+          "B34-05C",
+          "B34-05D",
+          "B34-05E"
+        ],
+        "sources": [
+          "R07-S01",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 6,
+        "title": "Matriks generator dan encoding",
+        "units": [
+          "B34-06A",
+          "B34-06B",
+          "B34-06C",
+          "B34-06D",
+          "B34-06E"
+        ],
+        "sources": [
+          "R07-S01",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 7,
+        "title": "Bentuk sistematik dan pemulihan pesan",
+        "units": [
+          "B34-07A",
+          "B34-07B",
+          "B34-07C",
+          "B34-07D",
+          "B34-07E"
+        ],
+        "sources": [
+          "R07-S01",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 8,
+        "title": "Matriks pemeriksa paritas",
+        "units": [
+          "B34-08A",
+          "B34-08B",
+          "B34-08C",
+          "B34-08D",
+          "B34-08E"
+        ],
+        "sources": [
+          "R07-S01"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 9,
+        "title": "Syndrome sebagai kelas error",
+        "units": [
+          "B34-09A",
+          "B34-09B",
+          "B34-09C",
+          "B34-09D",
+          "B34-09E"
+        ],
+        "sources": [
+          "R07-S01"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 10,
+        "title": "Coset, coset leader, dan decoding",
+        "units": [
+          "B34-10A",
+          "B34-10B",
+          "B34-10C",
+          "B34-10D",
+          "B34-10E",
+          "B34-10F"
+        ],
+        "sources": [
+          "R07-S01"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 11,
+        "title": "Batas packing Hamming",
+        "units": [
+          "B34-11A",
+          "B34-11B",
+          "B34-11C",
+          "B34-11D",
+          "B34-11E"
+        ],
+        "sources": [
+          "R07-S01"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 12,
+        "title": "Kode Hamming biner sebagai sertifikat",
+        "units": [
+          "B34-12A",
+          "B34-12B",
+          "B34-12C",
+          "B34-12D",
+          "B34-12E"
+        ],
+        "sources": [
+          "R07-S01"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 13,
+        "title": "Dual code dan ortogonalitas",
+        "units": [
+          "B34-13A",
+          "B34-13B",
+          "B34-13C",
+          "B34-13D",
+          "B34-13E"
+        ],
+        "sources": [
+          "R07-S01"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 14,
+        "title": "Cyclic shift dan quotient polynomial ring",
+        "units": [
+          "B34-14A",
+          "B34-14B",
+          "B34-14C",
+          "B34-14D",
+          "B34-14E"
+        ],
+        "sources": [
+          "R07-S02"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 15,
+        "title": "Generator polynomial kode siklik",
+        "units": [
+          "B34-15A",
+          "B34-15B",
+          "B34-15C",
+          "B34-15D",
+          "B34-15E"
+        ],
+        "sources": [
+          "R07-S02"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 16,
+        "title": "Check polynomial, roots, dan syndrome siklik",
+        "units": [
+          "B34-16A",
+          "B34-16B",
+          "B34-16C",
+          "B34-16D",
+          "B34-16E"
+        ],
+        "sources": [
+          "R07-S02"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 17,
+        "title": "Encoding dan decoding kode siklik",
+        "units": [
+          "B34-17A",
+          "B34-17B",
+          "B34-17C",
+          "B34-17D",
+          "B34-17E"
+        ],
+        "sources": [
+          "R07-S02",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 18,
+        "title": "Generalized Reed–Solomon sebagai pembanding",
+        "units": [
+          "B34-18A",
+          "B34-18B",
+          "B34-18C",
+          "B34-18D",
+          "B34-18E"
+        ],
+        "sources": [
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 34,
+        "chapter": 19,
+        "title": "Batas ruang lingkup kode aljabar",
+        "units": [
+          "B34-19A",
+          "B34-19B",
+          "B34-19C",
+          "B34-19D",
+          "B34-19E"
+        ],
+        "sources": [
+          "R07-S01",
+          "R07-S02",
+          "R07-S14"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 1,
+        "title": "Model kunci publik RSA",
+        "units": [
+          "B35-01A",
+          "B35-01B",
+          "B35-01C",
+          "B35-01D",
+          "B35-01E"
+        ],
+        "sources": [
+          "R07-S03",
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 2,
+        "title": "Residu dan unit modulo n",
+        "units": [
+          "B35-02A",
+          "B35-02B",
+          "B35-02C",
+          "B35-02D",
+          "B35-02E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 3,
+        "title": "Fungsi totien untuk dua prima",
+        "units": [
+          "B35-03A",
+          "B35-03B",
+          "B35-03C",
+          "B35-03D",
+          "B35-03E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 4,
+        "title": "CRT untuk modulus semiprime",
+        "units": [
+          "B35-04A",
+          "B35-04B",
+          "B35-04C",
+          "B35-04D",
+          "B35-04E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 5,
+        "title": "Pemilihan eksponen dan relasi kunci",
+        "units": [
+          "B35-05A",
+          "B35-05B",
+          "B35-05C",
+          "B35-05D",
+          "B35-05E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 6,
+        "title": "Correctness RSA pada unit",
+        "units": [
+          "B35-06A",
+          "B35-06B",
+          "B35-06C",
+          "B35-06D",
+          "B35-06E",
+          "B35-06F"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 7,
+        "title": "Correctness RSA untuk seluruh residu",
+        "units": [
+          "B35-07A",
+          "B35-07B",
+          "B35-07C",
+          "B35-07D",
+          "B35-07E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 8,
+        "title": "Eksponensiasi modular dan repeated squaring",
+        "units": [
+          "B35-08A",
+          "B35-08B",
+          "B35-08C",
+          "B35-08D",
+          "B35-08E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 9,
+        "title": "Enkripsi dan dekripsi toy RSA",
+        "units": [
+          "B35-09A",
+          "B35-09B",
+          "B35-09C",
+          "B35-09D",
+          "B35-09E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 10,
+        "title": "Faktorisasi dan perolehan kunci privat",
+        "units": [
+          "B35-10A",
+          "B35-10B",
+          "B35-10C",
+          "B35-10D",
+          "B35-10E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 11,
+        "title": "Raw RSA bersifat deterministik",
+        "units": [
+          "B35-11A",
+          "B35-11B",
+          "B35-11C",
+          "B35-11D",
+          "B35-11E"
+        ],
+        "sources": [
+          "R07-S03",
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 12,
+        "title": "Multiplikativitas raw RSA",
+        "units": [
+          "B35-12A",
+          "B35-12B",
+          "B35-12C",
+          "B35-12D",
+          "B35-12E"
+        ],
+        "sources": [
+          "R07-S03"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 13,
+        "title": "Representasi pesan dan domain plaintext",
+        "units": [
+          "B35-13A",
+          "B35-13B",
+          "B35-13C",
+          "B35-13D",
+          "B35-13E"
+        ],
+        "sources": [
+          "R07-S03",
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 14,
+        "title": "OAEP sebagai skema encryption",
+        "units": [
+          "B35-14A",
+          "B35-14B",
+          "B35-14C",
+          "B35-14D",
+          "B35-14E"
+        ],
+        "sources": [
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 15,
+        "title": "Tanda tangan berbeda dari encryption",
+        "units": [
+          "B35-15A",
+          "B35-15B",
+          "B35-15C",
+          "B35-15D",
+          "B35-15E"
+        ],
+        "sources": [
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 16,
+        "title": "PSS sebagai skema signature",
+        "units": [
+          "B35-16A",
+          "B35-16B",
+          "B35-16C",
+          "B35-16D",
+          "B35-16E"
+        ],
+        "sources": [
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 17,
+        "title": "Asumsi keamanan dan reduksi",
+        "units": [
+          "B35-17A",
+          "B35-17B",
+          "B35-17C",
+          "B35-17D",
+          "B35-17E"
+        ],
+        "sources": [
+          "R07-S03",
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 18,
+        "title": "Pemeriksaan kunci sebagai struktur aljabar",
+        "units": [
+          "B35-18A",
+          "B35-18B",
+          "B35-18C",
+          "B35-18D",
+          "B35-18E"
+        ],
+        "sources": [
+          "R07-S03",
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 35,
+        "chapter": 19,
+        "title": "Audit klaim contoh RSA",
+        "units": [
+          "B35-19A",
+          "B35-19B",
+          "B35-19C",
+          "B35-19D",
+          "B35-19E"
+        ],
+        "sources": [
+          "R07-S03",
+          "R07-S04"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 1,
+        "title": "Medan hingga dan bentuk Weierstrass pendek",
+        "units": [
+          "B36-01A",
+          "B36-01B",
+          "B36-01C",
+          "B36-01D",
+          "B36-01E"
+        ],
+        "sources": [
+          "R07-S05"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 2,
+        "title": "Nonsingularitas dan discriminant",
+        "units": [
+          "B36-02A",
+          "B36-02B",
+          "B36-02C",
+          "B36-02D",
+          "B36-02E"
+        ],
+        "sources": [
+          "R07-S05"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 3,
+        "title": "Identitas dan invers titik",
+        "units": [
+          "B36-03A",
+          "B36-03B",
+          "B36-03C",
+          "B36-03D",
+          "B36-03E"
+        ],
+        "sources": [
+          "R07-S05"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 4,
+        "title": "Penjumlahan dua titik berbeda",
+        "units": [
+          "B36-04A",
+          "B36-04B",
+          "B36-04C",
+          "B36-04D",
+          "B36-04E"
+        ],
+        "sources": [
+          "R07-S05"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 5,
+        "title": "Doubling titik",
+        "units": [
+          "B36-05A",
+          "B36-05B",
+          "B36-05C",
+          "B36-05D",
+          "B36-05E"
+        ],
+        "sources": [
+          "R07-S05"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 6,
+        "title": "Hukum grup dan associativity",
+        "units": [
+          "B36-06A",
+          "B36-06B",
+          "B36-06C",
+          "B36-06D",
+          "B36-06E"
+        ],
+        "sources": [
+          "R07-S05"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 7,
+        "title": "Scalar multiplication",
+        "units": [
+          "B36-07A",
+          "B36-07B",
+          "B36-07C",
+          "B36-07D",
+          "B36-07E"
+        ],
+        "sources": [
+          "R07-S05"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 8,
+        "title": "Order titik dan subgroup",
+        "units": [
+          "B36-08A",
+          "B36-08B",
+          "B36-08C",
+          "B36-08D",
+          "B36-08E"
+        ],
+        "sources": [
+          "R07-S05",
+          "R07-S06"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 9,
+        "title": "Elliptic-curve discrete logarithm",
+        "units": [
+          "B36-09A",
+          "B36-09B",
+          "B36-09C",
+          "B36-09D",
+          "B36-09E"
+        ],
+        "sources": [
+          "R07-S05",
+          "R07-S06"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 10,
+        "title": "Pertukaran kunci ECDH",
+        "units": [
+          "B36-10A",
+          "B36-10B",
+          "B36-10C",
+          "B36-10D",
+          "B36-10E"
+        ],
+        "sources": [
+          "R07-S06"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 11,
+        "title": "Shared secret dan KDF",
+        "units": [
+          "B36-11A",
+          "B36-11B",
+          "B36-11C",
+          "B36-11D",
+          "B36-11E"
+        ],
+        "sources": [
+          "R07-S06"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 12,
+        "title": "Autentikasi dan batas ECDH",
+        "units": [
+          "B36-12A",
+          "B36-12B",
+          "B36-12C",
+          "B36-12D",
+          "B36-12E"
+        ],
+        "sources": [
+          "R07-S06"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 13,
+        "title": "ECDSA sebagai model signature",
+        "units": [
+          "B36-13A",
+          "B36-13B",
+          "B36-13C",
+          "B36-13D",
+          "B36-13E",
+          "B36-13F"
+        ],
+        "sources": [
+          "R07-S06",
+          "R07-S16"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 14,
+        "title": "Pemeriksaan tanda tangan ECDSA",
+        "units": [
+          "B36-14A",
+          "B36-14B",
+          "B36-14C",
+          "B36-14D",
+          "B36-14E"
+        ],
+        "sources": [
+          "R07-S06",
+          "R07-S16"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 15,
+        "title": "Nonce reuse dan pemulihan scalar toy",
+        "units": [
+          "B36-15A",
+          "B36-15B",
+          "B36-15C",
+          "B36-15D",
+          "B36-15E",
+          "B36-15F"
+        ],
+        "sources": [
+          "R07-S06",
+          "R07-S16"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 16,
+        "title": "Nonce deterministic dan pemisahan tujuan key",
+        "units": [
+          "B36-16A",
+          "B36-16B",
+          "B36-16C",
+          "B36-16D",
+          "B36-16E"
+        ],
+        "sources": [
+          "R07-S06",
+          "R07-S16"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 17,
+        "title": "Validasi titik dan subgroup",
+        "units": [
+          "B36-17A",
+          "B36-17B",
+          "B36-17C",
+          "B36-17D",
+          "B36-17E"
+        ],
+        "sources": [
+          "R07-S05",
+          "R07-S06"
+        ]
+      },
+      {
+        "book": 36,
+        "chapter": 18,
+        "title": "Parameter toy dan klaim keamanan",
+        "units": [
+          "B36-18A",
+          "B36-18B",
+          "B36-18C",
+          "B36-18D",
+          "B36-18E"
+        ],
+        "sources": [
+          "R07-S05",
+          "R07-S06"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 1,
+        "title": "Lattice Euclidean sebagai integer span",
+        "units": [
+          "B37-01A",
+          "B37-01B",
+          "B37-01C",
+          "B37-01D",
+          "B37-01E"
+        ],
+        "sources": [
+          "R07-S08",
+          "R07-S17"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 2,
+        "title": "Basis dan representasi lattice",
+        "units": [
+          "B37-02A",
+          "B37-02B",
+          "B37-02C",
+          "B37-02D",
+          "B37-02E"
+        ],
+        "sources": [
+          "R07-S08",
+          "R07-S14",
+          "R07-S17"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 3,
+        "title": "Rank, determinant, dan covolume",
+        "units": [
+          "B37-03A",
+          "B37-03B",
+          "B37-03C",
+          "B37-03D",
+          "B37-03E"
+        ],
+        "sources": [
+          "R07-S08",
+          "R07-S17"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 4,
+        "title": "Norm dan vektor pendek",
+        "units": [
+          "B37-04A",
+          "B37-04B",
+          "B37-04C",
+          "B37-04D",
+          "B37-04E"
+        ],
+        "sources": [
+          "R07-S08",
+          "R07-S17"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 5,
+        "title": "SVP dan CVP sebagai problem geometri",
+        "units": [
+          "B37-05A",
+          "B37-05B",
+          "B37-05C",
+          "B37-05D",
+          "B37-05E"
+        ],
+        "sources": [
+          "R07-S08",
+          "R07-S17"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 6,
+        "title": "Lattice q-ary",
+        "units": [
+          "B37-06A",
+          "B37-06B",
+          "B37-06C",
+          "B37-06D",
+          "B37-06E"
+        ],
+        "sources": [
+          "R07-S07",
+          "R07-S08"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 7,
+        "title": "Definisi SIS",
+        "units": [
+          "B37-07A",
+          "B37-07B",
+          "B37-07C",
+          "B37-07D",
+          "B37-07E"
+        ],
+        "sources": [
+          "R07-S08"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 8,
+        "title": "Witness SIS dan sertifikat exact",
+        "units": [
+          "B37-08A",
+          "B37-08B",
+          "B37-08C",
+          "B37-08D",
+          "B37-08E"
+        ],
+        "sources": [
+          "R07-S08"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 9,
+        "title": "Solusi trivial q-vector dan bound",
+        "units": [
+          "B37-09A",
+          "B37-09B",
+          "B37-09C",
+          "B37-09D",
+          "B37-09E"
+        ],
+        "sources": [
+          "R07-S08"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 10,
+        "title": "Model Learning With Errors",
+        "units": [
+          "B37-10A",
+          "B37-10B",
+          "B37-10C",
+          "B37-10D",
+          "B37-10E"
+        ],
+        "sources": [
+          "R07-S07"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 11,
+        "title": "Error centered modulo q",
+        "units": [
+          "B37-11A",
+          "B37-11B",
+          "B37-11C",
+          "B37-11D",
+          "B37-11E"
+        ],
+        "sources": [
+          "R07-S07"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 12,
+        "title": "Sistem exact versus noisy samples",
+        "units": [
+          "B37-12A",
+          "B37-12B",
+          "B37-12C",
+          "B37-12D",
+          "B37-12E"
+        ],
+        "sources": [
+          "R07-S07"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 13,
+        "title": "Search-LWE dan Decision-LWE",
+        "units": [
+          "B37-13A",
+          "B37-13B",
+          "B37-13C",
+          "B37-13D",
+          "B37-13E"
+        ],
+        "sources": [
+          "R07-S07"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 14,
+        "title": "Distribusi secret dan noise",
+        "units": [
+          "B37-14A",
+          "B37-14B",
+          "B37-14C",
+          "B37-14D",
+          "B37-14E"
+        ],
+        "sources": [
+          "R07-S07",
+          "R07-S08"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 15,
+        "title": "Worst-case dan average-case reductions",
+        "units": [
+          "B37-15A",
+          "B37-15B",
+          "B37-15C",
+          "B37-15D",
+          "B37-15E",
+          "B37-15F"
+        ],
+        "sources": [
+          "R07-S08"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 16,
+        "title": "Ring-LWE dan struktur polynomial",
+        "units": [
+          "B37-16A",
+          "B37-16B",
+          "B37-16C",
+          "B37-16D",
+          "B37-16E"
+        ],
+        "sources": [
+          "R07-S07"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 17,
+        "title": "Module-LWE sebagai struktur antara",
+        "units": [
+          "B37-17A",
+          "B37-17B",
+          "B37-17C",
+          "B37-17D",
+          "B37-17E"
+        ],
+        "sources": [
+          "R07-S07",
+          "R07-S09"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 18,
+        "title": "KEM sebagai antarmuka kriptografi",
+        "units": [
+          "B37-18A",
+          "B37-18B",
+          "B37-18C",
+          "B37-18D",
+          "B37-18E"
+        ],
+        "sources": [
+          "R07-S09",
+          "R07-S11"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 19,
+        "title": "ML-KEM dan identitas FIPS 203",
+        "units": [
+          "B37-19A",
+          "B37-19B",
+          "B37-19C",
+          "B37-19D",
+          "B37-19E"
+        ],
+        "sources": [
+          "R07-S09",
+          "R07-S10"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 20,
+        "title": "Korektness decryption dan noise budget",
+        "units": [
+          "B37-20A",
+          "B37-20B",
+          "B37-20C",
+          "B37-20D",
+          "B37-20E"
+        ],
+        "sources": [
+          "R07-S07",
+          "R07-S09"
+        ]
+      },
+      {
+        "book": 37,
+        "chapter": 21,
+        "title": "Batas keamanan dan parameter",
+        "units": [
+          "B37-21A",
+          "B37-21B",
+          "B37-21C",
+          "B37-21D",
+          "B37-21E"
+        ],
+        "sources": [
+          "R07-S08",
+          "R07-S10"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 1,
+        "title": "Polynomial ring dan coefficient domain",
+        "units": [
+          "B38-01A",
+          "B38-01B",
+          "B38-01C",
+          "B38-01D",
+          "B38-01E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 2,
+        "title": "Degree dan leading term",
+        "units": [
+          "B38-02A",
+          "B38-02B",
+          "B38-02C",
+          "B38-02D",
+          "B38-02E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 3,
+        "title": "Euclidean division atas field",
+        "units": [
+          "B38-03A",
+          "B38-03B",
+          "B38-03C",
+          "B38-03D",
+          "B38-03E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 4,
+        "title": "Euclidean algorithm untuk gcd",
+        "units": [
+          "B38-04A",
+          "B38-04B",
+          "B38-04C",
+          "B38-04D",
+          "B38-04E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 5,
+        "title": "Extended Euclid dan Bezout certificate",
+        "units": [
+          "B38-05A",
+          "B38-05B",
+          "B38-05C",
+          "B38-05D",
+          "B38-05E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 6,
+        "title": "Factorization exact di Q[x]",
+        "units": [
+          "B38-06A",
+          "B38-06B",
+          "B38-06C",
+          "B38-06D",
+          "B38-06E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 7,
+        "title": "Faktorisasi di finite field",
+        "units": [
+          "B38-07A",
+          "B38-07B",
+          "B38-07C",
+          "B38-07D",
+          "B38-07E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 8,
+        "title": "Square-free dan multiplicity",
+        "units": [
+          "B38-08A",
+          "B38-08B",
+          "B38-08C",
+          "B38-08D",
+          "B38-08E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 9,
+        "title": "Exact algebra dan akar numerik",
+        "units": [
+          "B38-09A",
+          "B38-09B",
+          "B38-09C",
+          "B38-09D",
+          "B38-09E"
+        ],
+        "sources": [
+          "R07-S12"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 10,
+        "title": "Ideal dan membership",
+        "units": [
+          "B38-10A",
+          "B38-10B",
+          "B38-10C",
+          "B38-10D",
+          "B38-10E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 11,
+        "title": "Monomial order",
+        "units": [
+          "B38-11A",
+          "B38-11B",
+          "B38-11C",
+          "B38-11D",
+          "B38-11E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 12,
+        "title": "Leading term ideal",
+        "units": [
+          "B38-12A",
+          "B38-12B",
+          "B38-12C",
+          "B38-12D",
+          "B38-12E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 13,
+        "title": "Multivariate division dan normal form",
+        "units": [
+          "B38-13A",
+          "B38-13B",
+          "B38-13C",
+          "B38-13D",
+          "B38-13E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 14,
+        "title": "S-polynomial dan cancellation",
+        "units": [
+          "B38-14A",
+          "B38-14B",
+          "B38-14C",
+          "B38-14D",
+          "B38-14E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 15,
+        "title": "Buchberger criterion",
+        "units": [
+          "B38-15A",
+          "B38-15B",
+          "B38-15C",
+          "B38-15D",
+          "B38-15E",
+          "B38-15F"
+        ],
+        "sources": [
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 16,
+        "title": "Termination dan Dickson lemma",
+        "units": [
+          "B38-16A",
+          "B38-16B",
+          "B38-16C",
+          "B38-16D",
+          "B38-16E"
+        ],
+        "sources": [
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 17,
+        "title": "Reduced Gröbner basis",
+        "units": [
+          "B38-17A",
+          "B38-17B",
+          "B38-17C",
+          "B38-17D",
+          "B38-17E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 18,
+        "title": "Sertifikat membership dengan Gröbner basis",
+        "units": [
+          "B38-18A",
+          "B38-18B",
+          "B38-18C",
+          "B38-18D",
+          "B38-18E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      },
+      {
+        "book": 38,
+        "chapter": 19,
+        "title": "Elimination dan sistem polinomial",
+        "units": [
+          "B38-19A",
+          "B38-19B",
+          "B38-19C",
+          "B38-19D",
+          "B38-19E"
+        ],
+        "sources": [
+          "R07-S13",
+          "R07-S15"
+        ]
+      }
+    ],
+    "review_method": "Every edge records immediate editorial order only; see per-edge reason. Logical necessity and completeness remain for independent review."
+  },
+  "target_hashes": {
+    "34": "c714e085290d5b64bf1e1137eb600ffdeb92113a907de0b08129bb5bf72f65eb",
+    "35": "6f756ac0f7696df40317497519b52a1099c214a41888187d90faeb35cea531c5",
+    "36": "e4ca5369fac23a0e992f577fe5e7e9b398d682da4fe5dbd71997fad923540d63",
+    "37": "0400000c891f2f1385bfb4f863b4f9ecdb6419d42273605696222982747fcb30",
+    "38": "e39187816d3355c39e37faadc9be305eefb4007fa3bdf60a38644a76d5167fec"
+  },
+  "generator_sha256": "6b1e1d5ec8bd48149c7e4eb142df9834c9b3e60b4cf7c73dbccdd904270a521d",
+  "source_count": 17,
+  "source_limit": "Selected source scopes only; open theorem/security gaps remain explicitly marked [PERLU VERIFIKASI].",
+  "forbidden_execution_claims": [],
+  "path_scope": "Only Blueprint Books 34–38 plus Executor artifacts inside RUMPUN_07_TERAPAN_KOMPUTASI and this R13 builder."
+}
