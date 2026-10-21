@@ -1299,7 +1299,7 @@
             "Tujuan": "Pembaca mampu mengelompokkan seluruh summands equivalent Vi menjadi sum isotypic V[i] dan memeriksa alasannya pada “Isotypic components”.",
             "Poin bahasan": "• mengelompokkan semua copies satu irrep; • sum submodule terdefinisi; • membedakan component canonical dan basis copies",
             "Definisi & notasi": "Notasi lokal: Vi irreps pairwise nonisomorphic.",
-            "Rumus & prosedur": "1) Tulis dekomposisi semisederhana V=⊕i⊕a V_ia dengan V_ia≅Vi, lalu definisikan V[i] sebagai jumlah semua submodul yang isomorfik dengan Vi, bukan satu pilihan salinan. 2) Untuk peta ekuivarian T, komponen V_ia→V_jb bernilai 0 bila i≠j menurut Schur; maka T(V[i])⊆V[i] dan pengelompokan menurut tipe tidak tergantung pemilihan salinan individual.",
+            "Rumus & prosedur": "1) Tulis dekomposisi semisederhana V=⊕i⊕a V_ia dengan V_ia≅Vi, lalu definisikan V[i] sebagai jumlah semua submodul yang isomorfik dengan Vi, bukan satu pilihan salinan. 2) Untuk peta ekuivarian T:V→V, komponen V_ia→V_jb bernilai 0 bila i≠j menurut Schur; maka T(V[i])⊆V[i] dan pengelompokan menurut tipe tidak tergantung pemilihan salinan individual.",
             "Contoh & latihan": "Dua trivial lines dalam C² tidak punya pemisahan garis kanonik.",
             "Batas & asumsi": "k=C untuk scalar Schur dan ordinary isotypic interpretation.",
             "Keterkaitan": "Alat: B31-03C, B31-06D, B31-07A, B31-07B, B31-07C; Pemakai: B31-19E; Orientasi: Pemeriksaan Bab pada B31-07E; Catatan: Titik verifikasi Bab: Schur membuat setiap equivariant map menghormati jenis, meskipun pilihan individual copies tidak canonical."
