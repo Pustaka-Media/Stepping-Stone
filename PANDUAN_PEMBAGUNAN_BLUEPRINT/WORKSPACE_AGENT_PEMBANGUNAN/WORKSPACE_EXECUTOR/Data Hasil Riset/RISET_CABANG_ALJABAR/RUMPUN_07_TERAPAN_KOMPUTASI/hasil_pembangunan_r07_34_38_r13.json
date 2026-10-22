@@ -1,8 +1,16 @@
 {
-  "status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "status": "BLOCKED_LOCAL_VALIDATION",
   "phase": "R13",
   "audit_status": "BELUM_LULUS",
   "mandate_completed": false,
+  "latest_validation": {
+    "result": "FAILED",
+    "unit_id": "B34-01A",
+    "label": "Contoh & latihan",
+    "sentence_count": 5,
+    "limit": 3,
+    "scope_note": "Validator berhenti pada temuan ini; unit lain belum tervalidasi pasca-sinkronisasi."
+  },
   "findings_closed_by_executor": [],
   "books": 5,
   "chapters": 96,
@@ -19,6 +27,7 @@
   "optional_field": "Kesalahan umum",
   "case_count": 487,
   "all_cases_actual_expected_equal": true,
+  "all_cases_actual_expected_equal_scope": "Konsistensi literal lokal saja; expected dapat disalin dari actual dan bukan oracle independen.",
   "graph_review": {
     "status": "REVIEW_URUTAN_PEDAGOGIS_DAN_AUTHORING_LOKAL; AUDITOR_BELUM_LULUS",
     "candidate_edges": 482,
@@ -1198,7 +1207,7 @@
       {
         "book": 37,
         "chapter": 20,
-        "title": "Korektness decryption dan noise budget",
+        "title": "Kebenaran Dekripsi dan Batas Derau",
         "units": [
           "B37-20A",
           "B37-20B",

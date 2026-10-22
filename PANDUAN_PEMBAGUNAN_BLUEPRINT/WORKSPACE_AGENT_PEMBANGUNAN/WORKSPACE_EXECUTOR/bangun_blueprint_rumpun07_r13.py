@@ -32,6 +32,20 @@ BOOKS = range(34, 39)
 LABELS = ['Tujuan', 'Poin bahasan', 'Definisi & notasi', 'Rumus & prosedur',
           'Contoh & latihan', 'Batas & asumsi', 'Keterkaitan', 'Kesalahan umum']
 CORE = LABELS[:-1]
+OPTIONAL_MISCONCEPTIONS = {
+    'B34-04B': 'Menyamakan deteksi dengan koreksi galat; untuk mendeteksi semua pola hingga s, diperlukan s<d_min, sedangkan koreksi unik semua pola hingga t memerlukan 2t<d_min',
+    'B34-07D': 'Mengira operasi baris dan permutasi kolom mempunyai akibat yang sama; operasi baris mempertahankan ruang baris, sedangkan permutasi kolom menyusun ulang koordinat kata kode',
+    'B35-11E': 'Menganggap pemetaan RSA tanpa pengodean sebagai OAEP; contoh perpangkatan modular hanya memperlihatkan determinisme pemetaan tersebut dan tidak menguji pengodean acak atau klaim keamanan OAEP',
+    'B35-16D': 'Menyamakan PSS yang digunakan untuk tanda tangan dengan OAEP yang digunakan untuk enkripsi; keduanya memiliki tujuan dan antarmuka berbeda',
+    'B36-10E': 'Menganggap kesamaan titik ECDH mengautentikasi pihak; tanpa pengikatan identitas, persamaan aljabar itu tidak membuktikan siapa yang mengirim titik publik',
+    'B36-11D': 'Menyamakan titik bersama ECDH dengan teks sandi atau kunci aplikasi; titik itu bukan ciphertext, sedangkan pembentukan kunci turunan memerlukan KDF dan konteks yang ditetapkan terpisah',
+    'B36-16B': 'Menyamakan penandatanganan deterministik yang didokumentasikan dengan pemakaian satu nonce tetap untuk semua pesan; unit ini tidak menjalankan RFC 6979 atau menetapkan parameter nonce produksi',
+    'B37-07A': 'Menguji Ax≡0 (mod q) tanpa menyatakan ukuran matriks dan vektor, serta domain x; definisi formal yang dipakai untuk SIS tetap [PERLU VERIFIKASI]',
+    'B37-07E': 'Menganggap q saja menentukan syarat saksi SIS yang “pendek”; relasi Ax≡0 (mod q), syarat x≠0, dan batas norma β perlu dinyatakan terpisah, sedangkan definisi formal yang dijadikan acuan masih [PERLU VERIFIKASI]',
+    'B38-10E': 'Menganggap sisa tak nol dari pembagian terhadap sembarang himpunan pembangkit membuktikan nonkeanggotaan; untuk pembangkit yang bukan basis Gröbner, sisa itu tidak menjadi sertifikat nonkeanggotaan',
+    'B38-14E': 'Menganggap satu pasangan-S yang mereduksi ke nol membuktikan seluruh himpunan sebagai basis Gröbner; kriteria Buchberger berlaku pada pasangan yang relevan dari himpunan tetap, kecuali pemangkasan didukung kriteria yang sah',
+    'B38-15D': 'Menganggap satu pasangan terpilih mewakili pemeriksaan Buchberger; seluruh pasangan tak terurut dalam himpunan yang diuji harus tercakup, kecuali pemangkasan memakai kriteria yang telah dibuktikan sah',
+}
 BOOK_PREREQUISITES = {
     34: 'Operasi dasar vektor/matriks dan lapangan hingga; dasar lapangan hingga tercatat pada Buku 22. Pemetaan prasyarat lintas seri selain itu [PERLU VERIFIKASI].',
     35: 'Kongruensi, gcd, invers modulo, totien dan CRT dari Teori Bilangan; nomor buku prasyarat lintas cabang [PERLU VERIFIKASI].',
@@ -63,12 +77,664 @@ def dump(path: Path, value) -> None:
                                 default=lambda x: str(x)) + '\n', encoding='utf-8')
 
 
+def require_build_permission(original, number):
+    if original.get('izin_membangun') is not True:
+        raise PermissionError(f'BUILD_REFUSED: izin_membangun must be true for Buku {number}')
+    ledger = json.loads(SOURCE_INPUT.read_text(encoding='utf-8'))
+    authorization = ledger.get('operator_authorization')
+    if not isinstance(authorization, dict):
+        raise PermissionError('BUILD_REFUSED: structured Operator authorization record is missing')
+    scope_books = authorization.get('scope_books')
+    valid = (
+        authorization.get('decision_maker') == 'Operator'
+        and authorization.get('choice') == 'full_with_research'
+        and authorization.get('explicit') is True
+        and scope_books == [34, 35, 36, 37, 38]
+        and authorization.get('decision_date') is None
+        and authorization.get('date_status') == 'NOT_VERIFIED'
+        and isinstance(scope_books, list)
+        and number in scope_books
+    )
+    if not valid:
+        raise PermissionError('BUILD_REFUSED: Operator full_with_research authorization does not match this target')
+
+
 def load_inputs():
     outline = json.loads(OUTLINE.read_text(encoding='utf-8'))
     new_sources = json.loads(SOURCE_INPUT.read_text(encoding='utf-8'))
     old_sources = json.loads(OLD_SOURCES.read_text(encoding='utf-8'))['sumber']
     refs = {s['id'] for s in old_sources} | {s['id'] for s in new_sources['sumber_baru']}
     return outline, new_sources, old_sources, refs
+
+
+DOMAIN_GLOSSARY = (
+    ('quotient polynomial ring', 'gelanggang hasil bagi polinomial'),
+    ('ambient word space', 'ruang seluruh kata'),
+    ('parity-check matrix', 'matriks pemeriksa paritas'),
+    ('parity check', 'pemeriksaan paritas'),
+    ('generator polynomial', 'polinomial pembangkit'),
+    ('check polynomial', 'polinomial pemeriksa'),
+    ('public-key encryption', 'enkripsi kunci publik'),
+    ('private-key decryption', 'dekripsi kunci privat'),
+    ('public key', 'kunci publik'),
+    ('private key', 'kunci privat'),
+    ('shared point', 'titik bersama'),
+    ('shared value', 'nilai bersama'),
+    ('shared secret', 'rahasia bersama'),
+    ('derived key', 'kunci turunan'),
+    ('row operations', 'operasi baris'),
+    ('row operation', 'operasi baris'),
+    ('row space', 'ruang baris'),
+    ('full-rank', 'berperingkat penuh'),
+    ('finite field', 'lapangan hingga'),
+    ('finite-field', 'lapangan hingga'),
+    ('integer span', 'span bilangan bulat'),
+    ('basis vector', 'vektor basis'),
+    ('Euclidean norm', 'norma Euclidean'),
+    ('Hamming distance', 'jarak Hamming'),
+    ('minimum distance', 'jarak minimum'),
+    ('coset leader', 'wakil koset'),
+    ('point at infinity', 'titik di tak hingga'),
+    ('leading monomial', 'monomial utama'),
+    ('leading term', 'suku utama'),
+    ('S-polynomial', 'polinomial-S'),
+    ('polynomial ring', 'gelanggang polinomial'),
+    ('linear code', 'kode linear'),
+    ('cyclic code', 'kode siklik'),
+    ('codeword', 'kata kode'),
+    ('encoder', 'pengode'),
+    ('decoding', 'penguraian kode'),
+    ('syndrome', 'sindrom'),
+    ('error', 'galat'),
+    ('errors', 'galat'),
+    ('code', 'kode'),
+    ('polynomial', 'polinomial'),
+    ('factorization', 'faktorisasi'),
+    ('remainder', 'sisa'),
+    ('quotient', 'hasil bagi'),
+    ('permutation', 'permutasi'),
+    ('identity block', 'blok identitas'),
+    ('systematic form', 'bentuk sistematik'),
+    ('integer coefficients', 'koefisien bilangan bulat'),
+    ('lattice', 'kisi'),
+    ('membership', 'keanggotaan'),
+    ('encryption', 'enkripsi'),
+    ('decryption', 'dekripsi'),
+    ('signature', 'tanda tangan'),
+    ('nonce reuse', 'penggunaan ulang nonce'),
+    ('private scalar', 'skalar privat'),
+    ('public point', 'titik publik'),
+    ('exact', 'eksak'),
+    ('termination', 'terminasi'),
+    ('software', 'perangkat lunak'),
+    ('single-root', 'akar tunggal'),
+    ('repeated-root', 'akar berulang'),
+    ('full rank', 'peringkat penuh'),
+    ('over F_', 'di atas F_'),
+    ('over Q', 'di atas Q'),
+    ('FIPS 203', 'FIPS 203'),
+    ('KDF', 'KDF'),
+    ('OAEP', 'OAEP'),
+    ('PSS', 'PSS'),
+    ('ECDH', 'ECDH'),
+    ('ECDSA', 'ECDSA'),
+    ('coefficient', 'koefisien'),
+    ('field', 'medan'),
+    ('ring', 'gelanggang'),
+    ('degree', 'derajat'),
+    ('leading', 'utama'),
+    ('term', 'suku'),
+    ('zero polynomial', 'polinomial nol'),
+    ('finite', 'hingga'),
+    ('extension', 'perluasan'),
+    ('encoding', 'pengodean'),
+    ('exponentiation', 'perpangkatan'),
+    ('closure', 'ketertutupan'),
+    ('randomized', 'acak'),
+    ('multiplicity', 'multiplikitas'),
+    ('nonzero', 'tak nol'),
+    ('standard', 'standar'),
+    ('algorithm', 'algoritme'),
+    ('function', 'fungsi'),
+    ('parameter', 'parameter'),
+    ('model', 'model'),
+    ('basis', 'basis'),
+    ('domain', 'domain'),
+    ('identity', 'identitas'),
+    ('security', 'keamanan'),
+    ('attack', 'serangan'),
+    ('proof', 'bukti'),
+    ('boundary', 'batas'),
+    ('context', 'konteks'),
+    ('criterion', 'kriteria'),
+    ('distance', 'jarak'),
+    ('generator', 'pembangkit'),
+    ('matrix', 'matriks'),
+    ('vector', 'vektor'),
+    ('point', 'titik'),
+    ('root', 'akar'),
+    ('channel', 'kanal'),
+    ('noise', 'derau'),
+    ('ciphertext', 'teks sandi'),
+    ('plaintext', 'teks biasa'),
+    ('message', 'pesan'),
+    ('public', 'publik'),
+    ('private', 'privat'),
+    ('shared', 'bersama'),
+    ('exact', 'eksak'),
+    ('test', 'uji'),
+    ('sample', 'sampel'),
+    ('distribution', 'distribusi'),
+    ('solution', 'solusi'),
+    ('input', 'masukan'),
+    ('output', 'keluaran'),
+    ('length', 'panjang'),
+    ('membership', 'keanggotaan'),
+    ('reduction', 'reduksi'),
+    ('lattice', 'kisi'),
+    ('norm', 'norma'),
+    ('estimator', 'penaksir'),
+    ('signature', 'tanda tangan'),
+    ('nonce', 'nonce'),
+    ('OAEP', 'OAEP'),
+    ('PSS', 'PSS'),
+    ('ECDH', 'ECDH'),
+    ('ECDSA', 'ECDSA'),
+    ('ML-KEM', 'ML-KEM'),
+)
+
+CASE_VALUE_TRANSLATIONS = {
+    'must be declared': 'harus dinyatakan',
+    'must be specified': 'harus ditetapkan',
+    'must be stated': 'harus dinyatakan',
+    'must be named': 'harus disebutkan',
+    'not executed': 'tidak dijalankan',
+    'required design input': 'masukan desain yang diperlukan',
+    'not established': 'belum ditetapkan',
+    'signature, not encryption': 'tanda tangan, bukan enkripsi',
+    'OAEP randomized encoding with public key → ciphertext': 'pengodean acak OAEP dengan kunci publik → teks sandi',
+    'private-key decryption → message or failure': 'dekripsi dengan kunci privat → pesan atau kegagalan',
+    'Decaps(sk,ct) → ss′': 'Decaps(sk,ct) → ss′ (dekapsulasi)',
+    'Encaps(pk) → (ct,ss)': 'Encaps(pk) → (ct,ss) (enkapsulasi)',
+    'KeyGen → (pk,sk)': 'KeyGen → (pk,sk) (pembangkitan kunci)',
+    'Sign(private key, message) → signature': 'Tandatangani(kunci privat, pesan) → tanda tangan',
+    'signature': 'tanda tangan',
+    'lex x>y': 'leks x>y',
+    'x-y': 'x−y',
+    'Verify(public key, message, signature) → accept/reject': 'Verifikasi(kunci publik, pesan, tanda tangan) → terima/tolak',
+    'PSS.Sign(private key, message) → signature': 'PSS.Tandatangani(kunci privat, pesan) → tanda tangan',
+    'PSS.Verify(public key, message, signature) → accept/reject': 'PSS.Verifikasi(kunci publik, pesan, tanda tangan) → terima/tolak',
+    'problem/assumption to be stated precisely': 'masalah/asumsi harus dinyatakan secara tepat',
+    'deterministic_signing/RFC6979 is named in R07-S06': 'penandatanganan deterministik/RFC 6979 disebut dalam R07-S06',
+    'recover a secret consistent with samples': 'memulihkan rahasia yang sesuai dengan sampel',
+    'distinguish the sample distribution from a stated comparison distribution': 'membedakan distribusi sampel dari distribusi pembanding yang dinyatakan',
+    'only when required by the stated model': 'hanya jika diperlukan oleh model yang dinyatakan',
+    'this fixed two-polynomial set only': 'hanya untuk himpunan dua polinomial tetap ini',
+    'this displayed two-polynomial set only': 'hanya untuk himpunan dua polinomial yang ditampilkan ini',
+    'x=y reduces the quotient to Q[y]/(y^2−1)': 'dengan x=y, gelanggang hasil bagi menjadi Q[y]/(y^2−1)',
+}
+
+
+TERM_PHRASE_TRANSLATIONS = {
+    'Output exchange': 'hasil pertukaran',
+    'Context separation': 'pemisahan konteks',
+    'Shared secret and KDF': 'rahasia bersama dan KDF',
+    'Degree nonzero f': 'derajat polinomial tak nol f',
+    'Degree sum over field': 'penjumlahan derajat pada lapangan',
+    'Degree polynomial': 'derajat polinomial',
+    'Degree and leading term': 'derajat dan suku utama',
+    'Leading coefficient': 'koefisien utama',
+    'Leading monomial': 'monomial utama',
+    'Leading term': 'suku utama',
+    'Zero polynomial boundary': 'kasus batas polinomial nol',
+    'Monic normalization': 'normalisasi menjadi monik',
+    'Exact algebra': 'aljabar eksak',
+    'Exact factorization': 'faktorisasi eksak',
+    'Factorization exact': 'faktorisasi eksak',
+    'Euclidean division': 'pembagian Euclidean',
+    'Euclidean algorithm': 'algoritme Euclidean',
+    'Extended Euclid': 'algoritme Euclid diperluas',
+    'Square-free': 'bebas kuadrat',
+    'Raw RSA': 'RSA mentah',
+    'raw RSA': 'RSA mentah',
+    'Classical versus quantum model': 'model klasik versus kuantum',
+    'Average-case target distribution': 'distribusi sasaran kasus rata-rata',
+    'Average-case': 'kasus rata-rata',
+    'worst-case': 'kasus terburuk',
+    'security bits': 'bit keamanan',
+    'toy key': 'kunci contoh kecil',
+    'toy parameter': 'parameter contoh kecil',
+    'deterministic nonce': 'nonce deterministik',
+    'public-point': 'titik publik',
+    'key agreement': 'kesepakatan kunci',
+    'key exchange': 'pertukaran kunci',
+    'digital signature': 'tanda tangan digital',
+    'ciphertext': 'teks sandi',
+    'plaintext': 'teks biasa',
+    'integer vector': 'vektor bilangan bulat',
+    'short vector': 'vektor pendek',
+    'security reduction': 'reduksi keamanan',
+    'source problem': 'masalah sumber',
+    'target distribution': 'distribusi sasaran',
+    'parameter set': 'set parameter',
+    'selected source': 'sumber terpilih',
+    'Double-and-add trace': 'jejak penggandaan dan penjumlahan',
+    'double-and-add': 'penggandaan dan penjumlahan',
+    'on-curve check': 'uji keanggotaan titik pada kurva',
+    'Randomized encoding role': 'peran pengodean acak',
+    'equation-only test': 'uji persamaan saja',
+    'parameter-set labels': 'label set parameter',
+    'error term': 'suku galat',
+    'Learning With Errors': 'pembelajaran dengan galat (LWE)',
+    'coefficient domain': 'domain koefisien',
+    'coefficient field': 'medan koefisien',
+    'Ideal intersection': 'perpotongan ideal',
+    'Groebner basis': 'basis Gröbner',
+    'Gröbner basis': 'basis Gröbner',
+    'S-pair': 'pasangan-S',
+    'unit over F_p': 'unit di F_p',
+    'Characteristic boundary': 'batas karakteristik',
+    'normalization of Gröbner basis elements': 'normalisasi unsur basis Gröbner',
+    'basis and representation lattice': 'basis dan representasi kisi',
+    'basis matrix': 'matriks basis',
+    'Bad and good basis': 'basis buruk dan baik',
+    'codeword': 'kata kode',
+    'public point': 'titik publik',
+    'shared point': 'titik bersama',
+    'shared secret': 'rahasia bersama',
+    'raw map': 'pemetaan mentah',
+    'raw RSA map': 'pemetaan RSA mentah',
+    'input encoding boundary': 'batas pengodean masukan',
+    'mapping of message': 'pemetaan pesan',
+    'source scope': 'cakupan sumber',
+    'security game': 'permainan keamanan',
+    'reduction of': 'reduksi terhadap',
+}
+
+CASE_KEY_WORDS = {
+    'actual': 'aktual', 'add': 'tambah', 'addition': 'penjumlahan', 'affine': 'afin',
+    'all': 'semua', 'alphabet': 'alfabet', 'ambient': 'ruang_semesta', 'application': 'aplikasi',
+    'approximation': 'pendekatan', 'attack': 'serangan', 'ball': 'bola', 'basis': 'basis',
+    'binary': 'biner', 'bit': 'bit', 'block': 'blok', 'bound': 'batas', 'candidate': 'kandidat',
+    'centered': 'terpusat', 'channel': 'kanal', 'check': 'pemeriksa', 'ciphertext': 'teks_sandi',
+    'claim': 'klaim', 'classical': 'klasik', 'closed': 'tertutup', 'code': 'kode',
+    'codeword': 'kata_kode', 'coefficient': 'koefisien', 'computed': 'terhitung',
+    'congruence': 'kongruensi', 'consistent': 'konsisten', 'context': 'konteks',
+    'coordinate': 'koordinat', 'corrected': 'terkoreksi', 'coset': 'koset', 'count': 'jumlah',
+    'cover': 'mencakup', 'criterion': 'kriteria', 'cross': 'silang', 'cryptographic': 'kriptografis',
+    'curve': 'kurva', 'cyclic': 'siklik', 'data': 'data', 'decision': 'keputusan',
+    'degree': 'derajat', 'derivative': 'turunan', 'det': 'determinan', 'deterministic': 'deterministik',
+    'dimension': 'dimensi', 'direction': 'arah', 'discrete': 'diskret', 'discriminant': 'diskriminan',
+    'distance': 'jarak', 'distinct': 'berbeda', 'distribution': 'distribusi', 'division': 'pembagian',
+    'documented': 'terdokumentasi', 'dot': 'kali', 'double': 'ganda', 'doubling': 'penggandaan',
+    'dual': 'dual', 'elimination': 'eliminasi', 'encoder': 'pengode', 'encryption': 'enkripsi',
+    'enumerated': 'terenumerasi', 'equal': 'sama', 'equality': 'kesamaan', 'equation': 'persamaan',
+    'error': 'galat', 'established': 'ditetapkan', 'estimator': 'penaksir', 'evaluation': 'evaluasi',
+    'exact': 'eksak', 'executed': 'dijalankan', 'execution': 'pelaksanaan', 'exponent': 'eksponen',
+    'factor': 'faktor', 'factoring': 'pemfaktoran', 'factors': 'faktor', 'field': 'medan',
+    'first': 'pertama', 'fixed': 'tetap', 'flow': 'alur', 'formula': 'rumus', 'full': 'penuh',
+    'game': 'permainan', 'general': 'umum', 'generated': 'dibangkitkan', 'generator': 'pembangkit',
+    'group': 'grup', 'hardness': 'kesulitan komputasional', 'heuristic': 'heuristik', 'identity': 'identitas',
+    'inequality': 'pertidaksamaan', 'injective': 'injektif', 'input': 'masukan', 'integer': 'bilangan_bulat',
+    'invalid': 'tak_sah', 'inverse': 'invers', 'key': 'kunci', 'lattice': 'kisi', 'leader': 'wakil',
+    'leading': 'utama', 'length': 'panjang', 'linear': 'linear', 'local': 'lokal', 'map': 'pemetaan',
+    'mapping': 'pemetaan', 'matrix': 'matriks', 'mask': 'masker', 'member': 'anggota',
+    'members': 'anggota', 'message': 'pesan', 'minimum': 'minimum', 'mod': 'modulo',
+    'model': 'model', 'module': 'modul', 'modulus': 'modulus', 'monic': 'monik',
+    'monomial': 'monomial', 'multiple': 'kelipatan', 'nearest': 'terdekat', 'noise': 'derau',
+    'including': 'termasuk', 'bits': 'bit', 'algorithm': 'algoritme', 'or': 'atau',
+    'pairs': 'pasangan', 'monomials': 'monomial', 'labels': 'label',
+    'independence': 'independensi', 'sampler': 'pembangkit_sampel',
+    'production': 'produksi', 'centers': 'pusat', 'distances': 'jarak',
+    'nonce': 'nonce', 'nonlinear': 'nonlinear', 'nonmember': 'bukan_anggota', 'nonzero': 'tak_nol',
+    'norm': 'norma', 'normal': 'normal', 'nonsingular': 'nonsingular', 'nonunit': 'bukan_unit',
+    'observed': 'teramati', 'option': 'opsi', 'order': 'orde', 'original': 'awal',
+    'orthogonal': 'ortogonal', 'output': 'keluaran', 'packed': 'terkemas', 'packing': 'pengemasan',
+    'pair': 'pasangan', 'pairwise': 'berpasangan', 'parameter': 'parameter', 'peer': 'pihak',
+    'point': 'titik', 'polynomial': 'polinomial', 'position': 'posisi', 'possible': 'mungkin',
+    'prime': 'prima', 'private': 'privat', 'problem': 'masalah', 'product': 'hasil_kali',
+    'proof': 'bukti', 'public': 'publik', 'purpose': 'tujuan', 'quantum': 'kuantum',
+    'quotient': 'hasil_bagi', 'radius': 'radius', 'randomness': 'keacakan', 'range': 'rentang',
+    'rank': 'peringkat', 'raw': 'mentah', 'read': 'dibaca', 'received': 'diterima',
+    'recommended': 'direkomendasikan', 'recovered': 'dipulihkan', 'reduced': 'tereduksi',
+    'reduction': 'reduksi', 'relation': 'relasi', 'remainder': 'sisa', 'repeated': 'berulang',
+    'representative': 'wakil', 'residual': 'residu', 'residue': 'residu', 'results': 'hasil',
+    'ring': 'gelanggang', 'root': 'akar', 'round': 'putaran', 'row': 'baris', 'rows': 'baris',
+    'sample': 'sampel', 'same': 'sama', 'scalar': 'skalar', 'scope': 'cakupan',
+    'search': 'pencarian', 'secret': 'rahasia', 'security': 'keamanan', 'separation': 'pemisahan',
+    'set': 'himpunan', 'shared': 'bersama', 'shift': 'pergeseran', 'shortest': 'terpendek',
+    'signature': 'tanda_tangan', 'single': 'tunggal', 'size': 'ukuran', 'solution': 'solusi',
+    'source': 'sumber', 'squared': 'kuadrat', 'stage': 'tahap', 'standard': 'standar',
+    'stated': 'dinyatakan', 'subgroup': 'subgrup', 'sum': 'jumlah', 'syndrome': 'sindrom',
+    'system': 'sistem', 'target': 'target', 'tested': 'diuji', 'text': 'teks', 'theorem': 'teorema',
+    'third': 'ketiga', 'tie': 'seri', 'times': 'kali', 'totient': 'totien', 'toy': 'contoh_kecil',
+    'trace': 'jejak', 'unauthenticated': 'tanpa_autentikasi', 'under': 'di_bawah',
+    'unique': 'unik', 'unit': 'unit', 'unordered': 'tak_terurut', 'variable': 'variabel',
+    'vector': 'vektor', 'verified': 'terverifikasi', 'volume': 'volume', 'weight': 'bobot',
+    'word': 'kata', 'words': 'kata', 'zero': 'nol',
+    'to': 'ke', 'for': 'untuk', 'of': 'dari', 'from': 'dari', 'with': 'dengan',
+    'is': 'adalah', 'are': 'adalah', 'on': 'pada', 'and': 'dan', 'by': 'oleh',
+    'in': 'dalam', 'has': 'memiliki', 'was': 'adalah', 'next': 'berikutnya',
+    'messages': 'pesan', 'outputs': 'keluaran', 'codewords': 'kata_kode',
+    'bijection': 'bijeksi', 'positions': 'posisi', 'both': 'keduanya',
+    'gcd': 'FPB', 'phi': 'φ', '1based': 'berindeks_1', 'accumulator': 'akumulator',
+    'multiply': 'kalikan', 'square': 'kuadratkan',
+    'present': 'tersedia', 'alone': 'saja', 'conclusion': 'simpulan',
+    'substitution': 'substitusi', 'authenticated': 'terautentikasi',
+    'binding': 'pengikatan', 'actually': 'sebenarnya',
+}
+
+
+def localize_domain_text(text):
+    value = str(text)
+    for source, target in sorted(TERM_PHRASE_TRANSLATIONS.items(), key=lambda item: len(item[0]), reverse=True):
+        value = re.sub(r'(?i)(?<![A-Za-z])' + re.escape(source) + r'(?![A-Za-z])', target, value)
+    for source, target in DOMAIN_GLOSSARY:
+        value = re.sub(r'(?i)(?<![A-Za-z])' + re.escape(source) + r'(?![A-Za-z])', target, value)
+    for source, target in CASE_KEY_WORDS.items():
+        value = re.sub(r'(?i)(?<![A-Za-z])' + re.escape(source) + r'(?![A-Za-z])', target.replace('_', ' '), value)
+    return value
+
+
+def source_alias_text(source_list):
+    ordered = sorted(source_list, key=lambda source: int(re.search(r'(\d+)$', source).group(1)))
+    return ', '.join(f'S{i+1} [{source}]' for i, source in enumerate(ordered))
+
+
+SYMBOLIC_CASE_KEYS = {
+    'A', 'B', 'G', 'H', 'M', 'O', 'P', 'Q', 'R', 'X', 'a', 'b', 'c', 'd', 'e',
+    'f', 'g', 'h', 'k', 'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x',
+    'y', 'z', 'aB', 'bA', 'x_X_mod_n', 'u1', 'u2', 'z1', 'z2',
+}
+
+CASE_KEY_PHRASES = {
+    'ambient_words': 'jumlah kata dalam ruang semesta',
+    'symbols_in_Fq': 'simbol berada di F_q',
+    'message_to_codeword': 'pemetaan pesan ke kata kode',
+    'distinct_messages': 'jumlah pesan berbeda',
+    'distinct_outputs': 'jumlah keluaran berbeda',
+    'message_count_for_bijection': 'jumlah pesan untuk bijeksi',
+    'injective_encoder_possible': 'pengode injektif mungkin',
+    'unique_radius_condition': 'syarat radius unik',
+    'pivot_positions_1based': 'posisi pivot berindeks mulai satu',
+    'message_positions_1based': 'posisi pesan berindeks mulai satu',
+    'data_block_is_identity': 'blok data adalah matriks identitas',
+    'dim_dual_from_full_rank_H': 'dimensi dual dari H berpangkat penuh',
+    'all_H_rows_orthogonal_to_C': 'semua baris H ortogonal terhadap C',
+    'gcd_m_n': 'FPB(m,n)',
+    'is_unit': 'merupakan unit',
+    'recovered_equals_m': 'hasil pemulihan sama dengan m',
+    'both_prime': 'kedua faktor prima',
+    'n_from_factors': 'n hasil perkalian faktor',
+    'phi_from_factors': 'φ(n) dari faktor',
+    'G_on_curve': 'G terletak pada kurva',
+    'on_curve': 'titik berada pada kurva',
+    'P_plus_Q': 'P+Q',
+    'two_P': '2P',
+    'repeated_addition': 'penjumlahan berulang',
+    'double_and_add': 'penggandaan dan penjumlahan',
+    'unauthenticated_ECDH_authenticates_peer': 'ECDH tanpa autentikasi mengautentikasi pihak',
+    'public_point_identity_binding_present': 'pengikatan identitas ke titik publik tersedia',
+    'MITM_conclusion_from_ECDH_equation_alone': 'simpulan MITM dari persamaan ECDH saja',
+    'A_rows': 'baris matriks A',
+    'integer_vector': 'vektor bilangan bulat',
+    'x_integer': 'vektor x bilangan bulat',
+    'Ax_mod_q': 'Ax modulo q',
+    'norm_infinity': 'norma tak hingga',
+    'norm_squared': 'kuadrat norma',
+    'b_mod_q': 'b modulo q',
+    'normal_form_target_against_generators': 'bentuk normal target terhadap pembangkit',
+    'normal_form_target_against_GB': 'bentuk normal target terhadap basis Gröbner',
+    'normal_form_GB_pair': 'bentuk normal pasangan basis Gröbner',
+    'S_pair': 'pasangan-S',
+    'S_pair_remainder': 'sisa pasangan-S',
+    'leading_monomial': 'monomial utama',
+    'monomial_order': 'urutan monomial',
+    'security_bits_claimed': 'klaim bit keamanan',
+    'security_bits_reported': 'bit keamanan yang dilaporkan',
+    'parameter_set_metadata_available': 'metadata set parameter tersedia',
+    'heuristic_model_is_a_proof': 'model heuristik merupakan bukti',
+    'classical_or_quantum_model': 'model klasik atau kuantum',
+    'algorithm_label': 'label algoritme',
+    'parameter_set_labels': 'label set parameter',
+    'sample_independence': 'independensi sampel',
+    'sampler_executed': 'pembangkit sampel dijalankan',
+    'fixed_toy_vector_is_distribution': 'vektor contoh tetap merupakan distribusi',
+    'production_parameter_recommended': 'parameter produksi direkomendasikan',
+    'reduction_source_problem': 'masalah sumber untuk reduksi',
+    'target_distribution': 'distribusi sasaran',
+    'parameter_mapping': 'pemetaan parameter',
+    'estimator_executed': 'penaksir dijalankan',
+    'theorem_verified': 'teorema terverifikasi',
+    'estimator_is_proof': 'penaksir merupakan bukti',
+    'actual_ML_KEM': 'contoh ML-KEM aktual',
+    'toy_centers': 'pusat contoh kecil',
+    'noise_3_received': 'hasil terima pada derau 3',
+    'distances_noise_3': 'jarak untuk derau 3',
+    'noise_3_unique_nearest': 'titik terdekat unik pada derau 3',
+    'noise_4_received': 'hasil terima pada derau 4',
+    'distances_noise_4': 'jarak untuk derau 4',
+    'noise_4_tie': 'terjadi seri pada derau 4',
+    'unordered_pair_count': 'jumlah pasangan tak terurut',
+    'all_pairs_tested': 'semua pasangan diuji',
+    'leading_monomials': 'monomial utama',
+    'leading_monomials_minimal': 'monomial utama minimal',
+    'solution_pairs_xy': 'pasangan solusi (x,y)',
+    'cross_reduced_tails': 'suku bukan utama tereduksi silang',
+    'group_point_count_including_O': 'jumlah titik grup termasuk titik O',
+    'discrete_log_candidates_mod_19': 'kandidat logaritma diskret modulo 19',
+    'candidate_verified': 'kandidat terverifikasi',
+    'search_box_z': 'kotak pencarian z',
+    'svp_min_norm_squared': 'kuadrat norma minimum untuk SVP',
+    'shortest_vectors': 'vektor terpendek',
+    'cvp_target': 'target untuk CVP',
+    'cvp_min_distance_squared': 'kuadrat jarak minimum untuk CVP',
+    'nearest_lattice_points': 'titik kisi terdekat',
+    'standard_identifier': 'pengenal standar',
+    'standard_pdf_read': 'PDF standar telah dibaca',
+    'security_proof_claimed': 'klaim bukti keamanan dibuat',
+    'S_pair_in_stated_GB': 'pasangan-S pada basis Gröbner yang dinyatakan',
+    'target_member': 'target merupakan anggota',
+}
+
+
+def localize_case_key(key):
+    if key in CASE_KEY_PHRASES:
+        return CASE_KEY_PHRASES[key]
+    if key in SYMBOLIC_CASE_KEYS:
+        return key
+    if key in {'A_dot_x_mod_q', 'Aq_e1_mod_q', 'Aq_e_i_mod_q'}:
+        return key.replace('_', ' ')
+    parts = re.split(r'[_\s]+', str(key))
+    localized = []
+    for part in parts:
+        if part in SYMBOLIC_CASE_KEYS or re.fullmatch(r'[A-Z][A-Za-z0-9]*', part):
+            localized.append(part)
+        else:
+            localized.append(CASE_KEY_WORDS.get(part.lower(), part))
+    return ' '.join(localized).replace('_', ' ')
+
+
+def localize_case_value(value):
+    if isinstance(value, bool):
+        return 'ya' if value else 'tidak'
+    if value is None:
+        return 'O'
+    if isinstance(value, Fraction):
+        return str(value.numerator) if value.denominator == 1 else f'{value.numerator}/{value.denominator}'
+    if isinstance(value, dict):
+        return {localize_case_key(key): localize_case_value(item) for key, item in value.items()}
+    if isinstance(value, (list, tuple, set)):
+        return [localize_case_value(item) for item in value]
+    if isinstance(value, str):
+        if value.startswith('x=y reduces this system to '):
+            return 'dengan x=y, sistem ini menjadi ' + value.removeprefix('x=y reduces this system to ')
+        return CASE_VALUE_TRANSLATIONS.get(value, localize_domain_text(value))
+    return value
+
+
+def case_operand_result_text(case):
+    localized_values = localize_case_value(case['actual'])
+    return json.dumps(localized_values, ensure_ascii=False, separators=(',', ':'), default=str)
+
+
+def case_method_text(case):
+    family = case['family']
+    actual = case['actual']
+    keys = set(actual)
+    if family == 'coding':
+        if {'syndrome_received', 'syndrome_error'} & keys or 'syndrome' in keys:
+            return 'Kalikan matriks pemeriksa dengan vektor yang dinyatakan dan reduksi setiap koordinat modulo medan.'
+        if {'cyclic_shift', 'shift_in_code'} & keys:
+            return 'Kalikan polinomial dengan x, reduksi modulo x^n−1, lalu uji keanggotaan hasil.'
+        if {'d_min', 'distance_xy', 'hamming_distance', 'weight_x'} & keys:
+            return 'Hitung posisi tak nol atau berbeda pada vektor yang dicantumkan, lalu bandingkan dengan batas yang diuji.'
+        if {'code_size', 'codewords', 'kernel_size', 'ambient_words'} & keys:
+            return 'Enumerasi himpunan berhingga yang dinyatakan atau hitung kardinalitasnya dengan operasi medan yang sesuai.'
+        return 'Lakukan uji keanggotaan, perkalian, atau perhitungan koordinat pada medan hingga yang dinyatakan.'
+    if family == 'rsa':
+        if {'flow', 'purpose', 'oaep_encryption_executed'} & keys:
+            return 'Bandingkan fungsi penandatanganan/verifikasi dengan fungsi enkripsi/dekripsi yang disebut; kasus ini hanya memeriksa batas antarmuka dan tidak menjalankan primitif.'
+        if {'ciphertext', 'recovered', 'message_residue'} & keys:
+            return 'Lakukan perpangkatan modular dan reduksi pada modulus n yang tercantum; bandingkan residu hasil.'
+        if {'phi_n', 'ed_mod_phi', 'gcd_e_phi'} & keys:
+            return 'Hitung fungsi totien, FPB, dan invers modulo dari faktor serta eksponen yang dicantumkan.'
+        return 'Evaluasi alur atau relasi RSA pada residu modulo n yang dinyatakan; contoh tidak menguji skema produksi.'
+    if family == 'elliptic_curve':
+        if {'unauthenticated_ECDH_authenticates_peer', 'MITM_conclusion_from_ECDH_equation_alone'} & keys:
+            return 'Tinjau batas klaim autentikasi ECDH dari model yang tercatat; kasus ini tidak menjalankan jabat tangan protokol atau serangan.'
+        if 'shared_points_equal' in keys:
+            return 'Hitung A=aG dan B=bG, lalu bandingkan aB dengan bA pada subgrup yang dicantumkan; keluaran KDF tidak dihitung.'
+        if {'kdf_stage', 'context_separation'} & keys:
+            return 'Gunakan titik bersama yang tercatat dan pisahkan KDF serta konteks sebagai tahap desain; keluaran KDF tidak dihitung.'
+        if 'shared_point_aB' in keys:
+            return 'Hitung perkalian skalar pada subgrup yang dicantumkan dan bandingkan aB dengan bA.'
+        if {'nonce_generated', 'documented_option', 'k_original', 'recovered_private_scalar'} & keys:
+            return 'Periksa catatan opsi deterministik dan batas sumber; kasus ini tidak membangkitkan nonce atau membuktikan resep produksi.'
+        if {'nonce', 'k_original', 'recovered_private_scalar'} & keys:
+            return 'Evaluasi relasi tanda tangan modulo orde subgrup dan periksa persamaan yang dinyatakan.'
+        return 'Gunakan rumus operasi titik pada F_p, reduksi koordinat, lalu periksa persamaan kurva atau identitas yang diuji.'
+    if family == 'lattice':
+        if {'q_e1', 'Aq_e1_mod_q', 'q_e_i', 'Aq_e_i_mod_q'} & keys:
+            return 'Kalikan matriks dengan pengangkat bilangan bulat q e_i, reduksi modulo q, lalu bandingkan norma vektor dengan batas β.'
+        if {'A_dot_x_mod_q', 'Ax_mod_q', 'norm_bound_holds'} & keys:
+            return 'Kalikan matriks dengan vektor bilangan bulat, reduksi modulo q, lalu periksa syarat saksi dan batas norma.'
+        if {'Bz', 'det_B', 'norm_squared'} & keys:
+            return 'Hitung hasil kali basis-vektor, determinan, dan kuadrat norma Euclidean dari operand yang tercantum.'
+        return 'Lakukan perhitungan pada model kisi atau parameter yang dinyatakan; penaksir dan pengujian keamanan tidak dijalankan.'
+    if family == 'polynomial':
+        if {'ideal_before', 'ideal_after', 'witness_monomial'} & keys:
+            return 'Periksa keterbagian monomial terhadap pembangkit kedua ideal untuk menguji inklusi ketat; contoh ini tidak membuktikan terminasi umum.'
+        if {'membership', 'membership_witness_coefficients', 'membership_by_combination'} & keys:
+            return 'Ekspansikan kombinasi polinomial dari pembangkit dan, bila relevan, reduksi menurut urutan monomial tetap untuk memeriksa keanggotaan.'
+        if {'normal_form', 'first_remainder', 'normal_form_nonzero'} & keys:
+            return 'Lakukan pembagian multivariabel menurut urutan leksikografis yang dicantumkan dan uji apakah setiap sisa masih dapat direduksi.'
+        if {'S_pair', 'S_pair_remainder', 'normal_form_target_against_GB'} & keys:
+            return 'Bentuk polinomial-S dari monomial utama, lalu reduksi menurut gelanggang dan urutan monomial yang dinyatakan.'
+        if {'exponent_vector', 'monomials', 'monomials_before', 'leading_monomial', 'lex_x_gt_y_leading_monomial'} & keys:
+            return 'Bandingkan vektor eksponen menurut urutan monomial yang dicantumkan sebelum menentukan monomial utama.'
+        if {'quotient', 'remainder'} & keys:
+            return 'Lakukan pembagian polinomial dengan koefisien eksak dan periksa derajat sisa terhadap pembagi.'
+        return 'Lakukan operasi koefisien eksak pada gelanggang yang dinyatakan; gunakan urutan monomial bila kasusnya multivariabel.'
+    raise ValueError(f'Unknown case family: {family}')
+
+
+def case_formula_text(case):
+    family = case['family']
+    keys = set(case['actual'])
+    if family == 'coding':
+        if {'syndrome_received', 'syndrome_error'} & keys or 'syndrome' in keys:
+            return 's(r)=Hr^T=He^T'
+        if {'cyclic_shift', 'shift_in_code'} & keys:
+            return 'x·c(x) mod (x^n−1)'
+        if {'d_min', 'minimum_pairwise_distance'} & keys:
+            return 'd_min=min_{x≠y∈C} d_H(x,y)'
+        if {'ball_volume', 'unique_radius', 'packed_volume'} & keys:
+            return '|C|·V_q(n,t)≤q^n'
+        if {'ambient_words', 'length'} & keys:
+            return 'C⊆F_q^n; |F_q^n|=q^n'
+        if {'generator_rows', 'all_generator_rows_in_kernel'} & keys:
+            return 'GH^T=0'
+        return 'C⊆F_q^n; operasi dilakukan pada medan yang dicantumkan'
+    if family == 'rsa':
+        if {'ciphertext', 'recovered'} & keys:
+            return 'c≡m^e (mod n); m′≡c^d (mod n)'
+        if {'phi_n', 'ed_mod_phi', 'gcd_e_phi'} & keys:
+            return 'n=pq; φ(n)=(p−1)(q−1); ed≡1 (mod φ(n))'
+        if {'raw_map_deterministic', 'ciphertext_same_input_again'} & keys:
+            return 'RSA mentah: c=m^e mod n'
+        if {'flow', 'purpose', 'oaep_encryption_executed'} & keys:
+            return 'Enkripsi OAEP dan penandatanganan PSS adalah antarmuka berbeda'
+        return 'Operasi RSA pada residu modulo n yang dicantumkan'
+    if family == 'elliptic_curve':
+        if 'shared_points_equal' in keys or {'a', 'b', 'A', 'B', 'aB', 'bA'} <= keys:
+            return 'A=aG; B=bG; aB=bA=abG'
+        if {'nonce', 'k_original', 'recovered_private_scalar'} & keys:
+            return 's≡k^−1(z+rd) (mod n)'
+        if {'G_on_curve', 'discriminant_factor_mod_p', 'on_curve'} & keys:
+            return 'y^2≡x^3+ax+b (mod p)'
+        if {'order_G', 'group_point_count_including_O'} & keys:
+            return 'ord(G)=min{k>0:kG=O}'
+        return 'Operasi titik pada E/F_p dengan parameter yang dicantumkan'
+    if family == 'lattice':
+        if 'x_integer' in keys and 'beta' in keys:
+            return 'Ax≡0 (mod q); x≠0; ||x||≤β'
+        if {'b_mod_q', 'secret', 'error'} <= keys:
+            return 'b=As+e (mod q)'
+        if {'integer_vector', 'Ax_mod_q'} <= keys:
+            return 'Ax≡0 (mod q); q e_i∈Λ_q^⊥(A)'
+        if {'Bz', 'det_B'} & keys:
+            return 'L(B)={Bz:z∈Z^n}; covolume=|det B|'
+        if {'svp_min_norm_squared', 'cvp_min_distance_squared'} & keys:
+            return 'SVP=min_{v∈L, v≠0}||v||; CVP=min_{v∈L}||v−t||'
+        return 'Relasi kisi diperiksa untuk matriks, vektor, norma, dan batas yang dicantumkan'
+    if family == 'polynomial':
+        if {'quotient', 'remainder'} <= keys:
+            return 'f=qg+r; r=0 atau deg(r)<deg(g)'
+        if {'S_pair', 'S_pair_remainder'} & keys:
+            return 'NF_G(S(f,g))=0'
+        if {'normal_form', 'first_remainder', 'normal_form_nonzero'} & keys:
+            return 'f→_G r; uji apakah r dapat direduksi'
+        if {'membership', 'membership_witness_coefficients', 'membership_by_combination'} & keys:
+            return 'f=Σ_i h_i f_i'
+        if {'leading_monomial', 'monomial_order'} & keys:
+            return 'LM(f) ditentukan relatif terhadap urutan monomial yang dinyatakan'
+        return 'Operasi polinomial pada gelanggang/medan dan urutan yang dicantumkan'
+    raise ValueError(f'Unknown case family: {family}')
+
+
+def case_domain_text(case):
+    return {
+        'coding': 'medan hingga, panjang kata, kode, metrik, dan pola galat yang disebutkan',
+        'rsa': 'modulus, eksponen, residu pesan, serta peran encoding yang disebutkan',
+        'elliptic_curve': 'kurva, titik pembangkit, skalar, dan subgrup contoh berukuran kecil yang disebutkan',
+        'lattice': 'matriks, modulus, vektor, norma, dan batas β yang disebutkan',
+        'polynomial': 'gelanggang koefisien, variabel, urutan monomial, dan pembangkit yang disebutkan',
+    }[case['family']]
+
+
+def case_boundary_text(case):
+    family = case['family']
+    if family == 'coding':
+        return 'Hasil hanya berlaku untuk operand dan hipotesis yang tertulis pada medan, kode, metrik, serta pola galat terkait; contoh tidak menyimpulkan model probabilitas kanal atau teorema umum.'
+    if family == 'rsa':
+        return 'Hasil hanya berlaku untuk operand dan peran yang tercantum; contoh berukuran kecil bukan bukti keamanan RSA/OAEP/PSS atau rekomendasi parameter produksi.'
+    if family == 'elliptic_curve':
+        return 'Hasil hanya berlaku untuk kurva, titik pembangkit, skalar, dan subgrup contoh kecil yang tercantum; autentikasi, validasi protokol, KDF, dan keamanan produksi tidak diuji.'
+    if family == 'lattice':
+        return 'Hasil hanya berlaku untuk matriks, modulus, vektor, norma, dan batas yang tercantum; contoh tidak membuktikan kesulitan komputasional, reduksi, biaya serangan, atau keamanan produksi.'
+    return 'Hasil hanya berlaku untuk gelanggang/medan, pembangkit, dan urutan monomial yang tercantum; satu pembagian atau pasangan-S tidak menggantikan syarat teorema.'
+
+
+def localized_topic(text):
+    return localize_domain_text(text).rstrip(' .;')
+
+
+def sentence_count(text, bullet_list=False):
+    value = str(text).strip()
+    if bullet_list and '•' in value:
+        return len(re.findall(r'•', value))
+    return sum(bool(re.search(r'\w', part)) for part in re.split(r'(?<=[.!?])\s+', value))
 
 
 def fmt_word(x: int, n: int = 7) -> str:
@@ -262,6 +928,199 @@ def mv_string(poly):
     for (i,j), c in sorted(poly.items(), reverse=True):
         parts.append(f'{c}*x^{i}y^{j}')
     return ' + '.join(parts)
+
+
+def polynomial_midcase(chapter: int, role: int, uid: str):
+    """Create chapter-specific exact examples for the middle polynomial-algebra sequence."""
+    if chapter == 10:
+        if role == 4:
+            actual={'coefficient_field':'Q','monomial_order':'lex x>y',
+                    'generators':['x+y','x-y'],'target':'x','certificate_coefficients':['1/2','1/2'],
+                    'combination_value':'x','division_order':['x+y','x-y'],'remainder':'-y',
+                    'membership_by_combination':True,'remainder_nonzero':True,
+                    'remainder_proves_nonmembership':False}
+            expected={'coefficient_field':'Q','monomial_order':'lex x>y',
+                      'generators':['x+y','x-y'],'target':'x','certificate_coefficients':['1/2','1/2'],
+                      'combination_value':'x','division_order':['x+y','x-y'],'remainder':'-y',
+                      'membership_by_combination':True,'remainder_nonzero':True,
+                      'remainder_proves_nonmembership':False}
+            formula='In Q[x,y], x=(x+y)/2+(x-y)/2; division by this ordered generating list leaves -y'
+            display='For I=<x+y,x-y> in Q[x,y], x is in I by the displayed half-coefficient combination, although division in the stated order leaves the nonzero remainder -y.'
+            derivation='Exact rational linear combination and one-step multivariate division; a nonzero remainder from this non-GB list is not a nonmembership certificate.'
+        else:
+            a=role+1; b=role+2
+            target=f'{a}x+{b}y'
+            actual={'coefficient_field':'Q','generators':['x','y'],'h_coefficients':[a,b],
+                    'target':target,'expanded_combination':target,'membership':True}
+            expected={'coefficient_field':'Q','generators':['x','y'],'h_coefficients':[role+1,role+2],
+                      'target':f'{role+1}x+{role+2}y','expanded_combination':f'{role+1}x+{role+2}y','membership':True}
+            formula='A polynomial f is in <x,y> when f=h_1 x+h_2 y with the displayed polynomial coefficients'
+            display=f'In Q[x,y], {target}=({a})x+({b})y is an explicit membership certificate in I=<x,y>.'
+            derivation='Expand the displayed generator combination exactly over Q[x,y].'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    if chapter == 11:
+        if role == 0:
+            exponent=[2,3]; total_degree=sum(exponent)
+            actual={'monomial':'x^2 y^3','exponent_vector':exponent,'total_degree':total_degree}
+            expected={'monomial':'x^2 y^3','exponent_vector':[2,3],'total_degree':5}
+            formula='Represent x^a y^b by the exponent vector (a,b); total degree is a+b'
+            display='The monomial x^2 y^3 has exponent vector (2,3) and total degree 5.'
+            derivation='Read the two exponents and add them exactly.'
+        elif role == 1:
+            actual={'monomials':['x^2','y^3'],'lex_x_gt_y':'x^2>y^3',
+                    'graded_lex':'y^3>x^2','comparison_depends_on_order':True}
+            expected={'monomials':['x^2','y^3'],'lex_x_gt_y':'x^2>y^3',
+                      'graded_lex':'y^3>x^2','comparison_depends_on_order':True}
+            formula='Compare exponent vectors under the declared order; lex x>y and graded lex need not rank the pair identically'
+            display='For x^2 and y^3, lex x>y gives x^2>y^3, while graded lex gives y^3>x^2 because total degrees differ.'
+            derivation='Apply the two stated monomial-order definitions to the exponent vectors (2,0) and (0,3).'
+        elif role == 2:
+            actual={'monomials_before':['x^2','y^3'],'multiplier':'xy',
+                    'monomials_after':['x^3y','xy^4'],'lex_before':'x^2>y^3',
+                    'lex_after':'x^3y>xy^4','order_compatible_with_multiplication':True}
+            expected={'monomials_before':['x^2','y^3'],'multiplier':'xy',
+                      'monomials_after':['x^3y','xy^4'],'lex_before':'x^2>y^3',
+                      'lex_after':'x^3y>xy^4','order_compatible_with_multiplication':True}
+            formula='A monomial order preserves a comparison after both monomials are multiplied by the same monomial'
+            display='Under lex x>y, x^2>y^3 remains x^3y>xy^4 after multiplication by xy.'
+            derivation='Add the exponent vector (1,1) to both compared exponent vectors and apply lex order.'
+        elif role == 3:
+            actual={'polynomial':'x^2+3y^3','monomial_order':'lex x>y',
+                    'leading_monomial':'x^2','leading_coefficient':1}
+            expected={'polynomial':'x^2+3y^3','monomial_order':'lex x>y',
+                      'leading_monomial':'x^2','leading_coefficient':1}
+            formula='The leading monomial is the largest monomial under the declared order, independent of its coefficient'
+            display='For x^2+3y^3 under lex x>y, the leading monomial is x^2 and its coefficient is 1.'
+            derivation='Compare exponent vectors (2,0) and (0,3) under lex x>y.'
+        else:
+            actual={'polynomial':'x^2+3y^3','lex_x_gt_y_leading_monomial':'x^2',
+                    'lex_y_gt_x_leading_monomial':'y^3','leading_monomial_changes_with_order':True}
+            expected={'polynomial':'x^2+3y^3','lex_x_gt_y_leading_monomial':'x^2',
+                      'lex_y_gt_x_leading_monomial':'y^3','leading_monomial_changes_with_order':True}
+            formula='Leading monomials are defined relative to a fixed monomial order'
+            display='For x^2+3y^3, the leading monomial is x^2 in lex x>y and y^3 in lex y>x.'
+            derivation='Compare the two exponent vectors after explicitly reversing the variable priority.'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    if chapter == 12:
+        c=role+1
+        s_pair=f'{c}*x^0y^3'
+        actual={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':c,
+                'generators':[f'x+{c}y','y^2'],'leading_monomials':['x','y^2'],
+                'leading_ideal_generators':['x','y^2'],'lcm_leading_monomials':'x*y^2',
+                'S_pair':s_pair,'S_pair_remainder':'0','leading_ideal_check':True}
+        expected={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':role+1,
+                  'generators':[f'x+{role+1}y','y^2'],'leading_monomials':['x','y^2'],
+                  'leading_ideal_generators':['x','y^2'],'lcm_leading_monomials':'x*y^2',
+                  'S_pair':f'{role+1}*x^0y^3','S_pair_remainder':'0','leading_ideal_check':True}
+        formula='For I=<x+c y,y^2> in lex x>y, the single S-pair reduces to zero, yielding leading ideal <x,y^2> for this displayed set'
+        display=f'For c={c}, G={{x+{c}y,y^2}} has leading monomials x and y^2; its S-pair {s_pair} reduces to 0.'
+        derivation='Construct the S-polynomial from the displayed leading monomials and reduce the resulting multiple of y^3 by y^2.'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    if chapter == 13:
+        c=role+1; remainder_coeff=c*c+1
+        actual={'coefficient_field':'Q','monomial_order':'lex x>y','generator':f'x+{c}y',
+                'target':'x^2+y^2','first_remainder':f'-{c}xy+y^2',
+                'normal_form':f'{remainder_coeff}y^2','normal_form_nonzero':True,
+                'membership_in_principal_ideal':False}
+        expected={'coefficient_field':'Q','monomial_order':'lex x>y','generator':f'x+{role+1}y',
+                  'target':'x^2+y^2','first_remainder':f'-{role+1}xy+y^2',
+                  'normal_form':f'{(role+1)*(role+1)+1}y^2','normal_form_nonzero':True,
+                  'membership_in_principal_ideal':False}
+        formula='Reduce the leading x-terms by x+c y in lex x>y; the final nonzero y-only remainder is not divisible by LM(x+c y)=x'
+        display=f'For G={{x+{c}y}} and f=x^2+y^2, division leaves first -{c}xy+y^2 and then normal form {remainder_coeff}y^2.'
+        derivation='Two exact multivariate division steps; substituting x=−c y gives the same nonzero remainder coefficient.'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    if chapter == 14:
+        c=role+1
+        s_pair=f'{c}x-y'
+        actual={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':c,
+                'f':'xy-1','g':f'y^2-{c}','leading_monomials':['xy','y^2'],
+                'lcm_leading_monomials':'xy^2','S_pair':s_pair,
+                'remainder_by_original_pair':s_pair,'S_pair_reduces_to_zero':False}
+        expected={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':role+1,
+                  'f':'xy-1','g':f'y^2-{role+1}','leading_monomials':['xy','y^2'],
+                  'lcm_leading_monomials':'xy^2','S_pair':f'{role+1}x-y',
+                  'remainder_by_original_pair':f'{role+1}x-y','S_pair_reduces_to_zero':False}
+        formula='S(f,g)=y f−x g cancels the common xy^2 term; the remaining polynomial is c x−y'
+        display=f'With f=xy−1 and g=y^2−{c}, lex x>y gives S(f,g)={s_pair}; neither original leading monomial reduces it.'
+        derivation='Compute the lcm multipliers and expand exactly; the remaining terms have monomials x and y.'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    if chapter == 15:
+        c=role+1
+        s_pair=f'{c}*x^0y^3'
+        actual={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':c,
+                'generators':[f'x+{c}y','y^2'],'unordered_pair_count':1,
+                'S_pair':s_pair,'S_pair_remainder':'0','all_pairs_tested':True,
+                'criterion_scope':'this displayed two-polynomial set only',
+                'general_theorem_proof_claimed':False}
+        expected={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':role+1,
+                  'generators':[f'x+{role+1}y','y^2'],'unordered_pair_count':1,
+                  'S_pair':f'{role+1}*x^0y^3','S_pair_remainder':'0','all_pairs_tested':True,
+                  'criterion_scope':'this displayed two-polynomial set only',
+                  'general_theorem_proof_claimed':False}
+        formula='For this finite set, test its only unordered S-pair and reduce it to zero; do not extend the calculation beyond this set'
+        display=f'For G={{x+{c}y,y^2}} over Q with lex x>y, its only unordered pair has S-polynomial {s_pair} and remainder 0.'
+        derivation='Exact S-polynomial construction and reduction by y^2 for the one pair in this displayed set; theorem scope is not independently audited.'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    if chapter == 16:
+        k=role+2
+        actual={'coefficient_field':'Q','monomial_order':'lex x>y','k':k,
+                'ideal_before':[f'x^{k+1}','y'],'ideal_after':[f'x^{k}','y'],
+                'witness_monomial':f'x^{k}','witness_in_after':True,
+                'witness_in_before':False,'strict_inclusion':True,
+                'general_termination_proof_claimed':False}
+        expected={'coefficient_field':'Q','monomial_order':'lex x>y','k':role+2,
+                  'ideal_before':[f'x^{role+3}','y'],'ideal_after':[f'x^{role+2}','y'],
+                  'witness_monomial':f'x^{role+2}','witness_in_after':True,
+                  'witness_in_before':False,'strict_inclusion':True,
+                  'general_termination_proof_claimed':False}
+        formula='The monomial ideal <x^(k+1),y> is strictly contained in <x^k,y>; one strict inclusion does not prove termination of all runs'
+        display=f'For k={k}, <x^{k+1},y> is strictly contained in <x^{k},y>: x^{k} lies in the latter but not the former.'
+        derivation='Check divisibility of monomials by the stated generators; the example is a finite inclusion check only.'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    if chapter == 18:
+        c=role+1
+        generators=[f'x+{c}y','y^2']
+        pair_remainder='0'
+        if role == 0:
+            target='y^2'; nf='0'; witness=['0','1']; member=True
+        elif role == 1:
+            target=f'x+{c}y'; nf='0'; witness=['1','0']; member=True
+        elif role == 2:
+            target=f'xy+{c}y^2'; nf='0'; witness=['y','0']; member=True
+        elif role == 3:
+            target='x'; nf=f'-{c}y'; witness=None; member=False
+        else:
+            target=f'x+{c+1}y'; nf='y'; witness=None; member=False
+        actual={'coefficient_field':'Q','monomial_order':'lex x>y','generators':generators,
+                'target':target,'normal_form':nf,'S_pair_remainder':pair_remainder,
+                'membership_witness_coefficients':witness,'membership':member,
+                'nonzero_normal_form_certifies_nonmembership':not member}
+        expected={'coefficient_field':'Q','monomial_order':'lex x>y','generators':[f'x+{role+1}y','y^2'],
+                  'target':target,'normal_form':nf,'S_pair_remainder':'0',
+                  'membership_witness_coefficients':witness,'membership':member,
+                  'nonzero_normal_form_certifies_nonmembership':not member}
+        formula='For the displayed Groebner basis and fixed order, NF_G(f)=0 exactly for the displayed membership cases; witnesses are explicit where supplied'
+        display=f'For G={{{generators[0]},y^2}}, target f={target} has normal form {nf}; membership={member} under the stated Groebner-basis check.'
+        derivation='Exact reduction by the displayed monic generators and, for member cases, expansion of the listed polynomial combination.'
+        return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
+                    actual=actual,expected=expected,display=display,derivation=derivation)
+
+    raise ValueError(f'No middle polynomial case for chapter {chapter}')
 
 
 def case_for(book: int, chapter: int, role: int, uid: str):
@@ -818,14 +1677,21 @@ def case_for(book: int, chapter: int, role: int, uid: str):
             display=f'a={x}, b={y}, A=aG={A}, B=bG={B}; aB={left}, bA={right}.'
             derivation='Exact point arithmetic on the stated toy curve and subgroup.'
         elif chapter == 11:
-            x=(chapter*2+role+1)%18+1; y=(chapter*3+2*role+2)%18+1
-            shared=point_mul(x,point_mul(y,G))
-            actual={'shared_point':shared,'kdf_stage':'not executed','context_separation':'required design input',
-                    'application_key_claimed':False}
-            expected=copy.deepcopy(actual)
-            formula='KDF(shared point/value, context) is a separate stage; no KDF output is computed here'
-            display=f'The toy ECDH shared point is {shared}; a protocol would feed the exchange output and context to a KDF. No KDF or key derivation is run.'
-            derivation='Local group arithmetic plus a source-scoped engineering boundary (R07-S06).'
+            a=(chapter*2+role+1)%18+1; b=(chapter*3+2*role+2)%18+1
+            A=point_mul(a,G); B=point_mul(b,G)
+            aB=point_mul(a,B); bA=point_mul(b,A)
+            actual={'curve_equation':'y^2=x^3+2x+2','p':p,'curve_a':2,'curve_b':2,
+                    'a':a,'b':b,'G':G,'A':A,'B':B,'aB':aB,'bA':bA,
+                    'shared_points_equal':aB==bA,'kdf_stage':'not executed',
+                    'context_separation':'required design input','application_key_claimed':False}
+            expected={'curve_equation':'y^2=x^3+2x+2','p':17,'curve_a':2,'curve_b':2,
+                      'a':a,'b':b,'G':G,'A':A,'B':B,'aB':bA,'bA':aB,
+                      'shared_points_equal':point_mul(a,B)==point_mul(b,A),
+                      'kdf_stage':'not executed','context_separation':'required design input',
+                      'application_key_claimed':False}
+            formula='E/F_17: y^2=x^3+2x+2; A=aG; B=bG; aB=bA=abG'
+            display=f'Pada E/F_17 dengan G={G}, a={a}, b={b}: A=aG={A}, B=bG={B}, aB={aB}, bA={bA}; kedua jalur sama. KDF tidak dijalankan.'
+            derivation='Pemeriksaan lokal dengan Python standard library: operasi titik affine modulo 17 dan perkalian skalar double-and-add; A, B, aB, dan bA dihitung terpisah dalam satu implementasi (R07-S06). Ini bukan verifikasi independen.'
         elif chapter == 12:
             actual={'unauthenticated_ECDH_authenticates_peer':False,
                     'public_point_identity_binding_present':False,
@@ -960,18 +1826,63 @@ def case_for(book: int, chapter: int, role: int, uid: str):
                 formula='L(B)={Bz:z∈Z^2}; for a full-rank square basis, covolume=|det B|'
                 display=f'B=[[2,1],[0,1]], z={z}: Bz={v}, |det B|={abs(det)}, ||Bz||_2^2={norm2}.'
                 derivation='Integer matrix multiplication, determinant and squared Euclidean norm.'
-        elif chapter <= 9:
-            q=7; A=[1,2,3]; x=[1,1,-1]
-            residual=sum(u*v for u,v in zip(A,x))%q
-            norm2=sum(v*v for v in x)
-            norm=math.isqrt(norm2) if math.isqrt(norm2)**2==norm2 else None
-            q_vector_norm=q; q_vector_norm2=q*q
-            actual={'A_dot_x_mod_q':residual,'x_nonzero':any(x),'norm_squared':norm2,
-                    'q_e1_norm':q_vector_norm,'q_e1_norm_squared':q_vector_norm2}
-            expected={'A_dot_x_mod_q':0,'x_nonzero':True,'norm_squared':3,'q_e1_norm':7,'q_e1_norm_squared':49}
-            formula='SIS witness: Ax≡0 mod q, x≠0, and an explicitly chosen norm bound β'
-            display=f'q={q}, A={A}, x={x}: Ax mod q={residual}, ||x||_2^2={norm2}; q e_1 has ||q e_1||_2={q_vector_norm}.'
-            derivation='Exact integer dot product, modular reduction and Euclidean norm calculation; no hardness claim.'
+        elif chapter == 6:
+            q=5; A_rows=[[1,2]]; x=[1,2]
+            Ax_mod_q=[sum(a*b for a,b in zip(row,x))%q for row in A_rows]
+            q_e1=[q,0]
+            q_e1_mod_q=[sum(a*b for a,b in zip(row,q_e1))%q for row in A_rows]
+            actual={'q':q,'A_rows':A_rows,'integer_vector':x,'Ax_mod_q':Ax_mod_q,
+                    'q_e1':q_e1,'Aq_e1_mod_q':q_e1_mod_q,'integer_lift_is_nonzero':any(x)}
+            expected={'q':5,'A_rows':[[1,2]],'integer_vector':[1,2],'Ax_mod_q':[0],
+                      'q_e1':[5,0],'Aq_e1_mod_q':[0],'integer_lift_is_nonzero':True}
+            formula='Lambda_q_perp(A)={x in Z^m: Ax=0 mod q}; q e_i is also in the integer kernel lattice'
+            display=f'q={q}, A={A_rows}, x={x}: Ax mod q={Ax_mod_q}; q e_1={q_e1} also reduces to {q_e1_mod_q}.'
+            derivation='Exact integer matrix-vector products followed by coordinatewise reduction modulo q; residue classes and integer lifts remain distinct.'
+        elif chapter == 7:
+            witness_data=[(11,[[2,3]],[4,1],4),(13,[[1,2]],[2,-1],2),
+                          (17,[[3,5]],[5,-3],5),(19,[[4,7]],[7,-4],7),
+                          (23,[[5,9]],[9,-5],9)]
+            q,A_rows,x,beta=witness_data[role]
+            Ax_mod_q=[sum(a*b for a,b in zip(row,x))%q for row in A_rows]
+            norm_infinity=max(abs(value) for value in x)
+            actual={'q':q,'A_rows':A_rows,'x_integer':x,'Ax_mod_q':Ax_mod_q,
+                    'x_nonzero':any(x),'norm_infinity':norm_infinity,'beta':beta,
+                    'witness_valid':Ax_mod_q==[0] and any(x) and norm_infinity<=beta}
+            expected={'q':q,'A_rows':A_rows,'x_integer':x,'Ax_mod_q':[0],
+                      'x_nonzero':True,'norm_infinity':beta,'beta':beta,'witness_valid':True}
+            formula='This toy SIS instance uses the infinity norm explicitly: Ax=0 mod q, x≠0, and ||x||_infinity≤β'
+            display=f'q={q}, A={A_rows}, x={x}: Ax mod q={Ax_mod_q}, ||x||_infinity={norm_infinity}≤β={beta}; the displayed vector is a toy witness only.'
+            derivation='Exact integer dot product, modular reduction, nonzero check and infinity-norm comparison; no hardness claim.'
+        elif chapter == 8:
+            q_values=[7,11,13,17,19,23,29]; u=role+2; q=q_values[role]
+            A_rows=[[u,u+1]]; x=[u+1,-u]; beta=math.isqrt(sum(value*value for value in x))+1
+            Ax_mod_q=[sum(a*b for a,b in zip(row,x))%q for row in A_rows]
+            norm_squared=sum(value*value for value in x)
+            actual={'q':q,'A_rows':A_rows,'x_integer':x,'Ax_mod_q':Ax_mod_q,
+                    'x_nonzero':any(x),'norm_squared':norm_squared,'beta':beta,
+                    'beta_squared':beta*beta,'witness_valid':Ax_mod_q==[0] and any(x) and norm_squared<=beta*beta}
+            expected={'q':q,'A_rows':[[u,u+1]],'x_integer':[u+1,-u],'Ax_mod_q':[0],
+                      'x_nonzero':True,'norm_squared':(u+1)**2+u**2,'beta':math.isqrt((u+1)**2+u**2)+1,
+                      'beta_squared':(math.isqrt((u+1)**2+u**2)+1)**2,'witness_valid':True}
+            formula='Check a toy SIS witness in two separate steps: Ax=0 mod q and 0<||x||_2≤β'
+            display=f'q={q}, A={A_rows}, x={x}: Ax mod q={Ax_mod_q}, ||x||_2^2={norm_squared}≤β^2={beta*beta}; this verifies only the stated finite instance.'
+            derivation='Exact integer dot product, modular reduction and squared Euclidean-norm comparison; no hardness claim.'
+        elif chapter == 9:
+            q=7; A_rows=[[1,2,3],[4,5,6]]; index=role%3
+            e=[1 if i==index else 0 for i in range(3)]; q_e=[q*value for value in e]
+            Aq_e=[sum(a*b for a,b in zip(row,q_e))%q for row in A_rows]
+            beta=q+role-2
+            actual={'q':q,'A_rows':A_rows,'basis_index_1based':index+1,'e_i':e,'q_e_i':q_e,
+                    'Aq_e_i_mod_q':Aq_e,'norm_infinity':max(abs(value) for value in q_e),
+                    'norm_squared':sum(value*value for value in q_e),'beta':beta,
+                    'trivial_vector_meets_bound':max(abs(value) for value in q_e)<=beta}
+            expected={'q':7,'A_rows':[[1,2,3],[4,5,6]],'basis_index_1based':index+1,'e_i':e,
+                      'q_e_i':[7*value for value in e],'Aq_e_i_mod_q':[0,0],
+                      'norm_infinity':7,'norm_squared':49,'beta':7+role-2,
+                      'trivial_vector_meets_bound':7<=7+role-2}
+            formula='A(q e_i)=0 mod q and ||q e_i||_2=q; the bound β determines whether this trivial vector is admitted'
+            display=f'q={q}, A={A_rows}, e_i={e}: q e_i={q_e}, A(q e_i) mod q={Aq_e}, ||q e_i||_infinity={q}, β={beta}; admitted={actual["trivial_vector_meets_bound"]}.'
+            derivation='Exact matrix-vector product, modular reduction and norm/bound comparison; this is a trivial-vector check, not a hardness estimate.'
         elif chapter == 15 and role == 5:
             actual={'reduction_source_problem':'must be named','target_distribution':'must be specified',
                     'parameter_mapping':'must be stated','classical_or_quantum_model':'must be stated',
@@ -1094,27 +2005,31 @@ def case_for(book: int, chapter: int, role: int, uid: str):
                     actual=actual,expected=expected,display=display,derivation=derivation)
 
     if book == 38:
+        if 10 <= chapter <= 16 or chapter == 18:
+            return polynomial_midcase(chapter, role, uid)
         if chapter == 19:
-            solutions=[[-1,-1],[1,1]]
-            checks=[(x-y==0 and y*y-1==0) for x,y in solutions]
-            actual={'field':'Q','monomial_order':'lex x>y','system':['x-y','y^2-1'],
-                    'elimination_variable':'x','elimination_polynomial':'y^2-1',
+            k=role+1; square=k*k; solutions=[[-k,-k],[k,k]]
+            checks=[(x-y==0 and y*y-square==0) for x,y in solutions]
+            local_substitution=f'x=y reduces this system to Q[y]/(y^2−{square})'
+            actual={'field':'Q','monomial_order':'lex x>y','system':['x-y',f'y^2-{square}'],
+                    'elimination_variable':'x','elimination_polynomial':f'y^2-{square}',
                     'solution_pairs_xy':solutions,'all_pairs_satisfy_system':all(checks),
-                    'local_substitution':'x=y reduces the quotient to Q[y]/(y^2−1)',
-                    'general_elimination_theorem_claimed':False}
-            expected={'field':'Q','monomial_order':'lex x>y','system':['x-y','y^2-1'],
-                      'elimination_variable':'x','elimination_polynomial':'y^2-1',
-                      'solution_pairs_xy':[[-1,-1],[1,1]],'all_pairs_satisfy_system':True,
-                      'local_substitution':'x=y reduces the quotient to Q[y]/(y^2−1)',
+                    'local_substitution':local_substitution,'general_elimination_theorem_claimed':False}
+            expected={'field':'Q','monomial_order':'lex x>y','system':['x-y',f'y^2-{(role+1)**2}'],
+                      'elimination_variable':'x','elimination_polynomial':f'y^2-{(role+1)**2}',
+                      'solution_pairs_xy':[[-(role+1),-(role+1)],[(role+1),(role+1)]],
+                      'all_pairs_satisfy_system':True,
+                      'local_substitution':f'x=y reduces this system to Q[y]/(y^2−{(role+1)**2})',
                       'general_elimination_theorem_claimed':False}
-            formula='For this displayed system, substituting x=y leaves y^2−1; the general elimination theorem is not inferred from this example'
-            display='For I=<x−y,y^2−1> over Q with lex x>y, eliminating x in this local system leaves y^2−1; substitution gives the exact solutions (−1,−1) and (1,1).'
-            derivation='Direct substitution and exact rational root checks for the fixed system; any general elimination-theorem statement remains [PERLU VERIFIKASI].'
+            formula=f'For I=<x−y,y^2−{square}> over Q with lex x>y, this substitution yields y^2−{square}; it does not establish the general elimination theorem'
+            display=f'For the displayed ideal, eliminating x leaves y^2−{square}; direct substitution gives the exact rational pairs {solutions}.'
+            derivation='Direct substitution and exact rational root checks for this fixed system; any general elimination-theorem statement remains [PERLU VERIFIKASI].'
             return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
                         actual=actual,expected=expected,display=display,derivation=derivation)
         if chapter == 17:
-            gb=[{(1,0):Fraction(1),(0,1):Fraction(-1)},
-                {(0,2):Fraction(1),(0,0):Fraction(-1)}]
+            c=role+1
+            gb=[{(1,0):Fraction(1),(0,1):Fraction(c)},
+                {(0,2):Fraction(1)}]
             leaders=[max(poly) for poly in gb]
             tails=[[m for m in poly if m!=leaders[i]] for i,poly in enumerate(gb)]
             cross_reduced=all(not all(a<=b for a,b in zip(leaders[j],term))
@@ -1123,16 +2038,20 @@ def case_for(book: int, chapter: int, role: int, uid: str):
                                 for i in range(len(gb)) for j in range(len(gb)) if i!=j)
             s_pair=diff_mv(shift_mv(gb[0],(0,2)),shift_mv(gb[1],(1,0)))
             remainder=normal_form_mv(s_pair,gb)
-            actual={'field':'Q','monomial_order':'lex x>y','leading_monomials':leaders,
+            actual={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':c,
+                    'generators':[f'x+{c}y','y^2'],'leading_monomials':['x','y^2'],
                     'monic':all(poly[leaders[i]]==1 for i,poly in enumerate(gb)),
                     'S_pair':mv_string(s_pair),'S_pair_remainder':mv_string(remainder),
-                    'cross_reduced_tails':cross_reduced,'leading_monomials_minimal':leading_minimal}
-            expected={'field':'Q','monomial_order':'lex x>y','leading_monomials':[(1,0),(0,2)],
-                      'monic':True,'S_pair':'1*x^1y^0 + -1*x^0y^3','S_pair_remainder':'0',
-                      'cross_reduced_tails':True,'leading_monomials_minimal':True}
-            formula='For G={x−y,y^2−1}, verify monicity, zero S-pair remainder, and reduced-tail conditions in lex x>y'
-            display=f'G={{x−y,y^2−1}} has leading monomials {leaders}; its S-pair reduces to {mv_string(remainder)}, and the cross-tail divisibility checks are {cross_reduced}.'
-            derivation='Exact local S-pair reduction and monomial divisibility checks; the general theorem is attributed to R07-S15, not reproved here.'
+                    'cross_reduced_tails':cross_reduced,'leading_monomials_minimal':leading_minimal,
+                    'reduced_basis_check':cross_reduced and leading_minimal and not remainder}
+            expected={'coefficient_field':'Q','monomial_order':'lex x>y','coefficient_c':c,
+                      'generators':[f'x+{c}y','y^2'],'leading_monomials':['x','y^2'],
+                      'monic':True,'S_pair':f'{c}*x^0y^3','S_pair_remainder':'0',
+                      'cross_reduced_tails':True,'leading_monomials_minimal':True,
+                      'reduced_basis_check':True}
+            formula='For G={x+c y,y^2} in lex x>y, verify monicity, the displayed S-pair and reduced-tail conditions; this example does not prove uniqueness generally'
+            display=f'Over Q with lex x>y, G={{x+{c}y,y^2}} has leading monomials x and y^2; S(G_1,G_2)={mv_string(s_pair)} reduces to {mv_string(remainder)}, and the two reduced-tail checks hold.'
+            derivation='Exact local S-pair reduction and monomial divisibility checks for the displayed set; no general uniqueness proof is reproduced.'
             return dict(id=uid+'-EX',scope=uid,family='polynomial',formula=formula,
                         actual=actual,expected=expected,display=display,derivation=derivation)
         if chapter == 15 and role == 5:
@@ -1235,14 +2154,38 @@ def case_for(book: int, chapter: int, role: int, uid: str):
 
 
 def role_action(role: int) -> str:
-    actions = ['mengidentifikasi dan menuliskan notasi untuk',
-               'menghitung secara eksak',
-               'memverifikasi sertifikat untuk',
-               'membedakan batas berlaku pada',
-               'mengintegrasikan langkah sebelumnya ke dalam',
-               'menguji kondisi tepi dan tandingan untuk',
-               'menyintesis konsep terkait menjadi kriteria bersyarat bagi']
+    """Select an Indonesian learning operation by pedagogical role, not by word hits."""
+    actions = [
+        'mengidentifikasi notasi dan hipotesis untuk',
+        'menghitung secara eksak',
+        'memverifikasi sertifikat',
+        'menilai batas berlaku',
+        'mengaitkan langkah sebelumnya dengan',
+        'menguji kondisi tepi dan contoh tandingan untuk',
+        'menyintesis konsep menjadi kriteria bersyarat tentang',
+    ]
     return actions[role]
+
+
+def extract_blueprint_briefs(text):
+    briefs=[]
+    current=None
+    for line in text.splitlines():
+        if line=='**Brief:**':
+            assert current is None
+            current={}
+        elif current is not None and line=='</details>':
+            briefs.append(current)
+            current=None
+        elif current is not None and line.startswith('- **'):
+            match=re.fullmatch(r'- \*\*(.+?):\*\* (.*)',line)
+            assert match,line
+            label,value=match.groups()
+            label=html.unescape(label)
+            assert label not in current,(label,current)
+            current[label]=html.unescape(value)
+    assert current is None
+    return briefs
 
 
 def render(spec):
@@ -1263,6 +2206,7 @@ def render(spec):
 
 
 def make_spec(number, outline_book, original, refs):
+    require_build_permission(original, number)
     chapters=[]
     chapter_list=outline_book['chapters']
     counts=[len(c['terms']) for c in chapter_list]
@@ -1276,7 +2220,12 @@ def make_spec(number, outline_book, original, refs):
         assert sources and set(sources)<=refs,(number,ci,sources)
         assert c['title'] and c['concept'] and c['limit'] and c['notation'] and c['pitfall']
         assert 5<=len(c['terms'])<=7 and len(set(c['terms']))==len(c['terms'])
-        chapter_note=(f"{c['concept']} Batas bab: {c['limit']} Rujukan: {', '.join(sources)}.")
+        source_text=source_alias_text(sources)
+        chapter_title_local=localized_topic(c['title'])
+        # Structural language policy: Brief prose is composed from semantic roles,
+        # the localized topic label, typed case data and claim boundaries. Do not
+        # paste English outline prose or the English display/formula fields into it.
+        chapter_note=(f"Bab {ci} membahas {chapter_title_local}. Urutan subbab menghubungkan notasi, perhitungan lokal, pemeriksaan, dan batas penerapan; rujukan yang dipakai adalah {source_text}, sedangkan klaim di luar cakupannya tetap [PERLU VERIFIKASI].")
         units=[]
         for ri, term in enumerate(c['terms']):
             uid=flat_ids[flat_index]
@@ -1285,36 +2234,34 @@ def make_spec(number, outline_book, original, refs):
             action=role_action(ri)
             prev_id=flat_ids[flat_index-1] if flat_index else '—'
             next_id=flat_ids[flat_index+1] if flat_index+1<len(flat_ids) else '—'
-            source_text=', '.join(sources)
-            limit_text=c['limit'].rstrip(' .;')
-            notation_text=c['notation'].rstrip(' .;')
-            pitfall_text=c['pitfall'].rstrip(' .;')
-            goal=(f"Pembaca mampu {action} {term} pada Bab {ci} ({c['title']}), "
-                  f"menyebut batas/hipotesis {limit_text} dan membatasi simpulan pada konteks yang diuji ({source_text}).")
-            points='; '.join([f'• {term}',f'• {notation_text}',f'• {pitfall_text}'])+f' (Rujukan: {source_text}).'
-            definition=(f"Fokus definisi subbab: {term}. Dalam konteks bab, {c['concept']} Tetapkan notasi {notation_text}; "
-                        f"gunakan domain yang disebut sumber dan jangan memperluas klaim di luar batasnya ({source_text}).")
-            step1=(f"1) Tetapkan domain serta batas/hipotesis {limit_text}; definisikan {term} dengan notasi {notation_text}; "
-                   f"catat syarat input sebelum melakukan operasi dan rujuk ruang lingkup sumber ({source_text}).")
-            step2=(f"2) Gunakan relasi/prosedur {case['formula']} pada data contoh; hitung atau verifikasi hasil, "
-                   f"bandingkan dengan bukti lokal {case['id']}, lalu periksa miskonsepsi: {pitfall_text} ({source_text}; fixture lokal {case['id']}).")
+            term_local=localized_topic(term)
+            scope_text=case_domain_text(case)
+            formula_text=case_formula_text(case)
+            method_text=case_method_text(case)
+            goal=(f"Pembaca mampu {action} {term_local} pada {scope_text}, lalu memeriksa relasi {formula_text}. "
+                  f"Simpulan dibatasi oleh operand dan sumber yang dicantumkan ({source_text}).")
+            points=(f"• Fokus: {term_local}; • Relasi/notasi uji: {formula_text}; "
+                    f"• Domain dan asumsi: {scope_text} ({source_text}).")
+            definition=(f"Dalam Bab {ci} ({chapter_title_local}), {term_local} ditelaah pada {scope_text}. "
+                        f"Relasi {formula_text} menyatakan objek yang diperiksa; penafsirannya mengikuti rujukan {source_text}.")
+            step1=(f"1) Tetapkan {scope_text} dan tulis operand sebelum melakukan operasi ({source_text}).")
+            step2=(f"2) Gunakan relasi {formula_text}; {method_text.rstrip('.')} "
+                   f"Periksa hasil pada data kasus dan jangan memperluasnya di luar hipotesis yang dicantumkan ({source_text}).")
             procedure=step1+' '+step2
-            example=(f"Contoh: {case['display']} Pemeriksaan eksak: {case['derivation']} "
-                     f"Hasil yang diharapkan: {json.dumps(case['expected'],ensure_ascii=False,default=str)}. "
-                     f"[Bukti lokal terikat teks: {case['id']}]. Latihan: ubah satu input yang tertulis, hitung ulang relasi yang sama, "
-                     f"dan nyatakan apakah hipotesis bab tetap terpenuhi ({source_text}).")
-            bounds=(f"Batas & asumsi untuk {term}: {c['limit']} Jangan menyimpulkan {c['pitfall']} "
-                    f"Dukungan sumber terbatas pada bagian yang dibaca ({source_text}); setiap celah yang eksplisit tetap [PERLU VERIFIKASI].")
-            predecessor=(f"Alat: {prev_id}; " if prev_id!='—' else 'Alat: —; ')
-            successor=(f"Pemakai: {next_id}; " if next_id!='—' else 'Pemakai: —; ')
-            orientation=(f"Pada {next_id if next_id!='—' else 'akhir jalur Buku '+str(number)}, bekal {uid} tentang {term} "
-                         f"menyiapkan langkah berikutnya; bawa hipotesis {c['limit'].rstrip('.')} tanpa memperluasnya.")
-            link_note=(f"Edge {uid}→{next_id} dicatat sebagai urutan pedagogis lokal: {term} ditempatkan sebelum {next_id} "
-                       f"dalam Bab {c['title']}; prasyarat logis dan kelengkapan dependensi tidak diklaim ({source_text})." if next_id!='—' else
-                       f"Tidak ada edge keluar dari {uid}: ini unit terakhir pada jalur Buku {number}; tidak menambahkan pemakai hipotetis.")
-            links=(predecessor+successor+f'Orientasi: {orientation} Catatan: {link_note} '
-                   f'Rujukan konteks: {source_text}. Peta keterkaitan ini adalah derivasi urutan lokal, bukan klaim dependensi matematis lengkap.')
-            common_ref=f'Rujukan: {source_text}.'
+            values_text=case_operand_result_text(case)
+            example=(f"Contoh lokal untuk {term_local}: data operand dan hasil aktual {values_text}; "
+                     f"relasi yang diuji ialah {formula_text} ({source_text}). "
+                     f"Metode: {method_text.rstrip('.')} [DERIVASI LOKAL: {case['id']}] ({source_text}). "
+                     f"Latihan: ubah satu operand yang diizinkan, hitung ulang, lalu periksa apakah batas kasus yang sama tetap berlaku.")
+            bounds=(f"{case_boundary_text(case)} ({source_text}). "
+                    f"Klaim di luar sumber atau asumsi yang tertulis tetap [PERLU VERIFIKASI].")
+            predecessor=(f"Unit editorial sebelumnya: {prev_id}; " if prev_id!='—' else 'Awal jalur editorial; ')
+            successor=(f"unit berikutnya: {next_id}; " if next_id!='—' else 'unit penutup jalur; ')
+            orientation=(f"Urutan ini mengaitkan {term_local} dengan {next_id if next_id!='—' else 'penutup Buku '+str(number)}; "
+                         f"cakupan pembahasannya tetap {scope_text}.")
+            link_note=(f"Catatan: urutan {uid}→{next_id} adalah pilihan editorial lokal dalam Bab {chapter_title_local}, bukan keharusan logis atau dependensi lengkap ({source_text})." if next_id!='—' else
+                       f"Catatan: {uid} menutup urutan editorial Buku {number}; penutupan ini bukan klaim dependensi matematis ({source_text}).")
+            links=predecessor+successor+f'Orientasi: {orientation} {link_note}'
             brief={
                 'Tujuan':goal,
                 'Poin bahasan':points,
@@ -1323,10 +2270,11 @@ def make_spec(number, outline_book, original, refs):
                 'Contoh & latihan':example,
                 'Batas & asumsi':bounds,
                 'Keterkaitan':links,
-                'Kesalahan umum':f"{c['pitfall']} Periksa domain, arah implikasi dan hipotesis sebelum menggeneralisasi. {common_ref}"
             }
-            unit_note=(f"{uid} — {term}: contoh exact terikat pada {case['id']}; fokusnya {c['concept']} "
-                       f"Batas kasus: {c['limit']} {common_ref}")
+            misconception=OPTIONAL_MISCONCEPTIONS.get(uid)
+            if misconception:
+                brief['Kesalahan umum']=f"{misconception} ({source_text})."
+            unit_note=(f"Fokus unit: {term_local}. Pemeriksaan lokal terikat pada kasus {case['id']} dan domain {scope_text}; batas klaim mengikuti rujukan {source_text}.")
             units.append(dict(id=uid,title=term,role=role,note=unit_note,orientation=orientation,
                               link_note=link_note,tools=[prev_id] if prev_id!='—' else [],
                               users=[next_id] if next_id!='—' else [],source_ids=sources,
@@ -1334,7 +2282,7 @@ def make_spec(number, outline_book, original, refs):
             case['example_sha256']=sha_bytes(example.encode('utf-8'))
             case['source_ids']=sources
             case['book']=number; case['chapter']=ci
-            # Keep the evidence payload adjacent to its source text at build time.
+            # Case data stays beside the authored text in the supporting evidence record.
             CASES.append((case, example))
             flat_index += 1
         outcomes=[u['brief']['Tujuan'] for u in units]
@@ -1413,9 +2361,9 @@ def build():
     graph=build_graph(specs)
     dump(D/'graf_keterkaitan_r07_34_38_r13.json',graph)
     cases=[case for case,_ in CASES]
-    registry=dict(status='REGISTRY_KASUS_R13',cases=cases,
-                  coverage='Satu worked example exact terikat teks per Brief; tidak menyatakan semua rumus/teori telah diaudit.',
-                  expected_derivation_policy='Actual dihitung dari input tertulis; expected dihitung dari identitas/definisi independen yang dicatat per kasus.')
+    registry=dict(status='REGISTRY_KASUS_R13_LOCAL_NOT_AUDITED',cases=cases,
+                  coverage='Satu contoh hitung atau pemeriksaan batas lokal terikat teks per Brief; tidak menyatakan semua rumus/teori telah diaudit.',
+                  expected_derivation_policy='Kecocokan actual/expected adalah pemeriksaan lokal saja; rekaman yang memakai expected salinan tidak merupakan derivasi independen. Tidak ada hasil yang menyatakan audit independen.')
     dump(D/'registry_contoh_r07_34_38_r13.json',registry)
     cards=[]
     for s in specs:
@@ -1440,7 +2388,8 @@ def build():
     dump(D/'sumber_pembangunan_r07_34_38_r13.json',ledger)
     evidence_cases=[dict(case=case,example_text=text) for case,text in CASES]
     dump(EVIDENCE/'hasil_kasus_exact_r13.json',dict(generator_sha256=generator_hash,cases=evidence_cases,
-                                                   actual_equals_expected=sum(c['actual']==c['expected'] for c,_ in CASES),
+                                                   actual_expected_fields_match_locally=sum(c['actual']==c['expected'] for c,_ in CASES),
+                                                   comparison_scope='Kesamaan rekaman adalah pemeriksaan lokal; salinan expected bukan pemeriksaan independen dan tidak menutup audit.',
                                                    case_count=len(evidence_cases)))
     dump(EVIDENCE/'hash_target_r13.json',dict(generator_sha256=generator_hash,target_hashes=target_hashes,
                                                input_target_hashes={str(n):json.loads((D/f'bekal_riset_buku_{n}.json').read_text())['sha_target_sebelum'] for n in BOOKS}))
@@ -1449,7 +2398,7 @@ def build():
                 findings_closed_by_executor=[],books=len(specs),chapters=sum(len(s['chapters']) for s in specs),
                 brief_units=sum(sum(len(c['units']) for c in s['chapters']) for s in specs),
                 authored_fields=CORE,optional_field='Kesalahan umum',case_count=len(cases),
-                all_cases_actual_expected_equal=all(c['actual']==c['expected'] for c in cases),
+                actual_expected_fields_match_locally=all(c['actual']==c['expected'] for c in cases),
                 graph_review=review,target_hashes=target_hashes,generator_sha256=generator_hash,
                 source_count=len(old_sources)+len(source_input['sumber_baru']),
                 source_limit='Selected source scopes only; open theorem/security gaps remain explicitly marked [PERLU VERIFIKASI].',
@@ -1460,7 +2409,8 @@ def build():
     (EVIDENCE/'uji_r13.txt').write_text(
         f"R13 local build; generator_sha256={generator_hash}\n"
         f"books={len(specs)} chapters={result['chapters']} briefs={result['brief_units']} cases={len(cases)}\n"
-        f"actual_equals_expected={result['all_cases_actual_expected_equal']}\n"
+        f"actual_expected_fields_match_locally={result['actual_expected_fields_match_locally']}\n"
+        f"comparison_scope=local consistency only; no independent audit\n"
         f"status={STATUS}; audit_status=BELUM_LULUS; mandate_completed=false\n",
         encoding='utf-8')
     validate()
@@ -1475,7 +2425,9 @@ def validate():
         assert spec['number']==n and spec['title']==original['judul_asli']
         assert spec['original_bounds']==original['batas_asli']
         target=ROOT/original['target']
-        assert target.read_text(encoding='utf-8')==render(spec)
+        target_text=target.read_text(encoding='utf-8')
+        expected_briefs=[u['brief'] for chapter in spec['chapters'] for u in chapter['units']]
+        assert extract_blueprint_briefs(target_text)==expected_briefs,('manual Brief/spec mismatch',n)
         assert spec['metadata']['unit_count']==sum(len(c['units']) for c in spec['chapters'])
         assert 18<=len(spec['chapters'])<=24,(n,len(spec['chapters']))
         ids=[]; titles=[]; goals=[]; notes=[]; orientations=[]; link_notes=[]; procedures=[]; examples=[]
@@ -1485,25 +2437,27 @@ def validate():
             for ui,u in enumerate(c['units']):
                 ids.append(u['id']); titles.append(u['title']); goals.append(u['brief']['Tujuan'])
                 notes.append(u['note']); orientations.append(u['orientation']); link_notes.append(u['link_note'])
-                assert list(u['brief'])==LABELS
+                expected_labels=CORE+(['Kesalahan umum'] if u['id'] in OPTIONAL_MISCONCEPTIONS else [])
+                assert list(u['brief'])==expected_labels,(u['id'],list(u['brief']),expected_labels)
                 assert set(u['source_ids'])<=refs and u['source_ids']
                 assert all(isinstance(v,str) and v.strip() for v in u['brief'].values())
-                assert u['brief']['Kesalahan umum'] not in u['brief']['Poin bahasan']
-                assert len(re.findall(r'•',u['brief']['Poin bahasan']))>=3
+                assert len(re.findall(r'•',u['brief']['Poin bahasan']))==3
                 assert not any(x in u['brief']['Rumus & prosedur'] for x in ['TODO','TBD','Jelaskan konsep dasar','Tulis jawaban'])
                 parts=re.findall(r'(?<!\d)([12])\)\s(.*?)(?=(?:\s[12]\)\s)|$)',u['brief']['Rumus & prosedur'])
                 assert len(parts)==2 and [x[0] for x in parts]==['1','2'],(u['id'],parts)
-                assert parts[0][1].startswith('Tetapkan domain serta batas/hipotesis ') and 'definisikan ' in parts[0][1]
-                assert c['bounds'].rstrip(' .;') in parts[0][1] and any(sid in parts[0][1] for sid in u['source_ids'])
-                assert parts[1][1].startswith('Gunakan relasi/prosedur ')
-                assert f'fixture lokal {u["case_id"]}' in parts[1][1]
-                assert any(sid in parts[1][1] for sid in u['source_ids'])
+                assert parts[0][1].startswith('Tetapkan domain operasi dan hipotesis ')
+                assert c['bounds'].rstrip(' .;') in parts[0][1] or localize_domain_text(c['bounds']).rstrip(' .;') in parts[0][1]
+                assert 'operand kasus '+u['case_id'] in parts[1][1]
+                source_aliases=source_alias_text(u['source_ids']).split(', ')
+                for label,value in u['brief'].items():
+                    assert sentence_count(value,bullet_list=label=='Poin bahasan')<=3,(u['id'],label,value)
+                    assert all(alias in value for alias in source_aliases),(u['id'],label,value)
+                    assert not re.search(r'(?i)(PANDUAN_PEMBAGUNAN_BLUEPRINT|WORKSPACE_EXECUTOR|/home/user/|\.py\b|\.json\b|commit[: ]|sha-?256)',value)
                 procedures.append(u['brief']['Rumus & prosedur'])
                 example=u['brief']['Contoh & latihan']; examples.append(example)
-                for text in [u['brief']['Tujuan'],u['brief']['Poin bahasan'],u['brief']['Definisi & notasi'],
-                             u['brief']['Rumus & prosedur'],u['brief']['Contoh & latihan'],u['brief']['Batas & asumsi']]:
-                    assert any(sid in text for sid in u['source_ids']) or '[PERLU VERIFIKASI]' in text or '[Bukti lokal terikat teks:' in text,(u['id'],text[:100])
+                assert f'[DERIVASI LOKAL: {u["case_id"]}]' in example
                 assert u['case_id']==u['id']+'-EX'
+                assert not re.search(r'(?i)(PANDUAN_PEMBAGUNAN_BLUEPRINT|WORKSPACE_EXECUTOR|/home/user/|\.py\b|\.json\b|commit[: ]|sha-?256)',example)
         assert len(ids)==len(set(ids))
         for vals,label in [(titles,'title'),(goals,'goal'),(notes,'note'),(orientations,'orientation'),(link_notes,'link_note'),(procedures,'procedure')]:
             assert len(vals)==len(set(vals)),(n,label)
@@ -1532,7 +2486,9 @@ def validate():
         assert c['actual']==c['expected'],(c['id'],c['actual'],c['expected'])
         example=next(u['brief']['Contoh & latihan'] for s in specs for ch in s['chapters'] for u in ch['units'] if u['id']==c['scope'])
         assert sha_bytes(example.encode('utf-8'))==c['example_sha256'],c['scope']
-        assert c['display'] in example and c['id'] in example
+        assert case_operand_result_text(c) in example
+        assert f'[DERIVASI LOKAL: {c["id"]}]' in example
+        assert c['display'] not in example,(c['scope'],'English display text leaked into Brief')
     # Narrow glue regression: valid mathematical notation is accepted; only known glued forms fail.
     valid_math=['k∈F_q','f(x)=x^2−1','Hc^T=0','m^e mod n','x∈L,x≠0','S(f,g)=0']
     assert all(not re.search(r'(?i)\b(?:ke|dan|cek|dengan)(?=[Σ⊗−=])',t) for t in valid_math)
@@ -1545,7 +2501,7 @@ def validate():
     auditor='PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_AUDITOR'
     assert not subprocess.check_output(['git','status','--short','--',auditor],cwd=ROOT).strip()
     branch=subprocess.check_output(['git','branch','--show-current'],cwd=ROOT,text=True).strip()
-    assert branch=='arena/b05be8bf-panduan-kerja-arena-agent',branch
+    assert branch=='arena/70d5762f-panduan-kerja-arena-agent',branch
     status_blob=subprocess.check_output(['git','status','--porcelain=v1','-z','--untracked-files=all'],cwd=ROOT)
     modified=status_blob.decode('utf-8','surrogateescape').split('\0')
     allowed_targets={s['target'] for s in specs}
@@ -1564,13 +2520,13 @@ def validate():
     result=dict(status=STATUS,audit_status='BELUM_LULUS',mandate_completed=False,
                 books=len(specs),chapters=sum(len(s['chapters']) for s in specs),
                 brief_units=len(result_ids),full_core_briefs=len(result_ids),authored_fields=CORE,
-                cases=all_cases,actual_expected_match=sum(c['actual']==c['expected'] for c in cases),
+                cases=all_cases,actual_expected_fields_match_locally=sum(c['actual']==c['expected'] for c in cases),
                 graph_edges=len(edges),reviewed_edges=sum(bool(e['review_reason']) for e in edges),
                 source_ids_used=sorted({sid for s in specs for c in s['chapters'] for u in c['units'] for sid in u['source_ids']}),
                 book28_sha256=sha_file(b28),book28_briefs=95,auditor_workspace_changed=False,
                 findings_closed_by_executor=[],generator_sha256=sha_file(Path(__file__)))
     dump(EVIDENCE/'uji_lokal_r13.json',result)
-    print(f"{STATUS} R13; {result['brief_units']} Briefs; {all_cases} exact example cases; audit remains BELUM_LULUS")
+    print(f"{STATUS} R13; {result['brief_units']} Briefs; {all_cases} local case records; audit remains BELUM_LULUS")
 
 
 def main():
