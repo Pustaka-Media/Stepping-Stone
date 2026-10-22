@@ -5,7 +5,7 @@
 - **Identitas Baseline Terkunci:** `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/02. Kalkulus Integral/Blueprint Buku 12.md` (`SHA256: ee600957e5b557dbce9d1bf6a2e8d2b13cd865ae2839702484d75c74a3b296df`, `118` baris, **`16` bab kerangka luar**, `0` subbab).
 - **Temuan Kepatuhan Kritis:** Draf lama hanya memiliki **`16` bab**, melanggar batas bawah wajib **Pasal 8 Master Spec (`18–24` bab per buku)**. Melalui riset sumber primer, buku ini dimekarkan secara organik tanpa pengisi (*zero filler*) menjadi **`19 bab` (`110 subbab`)** dengan melengkapi tiga pilar teoretis dan aplikatif yang memang absen pada draf lama.
 - **Apa yang Dipertahankan dari Draf Lama:**
-  - Klasifikasi tajam **Tipe I** (batas tak hingga: $[a,\infty), (-\infty,b], (-\infty,\infty)$) dan **Tipe II** (singularitas ujung kiri, ujung kanan, dan titik interior), uji perbandingan langsung, uji perbandingan limit, konvergensi mutlak vs bersyarat, fungsi Gamma Euler $\Gamma(s)$, serta bab transisi menuju uji integral deret tak hingga (`Buku 15`) dan domain konvergensi transformasi Laplace (`Buku 36`).
+  - Klasifikasi tajam **Tipe I** (batas tak hingga: $[a,\infty), (-\infty,b], (-\infty,\infty)$) dan **Tipe II** (singularitas ujung kiri, ujung kanan, dan titik interior), uji perbandingan langsung, uji perbandingan limit, konvergensi mutlak vs bersyarat, fungsi Gamma Euler $\Gamma(s)$, serta bab transisi menuju uji integral deret tak hingga (`Buku 30`) dan domain konvergensi transformasi Laplace (`Buku 36`).
 - **Perbaikan Struktural dari Draf Lama (`16 bab` $\to$ **`19 bab, 110 subbab`**):**
   1. **Bab Simetri Cermin Eksponen-$p$ dan Keluarga Logaritmik Bertrand:** Mengontraskan secara berdampingan mengapa $\int_1^\infty x^{-p}\,dx$ konvergen untuk **$p > 1$**, sedangkan $\int_0^1 x^{-p}\,dx$ konvergen untuk **$p < 1$** (serta mengapa $p = 1$ gagal di **kedua rezim sekaligus**!), dilanjutkan keluarga Bertrand $\int_e^\infty \frac{dx}{x (\ln x)^q}$.
   2. **Bab Integral Tak Wajar Campuran (Tipe I + Tipe II Sekaligus) dan Pemecahan Multi-Singularitas:** Memformalkan kewajiban memecah integral di titik interior aman dengan masing-masing limit merdeka — dicontohkan langsung oleh permata `MIT 18.01 Lec 35`: $\int_0^\infty \frac{dx}{\sqrt{x^3+1}}$ dan $\int_0^\infty \frac{e^{-x}}{\sqrt{x}}\,dx$.
@@ -58,4 +58,4 @@
 16. **Bab 16 — Integral Gaussian, Fungsi Galat Komplemen $\operatorname{erfc}(x)$, dan Rapat Peluang Tak-Terbatas** (`6` subbab)
 17. **Bab 17 — Integral Berparameter Berdomain Tak-Hingga: Absis Konvergensi Transformasi Laplace** (`6` subbab)
 18. **Bab 18 — Penaksiran Sisa Ekor (*Tail Bound*) untuk Penghitungan Numerik Integral Tak Wajar** (`6` subbab)
-19. **Bab 19 — Sintesis Diagnostik Integral Tak Wajar dan Jembatan ke Uji Integral Deret (`Buku 15`)** (`5` subbab)
+19. **Bab 19 — Sintesis Diagnostik Integral Tak Wajar dan Jembatan ke Uji Integral Deret (`Buku 30`)** (`5` subbab)

@@ -8,7 +8,7 @@
     "jumlah_bab_lama": 16,
     "jumlah_subbab_lama": 0,
     "pertahankan": [
-      "Klasifikasi Tipe I dan Tipe II (ujung selang maupun titik interior), uji perbandingan langsung & limit, konvergensi mutlak vs bersyarat, fungsi Gamma, serta transisi menuju uji integral deret (Buku 15) dan transformasi Laplace (Buku 36)."
+      "Klasifikasi Tipe I dan Tipe II (ujung selang maupun titik interior), uji perbandingan langsung & limit, konvergensi mutlak vs bersyarat, fungsi Gamma, serta transisi menuju uji integral deret (Buku 30) dan transformasi Laplace (Buku 36)."
     ],
     "perbaiki_atau_ganti": [
       "Perbaiki pelanggaran Pasal 8 Master Spec pada draf lama (16 bab < batas minimum 18 bab) menjadi 19 bab padat substansi tanpa pengisi.",
@@ -62,7 +62,7 @@
     {"no_bab": 16, "judul_bab": "Integral Gaussian, Fungsi Galat Komplemen erfc(x), dan Rapat Peluang Tak-Terbatas", "jumlah_subbab": 6},
     {"no_bab": 17, "judul_bab": "Integral Berparameter Berdomain Tak-Hingga: Absis Konvergensi Transformasi Laplace", "jumlah_subbab": 6},
     {"no_bab": 18, "judul_bab": "Penaksiran Sisa Ekor (Tail Bound) untuk Penghitungan Numerik Integral Tak Wajar", "jumlah_subbab": 6},
-    {"no_bab": 19, "judul_bab": "Sintesis Diagnostik Integral Tak Wajar dan Jembatan ke Uji Integral Deret (Buku 15)", "jumlah_subbab": 5}
+    {"no_bab": 19, "judul_bab": "Sintesis Diagnostik Integral Tak Wajar dan Jembatan ke Uji Integral Deret (Buku 30)", "jumlah_subbab": 5}
   ],
   "total_bab": 19,
   "total_subbab": 110

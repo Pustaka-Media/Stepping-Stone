@@ -62,4 +62,4 @@
 17. **Bab 17 — Nilai Rata-Rata Berbobot $w(x)$ dan Nilai Akar Kuadrat Rata-Rata (*RMS*) Sinyal Bolak-Balik** (`6` subbab)
 18. **Bab 18 — Akumulasi Ekonomi Kontinu: Surplus Konsumen-Produsen, Aliran Kas, dan Nilai Sekarang** (`6` subbab)
 19. **Bab 19 — Pengantar Fungsi Rapat Peluang Kontinu 1D: Normalisasi, Nilai Harapan $\mu$, dan Varians $\sigma^2$** (`6` subbab)
-20. **Bab 20 — Batas Reduksi Satu Peubah dan Peta Transisi Menuju Integral Lipat Dua & Tiga (`Buku 19–25`)** (`5` subbab)
+20. **Bab 20 — Batas Reduksi Satu Peubah dan Peta Transisi Menuju Integral Lipat & Vektor (`Buku 19–28`)** (`5` subbab)

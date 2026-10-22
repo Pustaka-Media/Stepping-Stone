@@ -1,0 +1,72 @@
+{
+  "nomor_buku": 18,
+  "judul_buku": "Optimasi Multivariabel dan Pengali Lagrange",
+  "rumpun": "03. Kalkulus Multivariabel",
+  "target_pembaca": "Mahasiswa matematika, ekonomi mikro/ekonometrika, riset operasi, teknik industri/mesin, statistika, dan ilmu komputer yang menuntut penguasaan penuh atas optimasi tak-terkendala, regresi kuadrat terkecil, optimasi kompak, dan Metode Pengali Lagrange.",
+  "audit_draf_lama": {
+    "sha256_baseline": "78e5a062d3e249f8d61e3602aa8617725b412f8cd4236c2e9624e5571809d058",
+    "jumlah_bab_lama": 20,
+    "jumlah_subbab_lama": 0,
+    "pertahankan": [
+      "Struktur 20 bab yang menuntaskan titik kritis tak-terkendala, uji turunan kedua Hessian, optimasi pada himpunan kompak berbatas, Pengali Lagrange satu & dua kendala, kegagalan regularitas kendala, dan pengantar metode gradien.",
+      "Penguncian batas tegas: konvergensi algoritme iteratif gradient descent dikunci di Buku 33 Bab 19."
+    ],
+    "perbaiki_atau_ganti": [
+      "Tambahkan Regresi Kuadrat Terkecil (Ordinary Least Squares) dari MIT 18.02 Supp Note LS lengkap dengan bukti definit-positif Hessian.",
+      "Pertajam Pengali Lagrange dengan empat pilar tingkat tinggi: (1) tafsir ekonomi harga bayangan lambda = df*/dc, (2) resolusi titik tancap singular nabla g = 0 via kondisi Fritz John, (3) jebakan pembagian nol (1 - lambda) pada sistem dua kendala, dan (4) optimasi kendala ketaksamaan g(x) <= c."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP3-PD-02 :: latex/textbook/clp_partial_derivs.tex (L5708-L8466)",
+    "SRC-ACV-MV-04 :: source/S_mv_deriv_optimization.ptx, source/S_mv_deriv_lagrange_mult.ptx",
+    "SRC-APEX5-MV-05 :: text/12_Extrema.tex",
+    "SRC-MATHLIB4-MV-06 :: Mathlib/Analysis/Calculus/LagrangeMultipliers.lean (L1-L143)",
+    "SRC-MIT1802-MV-07 :: 1f1dc7085b5af1c44b692f037b2810f9_least_sq_intrpol.pdf (Chunks 0-1)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Regresi Kuadrat Terkecil Eksak (OLS) dan Definit-Positif Hessian",
+      "status_verifikasi": "SRC-MIT1802-MV-07 least_sq_intrpol.pdf + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Data (0,1),(1,2),(2,5),(3,6) menghasilkan sistem normal 14a + 6b = 30 dan 6a + 4b = 14 dengan det(H) = 80 > 0, garis regresi tunggal y = (9/5)x + 4/5, dan residu minimum eksak D_min = 4/5."
+    },
+    {
+      "nama": "Teorema Sensitivitas Harga Bayangan (df*/dc = lambda) pada Alokasi Produksi",
+      "status_verifikasi": "SRC-ACV-MV-04 S_mv_deriv_lagrange_mult.ptx + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Memaksimumkan f(x,y) = x y^2 terhadap anggaran x + 2y = c menghasilkan x* = c/3, y* = c/3, lambda = c^2/9, dan f*(c) = c^3/27 sehingga df*/dc = c^2/9 = lambda identik eksak."
+    },
+    {
+      "nama": "Kegagalan Syarat Kualifikasi Kendala nabla g = 0 di Titik Tancap Semikubik",
+      "status_verifikasi": "SRC-MATHLIB4-MV-06 LagrangeMultipliers.lean + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Meminimumkan f(x,y) = x pada y^2 - x^3 = 0 mencapai minimum global di (0,0), namun nabla f = (1,0) != lambda(0,0) = lambda nabla g(0,0); hanya bentuk Fritz John kappa nabla f + lambda nabla g = 0 yang berlaku dengan (kappa, lambda) = (0, 1)."
+    },
+    {
+      "nama": "Jebakan Pembagian Nol (1 - lambda) pada Sistem Dua Pengali Lagrange",
+      "status_verifikasi": "SRC-CLP3-PD-02 L8210-L8330 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Meminimumkan/memaksimumkan x^2+y^2+z^2 pada x^2+y^2 = 1 dan x+y+z = 1: cabang x = y memberi maksimum global 4 + 2*sqrt(2) dan maksimum lokal 4 - 2*sqrt(2), sedangkan cabang lambda = 1 memberi dua minimum global sejati (1,0,0) dan (0,1,0) bernilai d^2 = 1."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Anatomi Masalah Optimasi Multivariabel: Ekstrem Lokal, Ekstrem Global, dan Domain Fisibel", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Titik Kritis Tak-Terkendala: Titik Stasioner nabla f = 0 dan Titik Tak-Terdiferensialkan", "jumlah_subbab": 6},
+    {"no_bab": 3, "judul_bab": "Geometri Titik Pelana (Saddle Point), Bentuk Kuadratik Biner, dan Pelengkapan Kuadrat", "jumlah_subbab": 5},
+    {"no_bab": 4, "judul_bab": "Uji Turunan Kedua Dua Peubah (D = f_xx f_yy - f_xy^2) dan Bukti Analitiknya", "jumlah_subbab": 6},
+    {"no_bab": 5, "judul_bab": "Ketika Uji Turunan Kedua Tak Menyimpulkan (D = 0): Analisis Tanda Langsung & Suku Orde Lanjut", "jumlah_subbab": 7},
+    {"no_bab": 6, "judul_bab": "Matriks Hessian n Peubah, Kriteria Minor Utama Terdepan Sylvester, dan Konveksitas Fungsi", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Regresi Kuadrat Terkecil (Ordinary Least Squares): Garis, Polinomial, dan Bidang Data Berderau", "jumlah_subbab": 6},
+    {"no_bab": 8, "judul_bab": "Teorema Nilai Ekstrem pada Himpunan Kompak dan Protokol Tiga Langkah Parametrisasi Batas", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Optimasi Global pada Domain Terbuka atau Tak-Terbatas: Kriteria Koersivitas di Tak-Hingga", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Geometri Singgungan Kurva Ketinggian dan Teorema Satu Pengali Lagrange (nabla f = lambda nabla g)", "jumlah_subbab": 7},
+    {"no_bab": 11, "judul_bab": "Strategi Aljabar Sistem Lagrange Non-Linear dan Jebakan Pembagian Peubah Bernilai Nol", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Syarat Regularitas Kendala (nabla g != 0), Titik Tancap Singular, dan Fenomena Fritz John", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Makna Fisis dan Ekonomi Pengali lambda: Harga Bayangan (Shadow Price) lambda = df*/dc", "jumlah_subbab": 5},
+    {"no_bab": 14, "judul_bab": "Optimasi dengan Dua Kendala Persamaan (nabla f = lambda nabla g + mu nabla h) di Ruang R^3", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Optimasi dengan Kendala Ketaksamaan g(x) <= c: Kandidat Interior vs Batas Aktif (Pengantar KKT)", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Perbandingan Strategi Substitusi Eliminasi Peubah vs Metode Pengali Lagrange", "jumlah_subbab": 5},
+    {"no_bab": 17, "judul_bab": "Intuisi Geometri Metode Penurunan Gradien (Steepest Descent) dan Batas Delegasi ke Buku 33 Bab 19", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Katalog Kesalahan Umum: Mengklaim Kritikus Tunggal Pasti Ekstrem Global tanpa Kompak/Konveks", "jumlah_subbab": 5},
+    {"no_bab": 19, "judul_bab": "Latihan Terpadu Lintas Topik: Geometri Minimum, Regresi Data, Alokasi Anggaran, dan Dua Kendala", "jumlah_subbab": 6},
+    {"no_bab": 20, "judul_bab": "Studi Kasus Komprehensif: Desain Bejana Tekan Biaya Minimum & Alokasi Produksi Multi-Sumber Daya", "jumlah_subbab": 6}
+  ],
+  "total_bab": 20,
+  "total_subbab": 118
+}

@@ -65,7 +65,7 @@
     {"no_bab": 17, "judul_bab": "Nilai Rata-Rata Berbobot w(x) dan Nilai Akar Kuadrat Rata-Rata (RMS) Sinyal Bolak-Balik", "jumlah_subbab": 6},
     {"no_bab": 18, "judul_bab": "Akumulasi Ekonomi Kontinu: Surplus Konsumen-Produsen, Aliran Kas, dan Nilai Sekarang", "jumlah_subbab": 6},
     {"no_bab": 19, "judul_bab": "Pengantar Fungsi Rapat Peluang Kontinu 1D: Normalisasi, Nilai Harapan mu, dan Varians sigma^2", "jumlah_subbab": 6},
-    {"no_bab": 20, "judul_bab": "Batas Reduksi Satu Peubah dan Peta Transisi Menuju Integral Lipat Dua & Tiga (Buku 19-25)", "jumlah_subbab": 5}
+    {"no_bab": 20, "judul_bab": "Batas Reduksi Satu Peubah dan Peta Transisi Menuju Integral Lipat & Vektor (Buku 19-28)", "jumlah_subbab": 5}
   ],
   "total_bab": 20,
   "total_subbab": 117
