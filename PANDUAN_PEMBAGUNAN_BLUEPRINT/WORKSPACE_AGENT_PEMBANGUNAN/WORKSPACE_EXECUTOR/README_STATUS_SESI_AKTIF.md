@@ -1,29 +1,32 @@
 # Status Sesi Aktif Executor — Branch `arena/6cbb81ed-stepping-stone`
 
-## 1. Identitas Sesi dan Rantai Riwayat Commit
+## 1. Identitas Sesi, Pemulihan Cabang, dan Sinkronisasi Penutupan Aljabar (PR #21)
 
 - **Repository:** `pusakamediaid-dotcom/Stepping-Stone`
-- **Branch sesi aktif:** `arena/6cbb81ed-stepping-stone` (`active`)
-- **Commit dasar percabangan:** `108d994b66ecd9c7ebb5d275eb0aaa417bffef75` (dari `arena/b05be8bf-panduan-kerja-arena-agent`)
-- **Commit pendahulu pembaruan panduan naskah:** `a8a6a49b68d140ef420e826227cef00201a50fff` (`README.md`)
+- **Branch sesi aktif:** `arena/6cbb81ed-stepping-stone`
+- **Catatan pemulihan Pasal 39 D.6:** Penunjuk HEAD lokal yang sempat mundur ke `108d994` akibat pembangunan ulang sandbox telah diverifikasi per blob (`1313/1313` blob identik dengan `15c1851`), dipulihkan ke `origin/arena/6cbb81ed-stepping-stone` (`15c1851`), lalu disinkronkan dengan `origin/main` (`3d5391b`, merge commit PR `#21`).
+- **Status Cabang Aljabar:** **RESMI DITUTUP OLEH OPERATOR MELALUI PR `#21`** (`3d5391b`). Seluruh berkas produksi `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/` tidak diubah lagi.
 
-## 2. Verifikasi Keberadaan `Data Hasil Riset/` pada Branch Sesi Aktif
+## 2. Aturan Wajib Operator 2026-10-23 (Mengikat — Prioritas Pasal 3 Angka 1)
 
-Folder `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/` **tersedia utuh** pada branch `arena/6cbb81ed-stepping-stone` (walaupun belum tergabung ke `main`).
+1. **DILARANG membangun (menulis) Blueprint dengan Python (`*.py`).**
+   - Setiap berkas `Blueprint Buku NN.md` wajib ditulis dan disunting langsung oleh Agent (tanpa generator Python / template string mekanis), agar substansi Bab, Subbab, Catatan, dan Brief benar-benar natural, tajam, dan siap dikembangkan menjadi naskah buku komersial untuk dijual.
+   - Instruksi eksplisit Operator ini menggantikan ketentuan lama penulisan berkas target melalui generator `blueprint_tools run`.
+2. **Python HANYA digunakan untuk pemeriksaan / validasi.**
+   - Skrip Python di `WORKSPACE_EXECUTOR/` hanya dipakai untuk memeriksa kepatuhan struktur (H1, H2 `Daftar Bab Buku NN`, keseimbangan toggle `<details>`, rentang dan variasi 18–24 Bab per buku serta 5–7 Subbab per bab, urutan 7+1 label Brief Pasal 8, larangan tabel/placeholder) serta memverifikasi kebenaran perhitungan numerik/simbolik pada contoh soal.
 
-Hasil perhitungan eksak melalui perkakas Python standar:
+## 3. Target Kerja Baru: Cabang Matematika `Calculus`
 
-- **Jumlah subfolder cabang riset:** `14` folder (`RISET_CABANG_ALJABAR`, `RISET_CABANG_ARITMATIKA`, `RISET_CABANG_CALCULUS`, `RISET_CABANG_GEOMETRI`, `RISET_CABANG_LOGIKA_MATEMATIKA`, `RISET_CABANG_MATEMATIKA_DISKRIT`, `RISET_CABANG_MATEMATIKA_KEUANGAN`, `RISET_CABANG_MATEMATIKA_TERAPAN`, `RISET_CABANG_PERSAMAAN_DIFERENSIAL`, `RISET_CABANG_PROBABILITAS`, `RISET_CABANG_STATISTIKA`, `RISET_CABANG_TEORI_BILANGAN`, `RISET_CABANG_TOPOLOGI`, `RISET_CABANG_TRIGONOMETRI`).
-- **Jumlah total berkas dalam `Data Hasil Riset/`:** `1 + 500 + (13 * 2) = 527` berkas (`1` berkas `README_RISET_PARALEL.md`, `500` berkas artefak riset dan pembangunan Aljabar R02–R07/R13, serta `2` berkas masing-masing berupa `catatan_riset_*.md` dan `data_brief_*.json` pada 13 cabang lainnya).
-
-## 3. Verifikasi Target `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/` pada Branch Sesi Aktif
-
-- **Jumlah cabang Matematika:** `14` cabang.
-- **Jumlah total berkas blueprint:** `38 + 42 + 40 + 30 + 34 + 35 + 30 + 40 + 41 + 33 + 36 + 39 + 38 + 24 = 500` berkas `Blueprint Buku NN.md`.
-- **Rincian keterisian saat ini:**
-  - `Aljabar`: `38` berkas terisi penuh (Buku 01–38).
-  - `Calculus`: `40` berkas (`4` berkas format lama Buku 01–04, `36` berkas kerangka Buku 05–40).
-  - `12` cabang lainnya: seluruhnya masih berupa kerangka judul dan batas buku (`422` berkas kerangka).
+- **Path target:** `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/` (`40` buku dalam `6` rumpun).
+- **Kondisi awal hasil pemeriksaan aktual (sebelum perubahan apa pun):**
+  - `Buku 01–04`: berisi Bab, Subbab, dan Brief format 10-komponen lama (`24, 22, 17, 17` Bab; `120, 110, 85, 85` Brief) hasil asumsi agent terdahulu.
+  - `Buku 05–40`: berisi daftar Bab dan Catatan Bab (`16–24` Bab per buku; `0` Brief) hasil asumsi agent terdahulu.
+  - Data riset awal berada di `Data Hasil Riset/RISET_CABANG_CALCULUS/` (`catatan_riset_calculus.md` dan `data_brief_calculus.json`).
+- **Prinsip pengerjaan:**
+  - Membangun ulang berlandaskan **riset materi nyata** (GitHub API / sumber tepercaya), **bukan menghapus semuanya** secara membabi buta — identitas buku, batas cakupan, dan kerangka materi yang masih tepat dievaluasi serta dipertahankan seperlunya sesuai Pasal 28.
+- **Gerbang status saat ini:**
+  - **MENUNGGU INSTRUKSI LANJUTAN OPERATOR** untuk memulai pencarian/riset materi yang akan dikembangkan ke naskah komersial.
+  - `0` berkas di `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/` diubah pada tahap ini.
 
 ## 4. Perintah Reproduksi Verifikasi
 
@@ -31,10 +34,9 @@ Jalankan dari root repository:
 
 ```bash
 python3 -c '
-from pathlib import Path
-base = Path("PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset")
-subdirs = sorted(p for p in base.iterdir() if p.is_dir())
-files = [p for p in base.rglob("*") if p.is_file()]
-print({"subdirs": len(subdirs), "files": len(files)})
+import glob, re
+files = sorted(glob.glob("BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/**/*.md", recursive=True))
+with_brief = sum("**Brief:**" in open(f, encoding="utf-8").read() for f in files)
+print({"total_calculus_md": len(files), "with_legacy_brief": with_brief, "chapter_outline_only": len(files) - with_brief})
 '
 ```
