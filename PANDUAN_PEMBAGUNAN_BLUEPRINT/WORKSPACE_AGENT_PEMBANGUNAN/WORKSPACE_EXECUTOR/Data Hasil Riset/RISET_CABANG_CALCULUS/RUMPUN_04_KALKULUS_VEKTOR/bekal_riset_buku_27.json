@@ -1,0 +1,70 @@
+{
+  "buku": "Buku 27",
+  "judul": "Teorema Stokes",
+  "rumpun": "04. Kalkulus Vektor",
+  "baseline_blueprint": {
+    "path": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/04. Kalkulus Vektor/Blueprint Buku 27.md",
+    "sha256_awal": "69edc7d2e0175e403f6cd4c63fa5086c8edfd4ac998ab18e96eb1738f69d72ac",
+    "jumlah_bab_awal": 18,
+    "status_audit": "PERBAIKI_CELAH_PRASYARAT_FLUKS_VEKTOR_DAN_PITA_MOBIUS_DI_BAB_1_4_MENJADI_21_BAB"
+  },
+  "target_struktur": {
+    "jumlah_bab": 21,
+    "jumlah_subbab": 124,
+    "sebaran_subbab_per_bab": [7, 6, 6, 6, 6, 6, 6, 7, 6, 5, 6, 6, 6, 6, 6, 5, 6, 5, 5, 6, 6]
+  },
+  "sumber_primer_terkait": ["SRC-CLP4-VF-01", "SRC-CLP4-THM-02", "SRC-ACV-VEC-03", "SRC-APEX5-VEC-04", "SRC-MIT1802-VEC-06"],
+  "batas_lintas_buku": {
+    "prasyarat_dari": ["Buku 21 (Integral Permukaan Skalar & r_u x r_v)", "Buku 23 (Curl 3D)", "Buku 24 (Sirkulasi 3D)", "Buku 26 (Teorema Green)"],
+    "dilarang_masuk_ke": ["Buku 28 (Teorema Divergensi Gauss 3D & Perbandingan Penuh Lima Teorema Dasar)"]
+  },
+  "bukti_matematika_terverifikasi": [
+    {
+      "id": "B27-MATH-01",
+      "topik": "Bukti Analitik Ketakberorientasian Pita Mobius n(0, 2*pi) = -n(0, 0) (CLP-4)",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Pada r(u, theta) = <(R + u cos(theta/2)) cos theta, (R + u cos(theta/2)) sin theta, u sin(theta/2)>, vektor r_u x r_theta di u=0 tak pernah nol namun berbalik tanda penuh R<0,0,-1> -> R<0,0,+1> saat theta berjalan 0 -> 2*pi."
+    },
+    {
+      "id": "B27-MATH-02",
+      "topik": "Verifikasi Tiga-Jalur Teorema Stokes pada Elips Miring Perpotongan Silinder x^2+y^2=1 dan Bidang x+z=2",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk F = <-y^2, x, z^2> pada kurva C berorientasi CCW dilihat dari atas, integral garis langsung oint_C F.dr, fluks curl permukaan miring, dan rumus grafik dS = <1,0,1> dx dy ketiganya menghasilkan tepat pi."
+    },
+    {
+      "id": "B27-MATH-03",
+      "topik": "Kebebasan Permukaan (Surface Independence) antara Kubah Paraboloida z = 4 - x^2 - y^2 dan Cakram Datar z = 0",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Fluks curl iint_{kubah} (nabla x F) . dS sama persis dengan fluks curl menembus cakram datar z = 0 berjari-jari 2 karena keduanya berbagi kurva batas berorientasi identik."
+    },
+    {
+      "id": "B27-MATH-04",
+      "topik": "Ekuivalensi Bentuk Integral dan Bentuk Diferensial Hukum Induksi Faraday (MIT 18.02 V15)",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk medan C^1, oint_{partial S} E.dr = -d/dt iint_S B.dS untuk setiap permukaan mulus S jika dan hanya jika nabla x E = -dB/dt di setiap titik."
+    }
+  ],
+  "rencana_bab": [
+    {"bab": 1, "judul": "Orientasi Permukaan di R^3: Dua Pilihan Medan Normal Satuan +-n, Permukaan Tertutup, dan Bukti Analitik Pita Mobius", "jumlah_subbab": 7},
+    {"bab": 2, "judul": "Integral Fluks Medan Vektor iint_S F . dS: Penurunan Fisika Laju Aliran Fluida dan Pembatalan ||r_u x r_v||", "jumlah_subbab": 6},
+    {"bab": 3, "judul": "Rumus Praktis Evaluasi Langsung Fluks pada Grafik z = g(x,y), Silinder, Bola, dan Permukaan Parametrik Umum", "jumlah_subbab": 6},
+    {"bab": 4, "judul": "Orientasi Terinduksi pada Kurva Batas partial S: Tiga Rumus Pegangan Kaidah Tangan Kanan yang Anti-Terbalik", "jumlah_subbab": 6},
+    {"bab": 5, "judul": "Pernyataan Teorema Stokes oint_{partial S} F . dr = iint_S (nabla x F) . dS dan Teorema Green sebagai Kasus Datar", "jumlah_subbab": 6},
+    {"bab": 6, "judul": "Bukti Analitik Teorema Stokes via Penarikan Balik (Pullback) Permukaan Parametrik ke Teorema Green di Domain (u,v)", "jumlah_subbab": 6},
+    {"bab": 7, "judul": "Menghitung Integral Garis Ruang 3D Rumit dengan Mengubahnya Menjadi Fluks Curl Permukaan", "jumlah_subbab": 6},
+    {"bab": 8, "judul": "Prinsip Kebebasan Permukaan (Surface Independence): Mengganti Kubah Rumit dengan Cakram Penutup Datar", "jumlah_subbab": 7},
+    {"bab": 9, "judul": "Arah Sebaliknya: Menghitung Fluks iint_S (nabla x F) . dS hanya lewat Satu Integral Garis Batas partial S", "jumlah_subbab": 6},
+    {"bab": 10, "judul": "Fluks Curl pada Permukaan Tertutup Tanpa Batas (partial S = kosong => oiint_S (nabla x F) . dS = 0)", "jumlah_subbab": 5},
+    {"bab": 11, "judul": "Permukaan Berlubang Banyak (Tabung Silinder Terbuka & Selaput Kerucut Terpancung): Transfer Sirkulasi Antar-Batas", "jumlah_subbab": 6},
+    {"bab": 12, "judul": "Definisi Intrinsik Komponen Curl (nabla x F) . n = lim_{|S|->0} (1/|S|) oint_{partial S} F . dr (Bebas Koordinat)", "jumlah_subbab": 6},
+    {"bab": 13, "judul": "Bukti Topologi 3D: Mengapa nabla x F = 0 pada Domain Simply-Connected 3D Menjamin F = nabla phi", "jumlah_subbab": 6},
+    {"bab": 14, "judul": "Rintangan Kawat Singular & Simpul Semanggi (Trefoil Knot): Hukum Ampere oint_C B . dr = mu_0 I_terkurung", "jumlah_subbab": 6},
+    {"bab": 15, "judul": "Hukum Induksi Elektromagnetik Faraday-Maxwell: Dari Eksperimen Kumparan ke nabla x E = -dB/dt", "jumlah_subbab": 6},
+    {"bab": 16, "judul": "Teorema Sirkulasi Kelvin dan Tabung Vorteks Helmholtz dalam Dinamika Fluida Ideal", "jumlah_subbab": 5},
+    {"bab": 17, "judul": "Kapan Teorema Stokes Gagal? (Permukaan Tak-Berorientasi Pita Mobius, Garis Singular Menembus S, Orientasi Terbalik)", "jumlah_subbab": 6},
+    {"bab": 18, "judul": "Katalog Kesalahan Umum: Normal Mengarah ke Bawah Padahal Batas CCW, Salah Proyeksi Bidang, dan Lupa Cek div G = 0", "jumlah_subbab": 5},
+    {"bab": 19, "judul": "Jembatan ke Buku 28: Dari Batas Permukaan 2D (partial S) Naik ke Batas Benda Pejal 3D (partial E)", "jumlah_subbab": 5},
+    {"bab": 20, "judul": "Latihan Terpadu Lintas Topik: Fluks Langsung, Stokes Dua Arah, Pergantian Permukaan, dan Hukum Ampere-Faraday", "jumlah_subbab": 6},
+    {"bab": 21, "judul": "Studi Kasus Komprehensif: Desain Generator Induksi Magnetik dan Audit Sirkulasi Cincin Vorteks Udara", "jumlah_subbab": 6}
+  ]
+}

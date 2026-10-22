@@ -1,0 +1,69 @@
+{
+  "buku": "Buku 26",
+  "judul": "Teorema Green dan Penerapannya",
+  "rumpun": "04. Kalkulus Vektor",
+  "baseline_blueprint": {
+    "path": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/04. Kalkulus Vektor/Blueprint Buku 26.md",
+    "sha256_awal": "b502afc7257733ceb107884566685587897230ec1f773c007d795d71abd741cf",
+    "jumlah_bab_awal": 20,
+    "status_audit": "PERTAHANKAN_20_BAB_PERKAYA_DOMAIN_MULTI_LUBANG_SHOELACE_DAN_IDENTITAS_GREEN"
+  },
+  "target_struktur": {
+    "jumlah_bab": 20,
+    "jumlah_subbab": 118,
+    "sebaran_subbab_per_bab": [6, 6, 6, 6, 7, 6, 5, 6, 7, 5, 6, 6, 6, 6, 6, 5, 6, 5, 6, 6]
+  },
+  "sumber_primer_terkait": ["SRC-CLP4-THM-02", "SRC-ACV-VEC-03", "SRC-APEX5-VEC-04", "SRC-MIT1802-VEC-06"],
+  "batas_lintas_buku": {
+    "prasyarat_dari": ["Buku 19 (Integral Lipat Dua Tipe I/II & Polar)", "Buku 23 (Curl 2D & Divergensi)", "Buku 24 (Sirkulasi & Fluks 2D)", "Buku 25 (Medan Konservatif)"],
+    "dilarang_masuk_ke": ["Buku 27 (Teorema Stokes pada Permukaan Melengkung 3D)", "Buku 28 (Teorema Divergensi Gauss 3D)"]
+  },
+  "bukti_matematika_terverifikasi": [
+    {
+      "id": "B26-MATH-01",
+      "topik": "Eliminasi Suku Non-Elementer via Teorema Green pada Cakram x^2 + y^2 <= R^2",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk F = <e^{sin x} - y^3, 3x y^2 + 2x + sqrt(1+y^4)> pada x^2+y^2 <= R^2 (CCW), Q_x - P_y = 2 + 6y^2 sehingga oint_C F.dr = 2*pi*R^2 + 3/2*pi*R^4 (= 32*pi untuk R=2)."
+    },
+    {
+      "id": "B26-MATH-02",
+      "topik": "Tiga Rumus Planimeter Green, Luas Astroid 3/8 pi a^2, dan Rumus Poligon Shoelace",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Luas(D) = oint_{partial D^+} x dy = -oint_{partial D^+} y dx = 1/2 oint_{partial D^+} (x dy - y dx), menurunkan luas astroid x=a cos^3 t, y=a sin^3 t sebesar 3/8 pi a^2 dan rumus Shoelace poligon."
+    },
+    {
+      "id": "B26-MATH-03",
+      "topik": "Transfer Sirkulasi Anulus Berlubang pada Kurva Tak-Beraturan Mengelilingi Titik Asal (MIT 18.02 V6)",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk kurva tertutup sederhana C^+ sembarang yang melingkupi (0,0), Teorema Green pada anulus antara C^+ dan lingkaran kecil B_eps(0,0) membuktikan oint_{C^+} (-y dx + x dy)/(x^2+y^2) = 2*pi."
+    },
+    {
+      "id": "B26-MATH-04",
+      "topik": "Identitas Pertama Green 2D & Ketunggalan Solusi Dirichlet Persamaan Laplace",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Menerapkan Bentuk Divergensi 2D pada u grad(v) memberikan iint_D (u laplacian(v) + grad(u).grad(v)) dA = oint_{partial D^+} u (dv/dn) ds; jika laplacian(w)=0 di D dan w=0 di partial D maka iint_D ||grad w||^2 dA = 0 => w = 0."
+    }
+  ],
+  "rencana_bab": [
+    {"bab": 1, "judul": "Kurva Jordan Sederhana, Daerah Terbatas, dan Konvensi Orientasi Positif Daerah di Sebelah Kiri (partial D^+)", "jumlah_subbab": 6},
+    {"bab": 2, "judul": "Pernyataan Teorema Green Bentuk Sirkulasi-Curl dan Penurunan Intuitif Petak Persegi Panjang Kecil", "jumlah_subbab": 6},
+    {"bab": 3, "judul": "Bukti Lengkap Teorema Green pada Daerah Tipe I, Tipe II, dan Dekomposisi Daerah Umum", "jumlah_subbab": 6},
+    {"bab": 4, "judul": "Mengubah Integral Garis Mustahil Menjadi Integral Lipat Dua Mudah (Eliminasi Suku Non-Elementer)", "jumlah_subbab": 6},
+    {"bab": 5, "judul": "Arah Sebaliknya: Menghitung Luas Daerah via Integral Garis (oint x dy, -oint y dx, 1/2 oint x dy - y dx)", "jumlah_subbab": 7},
+    {"bab": 6, "judul": "Mesin Planimeter Mekanik, Luas Sikloid/Astroid/Folium Descartes, dan Rumus Poligon Shoelace", "jumlah_subbab": 6},
+    {"bab": 7, "judul": "Pusat Massa (Sentroid) dan Momen Inersia Lamina Datar via Integral Garis Batas", "jumlah_subbab": 5},
+    {"bab": 8, "judul": "Teorema Green pada Daerah Berlubang (Anulus & Multi-Lubang): Mengapa Batas Dalam Berputar Searah Jarum Jam?", "jumlah_subbab": 6},
+    {"bab": 9, "judul": "Teknik Deformasi Kurva Mengelilingi Singularitas (Keyhole / Excision Trick) dan Rumus Periode sum n_i A_i", "jumlah_subbab": 7},
+    {"bab": 10, "judul": "Bukti Penutup Janji Buku 25: Mengapa Q_x = P_y pada Domain Simply-Connected Menjamin Konservatif", "jumlah_subbab": 5},
+    {"bab": 11, "judul": "Bentuk Kedua Teorema Green: Bentuk Normal-Divergensi 2D oint_{partial D^+} F . n ds = iint_D (nabla . F) dA", "jumlah_subbab": 6},
+    {"bab": 12, "judul": "Dua Wajah Satu Teorema: Membandingkan Sirkulasi Tangensial vs Fluks Normal di Bidang Datar", "jumlah_subbab": 6},
+    {"bab": 13, "judul": "Identitas Green Pertama & Kedua, Fungsi Harmonik 2D, dan Ketunggalan Solusi Persamaan Laplace", "jumlah_subbab": 6},
+    {"bab": 14, "judul": "Kapan Teorema Green Dilarang Dipakai Langsung? (Kurva Memotong Diri Sendiri, Singularitas di Dalam D, Orientasi CW)", "jumlah_subbab": 6},
+    {"bab": 15, "judul": "Strategi Memilih Arah Penggunaan Teorema Green (partial D -> D vs D -> partial D vs Penambahan Segmen Penutup)", "jumlah_subbab": 6},
+    {"bab": 16, "judul": "Katalog Kesalahan Umum: Tertukar Q_x - P_y jadi P_x - Q_y, Lupa Orientasi CW, dan Mengabaikan Titik Asal", "jumlah_subbab": 5},
+    {"bab": 17, "judul": "Jembatan ke Buku 27: Mengangkat Teorema Green dari Bidang Datar ke Permukaan Melengkung di R^3", "jumlah_subbab": 6},
+    {"bab": 18, "judul": "Jembatan ke Buku 28: Menaikkan Dimensi Bentuk Divergensi 2D Menjadi Teorema Divergensi Gauss 3D", "jumlah_subbab": 5},
+    {"bab": 19, "judul": "Latihan Terpadu Lintas Topik: Sirkulasi, Planimeter, Domain Multi-Lubang, Fluks 2D, dan Fungsi Harmonik", "jumlah_subbab": 6},
+    {"bab": 20, "judul": "Studi Kasus Komprehensif: Perhitungan Gaya Angkat Sayap Kutta-Joukowski 2D dan Audit Luas Kadastral Poligon GPS", "jumlah_subbab": 6}
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "buku": "Buku 23",
+  "judul": "Divergensi dan Curl: Definisi dan Interpretasi",
+  "rumpun": "04. Kalkulus Vektor",
+  "baseline_blueprint": {
+    "path": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/04. Kalkulus Vektor/Blueprint Buku 23.md",
+    "sha256_awal": "066ef2a7cdd1524e1f81006878e954359fe0cff0feaf593c32749ad13ff7c0f6",
+    "jumlah_bab_awal": 19,
+    "status_audit": "PERTAHANKAN_19_BAB_PERKAYA_PARADOKS_RODA_KAYUH_DAN_POTENSIAL_VEKTOR_TERA"
+  },
+  "target_struktur": {
+    "jumlah_bab": 19,
+    "jumlah_subbab": 112,
+    "sebaran_subbab_per_bab": [6, 6, 6, 6, 5, 6, 6, 7, 5, 6, 6, 7, 6, 5, 6, 6, 5, 6, 6]
+  },
+  "sumber_primer_terkait": ["SRC-CLP4-THM-02", "SRC-ACV-VEC-03", "SRC-MATHLIB4-VEC-05"],
+  "batas_lintas_buku": {
+    "prasyarat_dari": ["Buku 17 (Turunan Parsial & Clairaut)", "Buku 22 (Medan Vektor & Kerangka Koordinat)"],
+    "dilarang_masuk_ke": ["Buku 26 (Bukti Teorema Green)", "Buku 27 (Bukti Teorema Stokes)", "Buku 28 (Bukti Teorema Divergensi Gauss)", "Buku 39 (Solusi Analitik PDP Panas/Gelombang)"]
+  },
+  "bukti_matematika_terverifikasi": [
+    {
+      "id": "B23-MATH-01",
+      "topik": "Ambang Dimensi p = n pada Divergensi Medan Terpusat div(r / ||r||^p) = (n - p) / ||r||^p",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Di R^3, div(r / ||r||^p) = (3 - p) / ||r||^p, sehingga tepat pada p = 3 (hukum kuadrat terbalik Newton/Coulomb) divergensi lenyap identik di luar titik asal."
+    },
+    {
+      "id": "B23-MATH-02",
+      "topik": "Tiga Tolok Ukur Vortisitas & Paradoks Roda Kayuh",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "curl(omega x r) = 2*omega; aliran lurus bergeser F = <y^2, 0, 0> memiliki curl <0, 0, -2y> != 0; sedangkan pusaran melingkar G = <-y/(x^2+y^2), x/(x^2+y^2), 0> memiliki curl 0 di luar sumbu-z."
+    },
+    {
+      "id": "B23-MATH-03",
+      "topik": "Identitas Orde Kedua Lengkap Kalkulus Vektor",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk medan C^2 berlaku curl(grad phi) = 0, div(curl F) = 0, dan curl(curl F) = grad(div F) - laplacian(F)."
+    },
+    {
+      "id": "B23-MATH-04",
+      "topik": "Konstruksi Eksak Potensial Vektor dalam Tera A_3 = 0 (CLP-4 Theorem)",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk B = <yz, zx, xy> yang memenuhi div(B) = 0, potensial A = <1/2 x z^2 - 1/2 x y^2, -1/2 y z^2, 0> memenuhi curl(A) = B secara eksak."
+    }
+  ],
+  "rencana_bab": [
+    {"bab": 1, "judul": "Operator Simbolik Del (nabla) dan Tiga Cara Mengoperasikannya: Gradien, Divergensi, dan Curl", "jumlah_subbab": 6},
+    {"bab": 2, "judul": "Divergensi Medan Vektor (nabla . F): Definisi Komponen Kartesius dan Sifat Linearitas", "jumlah_subbab": 6},
+    {"bab": 3, "judul": "Tafsir Fisis dan Visual Divergensi: Laju Ekspansi Volume, Sumber, Serapan, dan Aliran Tak-Termampatkan", "jumlah_subbab": 6},
+    {"bab": 4, "judul": "Divergensi Keluarga Medan Radial r / ||r||^p dan Keistimewaan Hukum Kuadrat Terbalik (p = 3 di R^3)", "jumlah_subbab": 6},
+    {"bab": 5, "judul": "Aturan Perkalian Divergensi nabla . (phi F) dan nabla . (F x G)", "jumlah_subbab": 5},
+    {"bab": 6, "judul": "Curl Skalar 2D (Q_x - P_y) dan Curl Vektor 3D (nabla x F) via Determinan Kofaktor", "jumlah_subbab": 6},
+    {"bab": 7, "judul": "Tafsir Fisis Curl: Eksperimen Roda Kayuh Mikroskopis, Sumbu Putar, dan Vektor Vortisitas 2 omega", "jumlah_subbab": 6},
+    {"bab": 8, "judul": "Paradoks Visual Curl: Aliran Lurus Ber-Curl Tak-Nol vs Pusaran Melingkar Bebas-Curl (Irrotational Vortex)", "jumlah_subbab": 7},
+    {"bab": 9, "judul": "Aturan Perkalian Curl nabla x (phi F) dan Identitas Aljabar Diferensial Vektor Orde Pertama", "jumlah_subbab": 5},
+    {"bab": 10, "judul": "Dua Identitas Nol Fundamental (curl grad = 0 dan div curl = 0) serta Syarat C^2 Clairaut", "jumlah_subbab": 6},
+    {"bab": 11, "judul": "Potensial Vektor (B = nabla x A), Uji Saring nabla . B = 0, dan Konstruksi Tera A_3 = 0", "jumlah_subbab": 6},
+    {"bab": 12, "judul": "Operator Laplacian Skalar nabla^2 phi, Fungsi Harmonik, dan Identitas curl(curl F) = grad(div F) - nabla^2 F", "jumlah_subbab": 7},
+    {"bab": 13, "judul": "Divergensi, Curl, dan Laplacian dalam Koordinat Kutub, Silinder, dan Bola", "jumlah_subbab": 6},
+    {"bab": 14, "judul": "Aplikasi Fisika Divergensi: Persamaan Kontinuitas Massa/Muatan dan Deteksi Kebocoran Fluida", "jumlah_subbab": 5},
+    {"bab": 15, "judul": "Aplikasi Fisika Curl: Vortisitas Aerodinamika, Gelombang Elektromagnetik Vakum, dan Geostropik", "jumlah_subbab": 6},
+    {"bab": 16, "judul": "Katalog Kesalahan Umum: Tanda Minus Komponen j Determinan, Salah Tipe Skalar/Vektor, dan Operasi Tak Terdefinisi", "jumlah_subbab": 6},
+    {"bab": 17, "judul": "Peta Besar Menuju Teorema Integral Vektor: Bagaimana Turunan Lokal Menentukan Integral Batas", "jumlah_subbab": 5},
+    {"bab": 18, "judul": "Latihan Terpadu Lintas Topik: Identitas Del, Diagnostik Visual Plot, Potensial Vektor, dan Fungsi Harmonik", "jumlah_subbab": 6},
+    {"bab": 19, "judul": "Studi Kasus Komprehensif: Audit Kinematika Pusaran Rankine Siklon (Inti Kaku vs Ekor Bebas-Curl)", "jumlah_subbab": 6}
+  ]
+}

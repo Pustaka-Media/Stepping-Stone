@@ -1,0 +1,120 @@
+{
+  "rumpun": "04. Kalkulus Vektor",
+  "rentang_buku": "Buku 22 s.d. Buku 28 (7 Buku)",
+  "tanggal_riset": "2026-10-23",
+  "prinsip_kejujuran_sumber": "Seluruh repositori GitHub di bawah diakses pada commit SHA imutabel dan dihitung SHA-256 berkas aslinya secara langsung di memori RAM; seluruh berkas PDF MIT OCW 18.02 Part II (Vector Integral Calculus, Prof. Denis Auroux & Prof. Arthur Mattuck) diambil dari halaman resource resmi OCW dan dibaca penuh seluruh halamannya melalui fetch_page. Seluruh contoh angka dan lawan contoh diverifikasi ulang secara independen dengan Python standard library (fractions.Fraction & kuadratur Gauss-Legendre dua-jalur).",
+  "sumber_primer": [
+    {
+      "id": "SRC-CLP4-VF-01",
+      "judul": "CLP-4 Vector Calculus — Chapters 1–3: Curves, Vector Fields, and Surface Integrals",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager (University of British Columbia)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo": "arechnitzer/CLP4",
+      "commit_sha": "6743bab1648c442c4efdf06f4b05be1bfc83db72",
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp_curves.tex",
+          "lines": 3233,
+          "sha256": "9f9161ea809126e6f1ac0abebcfd4cc62a64aafba91705fb4d80807af598629f",
+          "cakupan_kunci": "Integrasi sepanjang kurva berorientasi, luncuran pada lintasan bergesekan vs konservatif, gaya sentral, dan gerak keplanetan."
+        },
+        {
+          "path": "latex/textbook/clp_vector_fields.tex",
+          "lines": 2199,
+          "sha256": "56fb26b70f33c50a42bbfd85ced3f70b149ce054f29621a1bad7e3df8395769e",
+          "cakupan_kunci": "Definisi & visualisasi medan vektor, persamaan garis alir r'(t) x v(r(t)) = 0, medan konservatif, uji saring (screening test), integral garis kerja, kebebasan lintasan, dan kekekalan energi bandul non-linear."
+        },
+        {
+          "path": "latex/textbook/clp_surface_integrals.tex",
+          "lines": 2793,
+          "sha256": "96b4a6c00908cb36bba2671ff667af0e37e7166bb5e08211eabd1c671df3376c",
+          "cakupan_kunci": "Vektor normal permukaan parametrik/grafik/implisit, tafsir fisis & evaluasi fluks medan vektor (L1956-L2538), orientasi permukaan, dan bukti analitik ketakberorientasian Pita Mobius (L2539-L2690)."
+        }
+      ]
+    },
+    {
+      "id": "SRC-CLP4-THM-02",
+      "judul": "CLP-4 Vector Calculus — Chapter 4 & Appendix: Integral Theorems and Generalized Differential Forms",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager (University of British Columbia)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo": "arechnitzer/CLP4",
+      "commit_sha": "6743bab1648c442c4efdf06f4b05be1bfc83db72",
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp_integral_theorems.tex",
+          "lines": 6821,
+          "sha256": "2c3286b2abf115dfbdeafc4c53e17c0ce0748e373ea6318e44b00ddc6f9a5064",
+          "cakupan_kunci": "Identitas vektor orde-1 & orde-2 (L121-L220), potensial vektor B = nabla x A & konstruksi tera A_3 = 0 (L820-L1050), tafsir fisis div & curl (L1178-L1849), Teorema Divergensi Gauss + persamaan panas + bukti Prinsip Apung Archimedes + persamaan Poisson (L1850-L3667), Teorema Green (L3668-L4294), Teorema Stokes & Hukum Faraday (L4295-L5689), serta rintangan topologi domain berlubang pada potensial skalar & potensial vektor (L5690-L6821)."
+        },
+        {
+          "path": "latex/textbook/clp_diff_forms.tex",
+          "lines": 1074,
+          "sha256": "e70562160d15ddae5a999a22007ff441a14859c6b5fee044081c3f0b62194871",
+          "cakupan_kunci": "Penyatuan Teorema Dasar Kalkulus, FTCLI, Green, Stokes, dan Gauss dalam bentuk int_M d omega = int_{partial M} omega."
+        }
+      ]
+    },
+    {
+      "id": "SRC-ACV-VEC-03",
+      "judul": "Active Calculus — Vector Calculus Chapter (PreTeXt Source S_Vector_*.ptx)",
+      "penulis": "Steve Schlicker, Matthew Boelkins, Mitch Keller, et al.",
+      "lisensi": "CC BY-SA 4.0",
+      "repo": "active-calculus/active-calculus-vector",
+      "commit_sha": "0efdd44923780a95ae294f6cb315d6e688029367",
+      "berkas_dibaca": [
+        {"path": "source/S_Vector_VectorFields.ptx", "lines": 692, "sha256": "373a8fc4d139e1dec9cedb8bc00beddc59bb81aad1b40c2aedb24e6646175ca9"},
+        {"path": "source/S_Vector_Div.ptx", "lines": 669, "sha256": "3bd9288892f124acc6fe96fa91465a1421e7beb7b2d3e5a1fe6bf9579a712e2d"},
+        {"path": "source/S_Vector_Curl.ptx", "lines": 1339, "sha256": "e863d092bc7d8f5cd684c8dcd63c9a41f45d733331c4fb7d45513250566913e4"},
+        {"path": "source/S_Vector_IdeaLineIntegral.ptx", "lines": 975, "sha256": "c1a72c359064d9a30ed359021b074115b93e6401a6238b94231a8e89841ea752"},
+        {"path": "source/S_Vector_ParamLineIntegrals.ptx", "lines": 641, "sha256": "c2184027e1e8c0017dc9d1a938d4565eb9b1e907d9e323d3ccde028b78186a3b"},
+        {"path": "source/S_Vector_FTCLI.ptx", "lines": 737, "sha256": "7e72a4c06b1b9919eb0917bf8dd2167a38206f01fa6c39b6b50855aa2f769cc4"},
+        {"path": "source/S_Vector_GreensTheorem.ptx", "lines": 816, "sha256": "d11ce3e38d5bb7127ce4c9f2a612063578f9cf1138cbb82caa13cae0a98903ee"},
+        {"path": "source/S_Vector_FluxIntegrals.ptx", "lines": 905, "sha256": "2e662e005f02b10ab7d18423c41a069197f0ccfb58aa3f08b566eac59c7bfacb"},
+        {"path": "source/S_Vector_StokesTheorem.ptx", "lines": 830, "sha256": "5b3fefd7c30b4cd8e1d846879d1146c42e0c6a4acc780e4f97c880fd93764851"},
+        {"path": "source/S_Vector_DivTheorem.ptx", "lines": 634, "sha256": "2babfaa71062980e3c7925bae02418507b134e4760e3e91e24bd4e113c7905e0"}
+      ]
+    },
+    {
+      "id": "SRC-APEX5-VEC-04",
+      "judul": "APEX Calculus Version 5 — Chapter 14: Vector Analysis",
+      "penulis": "Gregory Hartman, et al. (Virginia Military Institute)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo": "APEXCalculus/APEXCalculusV5",
+      "commit_sha": "ef1af9cead027b50b84c1319e2644769bf867faa",
+      "berkas_dibaca": [
+        {"path": "text/14_Vector_Fields.tex", "lines": 265, "sha256": "d37e592680fbb77d7ea8f9d596041404cd46f1658677944fce63c1e6ba5b983b"},
+        {"path": "text/14_Line_Integral_Intro.tex", "lines": 338, "sha256": "f7fb0596088e821eb3892f5123b424997b015bb6899ba2829c4c54de01b8f30e"},
+        {"path": "text/14_Line_Integral_Vector_Fields.tex", "lines": 278, "sha256": "42aca2e63810d70669ba3a3f56a62153a274e2462617d5eb3f6adf16a90ffb77"},
+        {"path": "text/14_Line_Integral_Greens_Theorem.tex", "lines": 256, "sha256": "9a7ed98e46b77b4d8812e196aeff7029f9d63cc21a6329c07107ec52d1f72b39"},
+        {"path": "text/14_Stokes_Divergence.tex", "lines": 302, "sha256": "bb4091ccaad41efe0566adeef7ff4e7569a3d807892b44b58d017cd201dd1589"}
+      ]
+    },
+    {
+      "id": "SRC-MATHLIB4-VEC-05",
+      "judul": "Lean 4 Mathlib — Formalized Divergence Theorem & Exterior Derivative on Vector Fields",
+      "penulis": "The mathlib Community",
+      "lisensi": "Apache-2.0",
+      "repo": "leanprover-community/mathlib4",
+      "commit_sha": "ce51fd207e855003b3d8fecfaf4e21c5580f2892",
+      "berkas_dibaca": [
+        {"path": "Mathlib/Analysis/BoxIntegral/DivergenceTheorem.lean", "lines": 278, "sha256": "dc3f9dfb6dd5d845fa45a0ea5983ef90737b750da7a472ce7471f139d417f747"},
+        {"path": "Mathlib/MeasureTheory/Integral/DivergenceTheorem.lean", "lines": 566, "sha256": "a13ecd9aa5b4b83b24ad203b970b981379cc457a109b873435e7e3528b3d2ef8"},
+        {"path": "Mathlib/Analysis/Calculus/DifferentialForm/Basic.lean", "lines": 266, "sha256": "22a8acd642e619da7db39fb405cc6a049bf6b72d88125bf26c00863d7e1f3cb9"},
+        {"path": "Mathlib/Analysis/Calculus/DifferentialForm/VectorField.lean", "lines": 197, "sha256": "0f9f20bc020451961154b8793e9ce8989d259645c4d29a8ad149000458841424"}
+      ]
+    },
+    {
+      "id": "SRC-MIT1802-VEC-06",
+      "judul": "MIT OCW 18.02 Multivariable Calculus (Fall 2007) — Part II: Vector Integral Calculus Notes V6, V10, V14, V15",
+      "penulis": "Prof. Denis Auroux & Prof. Arthur Mattuck (Massachusetts Institute of Technology)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "urls_dibaca": [
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/readings/supp_notes/",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/2529033104da2cabfed033efa6931d98_mult_conectd_reg.pdf",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/9afd292901a4a429e5a8eaad83a7fb6d_divergance_thm.pdf",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/7a04b732399de854f5ecfaf8cc996735_topological_ques.pdf",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/09ae8ccfce72c4883f1cedf16213f381_relation_to_phy.pdf"
+      ]
+    }
+  ]
+}
