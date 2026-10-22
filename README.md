@@ -20,7 +20,7 @@
 **Siklus 1: Produksi dan pemeriksaan mandiri**
 1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 3. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
 2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 2 bab selesai, dengan mengikuti Blueprint dan semua ketentuan panduan.
-3. Setelah 2 bab selesai, periksa keduanya menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, target panjang, format, serta larangan dalam panduan.
+3. Setelah 2 bab selesai, periksa keduanya menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
 4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, siapkan instruksi audit untuk Auditor di chat dalam satu blok kode. Cantumkan dokumen Google Docs, dua bab yang diperiksa, Blueprint rujukan, dan aspek pemeriksaan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
 
 **Siklus 2: Tindak lanjut audit**
@@ -39,7 +39,7 @@ Ulangi kedua siklus untuk setiap kelompok 2 bab. Jika bab yang tersisa kurang da
    - **Lensa 1: Kebenaran materi dan pembahasan.** Verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta dengan sumber internet yang relevan dan tepercaya. Utamakan sumber primer atau otoritatif. Cantumkan sumber yang mendukung temuan agar Executor dapat memverifikasinya.
    - **Lensa 2: Kualitas dibandingkan materi gratis di internet.** Bandingkan kedalaman, kejelasan, ketepatan, kelengkapan, contoh, dan nilai pembelajaran naskah dengan materi gratis yang relevan. Gunakan pembanding nyata dan tautan sumber. Jangan menyimpulkan naskah lebih buruk hanya berdasarkan selera atau perbedaan gaya.
    - **Lensa 3: Generik, gaya komunikasi AI, dan pengulangan.** Cari pembahasan yang dangkal atau generik, frasa meta, pola kalimat mekanis, pernyataan berulang, contoh yang berulang tanpa nilai tambah, serta pengulangan gagasan antarbagian. Sertakan lokasi dan bukti spesifik.
-   - **Lensa 4: Kesesuaian dengan Blueprint dan README.md.** Cocokkan naskah dengan metadata buku, urutan dan cakupan bab/subbab, setiap Brief, target panjang, struktur, format, serta seluruh ketentuan dan larangan dalam README.md.
+   - **Lensa 4: Kesesuaian dengan Blueprint dan README.md.** Cocokkan naskah dengan metadata buku, urutan dan cakupan bab/subbab, setiap Brief, struktur, format, serta seluruh ketentuan dan larangan dalam README.md.
 3. Bedakan kesalahan faktual yang dapat diverifikasi dari penilaian editorial. Jangan mengada-adakan masalah, sumber, kutipan, atau lokasi. Jika suatu klaim tidak dapat diverifikasi, nyatakan keterbatasan bukti secara jelas dan jangan memperlakukannya sebagai kesalahan yang sudah terbukti.
 4. Klasifikasikan setiap temuan sebagai KRITIS, TINGGI, SEDANG, atau RENDAH sesuai dampak dan urgensinya. Hindari temuan duplikat; satu akar masalah yang sama sebaiknya dilaporkan sekali dengan seluruh lokasi relevan.
 
@@ -159,7 +159,7 @@ Contoh jawaban yang benar:
 </details>
 
 <details>
-<summary><strong>F. Bahasa naskah</strong></summary>
+<summary><strong>E. Bahasa naskah</strong></summary>
 
 ID = seluruh naskah bahasa Indonesia baku.
 EN = seluruh naskah bahasa Inggris.
@@ -214,7 +214,7 @@ ___
 <summary><strong>D. EPUB</strong></summary>
 
 - EPUB reflowable, bukan fixed-layout.
-- EPUB adalah artefak, bukan master; master tetap Google Docs sesuai # 6 subbagian A.
+- EPUB adalah artefak, bukan master; master tetap Google Docs sesuai # 5 subbagian A.
 
 </details>
 
@@ -223,38 +223,7 @@ ___
 ___
 
 <details>
-<summary><h2>5. TARGET PANJANG NASKAH</h2></summary>
-
-<details>
-<summary><strong>A. Target mengikat</strong></summary>
-
-TARGET MENGIKAT: **4.800 kata per Bab.**
-
-</details>
-
-<details>
-<summary><strong>B. Target Turunan</strong></summary>
-
-Turunan untuk blueprint yang memakai 14 bab dan 5 subbab per bab (Mekanika):
-
-```
-per subbab : 960 kata
-per bab    : 4.800 kata
-per buku   : 67.200 kata   (14 bab)
-satu dokumen Google Docs = satu Buku = 67.200 kata
-```
-
-</details>
-
-<details>
-<summary><strong>C. Aturan pemenuhan</strong></summary>
-
-- 4.800 kata per bab adalah LANTAI, bukan plafon. Boleh lebih.
-- DILARANG mencapai angka itu dengan pengulangan, pengisian kosong, atau kalimat berputar. Konten berulang adalah pelanggaran KDP tingkat KRITIS.
-- Panjang tambahan harus berasal dari pemenuhan Cakupan dan Kedalaman pada Brief subbab, contoh berangka, dan pembahasan kesalahan umum.
-- Selisih di bawah 4.800 kata per bab = temuan dan wajib dilaporkan, bukan disembunyikan.
-
-</details>
+<summary><h2>5. GOOGLE DOCS</h2></summary>
 
 </details>
 
@@ -263,16 +232,7 @@ ___
 
 
 <details>
-<summary><h2>6. GOOGLE DOCS</h2></summary>
-
-</details>
-
-___
-
-
-
-<details>
-<summary><h2>7. ATURAN AMAZON KDP</h2></summary>
+<summary><h2>6. ATURAN AMAZON KDP</h2></summary>
 
 <details>
 <summary><strong>A. Kualitas Konten KDP</strong></summary>
@@ -369,7 +329,7 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 ___
 
 <details>
-<summary><h2>8. LARANGAN</h2></summary>
+<summary><h2>7. LARANGAN</h2></summary>
 
 <details>
 <summary><strong>A. Larangan naskah</strong></summary>
