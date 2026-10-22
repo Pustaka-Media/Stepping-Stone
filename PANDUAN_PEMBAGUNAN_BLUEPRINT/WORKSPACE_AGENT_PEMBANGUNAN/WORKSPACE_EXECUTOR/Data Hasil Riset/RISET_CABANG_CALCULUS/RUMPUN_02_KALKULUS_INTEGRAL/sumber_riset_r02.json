@@ -1,0 +1,172 @@
+{
+  "metadata_rumpun": {
+    "kode_rumpun": "R02",
+    "nama_rumpun": "02. Kalkulus Integral",
+    "cakupan_buku": [9, 10, 11, 12, 13, 14],
+    "tanggal_riset": "2026-10-23",
+    "cabang_git": "arena/6cbb81ed-stepping-stone",
+    "prinsip_kejujuran_riset": "Seluruh sumber primer di bawah ini diambil dan dibaca secara langsung pada sesi riset aktif melalui GitHub API (in-memory RAM tanpa mengotori luar workspace) pada commit SHA 40-heksadesimal tetap atau melalui pembacaan penuh berkas PDF kuliah MIT OCW. Setiap derivasi dan angka contoh baru diverifikasi secara independen dengan pustaka baku Python 3 dan diberi penanda eksplisit DERIVASI_LOKAL_TERVERIFIKASI_PYTHON."
+  },
+  "sumber_primer": [
+    {
+      "id_sumber": "SRC-CLP2-INT-01",
+      "judul": "CLP-2 Integral Calculus — Chapters 1 & 3 (Integration, FTC, Area, Volumes, Techniques, Numerical Integration, Improper Integrals)",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager (University of British Columbia)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo_atau_url": "https://github.com/arechnitzer/CLP2",
+      "commit_sha": "d84ac1a86f71a7cac4946c53df9ed19e32a8c28e",
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp_integral_notes.tex",
+          "sha256": "d45deb2bd653f9dd9dbc801c11112d08a50c5fc0441df0f0a8e08dede3123fe4",
+          "jumlah_baris": 11244,
+          "rentang_baris_kunci": "L1-L2620, L5618-L6025, L6854-L7120, L8800-L11244"
+        }
+      ],
+      "temuan_utama": [
+        "Konstruksi definisi integral tentu berbasis jumlah Riemann umum, contoh fungsi tak-terintegralkan Dirichlet, serta pemisahan tegas antara definisi eksistensi integral dan alat evaluasi FTC (L2426-L2560).",
+        "Taksonomi 5 kasus lengkap integrasi tan^m(x) sec^n(x) serta tiga metode kontras untuk mengintegralkan sec(x) dan sec^3(x): trik pengali (sec x + tan x), substitusi rasional u = sin x diikuti pecahan parsial 1/(1-u^2), dan rekonsiliasi ekuivalensi dua wujud logaritma (L5618-L6025).",
+        "Jebakan klasik penerapan naif FTC-2 melintasi singularitas interior pada int_{-1}^1 x^{-2} dx = -2 yang mustahil untuk integran positif, beserta uji konvergensi integral p pada [1, oo) dan (0, 1] (L10242-L10520)."
+      ],
+      "dipakai_pada_buku": [9, 10, 11, 12, 13]
+    },
+    {
+      "id_sumber": "SRC-CLP2-APP-02",
+      "judul": "CLP-2 Integral Calculus — Chapter 2 (Applications of Integration: Work, Averages, Centre of Mass, Torque)",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager (University of British Columbia)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo_atau_url": "https://github.com/arechnitzer/CLP2",
+      "commit_sha": "d84ac1a86f71a7cac4946c53df9ed19e32a8c28e",
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp_int_app_notes.tex",
+          "sha256": "1a8cf1f3c159a3e79517173c601d621bf01a50283e81e76e30c89ddb5a739f41",
+          "jumlah_baris": 3760,
+          "rentang_baris_kunci": "L26-L620, L621-L881, L882-L1650"
+        }
+      ],
+      "temuan_utama": [
+        "Penurunan hubungan kerja-energi kinetik, kerja pegas Hukum Hooke W = (1/2)k L^2, pemompaan fluida berlapis dari tangki, penarikan kabel gantung yang massanya berkurang sepanjang penarikan, dan kerja gravitasi Newton menuju kecepatan lepas (L26-L620).",
+        "Teorema Kerja dan Pusat Massa (L950-L1009): kerja total mengangkat sistem partikel atau benda kontinu bermassa total M dari konfigurasi dengan pusat massa awal z_bar ke pusat massa akhir Z_bar identik eksak dengan W = M g (Z_bar - z_bar), memberikan verifikasi silang instan untuk seluruh soal pemompaan tangki."
+      ],
+      "dipakai_pada_buku": [10, 13, 14]
+    },
+    {
+      "id_sumber": "SRC-AC-INT-03",
+      "judul": "Active Calculus Single Variable — Chapters 4, 5, and 6 (Definite Integral, Antiderivatives, Techniques, Geometry & Physics Applications, Improper Integrals)",
+      "penulis": "Matthew Boelkins (Grand Valley State University)",
+      "lisensi": "CC BY-SA 4.0",
+      "repo_atau_url": "https://github.com/active-calculus/active-calculus-single-mbx",
+      "commit_sha": "ed0b64b295f6a8ac8db79823e1e7948345750fff",
+      "berkas_dibaca": [
+        {"path": "source/sec-4-4-FTC.xml", "sha256": "be58acc3fb1e79776ddfd6483d8f481b6847f49fb8ccd4795080eb8ac70fc7e7", "jumlah_baris": 632, "rentang_baris_kunci": "L1-L632"},
+        {"path": "source/sec-5-1-antid-graphs.xml", "sha256": "36418eb6c7483d103ed47ff456b717cb9fcb07e2334c35963ae9c55b1fe9dd88", "jumlah_baris": 382, "rentang_baris_kunci": "L1-L382"},
+        {"path": "source/sec-5-2-FTC2.xml", "sha256": "aef1558cf71934ceeaa3fac4906f8d8d9c01de30a2826177dd1853b965e64b4b", "jumlah_baris": 476, "rentang_baris_kunci": "L1-L476"},
+        {"path": "source/sec-5-3-substitution.xml", "sha256": "57454b6cc7df3d2a61b15634a7a371108bb88560686fd819ffeae06af7a85c4c", "jumlah_baris": 493, "rentang_baris_kunci": "L1-L493"},
+        {"path": "source/sec-5-4-parts.xml", "sha256": "3a3f7c8d801865f433bd7affe28ea3712afba807b603daa82f82283f4813303c", "jumlah_baris": 518, "rentang_baris_kunci": "L1-L518"},
+        {"path": "source/sec-6-1-area.xml", "sha256": "4cdc7e0e60de08ed49746e5dd9512e88431efd7ea138385f0da4d85193797221", "jumlah_baris": 428, "rentang_baris_kunci": "L1-L428"},
+        {"path": "source/sec-6-2-volume.xml", "sha256": "62cbe2bc052347ad65a9cf26d15a5b2caacf84d7177cf95ae210bfaa33c25763", "jumlah_baris": 415, "rentang_baris_kunci": "L1-L415"},
+        {"path": "source/sec-6-3-mass.xml", "sha256": "e6c016659a0ea5181a95082010f229649e5dd0d0f376c6b0c183dc2ec102805f", "jumlah_baris": 470, "rentang_baris_kunci": "L1-L470"},
+        {"path": "source/sec-6-4-physics.xml", "sha256": "1c616f96946af4ec27a31d592d1a5adc31d7fe610754ce71021e15e1ccc91702", "jumlah_baris": 560, "rentang_baris_kunci": "L1-L560"},
+        {"path": "source/sec-6-5-improper.xml", "sha256": "7ec47652b982d24cf34acb001be72c85a0b1c7cfa6c8f2ce5ed56f7f26139b42", "jumlah_baris": 334, "rentang_baris_kunci": "L1-L334"}
+      ],
+      "temuan_utama": [
+        "Rekonstruksi kuantitatif dan kualitatif grafik antiturunan F dari grafik turunan f' + nilai awal tunggal F(x_0), mengaitkan titik nol/tanda f' (ekstrem) dan kemiringan f'' (kecekungan).",
+        "Pemisahan konseptual perpindahan bertanda s(b)-s(a) = int_a^b v(t) dt terhadap jarak tempuh total D = int_a^b |v(t)| dt serta Teorema Perubahan Total pada debit fluida dan laju konsumsi.",
+        "Analisis dimensi hasil kali satuan [integran] x [peubah integrasi] sebagai benang merah tunggal pemodelan irisan tipis pada massa batang tak-homogen, pusat massa, kerja, gaya hidrostatik bendungan, dan rapat peluang masa pakai komponen."
+      ],
+      "dipakai_pada_buku": [9, 10, 11, 12, 13, 14]
+    },
+    {
+      "id_sumber": "SRC-APEX5-INT-04",
+      "judul": "APEX Calculus Version 5 — Chapters 5, 6, 7, and 9 (Antiderivatives, FTC, Techniques, Solids of Revolution, Fluid Force, Parametric & Polar Calculus)",
+      "penulis": "Gregory Hartman et al. (Virginia Military Institute)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo_atau_url": "https://github.com/APEXCalculus/APEXCalculusV5",
+      "commit_sha": "ef1af9cead027b50b84c1319e2644769bf867faa",
+      "berkas_dibaca": [
+        {"path": "text/05_Antiderivatives.tex", "sha256": "e8ef8a5f69d0edc111ecd41f3581eec59ec04e31c605f784da8d9c97e168fb8e", "jumlah_baris": 279, "rentang_baris_kunci": "L1-L279"},
+        {"path": "text/05_FTC.tex", "sha256": "340ade2ebf60db3809fd26400beaebb0355e36237219924171da545c0c44290f", "jumlah_baris": 284, "rentang_baris_kunci": "L1-L284"},
+        {"path": "text/06_Int_By_Parts.tex", "sha256": "f812a5968ae9e22655303da2e2c7215beef7ab6f69684e2879aa2670f48f5af6", "jumlah_baris": 365, "rentang_baris_kunci": "L1-L365"},
+        {"path": "text/06_Trig_Sub.tex", "sha256": "5de89a4a7faf4c2a803533ccca3cad616ac8b7bb5e383e4ca1d9ba6767327170", "jumlah_baris": 250, "rentang_baris_kunci": "L1-L250"},
+        {"path": "text/06_Partial_Fractions.tex", "sha256": "116ef607250e1c9d03e9d387a77b01bb9845cf7eb45a33a511e59ab8996fb9f9", "jumlah_baris": 267, "rentang_baris_kunci": "L1-L267"},
+        {"path": "text/06_Improper_Integration.tex", "sha256": "d3d81c843d93938546ba005f4dfeb1b03bbdd4a5d230a2fbbbf248127056ca53", "jumlah_baris": 337, "rentang_baris_kunci": "L1-L337"},
+        {"path": "text/07_Disk_Washer_Method.tex", "sha256": "30877a296127894fb9c5f63bc00a3f5e0c367c46a7d397cb16e9555e9756756f", "jumlah_baris": 247, "rentang_baris_kunci": "L1-L247"},
+        {"path": "text/07_Shell_Method.tex", "sha256": "2d3d7c3f410467a72398e39006b21a5064b7412264538d2a9994a2d5a47f9d73", "jumlah_baris": 227, "rentang_baris_kunci": "L1-L227"},
+        {"path": "text/07_Fluid_Force.tex", "sha256": "f4d9d9fc509e3a2c38b94eb77f47846f404c087f479fbe29f954f914f3473aeb", "jumlah_baris": 144, "rentang_baris_kunci": "L1-L144"},
+        {"path": "text/09_Parametric_Calculus.tex", "sha256": "d79aade2f5761825c07fa1cad9424a8696fb31fb9e4329b9a5bf17badc55bd93", "jumlah_baris": 265, "rentang_baris_kunci": "L1-L265"},
+        {"path": "text/09_Polar_Intro.tex", "sha256": "c974e63d4c05bae1bd23edc0a363fa6a0a3ea9d67688403eb222ed45d60a14d3", "jumlah_baris": 400, "rentang_baris_kunci": "L1-L400"},
+        {"path": "text/09_Polar_Calculus.tex", "sha256": "e535599b4e6f5e52ede27d9933223f77dfb15a50f0682ec45b348ce457a03359", "jumlah_baris": 299, "rentang_baris_kunci": "L1-L299"}
+      ],
+      "temuan_utama": [
+        "Perlakuan lengkap kalkulus kurva parametrik: dy/dx = g'(t)/f'(t), garis singgung ganda pada titik potong diri, d^2y/dx^2 = (d/dt(dy/dx))/f'(t), panjang busur parametrik, dan luas permukaan putar parametrik (09_Parametric_Calculus.tex L1-L265).",
+        "Perlakuan lengkap kalkulus fungsi kutub: dy/dx kutub, garis singgung di kutub saat f(theta_0)=0 dan f'(theta_0)!=0, jebakan titik potong di kutub dan representasi (r, theta) vs (-r, theta + pi), luas juring (1/2) int r^2 dtheta, luas antara dua kurva kutub, panjang busur kutub, dan luas permukaan putar kutub (09_Polar_Intro.tex L367-L400, 09_Polar_Calculus.tex L1-L299).",
+        "Formulasi gaya hidrostatik pada pelat datar tercelup vertikal dengan pias horizontal bertekanan konstan P(y) = w * d(y) (07_Fluid_Force.tex L1-L144)."
+      ],
+      "dipakai_pada_buku": [9, 10, 11, 12, 13, 14]
+    },
+    {
+      "id_sumber": "SRC-MATHLIB4-INT-05",
+      "judul": "Lean 4 Mathlib — Formalized Interval Integral, Fundamental Theorem of Calculus, Integration by Parts, Integral Mean Value, and Periodic Antiderivatives",
+      "penulis": "The mathlib4 Community",
+      "lisensi": "Apache-2.0",
+      "repo_atau_url": "https://github.com/leanprover-community/mathlib4",
+      "commit_sha": "0db93bb44438a03c84317df5f033136cdd14c91f",
+      "berkas_dibaca": [
+        {
+          "path": "Mathlib/MeasureTheory/Integral/IntervalIntegral/FundThmCalculus.lean",
+          "sha256": "85ca810c4adc1236fa7d057ff48cf7ae69d2bacf1ac2413b02ba9ac530de1e0b",
+          "jumlah_baris": 1276,
+          "rentang_baris_kunci": "L656-L775, L1105-L1205"
+        },
+        {
+          "path": "Mathlib/MeasureTheory/Integral/IntervalIntegral/IntegrationByParts.lean",
+          "sha256": "16587378a176e894ee310793f3569d883bf49fe5750443e656b4adea5b15d6bf",
+          "jumlah_baris": 565,
+          "rentang_baris_kunci": "L1-L565"
+        },
+        {
+          "path": "Mathlib/MeasureTheory/Integral/MeanValue.lean",
+          "sha256": "9eafafc6c367bf8a298bba21cb4975924b21726fcb648697fe6fd4abc9a0cbb9",
+          "jumlah_baris": 246,
+          "rentang_baris_kunci": "L1-L246"
+        },
+        {
+          "path": "Mathlib/MeasureTheory/Integral/Periodic.lean",
+          "sha256": "9aea999167a463bbd43b9989cf51a5cf8e6e1cf09ec474b7bfd0c6c051a8dae5",
+          "jumlah_baris": 469,
+          "rentang_baris_kunci": "L1-L469"
+        }
+      ],
+      "temuan_utama": [
+        "Hipotesis formal minimal FTC-1 (_root_.Continuous.deriv_integral L664) dan FTC-2 (integral_eq_sub_of_hasDerivAt L1148 & integral_eq_sub_of_hasDeriv_right L1128): kekontinuan pada selang tutup uIcc a b dan keterdiferensialan di setiap titik tanpa satu pun pengecualian interior.",
+        "Syarat formal eksistensi masing-masing suku pada rumus integrasi parsial selang terbatas maupun tak-wajar (IntegrationByParts.lean), mencegah manipulasi tak-sah oo - oo.",
+        "Invariansi translasi selang penuh fungsi periodik berperiode T (int_a^{a+T} f = int_0^T f) dan dekomposisi antiturunan fungsi periodik menjadi suku drift linear ditambah fungsi periodik (Periodic.lean)."
+      ],
+      "dipakai_pada_buku": [9, 10, 11, 12, 14]
+    },
+    {
+      "id_sumber": "SRC-MIT1801-INT-06",
+      "judul": "MIT OCW 18.01 Single Variable Calculus (Fall 2006) — Unit 3 & Unit 4 Lecture Notes (Lectures 18-24, 28-32, 35)",
+      "penulis": "Prof. David Jerison (Massachusetts Institute of Technology)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo_atau_url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+      "commit_sha": "OCW_STATIC_FALL_2006_VERIFIED_CHUNKS",
+      "berkas_dibaca": [
+        {"path": "unit3_who_sept24.pdf", "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/unit3_who_sept24.pdf", "chunks_dibaca": "0..4 (5/5 penuh)"},
+        {"path": "lec28.pdf", "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/lec28.pdf", "chunks_dibaca": "0 (1/1 penuh)"},
+        {"path": "lec29.pdf", "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/lec29.pdf", "chunks_dibaca": "0 (1/1 penuh)"},
+        {"path": "lec30.pdf", "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/lec30.pdf", "chunks_dibaca": "0 (1/1 penuh)"},
+        {"path": "lec31.pdf", "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/lec31.pdf", "chunks_dibaca": "0 (1/1 penuh)"},
+        {"path": "lec32.pdf", "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/lec32.pdf", "chunks_dibaca": "0 (1/1 penuh)"},
+        {"path": "lec35.pdf", "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/lec35.pdf", "chunks_dibaca": "0..1 (2/2 penuh)"}
+      ],
+      "temuan_utama": [
+        "Bukti geometris piramida tangga 3D (1/3)n^3 < sum_{k=1}^n k^2 < (1/3)(n+1)^3, model pinjaman kontinu berbunga, fungsi integral tak-elementer (erf, Fresnel, Bessel J_0), penaksiran jumlah bilangan prima 200-digit via Li(x) tanpa antiturunan elementer, dan konstruksi deduktif ln(x) := int_1^x dt/t (unit3_who_sept24.pdf chunks 0-2).",
+        "Paradoks ketidak-invarianan skala satuan pada kawah y = x^2 (1 m vs 100 cm), energi pendidihan kawah setara ~500 batang cokelat, hukum aliran pipa laminar Poiseuille Q = (pi/2) c R^4, kontras tinggi rata-rata setengah lingkaran terhadap x (pi/4) vs terhadap busur theta (2/pi), suhu rata-rata berbobot volume (80 C vs 85 C), dan peluang radial papan panah Gaussian (unit3_who_sept24.pdf chunks 3-4).",
+        "Melengkapkan kuadrat + segitiga siku-siku (lec28.pdf), metode tutup Heaviside pada faktor linear tunggal maupun pangkat tertinggi faktor berulang (lec29.pdf), rumus reduksi IBP (lec30.pdf), Teorema Kulit Jeruk / Zona Bola Archimedes A = 2*pi*R*(b-a) (lec31.pdf), geometri kutub & jebakan r < 0 (lec32.pdf), serta peluruhan Polonium-210 dan pemecahan selang di x = 1 pada int_0^oo dx/sqrt(x^3+1) (lec35.pdf)."
+      ],
+      "dipakai_pada_buku": [9, 10, 11, 12, 13, 14]
+    }
+  ]
+}

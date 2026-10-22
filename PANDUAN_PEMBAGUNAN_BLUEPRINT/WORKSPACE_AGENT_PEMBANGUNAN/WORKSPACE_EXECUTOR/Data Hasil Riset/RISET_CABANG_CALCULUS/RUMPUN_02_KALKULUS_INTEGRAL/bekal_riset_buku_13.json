@@ -1,0 +1,73 @@
+{
+  "nomor_buku": 13,
+  "judul_buku": "Aplikasi Integral pada Luas, Volume, dan Panjang Kurva",
+  "rumpun": "02. Kalkulus Integral",
+  "target_pembaca": "Mahasiswa teknik sipil/mesin/arsitektur, fisika, matematika, grafika komputer, dan pembelajar mandiri yang ingin mahir menurunkan sendiri integral luas, volume benda pejal, panjang busur, dan luas permukaan putar pada koordinat Kartesius, Parametrik, maupun Kutub.",
+  "audit_draf_lama": {
+    "sha256_baseline": "0dccd0c0bfb14308f7e55224ad945ba034a3ca49017eba00f198a10c5b4cef87",
+    "jumlah_bab_lama": 18,
+    "jumlah_subbab_lama": 0,
+    "pertahankan": [
+      "Filosofi iris-aproksimasi-integralkan, pias vertikal vs horizontal, luas bertanda vs geometris, penampang melintang Cavalieri, cakram, cincin bersumbu geser, kulit silinder, pemilihan cakram vs kulit, panjang busur Kartesius, luas permukaan putar Frustum, serta bab Verifikasi Dimensi & Uji Kasus Batas."
+    ],
+    "perbaiki_atau_ganti": [
+      "Pulihkan secara utuh janji lintas-buku dari Buku 01, 05, dan 07 yang menunda seluruh kalkulus kurva parametrik 2D (3 bab: garis singgung/kecekungan d^2y/dx^2, luas & panjang busur sikloid/astroid, volume & luas putar parametrik) dan kalkulus koordinat kutub (3 bab: dy/dx & garis singgung di kutub, luas juring & periode telusur, jebakan perpotongan kutub & panjang busur kutub) ke Buku 13.",
+      "Tambahkan Teorema Zona Bola / Kulit Jeruk Archimedes, Paradoks Ketidak-invarianan Skala Kawah y = x^2 (1 m vs 100 cm), dan Teorema Pappus-Guldinus sebagai jembatan langsung ke Buku 14, sambil menjaga ketat bahwa integral lipat dua/tiga dan permukaan umum z = f(x,y) tetap milik Buku 19-21."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP2-INT-01 :: latex/textbook/clp_integral_notes.tex (L2621-L4499)",
+    "SRC-AC-INT-03 :: source/sec-6-1-area.xml (L1-L428) & source/sec-6-2-volume.xml (L1-L415)",
+    "SRC-APEX5-INT-04 :: text/07_Disk_Washer_Method.tex, text/07_Shell_Method.tex, text/09_Parametric_Calculus.tex, text/09_Polar_Intro.tex, text/09_Polar_Calculus.tex",
+    "SRC-MIT1801-INT-06 :: unit3_who_sept24.pdf (Chunks 2-3), lec30.pdf, lec31.pdf, lec32.pdf"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Ekuivalensi Dua Arah Cincin Horizontal vs Kulit Silinder Vertikal pada Sumbu Geser x = -1",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Daerah antara y = x^2 dan y = 2x diputar mengelilingi x = -1 menghasilkan tepat V = 16*pi/3 baik melalui cincin horizontal pi*int_0^4 ((sqrt(y)+1)^2 - (y/2+1)^2) dy maupun kulit silinder 2*pi*int_0^2 (x+1)(2x - x^2) dx."
+    },
+    {
+      "nama": "Panjang Busur Eksak Kurva Semikubik Parametrik Bertitik Tancap",
+      "status_verifikasi": "SRC-MIT1801-INT-06 lec31.pdf Ex 1 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pada x = t^2, y = t^3 untuk 0 <= t <= 1, ds = t*sqrt(4 + 9t^2) dt menghasilkan panjang busur tertutup L = (13^(3/2) - 8)/27."
+    },
+    {
+      "nama": "Invariansi Luas Zona Bola / Kulit Jeruk Archimedes",
+      "status_verifikasi": "SRC-MIT1801-INT-06 lec31.pdf Ex 3 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pada bola berjari-jari R, perkalian y = sqrt(R^2 - x^2) dengan ds = (R / sqrt(R^2 - x^2)) dx mencoret akar secara eksak sehingga S = int_a^b 2*pi*R dx = 2*pi*R*(b - a) hanya bergantung pada tebal irisan."
+    },
+    {
+      "nama": "Luas Daerah Antara Lingkaran dan Kardioida serta Keliling Penuh Kardioida",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Daerah di dalam r = 3 sin(theta) dan di luar r = 1 + sin(theta) berbatas pada [pi/6, 5*pi/6] memiliki luas eksak pi, sedangkan keliling penuh kardioida r = a(1 + cos(theta)) bernilai eksak 8a."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Prinsip Iris-Aproksimasi-Integralkan sebagai Mesin Geometri Kalkulus", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Luas Daerah di Antara Dua Kurva dengan Pias Vertikal (dx)", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Luas Daerah dengan Pias Horizontal (dy) dan Daerah Multi-Perpotongan", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Luas Bertanda vs Luas Geometris Total serta Masalah Pembagian Luas Setara", "jumlah_subbab": 6},
+    {"no_bab": 5, "judul_bab": "Volume Benda Pejal dengan Penampang Melintang Diketahui dan Prinsip Cavalieri", "jumlah_subbab": 7},
+    {"no_bab": 6, "judul_bab": "Volume Benda Putar I: Metode Cakram pada Sumbu Koordinat", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Volume Benda Putar II: Metode Cincin (Washer) untuk Daerah Berongga", "jumlah_subbab": 6},
+    {"no_bab": 8, "judul_bab": "Rotasi Mengelilingi Garis Sejajar Sumbu (y = c atau x = d) dan Geometri Jari-Jari Geser", "jumlah_subbab": 5},
+    {"no_bab": 9, "judul_bab": "Volume Benda Putar III: Metode Kulit Silinder (Cylindrical Shells)", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Strategi Pemilihan Metode Cakram-Cincin vs Kulit Silinder dan Verifikasi Dua Arah", "jumlah_subbab": 5},
+    {"no_bab": 11, "judul_bab": "Panjang Busur Kurva Kartesius y = f(x) dan x = g(y) serta Fungsi Panjang Busur s(x)", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Luas Permukaan Putar: Geometri Kerucut Terpancung (Frustum) dan Zona Bola Archimedes", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Verifikasi Dimensi, Invariansi Skala Satuan, dan Uji Kasus Batas Geometris", "jumlah_subbab": 6},
+    {"no_bab": 14, "judul_bab": "Kurva Parametrik Bidang: Orientasi Gerak, Garis Singgung, dan Kecekungan d^2y/dx^2", "jumlah_subbab": 5},
+    {"no_bab": 15, "judul_bab": "Luas Daerah dan Panjang Busur pada Kurva Parametrik (Sikloid, Astroid, Involuta)", "jumlah_subbab": 7},
+    {"no_bab": 16, "judul_bab": "Volume dan Luas Permukaan Benda Putar dari Kurva Parametrik", "jumlah_subbab": 6},
+    {"no_bab": 17, "judul_bab": "Kalkulus Diferensial dalam Koordinat Kutub: Kemiringan dy/dx dan Garis Singgung di Kutub", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Luas Juring Kutub (1/2) int r^2 d(theta) dan Kehati-hatian Periode Penelusuran Kurva", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Titik Potong Kurva Kutub (Jebakan Kutub & Representasi Ganda) dan Luas Antara Dua Kurva Kutub", "jumlah_subbab": 7},
+    {"no_bab": 20, "judul_bab": "Panjang Busur dan Luas Permukaan Putar dalam Koordinat Kutub", "jumlah_subbab": 6},
+    {"no_bab": 21, "judul_bab": "Hampiran Kuadratur Numerik untuk Integral Panjang Busur Elips dan Geometri Tak-Elementer", "jumlah_subbab": 5},
+    {"no_bab": 22, "judul_bab": "Teorema Geometri Pappus-Guldinus dan Jembatan Menuju Sentroid di Buku 14", "jumlah_subbab": 6},
+    {"no_bab": 23, "judul_bab": "Sintesis Pemodelan Geometri Integral Satu Peubah dan Peta Menuju Integral Lipat (Buku 19-21)", "jumlah_subbab": 5}
+  ],
+  "total_bab": 23,
+  "total_subbab": 135
+}

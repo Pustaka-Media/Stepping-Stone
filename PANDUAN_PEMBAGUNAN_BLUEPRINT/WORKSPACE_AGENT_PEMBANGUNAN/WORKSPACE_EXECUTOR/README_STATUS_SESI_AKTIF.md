@@ -18,4 +18,8 @@
   - Folder artefak: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_CALCULUS/RUMPUN_01_FONDASI_DAN_KALKULUS_DIFERENSIAL/`
   - Seluruh 20 berkas hasil riset (`indeks_riset_r01.md`, `sumber_riset_r01.json`, `audit_kerangka_awal_r01.md`, `catatan_riset_buku_01..08.md`, `bekal_riset_buku_01..08.json`, `hasil_validasi_riset_r01.json`) telah tervalidasi 100% oleh `validasi_riset_calculus_r01.py`.
   - Status `BLUEPRINT_PRODUKSI_EBOOK/`: **`0` perubahan** (menunggu instruksi eksplisit Operator selanjutnya).
-- **Rumpun 02 s.d. Rumpun 07 (`Buku 09` s.d. `Buku 40`):** Menunggu instruksi Operator berikutnya.
+- **Rumpun 02 (`02. Kalkulus Integral`, `Buku 09` s.d. `Buku 14`) — TAHAP RISET SELESAI 100%:**
+  - Folder artefak: `PANDUAN_PEMBAGUNAN_BLUEPRINT/WORKSPACE_AGENT_PEMBANGUNAN/WORKSPACE_EXECUTOR/Data Hasil Riset/RISET_CABANG_CALCULUS/RUMPUN_02_KALKULUS_INTEGRAL/`
+  - Seluruh 16 berkas hasil riset (`indeks_riset_r02.md`, `sumber_riset_r02.json`, `audit_kerangka_awal_r02.md`, `catatan_riset_buku_09..14.md`, `bekal_riset_buku_09..14.json`, `hasil_validasi_riset_r02.json`) telah tervalidasi 100% oleh `validasi_riset_calculus_r02.py` (`6` buku, `125` rencana bab, `730` rencana subbab, `24/24` pembuktian matematika lokal lolos).
+  - Status `BLUEPRINT_PRODUKSI_EBOOK/`: **`0` perubahan** (menunggu instruksi eksplisit Operator selanjutnya).
+- **Rumpun 03 s.d. Rumpun 06 (`Buku 15` s.d. `Buku 40`):** Menunggu instruksi Operator berikutnya.
