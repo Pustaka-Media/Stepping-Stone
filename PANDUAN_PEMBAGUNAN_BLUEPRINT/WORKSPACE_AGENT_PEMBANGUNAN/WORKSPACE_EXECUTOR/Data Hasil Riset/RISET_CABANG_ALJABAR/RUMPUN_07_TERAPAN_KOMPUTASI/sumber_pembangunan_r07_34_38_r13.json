@@ -114,5 +114,20 @@
   },
   "generator_sha256": "6b1e1d5ec8bd48149c7e4eb142df9834c9b3e60b4cf7c73dbccdd904270a521d",
   "build_phase": "R13_FULL_CORE_AUTHORING_LOCAL",
-  "source_record_count": 17
+  "source_record_count": 17,
+  "operator_authorization": {
+    "decision_maker": "Operator",
+    "choice": "full_with_research",
+    "explicit": true,
+    "scope_books": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "decision_date": null,
+    "date_status": "NOT_VERIFIED",
+    "provenance": "Explicit Operator selection recorded in the Executor ledger; scope restricted to Rumpun 07 Books 34–38."
+  }
 }

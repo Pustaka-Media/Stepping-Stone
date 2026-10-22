@@ -4,7 +4,7 @@
   "batas_asli": "Batas: algoritma atas struktur aljabar — GCD dan faktorisasi simbolik polinomial, serta basis Gröbner; teori faktorisasi polinomialnya sendiri menjadi milik Buku 05. Teori komutatif pendukungnya di Buku 24–25; implementasi perangkat lunak dan analisis numerik menjadi milik cabang Ilmu Komputer.",
   "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 38.md",
   "sha_target_sebelum": "e6d2290f5ea887c3525dfdd8b1d94a2c4e8fecf71c92f1ab9100cfda55da41ad",
-  "izin_membangun": false,
+  "izin_membangun": true,
   "topik": [
     {
       "id": "R07-B38-T01",

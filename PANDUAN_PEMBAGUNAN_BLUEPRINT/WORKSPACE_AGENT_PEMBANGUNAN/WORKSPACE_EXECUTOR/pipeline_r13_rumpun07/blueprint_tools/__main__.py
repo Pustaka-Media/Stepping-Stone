@@ -24,7 +24,24 @@ SOURCE_LEDGER = DATA / 'sumber_pembangunan_r07_34_38.json'
 TARGET_DIR = Path('BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi')
 LABELS = ['Tujuan', 'Poin bahasan', 'Definisi & notasi', 'Rumus & prosedur',
           'Contoh & latihan', 'Batas & asumsi', 'Keterkaitan']
+OPTIONAL_LABEL = 'Kesalahan umum'
+OPTIONAL_MISCONCEPTION_IDS = {
+    'B34-04B', 'B34-07D', 'B35-11E', 'B35-16D', 'B36-10E', 'B36-11D',
+    'B36-16B', 'B37-07A', 'B37-07E', 'B38-10E', 'B38-14E', 'B38-15D',
+}
 BOOKS = range(34, 39)
+
+
+def sentence_count(value: str, bullet_list: bool = False) -> int:
+    text = value.strip()
+    if bullet_list and '•' in text:
+        return text.count('•')
+    return sum(bool(re.search(r'\w', part)) for part in re.split(r'(?<=[.!?])\s+', text))
+
+
+def source_aliases(source_list: list[str]) -> list[str]:
+    ordered = sorted(source_list, key=lambda source: int(re.search(r'(\d+)$', source).group(1)))
+    return [f'S{i+1} [{source}]' for i, source in enumerate(ordered)]
 
 
 def sha_file(path: Path) -> str:
@@ -46,11 +63,32 @@ def source_ids() -> set[str]:
     return set(old_ids) | set(extra_ids)
 
 
+def require_build_permission(original: dict, number: int) -> None:
+    if original.get('izin_membangun') is not True:
+        raise PermissionError(f'BUILD_REFUSED: izin_membangun must be true for Buku {number}')
+    ledger = json.loads(SOURCE_LEDGER.read_text(encoding='utf-8'))
+    authorization = ledger.get('operator_authorization')
+    scope_books = authorization.get('scope_books') if isinstance(authorization, dict) else None
+    valid = (
+        isinstance(authorization, dict)
+        and authorization.get('decision_maker') == 'Operator'
+        and authorization.get('choice') == 'full_with_research'
+        and authorization.get('explicit') is True
+        and scope_books == [34, 35, 36, 37, 38]
+        and authorization.get('decision_date') is None
+        and authorization.get('date_status') == 'NOT_VERIFIED'
+        and number in scope_books
+    )
+    if not valid:
+        raise PermissionError('BUILD_REFUSED: Operator full_with_research authorization does not match this target')
+
+
 def check_spec(spec: dict) -> int:
     number = spec['number']
     assert number in BOOKS, 'Pipeline R13 hanya menerima Buku 34–38'
     original_path = DATA / f'bekal_riset_buku_{number}.json'
     original = json.loads(original_path.read_text(encoding='utf-8'))
+    require_build_permission(original, number)
     assert spec['title'] == original['judul_asli']
     assert spec['target'] == original['target']
     assert spec['original_bounds'] == original['batas_asli']
@@ -104,7 +142,8 @@ def check_spec(spec: dict) -> int:
             assert unit['source_ids']
             assert unit['case_id'] == unit['id']+'-EX'
             brief = unit['brief']
-            assert list(brief) in (LABELS, LABELS+['Kesalahan umum'])
+            expected_labels = LABELS + ([OPTIONAL_LABEL] if unit['id'] in OPTIONAL_MISCONCEPTION_IDS else [])
+            assert list(brief) == expected_labels, (unit['id'], list(brief), expected_labels)
             assert all(isinstance(value, str) and value.strip() for value in brief.values())
             assert all('\n' not in value for value in [unit['title'], unit['note'], *brief.values()])
             assert brief['Tujuan'] not in seen_goals
@@ -113,13 +152,16 @@ def check_spec(spec: dict) -> int:
             seen_goals.add(brief['Tujuan'])
             seen_notes.add(unit['note'])
             seen_links.add(brief['Keterkaitan'])
-            assert len(re.findall(r'•', brief['Poin bahasan'])) >= 3
+            assert len(re.findall(r'•', brief['Poin bahasan'])) == 3
             assert unit['case_id'] in brief['Contoh & latihan']
-            assert '[Bukti lokal terikat teks:' in brief['Contoh & latihan']
-            for label in LABELS:
-                value = brief[label]
-                assert any(source in value for source in unit['source_ids']) or '[PERLU VERIFIKASI]' in value or '[Bukti lokal terikat teks:' in value, (unit['id'], label)
+            local_evidence_tag = rf'\[(?:DERIVASI LOKAL|Bukti lokal terikat teks): {re.escape(unit["case_id"])}\]'
+            assert re.search(local_evidence_tag, brief['Contoh & latihan']), (unit['id'], brief['Contoh & latihan'])
+            for label, value in brief.items():
+                assert sentence_count(value, bullet_list=label == 'Poin bahasan') <= 3, (unit['id'], label, value)
+                assert all(alias in value for alias in source_aliases(unit['source_ids'])), (unit['id'], label, value)
             assert not re.search(r'(?i)\b(TODO|TBD|placeholder)\b', ' '.join(brief.values()))
+            forbidden_blueprint_metadata = r'(?i)(PANDUAN_PEMBAGUNAN_BLUEPRINT|WORKSPACE_EXECUTOR|/home/user/|\.py\b|\.json\b|commit[: ]|sha-?256)'
+            assert not re.search(forbidden_blueprint_metadata, ' '.join(brief.values()))
         outcomes=[unit['brief']['Tujuan'] for unit in chapter['units']]
         assert chapter['capaian']==outcomes
         chapter_outcomes.append(outcomes)
@@ -174,6 +216,36 @@ def check_render(text: str, spec: dict) -> None:
     assert subchapters == sum(len(c['units']) for c in spec['chapters'])
     assert subchapters == text.count('**Brief:**')
     assert not re.search(r'^\s*\|.*\|\s*$', text, re.M), 'Tabel Markdown tidak diizinkan'
+    forbidden_blueprint_metadata = r'(?i)(PANDUAN_PEMBAGUNAN_BLUEPRINT|WORKSPACE_EXECUTOR|/home/user/|\.py\b|\.json\b|commit[: ]|sha-?256)'
+    assert not re.search(forbidden_blueprint_metadata, text), 'Metadata workspace/commit tidak boleh masuk naskah Blueprint'
+
+
+def extract_briefs(text: str) -> list[dict[str, str]]:
+    briefs: list[dict[str, str]] = []
+    current: dict[str, str] | None = None
+    for line in text.splitlines():
+        if line == '**Brief:**':
+            assert current is None, 'Brief baru sebelum blok sebelumnya ditutup'
+            current = {}
+        elif current is not None and line == '</details>':
+            briefs.append(current)
+            current = None
+        elif current is not None and line.startswith('- **'):
+            match = re.fullmatch(r'- \*\*(.+?):\*\* (.*)', line)
+            assert match, f'Label Brief tidak terbaca: {line}'
+            label, value = match.groups()
+            label = html.unescape(label)
+            assert label not in current, f'Label Brief duplikat: {label}'
+            current[label] = html.unescape(value)
+    assert current is None, 'Blok Brief tidak ditutup'
+    return briefs
+
+
+def check_target_content(text: str, spec: dict) -> None:
+    check_render(text, spec)
+    expected = [unit['brief'] for chapter in spec['chapters'] for unit in chapter['units']]
+    actual = extract_briefs(text)
+    assert actual == expected, 'Brief target berbeda dari spec/manual mirror'
 
 
 def load_spec(path: Path) -> dict:
@@ -203,15 +275,15 @@ def do_run(spec_path: Path) -> None:
 def do_validate(spec_path: Path) -> None:
     spec = load_spec(spec_path)
     target = ROOT / spec['target']
-    assert target.read_text(encoding='utf-8') == render(spec), 'Target tidak sinkron dengan spec R13'
-    print(f"VALID Buku {spec['number']:02}: {len(spec['chapters'])} Bab, {check_spec(spec)} Brief")
+    check_target_content(target.read_text(encoding='utf-8'), spec)
+    print(f"VALID_LOKAL_BUKAN_AUDIT_INDEPENDEN Buku {spec['number']:02}: {len(spec['chapters'])} Bab, {check_spec(spec)} Brief")
 
 
 def do_export(spec_path: Path, target_path: Path, output_path: Path) -> None:
     spec = load_spec(spec_path)
     target = target_path if target_path.is_absolute() else ROOT / target_path
     assert target == ROOT / spec['target']
-    assert target.read_text(encoding='utf-8') == render(spec), 'Target tidak sinkron; export dihentikan'
+    check_target_content(target.read_text(encoding='utf-8'), spec)
     output_path.parent.mkdir(parents=True, exist_ok=True)
     output_path.write_text(json.dumps(spec, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     assert json.loads(output_path.read_text(encoding='utf-8')) == spec

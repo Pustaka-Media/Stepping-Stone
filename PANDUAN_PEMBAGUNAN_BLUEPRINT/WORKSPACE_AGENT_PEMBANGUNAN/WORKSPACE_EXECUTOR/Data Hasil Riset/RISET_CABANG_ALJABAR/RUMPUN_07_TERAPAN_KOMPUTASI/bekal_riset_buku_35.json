@@ -4,7 +4,7 @@
   "batas_asli": "Batas: kriptografi kunci publik — RSA dan keamanan yang bertumpu pada faktorisasi. Kongruensi sebagai prasyarat beserta teori bilangan elementer menjadi milik cabang Teori Bilangan; protokol jaringan menjadi milik cabang Ilmu Komputer.",
   "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 35.md",
   "sha_target_sebelum": "846456d2487c451d4edcab91cbb2fc64cc6461ff3f6c302525b0a41e207eacb9",
-  "izin_membangun": false,
+  "izin_membangun": true,
   "topik": [
     {
       "id": "R07-B35-T01",
