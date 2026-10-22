@@ -1,0 +1,111 @@
+{
+  "status": "LOLOS_100_PERSEN",
+  "waktu_validasi_utc": "2026-10-22T19:02:02.645592+00:00",
+  "cabang_git": "arena/6cbb81ed-stepping-stone",
+  "baseline_locks_terverifikasi": 12,
+  "perubahan_blueprint_produksi": 0,
+  "jumlah_sumber_primer_terverifikasi": 6,
+  "jumlah_buku_diriset": 8,
+  "total_rencana_bab_r01": 159,
+  "total_rencana_subbab_r01": 923,
+  "ringkasan_per_buku": [
+    {
+      "buku": "Buku 01",
+      "judul": "Pra-Kalkulus untuk Kalkulus: Aljabar, Geometri Analitik, dan Trigonometri",
+      "rencana_bab": 21,
+      "rencana_subbab": 121,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "buku": "Buku 02",
+      "judul": "Fungsi, Grafik, dan Pemodelan pra-Kalkulus",
+      "rencana_bab": 20,
+      "rencana_subbab": 116,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "buku": "Buku 03",
+      "judul": "Limit dan Kekontinuan Satu Variabel",
+      "rencana_bab": 19,
+      "rencana_subbab": 110,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "buku": "Buku 04",
+      "judul": "Konsep Turunan dan Aturan Diferensiasi Dasar",
+      "rencana_bab": 20,
+      "rencana_subbab": 115,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "buku": "Buku 05",
+      "judul": "Aplikasi Turunan dalam Optimasi dan Laju Berkaitan",
+      "rencana_bab": 21,
+      "rencana_subbab": 120,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "buku": "Buku 06",
+      "judul": "Analisis Grafik dan Perilaku Fungsi dengan Turunan",
+      "rencana_bab": 19,
+      "rencana_subbab": 111,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "buku": "Buku 07",
+      "judul": "Turunan Implisit, Logaritmik, dan Invers",
+      "rencana_bab": 19,
+      "rencana_subbab": 112,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "buku": "Buku 08",
+      "judul": "Aproksimasi Linear, Diferensial, dan Teorema Nilai Rata-Rata",
+      "rencana_bab": 20,
+      "rencana_subbab": 118,
+      "sebaran_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "verifikasi_matematika_lokal": {
+    "liberty_exact_x_meters": 64.523252,
+    "liberty_max_angle_degrees": 19.61915,
+    "newton_sqrt3_iter4": "18817/10864",
+    "newton_sqrt3_abs_error": 2.445850411092465e-09,
+    "ring_equilibrium_a3_b1_L5": [
+      "9/8",
+      "-3/2"
+    ]
+  }
+}

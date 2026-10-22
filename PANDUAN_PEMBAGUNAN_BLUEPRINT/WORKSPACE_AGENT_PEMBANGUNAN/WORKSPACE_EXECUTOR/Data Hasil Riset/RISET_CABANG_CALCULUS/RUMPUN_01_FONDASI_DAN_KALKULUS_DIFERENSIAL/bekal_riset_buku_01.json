@@ -1,0 +1,66 @@
+{
+  "nomor_buku": 1,
+  "judul_buku": "Pra-Kalkulus untuk Kalkulus: Aljabar, Geometri Analitik, dan Trigonometri",
+  "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+  "target_pembaca": "Pembelajar mandiri, siswa SMA kelas akhir menuju STEM, dan mahasiswa tahun pertama yang membutuhkan fondasi manipulatif aljabar, geometri koordinat, dan trigonometri radian yang kedap celah sebelum kalkulus.",
+  "audit_draf_lama": {
+    "sha256_baseline": "7d5bc3d2a436c46aa9f2bd35b87c67a852a6ffe1c4f5318989bac97d578fd8af",
+    "jumlah_bab_lama": 24,
+    "jumlah_subbab_lama": 120,
+    "pertahankan": [
+      "Urutan makro dari bilangan real & selang -> aljabar polinomial/rasional/akar -> geometri analitik garis/lingkaran/konik -> trigonometri radian & identitas -> pengantar koordinat polar & parametrik murni aljabar."
+    ],
+    "perbaiki_atau_ganti": [
+      "Hapus keseragaman mekanis 5 subbab/bab; padatkan bab tumpang-tindih menjadi 21 bab tajam dengan distribusi 5-7 subbab/bab (total 121 subbab).",
+      "Tambahkan bab khusus Aljabar Kuosien Selisih & Sekawan Akar Pangkat Dua/Tiga sebagai jembatan langsung ke limit dan turunan.",
+      "Kunci ketat Bab 20-21 (Polar & Parametrik) murni pada representasi koordinat, simetri, dan eliminasi parameter berdomain terbatas (0 turunan/integral polar-parametrik yang menjadi milik Buku 13)."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-ACP-01 :: source/sec-changing-aroc.xml (L1-L95)",
+    "SRC-CLP1-03 :: latex/textbook/clp_highschool.tex (L1-L1648)",
+    "SRC-APEX5-04 :: text/09_Conic_Sections.tex (L1-L150)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Verifikasi Lokus Fokus-Direktriks Parabola Horizontal",
+      "status_verifikasi": "SRC-APEX5-04 L95-L110 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Persamaan x = (1/8)y^2 - y + 1 dilengkapi kuadrat menjadi x = (1/8)(y-4)^2 - 1 dengan puncak (-1,4), p = 2, fokus F(1,4), dan direktriks x = -3. Pada titik uji P(7,12), jarak ke direktriks 7 - (-3) = 10 sama eksak dengan jarak Euclid ke fokus sqrt((7-1)^2 + (12-4)^2) = 10."
+    },
+    {
+      "nama": "Identitas Aljabar Kuosien Selisih Akar Pangkat Tiga",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Untuk h != 0, ((x+h)^(1/3) - x^(1/3))/h = 1 / ((x+h)^(2/3) + (x+h)^(1/3)x^(1/3) + x^(2/3)) melalui identitas selisih pangkat tiga a^3 - b^3 = (a-b)(a^2+ab+b^2)."
+    },
+    {
+      "nama": "Jebakan Domain Terwaris Eliminasi Parameter",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "x(t) = cos^2(t), y(t) = sin^2(t) memenuhi x + y = 1, tetapi range cos^2(t) in [0,1] membatasi kurva hanya pada ruas garis dari (0,1) ke (1,0)."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Sistem Bilangan Real, Garis Bilangan, dan Notasi Selang", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Nilai Mutlak sebagai Jarak Geometris dan Lingkungan Berlubang", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Eksponen Bulat, Akar, dan Eksponen Rasional", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Aljabar Polinomial, Pemfaktoran Struktur, dan Teorema Sisa", "jumlah_subbab": 5},
+    {"no_bab": 5, "judul_bab": "Ekspresi Rasional, Pecahan Bersusun, dan Dekomposisi Pecahan Parsial Dasar", "jumlah_subbab": 7},
+    {"no_bab": 6, "judul_bab": "Rasionalisasi Sekawan dan Aljabar Kuosien Selisih Pra-Kalkulus", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Persamaan Linear, Kuadrat, dan Reduksi Polinomial Derajat Tinggi", "jumlah_subbab": 5},
+    {"no_bab": 8, "judul_bab": "Pertidaksamaan Polinomial, Rasional, dan Diagram Tanda Faktor", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Pertidaksamaan Nilai Mutlak dan Pertidaksamaan Irasional", "jumlah_subbab": 5},
+    {"no_bab": 10, "judul_bab": "Sistem Koordinat Kartesius, Jarak, Titik Tengah, dan Simetri Grafik", "jumlah_subbab": 6},
+    {"no_bab": 11, "judul_bab": "Garis Lurus, Kemiringan, Garis Sejajar-Tegak Lurus, dan Jarak Titik ke Garis", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Lingkaran, Melengkapkan Kuadrat Dua Peubah, dan Garis Singgung Aljabar", "jumlah_subbab": 5},
+    {"no_bab": 13, "judul_bab": "Irisan Kerucut I: Parabola dan Definisi Lokus Fokus-Direktriks", "jumlah_subbab": 6},
+    {"no_bab": 14, "judul_bab": "Irisan Kerucut II: Elips, Hiperbola, dan Eksentrisitas", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Ukuran Sudut Radian, Busur, Juring, dan Geometri Segitiga Sebangun", "jumlah_subbab": 5},
+    {"no_bab": 16, "judul_bab": "Definisi Fungsi Trigonometri pada Lingkaran Satuan dan Segitiga Siku-Siku", "jumlah_subbab": 7},
+    {"no_bab": 17, "judul_bab": "Identitas Pythagoras,Paritas, Kofungsi, dan Penyederhanaan Ekspresi Trigonometri", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Rumus Penjumlahan Sudut, Sudut Ganda, Setengah Sudut, dan Hasil Kali-Jumlah", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Persamaan Trigonometri Analitik serta Aturan Sinus dan Cosinus", "jumlah_subbab": 5},
+    {"no_bab": 20, "judul_bab": "Sistem Koordinat Polar dan Grafik Kurva Polar Dasar Pra-Kalkulus", "jumlah_subbab": 6},
+    {"no_bab": 21, "judul_bab": "Representasi Kurva Parametrik Aljabar dan Eliminasi Parameter Berdomain", "jumlah_subbab": 6}
+  ],
+  "total_bab": 21,
+  "total_subbab": 121
+}

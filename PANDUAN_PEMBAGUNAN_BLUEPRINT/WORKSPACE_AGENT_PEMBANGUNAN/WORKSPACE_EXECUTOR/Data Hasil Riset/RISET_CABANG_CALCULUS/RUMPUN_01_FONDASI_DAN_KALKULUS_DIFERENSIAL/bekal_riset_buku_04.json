@@ -1,0 +1,66 @@
+{
+  "nomor_buku": 4,
+  "judul_buku": "Konsep Turunan dan Aturan Diferensiasi Dasar",
+  "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+  "target_pembaca": "Mahasiswa kalkulus dasar dan pembelajar STEM mandiri yang perlu menguasai tuntas makna geometris-fisis turunan serta seluruh teknik diferensiasi eksplisit satu variabel hingga aturan rantai berlapis dan turunan tingkat tinggi.",
+  "audit_draf_lama": {
+    "sha256_baseline": "ad5facd09a49110d6f11382bb4100744c28c4ea3eb00f70572ecdda99d129839",
+    "jumlah_bab_lama": 17,
+    "jumlah_subbab_lama": 85,
+    "pertahankan": [
+      "Definisi limit kuosien selisih, persamaan garis singgung-normal, hubungan keterdiferensialan vs kekontinuan, linearitas-pangkat-hasil kali-hasil bagi, turunan eksponensial-trigonometri, aturan rantai, turunan tingkat tinggi, dan gerak lurus 1D."
+    ],
+    "perbaiki_atau_ganti": [
+      "Naikkan jumlah bab dari 17 (<18) menjadi 20 bab dengan variasi 5-7 subbab/bab (total 115 subbab).",
+      "Kembalikan 6 bab curian ke buku pemilik sahnya: Laju Berkaitan -> Buku 05; Diferensiasi Implisit, Invers, Logaritmik -> Buku 07; Linearisasi/Diferensial & Rolle/MVT -> Buku 08.",
+      "Perdalam materi milik asli Buku 04: satuan & beda pusat dari tabel, patologi sudut/cusp/singgung tegak & x^2 sin(1/x), fungsi hiperbolik dasar, bukti Aturan Rantai bebas bagi-nol, rumus Leibniz D^n(uv), dan kinematika kecepatan-kelajuan-percepatan-sentakan (jerk)."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-ACS-02 :: source/sec-1-5-units.xml, sec-1-7-lim-cont-diff.xml",
+    "SRC-CLP1-03 :: latex/textbook/clp_differentiation_notes.tex (L3172-L3288, L5550-L5640)",
+    "SRC-APEX5-04 :: text/06_Hyperbolic_Functions.tex (L120-L140)",
+    "SRC-MITOCW-06 :: unit1_sept08.pdf (Lectures 1-5), unit2_sept08.pdf (Lecture 9)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Luas Invarian Segitiga Garis Singgung Hiperbola y = 1/x",
+      "status_verifikasi": "SRC-MITOCW-06 unit1_sept08.pdf Lec 1 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Garis singgung di (a, 1/a) memotong sumbu koordinat di (2a, 0) dan (0, 2/a), membentuk segitiga siku-siku dengan luas (1/2)(2a)(2/a) = 2 yang konstan untuk setiap a > 0."
+    },
+    {
+      "nama": "Fungsi Terdiferensialkan di Mana-Mana dengan Turunan Tak Kontinu",
+      "status_verifikasi": "SRC-CLP1-03 clp_differentiation_notes.tex L5581-L5616 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "f(x) = x^2 sin(1/x) (x != 0), f(0) = 0 memiliki f'(0) = lim_{h->0} h sin(1/h) = 0, tetapi lim_{x->0} f'(x) = lim_{x->0} (2x sin(1/x) - cos(1/x)) tidak ada."
+    },
+    {
+      "nama": "Ekstraksi Turunan di Titik Pusat Tanpa Aturan Hasil Bagi Berulang",
+      "status_verifikasi": "SRC-MITOCW-06 unit2_sept08.pdf Lec 9 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Untuk f(x) = e^{-2x}/sqrt(1+x), perkalian (1 - 2x + 2x^2)(1 - x/2 + 3x^2/8) = 1 - (5/2)x + (27/8)x^2 + ... memberi f'(0) = -5/2 dan f''(0) = 27/4 secara eksak."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Garis Sekan ke Garis Singgung dan Definisi Turunan di Satu Titik", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Turunan sebagai Fungsi, Notasi Leibniz-Lagrange-Newton, dan Grafik f'", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Persamaan Garis Singgung, Garis Normal, dan Sudut Potong Dua Kurva Eksplisit", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Interpretasi Fisis Laju Sesaat, Analisis Satuan, dan Estimasi Beda Pusat dari Data", "jumlah_subbab": 5},
+    {"no_bab": 5, "judul_bab": "Keterdiferensialan, Linearitas Lokal, dan Kegagalan Turunan (Sudut, Taring, Singgung Tegak)", "jumlah_subbab": 6},
+    {"no_bab": 6, "judul_bab": "Turunan Fungsi Sepotong-Sepotong, Pencocokan Kemulusan C^1, dan Patologi x^2 sin(1/x)", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Aturan Konstanta, Pangkat Bulat Positif, dan Linearitas Operator Diferensial", "jumlah_subbab": 5},
+    {"no_bab": 8, "judul_bab": "Aturan Hasil Kali, Bukti Luas Persegi Panjang, dan Perluasan Multi-Faktor", "jumlah_subbab": 7},
+    {"no_bab": 9, "judul_bab": "Aturan Hasil Bagi, Pangkat Bulat Negatif, dan Diferensiasi Fungsi Rasional", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Turunan Akar dan Aturan Pangkat Eksponen Rasional", "jumlah_subbab": 5},
+    {"no_bab": 11, "judul_bab": "Turunan Fungsi Eksponensial Alami e^x dan Interpretasi Laju Sebanding Nilai", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Turunan Sinus dan Cosinus dari Limit Geometris Radian", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Turunan Tangen, Kotangen, Sekan, Kosekan, dan Identitas Sekawan Turunannya", "jumlah_subbab": 5},
+    {"no_bab": 14, "judul_bab": "Aturan Rantai I: Komposisi Dua Fungsi, Makna Laju Berantai, dan Bukti Bebas Bagi-Nol", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Aturan Rantai II: Komposisi Berlapis Tiga atau Lebih dan Kombinasi Produk-Rasio", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Diferensiasi Eksponensial Basis Umum a^u dan Fungsi Nilai Mutlak |u(x)|", "jumlah_subbab": 5},
+    {"no_bab": 17, "judul_bab": "Turunan Keenam Fungsi Hiperbolik Eksplisit dan Identitas Hiperbolik Terkait", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Turunan Tingkat Tinggi, Pola Siklik/Faktorial, dan Rumus Leibniz D^n(uv)", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Kinematika Gerak Lurus Satu Dimensi: Posisi, Kecepatan, Kelajuan, Percepatan, dan Sentakan", "jumlah_subbab": 6},
+    {"no_bab": 20, "judul_bab": "Laju Perubahan dalam Sains Alam, Ekonomi Marginal Awal, dan Strategi Terpadu Diferensiasi", "jumlah_subbab": 6}
+  ],
+  "total_bab": 20,
+  "total_subbab": 115
+}
