@@ -104,5 +104,20 @@
     "General associativity proof for elliptic-curve addition, full subgroup/protocol validation and formal security proofs for OAEP/PSS/ECDSA remain [PERLU VERIFIKASI].",
     "Macaulay2/Sage algorithm implementations are not treated as proof; only the static Rocq formalization is cited for Buchberger algorithm correctness, without reproducing its proof.",
     "Toy arithmetic and exact worked examples do not certify production keys, deployment, constant-time behavior or cryptographic security."
-  ]
+  ],
+  "operator_authorization": {
+    "decision_maker": "Operator",
+    "choice": "full_with_research",
+    "explicit": true,
+    "scope_books": [
+      34,
+      35,
+      36,
+      37,
+      38
+    ],
+    "decision_date": null,
+    "date_status": "NOT_VERIFIED",
+    "provenance": "Explicit Operator selection recorded in the Executor ledger; scope restricted to Rumpun 07 Books 34–38."
+  }
 }

@@ -4,7 +4,7 @@
   "batas_asli": "Batas: grup titik kurva elips dan protokol kriptografi yang diturunkannya. Geometri kurva sebagai kajian murni di Buku 27; dasar lapangan hingga di Buku 22; implementasi sistem menjadi milik cabang Ilmu Komputer.",
   "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 36.md",
   "sha_target_sebelum": "301e85c9bb2c9124eb09dee6cb12c6fb00ddbccac04a2556f1c9948eca67addd",
-  "izin_membangun": false,
+  "izin_membangun": true,
   "topik": [
     {
       "id": "R07-B36-T01",

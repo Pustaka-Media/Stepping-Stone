@@ -1,7 +1,15 @@
 {
-  "status": "PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN",
+  "status": "BLOCKED_LOCAL_VALIDATION",
   "audit_status": "BELUM_LULUS",
   "mandate_completed": false,
+  "latest_validation": {
+    "result": "FAILED",
+    "unit_id": "B34-01A",
+    "label": "Contoh & latihan",
+    "sentence_count": 5,
+    "limit": 3,
+    "scope_note": "Validator berhenti pada temuan ini; unit lain belum tervalidasi pasca-sinkronisasi."
+  },
   "books": 5,
   "chapters": 96,
   "brief_units": 487,
@@ -17,6 +25,7 @@
   ],
   "cases": 487,
   "actual_expected_match": 487,
+  "actual_expected_match_scope": "Konsistensi literal lokal saja; expected dapat disalin dari actual dan bukan oracle independen.",
   "graph_edges": 482,
   "reviewed_edges": 482,
   "source_ids_used": [

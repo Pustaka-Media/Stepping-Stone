@@ -4,7 +4,7 @@
   "batas_asli": "Batas: teori kode aljabar — kode linear, kode siklik, jarak Hamming, dan batas koreksinya. Dasar lapangan hingga di Buku 22; kanal komunikasi serta implementasi sistem menjadi milik cabang Matematika Terapan dan cabang Ilmu Komputer.",
   "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 34.md",
   "sha_target_sebelum": "6e782fc27161995065a8483df3287247add57733e0c66187877c98ed4e22eb5b",
-  "izin_membangun": false,
+  "izin_membangun": true,
   "topik": [
     {
       "id": "R07-B34-T01",

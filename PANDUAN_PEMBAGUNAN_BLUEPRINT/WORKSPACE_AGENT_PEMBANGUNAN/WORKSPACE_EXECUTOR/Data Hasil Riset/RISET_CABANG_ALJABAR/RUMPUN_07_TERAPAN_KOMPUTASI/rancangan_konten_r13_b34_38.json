@@ -1359,7 +1359,7 @@
           ]
         },
         {
-          "title": "Korektness decryption dan noise budget",
+          "title": "Kebenaran Dekripsi dan Batas Derau",
           "concept": "Konstruksi lattice encryption biasanya memerlukan error/noise yang tetap dalam rentang agar decryption memulihkan pesan; formula standar khusus tidak dibaca di sini.",
           "notation": "Correctness condition depends on construction and bounded-noise inequality.",
           "limit": "Detail correctness ML-KEM/FIPS203 [PERLU VERIFIKASI]; tidak direkonstruksi dari toy LWE.",

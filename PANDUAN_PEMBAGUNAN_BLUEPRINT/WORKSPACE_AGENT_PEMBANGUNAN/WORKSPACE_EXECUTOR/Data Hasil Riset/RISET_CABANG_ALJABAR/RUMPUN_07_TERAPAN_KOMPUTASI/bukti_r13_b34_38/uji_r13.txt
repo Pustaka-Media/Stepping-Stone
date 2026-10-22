@@ -1,4 +1,6 @@
-R13 local build; generator_sha256=6b1e1d5ec8bd48149c7e4eb142df9834c9b3e60b4cf7c73dbccdd904270a521d
+R13 local build record before source-alias synchronization; generator_sha256=6b1e1d5ec8bd48149c7e4eb142df9834c9b3e60b4cf7c73dbccdd904270a521d
 books=5 chapters=96 briefs=487 cases=487
-actual_equals_expected=True
-status=PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN; audit_status=BELUM_LULUS; mandate_completed=false
+actual_equals_expected=True; comparison_scope=local literal consistency only, not an independent oracle
+status=BLOCKED_LOCAL_VALIDATION; audit_status=BELUM_LULUS; mandate_completed=false
+latest_validation=FAILED; unit=B34-01A; field=Contoh & latihan; sentence_count=5; limit=3
+scope_note=Validator stopped at this failure; remaining units not validated after synchronization

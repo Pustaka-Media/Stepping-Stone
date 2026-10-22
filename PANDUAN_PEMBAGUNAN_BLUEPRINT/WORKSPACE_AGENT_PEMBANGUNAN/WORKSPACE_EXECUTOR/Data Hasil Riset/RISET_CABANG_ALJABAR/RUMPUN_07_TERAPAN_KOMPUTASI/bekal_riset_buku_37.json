@@ -4,7 +4,7 @@
   "batas_asli": "Batas: kandidat kriptografi berbasis kisi dan modul — SIS, LWE, dan alasan ketahanannya. Teori kisi murni di Buku 33; RSA serta kurva elips konvensional di Buku 35–36; analisis implementasi menjadi milik cabang Ilmu Komputer.",
   "target": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 37.md",
   "sha_target_sebelum": "afba7aa73335d041a7129bc9c63f2ec170b5aec872773aca05b321c7752bd04d",
-  "izin_membangun": false,
+  "izin_membangun": true,
   "topik": [
     {
       "id": "R07-B37-T01",
