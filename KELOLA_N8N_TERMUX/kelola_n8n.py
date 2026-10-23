@@ -212,7 +212,7 @@ def cmd_push_workflow(args: argparse.Namespace) -> None:
         "settings": wf_raw.get("settings") or {"executionOrder": "v1"},
     }
     code = REMOTE_HELPER_PRELUDE + f'''
-body = json.loads({json.dumps(json.dumps(body, ensure_ascii=False))})
+body = json.loads({json.dumps(json.dumps(body, ensure_ascii=True))})
 try:
     n8n_req('POST', '/workflows/{args.id}/deactivate', {{}})
 except Exception:
@@ -258,13 +258,20 @@ payload = json.dumps({{
     'mulai_bab': {args.mulai},
     'sampai_bab': {args.sampai},
 }})
-subprocess.Popen([
-    'python3', '-c',
-    "import urllib.request, sys\\n"
-    "req = urllib.request.Request(sys.argv[1], data=sys.argv[2].encode(), headers={{'Content-Type':'application/json'}}, method='POST')\\n"
-    "urllib.request.urlopen(req, timeout=3600).read()\\n",
-    'http://127.0.0.1:5678/webhook/produksi-buku', payload
-])
+subprocess.Popen(
+    [
+        'python3', '-c',
+        "import urllib.request, sys\\n"
+        "req = urllib.request.Request(sys.argv[1], data=sys.argv[2].encode(), headers={{'Content-Type':'application/json'}}, method='POST')\\n"
+        "urllib.request.urlopen(req, timeout=3600).read()\\n",
+        'http://127.0.0.1:5678/webhook/produksi-buku', payload
+    ],
+    stdin=subprocess.DEVNULL,
+    stdout=subprocess.DEVNULL,
+    stderr=subprocess.DEVNULL,
+    close_fds=True,
+    start_new_session=True,
+)
 time.sleep(3)
 print(json.dumps({{'triggered': True, 'blueprint': {args.blueprint!r}, 'mulai_bab': {args.mulai}, 'sampai_bab': {args.sampai}}}, indent=2))
 '''
