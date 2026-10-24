@@ -23,6 +23,7 @@ import subprocess
 import sys
 import time
 import uuid
+from pathlib import Path
 from typing import Any, Dict
 
 REPO_SLUG = "pusakamediaid-dotcom/Stepping-Stone"
@@ -289,6 +290,100 @@ def cmd_exec_python(args: argparse.Namespace) -> None:
         sys.exit(1)
 
 
+AUTOSTART_DIR = Path(__file__).resolve().parent / "autostart"
+
+AUTOSTART_PAYLOAD = r'''
+import base64, json, os, subprocess, time, urllib.request
+
+B64 = __B64__
+CEK = __CEK__
+
+HOME = os.path.expanduser('~')
+ENG = HOME + '/.n8n-pusaka-sync'
+os.makedirs(ENG, exist_ok=True)
+os.makedirs(HOME + '/.termux/boot', exist_ok=True)
+
+target = {
+    'start_n8n': '/data/data/com.termux/files/usr/bin/start-n8n',
+    'watchdog': ENG + '/watchdog_n8n.sh',
+    'boot': HOME + '/.termux/boot/start-n8n',
+}
+for k, p in target.items():
+    open(p, 'wb').write(base64.b64decode(B64[k]))
+    os.chmod(p, 0o755)
+
+br = HOME + '/.bashrc'
+isi = open(br, encoding='utf-8', errors='replace').read() if os.path.exists(br) else ''
+hook = (
+    "\n# === PUSAKA: otomatis hidupkan n8n & mesin lokal saat Termux dibuka ===\n"
+    "if [ -x /data/data/com.termux/files/usr/bin/start-n8n ]; then\n"
+    "  ( /data/data/com.termux/files/usr/bin/start-n8n >/dev/null 2>&1 & ) >/dev/null 2>&1\n"
+    "fi\n"
+    "# === akhir blok PUSAKA ===\n"
+)
+if 'blok PUSAKA' not in isi:
+    with open(br, 'a', encoding='utf-8') as f:
+        f.write(hook)
+
+out = {
+    'berkas_autostart': {k: os.path.getsize(p) for k, p in target.items()},
+    'hook_bashrc': 'blok PUSAKA' in (isi + hook),
+    'aplikasi_termux_boot': os.path.isdir('/data/data/com.termux.boot'),
+}
+
+if not CEK:
+    r = subprocess.run(['sh', target['start_n8n']], capture_output=True, text=True, timeout=180)
+    out['start_n8n_returncode'] = r.returncode
+    out['start_n8n_keluaran'] = (r.stdout or '').strip()[-200:]
+    out['start_n8n_galat'] = (r.stderr or '').strip()[-300:]
+    time.sleep(6)
+
+
+def health(url):
+    try:
+        with urllib.request.urlopen(url, timeout=6) as resp:
+            return resp.status
+    except Exception:
+        return 'MATI'
+
+
+out['n8n_5678'] = health('http://127.0.0.1:5678/healthz')
+out['engine_5688'] = health('http://127.0.0.1:5688/health')
+ps = subprocess.run(['ps', '-eo', 'pid,ppid,args'], capture_output=True, text=True, timeout=30).stdout
+out['proses'] = [
+    ' '.join(l.strip().split(None, 2)[:2])
+    for l in ps.splitlines()
+    if ('watchdog_n8n.sh' in l or 'exec n8n start' in l or 'pusaka_local_engine.py' in l)
+    and 'python3 -c' not in l
+][:10]
+print(json.dumps(out, ensure_ascii=False, indent=2))
+'''
+
+
+def cmd_autostart(args: argparse.Namespace) -> None:
+    """Pasang & hidupkan sistem autostart n8n 24/7 di HP (start-n8n + watchdog + Termux:Boot)."""
+    import base64
+
+    peta = {
+        "start_n8n": AUTOSTART_DIR / "start-n8n.sh",
+        "watchdog": AUTOSTART_DIR / "watchdog_n8n.sh",
+        "boot": AUTOSTART_DIR / "boot-start-n8n.sh",
+    }
+    hilang = [str(p) for p in peta.values() if not p.is_file()]
+    if hilang:
+        print("Berkas template autostart tidak ditemukan: " + ", ".join(hilang))
+        sys.exit(1)
+
+    b64 = {k: base64.b64encode(p.read_bytes()).decode() for k, p in peta.items()}
+    kode = AUTOSTART_PAYLOAD.replace("__B64__", json.dumps(b64)).replace(
+        "__CEK__", "True" if args.cek else "False"
+    )
+    res = send_command("python", {"code": kode, "timeout": 240}, wait_seconds=max(args.wait, 250))
+    print(json.dumps(res, ensure_ascii=False, indent=2))
+    if not res.get("ok"):
+        sys.exit(1)
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="CLI Kendali Arena Agent AI <-> Termux Lokal n8n via GitHub")
     parser.add_argument("--wait", type=int, default=25, help="Batas tunggu respons Termux dalam detik (default: 25)")
@@ -321,6 +416,10 @@ def main() -> None:
     p_test.add_argument("--mulai", type=int, default=1, help="Nomor bab awal")
     p_test.add_argument("--sampai", type=int, default=1, help="Nomor bab akhir")
     p_test.set_defaults(func=cmd_test_bab)
+
+    p_as = sub.add_parser("autostart", help="Pasang & hidupkan autostart n8n 24/7 (start-n8n + watchdog + Termux:Boot)")
+    p_as.add_argument("--cek", action="store_true", help="Hanya periksa status autostart tanpa mengubah/menyalakan apa pun")
+    p_as.set_defaults(func=cmd_autostart)
 
     p_py = sub.add_parser("exec-python", help="Jalankan skrip inspeksi/otomasi Python kustom langsung di Termux")
     p_py.add_argument("--code", required=True, help="Kode Python yang dieksekusi di Termux")

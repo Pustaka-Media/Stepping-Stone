@@ -24,6 +24,22 @@ Dokumen ini merupakan panduan resmi bagi **Arena Agent AI** (pada sesi percakapa
 
 ## 2. Panduan Cepat untuk Operator (di HP Termux)
 
+- **Agar `n8n` selalu menyala 24/7 tanpa mengetik `start-n8n` lagi:**
+  Sistem autostart sudah terpasang dan terdiri dari 3 lapis:
+
+  | Lapis | Cara kerja | Kapan aktif |
+  |---|---|---|
+  | `~/.termux/boot/start-n8n` | Dijalankan otomatis oleh aplikasi **Termux:Boot** setiap HP menyala | Butuh aplikasi **Termux:Boot** (F-Droid, gratis) |
+  | Hook di `~/.bashrc` | Menjalankan `start-n8n` otomatis setiap kali aplikasi Termux dibuka | Langsung aktif, tanpa aplikasi tambahan |
+  | `~/.n8n-pusaka-sync/watchdog_n8n.sh` | Menjaga `n8n` (`:5678`) & mesin lokal (`:5688`) tiap **45 detik**; kalau mati → dihidupkan ulang sendiri | Selalu aktif selama `start-n8n` pernah dijalankan |
+
+  Perintah manual (aman diulang berkali-kali): `start-n8n`
+  Periksa status kapan saja dari Arena: `python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py --wait 60 autostart --cek`
+
+  **Agar benar-benar tahan banting di Android**, lakukan 1 kali saja di HP:
+  1. Pasang **Termux:Boot** dari F-Droid (sumber yang sama dengan Termux), buka 1 kali, lalu kembali.
+  2. Pengaturan HP → Aplikasi → **Termux** → Baterai → pilih **Tanpa batas / Unrestricted** (matikan optimasi baterai).
+  3. Biarkan notifikasi **Termux wake lock** menyala (jangan di-swipe) — ini penanda bahwa HP menjaga proses tetap hidup.
 - **Saat ingin memproduksi buku sendiri (tanpa Arena):**
   Tidak perlu menyalakan jembatan. Cukup jalankan `n8n` seperti biasa, lalu buka formulir produksi di browser HP:
   `http://localhost:5678/form/pabrik-buku`
@@ -68,7 +84,22 @@ python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py logs --exec-id 37
    rm -f /tmp/wf.json
    ```
 
-### D. Menyinkronkan Clone `~/Stepping-Stone` di HP Operator & Memicu Uji Coba Bab
+### D. Memasang / Memeriksa Autostart `n8n` 24/7
+
+```bash
+# Pasang ulang & hidupkan (aman dijalankan berulang kali)
+python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py --wait 300 autostart
+
+# Hanya memeriksa status, tanpa mengubah apa pun
+python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py --wait 60 autostart --cek
+```
+
+Perintah ini menulis 3 berkas ke HP (`/data/data/com.termux/files/usr/bin/start-n8n`,
+`~/.n8n-pusaka-sync/watchdog_n8n.sh`, `~/.termux/boot/start-n8n`), menambahkan hook `~/.bashrc`,
+lalu menjalankan `start-n8n` dan melaporkan kesehatan `:5678` & `:5688`.
+Templat asli ketiga berkas tersimpan di `KELOLA_N8N_TERMUX/autostart/` supaya bisa dipulihkan kapan saja.
+
+### E. Menyinkronkan Clone `~/Stepping-Stone` di HP Operator & Memicu Uji Coba Bab
 ```bash
 python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py sync-repo
 python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py test-bab --blueprint "Aljabar Elementer/Blueprint Buku 01.md" --mulai 1 --sampai 1
