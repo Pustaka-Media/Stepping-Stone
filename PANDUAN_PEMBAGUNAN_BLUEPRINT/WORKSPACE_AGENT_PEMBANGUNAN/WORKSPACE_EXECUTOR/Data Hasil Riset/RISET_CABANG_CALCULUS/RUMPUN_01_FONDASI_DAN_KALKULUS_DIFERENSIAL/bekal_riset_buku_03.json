@@ -1,0 +1,66 @@
+{
+  "nomor_buku": 3,
+  "judul_buku": "Limit dan Kekontinuan Satu Variabel",
+  "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+  "target_pembaca": "Mahasiswa tahun pertama STEM dan pembelajar mandiri kalkulus yang membutuhkan penguasaan tajam evaluasi limit analitik, analisis asimtotik, kekontinuan, dan Teorema Nilai Antara tanpa prasyarat analisis real formal.",
+  "audit_draf_lama": {
+    "sha256_baseline": "c829421bfd3371f6310af08bd70d00f39b8d075f3eeffd1f026730f7b5bfcbf8",
+    "jumlah_bab_lama": 17,
+    "jumlah_subbab_lama": 85,
+    "pertahankan": [
+      "Motivasi garis sekan & kecepatan sesaat, limit sepihak, hukum aljabar limit, evaluasi bentuk 0/0 aljabar & sekawan akar, Teorema Apit, limit trigonometri dasar, limit tak hingga & di tak hingga, taksonomi ketakkontinuan, kekontinuan selang tertutup, dan Teorema Nilai Antara."
+    ],
+    "perbaiki_atau_ganti": [
+      "Naikkan jumlah bab dari 17 (melanggar minimum 18) menjadi 19 bab dengan distribusi subbab bervariasi 5-7 (total 110 subbab).",
+      "Keluarkan pembuktian formal epsilon-delta, kekonvergenan barisan monoton, dan kekontinuan seragam Heine-Cantor agar 100% taat pada batas cakupan non-bukti Buku 03 dan tidak mencuri materi Buku 29 & Buku 39.",
+      "Tambahkan analisis limit fungsi komposisi tak kontinu, asimtot miring ganda pada fungsi akar kuadrat, serta algoritma bagi dua (bisection) beserta batas galat eksak 2^{-n}(b-a)."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP1-03 :: latex/textbook/clp_limits_notes.tex (L1-L2866), clp_root_finding.tex",
+    "SRC-APEX5-04 :: text/01_Continuity.tex (L1-L140)",
+    "SRC-ACS-02 :: source/sec-1-7-lim-cont-diff.xml (L1-L95)",
+    "SRC-MITOCW-06 :: unit1_sept08.pdf (Lectures 2-3)",
+    "SRC-MATHLIB4-05 :: Mathlib/Topology/Order/IntermediateValue.lean (L74-L179)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Jebakan Sampel Desimal vs Teorema Apit pada Fungsi Berosilasi",
+      "status_verifikasi": "SRC-CLP1-03 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "sin(pi/x) bernilai 0 pada seluruh x = 10^{-k} namun berosilasi antara -1 dan 1 sehingga limitnya tidak ada, sedangkan x^2 sin(1/x) terjepit di antara -x^2 dan x^2 sehingga limitnya di 0 eksak 0."
+    },
+    {
+      "nama": "Dua Asimtot Miring Berbeda pada Fungsi Irasional",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Untuk f(x) = sqrt(x^2 + 2x), rasionalisasi f(x) - x = 2x / (sqrt(x^2+2x) + x) -> 1 saat x -> +oo menghasilkan asimtot miring kanan y = x + 1, sedangkan saat x -> -oo diperoleh f(x) + x -> -1 sehingga asimtot miring kiri adalah y = -x - 1."
+    },
+    {
+      "nama": "Pengurungan Akar Eksak 5 Iterasi Metode Bagi Dua",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pada p(x) = x^3 + x - 1 kontinu di [0,1] dengan p(0) = -1 < 0 < 1 = p(1), lima langkah bagi dua menghasilkan selang kurung eksak [21/32, 11/16] dengan titik tengah 43/64 = 0.671875 dan galat <= 1/64."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Masalah Garis Singgung, Kecepatan Sesaat, dan Kelahiran Konsep Limit", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Pengertian Intuitif Limit Dua Sisi melalui Grafik, Tabel, dan Jendela Toleransi", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Limit Sepihak Kiri-Kanan dan Kriteria Keberadaan Limit Dua Sisi", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Kegagalan Keberadaan Limit: Lompatan, Ledakan Tak Terbatas, dan Osilasi Liar", "jumlah_subbab": 5},
+    {"no_bab": 5, "judul_bab": "Hukum-Hukum Aljabar Limit, Substitusi Langsung, dan Syarat Keberlakuan", "jumlah_subbab": 6},
+    {"no_bab": 6, "judul_bab": "Teknik Aljabar Bentuk 0/0: Pemfaktoran, Pecahan Bersusun, dan Substitusi Peubah", "jumlah_subbab": 7},
+    {"no_bab": 7, "judul_bab": "Limit Fungsi Akar, Perkalian Sekawan Ganda, dan Nilai Mutlak Sepotong", "jumlah_subbab": 5},
+    {"no_bab": 8, "judul_bab": "Teorema Perbandingan dan Teorema Apit (Squeeze Theorem)", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Limit Trigonometri Fundamental dalam Radian dan Variasi Identitasnya", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Limit Fungsi Eksponensial, Logaritmik, dan Transenden Elementer", "jumlah_subbab": 5},
+    {"no_bab": 11, "judul_bab": "Limit Tak Hingga, Perilaku Tanda Penyebut Nol, dan Asimtot Tegak", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Limit di Tak Hingga, Dominasi Suku Utama, dan Asimtot Datar", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Asimtot Miring Fungsi Rasional dan Fungsi Irasional Berekor Ganda", "jumlah_subbab": 5},
+    {"no_bab": 14, "judul_bab": "Kekontinuan di Satu Titik, Uji Tiga Syarat, dan Perluasan Kontinu", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Taksonomi Ketakkontinuan: Terhapuskan, Lompatan, Tak Hingga, dan Esensial", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Aljabar Kekontinuan, Limit Komposisi Fungsi, dan Kekontinuan Fungsi Invers", "jumlah_subbab": 5},
+    {"no_bab": 17, "judul_bab": "Kekontinuan pada Selang Terbuka, Setengah Terbuka, dan Selang Tertutup [a, b]", "jumlah_subbab": 7},
+    {"no_bab": 18, "judul_bab": "Teorema Nilai Antara (IVT): Eksistensi Akar, Titik Tetap, dan Aplikasi Geometris", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Algoritma Bagi Dua (Bisection), Estimasi Galat, dan Sintesis Menuju Turunan", "jumlah_subbab": 6}
+  ],
+  "total_bab": 19,
+  "total_subbab": 110
+}

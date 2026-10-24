@@ -1,0 +1,59 @@
+{
+  "nomor_buku": 6,
+  "judul_buku": "Analisis Grafik dan Perilaku Fungsi dengan Turunan",
+  "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+  "target_pembaca": "Mahasiswa kalkulus, peserta olimpiade/ujian masuk pascasarjana, dan pembelajar mandiri yang ingin menguasai deduksi kualitatif grafik, deteksi fitur tersembunyi yang luput dari perangkat plot, dan analisis keluarga kurva berparameter.",
+  "audit_draf_lama": {
+    "sha256_baseline": "97dd13a2d89efdf1e4b7696b0a83a8b39b3cfef8c0bd0ab432811e4f021719ec",
+    "jumlah_bab_lama": 20,
+    "jumlah_subbab_lama": 100,
+    "pertahankan": [
+      "Ekstremum lokal-global, Teorema Fermat, uji turunan pertama, kecekungan, titik belok, uji turunan kedua, dan protokol sketsa kurva analitik."
+    ],
+    "perbaiki_atau_ganti": [
+      "Hapus Bab 15 (kurva implisit -> Buku 07) dan hindari pengulangan mentah perhitungan limit Buku 03.",
+      "Isi penuh 111 Brief tajam dalam 19 bab bervariasi 5-7 subbab/bab, termasuk rekonstruksi f dari grafik f' & f'', patologi titik belok ber-turunan tak terdefinisi, ketaksamaan e^pi > pi^e dari grafik ln(x)/x, dan keluarga fungsi berparameter Boelkins."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-MITOCW-06 :: unit2_sept08.pdf (Lecture 10: Curve Sketching)",
+    "SRC-CLP1-03 :: latex/textbook/clp_applications_notes.tex (L6372-L7814)",
+    "SRC-ACS-02 :: source/sec-3-4-families.xml (L15-L95)",
+    "SRC-MATHLIB4-05 :: Mathlib/Analysis/Calculus/MeanValue.lean"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Kurva ln(x)/x, Titik Belok e^{3/2}, dan Bukti Tanpa Kalkulator e^pi > pi^e",
+      "status_verifikasi": "SRC-MITOCW-06 Lec 10 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "f(x) = ln(x)/x naik pada (0, e) dan turun murni pada (e, oo) dengan maksimum global 1/e di x = e serta titik belok (e^{3/2}, 3/(2e^{3/2})). Karena e < pi berada pada selang turun, ln(e)/e > ln(pi)/pi sehingga e^pi > pi^e."
+    },
+    {
+      "nama": "Keluarga Kurva Lonjakan (Surge Curve) f(x) = a x e^{-bx}",
+      "status_verifikasi": "SRC-ACS-02 sec-3-4-families.xml + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "f'(x) = a e^{-bx}(1 - bx) memberi puncak unik di x = 1/b dengan nilai a/(be), sedangkan f''(x) = ab e^{-bx}(bx - 2) memberi titik belok unik tepat di x = 2/b."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Ekstremum Lokal vs Global, Teorema Fermat, dan Taksonomi Titik Kritis", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Tanda Turunan Pertama, Kriteria Kemonotonan pada Selang, dan Jebakan Domain Terputus", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Konstruksi Diagram Tanda f'(x) dan Uji Turunan Pertama untuk Ekstremum Lokal", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Titik Kritis Singular: Sudut Tajam, Puncak Taring (Cusp), dan Garis Singgung Tegak", "jumlah_subbab": 6},
+    {"no_bab": 5, "judul_bab": "Kecekungan ke Atas vs ke Bawah: Interpretasi Garis Singgung, Tali Busur, dan Laju Perubahan Kemiringan", "jumlah_subbab": 5},
+    {"no_bab": 6, "judul_bab": "Titik Belok Sejati vs Titik Stasioner Datar Semu dan Belok Ber-Turunan Tak Terdefinisi", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Uji Turunan Kedua, Kondisi Gagal Inkonklusif f''(c) = 0, dan Kriteria Turunan Orde Tinggi", "jumlah_subbab": 7},
+    {"no_bab": 8, "judul_bab": "Membaca dan Merekonstruksi Grafik f(x) dari Grafik f'(x) dan f''(x)", "jumlah_subbab": 5},
+    {"no_bab": 9, "judul_bab": "Integrasi Domain, Simetri, Perpotongan Sumbu, dan Asimtot dalam Kerangka Sketsa Kurva", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Protokol Sistematis Sketsa Kurva Polinomial dan Penentuan Cacah Akar Real", "jumlah_subbab": 6},
+    {"no_bab": 11, "judul_bab": "Analisis Lengkap Grafik Fungsi Rasional: Lubang, Tiang Genap-Ganjil, dan Memotong Asimtot Datar/Miring", "jumlah_subbab": 5},
+    {"no_bab": 12, "judul_bab": "Sketsa Kurva Aljabar Irasional: Faktor Akar Pangkat Genap, Akar Ganjil, dan Taring", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Analisis Grafik Eksponensial Teredam, Gaussian e^{-x^2}, dan Rasio Logaritmik ln(x)/x", "jumlah_subbab": 6},
+    {"no_bab": 14, "judul_bab": "Analisis Grafik Fungsi Trigonometri Berosilasi dan Gelombang Teredam e^{-ax} sin(bx)", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Mendeteksi Fitur Skala Mikro yang Luput dari Kalkulator Grafik dan Perangkat Lunak Plot", "jumlah_subbab": 5},
+    {"no_bab": 16, "judul_bab": "Keluarga Fungsi Berparameter I: Polinomial Kubik/Kuartik dan Pergeseran Bifurkasi Titik Kritis", "jumlah_subbab": 6},
+    {"no_bab": 17, "judul_bab": "Keluarga Fungsi Berparameter II: Kurva Lonjakan ax e^{-bx}, Logistik, dan Hill-Michaelis", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Membuktikan Ketaksamaan dan Ketunggalan Solusi Persamaan melalui Monotonisitas & Kecekungan", "jumlah_subbab": 7},
+    {"no_bab": 19, "judul_bab": "Sintesis Diagnostik Grafik Kalkulus Diferensial Satu Variabel", "jumlah_subbab": 6}
+  ],
+  "total_bab": 19,
+  "total_subbab": 111
+}

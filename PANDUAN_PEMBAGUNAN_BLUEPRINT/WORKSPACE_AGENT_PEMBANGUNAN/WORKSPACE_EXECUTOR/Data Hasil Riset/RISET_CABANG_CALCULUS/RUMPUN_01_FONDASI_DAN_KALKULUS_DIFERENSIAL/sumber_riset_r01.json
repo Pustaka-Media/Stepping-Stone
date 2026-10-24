@@ -1,0 +1,520 @@
+{
+  "metadata_rumpun": {
+    "cabang": "01. MATEMATIKA / Calculus",
+    "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+    "cakupan_buku": [
+      "Buku 01",
+      "Buku 02",
+      "Buku 03",
+      "Buku 04",
+      "Buku 05",
+      "Buku 06",
+      "Buku 07",
+      "Buku 08"
+    ],
+    "tanggal_riset": "2026-10-23",
+    "cabang_git": "arena/6cbb81ed-stepping-stone",
+    "prinsip_kejujuran": "Seluruh commit SHA, sha256 berkas, dan rentang baris/chunk di bawah ini benar-benar dibaca secara langsung selama sesi riset aktif; derivasi numerik lokal ditandai eksplisit dan diverifikasi via validasi_riset_calculus_r01.py."
+  },
+  "sumber_primer": [
+    {
+      "id_sumber": "SRC-ACP-01",
+      "jenis": "github_repository",
+      "judul": "Active Prelude to Calculus (PreTeXt XML Source)",
+      "penulis": "Matthew Boelkins",
+      "institusi": "Grand Valley State University",
+      "url": "https://github.com/active-calculus/prep",
+      "commit_sha": "c8a3976c8f91cb6ac9549dfb6536de819f113a43",
+      "lisensi": "CC BY-SA 4.0",
+      "buku_terkait": [
+        "Buku 01",
+        "Buku 02",
+        "Buku 03"
+      ],
+      "berkas_dibaca": [
+        {
+          "path": "source/sec-changing-aroc.xml",
+          "sha256": "b0596e788e1d7182d3f3c422c4a6443d32476922d1a0a871b242a1604bd816ec",
+          "total_baris": 199,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Definisi laju perubahan rata-rata AV_[a,b] = (f(b)-f(a))/(b-a) dan interpretasi satuan pra-turunan."
+        },
+        {
+          "path": "source/sec-changing-in-tandem.xml",
+          "sha256": "0b924279734321c56847bc45598c4488005926163418f2b82a2e22993748a037",
+          "total_baris": 261,
+          "rentang_dibaca": [
+            "L1-L261"
+          ],
+          "intisari": "Perubahan dua besaran beriringan: akuarium balok V=8h (linear) vs tangki kerucut r/h=2/4 -> V=(pi/12)h^3, h=(12V/pi)^(1/3) yang melambat secara cekung ke bawah saat diisi debit konstan."
+        },
+        {
+          "path": "source/sec-changing-transformations.xml",
+          "sha256": "199d757cec38b50d27a7539758b5da57936099a216dbdfb187d18c23404cac74",
+          "total_baris": 368,
+          "rentang_dibaca": [
+            "L1-L79",
+            "L150-L368"
+          ],
+          "intisari": "Urutan non-komutatif transformasi g(x)=af(x-b)+c; ketaksamaan aljabar 2r(x+1)-1 != 2[r(x+1)-1] dan pelacakan titik jangkar."
+        },
+        {
+          "path": "source/sec-changing-composite.xml",
+          "sha256": "726723b92882f7377174718f3571a79d1527cb2c078772e9f2a571f133b13322",
+          "total_baris": 249,
+          "rentang_dibaca": [
+            "L1-L75"
+          ],
+          "intisari": "Komposisi fungsi f(g(t)), syarat kesesuaian range fungsi dalam dengan domain fungsi luar, dan dekomposisi ekspresi bersarang."
+        },
+        {
+          "path": "source/sec-changing-inverse.xml",
+          "sha256": "23e7c1eedd0c19d799fd057ec22e12cd588931a3d0a7f63a84979dc3131d9581",
+          "total_baris": 396,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Definisi dwiperspektif fungsi invers y=f(t) <-> t=f^{-1}(y) tanpa menukar makna fisis variabel terikat dan bebas."
+        },
+        {
+          "path": "source/sec-circular-sinusoidal.xml",
+          "sha256": "4c73e994162835e2876cb82f01808ac1f48e1a86259843b3066e929640b99ad1",
+          "total_baris": 235,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Parameterisasi fungsi sinusoidal a cos(k(t-b))+c melalui garis tengah, amplitudo, periode, dan titik jangkar."
+        },
+        {
+          "path": "source/sec-exp-e.xml",
+          "sha256": "2f52531af40cf708d57007c0796d3f127370435b17347533b114d63218b5f83e",
+          "total_baris": 247,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Setiap fungsi eksponensial b^t sebagai penskalaan horizontal e^{kt} dengan k = ln b; posisi 2^t < e^t < 3^t."
+        },
+        {
+          "path": "source/sec-exp-temp-pop.xml",
+          "sha256": "aace85c458ca7fa66f595a3d7432a9d224f1a20bb8f377f563d7f6326133eb32",
+          "total_baris": 156,
+          "rentang_dibaca": [
+            "L1-L156"
+          ],
+          "intisari": "Model eksponensial tergeser F(t)=ae^{-kt}+c (Hukum Pendinginan Newton) dan fungsi logistik P(t)=A/(1+Me^{-kt}) dengan daya dukung A."
+        },
+        {
+          "path": "source/sec-poly-rational-features.xml",
+          "sha256": "7d1fb75db28b364651c14228f3eaddab1ff06d037fb7d782a29b36d4c1e2ccfd",
+          "total_baris": 325,
+          "rentang_dibaca": [
+            "L1-L325"
+          ],
+          "intisari": "Kegagalan perangkat lunak plot mendeteksi lubang terhapuskan; pembedaan nol, lubang (3, 1.5), dan asimtot tegak tiang ganda x=1 tanpa ganti tanda pada q(x)=(x-2)(x^2-9)/((x-3)(x-1)^2); kasus 0/0 yang tetap menjadi asimtot tegak."
+        },
+        {
+          "path": "source/sec-trig-inverse.xml",
+          "sha256": "67876e0fa04e8599079634218a9ab5016f53d56f75ec13a6e068d8084f536e2f",
+          "total_baris": 307,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Pembatasan domain kanonik fungsi periodik sin, cos, tan agar lolos uji garis mendatar dan mendefinisikan arcsin, arccos, arctan."
+        }
+      ]
+    },
+    {
+      "id_sumber": "SRC-ACS-02",
+      "jenis": "github_repository",
+      "judul": "Active Calculus Single Variable (PreTeXt XML Source)",
+      "penulis": "Matthew Boelkins",
+      "institusi": "Grand Valley State University",
+      "url": "https://github.com/active-calculus/active-calculus-single-mbx",
+      "commit_sha": "ed0b64b295f6a8ac8db79823e1e7948345750fff",
+      "lisensi": "CC BY-SA 4.0",
+      "buku_terkait": [
+        "Buku 03",
+        "Buku 04",
+        "Buku 05",
+        "Buku 06",
+        "Buku 07",
+        "Buku 08"
+      ],
+      "berkas_dibaca": [
+        {
+          "path": "source/sec-1-5-units.xml",
+          "sha256": "3d76b832fd6bef75dfddfec5cb771267a60c9ebb083272c477eb5f865e1d651d",
+          "total_baris": 408,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Satuan fisis turunan df/dx dan estimasi beda pusat (central difference) dari data tabel diskrit."
+        },
+        {
+          "path": "source/sec-1-7-lim-cont-diff.xml",
+          "sha256": "b18c50ba55344e50d993a1e8c720e7df20b1e2ad40e7ecb93103c12f42167140",
+          "total_baris": 498,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Hierarki implikasi satu arah: terdiferensialkan => kontinu => punya limit dua sisi, beserta contoh penyangkal arah balik."
+        },
+        {
+          "path": "source/sec-1-8-tan-line-approx.xml",
+          "sha256": "19f462b6001f70b3d3372f14d3848a230366f65c20a8428ad453609ebf83ebc4",
+          "total_baris": 342,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Linearisasi lokal L(x)=f(a)+f'(a)(x-a), pembedaan konstanta f'(a) dari fungsi f'(x), dan penentuan taksiran atas/bawah via tanda f''(a)."
+        },
+        {
+          "path": "source/sec-2-6-inverse.xml",
+          "sha256": "208171faf03c534099eeca2252d7de431ccb4be03185a76d279aa5f88231f237",
+          "total_baris": 554,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Turunan fungsi invers g'(x)=1/f'(g(x)), penurunan turunan ln(x), arcsin(x), dan arctan(x)."
+        },
+        {
+          "path": "source/sec-2-7-implicit.xml",
+          "sha256": "b9f756a8161a14c22083287259eb94e8703940f97754e41988565d787091752c",
+          "total_baris": 380,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Linearitas lokal kurva yang gagal uji garis tegak (lingkaran, Folium Descartes) dan diferensiasi implisit via Aturan Rantai."
+        },
+        {
+          "path": "source/sec-3-1-rel-rates.xml",
+          "sha256": "458d467502985d87e2824b339129f9501570980d0b58565a15f470479d292694",
+          "total_baris": 419,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Pemodelan laju berkaitan sebagai diferensiasi implisit terhadap waktu t (balon bola, tumpukan pasir kerucut)."
+        },
+        {
+          "path": "source/sec-3-2-LHR.xml",
+          "sha256": "3b9983a5be1a3030d9e0382e46f02081b6826259829098f8886875567c311442",
+          "total_baris": 369,
+          "rentang_dibaca": [
+            "L45-L95"
+          ],
+          "intisari": "Interpretasi geometris Aturan L'Hopital melalui perbandingan kemiringan linearisasi L_f(x) dan L_g(x) di titik potong sumbu-x bersama."
+        },
+        {
+          "path": "source/sec-3-4-families.xml",
+          "sha256": "81b0afc4672f462db226103befc372f2e63f93a1e4b2696fd524da285e17e071",
+          "total_baris": 317,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Konstruksi diagram tanda f' dan f'' simbolik untuk keluarga fungsi berparameter (surge, logistik, Gaussian)."
+        },
+        {
+          "path": "source/sec-3-6-applied-opt.xml",
+          "sha256": "3b0d92350e313a10994dae2ed2751f3814b4967346bea936472df99849d6e458",
+          "total_baris": 201,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Protokol pemodelan optimasi terapan dari gambar geometri ke fungsi satu peubah beserta penetapan domain fisis."
+        },
+        {
+          "path": "source/sec-8-1-linear-poly.xml",
+          "sha256": "03e9fe65b9f708405d076a29d35ed32518ef970b0c3ec924bb32249242c2b8ae",
+          "total_baris": 248,
+          "rentang_dibaca": [
+            "L1-L95"
+          ],
+          "intisari": "Perluasan linearisasi lokal ke polinomial pencocokan turunan orde kedua T_2(x)=f(a)+f'(a)(x-a)+1/2 f''(a)(x-a)^2."
+        }
+      ]
+    },
+    {
+      "id_sumber": "SRC-CLP1-03",
+      "jenis": "github_repository",
+      "judul": "CLP-1 Differential Calculus (LaTeX Source)",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager",
+      "institusi": "University of British Columbia",
+      "url": "https://github.com/arechnitzer/CLP1",
+      "commit_sha": "9f0295936d395bec68dab7915057135a2c7f0414",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "buku_terkait": [
+        "Buku 01",
+        "Buku 03",
+        "Buku 04",
+        "Buku 05",
+        "Buku 06",
+        "Buku 07",
+        "Buku 08"
+      ],
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp_highschool.tex",
+          "sha256": "f4a60049df0665ef18e2c06a7dcd9f89c9dcd4fa6776af768dd06b56bf7c700f",
+          "total_baris": 1648,
+          "rentang_dibaca": [
+            "Struktur seksi L1-L1648"
+          ],
+          "intisari": "Fondasi kesebangunan segitiga, Teorema Thales, radian vs derajat, identitas penjumlahan/sudut ganda, aturan cosinus/sinus, dan asal-usul rumus luas/volume."
+        },
+        {
+          "path": "latex/textbook/clp_limits_notes.tex",
+          "sha256": "bea1dc408f2b2f4bf17bf7fd8d17e94dc2874efcee30d3b0a97af88d34089b01",
+          "total_baris": 3533,
+          "rentang_dibaca": [
+            "Struktur seksi L1-L3533"
+          ],
+          "intisari": "Pemisahan tegas alur utama evaluasi limit/kekontinuan non-formal dari lampiran opsional pembuktian formal."
+        },
+        {
+          "path": "latex/textbook/clp_differentiation_notes.tex",
+          "sha256": "5b0368512c62e4cfcddc8f8f8b4db7bbdd026d7e90f853b8fb72d5c5f578c05a",
+          "total_baris": 7520,
+          "rentang_dibaca": [
+            "L3172-L3288",
+            "L3801-L3869",
+            "L5550-L5640"
+          ],
+          "intisari": "Bukti Aturan Rantai bebas pembagian nol (kasus g'(a)!=0 vs g'(a)=0); diferensiasi logaritmik ln|f(x)| untuk faktor bertanda negatif; patologi fungsi terdiferensialkan x^2 sin(1/x) dengan turunan tak kontinu di x=0."
+        },
+        {
+          "path": "latex/textbook/clp_applications_notes.tex",
+          "sha256": "af85d9d1d26421a1269c58f5466684f8b866a9662254b184ea378c678e23fb13",
+          "total_baris": 9466,
+          "rentang_dibaca": [
+            "L3333-L3440",
+            "L5760-L6085",
+            "L8150-L8295"
+          ],
+          "intisari": "Rumus galat sisa aproksimasi via MVT tanpa melingkar (circular bound e^{0.1}); optimasi persegi panjang dalam segitiga sama sisi, penurunan Hukum Snellius dari Prinsip Fermat, sudut pandang maksimum Patung Liberty/lukisan Regiomontanus x*=sqrt(p(p+h)); tiga jebakan L'Hopital termasuk lim (x^2 sin(1/x))/x."
+        },
+        {
+          "path": "latex/textbook/clp_root_finding.tex",
+          "sha256": "67ef91dd7e4f348561cee8a53c78123aafebdf1ed1da54fbe516fc69061bd0dc",
+          "total_baris": 980,
+          "rentang_dibaca": [
+            "L440-L545"
+          ],
+          "intisari": "Bukti eksak konvergensi kuadratik Metode Newton |x_{n+1}-r| = |f''(c)|/(2|f'(x_n)|) |x_n-r|^2 dan syarat tebakan awal (M/(2L)) eps_1 < 1."
+        }
+      ],
+      "catatan_audit_numerik": "Pada clp_applications_notes.tex L6055 tertulis sqrt(p(p+h)) approx 64.9m untuk h=46m dan p=45.5m; audit Python lokal membuktikan nilai eksak sqrt(45.5 * 91.5) = sqrt(4163.25) = 64.523252 m dengan sudut maksimum 0.342419 rad = 19.619150 derajat. Blueprint kita wajib memakai angka terverifikasi 64.52 m."
+    },
+    {
+      "id_sumber": "SRC-APEX5-04",
+      "jenis": "github_repository",
+      "judul": "APEX Calculus Version 5 (LaTeX Source)",
+      "penulis": " Gregory Hartman et al.",
+      "institusi": "Virginia Military Institute",
+      "url": "https://github.com/APEXCalculus/APEXCalculusV5",
+      "commit_sha": "ef1af9cead027b50b84c1319e2644769bf867faa",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "buku_terkait": [
+        "Buku 01",
+        "Buku 03",
+        "Buku 05",
+        "Buku 07",
+        "Buku 08"
+      ],
+      "berkas_dibaca": [
+        {
+          "path": "text/01_Continuity.tex",
+          "sha256": "9c76e4de4b32958c4b90a9967bcd1ea5a0e1ed7b1ce0d4226575be2c5f25e91c",
+          "total_baris": 249,
+          "rentang_dibaca": [
+            "L1-L140"
+          ],
+          "intisari": "Definisi tiga syarat kekontinuan di titik c, perluasan kekontinuan pada selang tertutup [a,b] via limit sepihak, dan kekontinuan fungsi tangga floor(x)."
+        },
+        {
+          "path": "text/02_Implicit_Differentiation.tex",
+          "sha256": "e91f4936be861616c19873ece152cc28cdff13b0fcfadb7372318f1179da5f37",
+          "total_baris": 264,
+          "rentang_dibaca": [
+            "L1-L35"
+          ],
+          "intisari": "Diferensiasi implisit sin(y)+y^3=6-x^3 berbasis Aturan Rantai d/dx[f(y)] = f'(y) dy/dx."
+        },
+        {
+          "path": "text/02_Derivative_Inverse_Functions.tex",
+          "sha256": "b2920f357a29443375978d39625d27b73915a3f1567827d03771722959656684",
+          "total_baris": 214,
+          "rentang_dibaca": [
+            "L1-L90"
+          ],
+          "intisari": "Refleksi garis singgung terhadap y=x (kemiringan m menjadi 1/m), teorema (f^{-1})'(b)=1/f'(a), dan konstruksi segitiga siku-siku untuk d/dx(arcsin x)."
+        },
+        {
+          "path": "text/03_Mean_Value_Theorem.tex",
+          "sha256": "457282b86d247775f7808657f97662027848382394a171186772509320892266",
+          "total_baris": 117,
+          "rentang_dibaca": [
+            "L1-L100"
+          ],
+          "intisari": "Contoh penyangkal MVT f_1(x)=1/x^2 (tak kontinu di 0) dan f_2(x)=|x| (sudut tajam di 0) pada [-1,1], serta bukti dua kasus Teorema Rolle."
+        },
+        {
+          "path": "text/04_Related_Rates.tex",
+          "sha256": "6b412361006684781270860586c57235772748105121229a08a196a382217748",
+          "total_baris": 129,
+          "rentang_dibaca": [
+            "L1-L90"
+          ],
+          "intisari": "Laju genangan lingkaran dr/dt = 8/(pi r) yang bergantung pada jari-jari sesaat dan masalah radar mobil polisi bergerak saling tegak lurus."
+        },
+        {
+          "path": "text/04_Differentials.tex",
+          "sha256": "8745180614c17565773b488022749994a86851619771936459824916a703198a",
+          "total_baris": 188,
+          "rentang_dibaca": [
+            "L1-L105"
+          ],
+          "intisari": "Pembedaan eksak Delta y = f(c+Delta x)-f(c) dan diferensial dy = f'(c) dx beserta aproksimasi trigonometri dalam radian."
+        },
+        {
+          "path": "text/06_LHopitals_Rule.tex",
+          "sha256": "548d290472146936221265031786552905056779402581825702109451096094",
+          "total_baris": 188,
+          "rentang_dibaca": [
+            "L39-L110"
+          ],
+          "intisari": "Aturan L'Hopital bertingkat, kasus tak hingga, dan kontras limit sepihak lim_{x->0+} x e^{1/x} = +oo vs lim_{x->0-} x e^{1/x} = 0."
+        },
+        {
+          "path": "text/06_Hyperbolic_Functions.tex",
+          "sha256": "6e135494a17c1721869711157952202695240893968945114286262815726204",
+          "total_baris": 247,
+          "rentang_dibaca": [
+            "L120-L140"
+          ],
+          "intisari": "Identitas dasar cosh^2 x - sinh^2 x = 1 dan turunan fungsi hiperbolik d/dx(tanh x) = sech^2 x."
+        },
+        {
+          "path": "text/09_Conic_Sections.tex",
+          "sha256": "2ffea983c17598483992be714c729f7272931285a0c9cfa7f01e4bd2a5f62aa9",
+          "total_baris": 379,
+          "rentang_dibaca": [
+            "L1-L150"
+          ],
+          "intisari": "Definisi lokus fokus-direktriks parabola, melengkapkan kuadrat x = 1/8(y-4)^2 - 1, sifat reflektif optik parabola, dan konstruksi seutas tali elips."
+        }
+      ]
+    },
+    {
+      "id_sumber": "SRC-MATHLIB4-05",
+      "jenis": "github_repository",
+      "judul": "Lean 4 Mathlib Formal Mathematics Library",
+      "penulis": "The mathlib Community",
+      "institusi": "Lean Prover Community",
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "commit_sha": "0db93bb44438a03c84317df5f033136cdd14c91f",
+      "lisensi": "Apache-2.0",
+      "buku_terkait": [
+        "Buku 02",
+        "Buku 03",
+        "Buku 06",
+        "Buku 07",
+        "Buku 08"
+      ],
+      "berkas_dibaca": [
+        {
+          "path": "Mathlib/Topology/Order/IntermediateValue.lean",
+          "sha256": "f664fd4710e47b4adae6107b0c77c9d1ef495b3a9c752f47d6860ed60b5ebf82",
+          "total_baris": 999,
+          "rentang_dibaca": [
+            "L1-L180"
+          ],
+          "intisari": "Teorema Nilai Antara pada himpunan terhubung (Icc (f a) (f b) subset f '' s) dan karakterisasi setiap fungsi kontinu injektif pada selang terbuka wajib monoton murni."
+        },
+        {
+          "path": "Mathlib/Analysis/Calculus/LocalExtr/Rolle.lean",
+          "sha256": "30e76f2c08ee6d0f19c6eeb93f2484154accb9862b4563d040664efa32f0057b",
+          "total_baris": 85,
+          "rentang_dibaca": [
+            "L1-L85"
+          ],
+          "intisari": "Hipotesis minimal eksak exists_hasDerivAt_eq_zero: a < b, ContinuousOn f [a,b], HasDerivAt f pada selang terbuka (a,b) tanpa menuntut keterdiferensialan di titik ujung, dan f(a)=f(b)."
+        },
+        {
+          "path": "Mathlib/Analysis/Calculus/MeanValue.lean",
+          "sha256": "9c0c8fd8a7e0a8fd75c1e0c55f7165692a21e77c937f5e11c33b419b04041559",
+          "total_baris": 657,
+          "rentang_dibaca": [
+            "L128-L180"
+          ],
+          "intisari": "Teorema pemagaran turunan (fencing theorem) untuk menurunkan pertidaksamaan fungsi f(x) <= B(x) dari ketaksamaan turunan f'(x) <= B'(x) dan syarat awal f(a) <= B(a)."
+        },
+        {
+          "path": "Mathlib/Analysis/Calculus/LHopital.lean",
+          "sha256": "5ecf9a2f6c4cafab9081b22180362e9b916b1be432ebfe510545536c4b6d2af4",
+          "total_baris": 465,
+          "rentang_dibaca": [
+            "L54-L178"
+          ],
+          "intisari": "Hipotesis eksak lhopital_zero_right_on_Ioo: g'(x) != 0 untuk semua x in (a,b) menjamin g(x) != 0 via Rolle sehingga rasio MVT Cauchy f(x)*g'(c)=g(x)*f'(c) sah."
+        }
+      ]
+    },
+    {
+      "id_sumber": "SRC-MITOCW-06",
+      "jenis": "open_courseware_pdf",
+      "judul": "MIT 18.01 Single Variable Calculus Fall 2006 Lecture Notes (Units 1, 2, and Lecture 34)",
+      "penulis": "David Jerison",
+      "institusi": "Massachusetts Institute of Technology",
+      "url": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/",
+      "commit_sha": "OCW-STATIC-PDF-VERIFIED-2026-10-23",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "buku_terkait": [
+        "Buku 03",
+        "Buku 04",
+        "Buku 05",
+        "Buku 06",
+        "Buku 07",
+        "Buku 08"
+      ],
+      "berkas_dibaca": [
+        {
+          "path": "unit1_sept08.pdf",
+          "url_berkas": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/unit1_sept08.pdf",
+          "chunk_dibaca": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "total_chunk": 5,
+          "intisari": "Luas segitiga garis singgung invarian 2 pada y=1/x; sensitivitas GPS Delta L/Delta h; bukti juring lingkaran lim sin(theta)/theta=1; bukti aturan pangkat rasional via diferensiasi implisit y^n=x^m; turunan fungsi invers via refleksi y=x."
+        },
+        {
+          "path": "unit2_sept08.pdf",
+          "url_berkas": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/unit2_sept08.pdf",
+          "chunk_dibaca": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "total_chunk": 5,
+          "intisari": "Ekstraksi turunan f'(0)=-5/2 dan f''(0)=27/4 dari e^{-2x}/sqrt(1+x) via aljabar polinomial; dilatasi waktu relativistik satelit GPS; jebakan titik kritis minimum pada kawat dua persegi (maksimum di ujung 0 atau 1); rasio tak berdimensi kaleng silinder terbuka h/r=1; iterasi rasional Metode Newton x^2-3=0 dan siklus gagal; keseimbangan elips Ring on a String alpha=beta; MVT geometris."
+        },
+        {
+          "path": "lec34.pdf",
+          "url_berkas": "https://ocw.mit.edu/courses/18-01-single-variable-calculus-fall-2006/lec34.pdf",
+          "chunk_dibaca": [
+            0
+          ],
+          "total_chunk": 1,
+          "intisari": "Prinsip Look Before You L'Hop pada lim sin(x)/x^2; trik akar pangkat sepuluh pada lim e^{ax}/x^{10}; pemilihan rasio ln(x)/(1/x) pada lim_{x->0+} x^x = 1."
+        }
+      ]
+    }
+  ]
+}

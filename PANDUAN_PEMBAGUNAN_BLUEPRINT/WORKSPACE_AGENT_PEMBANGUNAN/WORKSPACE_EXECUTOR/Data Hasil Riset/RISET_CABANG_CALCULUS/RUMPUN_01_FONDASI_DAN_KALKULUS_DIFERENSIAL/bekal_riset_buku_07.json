@@ -1,0 +1,64 @@
+{
+  "nomor_buku": 7,
+  "judul_buku": "Turunan Implisit, Logaritmik, dan Invers",
+  "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+  "target_pembaca": "Mahasiswa kalkulus satu variabel dan pembelajar STEM mandiri yang perlu menguasai diferensiasi kurva implisit aljabar/transenden, diferensiasi logaritmik & fungsi u(x)^{v(x)}, serta seluruh turunan fungsi invers trigonometri dan hiperbolik.",
+  "audit_draf_lama": {
+    "sha256_baseline": "d0dc410b869e2b0fb1d346e702dcda177c7e44b88b43777a074f274e958816d4",
+    "jumlah_bab_lama": 21,
+    "jumlah_subbab_lama": 105,
+    "pertahankan": [
+      "Diferensiasi implisit orde pertama dan kedua, garis singgung-normal kurva implisit, kurva klasik aljabar, teorema turunan fungsi invers, dan turunan siklometrik/hiperbolik invers."
+    ],
+    "perbaiki_atau_ganti": [
+      "Pulihkan penuh blok Diferensiasi Logaritmik ln|f(x)| dan Turunan Menara Eksponen u(x)^{v(x)} yang hilang 100% pada draf lama.",
+      "Hapus Bab 16 draf lama (Teorema Fungsi Implisit dengan turunan parsial multivariabel -> milik Buku 16) dan bangun 19 bab bervariasi 5-7 subbab/bab (total 112 subbab)."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-ACS-02 :: source/sec-2-6-inverse.xml, sec-2-7-implicit.xml",
+    "SRC-APEX5-04 :: text/02_Implicit_Differentiation.tex, text/02_Derivative_Inverse_Functions.tex",
+    "SRC-CLP1-03 :: latex/textbook/clp_differentiation_notes.tex (L3801-L4859)",
+    "SRC-MITOCW-06 :: unit1_sept08.pdf (Lecture 5), unit2_sept08.pdf (Lecture 13: Ring on a String)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Folium Descartes x^3 + y^3 = 3axy dan Garis Singgung Puncak Daun",
+      "status_verifikasi": "SRC-ACS-02 sec-2-7-implicit.xml + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "dy/dx = (ay - x^2)/(y^2 - ax) memberikan kemiringan -1 di titik puncak daun (3a/2, 3a/2) dengan persamaan garis singgung x + y = 3a."
+    },
+    {
+      "nama": "Diferensiasi Logaritmik Menara Peubah y = x^x dan Minimum di 1/e",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Dari ln y = x ln x diperoleh y'/y = ln x + 1 sehingga d/dx(x^x) = x^x(ln x + 1), mencapai minimum global unik e^{-1/e} di x = 1/e."
+    },
+    {
+      "nama": "Keseimbangan Elips Implisit Cincin pada Tali (Ring on a String)",
+      "status_verifikasi": "SRC-MITOCW-06 unit2_sept08.pdf Lec 13 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pada sqrt(x^2+y^2) + sqrt((x-a)^2+(y-b)^2) = L, syarat y'(x) = 0 memberikan sin(alpha) = sin(beta) = a/L dengan titik setimbang terendah x* = (a/2)(1 - b/sqrt(L^2-a^2)) dan y* = (1/2)(b - sqrt(L^2-a^2)). Untuk a=3, b=1, L=5 terverifikasi eksak (x*, y*) = (9/8, -3/2)."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Relasi Implisit vs Fungsi Eksplisit dan Cabang Lokal pada Kurva Bidang", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Mekanisme Diferensiasi Implisit Berbasis Aturan Rantai d/dx[g(y)] = g'(y) dy/dx", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Garis Singgung, Garis Normal, serta Titik Singgung Mendatar dan Tegak pada Kurva Implisit", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Turunan Implisit Orde Kedua d^2y/dx^2 dan Penyederhanaan Menggunakan Persamaan Awal", "jumlah_subbab": 6},
+    {"no_bab": 5, "judul_bab": "Geometri Diferensial Irisan Kerucut Implisit dan Sifat Reflektif Optik Fokus", "jumlah_subbab": 5},
+    {"no_bab": 6, "judul_bab": "Kurva Aljabar Klasik: Folium Descartes, Lemniskat Bernoulli, Astroid, dan Kurva Lamé", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Kurva Implisit Transenden Campuran, Sudut Potong Dua Kurva, dan Keluarga Kurva Ortogonal", "jumlah_subbab": 7},
+    {"no_bab": 8, "judul_bab": "Turunan Fungsi Logaritma Alami ln|x| dan Logaritma Basis Umum dari Identitas Eksponensial", "jumlah_subbab": 5},
+    {"no_bab": 9, "judul_bab": "Teknik Diferensiasi Logaritmik untuk Hasil Kali, Hasil Bagi, dan Akar Multi-Faktor", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Diferensiasi Fungsi Menara Peubah u(x)^{v(x)}: Dekomposisi Dua Efek dan Grafik x^x", "jumlah_subbab": 6},
+    {"no_bab": 11, "judul_bab": "Bukti Umum Aturan Pangkat Eksponen Real x^r dan Sensitivitas Elastisitas Logaritmik", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Geometri Refleksi y = x dan Teorema Turunan Fungsi Invers Satu Variabel", "jumlah_subbab": 5},
+    {"no_bab": 13, "judul_bab": "Menghitung (f^{-1})'(b) Tanpa Rumus Eksplisit f^{-1}(y) dan Jebakan Titik Kritis f'(a) = 0", "jumlah_subbab": 6},
+    {"no_bab": 14, "judul_bab": "Turunan Fungsi Invers Trigonometri Utama: Arcsin, Arccos, dan Arctan", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Turunan Arcsec, Arccsc, Arccot, Konvensi Domain Nilai Mutlak, dan Identitas Konstanta Jumlah", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Fungsi Hiperbolik Invers: Rumus Logaritmik Eksplisit dan Penurunan Turunan Aljabarnya", "jumlah_subbab": 5},
+    {"no_bab": 17, "judul_bab": "Aturan Rantai Terpadu pada Komposisi Implisit, Logaritmik, dan Siklometrik", "jumlah_subbab": 7},
+    {"no_bab": 18, "judul_bab": "Optimasi Terkendala Satu Derajat Kebebasan melalui Diferensiasi Implisit (Studi Kasus Ring on a String)", "jumlah_subbab": 7},
+    {"no_bab": 19, "judul_bab": "Sintesis Teknik Diferensiasi Lanjut dan Jembatan Menuju Rumus Integral Invers", "jumlah_subbab": 6}
+  ],
+  "total_bab": 19,
+  "total_subbab": 112
+}

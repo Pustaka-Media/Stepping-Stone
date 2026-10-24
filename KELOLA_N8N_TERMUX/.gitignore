@@ -1,0 +1,12 @@
+# Blokir seluruh berkas sementara, ekspor workflow, kredensial, dan cache Python
+# agar TIDAK PERNAH ada token/rahasia lokal yang tidak sengaja ter-commit ke Git.
+*.json
+*.tmp
+*.bak
+*.log
+*.sqlite
+*.sqlite-*
+.env
+.env.*
+__pycache__/
+*.py[cod]

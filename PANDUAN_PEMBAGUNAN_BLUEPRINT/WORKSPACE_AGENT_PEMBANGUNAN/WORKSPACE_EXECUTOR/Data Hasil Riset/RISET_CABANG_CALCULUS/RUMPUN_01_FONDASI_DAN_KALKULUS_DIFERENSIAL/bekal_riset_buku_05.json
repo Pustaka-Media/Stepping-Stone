@@ -1,0 +1,66 @@
+{
+  "nomor_buku": 5,
+  "judul_buku": "Aplikasi Turunan dalam Optimasi dan Laju Berkaitan",
+  "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+  "target_pembaca": "Mahasiswa teknik, fisika, matematika, dan ekonomi serta pembelajar mandiri yang ingin menerjemahkan masalah dunia nyata menjadi persamaan laju berkaitan dan optimasi satu peubah yang ketat.",
+  "audit_draf_lama": {
+    "sha256_baseline": "157146d974002b7c9f26ccf4e144ceb3e98a8e5f86dfca914e1c8f75abbc86cd",
+    "jumlah_bab_lama": 20,
+    "jumlah_subbab_lama": 100,
+    "pertahankan": [
+      "Alur optimasi selang tertutup, geometri bangun datar/ruang, masalah jarak terdekat ke kurva, waktu tempuh lintasan campuran/optika, dan optimasi marginal ekonomi satu variabel."
+    ],
+    "perbaiki_atau_ganti": [
+      "Pulihkan penuh Laju Berkaitan (Related Rates) pada Bab 01-08 (hilang 0% pada draf lama).",
+      "Hapus seluruh kebocoran multivariabel, Pengali Lagrange, dan gradient descent (milik Buku 18) dan isi penuh 120 Brief tajam pada 21 bab bervariasi 5-7 subbab/bab."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-MITOCW-06 :: unit2_sept08.pdf (Lectures 11-12)",
+    "SRC-CLP1-03 :: latex/textbook/clp_applications_notes.tex (L342-L813, L4731-L6370)",
+    "SRC-APEX5-04 :: text/04_Related_Rates.tex (L1-L90), text/04_Optimization.tex",
+    "SRC-ACS-02 :: source/sec-3-1-rel-rates.xml, sec-3-6-applied-opt.xml"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Radar Polisi Segitiga 3-4-5 & Larangan Substitusi Dini",
+      "status_verifikasi": "SRC-MITOCW-06 unit2_sept08.pdf Lec 12 Ex 1 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "30^2 + x^2 = D^2 menghasilkan x' = (D/x) D'. Saat D = 50 ft, x = 40 ft, dan D' = -80 ft/s, diperoleh x' = -100 ft/s (melebihi batas 95 ft/s)."
+    },
+    {
+      "nama": "Kawat Dipotong Dua Persegi: Titik Kritis Adalah Minimum, Titik Ujung Adalah Maksimum",
+      "status_verifikasi": "SRC-MITOCW-06 unit2_sept08.pdf Lec 11 Ex 4 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "A(x) = x^2/16 + (1-x)^2/16 pada [0,1] mencapai minimum global 1/32 di titik kritis x = 1/2 dan maksimum global 1/16 di kedua titik ujung x = 0 dan x = 1."
+    },
+    {
+      "nama": "Prinsip Fermat -> Hukum Snellius & Sudut Pandang Maksimum Regiomontanus",
+      "status_verifikasi": "SRC-CLP1-03 L5889-L6060 + KOREKSI_NUMERIK_PYTHON",
+      "uraian": "Minimisasi waktu tempuh cahaya menghasilkan sin(theta_i)/sin(theta_r) = c_a/c_w. Maksimisasi sudut pandang theta(x) = arctan((p+h)/x) - arctan(p/x) menghasilkan rata-rata geometri x* = sqrt(p(p+h)); untuk p=45.5 m, h=46 m diperoleh x* = 64.523252 m (mengoreksi typo pembulatan 64.9 m pada teks sumber)."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Prinsip Laju Berkaitan: Variabel Implisit Waktu dan Protokol Pemodelan", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Laju Berkaitan pada Bangun Datar dan Bangun Ruang yang Mengembang", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Geometri Pythagoras dalam Laju Berkaitan: Tangga Meluncur, Persimpangan, dan Radar", "jumlah_subbab": 7},
+    {"no_bab": 4, "judul_bab": "Kesebangunan Segitiga dalam Laju Berkaitan: Tangki Kerucut, Bayangan Lampu, dan Palung", "jumlah_subbab": 5},
+    {"no_bab": 5, "judul_bab": "Laju Berkaitan Sudut dan Trigonometri: Kamera Pelacak, Mercusuar Berputar, dan Aturan Cosinus", "jumlah_subbab": 6},
+    {"no_bab": 6, "judul_bab": "Laju Berkaitan Fisika & Rekayasa: Hukum Gas Ideal, Rangkaian Paralel, dan Lensa Tipis", "jumlah_subbab": 5},
+    {"no_bab": 7, "judul_bab": "Rantai Laju Berkaitan Multi-Tahap dan Diagnosis Kesalahan Substitusi Dini", "jumlah_subbab": 5},
+    {"no_bab": 8, "judul_bab": "Sensitivitas Laju terhadap Geometri Wadah dan Transisi Menuju Optimasi", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Anatomi Masalah Optimasi Satu Variabel, Fungsi Tujuan, dan Persamaan Kendala", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Teorema Nilai Ekstrem pada Selang Tertutup [a, b] dan Metode Selang Tertutup", "jumlah_subbab": 5},
+    {"no_bab": 11, "judul_bab": "Jebakan Titik Ujung vs Titik Kritis: Kawat Dua Bangun dan Domain Terbatas Fisis", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Optimasi pada Selang Terbuka atau Tak Terbatas dan Uji Kriteria Titik Kritis Tunggal", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Optimasi Geometri Datar: Pagar Lahan, Jendela Norman, dan Bangun Terlukis dalam Kurva", "jumlah_subbab": 5},
+    {"no_bab": 14, "judul_bab": "Optimasi Bangun Ruang Terlukis: Silinder, Kerucut, dan Bola", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Desain Kemasan Tak Berdimensi: Kaleng Terbuka vs Tertutup, Kotak Lipat, dan Biaya Bahan Berbeda", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Jarak Minimum dan Maksimum Titik ke Kurva Aljabar serta Trik Minimisasi Kuadrat Jarak", "jumlah_subbab": 5},
+    {"no_bab": 17, "judul_bab": "Optimasi Sudut dan Trigonometri: Masalah Galeri Regiomontanus, Talang Hujan, dan Koridor Siku", "jumlah_subbab": 7},
+    {"no_bab": 18, "judul_bab": "Lintasan Waktu dan Biaya Minimum: Pipa Seberang Sungai dan Hukum Pembiasan Fermat-Snellius", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Optimasi Ekonomi Satu Peubah: Biaya Rata-Rata Minimum = Biaya Marginal dan Laba Maksimum", "jumlah_subbab": 6},
+    {"no_bab": 20, "judul_bab": "Model Persediaan EOQ, Waktu Panen Optimum, dan Dosis Farmakokinetik Puncak", "jumlah_subbab": 5},
+    {"no_bab": 21, "judul_bab": "Optimasi dengan Fungsi tak Mulus/Sepotong-Sepotong dan Sintesis Pemodelan Rumpun 01", "jumlah_subbab": 6}
+  ],
+  "total_bab": 21,
+  "total_subbab": 120
+}

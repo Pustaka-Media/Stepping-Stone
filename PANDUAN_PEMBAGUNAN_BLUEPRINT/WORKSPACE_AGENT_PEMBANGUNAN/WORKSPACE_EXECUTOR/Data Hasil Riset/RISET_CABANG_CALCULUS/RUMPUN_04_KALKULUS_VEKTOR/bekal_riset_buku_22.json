@@ -1,0 +1,69 @@
+{
+  "buku": "Buku 22",
+  "judul": "Medan Vektor: Definisi, Visualisasi, dan Operasi Dasar",
+  "rumpun": "04. Kalkulus Vektor",
+  "baseline_blueprint": {
+    "path": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/04. Kalkulus Vektor/Blueprint Buku 22.md",
+    "sha256_awal": "33143696a07164a50a6a043c27e337ff1e38f7f6c25def2d1c58e25cb1867df6",
+    "jumlah_bab_awal": 20,
+    "status_audit": "PERTAHANKAN_20_BAB_DENGAN_PENYELARASAN_VEKTOR_TERIKAT_DAN_GARIS_ALIR"
+  },
+  "target_struktur": {
+    "jumlah_bab": 20,
+    "jumlah_subbab": 117,
+    "sebaran_subbab_per_bab": [6, 5, 6, 6, 6, 6, 6, 7, 6, 6, 5, 6, 7, 6, 5, 5, 6, 5, 6, 6]
+  },
+  "sumber_primer_terkait": ["SRC-CLP4-VF-01", "SRC-ACV-VEC-03", "SRC-APEX5-VEC-04"],
+  "batas_lintas_buku": {
+    "prasyarat_dari": ["Buku 15 (Vektor 3D & Koordinat Silinder/Bola)", "Buku 16 (Kurva Ruang & TNB)", "Buku 17 (Gradien & Turunan Berarah)"],
+    "dilarang_masuk_ke": ["Buku 23 (Divergensi, Curl, Laplacian)", "Buku 24 (Integral Garis Medan Vektor)", "Buku 25 (FTCLI & Medan Konservatif)", "Buku 35 & 37 (Teori Umum Sistem PDB & Potret Fase)"]
+  },
+  "bukti_matematika_terverifikasi": [
+    {
+      "id": "B22-MATH-01",
+      "topik": "Ortogonalitas Medan Rotasi Benda Tegar F(r) = omega x r terhadap Vektor Posisi r dan Sumbu omega",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk omega konstan tak-nol di R^3 dan F(r) = omega x r, berlaku r . F(r) = 0 dan omega . F(r) = 0 di seluruh R^3, serta ||F(r)|| = ||omega|| * d(r, garis_omega)."
+    },
+    {
+      "id": "B22-MATH-02",
+      "topik": "Penskalaan Besaran Keluarga Medan Terpusat Pangkat-p F_p(r) = r / ||r||^p",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk r != 0, ||F_p(r)|| = ||r||^(1-p), menyatukan pegas harmonik (p=0, ||F||=r), radial satuan (p=1, ||F||=1), kawat bermuatan 2D (p=2, ||F||=1/r), dan gravitasi/Coulomb 3D (p=3, ||F||=1/r^2)."
+    },
+    {
+      "id": "B22-MATH-03",
+      "topik": "Invarian Pertama Garis Alir Hiperbolik vs Elips",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Pada F = <x, -y> berlaku d/dt(xy) = 0 (hiperbola xy = C), sedangkan pada G = <-4y, x> berlaku d/dt(x^2 + 4y^2) = 0 (orbit tertutup elips)."
+    },
+    {
+      "id": "B22-MATH-04",
+      "topik": "Ortogonalitas Eksak Medan Gradien Dipol 2D dan Fungsi Arus Konjugatnya",
+      "status": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "pernyataan": "Untuk phi(x,y) = x/(x^2+y^2) dan psi(x,y) = y/(x^2+y^2) pada R^2 \\ {(0,0)}, berlaku grad(phi) . grad(psi) = 0 identik."
+    }
+  ],
+  "rencana_bab": [
+    {"bab": 1, "judul": "Dari Vektor Bebas ke Vektor Terikat di Titik Evaluasi P dalam R^3", "jumlah_subbab": 6},
+    {"bab": 2, "judul": "Penguraian Tangensial-Normal Titik-Demi-Titik pada Lintasan dan Permukaan", "jumlah_subbab": 5},
+    {"bab": 3, "judul": "Definisi Formal Medan Vektor di R^2 dan R^3: Domain, Singularitas, dan Komponen", "jumlah_subbab": 6},
+    {"bab": 4, "judul": "Tafsir Ganda Medan Vektor dalam Sains: Medan Gaya, Medan Kecepatan Fluida, dan Fluks Panas", "jumlah_subbab": 6},
+    {"bab": 5, "judul": "Seni Menggambar dan Penskalaan Plot Panah Medan Vektor 2D dan 3D", "jumlah_subbab": 6},
+    {"bab": 6, "judul": "Membaca Rumus dari Gambar dan Mencocokkan Ciri Geometri Medan Vektor", "jumlah_subbab": 6},
+    {"bab": 7, "judul": "Medan Seragam, Medan Geser (Shear Flow), dan Medan Linear Matriks F(x) = Ax", "jumlah_subbab": 6},
+    {"bab": 8, "judul": "Keluarga Medan Terpusat Pangkat-p (r / ||r||^p): Pegas Linear, Kawat 2D, dan Hukum Kuadrat Terbalik", "jumlah_subbab": 7},
+    {"bab": 9, "judul": "Medan Sirkular, Medan Rotasi Benda Tegar omega x r, dan Pusaran Tak-Seragam", "jumlah_subbab": 6},
+    {"bab": 10, "judul": "Medan Gradien nabla phi sebagai Jembatan dari Fungsi Skalar ke Medan Vektor", "jumlah_subbab": 6},
+    {"bab": 11, "judul": "Aljabar Titik-Demi-Titik: Kombinasi Linear, Perkalian Fungsi Skalar, Kali Titik, dan Kali Silang Medan", "jumlah_subbab": 5},
+    {"bab": 12, "judul": "Medan Vektor Satuan Lokal: Kerangka Basis Polar, Silinder, dan Bola", "jumlah_subbab": 6},
+    {"bab": 13, "judul": "Garis Alir (Flow Lines / Streamlines): Persamaan r'(t) = F(r(t)) vs Kurva Bebas-Parameter", "jumlah_subbab": 7},
+    {"bab": 14, "judul": "Mencari Kurva Alir Sederhana lewat Invarian Pertama dan Ketegaklurusan Ekipotensial-Garis Alir", "jumlah_subbab": 6},
+    {"bab": 15, "judul": "Titik Stagnasi, Medan Stasioner vs Tak-Stasioner F(x, t), dan Garis Jejak", "jumlah_subbab": 5},
+    {"bab": 16, "judul": "Kekontinuan dan Keterdiferensialan Medan Vektor Komponen-Demi-Komponen", "jumlah_subbab": 5},
+    {"bab": 17, "judul": "Katalog Kesalahan Umum: Mencampur Titik vs Vektor, Lupa Penskalaan Panah, dan Salah Domain Singular", "jumlah_subbab": 6},
+    {"bab": 18, "judul": "Pengantar Tiga Pertanyaan Inti Kalkulus Vektor: Sebaran, Putaran, dan Akumulasi Kerja", "jumlah_subbab": 5},
+    {"bab": 19, "judul": "Latihan Terpadu Lintas Topik: Identifikasi Plot, Aljabar Medan, Superposisi Dipol, dan Garis Alir", "jumlah_subbab": 6},
+    {"bab": 20, "judul": "Studi Kasus Komprehensif: Pemodelan Medan Angin Siklon Tropis dan Medan Superposisi Dua Muatan Titik", "jumlah_subbab": 6}
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "status": "LOLOS_100_PERSEN",
+  "waktu_validasi_utc": "2026-10-22T19:52:36Z",
+  "cabang_git": "arena/6cbb81ed-stepping-stone",
+  "baseline_locks_terverifikasi": true,
+  "perubahan_blueprint_produksi": 0,
+  "jumlah_sumber_primer_terverifikasi": 6,
+  "jumlah_buku_diriset": 6,
+  "total_rencana_bab_r02": 125,
+  "total_rencana_subbab_r02": 730,
+  "ringkasan_per_buku": [
+    {
+      "nomor_buku": 9,
+      "judul_buku": "Integral Tak Tentu dan Antiturunan",
+      "bab_lama": 19,
+      "bab_rencana": 20,
+      "subbab_rencana": 116,
+      "distribusi_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "nomor_buku": 10,
+      "judul_buku": "Integral Tentu dan Teorema Dasar Kalkulus",
+      "bab_lama": 19,
+      "bab_rencana": 21,
+      "subbab_rencana": 123,
+      "distribusi_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "nomor_buku": 11,
+      "judul_buku": "Teknik Integrasi",
+      "bab_lama": 22,
+      "bab_rencana": 22,
+      "subbab_rencana": 129,
+      "distribusi_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "nomor_buku": 12,
+      "judul_buku": "Integral Tak Wajar",
+      "bab_lama": 16,
+      "bab_rencana": 19,
+      "subbab_rencana": 110,
+      "distribusi_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "nomor_buku": 13,
+      "judul_buku": "Aplikasi Integral pada Luas, Volume, dan Panjang Kurva",
+      "bab_lama": 18,
+      "bab_rencana": 23,
+      "subbab_rencana": 135,
+      "distribusi_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "nomor_buku": 14,
+      "judul_buku": "Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata",
+      "bab_lama": 20,
+      "bab_rencana": 20,
+      "subbab_rencana": 117,
+      "distribusi_subbab_unik": [
+        5,
+        6,
+        7
+      ]
+    }
+  ],
+  "verifikasi_matematika_lokal": {
+    "jumlah_pembuktian_lokal": 24,
+    "buku_09": "4/4 terverifikasi (domain terbelah 1/x, pemecahan (3x-5)/sqrt(4-x^2), drift periodik cos^2 x, IVP pengereman s(3)=64 m)",
+    "buku_10": "4/4 terverifikasi (Riemann kanan R_n = 2/3 + 4/n + 4/(3n^2), Leibniz G'(x), TNR c=sqrt(3), apitan prima 200-digit Li(x))",
+    "buku_11": "4/4 terverifikasi (IBP siklik e^{2x}sin(3x), reduksi sec^3 x, kuadrat lengkap sqrt(x^2+4x), pecahan parsial campuran)",
+    "buku_12": "4/4 terverifikasi (cermin p-integral = 2, split x=1 int dx/sqrt(x^3+1) = 2.80436421065091, IBP sin(x)/x, jebakan PV x/(1+x^2))",
+    "buku_13": "4/4 terverifikasi (cincin vs kulit sumbu x=-1 = 16*pi/3, busur semikubik (13^(3/2)-8)/27, zona bola Archimedes, luas kutub pi & kardioida 8a)",
+    "buku_14": "4/4 terverifikasi (pompa kerucut lapisan == pusat massa = 15*pi*rho*g, hidrostatik trapesium 24*rho*g, sentroid + Pappus bola, suhu 80 C vs 85 C & AC RMS 220 V)"
+  }
+}

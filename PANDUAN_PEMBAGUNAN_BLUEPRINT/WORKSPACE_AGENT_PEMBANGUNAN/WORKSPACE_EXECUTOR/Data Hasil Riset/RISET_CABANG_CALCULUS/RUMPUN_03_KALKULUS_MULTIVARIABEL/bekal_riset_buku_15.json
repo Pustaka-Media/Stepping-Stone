@@ -1,0 +1,73 @@
+{
+  "nomor_buku": 15,
+  "judul_buku": "Fungsi Multivariabel dan Geometri Ruang",
+  "rumpun": "03. Kalkulus Multivariabel",
+  "target_pembaca": "Mahasiswa sains, seluruh cabang teknik, ekonomi kuantitatif, ilmu data, dan pembelajar mandiri yang memasuki kalkulus multivariabel dari fondasi koordinat ruang R^3, aljabar vektor statis, permukaan kuadrik, peta kontur, hingga topologi dasar dan limit multivariabel.",
+  "audit_draf_lama": {
+    "sha256_baseline": "5a8debebe4c751e122faad5edb931fdb4f02981508c1562ef638ff14b68856ae",
+    "jumlah_bab_lama": 22,
+    "jumlah_subbab_lama": 0,
+    "pertahankan": [
+      "Struktur 22 bab yang membuka Rumpun 03 dari sistem koordinat R^3, persamaan garis-bidang, permukaan silinder & kuadrik, domain fungsi multivariabel, kurva kontur, hingga limit & kekontinuan.",
+      "Penguncian batas tegas: medan vektor F(x,y,z) dikunci di Buku 22 dan bukti kekompakan abstrak ruang metrik dikunci di Buku 39."
+    ],
+    "perbaiki_atau_ganti": [
+      "Hapus permanen tambalan darurat 'modul vektor tanpa Buku 22' di Buku 15, 17, dan 21 dengan menuntaskan Aljabar Vektor R^3 (dot product, proyeksi, cross product, hasil kali skalar rangkap) secara resmi dan utuh di Bab 2-4 Buku 15.",
+      "Tambahkan topologi dasar R^n (himpunan terbuka, tertutup, titik batas, terbatas, kompak) serta lawan contoh legendaris CLP-3 f(x,y) = (2x-y)^2/(x-y) yang bernilai limit 0 sepanjang semua garis lurus namun divergen pada y = x - x^3."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP3-GEOM-01 :: latex/textbook/clp_3d_geometry.tex (L1-L4407)",
+    "SRC-CLP3-PD-02 :: latex/textbook/clp_partial_derivs.tex (L1-L560)",
+    "SRC-ACV-MV-04 :: source/S_Precalc_CrossProduct.ptx, S_Precalc_Plane.ptx, S_mv_deriv_functions.ptx, S_mv_deriv_limits.ptx",
+    "SRC-APEX5-MV-05 :: text/10_Cross_Product.tex, text/10_Planes.tex, text/12_Multivariable_Limit.tex"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Volume Paralelepiped dan Jarak Terpendek Dua Garis Bersilangan",
+      "status_verifikasi": "SRC-CLP3-GEOM-01 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Rusuk u=(2,-1,3), v=(1,4,-2), w=(3,0,5) memberi v x w = (20,-11,-12) dan volume |u . (v x w)| = 15; garis bersilangan r1(t)=(1,0,2)+t(2,-1,2) dan r2(s)=(3,3,0)+s(1,2,-2) berjarak kuadrat minimum eksak 16/65 (d = 4/sqrt(65))."
+    },
+    {
+      "nama": "Klasifikasi Permukaan Kuadrik Teracak lewat Pelengkapan Kuadrat",
+      "status_verifikasi": "SRC-CLP3-GEOM-01 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Persamaan 4x^2 - y^2 + 2z^2 - 8x + 6y + 4z - 7 = 0 ekuivalen eksak dengan (x-1)^2 - (y-3)^2/4 + (z+1)^2/2 = 1 (hiperboloida berdaun satu berpusat di (1,3,-1) bersumbu sejajar sumbu-y)."
+    },
+    {
+      "nama": "Jebakan Limit CLP-3 yang Nol pada Semua Sinar Lurus namun Divergen pada Kurva Kubik",
+      "status_verifikasi": "SRC-CLP3-PD-02 L442-L540 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Untuk f(x,y) = (2x-y)^2/(x-y) (x != y), f(x,x) = 0, limit sepanjang setiap sinar lurus theta = konstan bernilai 0, tetapi sepanjang kurva y = x - x^3 berlaku f(x, x-x^3) = (1+x^2)^2 / x -> +-oo."
+    },
+    {
+      "nama": "Kontras Konvergensi Seragam Polar 3x^2 y/(x^2+y^2) vs Ketakadaan Limit Parabolik x^2 y/(x^4+y^2)",
+      "status_verifikasi": "SRC-ACV-MV-04 S_mv_deriv_limits.ptx + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "|3x^2 y/(x^2+y^2)| <= 3 sqrt(x^2+y^2) -> 0 dengan delta = eps/3, sedangkan x^2 y/(x^4+y^2) bernilai 0 pada semua garis y = mx tetapi bernilai 1/2 sepanjang parabola y = x^2."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Sistem Koordinat Ruang R^3, Jarak Euclid, dan Persamaan Bola", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Vektor di R^2 dan R^3: Komponen, Norma, Vektor Satuan, dan Kombinasi Linear", "jumlah_subbab": 6},
+    {"no_bab": 3, "judul_bab": "Hasil Kali Titik (Dot Product), Sudut Antarvektor, Proyeksi Ortogonal, dan Penguraian Gaya", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Hasil Kali Silang (Cross Product), Luas Jajargenjang, dan Volume Paralelepiped", "jumlah_subbab": 7},
+    {"no_bab": 5, "judul_bab": "Persamaan Vektor Garis, Garis Bersilangan (Skew Lines), dan Bidang dalam Ruang", "jumlah_subbab": 6},
+    {"no_bab": 6, "judul_bab": "Jarak dan Sudut Geometri Ruang: Titik-Garis, Titik-Bidang, dan Perpotongan Dua Bidang", "jumlah_subbab": 5},
+    {"no_bab": 7, "judul_bab": "Permukaan Silindris dan Prinsip Irisan Melintang (Traces) di Ruang Tiga Dimensi", "jumlah_subbab": 6},
+    {"no_bab": 8, "judul_bab": "Klasifikasi Enam Keluarga Permukaan Kuadrik dan Teknik Melengkapkan Kuadrat", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Fungsi Dua dan Lebih Peubah: Domain Alami, Jangkauan, dan Representasi Tabel-Aljabar", "jumlah_subbab": 6},
+    {"no_bab": 10, "judul_bab": "Grafik Permukaan z = f(x,y) dan Pembacaan Profil Penampang Vertikal", "jumlah_subbab": 5},
+    {"no_bab": 11, "judul_bab": "Kurva Ketinggian (Level Curves), Peta Kontur Topografi, dan Isokuan Ekonomi", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Fungsi Tiga Peubah w = f(x,y,z) dan Permukaan Ketinggian (Isosurfaces)", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Topologi Dasar R^n: Bola Terbuka, Titik Batas, Himpunan Terbuka, Tertutup, dan Kompak", "jumlah_subbab": 7},
+    {"no_bab": 14, "judul_bab": "Konsep Limit Fungsi Multivariabel dan Mengapa Pendekatan Dua Arah Tidak Lagi Cukup", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Hukum Limit Multivariabel, Bentuk Tak Tentu Aljabar, dan Teorema Apit (Squeeze Theorem)", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Membuktikan Limit Tidak Ada: Uji Dua Lintasan, Kurva Parabolik, dan Jebakan Sinar Lurus CLP-3", "jumlah_subbab": 5},
+    {"no_bab": 17, "judul_bab": "Limit dalam Koordinat Polar dan Kriteria Konvergensi Seragam terhadap Sudut theta", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Kekontinuan Fungsi Multivariabel, Fungsi Komposisi, dan Perluasan Kontinu di Titik Berlubang", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Katalog Kesalahan Umum: Domain Tersembunyi, Ilusi Garis Lurus y=mx, dan Salah Klasifikasi Kuadrik", "jumlah_subbab": 5},
+    {"no_bab": 20, "judul_bab": "Pemodelan Ruang Keadaan Multivariabel dalam Fisika Termal, Geodesi, dan Ekonomi Produksi", "jumlah_subbab": 6},
+    {"no_bab": 21, "judul_bab": "Latihan Terpadu Lintas Topik: Vektor, Bidang, Kuadrik, Kontur, dan Diagnostik Limit", "jumlah_subbab": 5},
+    {"no_bab": 22, "judul_bab": "Studi Kasus Komprehensif: Rekonstruksi Medan Ketinggian Topografi dan Audit Keterbatasan Lereng", "jumlah_subbab": 6}
+  ],
+  "total_bab": 22,
+  "total_subbab": 129
+}

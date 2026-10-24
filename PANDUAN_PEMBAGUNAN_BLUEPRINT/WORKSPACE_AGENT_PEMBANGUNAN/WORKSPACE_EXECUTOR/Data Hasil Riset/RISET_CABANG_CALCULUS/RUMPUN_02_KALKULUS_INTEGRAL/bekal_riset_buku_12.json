@@ -1,0 +1,69 @@
+{
+  "nomor_buku": 12,
+  "judul_buku": "Integral Tak Wajar",
+  "rumpun": "02. Kalkulus Integral",
+  "target_pembaca": "Mahasiswa matematika, fisika, teknik elektro/mesin, statistika, aktuaria, dan pembelajar mandiri yang memerlukan penguasaan ketat atas limit integral berdomain tak hingga, singularitas vertikal, uji konvergensi asimtotik, fungsi Gamma, dan absis konvergensi Laplace.",
+  "audit_draf_lama": {
+    "sha256_baseline": "ee600957e5b557dbce9d1bf6a2e8d2b13cd865ae2839702484d75c74a3b296df",
+    "jumlah_bab_lama": 16,
+    "jumlah_subbab_lama": 0,
+    "pertahankan": [
+      "Klasifikasi Tipe I dan Tipe II (ujung selang maupun titik interior), uji perbandingan langsung & limit, konvergensi mutlak vs bersyarat, fungsi Gamma, serta transisi menuju uji integral deret (Buku 30) dan transformasi Laplace (Buku 36)."
+    ],
+    "perbaiki_atau_ganti": [
+      "Perbaiki pelanggaran Pasal 8 Master Spec pada draf lama (16 bab < batas minimum 18 bab) menjadi 19 bab padat substansi tanpa pengisi.",
+      "Tambahkan tiga pilar wajib yang hilang: (1) Simetri Cermin Eksponen-p antara [1, oo) vs (0, 1] beserta keluarga Bertrand; (2) Integral Campuran Tipe I + Tipe II dan aturan pemecahan multi-singularitas; (3) Kontras Nilai Utama Cauchy vs konvergensi sejati, Paradoks Terompet Gabriel, dan batas galat pemotongan ekor numerik."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP2-INT-01 :: latex/textbook/clp_integral_notes.tex (L10242-L11244)",
+    "SRC-APEX5-INT-04 :: text/06_Improper_Integration.tex (L1-L337)",
+    "SRC-AC-INT-03 :: source/sec-6-5-improper.xml (L1-L334)",
+    "SRC-MIT1801-INT-06 :: lec35.pdf (Chunks 0-1 penuh)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Simetri Cermin Eksponen-p antara Ekor Tak-Hingga dan Asimtot Vertikal",
+      "status_verifikasi": "SRC-MIT1801-INT-06 lec35.pdf + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "int_1^oo x^{-3/2} dx = 2 (konvergen karena p = 3/2 > 1) dan cerminnya int_0^1 x^{-1/2} dx = 2 (konvergen karena p = 1/2 < 1), sedangkan p = 1 divergen logaritmik pada kedua rezim sekaligus."
+    },
+    {
+      "nama": "Pemecahan Selang di x = 1 pada int_0^oo dx / sqrt(x^3 + 1)",
+      "status_verifikasi": "SRC-MIT1801-INT-06 lec35.pdf + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pembandingan tunggal dengan x^{-3/2} pada [0, oo) gagal palsu di dekat 0; pemecahan di x = 1 memberi batas ketat 1/sqrt(2) < I < 1 + 2 = 3, dengan nilai eksak Gamma(1/3)Gamma(1/6)/(3*sqrt(pi)) = 2.80436421065091."
+    },
+    {
+      "nama": "Bukti Konvergensi Bersyarat int_1^oo (sin x / x) dx via Integrasi Parsial",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Integrasi parsial memberi int_1^R (sin x / x) dx = cos(1) - cos(R)/R - int_1^R (cos x / x^2) dx; suku sisa konvergen mutlak karena |cos x|/x^2 <= 1/x^2, sedangkan int_1^oo |sin x|/x dx = +oo."
+    },
+    {
+      "nama": "Jebakan Nilai Utama Cauchy pada Fungsi Ganjil x / (1 + x^2)",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Limit simetris lim_{R->oo} int_{-R}^R x/(1+x^2) dx bernilai 0 identik, tetapi cabang kanan int_0^R x/(1+x^2) dx = (1/2)ln(1+R^2) -> +oo sehingga integral tak wajarnya divergen."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Mengapa Integral Riemann Klasik Tidak Cukup: Ketakhinggaan Domain dan Ledakan Integran", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Integral Tak Wajar Tipe I pada Selang [a, oo) dan (-oo, b]", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Integral Tak Wajar Dua Ujung (-oo, oo) dan Jebakan Nilai Utama Cauchy", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Integral Tak Wajar Tipe II: Asimtot Vertikal di Ujung Kiri atau Ujung Kanan Selang", "jumlah_subbab": 6},
+    {"no_bab": 5, "judul_bab": "Singularitas di Titik Interior dan Diagnosis Runtuhnya Teorema Dasar Kalkulus Naif", "jumlah_subbab": 5},
+    {"no_bab": 6, "judul_bab": "Keluarga Acuan Eksponen-p, Simetri Cermin oo vs 0+, dan Integral Logaritmik Bertrand", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Integral Tak Wajar Campuran (Tipe I + Tipe II) dan Aturan Dekomposisi Multi-Titik", "jumlah_subbab": 7},
+    {"no_bab": 8, "judul_bab": "Substitusi Peubah dan Integrasi Parsial di Bawah Tanda Limit Tak Wajar", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Sifat Monoton Terbatas dan Uji Perbandingan Langsung Integran Non-Negatif", "jumlah_subbab": 5},
+    {"no_bab": 10, "judul_bab": "Asimtotik Ekor vs Asimtotik Singularitas dan Uji Perbandingan Limit", "jumlah_subbab": 6},
+    {"no_bab": 11, "judul_bab": "Hirarki Laju Pertumbuhan Eksponensial-Polinomial-Logaritma dalam Uji Konvergensi", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Konvergensi Mutlak untuk Integran Berganti Tanda", "jumlah_subbab": 5},
+    {"no_bab": 13, "judul_bab": "Konvergensi Bersyarat dan Mekanisme Peredaman Osilasi (int_1^oo sin(x)/x^p dx)", "jumlah_subbab": 7},
+    {"no_bab": 14, "judul_bab": "Geometri Daerah Tak-Terbatas dan Paradoks Terompet Gabriel (V = pi, S = +oo)", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Fungsi Gamma Euler Gamma(s) dan Pengantar Fungsi Beta sebagai Integral Tak Wajar", "jumlah_subbab": 5},
+    {"no_bab": 16, "judul_bab": "Integral Gaussian, Fungsi Galat Komplemen erfc(x), dan Rapat Peluang Tak-Terbatas", "jumlah_subbab": 6},
+    {"no_bab": 17, "judul_bab": "Integral Berparameter Berdomain Tak-Hingga: Absis Konvergensi Transformasi Laplace", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Penaksiran Sisa Ekor (Tail Bound) untuk Penghitungan Numerik Integral Tak Wajar", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Sintesis Diagnostik Integral Tak Wajar dan Jembatan ke Uji Integral Deret (Buku 30)", "jumlah_subbab": 5}
+  ],
+  "total_bab": 19,
+  "total_subbab": 110
+}

@@ -1,0 +1,73 @@
+{
+  "nomor_buku": 16,
+  "judul_buku": "Turunan Parsial dan Diferensial Total",
+  "rumpun": "03. Kalkulus Multivariabel",
+  "target_pembaca": "Mahasiswa matematika, fisika, teknik kimia/mesin/elektro, ekonomi, dan ilmu data yang membutuhkan penguasaan rigor dan operasional atas turunan parsial segala orde, keterdiferensialan Frechet, diferensial total, matriks Jacobian, sistem implisit, dan peubah terikat termodinamika.",
+  "audit_draf_lama": {
+    "sha256_baseline": "10f16640400916d10c0cc351ebe793c518232eabc2d6ba3dedd3b653fa38039c",
+    "jumlah_bab_lama": 21,
+    "jumlah_subbab_lama": 0,
+    "pertahankan": [
+      "Alur 21 bab yang mencakup turunan parsial orde satu & tinggi, simetri Clairaut, pengantar PDP, keterdiferensialan & diferensial total, perambatan galat, aturan rantai, fungsi implisit, dan sistem peubah dengan batasan.",
+      "Penguncian batas tegas: gradien & turunan berarah dikunci di Buku 17, optimasi & Pengali Lagrange dikunci di Buku 18."
+    ],
+    "perbaiki_atau_ganti": [
+      "Perkuat hirarki C^1 => terdiferensialkan Frechet => kontinu & turunan parsial ada lengkap dengan lawan contoh eksplisit pada setiap panah.",
+      "Angkat matriks Jacobian Df(a) untuk aturan rantai pemetaan R^n -> R^m serta sempurnakan turunan parsial peubah tak-bebas MIT 18.02 (notasi subskrip kendala, metode diferensial aljabar, dan aturan siklik bertanda -1)."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP3-PD-02 :: latex/textbook/clp_partial_derivs.tex (L561-L2337)",
+    "SRC-ACV-MV-04 :: source/S_mv_deriv_linearization.ptx, source/S_mv_deriv_chain_rule.ptx",
+    "SRC-APEX5-MV-05 :: text/12_Partial_Derivatives.tex, text/12_Total_Differential.tex",
+    "SRC-MATHLIB4-MV-06 :: Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean & Implicit.lean",
+    "SRC-MIT1802-MV-07 :: 8515a1da4c8e0b043740c8b7e32775f1_non_ind_variable.pdf (Chunks 0-2)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Lawan Contoh Peano Kegagalan Simetri Turunan Campuran (f_xy != f_yx)",
+      "status_verifikasi": "SRC-CLP3-PD-02 L1562-L1646 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Untuk f(x,y) = xy(x^2-y^2)/(x^2+y^2) dengan f(0,0)=0, fungsi f, f_x, dan f_y kontinu di seluruh R^2, namun f_y(x,0) = x dan f_x(0,y) = -y sehingga f_xy(0,0) = +1 != -1 = f_yx(0,0)."
+    },
+    {
+      "nama": "Kontras Peubah Tak-Bebas di Titik P(1,0,1) pada w = x^2+y^2+z^2 dengan Kendala z = x^2+y^2",
+      "status_verifikasi": "SRC-MIT1802-MV-07 non_ind_variable.pdf + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Dengan (x,y) bebas diperoleh (dw/dx)_y|_P = 6 (naik sepanjang paraboloida), sedangkan dengan (x,z) bebas diperoleh (dw/dx)_z|_P = 0 (bergerak melingkar pada ketinggian z = 1)."
+    },
+    {
+      "nama": "Kontras Sistem Implisit Reguler vs Singular Tepat di Titik (1,2,3) yang Sama",
+      "status_verifikasi": "SRC-MATHLIB4-MV-06 Implicit.lean + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pada x^2+y^2+z^2=14 dan x+y+z=6 di (1,2,3), det d(F,G)/d(y,z) = -2 != 0 memberi dy/dx = -2 dan dz/dx = +1; namun pada x^2+y^2+z^2=14 dan bidang singgung x+2y+3z=14 di (1,2,3), determinan Jacobian bernilai 0 dan irisan menyusut menjadi satu titik tunggal."
+    },
+    {
+      "nama": "Bobot Eksponen pada Perambatan Galat Relatif Volume Silinder V = pi r^2 h",
+      "status_verifikasi": "SRC-APEX5-MV-05 12_Total_Differential.tex + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "|dV|/V <= 2|dr|/r + |dh|/h membuktikan galat relatif 1% pada jari-jari menyumbang galat 2% pada volume (dua kali lipat kontribusi galat 1% pada tinggi)."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Makna Turunan Parsial: Laju Perubahan dengan Membekukan Peubah Lain", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Tafsir Geometris f_x(a,b) dan f_y(a,b) sebagai Kemiringan Kurva Irisan Vertikal", "jumlah_subbab": 6},
+    {"no_bab": 3, "judul_bab": "Teknik Komputasi Turunan Parsial Fungsi Aljabar, Eksponensial, Logaritma, dan Trigonometri", "jumlah_subbab": 5},
+    {"no_bab": 4, "judul_bab": "Turunan Parsial Fungsi Tiga dan n Peubah serta Taksiran Selisih Terhingga dari Tabel Data", "jumlah_subbab": 6},
+    {"no_bab": 5, "judul_bab": "Turunan Parsial di Titik Sambungan Sepotong-Sepotong: Wajib Kembali ke Definisi Limit", "jumlah_subbab": 7},
+    {"no_bab": 6, "judul_bab": "Turunan Parsial Orde Kedua dan Lebih Tinggi: Notasi Subskrip vs Leibniz dan Tafsir Kelengkungan", "jumlah_subbab": 6},
+    {"no_bab": 7, "judul_bab": "Teorema Simetri Turunan Campuran Schwarz-Clairaut dan Lawan Contoh Klasik Peano", "jumlah_subbab": 6},
+    {"no_bab": 8, "judul_bab": "Pengantar Persamaan Diferensial Parsial Klasik: Persamaan Panas, Gelombang, dan Laplace", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Keterdiferensialan Frechet, Lokal-Linearitas Permukaan, dan Hirarki Kekontinuan C^1", "jumlah_subbab": 7},
+    {"no_bab": 10, "judul_bab": "Aproksimasi Linear Multivariabel dan Diferensial Total df = f_x dx + f_y dy + f_z dz", "jumlah_subbab": 6},
+    {"no_bab": 11, "judul_bab": "Perambatan Galat Pengukuran Mutlak, Relatif, dan Persentase dalam Sains-Rekayasa", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Aturan Rantai Multivariabel Kasus I: Lintasan Satu Parameter d/dt f(r(t))", "jumlah_subbab": 6},
+    {"no_bab": 13, "judul_bab": "Aturan Rantai Multivariabel Kasus II & Umum: Multi-Parameter dan Diagram Pohon Ketergantungan", "jumlah_subbab": 5},
+    {"no_bab": 14, "judul_bab": "Turunan Pemetaan f : R^n -> R^m, Matriks Jacobian Df, dan Komposisi Matriks", "jumlah_subbab": 6},
+    {"no_bab": 15, "judul_bab": "Teorema Fungsi Implisit pada F(x,y)=0 dan F(x,y,z)=0 beserta Syarat dF/dz != 0", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Diferensiasi Implisit Sistem Persamaan Simultan dan Determinan Jacobian Terikat", "jumlah_subbab": 5},
+    {"no_bab": 17, "judul_bab": "Turunan Parsial dengan Peubah Tak-Bebas: Notasi Subskrip Kendala dan Metode Diferensial", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Identitas Termodinamika & Ekonomi: Aturan Resiprokal, Aturan Siklik -1, dan Fungsi Homogen Euler", "jumlah_subbab": 5},
+    {"no_bab": 19, "judul_bab": "Katalog Kesalahan Umum: Mencampur df/dt vs df/dt Parsial dan Membatalkan Simbol Parsial secara Palsu", "jumlah_subbab": 6},
+    {"no_bab": 20, "judul_bab": "Latihan Terpadu Lintas Topik: Aturan Rantai, Jacobian, Sistem Implisit, dan Peubah Terikat", "jumlah_subbab": 5},
+    {"no_bab": 21, "judul_bab": "Studi Kasus Komprehensif: Sensitivitas Keadaan Gas Nyata van der Waals dan Audit Galat Kalorimetri", "jumlah_subbab": 6}
+  ],
+  "total_bab": 21,
+  "total_subbab": 123
+}

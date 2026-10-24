@@ -1,0 +1,133 @@
+{
+  "rumpun": "03. Kalkulus Multivariabel",
+  "rentang_buku": "Buku 15 s.d. Buku 21 (7 Buku)",
+  "tanggal_riset": "2026-10-23",
+  "prinsip_kejujuran_sumber": "Seluruh repositori GitHub di bawah diakses pada commit SHA imutabel dan dihitung SHA-256 berkas aslinya di memori RAM; seluruh berkas PDF MIT OCW 18.02 (Fall 2007, Prof. Denis Auroux & Prof. Arthur Mattuck) diambil dari halaman resource resmi OCW dan dibaca penuh teksnya melalui fetch_page. Seluruh contoh angka dan lawan contoh diverifikasi ulang secara independen dengan Python standard library (fractions.Fraction & math).",
+  "sumber_primer": [
+    {
+      "id": "SRC-CLP3-GEOM-01",
+      "judul": "CLP-3 Multivariable Calculus — Chapter 1: Vectors and Geometry in Two and Three Dimensions",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager (University of British Columbia)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo": "arechnitzer/CLP3",
+      "commit_sha": "f42be00f849d119406c07134ae86cc18af7f7eb7",
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp_3d_geometry.tex",
+          "lines": 4407,
+          "sha256": "884d529e0236110c931705d43455b1b85d9f9b1b77a202da5dc0e8bf9e8288d5",
+          "cakupan_kunci": "Titik & sistem koordinat R^3, komponen vektor, hasil kali titik & penguraian gaya, hasil kali silang & kerangka tangan kanan, persamaan garis 2D/3D, bidang dalam R^3, kurva ruang & vektor singgung, kurva ketinggian, silinder, dan permukaan kuadrik."
+        }
+      ]
+    },
+    {
+      "id": "SRC-CLP3-PD-02",
+      "judul": "CLP-3 Multivariable Calculus — Chapter 2: Partial Derivatives",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager (University of British Columbia)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo": "arechnitzer/CLP3",
+      "commit_sha": "f42be00f849d119406c07134ae86cc18af7f7eb7",
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp_partial_derivs.tex",
+          "lines": 8466,
+          "sha256": "ce368a0df626e87dc9dec3a8b223b1e533c1515eccdf55282a442c4968966427",
+          "cakupan_kunci": "Limit multivariabel & lawan contoh jebakan sinar lurus f(x,y)=(2x-y)^2/(x-y) (L442-L540), turunan parsial & bukti/lawan contoh Peano f_xy != f_yx (L1395-L1646), aturan rantai & diagram pohon (L1647-L2337), bidang singgung & garis normal pada z=f(x,y) serta G(x,y,z)=0 (L2338-L3460), aproksimasi linear/kuadratik Taylor & batas galat sisa (L3461-L4530), gradien & turunan berarah, ekstrem lokal/global & uji turunan kedua (L5708-L7650), serta satu & dua pengali Lagrange dengan bukti ortogonalitas T^perp (L7651-L8466)."
+        }
+      ]
+    },
+    {
+      "id": "SRC-CLP3-INT-03",
+      "judul": "CLP-3 Multivariable Calculus — Chapter 3: Multiple Integrals",
+      "penulis": "Joel Feldman, Andrew Rechnitzer, Elyse Yeager (University of British Columbia)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo": "arechnitzer/CLP3",
+      "commit_sha": "f42be00f849d119406c07134ae86cc18af7f7eb7",
+      "berkas_dibaca": [
+        {
+          "path": "latex/textbook/clp3_integrals.tex",
+          "lines": 7114,
+          "sha256": "b5c3467e66625c6fb129a1a0ee7cbb7cf7b13c66e4ee5df4e028f84e31908994",
+          "cakupan_kunci": "Integral lipat dua atas daerah vertikal/horizontal sederhana & simetri genap/ganjil, integral lipat dua polar & pengendalian galat ekor Gaussian, massa/pusat massa/momen inersia, luas permukaan z=f(x,y) (L4576-L5008), integral lipat tiga Kartesius (L5009-L5405), koordinat silinder (L5406-L5905) & bola (L5906-L6501), serta integral pada koordinat umum & penurunan determinan Jacobian 2D/3D (L6502-L7114)."
+        }
+      ]
+    },
+    {
+      "id": "SRC-ACV-MV-04",
+      "judul": "Active Calculus — Multivariable / Vector Edition (PreTeXt Source)",
+      "penulis": "Steve Schlicker, Matthew Boelkins, Mitch Keller, et al.",
+      "lisensi": "CC BY-SA 4.0",
+      "repo": "active-calculus/active-calculus-vector",
+      "commit_sha": "0efdd44923780a95ae294f6cb315d6e688029367",
+      "berkas_dibaca": [
+        {"path": "source/S_Precalc_CrossProduct.ptx", "lines": 1039, "sha256": "2a8f0056cf61be083de2742a178786219858a2ea81033b4cf0abe8113b75c547"},
+        {"path": "source/S_Precalc_Plane.ptx", "lines": 633, "sha256": "b9d0b0380fac401a7b38a5892f138733a984eb5a32e3bb91e529755cdc8f2044"},
+        {"path": "source/S_mv_deriv_functions.ptx", "lines": 1433, "sha256": "f8b70142fc2d095d39e2d8c073551bbc79507e0abe51fe1aa28792646f09249c"},
+        {"path": "source/S_mv_deriv_limits.ptx", "lines": 1573, "sha256": "97065a57c5a5d107147f15ac6c6e8f479ebd9f66c4217d74c875ee65a1dfcd76"},
+        {"path": "source/S_mv_deriv_linearization.ptx", "lines": 1236, "sha256": "d2b84dfd3dd574bfca40df07f2fa1807f38d5040290e4e9891f53d1386cb97ec"},
+        {"path": "source/S_mv_deriv_chain_rule.ptx", "lines": 716, "sha256": "2482a1ae5c3e00f4fe9dc77bb2897a969a3a82a24c233649d1bbcc085cadc64d"},
+        {"path": "source/S_mv_deriv_directional_deriv.ptx", "lines": 1132, "sha256": "769295406df2a79210ae6653a87bbafc1daf3f8f77c59ca5bb89cc13fef05c06"},
+        {"path": "source/S_mv_deriv_optimization.ptx", "lines": 1504, "sha256": "b12d5014ff40740037909d19a533a6eab606e7165277dce2db5542baa48fab45"},
+        {"path": "source/S_mv_deriv_lagrange_mult.ptx", "lines": 1290, "sha256": "feae6c2d85f77cc55114b865eb57bf8bec09f72540c6652f7ae7d1feb5868ee1"},
+        {"path": "source/S_mult_ints_double_ints_general.ptx", "lines": 1745, "sha256": "e8d2d6c9386c46ea960d90cbf0cc044bd96aedad678638ce4739da20c03fc95c"},
+        {"path": "source/S_mult_ints_triple_ints_cyl_spher.ptx", "lines": 484, "sha256": "e81d3f6ab1ebd4a028c09abdc307e476807c7946a68d2b914f562cc67d38d748"},
+        {"path": "source/S_mult_ints_change_vars.ptx", "lines": 1135, "sha256": "d540fa953875def935cdf8aab1205df94bfc02e1a1fa49d5fb2b40105f75f962"},
+        {"path": "source/S_Vector_ScalarLineIntegral.ptx", "lines": 1084, "sha256": "5abb77def71b96cc6649722faf98b8d65f12e2f169c04fa18b17d3da5111cbcd"},
+        {"path": "source/S_Vector_param_surf.ptx", "lines": 1039, "sha256": "a587ffdd1aba2c0f2a6c8fbaf0ea8e5c3e020cceaede2d897112445a01e68772"},
+        {"path": "source/S_Vector_Scalar_Surface_integral.ptx", "lines": 628, "sha256": "a6f02644b18831fc9cfd27d2915ceafd96e92b28ab759d05816b14fe1a00d0e6"}
+      ]
+    },
+    {
+      "id": "SRC-APEX5-MV-05",
+      "judul": "APEX Calculus Version 5 — Chapters 10–14 (Vectors, Vector-Valued Functions, Functions of Several Variables, Multiple Integration, Vector Analysis)",
+      "penulis": "Gregory Hartman, et al. (Virginia Military Institute)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "repo": "APEXCalculus/APEXCalculusV5",
+      "commit_sha": "ef1af9cead027b50b84c1319e2644769bf867faa",
+      "berkas_dibaca": [
+        {"path": "text/10_Cross_Product.tex", "lines": 309, "sha256": "bbf4ec3f2f7ef596d02e550fe837e8d79a7ea57fe52581e82b23fbe1722d3668"},
+        {"path": "text/10_Planes.tex", "lines": 214, "sha256": "e79105b8259e46dde4d90574e3cd3eaed9dffbe3bc889fc2831091b60ac10f63"},
+        {"path": "text/11_Arc_Length_Parameter_Curvature.tex", "lines": 270, "sha256": "270c323697ff6e2c42a8e28849dc386d7cf4585664b7fff2e0f6ea993d7afd44"},
+        {"path": "text/12_Multivariable_Limit.tex", "lines": 298, "sha256": "73ac7c12b051a305137f25b59889dfc04d62787e1a8a920a0f8c8fb10d51914b"},
+        {"path": "text/12_Partial_Derivatives.tex", "lines": 386, "sha256": "dcd2ab547923c34c93eefe48655b757e1cdcb21a9cff6badcd061f1299ea28f3"},
+        {"path": "text/12_Total_Differential.tex", "lines": 202, "sha256": "af4b7bfbcbd010f009f3adb95165d4558f7004ca32b187c43580da722b1b163e"},
+        {"path": "text/12_Directional_Derivatives.tex", "lines": 293, "sha256": "a38c49c4f1cd7ecbad5ec6f24b54674e69f0f1eaf37ca99ca75cab3ca3b70e88"},
+        {"path": "text/12_Extrema.tex", "lines": 332, "sha256": "24af1a182190ab8e0facef7dc6904b92f6f2eb28258bbd833e1149e7ed1015ec"},
+        {"path": "text/13_Iterated_Integrals.tex", "lines": 207, "sha256": "b204b7f8fc25dfc50d0f7fd29e6805b87d6157489101c4e80d72d712c4a1c96b"},
+        {"path": "text/13_Center_of_Mass.tex", "lines": 316, "sha256": "64b46c23b8032f2add453fd33d9f609a213d41b3cd30aa445c72f28edfff06c3"},
+        {"path": "text/13_Cylindrical_Spherical.tex", "lines": 293, "sha256": "7dead80edac8ae0500f2e101349fddbf97681137b76cafd3ceb1fbfad73d71f3"},
+        {"path": "text/14_Parametrized_Surfaces.tex", "lines": 355, "sha256": "ea5fffa5f079960288c996bb4ecd66d890854ab25811c5e3729e4802a8cbbf80"},
+        {"path": "text/14_Surface_Integrals.tex", "lines": 199, "sha256": "e541c04e3f761bf0e3fe12e6c05cdb69e6d0f38d0a6721372b988c6dcb71ce32"}
+      ]
+    },
+    {
+      "id": "SRC-MATHLIB4-MV-06",
+      "judul": "Lean 4 Mathlib — Formalized Multivariable Analysis & Measure-Theoretic Jacobian",
+      "penulis": "The mathlib Community",
+      "lisensi": "Apache-2.0",
+      "repo": "leanprover-community/mathlib4",
+      "commit_sha": "0db93bb44438a03c84317df5f033136cdd14c91f",
+      "berkas_dibaca": [
+        {"path": "Mathlib/Analysis/Calculus/FDeriv/Symmetric.lean", "lines": 612, "sha256": "057d4dca1f26961a0866fc5ebc506a50a0baa4b3c56950e9e2721935d27ba65f", "teorema_kunci": "IsSymmSndFDerivAt & ContDiff.isSymmSndFDerivAt (hipotesis presisi simetri turunan kedua Schwarz-Clairaut)"},
+        {"path": "Mathlib/Analysis/Calculus/Implicit.lean", "lines": 539, "sha256": "48af4b857719364e1475aca041a9c0f0e807837ecde78017f6886020d51d371a", "teorema_kunci": "ImplicitFunctionData & isInvertible_fderiv_prodFun (keterbalikan turunan parsial pada peubah terikat)"},
+        {"path": "Mathlib/Analysis/Calculus/Gradient/Basic.lean", "lines": 401, "sha256": "3a427ea97bc7675a1e42c96b618f7270001c50e3d2e7cbb88a01ccbc90f9425d", "teorema_kunci": "hasGradientAt_iff_hasFDerivAt (dualitas Riesz antara turunan Frechet df_x dan hasil kali dalam <nabla f(x), v>)"},
+        {"path": "Mathlib/Analysis/Calculus/LagrangeMultipliers.lean", "lines": 143, "sha256": "d5c24ed3cd186726288e90696b705ef6872385864c52f1972407c689607691e0", "teorema_kunci": "IsLocalExtrOn.exists_multipliers_of_hasStrictFDerivAt (bentuk umum Fritz John yang menjelaskan kegagalan saat nabla g = 0)"},
+        {"path": "Mathlib/MeasureTheory/Function/Jacobian.lean", "lines": 1262, "sha256": "b8c17cd35ce102bbe761d2289fd2c94c8ddaa7e557a466bb2640b4c13e79bea0", "teorema_kunci": "lintegral_image_eq_lintegral_abs_det_fderiv_mul (perubahan skala ukuran Haar oleh |det Df(x)|)"}
+      ]
+    },
+    {
+      "id": "SRC-MIT1802-MV-07",
+      "judul": "MIT OCW 18.02 Multivariable Calculus (Fall 2007) — Lecture Syllabus & Supplementary Notes",
+      "penulis": "Prof. Denis Auroux & Prof. Arthur Mattuck (Massachusetts Institute of Technology)",
+      "lisensi": "CC BY-NC-SA 4.0",
+      "urls_dibaca": [
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/lecture-notes/",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/pages/readings/supp_notes/",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/1f1dc7085b5af1c44b692f037b2810f9_least_sq_intrpol.pdf",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/8515a1da4c8e0b043740c8b7e32775f1_non_ind_variable.pdf",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/05f51f37ac3bb5801af56e6879728f68_multipl_integrls.pdf",
+        "https://ocw.mit.edu/courses/18-02-multivariable-calculus-fall-2007/759e65e66759922ddcb596c3c9e392e1_gravitnl_attracn.pdf"
+      ]
+    }
+  ]
+}

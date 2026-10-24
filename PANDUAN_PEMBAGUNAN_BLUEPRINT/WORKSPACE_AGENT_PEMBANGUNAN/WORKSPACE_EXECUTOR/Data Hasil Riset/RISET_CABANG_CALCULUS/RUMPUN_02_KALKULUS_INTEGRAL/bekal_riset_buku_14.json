@@ -1,0 +1,72 @@
+{
+  "nomor_buku": 14,
+  "judul_buku": "Aplikasi Integral pada Kerja, Massa, dan Nilai Rata-Rata",
+  "rumpun": "02. Kalkulus Integral",
+  "target_pembaca": "Mahasiswa fisika, seluruh cabang teknik, ekonomi kuantitatif, statistika terapan, dan pembelajar mandiri yang ingin menguasai penerjemahan fenomena fisis, fluida, mekanika benda tegar datar, aliran kas kontinu, dan peluang kontinu ke dalam integral satu peubah.",
+  "audit_draf_lama": {
+    "sha256_baseline": "bd173af223beaec09a900ffa51d155cdb99592797b4ea7a7c1598d5cd3d5a4f0",
+    "jumlah_bab_lama": 20,
+    "jumlah_subbab_lama": 0,
+    "pertahankan": [
+      "Struktur 20 bab empat pilar aplikasi integral satu peubah: kerja mekanis gaya berubah, tekanan & gaya hidrostatik, massa-momen-sentroid 1D/lamina tipis, serta nilai rata-rata biasa/berbobot dan aplikasi lintas bidang.",
+      "Penguncian batas tegas: bukti Teorema Nilai Rata-Rata Integral mengacu pada Buku 10 tanpa pengulangan, sedangkan kerapatan permukaan umum rho(x,y) dan momen inersia 2D/3D umum dikunci milik Buku 19-20."
+    ],
+    "perbaiki_atau_ganti": [
+      "Satukan bab Kerja Pemompaan Tangki dan bab Pusat Massa melalui Teorema Kerja-Pusat Massa CLP-2 (W = M g (Z_bar - z_bar)) sebagai mekanisme verifikasi silang dua arah.",
+      "Tambahkan pemodelan cincin radial Poiseuille Q = (pi/2) c R^4, kepekaan nilai rata-rata terhadap pilihan peubah/bobot (pi/4 vs 2/pi; 80 C vs 85 C), nilai efektif RMS arus bolak-balik, akumulasi nilai sekarang kontinu int_0^T C(t)e^{-rt} dt, dan pengantar rapat peluang kontinu 1D."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP2-APP-02 :: latex/textbook/clp_int_app_notes.tex (L26-L1650)",
+    "SRC-AC-INT-03 :: source/sec-6-3-mass.xml (L1-L470) & source/sec-6-4-physics.xml (L1-L560)",
+    "SRC-APEX5-INT-04 :: text/07_Fluid_Force.tex (L1-L144)",
+    "SRC-MATHLIB4-INT-05 :: Mathlib/MeasureTheory/Integral/MeanValue.lean (L1-L246)",
+    "SRC-MIT1801-INT-06 :: unit3_who_sept24.pdf (Chunks 3-4: Lectures 22-23)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Ekuivalensi Eksak Integrasi Lapisan vs Teorema Kerja-Pusat Massa pada Tangki Kerucut",
+      "status_verifikasi": "SRC-CLP2-APP-02 L950-L1009 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Memompa penuh tangki kerucut terbalik (R = 2 m, H = 5 m) ke pipa keluar di y = 6 m memerlukan W = rho*g*pi * int_0^5 (4/25)y^2(6 - y) dy = 15*pi*rho*g J, identik eksak dengan M*g*(6 - y_bar) = rho*g*((20/3)*pi)*(6 - 15/4) = 15*pi*rho*g J."
+    },
+    {
+      "nama": "Gaya Hidrostatik pada Pintu Bendungan Trapesium",
+      "status_verifikasi": "SRC-APEX5-INT-04 07_Fluid_Force.tex + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pintu air trapesium vertikal dengan lebar atas 8 m di permukaan y = 0 dan lebar bawah 4 m pada kedalaman y = 3 m memiliki lebar w(y) = 8 - (4/3)y sehingga gaya hidrostatik total F = rho*g * int_0^3 y*(8 - (4/3)y) dy = 24*rho*g N."
+    },
+    {
+      "nama": "Sentroid Lamina Setengah Lingkaran dan Penurunan Balik Volume Bola via Pappus",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Lamina homogen setengah lingkaran berjari-jari R memiliki M_x = (2/3)R^3 dan A = (1/2)pi R^2 sehingga y_bar = 4R/(3*pi); rotasi terhadap sumbu-x menghasilkan V = A*(2*pi*y_bar) = (4/3)*pi*R^3."
+    },
+    {
+      "nama": "Kontras Suhu Rata-Rata Berbobot Volume Kawah (80 C vs 85 C) dan Tegangan Efektif AC (RMS)",
+      "status_verifikasi": "SRC-MIT1801-INT-06 unit3_who_sept24.pdf Lec 23 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pada kawah y = x^2 (0 <= y <= 1) bersuhu T(y) = 100 - 30y, rata-rata terhadap tinggi memberi 85 C sedangkan rata-rata berbobot volume w(y) = pi*y memberi 40*pi / (pi/2) = 80 C; untuk V(t) = 220*sqrt(2)*sin(t), nilai RMS bernilai eksak 220 V."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Anatomi Pemodelan Integral Fisika-Rekayasa dan Disiplin Analisis Satuan [f(x)]*[x]", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Kerja oleh Gaya Berubah Sepanjang Garis Lurus dan Teorema Kerja-Energi Kinetik", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Kerja Gaya Elastis: Hukum Hooke, Kalibrasi Konstanta Pegas, dan Pegas Non-Linear", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Kerja Medan Gaya Kuadrat Terbalik Newton, Energi Potensial, dan Kecepatan Lepas", "jumlah_subbab": 7},
+    {"no_bab": 5, "judul_bab": "Kerja Pemompaan Fluida dari Tangki Berpenampang Berubah dan Invariansi Pilihan Sumbu", "jumlah_subbab": 6},
+    {"no_bab": 6, "judul_bab": "Kerja Pengangkatan Kabel, Rantai Gantung, dan Sistem Bermassa Berubah (Leaky Bucket)", "jumlah_subbab": 5},
+    {"no_bab": 7, "judul_bab": "Tekanan Fluida Statis dan Gaya Hidrostatik pada Pelat Vertikal Berbentuk Sembarang", "jumlah_subbab": 7},
+    {"no_bab": 8, "judul_bab": "Gaya Hidrostatik pada Permukaan Tercelup Dalam, Pelat Miring, dan Pusat Tekanan", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Akumulasi Cincin Silindris: Hukum Aliran Pipa Laminar Poiseuille (Q = (pi/2)c R^4) dan Gradien Termal", "jumlah_subbab": 5},
+    {"no_bab": 10, "judul_bab": "Kerapatan Linear Tak-Homogen dan Massa Total Batang Tipis Satu Dimensi", "jumlah_subbab": 6},
+    {"no_bab": 11, "judul_bab": "Kerapatan Radial sigma(r) dan Massa Cakram, Lempeng Lingkaran, serta Kolom Atmosfer", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Momen Pertama, Kesetimbangan Torsi Jungkat-Jungkit, dan Pusat Massa Batang Kontinu", "jumlah_subbab": 5},
+    {"no_bab": 13, "judul_bab": "Momen dan Sentroid (x_bar, y_bar) Lamina Datar Homogen via Pias Vertikal dan Horizontal", "jumlah_subbab": 6},
+    {"no_bab": 14, "judul_bab": "Sentroid Daerah di Antara Dua Kurva, Eksploitasi Simetri, dan Komposisi Benda Gabungan", "jumlah_subbab": 7},
+    {"no_bab": 15, "judul_bab": "Teorema Kerja-Pusat Massa (W = M g (Z_bar - z_bar)) dan Verifikasi Silang Teorema Pappus", "jumlah_subbab": 5},
+    {"no_bab": 16, "judul_bab": "Nilai Rata-Rata Fungsi Kontinu dalam Pemodelan Fisika dan Kepekaan terhadap Peubah Integrasi", "jumlah_subbab": 6},
+    {"no_bab": 17, "judul_bab": "Nilai Rata-Rata Berbobot w(x) dan Nilai Akar Kuadrat Rata-Rata (RMS) Sinyal Bolak-Balik", "jumlah_subbab": 6},
+    {"no_bab": 18, "judul_bab": "Akumulasi Ekonomi Kontinu: Surplus Konsumen-Produsen, Aliran Kas, dan Nilai Sekarang", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Pengantar Fungsi Rapat Peluang Kontinu 1D: Normalisasi, Nilai Harapan mu, dan Varians sigma^2", "jumlah_subbab": 6},
+    {"no_bab": 20, "judul_bab": "Batas Reduksi Satu Peubah dan Peta Transisi Menuju Integral Lipat & Vektor (Buku 19-28)", "jumlah_subbab": 5}
+  ],
+  "total_bab": 20,
+  "total_subbab": 117
+}

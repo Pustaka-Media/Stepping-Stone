@@ -1,0 +1,74 @@
+{
+  "nomor_buku": 10,
+  "judul_buku": "Integral Tentu dan Teorema Dasar Kalkulus",
+  "rumpun": "02. Kalkulus Integral",
+  "target_pembaca": "Mahasiswa sains, teknik, matematika, ekonomi kuantitatif, dan pembelajar mandiri yang ingin menguasai konstruksi integral tentu dari jumlah Riemann hingga kemahiran penuh atas kedua bagian Teorema Dasar Kalkulus.",
+  "audit_draf_lama": {
+    "sha256_baseline": "de04f252bede93bcb776ec1087eabff8410613769de02965579db7d9c6fb5a93",
+    "jumlah_bab_lama": 19,
+    "jumlah_subbab_lama": 0,
+    "pertahankan": [
+      "Urutan deduktif utuh dari masalah luas & akumulasi -> partisi & jumlah Riemann -> definisi integral tentu -> kelas fungsi terintegralkan -> sifat aljabar & pertidaksamaan -> TNR Integral -> TDK I & II -> substitusi tentu -> paritas & periodisitas -> kuadratur numerik pengantar.",
+      "Kepemilikan penuh bukti Teorema Nilai Rata-Rata untuk Integral di Buku 10 sebagai rujukan sah Buku 14."
+    ],
+    "perbaiki_atau_ganti": [
+      "Tambahkan bab Notasi Sigma, Teleskopik, & Rumus Jumlah Kuasa Faulhaber (termasuk bukti geometris piramida tangga 3D Jerison) sebelum evaluasi limit jumlah Riemann.",
+      "Ganti Bab 16 draf lama yang menyerobot integral tak wajar (milik Buku 12) dengan dua bab murni milik Buku 10: (1) Fungsi yang Didefinisikan oleh Integral (ln x, erf, Fresnel, Li) dan (2) Audit Hipotesis TDK & Jebakan Singularitas Interior (mengapa F(1)-F(-1)=-2 gagal pada x^{-2} tanpa mengambil alih kalkulus konvergensi Buku 12).",
+      "Kunci bab kuadratur numerik pada geometri & taksiran galat siap pakai Midpoint/Trapezoid/Simpson, sementara analisis galat lanjut, Romberg, dan Gauss tetap milik Buku 33."
+    ]
+  },
+  "sumber_primer_acuan": [
+    "SRC-CLP2-INT-01 :: latex/textbook/clp_integral_notes.tex (L1-L2620, L8800-L10240)",
+    "SRC-AC-INT-03 :: source/sec-4-4-FTC.xml (L1-L632) & source/sec-5-2-FTC2.xml (L1-L476)",
+    "SRC-APEX5-INT-04 :: text/05_FTC.tex (L1-L284)",
+    "SRC-MATHLIB4-INT-05 :: FundThmCalculus.lean (L656-L775, L1105-L1205) & MeanValue.lean (L1-L246)",
+    "SRC-MIT1801-INT-06 :: unit3_who_sept24.pdf (Chunks 0-2: Lectures 18-21)"
+  ],
+  "contoh_emas_terverifikasi": [
+    {
+      "nama": "Bentuk Tertutup Rasional Jumlah Riemann Kanan pada [1, 3] dengan Perubahan Tanda",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Untuk f(x) = x^2 - 2x pada [1, 3] dengan Delta x = 2/n dan x_k = 1 + 2k/n, jumlah Riemann kanan menyederhana eksak menjadi R_n = 2/3 + 4/n + 4/(3n^2) untuk setiap n >= 1, konvergen ke 2/3 = [x^3/3 - x^2]_1^3."
+    },
+    {
+      "nama": "Aturan Leibniz Dua Batas Bergerak pada Fungsi Gaussian Tak-Elementer",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Untuk G(x) = int_{x^2}^{x^3} exp(-t^2) dt, pemecahan di titik tetap dikombinasikan dengan TDK I dan aturan rantai menghasilkan G'(x) = 3x^2 exp(-x^6) - 2x exp(-x^4)."
+    },
+    {
+      "nama": "Teorema Nilai Rata-Rata Integral pada Kurva Cekung ke Atas",
+      "status_verifikasi": "DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Pada f(x) = x^2 di [0, 3], nilai rata-rata f_avg = 3 tercapai di c = sqrt(3) in (0, 3), bergeser di kanan titik tengah 1.5 akibat kecekungan positif."
+    },
+    {
+      "nama": "Apitan Kriptografi RSA Bilangan Prima 200-Digit via Monotonisitas Integral",
+      "status_verifikasi": "SRC-MIT1801-INT-06 unit3_who_sept24.pdf Lec 20 + DERIVASI_LOKAL_TERVERIFIKASI_PYTHON",
+      "uraian": "Tanpa antiturunan elementer dari 1/ln(t), sifat monoton turun pada [10^200, 10^201] mengapit Li(10^201) - Li(10^200) secara ketat di antara (9/(201 ln 10))10^200 approx 1.9446e198 dan (9/(200 ln 10))10^200 approx 1.9543e198."
+    }
+  ],
+  "rencana_bab": [
+    {"no_bab": 1, "judul_bab": "Masalah Luas Daerah Melengkung, Laju Akumulasi, dan Pendekatan Poligon Dalam-Luar", "jumlah_subbab": 6},
+    {"no_bab": 2, "judul_bab": "Notasi Sigma, Penjumlahan Teleskopik, dan Rumus Jumlah Kuasa Bilangan Asli", "jumlah_subbab": 5},
+    {"no_bab": 3, "judul_bab": "Partisi Selang, Titik Sampel, dan Konstruksi Jumlah Riemann Kiri, Kanan, dan Tengah", "jumlah_subbab": 6},
+    {"no_bab": 4, "judul_bab": "Definisi Integral Tentu Riemann, Limit Norma Partisi, dan Interpretasi Luas Bertanda", "jumlah_subbab": 7},
+    {"no_bab": 5, "judul_bab": "Evaluasi Integral Tentu Langsung dari Limit Jumlah Riemann dan Geometri Dasar", "jumlah_subbab": 6},
+    {"no_bab": 6, "judul_bab": "Kriteria Keterintegralan Riemann: Fungsi Kontinu, Monoton, dan Diskontinu Berhingga", "jumlah_subbab": 5},
+    {"no_bab": 7, "judul_bab": "Fungsi Tak-Terintegralkan Riemann (Contoh Dirichlet) dan Batas Konsep Integral Riemann", "jumlah_subbab": 6},
+    {"no_bab": 8, "judul_bab": "Kelinearan Integral Tentu, Konvensi Pembalikan Batas, dan Aditivitas Selang", "jumlah_subbab": 6},
+    {"no_bab": 9, "judul_bab": "Sifat Urutan, Pertidaksamaan Perbandingan, Ketaksamaan Nilai Mutlak, dan Penaksiran Integral", "jumlah_subbab": 5},
+    {"no_bab": 10, "judul_bab": "Nilai Rata-Rata Kontinu dan Teorema Nilai Rata-Rata untuk Integral", "jumlah_subbab": 6},
+    {"no_bab": 11, "judul_bab": "Fungsi Akumulasi Luas F(x) = int_a^x f(t) dt dan Sifat Kekontinuan-Kemonotonannya", "jumlah_subbab": 6},
+    {"no_bab": 12, "judul_bab": "Teorema Dasar Kalkulus Bagian Pertama dan Aturan Diferensiasi Leibniz Berbatas Bergerak", "jumlah_subbab": 7},
+    {"no_bab": 13, "judul_bab": "Teorema Dasar Kalkulus Bagian Kedua: Jembatan Evaluasi Antiturunan dan Integral Tentu", "jumlah_subbab": 6},
+    {"no_bab": 14, "judul_bab": "Teorema Perubahan Bersih (Net Change), Perpindahan vs Jarak Tempuh Total int_a^b |v(t)| dt", "jumlah_subbab": 5},
+    {"no_bab": 15, "judul_bab": "Fungsi yang Didefinisikan oleh Integral (ln x, erf(x), Fresnel, Li(x))", "jumlah_subbab": 6},
+    {"no_bab": 16, "judul_bab": "Metode Substitusi pada Integral Tentu dan Transformasi Batas Integrasi", "jumlah_subbab": 6},
+    {"no_bab": 17, "judul_bab": "Eksploitasi Simetri Fungsi Genap-Ganjil dan Invariansi Pergeseran Selang Fungsi Periodik", "jumlah_subbab": 5},
+    {"no_bab": 18, "judul_bab": "Integrasi Tentu Fungsi Nilai Mutlak, Tangga (Floor), dan Sepotong-Sepotong", "jumlah_subbab": 6},
+    {"no_bab": 19, "judul_bab": "Audit Hipotesis TDK: Ketidakkontinuan Loncatan vs Jebakan Singularitas Interior", "jumlah_subbab": 7},
+    {"no_bab": 20, "judul_bab": "Pengantar Kuadratur Numerik: Aturan Titik Tengah, Trapesium, dan Simpson", "jumlah_subbab": 6},
+    {"no_bab": 21, "judul_bab": "Sintesis Arsitektur Integral Tentu dan Peta Menuju Teknik Integrasi, Tak Wajar, & Aplikasi", "jumlah_subbab": 5}
+  ],
+  "total_bab": 21,
+  "total_subbab": 123
+}
