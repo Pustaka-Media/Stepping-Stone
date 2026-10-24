@@ -33,7 +33,8 @@ Dokumen ini merupakan panduan resmi bagi **Arena Agent AI** (pada sesi percakapa
   | Hook di `~/.bashrc` | Menjalankan `start-n8n` otomatis setiap kali aplikasi Termux dibuka | Langsung aktif, tanpa aplikasi tambahan |
   | `~/.n8n-pusaka-sync/watchdog_n8n.sh` | Menjaga `n8n` (`:5678`) & mesin lokal (`:5688`) tiap **45 detik**; kalau mati → dihidupkan ulang sendiri | Selalu aktif selama `start-n8n` pernah dijalankan |
 
-  Perintah manual (aman diulang berkali-kali): `start-n8n`
+  Perintah manual di HP (aman diulang berkali-kali): `start-n8n`
+  Cek status kapan saja langsung dari HP (tanpa Arena): `cek-n8n`
   Periksa status kapan saja dari Arena: `python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py --wait 60 autostart --cek`
 
   **Agar benar-benar tahan banting di Android**, lakukan 1 kali saja di HP:
@@ -94,8 +95,9 @@ python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py --wait 300 autostart
 python3 -B KELOLA_N8N_TERMUX/kelola_n8n.py --wait 60 autostart --cek
 ```
 
-Perintah ini menulis 3 berkas ke HP (`/data/data/com.termux/files/usr/bin/start-n8n`,
-`~/.n8n-pusaka-sync/watchdog_n8n.sh`, `~/.termux/boot/start-n8n`), menambahkan hook `~/.bashrc`,
+Perintah ini menulis 4 berkas ke HP (`/data/data/com.termux/files/usr/bin/start-n8n`,
+`/data/data/com.termux/files/usr/bin/cek-n8n`, `~/.n8n-pusaka-sync/watchdog_n8n.sh`,
+`~/.termux/boot/start-n8n`), menambahkan hook `~/.bashrc`,
 lalu menjalankan `start-n8n` dan melaporkan kesehatan `:5678` & `:5688`.
 Templat asli ketiga berkas tersimpan di `KELOLA_N8N_TERMUX/autostart/` supaya bisa dipulihkan kapan saja.
 

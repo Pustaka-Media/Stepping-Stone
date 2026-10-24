@@ -307,6 +307,7 @@ target = {
     'start_n8n': '/data/data/com.termux/files/usr/bin/start-n8n',
     'watchdog': ENG + '/watchdog_n8n.sh',
     'boot': HOME + '/.termux/boot/start-n8n',
+    'cek': '/data/data/com.termux/files/usr/bin/cek-n8n',
 }
 for k, p in target.items():
     open(p, 'wb').write(base64.b64decode(B64[k]))
@@ -368,6 +369,7 @@ def cmd_autostart(args: argparse.Namespace) -> None:
         "start_n8n": AUTOSTART_DIR / "start-n8n.sh",
         "watchdog": AUTOSTART_DIR / "watchdog_n8n.sh",
         "boot": AUTOSTART_DIR / "boot-start-n8n.sh",
+        "cek": AUTOSTART_DIR / "cek-n8n.sh",
     }
     hilang = [str(p) for p in peta.values() if not p.is_file()]
     if hilang:
