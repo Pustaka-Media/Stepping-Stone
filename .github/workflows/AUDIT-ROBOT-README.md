@@ -8,23 +8,23 @@ sesuai aturan Operator bahwa penulisan tetap lewat `python3 -m blueprint_tools r
 
 ---
 
-## 1. Isi paket
+## 1. Isi paket (semua di dalam `.github/workflows/`)
 
 | Berkas | Fungsi |
 |---|---|
-| `audit_blueprint.py` | Mesin pemeriksa (Python murni, tanpa library tambahan) |
-| `audit_rules.json` | Semua angka & aturan. **Di sini tempat menambah aturan baru** |
+| `.github/workflows/audit_blueprint.py` | Mesin pemeriksa (Python murni, tanpa library tambahan) |
+| `.github/workflows/audit_rules.json` | Semua angka & aturan. **Di sini tempat menambah aturan baru** |
 | `.github/workflows/audit-blueprint.yml` | Robot GitHub Actions yang menolak merge |
+| `.github/workflows/AUDIT-ROBOT-README.md` | Dokumen ini |
+| `.github/workflows/LAPORAN-AUDIT-2026-10-28.md` | Hasil audit 500 berkas |
 
 ## 2. Cara pasang (10 menit, sekali saja)
 
 ```text
-1. Salin ketiga berkas ke repo Stepping-Stone, tepat di akar repo:
-   /audit_blueprint.py
-   /audit_rules.json
-   /.github/workflows/audit-blueprint.yml
+1. Berkas sudah ada di repo, semuanya di dalam .github/workflows/
+   (sudah di-merge ke main lewat PR #22).
 
-2. Commit & push ke main.
+2. Push ke main.
 
 3. Buka: Settings → Branches → Add branch protection rule
    - Branch name pattern : main
@@ -37,19 +37,21 @@ sesuai aturan Operator bahwa penulisan tetap lewat `python3 -m blueprint_tools r
 
 ## 3. Cara pakai manual (tanpa GitHub)
 
+Jalankan dari **akar repo**.
+
 ```bash
 # audit seluruh blueprint
-python3 audit_blueprint.py
+python3 .github/workflows/audit_blueprint.py --config .github/workflows/audit_rules.json
 
 # audit satu berkas
-python3 audit_blueprint.py "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 01.md"
+python3 .github/workflows/audit_blueprint.py "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 01.md"
 
 # audit hanya yang berubah (seperti di PR)
-python3 audit_blueprint.py --changed-only
+python3 .github/workflows/audit_blueprint.py --changed-only --config .github/workflows/audit_rules.json
 
 # simpan hasil untuk alat lain
-python3 audit_blueprint.py --format json --out hasil.json
-python3 audit_blueprint.py --format md   --out ringkasan.md
+python3 .github/workflows/audit_blueprint.py --format json --out hasil.json --config .github/workflows/audit_rules.json
+python3 .github/workflows/audit_blueprint.py --format md   --out ringkasan.md --config .github/workflows/audit_rules.json
 ```
 
 Kode keluar: **0 = lulus** (boleh merge), **1 = ditolak**, **2 = salah konfigurasi**.
@@ -116,3 +118,19 @@ Contoh menambah aturan:
   aturannya — sesuaikan polanya.
 - Melonggarkan validator dilarang Memori Induk (Bagian 3A butir 17). Karena itu
   skrip ini menolak opsi `--lenient-empty`.
+
+## 7. Kapan robot menggagalkan build
+
+| Kejadian | Perilaku |
+|---|---|
+| Pull request yang menyentuh blueprint | **Gagal (merah) kalau ada ERROR** — tombol merge terkunci |
+| Run manual (`workflow_dispatch`) | Sama seperti PR: gagal kalau ada ERROR |
+| Push ke `main` | **Hanya melapor** (kuning), tidak menggagalkan build |
+
+Alasannya: saat kode sudah masuk `main`, menggagalkan build tidak mencegah apa pun —
+hanya membuat `main` merah permanen sampai 467 berkas dibenerin. Gerbang yang
+sebenarnya menjaga adalah status check di pull request.
+
+Kalau kamu tetap ingin `main` ikut merah, ubah langkah **Putusan akhir** di
+`audit-blueprint.yml`: hapus blok `if [ "${{ github.event_name }}" = "push" ]`
+sebelum `exit 0` terakhir.

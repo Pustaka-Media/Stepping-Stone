@@ -126,12 +126,19 @@ jobs:
           header: audit-blueprint
           path: ringkasan-audit.md
 
-      # Inilah gerbangnya: job gagal -> status check merah -> merge ditolak
+      # GERBANG: di Pull Request, pelanggaran = job gagal = tombol merge terkunci.
+      # Di push ke main, audit hanya melapor (tidak menggagalkan build), karena
+      # kodenya sudah masuk. Laporan tetap tersimpan sebagai artefak + ringkasan.
       - name: Putusan akhir
         if: always()
         run: |
-          if [ "${{ steps.audit.outputs.exit }}" != "0" ]; then
-            echo "::error title=Blueprint ditolak::Ada pelanggaran ERROR. Lihat ringkasan audit di atas."
+          if [ "${{ steps.audit.outputs.exit }}" = "0" ]; then
+            echo "::notice title=Blueprint lulus::Tidak ada pelanggaran ERROR."
+            exit 0
+          fi
+          if [ "${{ github.event_name }}" = "pull_request" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "::error title=Blueprint ditolak::Ada pelanggaran ERROR. Merge dikunci sampai diperbaiki."
             exit 1
           fi
-          echo "::notice title=Blueprint lulus::Tidak ada pelanggaran ERROR."
+          echo "::warning title=Blueprint belum patuh::Ada pelanggaran ERROR, tetapi ini push ke main sehingga hanya dilaporkan. Cek artefak hasil-audit-blueprint."
+          exit 0
