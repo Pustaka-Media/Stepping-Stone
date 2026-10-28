@@ -2,13 +2,19 @@ name: Audit Blueprint
 
 # Robot penjaga gerbang: menolak merge kalau blueprint tidak sesuai
 # Memori Induk Arena Agent AI (Pasal 3A, 6, 7, 8, 10, 11).
+#
+# Semua berkas robot disimpan di folder ini juga:
+#   .github/workflows/audit_blueprint.py
+#   .github/workflows/audit_rules.json
+#   .github/workflows/AUDIT-ROBOT-README.md
+#   .github/workflows/LAPORAN-AUDIT-2026-10-28.md
 
 on:
   pull_request:
     paths:
       - 'BLUEPRINT_PRODUKSI_EBOOK/**'
-      - 'audit_blueprint.py'
-      - 'audit_rules.json'
+      - '.github/workflows/audit_blueprint.py'
+      - '.github/workflows/audit_rules.json'
       - '.github/workflows/audit-blueprint.yml'
   push:
     branches: [main]
@@ -29,6 +35,10 @@ concurrency:
   group: audit-blueprint-${{ github.ref }}
   cancel-in-progress: true
 
+env:
+  SKRIP: .github/workflows/audit_blueprint.py
+  ATURAN: .github/workflows/audit_rules.json
+
 jobs:
   audit:
     name: Periksa kepatuhan blueprint
@@ -45,6 +55,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Cek berkas robot ada
+        run: |
+          ls -l "$SKRIP" "$ATURAN"
+          python3 -c "import json;json.load(open('$ATURAN'));print('audit_rules.json valid')"
 
       - name: Tentukan mode audit
         id: mode
@@ -65,8 +80,8 @@ jobs:
         continue-on-error: true
         run: |
           set +e
-          python3 audit_blueprint.py ${{ steps.mode.outputs.arg }} \
-            --config audit_rules.json \
+          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
+            --config "$ATURAN" \
             --format text \
             --max-detail 40 \
             --out hasil-audit.txt
@@ -75,8 +90,8 @@ jobs:
       - name: Tulis ringkasan Markdown
         if: always()
         run: |
-          python3 audit_blueprint.py ${{ steps.mode.outputs.arg }} \
-            --config audit_rules.json \
+          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
+            --config "$ATURAN" \
             --format md \
             --out ringkasan-audit.md > /dev/null 2>&1 || true
           cat ringkasan-audit.md >> "$GITHUB_STEP_SUMMARY" || true
@@ -87,10 +102,10 @@ jobs:
 
       - name: Unggah hasil (JSON untuk alat lain)
         if: always()
-        run: |
-          python3 audit_blueprint.py ${{ steps.mode.outputs.arg }} \
-            --config audit_rules.json --format json --out hasil-audit.json > /dev/null 2>&1 || true
         continue-on-error: true
+        run: |
+          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
+            --config "$ATURAN" --format json --out hasil-audit.json > /dev/null 2>&1 || true
 
       - name: Simpan artefak
         if: always()
