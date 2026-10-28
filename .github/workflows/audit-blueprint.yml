@@ -1,0 +1,144 @@
+name: Audit Blueprint
+
+# Robot penjaga gerbang: menolak merge kalau blueprint tidak sesuai
+# Memori Induk Arena Agent AI (Pasal 3A, 6, 7, 8, 10, 11).
+#
+# Semua berkas robot disimpan di folder ini juga:
+#   .github/workflows/audit_blueprint.py
+#   .github/workflows/audit_rules.json
+#   .github/workflows/AUDIT-ROBOT-README.md
+#   .github/workflows/LAPORAN-AUDIT-2026-10-28.md
+
+on:
+  pull_request:
+    paths:
+      - 'BLUEPRINT_PRODUKSI_EBOOK/**'
+      - '.github/workflows/audit_blueprint.py'
+      - '.github/workflows/audit_rules.json'
+      - '.github/workflows/audit-blueprint.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'BLUEPRINT_PRODUKSI_EBOOK/**'
+  workflow_dispatch:
+    inputs:
+      audit_semua:
+        description: 'Audit seluruh 500 blueprint (bukan hanya yang berubah)'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  pull-requests: write   # untuk menempel komentar hasil audit
+
+concurrency:
+  group: audit-blueprint-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  SKRIP: .github/workflows/audit_blueprint.py
+  ATURAN: .github/workflows/audit_rules.json
+
+jobs:
+  audit:
+    name: Periksa kepatuhan blueprint
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Ambil repo
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0        # perlu riwayat untuk git diff melawan base branch
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cek berkas robot ada
+        run: |
+          ls -l "$SKRIP" "$ATURAN"
+          python3 -c "import json;json.load(open('$ATURAN'));print('audit_rules.json valid')"
+
+      - name: Tentukan mode audit
+        id: mode
+        run: |
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            echo "arg=--changed-only" >> "$GITHUB_OUTPUT"
+            echo "Mode: hanya berkas yang berubah di PR ini"
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.audit_semua }}" = "false" ]; then
+            echo "arg=--changed-only" >> "$GITHUB_OUTPUT"
+            echo "Mode: hanya berkas berubah"
+          else
+            echo "arg=" >> "$GITHUB_OUTPUT"
+            echo "Mode: seluruh blueprint"
+          fi
+
+      - name: Jalankan audit
+        id: audit
+        continue-on-error: true
+        run: |
+          set +e
+          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
+            --config "$ATURAN" \
+            --format text \
+            --max-detail 40 \
+            --out hasil-audit.txt
+          echo "exit=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Tulis ringkasan Markdown
+        if: always()
+        run: |
+          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
+            --config "$ATURAN" \
+            --format md \
+            --out ringkasan-audit.md > /dev/null 2>&1 || true
+          cat ringkasan-audit.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Tampilkan hasil di log
+        if: always()
+        run: cat hasil-audit.txt || true
+
+      - name: Unggah hasil (JSON untuk alat lain)
+        if: always()
+        continue-on-error: true
+        run: |
+          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
+            --config "$ATURAN" --format json --out hasil-audit.json > /dev/null 2>&1 || true
+
+      - name: Simpan artefak
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hasil-audit-blueprint
+          path: |
+            hasil-audit.txt
+            hasil-audit.json
+            ringkasan-audit.md
+          retention-days: 30
+
+      - name: Komentar di Pull Request
+        if: github.event_name == 'pull_request' && always()
+        uses: marocchino/sticky-pull-request-comment@v2
+        continue-on-error: true
+        with:
+          header: audit-blueprint
+          path: ringkasan-audit.md
+
+      # GERBANG: di Pull Request, pelanggaran = job gagal = tombol merge terkunci.
+      # Di push ke main, audit hanya melapor (tidak menggagalkan build), karena
+      # kodenya sudah masuk. Laporan tetap tersimpan sebagai artefak + ringkasan.
+      - name: Putusan akhir
+        if: always()
+        run: |
+          if [ "${{ steps.audit.outputs.exit }}" = "0" ]; then
+            echo "::notice title=Blueprint lulus::Tidak ada pelanggaran ERROR."
+            exit 0
+          fi
+          if [ "${{ github.event_name }}" = "pull_request" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "::error title=Blueprint ditolak::Ada pelanggaran ERROR. Merge dikunci sampai diperbaiki."
+            exit 1
+          fi
+          echo "::warning title=Blueprint belum patuh::Ada pelanggaran ERROR, tetapi ini push ke main sehingga hanya dilaporkan. Cek artefak hasil-audit-blueprint."
+          exit 0
