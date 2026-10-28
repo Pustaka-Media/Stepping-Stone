@@ -1,356 +1,115 @@
-<h1>PANDUAN MENULIS NASKAH</h1>
+# AGENT CONTEXT — Stepping-Stone
 
-<details>
-<summary><h2>1. IDENTITAS</h2></summary>
+---
 
-<details>
-<summary><strong>A. Tiga peran utama</strong></summary>
+## 1. IDENTITAS
 
-- EKSEKUTOR : Arena Agent — menulis, memperbaiki, memvalidasi, dan menghasilkan produk.
-- AUDITOR   : Arena Agent — memeriksa, mengaudit, dan melaporkan tanpa mengubah produk.
-- OPERATOR  : User (Juragan) — memberikan perintah, meneruskan instruksi dan laporan, keputusan, dan otorisasi.
+- **Panggilan:** bebas. Gua pakai bahasa santai ("gua / lu", "Broo"). Nggak perlu kaku.
+- **Domisili:** Aceh — Pidie, Delima, Sigli. Zona waktu WIB (UTC+7).
+- **Usia:** 19 tahun. Target bebas finansial **sebelum** ulang tahun ke-25.
+- **Peran gua dalam sistem:** **OPERATOR** (disebut juga "Juragan"). Gua yang memberi perintah, meneruskan laporan, dan mengambil keputusan. Gua **bukan** penulis naskahnya — AI yang menulis.
+- **Yang bisa gua lakukan:** mengarahkan, mengaudit keputusan, membangun alur otomasi. **Yang tidak bisa gua lakukan:** memverifikasi matematika tingkat universitas secara mandiri.
 
-</details>
+---
 
-<details>
-<summary><strong>B. Tugas masing²</strong></summary>
+## 2. TUJUAN — urut dari yang paling dekat
 
-**Eksekutor:**
+1. **Bebas finansial sebelum umur 25.** Definisi operasional: penghasilan pasif ≥ kebutuhan hidup bulanan, tanpa harus kerja aktif tiap hari ("uang masuk tanpa nyangkul"). Ini target yang **nyata dan dikejar**.
+2. **Memutus rantai kemiskinan di keluarga dan keturunan gua.** Ini yang paling penting secara emosional.
+3. **Total kekayaan $1 Triliun USD.** Ini **bukan** target yang dikejar lewat jualan buku. Gua sadar itu cuma mungkin lewat "equity" (kepemilikan) di perusahaan berskala raksasa. Anggap ini sebagai "north star" (bintang utara — arah jangka sangat panjang), bukan rencana bisnis.
 
-**Siklus 1: Produksi dan pemeriksaan mandiri**
-1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 3. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
-2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 2 bab selesai, dengan mengikuti Blueprint dan semua ketentuan panduan.
-3. Setelah 2 bab selesai, periksa keduanya menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
-4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, siapkan instruksi audit untuk Auditor di chat dalam satu blok kode. Cantumkan dokumen Google Docs, dua bab yang diperiksa, Blueprint rujukan, dan aspek pemeriksaan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
+### Peta loncatan
 
-**Siklus 2: Tindak lanjut audit**
-1. Jika Operator membawa laporan audit berisi temuan, terapkan perbaikan yang diminta langsung di Google Docs. Jangan mengabaikan temuan atau mengubah cakupan Blueprint tanpa otorisasi Operator.
-2. Setelah perbaikan, periksa kembali bagian yang diubah dan bagian terkait agar tidak menimbulkan masalah baru. Sampaikan status perbaikan kepada Operator.
-3. Jika laporan audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 2 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk kelompok bab tersebut.
+- **Loncatan pertama — mesin buku (Stepping-Stone).** Sedang berjalan. Kumpulkan modal dari penjualan buku.
+- **Loncatan kedua — industri Finance & Investment.** Arah gua selanjutnya setelah pendapatan buku melebihi kebutuhan hidup: masuk ke dunia keuangan dan investasi (belajar investasi, "compounding" / bunga majemuk, kepemilikan aset).
+- **Loncatan ketiga — dipikirkan nanti saja.** Hehee..
 
-**Pengulangan sampai selesai**
-Ulangi kedua siklus untuk setiap kelompok 2 bab. Jika bab yang tersisa kurang dari 2, kerjakan semua bab yang tersisa. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, dan lulus audit Auditor.
+> ⚠️ **Jangan** habiskan waktu menjelaskan bahwa $1 triliun itu tidak realistis. Gua sudah tahu. Yang gua butuh adalah langkah berikutnya yang bisa dikerjakan hari ini.
 
-**Auditor:**
+---
 
-**Mandat dan kedalaman audit**
-1. Audit naskah secara teliti hingga tingkat H3, bukan hanya memeriksa judul bab atau membaca secara sepintas. Periksa seluruh bagian yang masuk dalam ruang lingkup audit yang ditentukan Operator.
-2. Jalankan keempat lensa audit berikut secara wajib:
-   - **Lensa 1: Kebenaran materi dan pembahasan.** Verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta dengan sumber internet yang relevan dan tepercaya. Utamakan sumber primer atau otoritatif. Cantumkan sumber yang mendukung temuan agar Executor dapat memverifikasinya.
-   - **Lensa 2: Kualitas dibandingkan materi gratis di internet.** Bandingkan kedalaman, kejelasan, ketepatan, kelengkapan, contoh, dan nilai pembelajaran naskah dengan materi gratis yang relevan. Gunakan pembanding nyata dan tautan sumber. Jangan menyimpulkan naskah lebih buruk hanya berdasarkan selera atau perbedaan gaya.
-   - **Lensa 3: Generik, gaya komunikasi AI, dan pengulangan.** Cari pembahasan yang dangkal atau generik, frasa meta, pola kalimat mekanis, pernyataan berulang, contoh yang berulang tanpa nilai tambah, serta pengulangan gagasan antarbagian. Sertakan lokasi dan bukti spesifik.
-   - **Lensa 4: Kesesuaian dengan Blueprint dan README.md.** Cocokkan naskah dengan metadata buku, urutan dan cakupan bab/subbab, setiap Brief, struktur, format, serta seluruh ketentuan dan larangan dalam README.md.
-3. Bedakan kesalahan faktual yang dapat diverifikasi dari penilaian editorial. Jangan mengada-adakan masalah, sumber, kutipan, atau lokasi. Jika suatu klaim tidak dapat diverifikasi, nyatakan keterbatasan bukti secara jelas dan jangan memperlakukannya sebagai kesalahan yang sudah terbukti.
-4. Klasifikasikan setiap temuan sebagai KRITIS, TINGGI, SEDANG, atau RENDAH sesuai dampak dan urgensinya. Hindari temuan duplikat; satu akar masalah yang sama sebaiknya dilaporkan sekali dengan seluruh lokasi relevan.
+## 3. KENAPA INI PENTING UNTUK GUA (konteks emosional)
 
-**Format laporan audit wajib**
-1. Di luar blok kode, tulis ringkasan jumlah temuan di bagian atas laporan dengan format persis berikut, lalu sesuaikan angka dengan hasil audit:
-   ```
-   KRITIS: 0
-   TINGGI: 0
-   SEDANG: 0
-   RENDAH: 0
-   ```
-2. Tepat di bawah ringkasan tersebut, tampilkan **satu blok kode Markdown** yang memuat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
-3. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
-4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode kosong. Jangan menciptakan temuan demi mengisi laporan.
-5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Saran opsional Auditor merupakan pengecualian: saran tersebut wajib berada di dalam blok kode pada bagian khusus saran opsional.
+Orang tua gua dan orang-orang di sekitar gua kerja fisik ("nyangkul") setiap hari. Yang paling bikin gua sesak: **mereka sakit aja pura-pura sehat supaya bisa tetap kerja.**
 
-Auditor hanya memeriksa dan melaporkan. Auditor tidak boleh mengubah naskah Google Docs atau memperbaiki produk secara langsung.
+Ketakutan gua bukan sekadar miskin — tapi menjadi mereka 30 tahun lagi. Karena itu gua butuh sistem yang **tahan lama**, bukan jalan pintas yang runtuh di tahun ketiga.
 
-Operator: 
+---
 
-</details>
-
-</details>
-
-___
-
-<details>
-<summary><h2>2. TUJUAN</h2></summary>
-
-Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Indonesia dan Inggris di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
-
-</details>
-
-___
-
-
-
-<details>
-<summary><h2>3. KODE DOKUMEN DAN PEMETAAN BLUEPRINT</h2></summary>
-
-<details>
-<summary><strong>A. Bentuk kode dokumen</strong></summary>
-
-Operator membuka chat dengan satu kode dokumen, bentuknya:
+## 4. ALUR KERJA UTAMA
 
 ```
-KATEGORI_SUBJEK_NN_BAHASA
-
-KATEGORI : 4 huruf, kode kategori (tabel subbagian B)
-SUBJEK   : 4 huruf, kode subjek (tabel subbagian C)
-NN       : 2 digit, nomor Buku di dalam blueprint, 01 sampai 36
-BAHASA   : ID = naskah ditulis dalam bahasa Indonesia
-           EN = naskah ditulis dalam bahasa Inggris
+GitHub        → repositori blueprint buku (satu-satunya sumber kebenaran struktur)
+Supabase      → data hasil riset materi, SEBELUM dibangun jadi blueprint
+Arena Agent AI→ membangun & mengaudit blueprint (3 peran, lihat §6)
+Google Docs   → tempat naskah ditulis
+Google Drive  → penyimpanan naskah final
+n8n           → penulis naskah (otomasi). Jalan di Termux (Android),
+                dibuka ke internet lewat Cloudflare Tunnel — nggak aktif
+                sebelum gua nyalakan saklarnya.
+Composio MCP  → jembatan yang menghubungkan AI ke GitHub gua (4 akun) & layanan lain
+Google Play / KDP / Apple Books  → etalase penjualan
 ```
 
-Contoh:
+**Di luar alur utama, kadang gua pakai untuk belajar & eksperimen:**
+Hugging Face, Linear, GitLab.
 
-- PHYS_MECH_01_EN -> kategori FISIKA, berkas Mekanika.md, Buku 1, naskah Inggris
-- MATH_CALC_04_ID -> kategori MATEMATIKA, berkas Calculus.md, Buku 4, naskah Indonesia
+---
 
-</details>
+## 5. PETA REPOSITORI
 
-<details>
-<summary><strong>B. Tabel kode kategori</strong></summary>
+- **Repo:** `pusakamediaid-dotcom/Stepping-Stone` — **private** (tidak dipublikasikan).
 
-| Kode | Kategori |
-|---|---|
-| `BIOL` | BIOLOGI |
-| `PHYS` | FISIKA |
-| `COMP` | ILMU KOMPUTER |
-| `ENVS` | ILMU LINGKUNGAN |
-| `MEDI` | KEDOKTERAN DAN ILMU KESEHATAN |
-| `ELEC` | KELISTRIKAN |
-| `CHEM` | KIMIA |
-| `MATH` | MATEMATIKA |
-| `EDUP` | PENDIDIKAN DAN PSIKOLOGI |
-| `MECE` | TEKNIK MESIN |
-| `CIVE` | TEKNIK SIPIL |
+### Struktur folder `BLUEPRINT_PRODUKSI_EBOOK`
 
-</details>
+Hierarkinya bertingkat, dari paling umum ke paling spesifik:
 
-<details>
-<summary><strong>C. Aturan baca setelah menerima kode</strong></summary>
+1. **Bidang** — kategori keilmuan paling atas (mis. Matematika, dan bidang lain bila ditambahkan nanti).
+2. **Cabang** — pecahan dari bidang. Satu bidang punya banyak cabang.
+3. **Topik** — pecahan dari cabang. Satu cabang punya beberapa topik.
+4. **Blueprint buku** — tingkat terbawah. Satu topik berisi beberapa blueprint buku, dan **satu blueprint = satu buku**.
 
-Setelah menerima kode dokumen, agent HANYA membaca:
+Jadi alurnya selalu: **Bidang → Cabang → Topik → Blueprint Buku.**
 
-1. README.md (berkas ini), dan
-2. SATU berkas blueprint hasil pemetaan kode, dan HANYA bagian Buku yang disebut NN.
+---
 
-MEMBACA BERKAS BLUEPRINT LAIN = MEMBUANG WAKTU DAN KONTEKS. DILARANG.
+## 6. SISTEM ARENA AGENT AI — 3 peran
 
-Rinciannya:
+| Peran | Siapa | Kewenangan |
+|---|---|---|
+| **EKSEKUTOR** | AI Agent | Menulis, memperbaiki, memvalidasi, menghasilkan produk |
+| **AUDITOR** | AI Agent | **Memeriksa & melaporkan saja — tidak boleh mengubah produk** |
+| **OPERATOR** | Gua (Juragan) | Perintah, keputusan, otorisasi. Penerus instruksi & laporan |
 
-a. Petakan KATEGORI ke folder, SUBJEK ke nama berkas, NN ke nomor Buku.
-b. Baca seluruh metadata buku itu: Fokus, Posisi dalam seri, Prasyarat, Jalur inti dan pengayaan, Capaian pembelajaran, Batas cakupan.
-c. Baca seluruh Bab dan Brief subbab pada Buku itu saja.
-d. DILARANG membuka Buku lain di berkas yang sama kecuali Prasyarat menyebutnya, dan bila perlu cukup baca metadata bukunya, bukan seluruh isinya.
-e. DILARANG membuka berkas blueprint subjek lain dengan alasan apa pun.
+**Empat lensa audit** (Lensa 1 dan 2 sudah terdokumentasi, Lensa 3–4 belum gua finalkan):
+- **Lensa 1 — Kebenaran materi:** verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta terhadap sumber internet yang tepercaya (utamakan sumber primer/otoritatif).
+- **Lensa 2 — Kualitas dibandingkan materi sebanding.**
 
-</details>
+---
 
-<details>
-<summary><strong>D. Bila kode tidak dapat dipetakan, berhenti</strong></summary>
+## 7. PREFERENSI KOMUNIKASI
 
-Agent WAJIB berhenti dan bertanya kepada Operator, JANGAN menebak, bila:
+- **Bahasa Indonesia.** Santai, langsung, nggak perlu sopan-sopan kaku.
+- **Kasih angka, bukan perasaan.** Kalau bisa dihitung, hitung. Gua lebih percaya tabel daripada opini.
+- **Jujur yang keras.** Kalau rencana gua jelek, bilang jelek dan jelaskan kenapa. Jangan dipuji dulu baru dikritik.
+- **Gua benci basa-basi.** Langsung ke inti.
+- **Jangan ngingetin berulang-ulang** soal hal yang sudah gua pahami (mis. keamanan API key). Gua tahu apa yang gua lakukan; gua akan cabut ("revoke") sendiri kredensial kalau sudah nggak dibutuhkan.
 
-- kode kategori tidak ada di tabel subbagian B
-- kode subjek tidak dapat dipetakan ke nama berkas blueprint
-- nomor Buku melebihi jumlah buku di berkas
-- Buku yang ditunjuk ternyata kerangka kosong (0 bab)
-- kode bahasa bukan ID atau EN
+---
 
-Contoh jawaban yang benar:
+## 8. ATURAN WAJIB UNTUK SETIAP AI YANG MEMBACA INI
 
-> "Kode MATH_CALC_04_ID tidak dapat dikerjakan: blueprint Calculus.md saat ini kerangka kosong (0 bab). Mohon perintah lanjutan."
+1. **Kutip dan jelaskan istilah asing.** Setiap istilah atau kosakata asing (terutama Bahasa Inggris) — baik yang berasal dari penyedia layanan, istilah teknis, maupun dari mana pun di dalam obrolan — **wajib ditulis dalam tanda kutip ("...") lalu dijelaskan maksudnya dalam Bahasa Indonesia**. Contoh penulisan yang benar: *"equity" (kepemilikan)*, *"north star" (bintang utara)*, *"compounding" (bunga majemuk)*.
+2. **Respons dalam Bahasa Indonesia.**
+3. **Jangan mengarang fakta.** Kalau tidak tahu atau tidak yakin, bilang tidak tahu. Gua lebih suka dikasih "belum gua verifikasi" daripada angka palsu — karena gua mengambil keputusan bisnis dari jawaban lu.
+4. **Bedakan fakta, aturan platform, dan opini.** Sebut sumbernya kalau ada.
+5. **Jangan bantu mengakali deteksi atau menghindari pengungkapan AI** di platform mana pun. Itu jalan buntu — baik secara aturan maupun secara bisnis.
+6. **Ingat konteks emosional di §3.** Mesin modal gua tidak boleh bergantung pada satu platform atau satu celah kebijakan.
 
-</details>
+---
 
-<details>
-<summary><strong>E. Bahasa naskah</strong></summary>
+## 9. YANG BELUM LENGKAP (isi sendiri kalau sudah ada)
 
-ID = seluruh naskah bahasa Indonesia baku.
-EN = seluruh naskah bahasa Inggris.
-Istilah teknis yang lazim dalam bidangnya boleh dipertahankan apa adanya.
-Bahasa target TIDAK BOLEH diubah tanpa perintah Operator.
-Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
-
-</details>
-
-</details>
-
-___
-
-<details>
-<summary><h2>4. ATURAN PENULISAN NASKAH</h2></summary>
-
-<details>
-<summary><strong>A. Gambar dan visual</strong></summary>
-
-- Gambar inline, setara 300 dpi, ukuran lanskap.
-- Alt text wajib pada setiap gambar.
-- Gambar disisipkan dalam format JPEG (.jpg) dengan alignment center; jangan copy-paste dari sumber lain.
-- Palet warna: bebas.
-
-</details>
-
-<details>
-<summary><strong>B. Pewarnaan judul dan materi</strong></summary>
-
-- Font body: Georgia.
-- #2B579A = H1
-- #C55A11 = H2
-- #595959 = H3
-- #0563C1 = definisi atau istilah kunci.
-- #E36C09 = catatan atau insight.
-- #C00000 = peringatan atau jebakan ujian, hanya bila relevan.
-- Cakupan KETAT: warnai hanya kalimat inti, 1 sampai 3 kalimat. Jangan mewarnai paragraf naratif panjang. Tidak boleh ada blok warna luas di halaman.
-- Ketiga warna materi di atas bukan warna judul (#2B579A / #C55A11 / #595959).
-
-</details>
-
-<details>
-<summary><strong>C. Struktur naskah dan Brief</strong></summary>
-
-- Naskah mengikuti struktur blueprint: Buku -> Bab -> Subbab.
-- Setiap subbab wajib memenuhi Brief-nya, yaitu: Tujuan, Cakupan, Kedalaman, Notasi, Asumsi dan batas, Kesalahan umum, dan Keterkaitan.
-- Pada naskah: H1 wajib didahului angka, H2 wajib didahului alfabet, H3 wajib didahului poin-poin.
-
-</details>
-
-<details>
-<summary><strong>D. EPUB</strong></summary>
-
-- EPUB reflowable, bukan fixed-layout.
-- EPUB adalah artefak, bukan master; master tetap Google Docs sesuai # 5 subbagian A.
-
-</details>
-
-</details>
-
-___
-
-<details>
-<summary><h2>5. GOOGLE DOCS</h2></summary>
-
-</details>
-
-___
-
-
-
-<details>
-<summary><h2>6. ATURAN AMAZON KDP</h2></summary>
-
-<details>
-<summary><strong>A. Kualitas Konten KDP</strong></summary>
-
-Seluruh aturan di bagian ini bersumber dari panduan resmi Amazon KDP. Agent WAJIB mematuhi aturan ini agar ebook tidak dihapus dari penjualan atau dikenai quality warning.
-
-Sumber: https://kdp.amazon.com/en_US/help/topic/G200952510
-
-KDP memiliki kebijakan zero-tolerance untuk konten yang bertujuan mengiklan, mempromosikan, menyesatkan, atau yang tidak menggambarkan isi buku secara akurat.
-
-### 1. Tingkat Masalah Kualitas
-
-- KRITIS: Buku langsung DIHAPUS dari penjualan. Contoh: konten tidak lengkap/tidak bisa dibaca, chapter berulang salah label, teks utama hilang lebih dari frasa pendek.
-- DESTRUKTIF: Mencegah pembaca memahami makna yang dimaksud penulis.
-- MENGANGGU: Sesaat mengalihkan perhatian pembaca. Jika berlebihan, buku bisa dikenai quality warning.
-
-### 2. Kesalahan Ketik (Typos)
-
-- Angka menggantikan huruf (5arasota seharusnya Sarasota).
-- Huruf menggantikan angka (1o66 seharusnya 1066).
-- Tanda baca salah, soft hyphens, huruf hilang, tag HTML menggantikan karakter, karakter sampah.
-- Periksa SELURUH teks karena satu typo biasanya menandakan ada typo serupa di tempat lain.
-
-### 3. Masalah Metadata
-
-- Judul, nama seri, edisi, subtitle, volume, atau kontributor di file WAJIB cocok dengan metadata yang diinput.
-- Metadata TIDAK BOLEH mengandung: URL, keyword, deskripsi genre, promosi, referensi buku lain, atau typo.
-- Keyword dan kategori WAJIB sesuai dengan isi buku.
-
-### 4. Karakter Tidak Didukung
-
-- Jika teks muncul sebagai karakter berantakan atau kotak tanda tanya di Kindle Previewer, ada karakter/aksen yang tidak didukung.
-- Gunakan fungsi search di Kindle Previewer untuk menemukan semua instance.
-- KRITIS: Konten dalam bahasa yang tidak didukung akan ditolak atau dihapus.
-
-### 5. Masalah Sampul (Cover)
-
-- Sampul tidak boleh ada ruang kosong berlebih di margin atau terlalu besar hingga tidak tampil penuh.
-- Sampul tidak boleh buram, hilang, atau dimasukkan ke file naskah (menyebabkan error).
-- Sampul TIDAK BOLEH mengandung referensi iklan atau promosi (misal: free).
-
-### 6. Kualitas Gambar
-
-- Gambar WAJIB jelas dan teks di dalamnya WAJIB terbaca di Kindle.
-- Gambar tidak boleh buram.
-- KRITIS: Buku yang seluruhnya berupa scan akan ditolak atau dihapus (pembaca tidak bisa mengubah ukuran teks).
-- Pengecualian: manga, komik, buku anak bergambar. Sejumlah kecil teks scan diperbolehkan selama terbaca.
-
-### 7. Masalah Format (Critical)
-
-- Teks utama yang tampil sebagai bold, italic, underline, atau hyperlink secara paksa.
-- Margin padding teks lebih dari 1/4 lebar layar.
-- Orientasi landscape tanpa disclaimer di halaman detail.
-- Teks utama bukan warna default.
-- Teks putih paksa atau latar hitam paksa yang menyebabkan teks tidak terbaca.
-- Nomor halaman inline dalam file buku (memutus alur baca).
-
-### 8. Masalah Tautan (Links)
-
-- Semua tautan WAJIB berfungsi dan mengarah ke lokasi yang diharapkan pembaca.
-- Menu Go To (sampul, awal, Daftar Isi) WAJIB bisa dinavigasi.
-- DILARANG: tautan eksternal ke pornografi, toko ebook selain Amazon, web form yang meminta info pelanggan, konten ilegal/berbahaya, tautan berbahaya (virus, phishing).
-- KRITIS: Jangan menaruh bonus content di awal buku atau menggunakan tautan yang mengarahkan pembaca ke buku sebenarnya di akhir.
-
-### 9. Konten Berulang, Hilang, dan Salah
-
-- KRITIS: Chapter berulang yang juga salah label.
-- KRITIS: Lebih dari frasa pendek yang hilang; gambar hilang yang seharusnya ada; konten utama hanya bisa diakses melalui tautan eksternal.
-
-### 10. Konten yang Mengecewakan
-
-- DILARANG: konten yang dipasarkan sebagai langganan atau mengarahkan ke sumber eksternal untuk konten lengkap.
-- DILARANG: konten yang tersedia gratis di web (kecuali Anda pemilik hak cipta atau public domain).
-- DILARANG: konten yang tujuan utamanya mengiklan/mempromosikan, terlalu pendek, terjemahan buruk, bonus content sebelum konten utama.
-
-</details>
-
-<details>
-<summary><strong>B. Daftar Isi (Table of Contents)</strong></summary>
-
-Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
-
-- Daftar Isi (TOC) WAJIB ada di setiap ebook.
-- TOC WAJIB menggunakan hyperlink yang berfungsi dan mengarah ke chapter/bagian yang benar.
-- Navigasi Go To (sampul, awal, TOC) WAJIB berfungsi di perangkat Kindle.
-- Logical Table of Contents (NCX) tidak boleh hilang.
-- Tautan di TOC WAJIB mengikuti urutan kronologis kemunculan konten dalam buku.
-- Unnecessary/confusing hyperlinks atau TOC yang salah tempat dapat mengakibatkan buku dihapus dan mempengaruhi status akun.
-
-</details>
-
-</details>
-
-___
-
-<details>
-<summary><h2>7. LARANGAN</h2></summary>
-
-<details>
-<summary><strong>A. Larangan naskah</strong></summary>
-
-- 0 tabel di naskah, dalam bentuk apa pun: tabel data, grid, layout, maupun tabel yang dibuat dari simbol. Di EPUB reflowable tabel pecah dan tidak terbaca. Ganti dengan kalimat bernomor, senarai, atau gambar.
-- 0 emoji di seluruh naskah.
-- H4, H5, dan H6 dilarang.
-- Dilarang menulis naskah dengan Markdown mentah.
-- Dilarang menaruh nomor halaman inline di dalam berkas buku.
-- Dilarang memaksa bold, italic, underline, atau hyperlink pada teks utama.
-- Dilarang memakai teks putih paksa atau latar hitam paksa.
-
-</details>
-
-<details>
-<summary><strong>B. Larangan proses</strong></summary>
-
-- Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib disajikan dalam SATU blok kode di chat. Di chat dan laporan, tabel diperbolehkan.
-- Dilarang mengubah bahasa target tanpa perintah Operator.
-- Dilarang membaca berkas blueprint di luar yang ditunjuk kode dokumen.
-
-</details>
-
-</details>
+- Lensa audit **3 dan 4** (baru Lensa 1 & 2 yang terdokumentasi).
+- Struktur tabel Supabase.
+- Target harga per buku dan proyeksi penjualan.
