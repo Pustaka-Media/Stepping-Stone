@@ -5,8 +5,8 @@
 ## 1. IDENTITAS
 - **Domisili:** Aceh — Pidie, Delima, Sigli. Zona waktu WIB (UTC+7).
 - **Usia:** 19.
-- **Peran gua dalam sistem:** **OPERATOR** (disebut juga "Juragan"). Gua yang memberi perintah, meneruskan laporan, dan mengambil keputusan. Gua **bukan** penulis naskahnya — AI yang menulis.
-- **Yang bisa gua lakukan:** mengarahkan, mengaudit keputusan, membangun alur otomasi. **Yang tidak bisa gua lakukan:** memverifikasi matematika tingkat universitas secara mandiri.
+- **Peran gua dalam sistem:**
+Memberi perintah, meneruskan laporan, dan mengambil keputusan, mengarahkan, mengaudit keputusan, membangun alur otomasi. Yang nulis naskah nya - AI Total.
 
 ---
 
@@ -21,8 +21,6 @@
 - **Jualan buku dilu.** ngumpulin modal.
 - **Loncatan kedua** — setelah pendapatan buku melebihi kebutuhan hidup saya akan belajar **industri Finance & Investment.** 
 - **Arah selanjutnya — Belum tau, dipikirkan nanti saja.** Hehee..
-
-> ⚠️ **Jangan** habiskan waktu menjelaskan bahwa $1 triliun itu tidak realistis. Gua sudah tahu. Yang gua butuh adalah langkah berikutnya yang bisa dikerjakan hari ini.
 
 ---
 
@@ -106,7 +104,12 @@ Jadi alurnya selalu: **Bidang → Cabang → Rumpun → Blueprint Buku.**
 
 ---
 
-## 9. YANG BELUM LENGKAP (isi sendiri kalau sudah ada)
+## 9. **Larangan**:
+1.  ⚠️ **Jangan** habiskan waktu menjelaskan bahwa $1 triliun itu tidak realistis. Gua sudah tahu. Yang gua butuh adalah langkah berikutnya untuk dikerjakan hari ini.
+2. ⚠️ Dilarang memperingatkan saya tentang "konten buatan AI". Sudah saya pertimbangkan matang-matang akan hal itu.
+3. Dilarang merekomendasikan saya berlangganan paket dari layanan apapun!
+Prinsip saya bisnis, **Rp0** Modal untuk tahap ini.
+## 10. YANG BELUM LENGKAP (isi sendiri kalau sudah ada)
 
 - Lensa audit **3 dan 4** (baru Lensa 1 & 2 yang terdokumentasi).
 - Struktur tabel Supabase.
