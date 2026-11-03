@@ -5,7 +5,8 @@
 ## 1. IDENTITAS
 - **Domisili:** Aceh — Pidie, Delima, Sigli. Zona waktu WIB (UTC+7).
 - **Usia:** 19.
-- **Peran gua dalam sistem:**
+- **Status:** Masih mempelajari bahasa pemrograman (Python, Json & Script Shell). Pemahaman tentang pemrograman juga masih mendasar dan akan berusaha menguasai nya.
+- **Peran:**
 Memberi perintah, meneruskan laporan, dan mengambil keputusan, mengarahkan, mengaudit keputusan, membangun alur otomasi. Yang nulis naskah nya - AI Total.
 
 ---
