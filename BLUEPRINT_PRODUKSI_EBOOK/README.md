@@ -341,6 +341,7 @@ ___
 - Dilarang menaruh nomor halaman inline di dalam berkas buku.
 - Dilarang memaksa bold, italic, underline, atau hyperlink pada teks utama.
 - Dilarang memakai teks putih paksa atau latar hitam paksa.
+- Dilarang mencantumkan nama penulis atau nama lain tanpa perintah Operator.
 
 </details>
 
