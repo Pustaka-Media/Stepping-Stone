@@ -225,6 +225,108 @@ ___
 <details>
 <summary><h2>5. GOOGLE DOCS</h2></summary>
 
+Bagian ini mengatur struktur naskah di dalam dokumen Google Docs. Seluruh buku wajib mengikuti urutan dan aturan di bagian ini tanpa kecuali.
+
+<details>
+<summary><strong>A. Urutan wajib naskah</strong></summary>
+
+Naskah disusun dengan urutan tetap berikut:
+
+1. Halaman judul.
+2. Halaman hak cipta.
+3. Kata pengantar.
+4. Cara menggunakan buku ini.
+5. Daftar simbol dan notasi.
+6. Daftar isi.
+7. Isi: Bab 01 sampai dengan bab terakhir sesuai Blueprint.
+8. Kunci jawaban latihan.
+9. Daftar rumus penting.
+10. Glosarium.
+11. Daftar pustaka.
+12. Umpan balik dan koreksi.
+
+</details>
+
+<details>
+<summary><strong>B. Aturan tiap elemen</strong></summary>
+
+**1. Halaman judul**
+
+Berisi judul buku, subjudul bila ada, nama penerbit **Pustaka Media**, serta keterangan edisi dan tahun. Tidak boleh memuat nama perorangan dalam bentuk apa pun kecuali atas Perintah Operator.
+
+**2. Halaman hak cipta**
+
+Berisi tanda hak cipta beserta tahun dan nama penerbit, ISBN bila ada, pernyataan hak cipta, dan catatan penyusunan naskah. Catatan penyusunan wajib menyebutkan bahwa naskah ini disusun dengan bantuan kecerdasan buatan dan bahwa seluruh perhitungan di dalamnya telah diperiksa secara komputasi.
+
+**3. Kata pengantar**
+
+Menjelaskan alasan buku ini ditulis, kepada siapa buku ini ditujukan, dan apa yang dapat dilakukan pembaca setelah menyelesaikannya. Tidak lebih dari dua halaman.
+
+**4. Cara menggunakan buku ini**
+
+Berisi prasyarat, cara membaca buku ini, konvensi penulisan yang dipakai, serta keterangan tingkat kesulitan latihan bila dipergunakan.
+
+**5. Daftar simbol dan notasi**
+
+Memuat seluruh lambang yang dipakai di dalam buku beserta artinya, disusun sebagai senarai berbutir. Dilarang menyajikannya dalam bentuk tabel.
+
+**6. Daftar isi**
+
+Memuat seluruh bab dan subbab. Daftar isi disusun mengikuti tingkat judul H2 dan H3.
+
+**7. Isi**
+
+Bab 01 sampai dengan bab terakhir sesuai Blueprint. Setiap bab terdiri atas empat bagian dengan aturan berikut:
+
+- Pembuka bab: satu paragraf yang menyatakan tujuan bab. Bukan judul.
+- Subbab materi: 5 sampai dengan 7 subbab, masing-masing memakai tingkat judul H3 dan mengikuti Brief pada Blueprint.
+- Rangkuman bab: satu paragraf penutup yang merangkum bab. Bukan judul.
+- Latihan bab: senarai soal untuk bab bersangkutan. Bukan judul.
+
+**8. Kunci jawaban latihan**
+
+Memuat jawaban seluruh latihan. Penomoran wajib sama dengan penomoran latihan pada bab bersangkutan. Seluruh jawaban wajib diverifikasi secara komputasi sebelum naskah dinyatakan selesai.
+
+**9. Daftar rumus penting**
+
+Memuat rumus utama yang dipakai di dalam buku, dikelompokkan menurut bab.
+
+**10. Glosarium**
+
+Memuat istilah beserta artinya, disusun menurut urutan abjad.
+
+**11. Daftar pustaka**
+
+Memuat seluruh sumber yang dipakai untuk memverifikasi materi. Sumber yang tidak dipakai untuk verifikasi dilarang dicantumkan.
+
+**12. Umpan balik dan koreksi**
+
+Berisi ajakan kepada pembaca untuk melaporkan kesalahan, disertai sarana pelaporan yang ditentukan Operator.
+
+</details>
+
+<details>
+<summary><strong>C. Aturan tingkat judul</strong></summary>
+
+- H1 dipakai tepat satu kali, yaitu untuk judul buku.
+- H2 dipakai untuk setiap elemen pada urutan wajib naskah dan untuk setiap bab.
+- H3 dipakai hanya untuk subbab materi.
+- H4, H5, dan H6 dilarang.
+- Pembuka bab, rangkuman bab, dan latihan bab dilarang memakai tingkat judul apa pun. Ketiganya dinyatakan dengan kalimat pembuka pada paragraf pertama, bukan dengan judul.
+
+</details>
+
+<details>
+<summary><strong>D. Larangan struktur</strong></summary>
+
+- Dilarang menambahkan elemen di luar urutan wajib naskah tanpa Perintah Operator.
+- Dilarang mengubah urutan elemen.
+- Dilarang menggabungkan dua elemen menjadi satu.
+- Dilarang mengosongkan salah satu elemen tanpa Perintah Operator.
+- Dilarang menyajikan bagian mana pun dalam bentuk tabel, termasuk daftar simbol, daftar rumus, glosarium, dan kunci jawaban.
+
+</details>
+
 </details>
 
 ___
