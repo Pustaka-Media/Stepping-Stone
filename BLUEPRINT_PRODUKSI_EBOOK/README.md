@@ -86,19 +86,18 @@ ___
 Operator membuka chat dengan satu kode dokumen, bentuknya:
 
 ```
-KATEGORI_SUBJEK_NN_BAHASA
+KATEGORI_SUBJEK_NN
 
 KATEGORI : 4 huruf, kode kategori (tabel subbagian B)
 SUBJEK   : 4 huruf, kode subjek (tabel subbagian C)
-NN       : 2 digit, nomor Buku di dalam blueprint, 01 sampai 36
-BAHASA   : EN = naskah ditulis dalam bahasa Inggris American (en-US)
-           Kode ID sudah tidak berlaku dan tidak boleh dipakai
+NN       : 2 digit, nomor Buku di dalam blueprint, 01 sampai 36. Bukan nomor Rumpun.
+           
 ```
 
 Contoh:
 
-- PHYS_MECH_01_EN -> kategori FISIKA, berkas Mekanika.md, Buku 1
-- MATH_CALC_04_EN -> kategori MATEMATIKA, berkas Calculus.md, Buku 4
+- PHYS_MECH_01 -> kategori FISIKA, berkas Mekanika, Buku 1
+- MATH_CALC_04 -> kategori MATEMATIKA, berkas Calculus, Buku 4
 
 </details>
 
@@ -154,7 +153,7 @@ Agent WAJIB berhenti dan bertanya kepada Operator, JANGAN menebak, bila:
 
 Contoh jawaban yang benar:
 
-> "Kode MATH_CALC_04_EN tidak dapat dikerjakan: blueprint Calculus.md saat ini kerangka kosong (0 bab). Mohon perintah lanjutan."
+> "Kode MATH_CALC_04 tidak dapat dikerjakan: blueprint Calculus saat ini kerangka kosong (0 bab). Mohon perintah lanjutan."
 
 </details>
 
