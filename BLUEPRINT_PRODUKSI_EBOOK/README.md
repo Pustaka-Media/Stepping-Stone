@@ -212,7 +212,7 @@ ___
 
 - Naskah mengikuti struktur blueprint: Buku -> Bab -> Subbab.
 - Setiap subbab wajib memenuhi Brief-nya, yaitu: Tujuan, Cakupan, Kedalaman, Notasi, Asumsi dan batas, Kesalahan umum, dan Keterkaitan.
-- Pada naskah: H1 wajib didahului angka, H2 wajib didahului alfabet, H3 wajib didahului poin-poin.
+- Pada naskah: H1 memuat nama elemen tanpa nomor, H2 memuat judul bab dan didahului angka, H3 memuat judul subbab dan didahului huruf. Tingkat keempat tidak memakai judul, melainkan senarai berbutir.
 
 </details>
 
@@ -287,9 +287,11 @@ Memuat seluruh bab dan subbab. Daftar isi disusun mengikuti tingkat judul H2 dan
 Seluruh bab sesuai Blueprint, dari bab pertama sampai bab terakhir. Judul bab memuat nomor urut bab. Setiap bab terdiri atas empat bagian dengan aturan berikut:
 
 - Pembuka bab: satu paragraf yang menyatakan tujuan bab. Bukan judul.
-- Subbab materi: 5 sampai dengan 7 subbab, masing-masing memakai tingkat judul H3, memuat nomor urut subbab, dan mengikuti Brief pada Blueprint.
+- Subbab materi: memakai tingkat judul H3 dengan nomor bab diikuti huruf urut subbab, dan mengikuti Brief pada Blueprint. Yang lebih rinci daripada subbab disajikan sebagai senarai berbutir, bukan sebagai judul.
 - Rangkuman bab: satu paragraf penutup yang merangkum bab. Bukan judul.
 - Latihan bab: senarai soal untuk bab bersangkutan. Bukan judul.
+
+Jumlah unit materi per bab, yaitu gabungan judul subbab (H3) dan poin pada senarai berbutir, wajib 5 sampai dengan 7.
 
 **8. Kunci jawaban latihan**
 
@@ -316,10 +318,10 @@ Berisi ajakan kepada pembaca untuk melaporkan kesalahan, disertai sarana pelapor
 <details>
 <summary><strong>C. Aturan tingkat judul</strong></summary>
 
-- H1 dipakai tepat satu kali, yaitu untuk judul buku.
-- H2 dipakai untuk setiap elemen pada urutan wajib naskah dan untuk setiap bab.
-- H3 dipakai hanya untuk subbab materi.
-- H4, H5, dan H6 dilarang.
+- H1 dipakai untuk nama setiap elemen pada urutan wajib naskah, tanpa nomor dalam bentuk apa pun. Contoh: Preface, Symbols and Notation, Glossary.
+- H2 dipakai untuk judul bab, didahului nomor urut bab. Contoh: Chapter 1. Limits and Continuity.
+- H3 dipakai untuk judul subbab, ditulis dengan nomor bab diikuti huruf urut subbab. Contoh: 1.A. Definition of a Limit. Huruf mulai ulang dari A pada setiap bab.
+- H4, H5, dan H6 tidak dipakai sebagai tingkat judul. Isi yang lebih rinci daripada subbab disajikan sebagai senarai berbutir di dalam subbab.
 - Pembuka bab, rangkuman bab, dan latihan bab dilarang memakai tingkat judul apa pun. Ketiganya dinyatakan dengan kalimat pembuka pada paragraf pertama, bukan dengan judul.
 
 </details>
@@ -342,7 +344,7 @@ Penomoran DIBENARKAN HANYA pada dua tempat:
 Bentuk baku yang dipakai:
 
 - judul bab: Chapter 1. Limits and Continuity
-- judul subbab: 1.1 Definition of a Limit
+- judul subbab: 1.A. Definition of a Limit
 
 Daftar isi memuat judul bab dan judul subbab sebagaimana tertulis pada naskah. Nomor bab dan nomor subbab tampil di daftar isi karena nomor itu bagian dari judulnya, bukan karena daftar isi diberi nomor.
 
@@ -482,7 +484,7 @@ ___
 
 - 0 tabel di naskah, dalam bentuk apa pun: tabel data, grid, layout, maupun tabel yang dibuat dari simbol. Di EPUB reflowable tabel pecah dan tidak terbaca. Ganti dengan kalimat bernomor, senarai, atau gambar.
 - 0 emoji di seluruh naskah.
-- H4, H5, dan H6 dilarang.
+- H4, H5, dan H6 tidak dipakai sebagai tingkat judul. Isi yang lebih rinci daripada subbab disajikan sebagai senarai berbutir.
 - Dilarang menulis naskah dengan Markdown mentah.
 - Dilarang menaruh nomor halaman inline di dalam berkas buku.
 - Dilarang memaksa bold, italic, underline, atau hyperlink pada teks utama.
