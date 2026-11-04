@@ -252,7 +252,7 @@ Naskah disusun dengan urutan tetap berikut:
 
 **1. Halaman judul**
 
-Berisi judul buku, subjudul bila ada, nama penerbit **Pustaka Media**, serta keterangan edisi dan tahun. Tidak boleh memuat nama perorangan dalam bentuk apa pun kecuali atas Perintah Operator.
+Berisi judul buku, subjudul bila ada, nama penerbit **Pustaka Media**, serta keterangan edisi dan tahun. Tidak boleh memuat nama perorangan dalam bentuk apa pun kecuali atas Perintah Operator. Nama penulis tidak ditulis di dalam dokumen ini dan tidak ditulis di dalam naskah; nama itu diisi pada saat unggah ke etalase toko dan wajib tertulis sama persis pada field metadata maupun pada sampul.
 
 **2. Halaman hak cipta**
 
