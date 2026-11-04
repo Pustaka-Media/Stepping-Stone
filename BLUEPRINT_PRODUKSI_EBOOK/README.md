@@ -180,8 +180,7 @@ ___
 <summary><strong>A. Gambar dan visual</strong></summary>
 
 - Gambar inline, setara 300 dpi, ukuran lanskap.
-- Alt text wajib pada setiap gambar.
-- Gambar disisipkan dalam format JPEG (.jpg) dengan alignment center; jangan copy-paste dari sumber lain.
+- Gambar disisipkan dalam format SVG (.svg) dengan alignment center; jangan copy-paste dari sumber lain.
 - Palet warna: bebas.
 
 </details>
