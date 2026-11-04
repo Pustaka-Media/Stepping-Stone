@@ -77,7 +77,7 @@ Jadi alurnya selalu: **Bidang → Cabang → Rumpun → Blueprint Buku.**
 |---|---|---|
 | **EKSEKUTOR** | AI Agent | Menulis, memperbaiki, memvalidasi, menghasilkan produk |
 | **AUDITOR** | AI Agent | **Memeriksa & melaporkan saja — tidak boleh mengubah produk** |
-| **OPERATOR** | Gua (Juragan) | Perintah, keputusan, otorisasi. Penerus instruksi & laporan |
+| **OPERATOR** | Juragan | Perintah, keputusan, otorisasi. Penerus instruksi & laporan |
 
 **Empat lensa audit** (Lensa 1 dan 2 sudah terdokumentasi, Lensa 3–4 belum gua finalkan):
 - **Lensa 1 — Kebenaran materi:** verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta terhadap sumber internet yang tepercaya (utamakan sumber primer/otoritatif).
