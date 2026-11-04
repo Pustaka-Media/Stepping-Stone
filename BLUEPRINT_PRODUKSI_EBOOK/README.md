@@ -149,7 +149,6 @@ Agent WAJIB berhenti dan bertanya kepada Operator, JANGAN menebak, bila:
 - kode subjek tidak dapat dipetakan ke nama berkas blueprint
 - nomor Buku melebihi jumlah buku di berkas
 - Buku yang ditunjuk ternyata kerangka kosong (0 bab)
-- kode bahasa bukan EN
 
 Contoh jawaban yang benar:
 
@@ -160,7 +159,7 @@ Contoh jawaban yang benar:
 <details>
 <summary><strong>E. Bahasa naskah</strong></summary>
 
-EN = seluruh naskah bahasa Inggris American (en-US).
+Seluruh naskah bahasa Inggris American (en-US).
 
 Ketentuan ejaan dan angka yang wajib dipakai di seluruh naskah:
 
