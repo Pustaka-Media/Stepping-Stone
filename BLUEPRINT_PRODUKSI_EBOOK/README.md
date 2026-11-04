@@ -244,12 +244,14 @@ Naskah disusun dengan urutan tetap berikut:
 4. Cara menggunakan buku ini.
 5. Daftar simbol dan notasi.
 6. Daftar isi.
-7. Isi: Bab 01 sampai dengan bab terakhir sesuai Blueprint.
+7. Isi: seluruh bab sesuai Blueprint, dari bab pertama sampai bab terakhir.
 8. Kunci jawaban latihan.
 9. Daftar rumus penting.
 10. Glosarium.
 11. Daftar pustaka.
 12. Umpan balik dan koreksi.
+
+Nomor pada senarai di atas hanya untuk penomoran di dalam dokumen panduan ini. Nomor itu tidak boleh ditulis di dalam naskah.
 
 </details>
 
@@ -278,11 +280,11 @@ Memuat seluruh lambang yang dipakai di dalam buku beserta artinya, disusun sebag
 
 **6. Daftar isi**
 
-Memuat seluruh bab dan subbab. Daftar isi disusun mengikuti tingkat judul H2 dan H3.
+Memuat seluruh bab dan subbab. Daftar isi disusun mengikuti tingkat judul H2 dan H3. Dilarang mencantumkan nomor apa pun pada daftar isi.
 
 **7. Isi**
 
-Bab 01 sampai dengan bab terakhir sesuai Blueprint. Setiap bab terdiri atas empat bagian dengan aturan berikut:
+Seluruh bab sesuai Blueprint, dari bab pertama sampai bab terakhir. Judul bab tidak memuat nomor. Setiap bab terdiri atas empat bagian dengan aturan berikut:
 
 - Pembuka bab: satu paragraf yang menyatakan tujuan bab. Bukan judul.
 - Subbab materi: 5 sampai dengan 7 subbab, masing-masing memakai tingkat judul H3 dan mengikuti Brief pada Blueprint.
@@ -291,7 +293,7 @@ Bab 01 sampai dengan bab terakhir sesuai Blueprint. Setiap bab terdiri atas empa
 
 **8. Kunci jawaban latihan**
 
-Memuat jawaban seluruh latihan. Penomoran wajib sama dengan penomoran latihan pada bab bersangkutan. Seluruh jawaban wajib diverifikasi secara komputasi sebelum naskah dinyatakan selesai.
+Memuat jawaban seluruh latihan. Jawaban dikelompokkan menurut nama bab, tanpa nomor bab. Nama bab pada bagian ini ditulis sebagai teks tebal, bukan sebagai tingkat judul. Nomor jawaban wajib sama dengan nomor soal latihan pada bab bersangkutan. Seluruh jawaban wajib diverifikasi secara komputasi sebelum naskah dinyatakan selesai.
 
 **9. Daftar rumus penting**
 
@@ -323,13 +325,48 @@ Berisi ajakan kepada pembaca untuk melaporkan kesalahan, disertai sarana pelapor
 </details>
 
 <details>
-<summary><strong>D. Larangan struktur</strong></summary>
+<summary><strong>D. Larangan penomoran pada judul</strong></summary>
+
+Dilarang mencantumkan skema penomoran dalam bentuk apa pun pada judul bab, judul subbab, judul elemen, dan daftar isi. Yang termasuk skema penomoran:
+
+- angka berjenjang: 1, 1.1, 1.2.3, 01, 01.02
+- kata bilangan: Bab 1, Bagian Pertama, Subbab Dua
+- huruf berjenjang: A, A.1, B.2.a
+- angka Romawi: I, II, IV.3
+
+Judul ditulis dengan kata-kata yang menjelaskan isinya.
+
+- Benar: Derivatives and Rates of Change
+- Salah: Chapter 3. Derivatives and Rates of Change
+- Salah: 3.1 Derivatives and Rates of Change
+
+Alasan: naskah diterbitkan sebagai ebook yang menyusun ulang atau reflowable. Penomoran yang diketik manual menjadi teks mati, mudah mengganda, rusak bila ada bab yang disisipkan, dan bertabrakan dengan daftar isi otomatis yang dibangun Amazon KDP dan Google Play. Nomor bab dan nomor subbab tetap dipakai di dalam berkas Blueprint dan di dalam laporan, tetapi tidak pernah ditulis di dalam naskah.
+
+Pengecualian. Penomoran hanya dibenarkan pada dua tempat, dan tidak pernah pada judul:
+
+- nomor soal latihan di dalam satu bab, supaya kunci jawaban dapat merujuknya
+- nomor jawaban pada kunci jawaban, yang dikelompokkan menurut nama bab tanpa nomor bab
+
+Contoh yang benar pada kunci jawaban:
+
+**Derivatives and Rates of Change**
+
+1. 4x³
+2. -2/x²
+
+Nama bab pada contoh di atas ditulis sebagai teks tebal, bukan sebagai tingkat judul, karena H3 dipakai hanya untuk subbab materi.
+
+</details>
+
+<details>
+<summary><strong>E. Larangan struktur</strong></summary>
 
 - Dilarang menambahkan elemen di luar urutan wajib naskah tanpa Perintah Operator.
 - Dilarang mengubah urutan elemen.
 - Dilarang menggabungkan dua elemen menjadi satu.
 - Dilarang mengosongkan salah satu elemen tanpa Perintah Operator.
 - Dilarang menyajikan bagian mana pun dalam bentuk tabel, termasuk daftar simbol, daftar rumus, glosarium, dan kunci jawaban.
+- Dilarang mencantumkan skema penomoran apa pun pada judul dan daftar isi.
 
 </details>
 
@@ -450,6 +487,7 @@ ___
 - Dilarang memaksa bold, italic, underline, atau hyperlink pada teks utama.
 - Dilarang memakai teks putih paksa atau latar hitam paksa.
 - Dilarang mencantumkan nama penulis atau nama lain tanpa perintah Operator.
+- Dilarang mencantumkan skema penomoran apa pun pada judul bab, judul subbab, judul elemen, dan daftar isi. Nomor hanya dibenarkan pada soal latihan dan kunci jawaban, sesuai Bagian 5 butir D.
 
 </details>
 
