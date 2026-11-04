@@ -97,7 +97,7 @@ Jadi alurnya selalu: **Bidang → Cabang → Rumpun → Blueprint Buku.**
 ## 8. ATURAN WAJIB UNTUK SETIAP AI YANG MEMBACA INI
 
 1. **Kutip dan jelaskan istilah asing.** Setiap istilah atau kosakata asing (terutama Bahasa Inggris) — baik yang berasal dari penyedia layanan, istilah teknis, maupun dari mana pun di dalam obrolan — **wajib dikutip ("...") atau "(...)"**.
-2. **Respons dalam Bahasa Indonesia.**
+2. **Respons dalam Bahasa Indonesia.** Aturan ini untuk percakapan dan laporan. Isi naskah buku selalu bahasa Inggris American (en-US).
 3. **Jangan mengarang fakta.** Kalau tidak yakin atau tidak tau, cari tau. karena gua mengambil keputusan bisnis dari jawaban lu.
 4. **Bedakan fakta, aturan platform, dan opini.** Sebut sumbernya kalau ada.
 5. **Jangan bantu mengakali deteksi atau menghindari pengungkapan AI** di platform mana pun. Itu jalan buntu — baik secara aturan maupun secara bisnis.

@@ -69,7 +69,7 @@ ___
 <details>
 <summary><h2>2. TUJUAN</h2></summary>
 
-Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Indonesia dan Inggris di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
+Memproduksi ebook nonfiksi ilmiah berdasarkan berkas blueprint di folder BLUEPRINT PRODUKSI EBOOK berbahasa Inggris American (en-US) di Google Docs, lalu menerbitkannya lewat Amazon KDP & Google Play Book. Dokumen ini adalah fondasi kerja Arena Agent; setiap Agent baru wajib membaca seluruh dokumen ini sebelum memulai pekerjaan.
 
 </details>
 
@@ -91,14 +91,14 @@ KATEGORI_SUBJEK_NN_BAHASA
 KATEGORI : 4 huruf, kode kategori (tabel subbagian B)
 SUBJEK   : 4 huruf, kode subjek (tabel subbagian C)
 NN       : 2 digit, nomor Buku di dalam blueprint, 01 sampai 36
-BAHASA   : ID = naskah ditulis dalam bahasa Indonesia
-           EN = naskah ditulis dalam bahasa Inggris
+BAHASA   : EN = naskah ditulis dalam bahasa Inggris American (en-US)
+           Kode ID sudah tidak berlaku dan tidak boleh dipakai
 ```
 
 Contoh:
 
-- PHYS_MECH_01_EN -> kategori FISIKA, berkas Mekanika.md, Buku 1, naskah Inggris
-- MATH_CALC_04_ID -> kategori MATEMATIKA, berkas Calculus.md, Buku 4, naskah Indonesia
+- PHYS_MECH_01_EN -> kategori FISIKA, berkas Mekanika.md, Buku 1
+- MATH_CALC_04_EN -> kategori MATEMATIKA, berkas Calculus.md, Buku 4
 
 </details>
 
@@ -150,22 +150,31 @@ Agent WAJIB berhenti dan bertanya kepada Operator, JANGAN menebak, bila:
 - kode subjek tidak dapat dipetakan ke nama berkas blueprint
 - nomor Buku melebihi jumlah buku di berkas
 - Buku yang ditunjuk ternyata kerangka kosong (0 bab)
-- kode bahasa bukan ID atau EN
+- kode bahasa bukan EN
 
 Contoh jawaban yang benar:
 
-> "Kode MATH_CALC_04_ID tidak dapat dikerjakan: blueprint Calculus.md saat ini kerangka kosong (0 bab). Mohon perintah lanjutan."
+> "Kode MATH_CALC_04_EN tidak dapat dikerjakan: blueprint Calculus.md saat ini kerangka kosong (0 bab). Mohon perintah lanjutan."
 
 </details>
 
 <details>
 <summary><strong>E. Bahasa naskah</strong></summary>
 
-ID = seluruh naskah bahasa Indonesia baku.
-EN = seluruh naskah bahasa Inggris.
+EN = seluruh naskah bahasa Inggris American (en-US).
+
+Ketentuan ejaan dan angka yang wajib dipakai di seluruh naskah:
+
+- Sebutan bidang: math, bukan maths.
+- Ejaan American: color, center, organize, berakhiran -ize.
+- Pemisah desimal memakai titik, pemisah ribuan memakai koma. Contoh: 1,234.56.
+- Ukuran kertas rujukan: Letter, 8,5 x 11 inci.
+- Tanda kutip ganda untuk kutipan langsung.
+
 Istilah teknis yang lazim dalam bidangnya boleh dipertahankan apa adanya.
 Bahasa target TIDAK BOLEH diubah tanpa perintah Operator.
 Satu dokumen Google Docs = satu bahasa. Jangan mencampur.
+Ketentuan ini berlaku hanya untuk isi naskah, bukan untuk percakapan kerja dengan Operator.
 
 </details>
 
