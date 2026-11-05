@@ -238,20 +238,20 @@ Bagian ini mengatur struktur naskah di dalam dokumen Google Docs. Seluruh buku w
 
 Naskah disusun dengan urutan tetap berikut:
 
-1. Halaman judul.
-2. Halaman hak cipta.
-3. Kata pengantar.
-4. Cara menggunakan buku ini.
-5. Daftar simbol dan notasi.
-6. Daftar isi.
-7. Isi: seluruh bab sesuai Blueprint, dari bab pertama sampai bab terakhir.
-8. Kunci jawaban latihan.
-9. Daftar rumus penting.
-10. Glosarium.
-11. Daftar pustaka.
-12. Umpan balik dan koreksi.
+1. Halaman judul — Title Page.
+2. Halaman hak cipta — Copyright.
+3. Kata pengantar — Preface.
+4. Cara menggunakan buku ini — How to Use This Book.
+5. Daftar simbol dan notasi — Symbols and Notation.
+6. Daftar isi — Contents.
+7. Isi: seluruh bab sesuai Blueprint, dari bab pertama sampai bab terakhir — Chapters.
+8. Kunci jawaban latihan — Answer Key.
+9. Daftar rumus penting — Key Formulas.
+10. Glosarium — Glossary.
+11. Daftar pustaka — References.
+12. Umpan balik dan koreksi — Feedback and Corrections.
 
-Nomor pada senarai di atas hanya untuk penomoran di dalam dokumen panduan ini. Nomor itu tidak boleh ditulis di dalam naskah.
+Nomor pada senarai di atas hanya untuk penomoran di dalam dokumen panduan ini. Nomor itu tidak boleh ditulis di dalam naskah. Nama unsur yang ditulis sebagai H1 di dalam naskah adalah nama bahasa Inggris di sebelah kanan; nama bahasa Indonesia di sebelah kiri hanya untuk pembacaan panduan ini. Nama unsur tidak boleh diterjemahkan sendiri oleh Agent.
 
 </details>
 
