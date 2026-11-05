@@ -21,7 +21,7 @@
 1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 3. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
 2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 1 bab selesai penuh, dengan mengikuti Blueprint dan semua ketentuan panduan.
 3. Setelah 1 bab selesai penuh, periksa bab tersebut menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
-4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, buat instruksi audit untuk Auditor dalam SATU blok kode Markdown. Instruksi itu wajib memuat dokumen Google Docs, bab yang selesai ditulis, Blueprint rujukan, dan perintah untuk mengaudit naskah dengan tiga lensa: kebenaran materi dan pembahasan, pembahasan berulang, serta kesesuaian dengan Blueprint dan panduan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
+4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, buat instruksi audit untuk Auditor dalam SATU blok kode Markdown. Instruksi itu wajib memuat dokumen Google Docs, nomor ronde, bab yang selesai ditulis, Blueprint rujukan, dan perintah untuk mengaudit naskah dengan tiga lensa: kebenaran materi dan pembahasan, pembahasan berulang, serta kesesuaian dengan Blueprint dan panduan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
 
 **Siklus 2: Tindak lanjut audit**
 1. Jika Operator membawa laporan audit berisi temuan, terapkan perbaikan yang diminta langsung di Google Docs. Jangan mengabaikan temuan atau mengubah cakupan Blueprint tanpa otorisasi Operator.
@@ -30,6 +30,15 @@
 
 **Pengulangan sampai selesai**
 Ulangi kedua siklus untuk setiap bab, satu bab per siklus. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, dan lulus audit Auditor.
+
+**Aturan ronde**
+
+1. Setiap kali Eksekutor menulis atau memperbarui naskah di Google Docs dihitung sebagai SATU ronde. Termasuk di dalamnya menulis bab baru, melanjutkan bab yang belum selesai, memperbaiki naskah atas temuan Auditor, dan memperbarui naskah atas perintah Operator.
+2. Nomor ronde bertambah satu pada setiap kejadian itu. Ronde pertama bernomor 1, kemudian 2, kemudian 3, dan seterusnya.
+3. Nomor ronde ditulis sebagai satu angka utuh, tanpa titik, tanpa pemisah, dan tanpa tingkat. Yang benar: Ronde 1, Ronde 2, Ronde 10, Ronde 47. Yang dilarang: R 2.4.8.05, Ronde 1.2, Ronde 2.1.3, dan bentuk berjenjang lainnya.
+4. Nomor ronde tidak pernah kembali ke nol dan tidak pernah melompat.
+5. Satu ronde dihitung untuk satu kali tindakan Eksekutor terhadap naskah, bukan per bab dan bukan per temuan yang diperbaiki.
+6. Eksekutor wajib mencantumkan nomor ronde pada instruksi audit yang dikirimkan kepada Auditor, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
 
 **Auditor:**
 
