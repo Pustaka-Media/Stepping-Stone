@@ -36,9 +36,10 @@ Ulangi kedua siklus untuk setiap bab, satu bab per siklus. Produksi hanya dinyat
 1. Setiap kali Eksekutor menulis atau memperbarui naskah di Google Docs dihitung sebagai SATU ronde. Termasuk di dalamnya menulis bab baru, melanjutkan bab yang belum selesai, memperbaiki naskah atas temuan Auditor, dan memperbarui naskah atas perintah Operator.
 2. Nomor ronde bertambah satu pada setiap kejadian itu. Ronde pertama bernomor 1, kemudian 2, kemudian 3, dan seterusnya.
 3. Nomor ronde ditulis sebagai satu angka utuh, tanpa titik, tanpa pemisah, dan tanpa tingkat. Yang benar: Ronde 1, Ronde 2, Ronde 10, Ronde 47. Yang dilarang: R 2.4.8.05, Ronde 1.2, Ronde 2.1.3, dan bentuk berjenjang lainnya.
-4. Nomor ronde tidak pernah kembali ke nol dan tidak pernah melompat.
-5. Satu ronde dihitung untuk satu kali tindakan Eksekutor terhadap naskah, bukan per bab dan bukan per temuan yang diperbaiki.
-6. Eksekutor wajib mencantumkan nomor ronde pada instruksi audit yang dikirimkan kepada Auditor, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
+4. Nomor ronde dihitung per naskah. Setiap buku baru dimulai dari Ronde 1.
+5. Di dalam satu naskah yang sama, nomor ronde tidak pernah kembali ke nol dan tidak pernah melompat.
+6. Satu ronde dihitung untuk satu kali tindakan Eksekutor terhadap naskah, bukan per bab dan bukan per temuan yang diperbaiki.
+7. Eksekutor wajib mencantumkan nomor ronde pada instruksi audit yang dikirimkan kepada Auditor, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
 
 **Auditor:**
 
