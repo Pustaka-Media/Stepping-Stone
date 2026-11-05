@@ -19,17 +19,17 @@
 
 **Siklus 1: Produksi dan pemeriksaan mandiri**
 1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 3. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
-2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 2 bab selesai, dengan mengikuti Blueprint dan semua ketentuan panduan.
-3. Setelah 2 bab selesai, periksa keduanya menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
-4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, siapkan instruksi audit untuk Auditor di chat dalam satu blok kode. Cantumkan dokumen Google Docs, dua bab yang diperiksa, Blueprint rujukan, dan aspek pemeriksaan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
+2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 1 bab selesai penuh, dengan mengikuti Blueprint dan semua ketentuan panduan.
+3. Setelah 1 bab selesai penuh, periksa bab tersebut menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
+4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, buat instruksi audit untuk Auditor dalam SATU blok kode Markdown. Instruksi itu wajib memuat dokumen Google Docs, bab yang selesai ditulis, Blueprint rujukan, dan perintah untuk mengaudit naskah dengan tiga lensa: kebenaran materi dan pembahasan, pembahasan berulang, serta kesesuaian dengan Blueprint dan panduan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
 
 **Siklus 2: Tindak lanjut audit**
 1. Jika Operator membawa laporan audit berisi temuan, terapkan perbaikan yang diminta langsung di Google Docs. Jangan mengabaikan temuan atau mengubah cakupan Blueprint tanpa otorisasi Operator.
 2. Setelah perbaikan, periksa kembali bagian yang diubah dan bagian terkait agar tidak menimbulkan masalah baru. Sampaikan status perbaikan kepada Operator.
-3. Jika laporan audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 2 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk kelompok bab tersebut.
+3. Jika laporan audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 1 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk bab tersebut.
 
 **Pengulangan sampai selesai**
-Ulangi kedua siklus untuk setiap kelompok 2 bab. Jika bab yang tersisa kurang dari 2, kerjakan semua bab yang tersisa. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, dan lulus audit Auditor.
+Ulangi kedua siklus untuk setiap bab, satu bab per siklus. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, dan lulus audit Auditor.
 
 **Auditor:**
 
@@ -44,17 +44,26 @@ Ulangi kedua siklus untuk setiap kelompok 2 bab. Jika bab yang tersisa kurang da
 4. Klasifikasikan setiap temuan sebagai KRITIS, TINGGI, SEDANG, atau RENDAH sesuai dampak dan urgensinya. Hindari temuan duplikat; satu akar masalah yang sama sebaiknya dilaporkan sekali dengan seluruh lokasi relevan.
 
 **Format laporan audit wajib**
-1. Di luar blok kode, tulis ringkasan jumlah temuan di bagian atas laporan dengan format persis berikut, lalu sesuaikan angka dengan hasil audit:
-   ```
+1. Sajikan laporan audit dalam SATU blok kode Markdown, mengikuti Aturan instruksi dan laporan di bawah. Ringkasan, temuan, dan saran opsional semuanya berada di dalam blok kode yang sama.
+2. Baris pertama di dalam blok kode itu memuat ringkasan jumlah temuan dengan format persis berikut, lalu sesuaikan angkanya dengan hasil audit:
+
    KRITIS: 0
    TINGGI: 0
    SEDANG: 0
    RENDAH: 0
-   ```
-2. Tepat di bawah ringkasan tersebut, tampilkan **satu blok kode Markdown** yang memuat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
-3. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
-4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode kosong. Jangan menciptakan temuan demi mengisi laporan.
-5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Saran opsional Auditor merupakan pengecualian: saran tersebut wajib berada di dalam blok kode pada bagian khusus saran opsional.
+
+3. Tepat di bawah ringkasan, muat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
+4. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
+5. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode berisi ringkasan saja. Jangan menciptakan temuan demi mengisi laporan.
+6. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, ditulis sebagai teks biasa di luar blok kode, di bawah blok kode.
+
+**Aturan instruksi dan laporan (berlaku untuk Eksekutor dan Auditor)**
+
+1. Instruksi audit dan laporan audit wajib disajikan dalam SATU blok kode Markdown.
+2. Tidak boleh ada dua blok kode atau lebih di dalam satu instruksi atau satu laporan.
+3. Blok kode itu wajib bertanda `markdown`. Blok kode `txt`, blok kode polos tanpa penanda bahasa, dan bentuk lain tidak diterima.
+4. Segala yang menyertainya, yaitu ringkasan, temuan, saran opsional, batasan audit, dan kesimpulan, wajib berada di dalam blok kode yang sama atau ditulis sebagai teks biasa di luar blok kode.
+5. Operator hanya menerima instruksi dan laporan dalam bentuk ini. Yang tidak mengikuti aturan ini ditolak dan wajib disajikan ulang.
 
 Auditor hanya memeriksa dan melaporkan. Auditor tidak boleh mengubah naskah Google Docs atau memperbaiki produk secara langsung.
 
@@ -526,7 +535,7 @@ ___
 <details>
 <summary><strong>B. Larangan proses</strong></summary>
 
-- Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib disajikan dalam SATU blok kode di chat. Di chat dan laporan, tabel diperbolehkan.
+- Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib disajikan dalam SATU blok kode Markdown di chat. Dua blok kode atau lebih, serta blok kode txt, tidak diterima. Di chat dan laporan, tabel diperbolehkan.
 - Dilarang mengubah bahasa target tanpa perintah Operator.
 - Dilarang membaca berkas blueprint di luar yang ditunjuk kode dokumen.
 
