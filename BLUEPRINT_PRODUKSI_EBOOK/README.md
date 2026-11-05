@@ -53,26 +53,27 @@ Ulangi kedua siklus untuk setiap bab, satu bab per siklus. Produksi hanya dinyat
 4. Klasifikasikan setiap temuan sebagai KRITIS, TINGGI, SEDANG, atau RENDAH sesuai dampak dan urgensinya. Hindari temuan duplikat; satu akar masalah yang sama sebaiknya dilaporkan sekali dengan seluruh lokasi relevan.
 
 **Format laporan audit wajib**
-1. Sajikan laporan audit dalam SATU blok kode Markdown, mengikuti Aturan instruksi dan laporan di bawah. Ringkasan, temuan, dan saran opsional semuanya berada di dalam blok kode yang sama.
-2. Baris pertama di dalam blok kode itu memuat ringkasan jumlah temuan dengan format persis berikut, lalu sesuaikan angkanya dengan hasil audit:
+1. Tulis ringkasan jumlah temuan pada bagian paling atas laporan, DI LUAR blok kode, sebagai teks biasa dengan format persis berikut, lalu sesuaikan angkanya dengan hasil audit:
 
    KRITIS: 0
    TINGGI: 0
    SEDANG: 0
    RENDAH: 0
 
-3. Tepat di bawah ringkasan, muat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
-4. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
-5. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode berisi ringkasan saja. Jangan menciptakan temuan demi mengisi laporan.
-6. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, ditulis sebagai teks biasa di luar blok kode, di bawah blok kode.
+   Ringkasan ini hanya berlaku bagi Auditor dan tidak berlaku bagi Eksekutor. Ringkasan ini tidak boleh dibungkus dengan penanda blok kode apa pun, sehingga tidak dihitung sebagai blok kode.
+2. Tepat di bawah ringkasan, tampilkan SATU blok kode Markdown yang memuat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
+3. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
+4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode kosong. Jangan menciptakan temuan demi mengisi laporan.
+5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Saran opsional Auditor merupakan pengecualian: saran tersebut wajib berada di dalam blok kode pada bagian khusus saran opsional.
 
 **Aturan instruksi dan laporan (berlaku untuk Eksekutor dan Auditor)**
 
 1. Instruksi audit dan laporan audit wajib disajikan dalam SATU blok kode Markdown.
 2. Tidak boleh ada dua blok kode atau lebih di dalam satu instruksi atau satu laporan.
 3. Blok kode itu wajib bertanda `markdown`. Blok kode `txt`, blok kode polos tanpa penanda bahasa, dan bentuk lain tidak diterima.
-4. Segala yang menyertainya, yaitu ringkasan, temuan, saran opsional, batasan audit, dan kesimpulan, wajib berada di dalam blok kode yang sama atau ditulis sebagai teks biasa di luar blok kode.
-5. Operator hanya menerima instruksi dan laporan dalam bentuk ini. Yang tidak mengikuti aturan ini ditolak dan wajib disajikan ulang.
+4. Ringkasan jumlah temuan merupakan pengecualian yang hanya berlaku bagi Auditor: ringkasan itu ditulis sebagai teks biasa di luar blok kode, pada bagian atas laporan, dan tidak dihitung sebagai blok kode. Eksekutor tidak membuat ringkasan ini.
+5. Segala yang menyertainya selain ringkasan, yaitu temuan, saran opsional, batasan audit, dan kesimpulan, wajib berada di dalam blok kode yang sama atau ditulis sebagai teks biasa di luar blok kode.
+6. Operator hanya menerima instruksi dan laporan dalam bentuk ini. Yang tidak mengikuti aturan ini ditolak dan wajib disajikan ulang.
 
 Auditor hanya memeriksa dan melaporkan. Auditor tidak boleh mengubah naskah Google Docs atau memperbaiki produk secara langsung.
 
