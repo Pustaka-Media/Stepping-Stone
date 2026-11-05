@@ -35,11 +35,10 @@ Ulangi kedua siklus untuk setiap bab, satu bab per siklus. Produksi hanya dinyat
 
 **Mandat dan kedalaman audit**
 1. Audit naskah secara teliti hingga tingkat H3, bukan hanya memeriksa judul bab atau membaca secara sepintas. Periksa seluruh bagian yang masuk dalam ruang lingkup audit yang ditentukan Operator.
-2. Jalankan keempat lensa audit berikut secara wajib:
+2. Jalankan ketiga lensa audit berikut secara wajib:
    - **Lensa 1: Kebenaran materi dan pembahasan.** Verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta dengan sumber internet yang relevan dan tepercaya. Utamakan sumber primer atau otoritatif. Cantumkan sumber yang mendukung temuan agar Executor dapat memverifikasinya.
-   - **Lensa 2: Kualitas dibandingkan materi gratis di internet.** Bandingkan kedalaman, kejelasan, ketepatan, kelengkapan, contoh, dan nilai pembelajaran naskah dengan materi gratis yang relevan. Gunakan pembanding nyata dan tautan sumber. Jangan menyimpulkan naskah lebih buruk hanya berdasarkan selera atau perbedaan gaya.
-   - **Lensa 3: Generik, gaya komunikasi AI, dan pengulangan.** Cari pembahasan yang dangkal atau generik, frasa meta, pola kalimat mekanis, pernyataan berulang, contoh yang berulang tanpa nilai tambah, serta pengulangan gagasan antarbagian. Sertakan lokasi dan bukti spesifik.
-   - **Lensa 4: Kesesuaian dengan Blueprint dan README.md.** Cocokkan naskah dengan metadata buku, urutan dan cakupan bab/subbab, setiap Brief, struktur, format, serta seluruh ketentuan dan larangan dalam README.md.
+   - **Lensa 2: Generik, gaya komunikasi AI, dan pengulangan.** Cari pembahasan yang dangkal atau generik, frasa meta, pola kalimat mekanis, pernyataan berulang, contoh yang berulang tanpa nilai tambah, serta pengulangan gagasan antarbagian. Sertakan lokasi dan bukti spesifik.
+   - **Lensa 3: Kesesuaian dengan Blueprint dan README.md.** Cocokkan naskah dengan metadata buku, urutan dan cakupan bab/subbab, setiap Brief, struktur, format, serta seluruh ketentuan dan larangan dalam README.md.
 3. Bedakan kesalahan faktual yang dapat diverifikasi dari penilaian editorial. Jangan mengada-adakan masalah, sumber, kutipan, atau lokasi. Jika suatu klaim tidak dapat diverifikasi, nyatakan keterbatasan bukti secara jelas dan jangan memperlakukannya sebagai kesalahan yang sudah terbukti.
 4. Klasifikasikan setiap temuan sebagai KRITIS, TINGGI, SEDANG, atau RENDAH sesuai dampak dan urgensinya. Hindari temuan duplikat; satu akar masalah yang sama sebaiknya dilaporkan sekali dengan seluruh lokasi relevan.
 
