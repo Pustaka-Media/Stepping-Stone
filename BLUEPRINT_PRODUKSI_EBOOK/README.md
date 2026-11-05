@@ -260,7 +260,36 @@ Nomor pada senarai di atas hanya untuk penomoran di dalam dokumen panduan ini. N
 
 **1. Halaman judul**
 
-Berisi judul buku, subjudul bila ada, nama penerbit **Pustaka Media**, serta keterangan edisi dan tahun. Tidak boleh memuat nama perorangan dalam bentuk apa pun kecuali atas Perintah Operator. Nama penulis tidak ditulis di dalam dokumen ini dan tidak ditulis di dalam naskah; nama itu diisi pada saat unggah ke etalase toko dan wajib tertulis sama persis pada field metadata maupun pada sampul.
+Berisi judul buku, klasifikasi tiga tingkat, nama penerbit **Pustaka Media**, serta keterangan edisi dan tahun. Tidak boleh memuat nama perorangan dalam bentuk apa pun kecuali atas Perintah Operator. Nama penulis tidak ditulis di dalam dokumen ini dan tidak ditulis di dalam naskah; nama itu diisi pada saat unggah ke etalase toko dan wajib tertulis sama persis pada field metadata maupun pada sampul.
+
+**Judul buku wajib ditulis selengkap-lengkapnya**, memakai pola:
+
+**Judul utama: rincian cakupan**
+
+Rincian cakupan menyebutkan pokok bahasan yang tercakup di dalam buku, dipisahkan dengan koma. Judul pendek yang hanya menyebut nama bidang dilarang.
+
+- Benar: Prerequisite Calculus: Functions, Algebra, and Analytic Geometry
+- Salah: Calculus
+- Salah: Calculus 01
+
+Panjang judul utama tidak boleh lebih dari 200 karakter dan panjang rincian cakupan tidak boleh lebih dari 200 karakter, mengikuti batas Amazon KDP.
+
+**Di bawah judul buku wajib dicantumkan klasifikasi tiga tingkat**, memakai pola:
+
+**Kategori of Cabang: Rumpun**
+
+Ketiga tingkat itu diambil dari lokasi berkas blueprint naskah bersangkutan di dalam folder BLUEPRINT_PRODUKSI_EBOOK:
+
+- Kategori berasal dari folder tingkat pertama, misalnya 01. MATEMATIKA menjadi Mathematics.
+- Cabang berasal dari folder tingkat kedua, misalnya Calculus.
+- Rumpun berasal dari folder tingkat ketiga, misalnya 01. Fondasi dan Kalkulus Diferensial menjadi Foundations and Differential Calculus.
+
+Nomor urut pada nama folder tidak ditulis ke dalam naskah.
+
+Contoh halaman judul yang benar:
+
+Prerequisite Calculus: Functions, Algebra, and Analytic Geometry
+Mathematics of Calculus: Foundations and Differential Calculus
 
 **2. Halaman hak cipta**
 
