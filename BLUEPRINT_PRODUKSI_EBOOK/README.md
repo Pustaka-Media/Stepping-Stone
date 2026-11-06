@@ -261,6 +261,8 @@ ___
 
 - EPUB reflowable, bukan fixed-layout.
 - EPUB adalah artefak, bukan master; master tetap Google Docs sesuai # 5 subbagian A.
+- Seluruh bagian pada EPUB wajib mengikuti naskah secara persis: urutan unsur wajib, urutan bab, judul bab, tingkat judul, penomoran, ukuran huruf, dan warna tidak boleh berbeda dari naskah. Konversi bukan kesempatan untuk memperbaiki, menambah, atau mengurangi isi.
+- Daftar isi pada EPUB wajib memuat kumpulan bab yang sama dengan daftar isi pada naskah, dalam urutan yang sama, tanpa subbab dan tanpa unsur lain, dan setiap entri wajib tetap dapat menavigasi ke bab yang bersangkutan.
 
 </details>
 
@@ -349,7 +351,18 @@ Memuat seluruh lambang yang dipakai di dalam buku beserta artinya, disusun sebag
 
 **6. Daftar isi**
 
-Memuat seluruh bab dan subbab. Daftar isi disusun mengikuti tingkat judul H2 dan H3 dan memuat judul sebagaimana tertulis pada naskah.
+Memuat daftar bab saja, yaitu seluruh judul bab sebagaimana tertulis pada naskah, lengkap dengan nomor urutnya, dari bab pertama sampai bab terakhir sesuai urutan pada Blueprint.
+
+- Isi daftar isi terbatas pada judul bab (H2). Subbab dilarang dicantumkan dalam bentuk apa pun, termasuk subbab yang ditulis sebaris mengikuti judul bab maupun subbab yang ditulis sebagai senarai berbutir di bawahnya.
+- Unsur apa pun selain bab dilarang dicantumkan: tidak ada catatan, keterangan, ringkasan, pranala tambahan, nomor halaman, dan tidak ada pula unsur depan atau belakang seperti Preface, Symbols and Notation, Glossary, maupun Answer Key.
+- Judul bab pada daftar isi wajib sama persis dengan judul bab pada naskah, huruf demi huruf, termasuk nomor dan tanda bacanya.
+- Urutan entri wajib sama persis dengan urutan kemunculan bab di dalam naskah, tidak boleh melompat dan tidak boleh mengganda.
+
+**Navigasi daftar isi**
+
+- Setiap entri wajib berupa tautan yang berfungsi dan mengarah ke judul bab yang bersangkutan di dalam naskah. Daftar isi yang hanya berupa teks tanpa tautan, atau yang tautannya mengarah ke tempat lain, merupakan pelanggaran.
+- Tautan diwujudkan pada naskah sebagai tautan internal Google Docs ke judul bab bersangkutan, bukan sebagai teks biasa yang diketik menyerupai tautan.
+- Ketentuan ini berlaku juga setelah naskah dikonversi ke EPUB. Daftar isi pada EPUB wajib memuat kumpulan bab yang sama, dalam urutan yang sama, dengan judul yang sama, dan setiap entri wajib tetap dapat menavigasi ke bab yang bersangkutan.
 
 **7. Isi**
 
@@ -390,7 +403,7 @@ Berisi ajakan kepada pembaca untuk melaporkan kesalahan, disertai sarana pelapor
 - H1 dipakai untuk nama setiap elemen pada urutan wajib naskah, tanpa nomor dalam bentuk apa pun. Contoh: Preface, Symbols and Notation, Glossary.
 - H2 dipakai untuk judul bab, didahului nomor urut bab. Contoh: Chapter 1. Limits and Continuity.
 - H3 dipakai untuk judul subbab, ditulis dengan nomor bab diikuti huruf urut subbab. Contoh: 1.A. Definition of a Limit. Huruf mulai ulang dari A pada setiap bab.
-- Huruf urut subbab wajib didahului nomor bab. Judul subbab yang ditulis hanya dengan huruf, misalnya "A. Definition of a Limit", merupakan pelanggaran; yang benar "1.A. Definition of a Limit". Bacaan ini berlaku juga untuk Daftar Isi.
+- Huruf urut subbab wajib didahului nomor bab. Judul subbab yang ditulis hanya dengan huruf, misalnya "A. Definition of a Limit", merupakan pelanggaran; yang benar "1.A. Definition of a Limit". Bacaan ini berlaku pada seluruh naskah, termasuk Daftar Isi bila suatu saat Operator memerintahkan subbab dicantumkan.
 - H4, H5, dan H6 tidak dipakai sebagai tingkat judul. Isi yang lebih rinci daripada subbab disajikan sebagai senarai berbutir di dalam subbab.
 - Paragraf naratif apa pun dilarang memakai tingkat judul apa pun. Larangan ini mencakup pembuka bab, rangkuman bab, latihan bab, paragraf pengantar subbab, dan paragraf penjelasan di tengah subbab. Semuanya ditulis sebagai badan teks 11 pt pada tingkat badan teks biasa, bukan sebagai H1, H2, atau H3, dan dinyatakan dengan kalimat pembuka pada paragraf pertama, bukan dengan judul.
 
@@ -416,7 +429,7 @@ Bentuk baku yang dipakai:
 - judul bab: Chapter 1. Limits and Continuity
 - judul subbab: 1.A. Definition of a Limit
 
-Daftar isi memuat judul bab dan judul subbab sebagaimana tertulis pada naskah. Nomor bab dan nomor subbab tampil di daftar isi karena nomor itu bagian dari judulnya, bukan karena daftar isi diberi nomor.
+Daftar isi memuat judul bab saja sebagaimana tertulis pada naskah, tanpa judul subbab. Nomor bab tampil di daftar isi karena nomor itu bagian dari judulnya, bukan karena daftar isi diberi nomor.
 
 Kunci jawaban dikelompokkan menurut nomor dan judul bab, misalnya:
 
@@ -535,6 +548,8 @@ Sumber: https://kdp.amazon.com/en_US/help/topic/G201605700
 
 - Daftar Isi (TOC) WAJIB ada di setiap ebook.
 - TOC WAJIB menggunakan hyperlink yang berfungsi dan mengarah ke chapter/bagian yang benar.
+- Isi TOC terbatas pada daftar bab. Subbab, catatan, dan unsur apa pun selain bab dilarang dicantumkan, baik pada naskah maupun pada EPUB hasil konversi.
+- TOC wajib dapat menavigasi pembaca ke setiap bab. TOC yang hanya berupa teks tanpa tautan, atau yang tautannya tidak berfungsi, merupakan pelanggaran.
 - Navigasi Go To (sampul, awal, TOC) WAJIB berfungsi di perangkat Kindle.
 - Logical Table of Contents (NCX) tidak boleh hilang.
 - Tautan di TOC WAJIB mengikuti urutan kronologis kemunculan konten dalam buku.
@@ -563,6 +578,8 @@ ___
 - Dilarang memberi nomor pada judul elemen struktur naskah. Penomoran hanya dibenarkan pada judul bab dan judul subbab, sesuai Bagian 5 butir D.
 - Dilarang memakai ukuran huruf di luar anak tangga pada Bagian 4 butir B, termasuk membuat judul bab lebih besar daripada judul buku.
 - Dilarang memakai warna teks di luar keenam kode pada Bagian 4 butir B. Khusus definisi, dilarang menulis #056361; kode yang benar adalah #0563C1.
+- Dilarang mencantumkan subbab, catatan, atau unsur apa pun selain bab pada daftar isi, baik di naskah maupun di EPUB.
+- Dilarang membuat daftar isi tanpa tautan yang berfungsi ke setiap bab.
 
 </details>
 
