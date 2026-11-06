@@ -137,3 +137,20 @@ Hugging Face, Linear, GitLab, Figma.</p>
 </ol>
 
 <p>Prinsip saya bisnis, <strong>Rp0</strong> Modal untuk tahap ini.</p>
+
+<hr>
+
+<h2>10. KREDENSIAL</h2>
+
+<p>Kredensial Composio dan n8n. URL tunnel n8n tidak dicantumkan karena berubah setiap kali saklar dinyalakan di Termux.</p>
+
+<pre><code>{
+  "composio": {
+    "consumer_api_key": "ck_AC_RoJXTQOVqoCUws-Ou",
+    "mcp_url": "https://connect.composio.dev/mcp"
+  },
+  "n8n": {
+    "api_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmNTAyZGMyZS03Y2E5LTRmYmEtYWZlMy1jMmY4MTNkMDYzOTQiLCJpc3MiOiJuOG4iLCJqdGkiOiIzOTgwODFiNC02NWJhLTRhOWItYjhkOC0wZjYzNGRlYWI2ZTYiLCJpYXQiOjE3OTI5OTE2NjUsImF1ZCI6InB1YmxpYy1hcGkifQ.KKVL9DoH9Nfuy3DQEOVuwXZyRNvbcysGaBuJOw3tfwc"
+  }
+}
+</code></pre>
