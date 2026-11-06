@@ -27,10 +27,29 @@
 
 ```mermaid
 flowchart LR
-    A["Umur 19<br/>sekarang"] --> B["Tahap 1<br/>Jualan buku<br/>kumpulkan modal"]
-    B -->|"pendapatan buku melebihi kebutuhan hidup"| C["Tahap 2 — Loncatan kedua<br/>belajar industri<br/>Finance dan Investment"]
-    C --> D["Tahap 3<br/>Belum tau, dipikirkan nanti saja<br/>Hehee.."]
-    D -.-> E["North star<br/>Total kekayaan 1 triliun USD<br/>bukan rencana bisnis"]
+    A(["🧑 Umur 19<br/>sekarang"])
+    B["📚 Tahap 1<br/>Jualan buku<br/>kumpulkan modal"]
+    C["💹 Tahap 2 — Loncatan kedua<br/>belajar industri<br/>Finance dan Investment"]
+    D(["❓ Tahap 3<br/>Belum tau, dipikirkan nanti saja<br/>Hehee.."])
+    E(["🌟 North star<br/>Total kekayaan 1 triliun USD<br/>bukan rencana bisnis"])
+
+    A --> B
+    B -->|"pendapatan buku melebihi<br/>kebutuhan hidup"| C
+    C --> D
+    D -.-> E
+    classDef biru   fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
+    classDef ungu   fill:#5b21b6,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
+    classDef hijau  fill:#047857,stroke:#a7f3d0,stroke-width:2px,color:#ffffff
+    classDef teal   fill:#0f766e,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    classDef emas   fill:#a16207,stroke:#fde68a,stroke-width:2px,color:#ffffff
+    classDef merah  fill:#b91c1c,stroke:#fecaca,stroke-width:2px,color:#ffffff
+    classDef abu    fill:#374151,stroke:#d1d5db,stroke-width:2px,color:#ffffff
+    class A abu
+    class B hijau
+    class C ungu
+    class D abu
+    class E emas
+    linkStyle 3 stroke:#fde68a,stroke-width:2px
 ```
 
 <hr>
@@ -48,14 +67,14 @@ Dem ngak Broo?</p>
 
 ```mermaid
 flowchart TD
-    SB["Supabase<br/>data hasil riset materi<br/>sebelum dibangun jadi blueprint"]
-    GH["GitHub<br/>repositori blueprint buku<br/>satu-satunya sumber kebenaran struktur"]
-    AA["Arena Agent AI<br/>membangun dan mengaudit blueprint<br/>3 peran, lihat bagian 6"]
-    GD["Google Docs<br/>tempat naskah ditulis"]
-    N8["n8n<br/>penulis naskah otomasi<br/>jalan di Termux Android<br/>dibuka ke internet lewat Cloudflare Tunnel<br/>nggak aktif sebelum gua nyalakan saklarnya"]
-    GDR["Google Drive<br/>penyimpanan naskah final"]
-    ET["Google Play / KDP / Apple Books<br/>etalase penjualan"]
-    CM["Composio MCP<br/>jembatan yang menghubungkan AI<br/>ke 4 akun GitHub dan layanan lain"]
+    SB[("🗄️ Supabase<br/>data hasil riset materi<br/>sebelum dibangun jadi blueprint")]
+    GH[("📦 GitHub<br/>repositori blueprint buku<br/>satu-satunya sumber kebenaran struktur")]
+    AA{"🤖 Arena Agent AI<br/>membangun dan mengaudit blueprint<br/>3 peran, lihat bagian 6"}
+    GD["📝 Google Docs<br/>tempat naskah ditulis"]
+    N8["⚙️ n8n — penulis naskah otomasi<br/>jalan di Termux Android<br/>dibuka ke internet lewat Cloudflare Tunnel<br/>nggak aktif sebelum gua nyalakan saklarnya"]
+    GDR[("💾 Google Drive<br/>penyimpanan naskah final")]
+    ET["🏪 Google Play / KDP / Apple Books<br/>etalase penjualan"]
+    CM["🔌 Composio MCP<br/>jembatan yang menghubungkan AI<br/>ke 4 akun GitHub dan layanan lain"]
 
     SB --> GH
     GH --> AA
@@ -63,7 +82,22 @@ flowchart TD
     GD --> GDR
     GDR --> ET
     N8 --> GD
-    CM --> AA
+    CM -.-> AA
+    classDef biru   fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
+    classDef ungu   fill:#5b21b6,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
+    classDef hijau  fill:#047857,stroke:#a7f3d0,stroke-width:2px,color:#ffffff
+    classDef teal   fill:#0f766e,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    classDef emas   fill:#a16207,stroke:#fde68a,stroke-width:2px,color:#ffffff
+    classDef merah  fill:#b91c1c,stroke:#fecaca,stroke-width:2px,color:#ffffff
+    classDef abu    fill:#374151,stroke:#d1d5db,stroke-width:2px,color:#ffffff
+    class SB teal
+    class GH biru
+    class AA ungu
+    class GD hijau
+    class N8 emas
+    class GDR teal
+    class ET merah
+    class CM abu
 ```
 
 <p><strong>Di luar alur utama, kadang gua pakai untuk belajar &amp; eksperimen:</strong><br>
@@ -83,9 +117,25 @@ Hugging Face, Linear, GitLab, Figma.</p>
 
 ```mermaid
 flowchart TD
-    B["Bidang<br/>kategori keilmuan paling atas<br/>mis. Matematika, dan bidang lain bila ditambahkan nanti"] --> C["Cabang<br/>pecahan dari bidang<br/>satu bidang punya banyak cabang"]
-    C --> R["Rumpun<br/>pecahan dari cabang<br/>satu cabang punya beberapa topik"]
-    R -->|"satu topik berisi beberapa blueprint"| BP["Blueprint Buku<br/>tingkat terbawah<br/>satu blueprint sama dengan satu buku"]
+    B["🏛️ Bidang<br/>kategori keilmuan paling atas<br/>mis. Matematika, dan bidang lain bila ditambahkan nanti"]
+    C["🌿 Cabang<br/>pecahan dari bidang<br/>satu bidang punya banyak cabang"]
+    R["🍃 Rumpun<br/>pecahan dari cabang<br/>satu cabang punya beberapa topik"]
+    BP["📘 Blueprint Buku<br/>tingkat terbawah<br/>satu blueprint sama dengan satu buku"]
+
+    B --> C
+    C --> R
+    R -->|"satu topik berisi beberapa blueprint"| BP
+    classDef biru   fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
+    classDef ungu   fill:#5b21b6,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
+    classDef hijau  fill:#047857,stroke:#a7f3d0,stroke-width:2px,color:#ffffff
+    classDef teal   fill:#0f766e,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    classDef emas   fill:#a16207,stroke:#fde68a,stroke-width:2px,color:#ffffff
+    classDef merah  fill:#b91c1c,stroke:#fecaca,stroke-width:2px,color:#ffffff
+    classDef abu    fill:#374151,stroke:#d1d5db,stroke-width:2px,color:#ffffff
+    class B biru
+    class C teal
+    class R hijau
+    class BP emas
 ```
 
 <p>Jadi alurnya selalu: <strong>Bidang → Cabang → Rumpun → Blueprint Buku.</strong></p>
@@ -96,30 +146,51 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    OP["OPERATOR<br/>Juragan<br/>perintah, keputusan, otorisasi<br/>penerus instruksi dan laporan"]
-    EK["EKSEKUTOR<br/>AI Agent<br/>menulis, memperbaiki, memvalidasi<br/>menghasilkan produk"]
-    AU["AUDITOR<br/>AI Agent<br/>memeriksa dan melaporkan saja<br/>tidak boleh mengubah produk"]
+    OP(["👤 OPERATOR<br/>Juragan<br/>perintah, keputusan, otorisasi<br/>penerus instruksi dan laporan"])
+    EK["🤖 EKSEKUTOR<br/>AI Agent<br/>menulis, memperbaiki, memvalidasi<br/>menghasilkan produk"]
+    AU["🔍 AUDITOR<br/>AI Agent<br/>memeriksa dan melaporkan saja<br/>tidak boleh mengubah produk"]
 
     OP -->|"mengarahkan"| EK
     EK -->|"produk diperiksa"| AU
     AU -->|"laporan"| OP
+    classDef biru   fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
+    classDef ungu   fill:#5b21b6,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
+    classDef hijau  fill:#047857,stroke:#a7f3d0,stroke-width:2px,color:#ffffff
+    classDef teal   fill:#0f766e,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    classDef emas   fill:#a16207,stroke:#fde68a,stroke-width:2px,color:#ffffff
+    classDef merah  fill:#b91c1c,stroke:#fecaca,stroke-width:2px,color:#ffffff
+    classDef abu    fill:#374151,stroke:#d1d5db,stroke-width:2px,color:#ffffff
+    class OP emas
+    class EK hijau
+    class AU merah
 ```
 
 <p><strong>Tiga lensa audit</strong> — semuanya <strong>wajib</strong> dijalankan pada setiap audit. Rincian lengkapnya ada di <code>BLUEPRINT_PRODUKSI_EBOOK/README.md</code>.</p>
 
 ```mermaid
 flowchart TD
-    AUD["AUDITOR<br/>menjalankan ketiga lensa<br/>pada setiap audit"]
+    AUD{"🔍 AUDITOR<br/>menjalankan ketiga lensa<br/>pada setiap audit"}
 
-    L1["Lensa 1 — Kebenaran materi dan pembahasan<br/>verifikasi klaim, definisi, rumus, penalaran,<br/>contoh, dan fakta dengan sumber internet<br/>yang relevan dan tepercaya.<br/>Utamakan sumber primer atau otoritatif.<br/>Cantumkan sumbernya."]
+    L1["✅ Lensa 1 — Kebenaran materi dan pembahasan<br/>verifikasi klaim, definisi, rumus, penalaran,<br/>contoh, dan fakta dengan sumber internet<br/>yang relevan dan tepercaya.<br/>Utamakan sumber primer atau otoritatif.<br/>Cantumkan sumbernya."]
 
-    L2["Lensa 2 — Generik, gaya komunikasi AI,<br/>dan pengulangan<br/>cari pembahasan dangkal, frasa meta,<br/>pola kalimat mekanis, pernyataan berulang,<br/>pengulangan gagasan antarbagian.<br/>Sertakan lokasi dan bukti spesifik."]
+    L2["🎨 Lensa 2 — Generik, gaya komunikasi AI,<br/>dan pengulangan<br/>cari pembahasan dangkal, frasa meta,<br/>pola kalimat mekanis, pernyataan berulang,<br/>pengulangan gagasan antarbagian.<br/>Sertakan lokasi dan bukti spesifik."]
 
-    L3["Lensa 3 — Kesesuaian dengan Blueprint dan panduan<br/>cocokkan naskah dengan metadata buku,<br/>urutan dan cakupan bab serta subbab,<br/>setiap Brief, struktur, format,<br/>serta seluruh ketentuan dan larangan."]
+    L3["📐 Lensa 3 — Kesesuaian dengan Blueprint dan panduan<br/>cocokkan naskah dengan metadata buku,<br/>urutan dan cakupan bab serta subbab,<br/>setiap Brief, struktur, format,<br/>serta seluruh ketentuan dan larangan."]
 
     AUD --> L1
     AUD --> L2
     AUD --> L3
+    classDef biru   fill:#1e40af,stroke:#bfdbfe,stroke-width:2px,color:#ffffff
+    classDef ungu   fill:#5b21b6,stroke:#ddd6fe,stroke-width:2px,color:#ffffff
+    classDef hijau  fill:#047857,stroke:#a7f3d0,stroke-width:2px,color:#ffffff
+    classDef teal   fill:#0f766e,stroke:#99f6e4,stroke-width:2px,color:#ffffff
+    classDef emas   fill:#a16207,stroke:#fde68a,stroke-width:2px,color:#ffffff
+    classDef merah  fill:#b91c1c,stroke:#fecaca,stroke-width:2px,color:#ffffff
+    classDef abu    fill:#374151,stroke:#d1d5db,stroke-width:2px,color:#ffffff
+    class AUD merah
+    class L1 hijau
+    class L2 ungu
+    class L3 biru
 ```
 <hr>
 
