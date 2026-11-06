@@ -144,7 +144,8 @@ Hugging Face, Linear, GitLab, Figma.</p>
 
 <p>Kredensial Composio dan n8n. URL tunnel n8n tidak dicantumkan karena berubah setiap kali saklar dinyalakan di Termux.</p>
 
-<pre><code>{
+```json
+{
   "composio": {
     "consumer_api_key": "ck_AC_RoJXTQOVqoCUws-Ou",
     "mcp_url": "https://connect.composio.dev/mcp"
@@ -153,4 +154,4 @@ Hugging Face, Linear, GitLab, Figma.</p>
     "api_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmNTAyZGMyZS03Y2E5LTRmYmEtYWZlMy1jMmY4MTNkMDYzOTQiLCJpc3MiOiJuOG4iLCJqdGkiOiIzOTgwODFiNC02NWJhLTRhOWItYjhkOC0wZjYzNGRlYWI2ZTYiLCJpYXQiOjE3OTI5OTE2NjUsImF1ZCI6InB1YmxpYy1hcGkifQ.KKVL9DoH9Nfuy3DQEOVuwXZyRNvbcysGaBuJOw3tfwc"
   }
 }
-</code></pre>
+```
