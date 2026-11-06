@@ -1,4 +1,4 @@
-<h1>AGENT CONTEXT</h1>
+<p align="center"><img src="assets/banner.svg" width="900" alt="AGENT CONTEXT — Stepping Stone"></p>
 
 <hr>
 
@@ -25,11 +25,13 @@
 
 <h3>Jalur mencapai tujuan:</h3>
 
-<ul>
-<li><strong>Jualan buku dilu.</strong> ngumpulin modal.</li>
-<li><strong>Loncatan kedua</strong> — setelah pendapatan buku melebihi kebutuhan hidup saya akan belajar <strong>industri Finance &amp; Investment.</strong></li>
-<li><strong>Arah selanjutnya — Belum tau, dipikirkan nanti saja.</strong> Hehee..</li>
-</ul>
+```mermaid
+flowchart LR
+    A["Umur 19<br/>sekarang"] --> B["Tahap 1<br/>Jualan buku<br/>kumpulkan modal"]
+    B -->|"pendapatan buku melebihi kebutuhan hidup"| C["Tahap 2 — Loncatan kedua<br/>belajar industri<br/>Finance dan Investment"]
+    C --> D["Tahap 3<br/>Belum tau, dipikirkan nanti saja<br/>Hehee.."]
+    D -.-> E["North star<br/>Total kekayaan 1 triliun USD<br/>bukan rencana bisnis"]
+```
 
 <hr>
 
@@ -44,17 +46,25 @@ Dem ngak Broo?</p>
 
 <h2>4. ALUR KERJA UTAMA</h2>
 
-<pre><code>GitHub        → repositori blueprint buku (satu-satunya sumber kebenaran struktur)
-Supabase      → data hasil riset materi, SEBELUM dibangun jadi blueprint
-Arena Agent AI→ membangun &amp; mengaudit blueprint (3 peran, lihat §6)
-Google Docs   → tempat naskah ditulis
-Google Drive  → penyimpanan naskah final
-n8n           → penulis naskah (otomasi). Jalan di Termux (Android),
-                dibuka ke internet lewat Cloudflare Tunnel — nggak aktif
-                sebelum gua nyalakan saklarnya.
-Composio MCP  → jembatan yang menghubungkan AI ke GitHub gua (4 akun) &amp; layanan lain
-Google Play / KDP / Apple Books  → etalase penjualan
-</code></pre>
+```mermaid
+flowchart TD
+    SB["Supabase<br/>data hasil riset materi<br/>sebelum dibangun jadi blueprint"]
+    GH["GitHub<br/>repositori blueprint buku<br/>satu-satunya sumber kebenaran struktur"]
+    AA["Arena Agent AI<br/>membangun dan mengaudit blueprint<br/>3 peran, lihat bagian 6"]
+    GD["Google Docs<br/>tempat naskah ditulis"]
+    N8["n8n<br/>penulis naskah otomasi<br/>jalan di Termux Android<br/>dibuka ke internet lewat Cloudflare Tunnel<br/>nggak aktif sebelum gua nyalakan saklarnya"]
+    GDR["Google Drive<br/>penyimpanan naskah final"]
+    ET["Google Play / KDP / Apple Books<br/>etalase penjualan"]
+    CM["Composio MCP<br/>jembatan yang menghubungkan AI<br/>ke 4 akun GitHub dan layanan lain"]
+
+    SB --> GH
+    GH --> AA
+    AA --> GD
+    GD --> GDR
+    GDR --> ET
+    N8 --> GD
+    CM --> AA
+```
 
 <p><strong>Di luar alur utama, kadang gua pakai untuk belajar &amp; eksperimen:</strong><br>
 Hugging Face, Linear, GitLab, Figma.</p>
@@ -71,12 +81,12 @@ Hugging Face, Linear, GitLab, Figma.</p>
 
 <p>Hierarkinya bertingkat, dari paling umum ke paling spesifik:</p>
 
-<ol>
-<li><strong>Bidang</strong> — kategori keilmuan paling atas (mis. Matematika, dan bidang lain bila ditambahkan nanti).</li>
-<li><strong>Cabang</strong> — pecahan dari bidang. Satu bidang punya banyak cabang.</li>
-<li><strong>Rumpun</strong> — pecahan dari cabang. Satu cabang punya beberapa topik.</li>
-<li><strong>Blueprint buku</strong> — tingkat terbawah. Satu topik berisi beberapa blueprint buku, dan <strong>satu blueprint = satu buku</strong>.</li>
-</ol>
+```mermaid
+flowchart TD
+    B["Bidang<br/>kategori keilmuan paling atas<br/>mis. Matematika, dan bidang lain bila ditambahkan nanti"] --> C["Cabang<br/>pecahan dari bidang<br/>satu bidang punya banyak cabang"]
+    C --> R["Rumpun<br/>pecahan dari cabang<br/>satu cabang punya beberapa topik"]
+    R -->|"satu topik berisi beberapa blueprint"| BP["Blueprint Buku<br/>tingkat terbawah<br/>satu blueprint sama dengan satu buku"]
+```
 
 <p>Jadi alurnya selalu: <strong>Bidang → Cabang → Rumpun → Blueprint Buku.</strong></p>
 
@@ -84,23 +94,25 @@ Hugging Face, Linear, GitLab, Figma.</p>
 
 <h2>6. SISTEM ARENA AGENT AI — 3 peran</h2>
 
-<table>
-<thead>
-<tr><th>Peran</th><th>Siapa</th><th>Kewenangan</th></tr>
-</thead>
-<tbody>
-<tr><td><strong>EKSEKUTOR</strong></td><td>AI Agent</td><td>Menulis, memperbaiki, memvalidasi, menghasilkan produk</td></tr>
-<tr><td><strong>AUDITOR</strong></td><td>AI Agent</td><td><strong>Memeriksa &amp; melaporkan saja — tidak boleh mengubah produk</strong></td></tr>
-<tr><td><strong>OPERATOR</strong></td><td>Juragan</td><td>Perintah, keputusan, otorisasi. Penerus instruksi &amp; laporan</td></tr>
-</tbody>
-</table>
+```mermaid
+flowchart LR
+    OP["OPERATOR<br/>Juragan<br/>perintah, keputusan, otorisasi<br/>penerus instruksi dan laporan"]
+    EK["EKSEKUTOR<br/>AI Agent<br/>menulis, memperbaiki, memvalidasi<br/>menghasilkan produk"]
+    AU["AUDITOR<br/>AI Agent<br/>memeriksa dan melaporkan saja<br/>tidak boleh mengubah produk"]
+
+    OP -->|"mengarahkan"| EK
+    EK -->|"produk diperiksa"| AU
+    AU -->|"laporan"| OP
+```
 
 <p><strong>Empat lensa audit</strong> (Lensa 1 dan 2 sudah terdokumentasi, Lensa 3–4 belum gua finalkan):</p>
 
-<ul>
-<li><strong>Lensa 1 — Kebenaran materi:</strong> verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta terhadap sumber internet yang tepercaya (utamakan sumber primer/otoritatif).</li>
-<li><strong>Lensa 2 — Kualitas dibandingkan materi sebanding.</strong></li>
-</ul>
+```mermaid
+flowchart LR
+    L1["Lensa 1 — Kebenaran materi<br/>sudah terdokumentasi<br/>verifikasi klaim, definisi, rumus,<br/>penalaran, contoh, dan fakta<br/>terhadap sumber internet tepercaya<br/>utamakan sumber primer dan otoritatif"] --> L2["Lensa 2 — Kualitas<br/>dibandingkan materi sebanding<br/>sudah terdokumentasi"]
+    L2 --> L3["Lensa 3<br/>belum difinalkan"]
+    L3 --> L4["Lensa 4<br/>belum difinalkan"]
+```
 
 <hr>
 

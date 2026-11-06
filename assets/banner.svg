@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="230" viewBox="0 0 900 230" role="img" aria-label="AGENT CONTEXT — Stepping Stone">
+  <title>AGENT CONTEXT — Stepping Stone</title>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#161b22"/>
+    </linearGradient>
+    <linearGradient id="aksen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff">
+        <animate attributeName="stop-color" values="#58a6ff;#3fb950;#d29922;#bc8cff;#58a6ff" dur="10s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#bc8cff">
+        <animate attributeName="stop-color" values="#bc8cff;#58a6ff;#3fb950;#d29922;#bc8cff" dur="10s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    <clipPath id="klip">
+      <rect x="0" y="0" width="900" height="230" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#klip)">
+    <rect x="0" y="0" width="900" height="230" fill="url(#bg)"/>
+    <rect x="0" y="0" width="900" height="7" fill="url(#aksen)"/>
+
+    <rect x="0" y="60" width="150" height="1.5" fill="#58a6ff" opacity="0.55">
+      <animate attributeName="x" values="-150;900" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="0" y="170" width="90" height="1.5" fill="#3fb950" opacity="0.45">
+      <animate attributeName="x" values="900;-90" dur="8s" repeatCount="indefinite"/>
+    </rect>
+
+    <g>
+      <circle cx="58" cy="92" r="9" fill="#58a6ff">
+        <animate attributeName="r" values="7;13;7" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="92" cy="92" r="9" fill="#3fb950">
+        <animate attributeName="r" values="7;13;7" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0.4s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="126" cy="92" r="9" fill="#bc8cff">
+        <animate attributeName="r" values="7;13;7" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" begin="0.8s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <text x="52" y="152" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="700" fill="#e6edf3" letter-spacing="3">AGENT CONTEXT</text>
+    <text x="54" y="182" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#8b949e">Stepping Stone — konteks wajib bagi setiap AI yang membaca repo ini</text>
+
+    <g font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="14">
+      <rect x="54" y="198" width="118" height="24" rx="12" fill="none" stroke="#f85149" stroke-opacity="0.7"/>
+      <text x="66" y="215" fill="#f85149">Repo privat</text>
+
+      <rect x="182" y="198" width="112" height="24" rx="12" fill="none" stroke="#3fb950" stroke-opacity="0.7"/>
+      <text x="194" y="215" fill="#3fb950">Modal Rp0</text>
+
+      <rect x="304" y="198" width="150" height="24" rx="12" fill="none" stroke="#58a6ff" stroke-opacity="0.7"/>
+      <text x="316" y="215" fill="#58a6ff">Aceh — WIB (UTC+7)</text>
+    </g>
+
+    <rect x="0" y="0" width="900" height="230" rx="14" fill="none" stroke="#30363d" stroke-width="2"/>
+  </g>
+</svg>
