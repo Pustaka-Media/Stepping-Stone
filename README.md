@@ -1,112 +1,139 @@
-# AGENT CONTEXT
+<h1>AGENT CONTEXT</h1>
 
----
+<hr>
 
-## 1. IDENTITAS
-- **Domisili:** Aceh — Pidie, Delima, Sigli. Zona waktu WIB (UTC+7).
-- **Usia:** 19.
-- **Status:** Masih mempelajari bahasa pemrograman (Python, Json & Script Shell). Pemahaman tentang pemrograman juga masih mendasar dan akan berusaha menguasai nya.
-- **Peran:**
-Memberi perintah, meneruskan laporan, dan mengambil keputusan, mengarahkan, mengaudit keputusan, membangun alur otomasi. Yang nulis naskah nya - AI Total.
+<h2>1. IDENTITAS</h2>
 
----
+<ul>
+<li><strong>Domisili:</strong> Aceh — Pidie, Delima, Sigli. Zona waktu WIB (UTC+7).</li>
+<li><strong>Usia:</strong> 19.</li>
+<li><strong>Status:</strong> Masih mempelajari bahasa pemrograman (Python, Json &amp; Script Shell). Pemahaman tentang pemrograman juga masih mendasar dan akan berusaha menguasai nya.</li>
+<li><strong>Peran:</strong></li>
+</ul>
 
-## 2. TUJUAN — urut dari yang paling dekat
+<p>Memberi perintah, meneruskan laporan, dan mengambil keputusan, mengarahkan, mengaudit keputusan, membangun alur otomasi. Yang nulis naskah nya - AI Total.</p>
 
-1. **Bebas finansial sebelum umur 25.** Definisi operasional: penghasilan pasif ≥ kebutuhan hidup bulanan, tanpa nyangkul ("uang masuk tanpa kerja"). Ini target yang **nyata dan dikejar**.
-2. **Memutus rantai kemiskinan di keluarga dan keturunan.** Ini yang paling penting secara emosional.
-3. **Total kekayaan $1 Triliun USD.** Ini **bukan** target yang dikejar lewat jualan buku. Gua sadar itu cuma mungkin lewat "equity" (kepemilikan) di perusahaan berskala raksasa. Anggap ini sebagai "north star" (bintang utara — arah jangka sangat panjang), bukan rencana bisnis.
+<hr>
 
-### Jalur mencapai tujuan:
+<h2>2. TUJUAN — urut dari yang paling dekat</h2>
 
-- **Jualan buku dilu.** ngumpulin modal.
-- **Loncatan kedua** — setelah pendapatan buku melebihi kebutuhan hidup saya akan belajar **industri Finance & Investment.** 
-- **Arah selanjutnya — Belum tau, dipikirkan nanti saja.** Hehee..
+<ol>
+<li><strong>Bebas finansial sebelum umur 25.</strong> Definisi operasional: penghasilan pasif ≥ kebutuhan hidup bulanan, tanpa nyangkul ("uang masuk tanpa kerja"). Ini target yang <strong>nyata dan dikejar</strong>.</li>
+<li><strong>Memutus rantai kemiskinan di keluarga dan keturunan.</strong> Ini yang paling penting secara emosional.</li>
+<li><strong>Total kekayaan $1 Triliun USD.</strong> Ini <strong>bukan</strong> target yang dikejar lewat jualan buku. Gua sadar itu cuma mungkin lewat "equity" (kepemilikan) di perusahaan berskala raksasa. Anggap ini sebagai "north star" (bintang utara — arah jangka sangat panjang), bukan rencana bisnis.</li>
+</ol>
 
----
+<h3>Jalur mencapai tujuan:</h3>
 
-## 3. KENAPA INI PENTING UNTUK GUA (konteks emosional)
+<ul>
+<li><strong>Jualan buku dilu.</strong> ngumpulin modal.</li>
+<li><strong>Loncatan kedua</strong> — setelah pendapatan buku melebihi kebutuhan hidup saya akan belajar <strong>industri Finance &amp; Investment.</strong></li>
+<li><strong>Arah selanjutnya — Belum tau, dipikirkan nanti saja.</strong> Hehee..</li>
+</ul>
 
-Karena Setiap hari Gua liat Orang di sekitar saya, nyangkul doang sampe. **malah, mereka sakit aja pura-pura sehat supaya bisa tetap kerja.!**
-Dem ngak Broo?
+<hr>
 
-Ketakutan gua bukan sekadar miskin — tapi menjadi mereka 30 tahun lagi. Karena itu gua butuh sistem yang **tahan lama**, bukan jalan pintas yang runtuh di tahun ketiga.
+<h2>3. KENAPA INI PENTING UNTUK GUA (konteks emosional)</h2>
 
----
+<p>Karena Setiap hari Gua liat Orang di sekitar saya, nyangkul doang sampe. <strong>malah, mereka sakit aja pura-pura sehat supaya bisa tetap kerja.!</strong><br>
+Dem ngak Broo?</p>
 
-## 4. ALUR KERJA UTAMA
+<p>Ketakutan gua bukan sekadar miskin — tapi menjadi mereka 30 tahun lagi. Karena itu gua butuh sistem yang <strong>tahan lama</strong>, bukan jalan pintas yang runtuh di tahun ketiga.</p>
 
-```
-GitHub        → repositori blueprint buku (satu-satunya sumber kebenaran struktur)
+<hr>
+
+<h2>4. ALUR KERJA UTAMA</h2>
+
+<pre><code>GitHub        → repositori blueprint buku (satu-satunya sumber kebenaran struktur)
 Supabase      → data hasil riset materi, SEBELUM dibangun jadi blueprint
-Arena Agent AI→ membangun & mengaudit blueprint (3 peran, lihat §6)
+Arena Agent AI→ membangun &amp; mengaudit blueprint (3 peran, lihat §6)
 Google Docs   → tempat naskah ditulis
 Google Drive  → penyimpanan naskah final
 n8n           → penulis naskah (otomasi). Jalan di Termux (Android),
                 dibuka ke internet lewat Cloudflare Tunnel — nggak aktif
                 sebelum gua nyalakan saklarnya.
-Composio MCP  → jembatan yang menghubungkan AI ke GitHub gua (4 akun) & layanan lain
+Composio MCP  → jembatan yang menghubungkan AI ke GitHub gua (4 akun) &amp; layanan lain
 Google Play / KDP / Apple Books  → etalase penjualan
-```
+</code></pre>
 
-**Di luar alur utama, kadang gua pakai untuk belajar & eksperimen:**
-Hugging Face, Linear, GitLab, Figma.
+<p><strong>Di luar alur utama, kadang gua pakai untuk belajar &amp; eksperimen:</strong><br>
+Hugging Face, Linear, GitLab, Figma.</p>
 
----
+<hr>
 
-## 5. PETA REPOSITORI
+<h2>5. PETA REPOSITORI</h2>
 
-- **Repo:** `pusakamediaid-dotcom/Stepping-Stone` — **private** (tidak dipublikasikan).
+<ul>
+<li><strong>Repo:</strong> <code>pusakamediaid-dotcom/Stepping-Stone</code> — <strong>private</strong> (tidak dipublikasikan).</li>
+</ul>
 
-### Struktur folder `BLUEPRINT_PRODUKSI_EBOOK`
+<h3>Struktur folder <code>BLUEPRINT_PRODUKSI_EBOOK</code></h3>
 
-Hierarkinya bertingkat, dari paling umum ke paling spesifik:
+<p>Hierarkinya bertingkat, dari paling umum ke paling spesifik:</p>
 
-1. **Bidang** — kategori keilmuan paling atas (mis. Matematika, dan bidang lain bila ditambahkan nanti).
-2. **Cabang** — pecahan dari bidang. Satu bidang punya banyak cabang.
-3. **Rumpun** — pecahan dari cabang. Satu cabang punya beberapa topik.
-4. **Blueprint buku** — tingkat terbawah. Satu topik berisi beberapa blueprint buku, dan **satu blueprint = satu buku**.
+<ol>
+<li><strong>Bidang</strong> — kategori keilmuan paling atas (mis. Matematika, dan bidang lain bila ditambahkan nanti).</li>
+<li><strong>Cabang</strong> — pecahan dari bidang. Satu bidang punya banyak cabang.</li>
+<li><strong>Rumpun</strong> — pecahan dari cabang. Satu cabang punya beberapa topik.</li>
+<li><strong>Blueprint buku</strong> — tingkat terbawah. Satu topik berisi beberapa blueprint buku, dan <strong>satu blueprint = satu buku</strong>.</li>
+</ol>
 
-Jadi alurnya selalu: **Bidang → Cabang → Rumpun → Blueprint Buku.**
+<p>Jadi alurnya selalu: <strong>Bidang → Cabang → Rumpun → Blueprint Buku.</strong></p>
 
----
+<hr>
 
-## 6. SISTEM ARENA AGENT AI — 3 peran
+<h2>6. SISTEM ARENA AGENT AI — 3 peran</h2>
 
-| Peran | Siapa | Kewenangan |
-|---|---|---|
-| **EKSEKUTOR** | AI Agent | Menulis, memperbaiki, memvalidasi, menghasilkan produk |
-| **AUDITOR** | AI Agent | **Memeriksa & melaporkan saja — tidak boleh mengubah produk** |
-| **OPERATOR** | Juragan | Perintah, keputusan, otorisasi. Penerus instruksi & laporan |
+<table>
+<thead>
+<tr><th>Peran</th><th>Siapa</th><th>Kewenangan</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>EKSEKUTOR</strong></td><td>AI Agent</td><td>Menulis, memperbaiki, memvalidasi, menghasilkan produk</td></tr>
+<tr><td><strong>AUDITOR</strong></td><td>AI Agent</td><td><strong>Memeriksa &amp; melaporkan saja — tidak boleh mengubah produk</strong></td></tr>
+<tr><td><strong>OPERATOR</strong></td><td>Juragan</td><td>Perintah, keputusan, otorisasi. Penerus instruksi &amp; laporan</td></tr>
+</tbody>
+</table>
 
-**Empat lensa audit** (Lensa 1 dan 2 sudah terdokumentasi, Lensa 3–4 belum gua finalkan):
-- **Lensa 1 — Kebenaran materi:** verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta terhadap sumber internet yang tepercaya (utamakan sumber primer/otoritatif).
-- **Lensa 2 — Kualitas dibandingkan materi sebanding.**
+<p><strong>Empat lensa audit</strong> (Lensa 1 dan 2 sudah terdokumentasi, Lensa 3–4 belum gua finalkan):</p>
 
----
+<ul>
+<li><strong>Lensa 1 — Kebenaran materi:</strong> verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta terhadap sumber internet yang tepercaya (utamakan sumber primer/otoritatif).</li>
+<li><strong>Lensa 2 — Kualitas dibandingkan materi sebanding.</strong></li>
+</ul>
 
-## 7. PREFERENSI KOMUNIKASI
+<hr>
 
-- **Bahasa Indonesia.**
-- **Kasih angka, bukan perasaan.** Kalau bisa dihitung, hitung. Gua lebih percaya tabel daripada opini.
-- **Jujur yang keras.** Kalau rencana gua jelek, jujur aja.
-- **Jangan ngingetin berulang-ulang** soal hal yang sudah gua pahami (mis. keamanan API key). Gua tahu apa yang gua lakukan; gua tau kapan harus cabut.
+<h2>7. PREFERENSI KOMUNIKASI</h2>
 
----
+<ul>
+<li><strong>Bahasa Indonesia.</strong></li>
+<li><strong>Kasih angka, bukan perasaan.</strong> Kalau bisa dihitung, hitung. Gua lebih percaya tabel daripada opini.</li>
+<li><strong>Jujur yang keras.</strong> Kalau rencana gua jelek, jujur aja.</li>
+<li><strong>Jangan ngingetin berulang-ulang</strong> soal hal yang sudah gua pahami (mis. keamanan API key). Gua tahu apa yang gua lakukan; gua tau kapan harus cabut.</li>
+</ul>
 
-## 8. ATURAN WAJIB UNTUK SETIAP AI YANG MEMBACA INI
+<hr>
 
-1. **Kutip dan jelaskan istilah asing.** Setiap istilah atau kosakata asing (terutama Bahasa Inggris) — baik yang berasal dari penyedia layanan, istilah teknis, maupun dari mana pun di dalam obrolan — **wajib dikutip ("...") atau "(...)"**.
-2. **Respons dalam Bahasa Indonesia.** Aturan ini untuk percakapan dan laporan. Isi naskah buku selalu bahasa Inggris American (en-US).
-3. **Jangan mengarang fakta.** Kalau tidak yakin atau tidak tau, cari tau. karena gua mengambil keputusan bisnis dari jawaban lu.
-4. **Bedakan fakta, aturan platform, dan opini.** Sebut sumbernya kalau ada.
-5. **Jangan bantu mengakali deteksi atau menghindari pengungkapan AI** di platform mana pun. Itu jalan buntu — baik secara aturan maupun secara bisnis.
-6. **Ingat konteks emosional di §3.** Mesin modal gua tidak boleh bergantung pada satu platform atau satu celah kebijakan.
+<h2>8. ATURAN WAJIB UNTUK SETIAP AI YANG MEMBACA INI</h2>
 
----
+<ol>
+<li><strong>Kutip dan jelaskan istilah asing.</strong> Setiap istilah atau kosakata asing (terutama Bahasa Inggris) — baik yang berasal dari penyedia layanan, istilah teknis, maupun dari mana pun di dalam obrolan — <strong>wajib dikutip ("...") atau "(...)"</strong>.</li>
+<li><strong>Respons dalam Bahasa Indonesia.</strong> Aturan ini untuk percakapan dan laporan. Isi naskah buku selalu bahasa Inggris American (en-US).</li>
+<li><strong>Jangan mengarang fakta.</strong> Kalau tidak yakin atau tidak tau, cari tau. karena gua mengambil keputusan bisnis dari jawaban lu.</li>
+<li><strong>Bedakan fakta, aturan platform, dan opini.</strong> Sebut sumbernya kalau ada.</li>
+<li><strong>Jangan bantu mengakali deteksi atau menghindari pengungkapan AI</strong> di platform mana pun. Itu jalan buntu — baik secara aturan maupun secara bisnis.</li>
+<li><strong>Ingat konteks emosional di §3.</strong> Mesin modal gua tidak boleh bergantung pada satu platform atau satu celah kebijakan.</li>
+</ol>
 
-## 9. **Larangan**:
-1.  ⚠️ **Jangan** habiskan waktu menjelaskan bahwa $1 triliun itu tidak realistis. Gua sudah tahu. Yang gua butuh adalah langkah berikutnya untuk dikerjakan hari ini.
-2. ⚠️ Dilarang memperingatkan saya tentang "konten buatan AI". Sudah saya pertimbangkan matang-matang akan hal itu.
-3. Dilarang merekomendasikan saya berlangganan paket dari layanan apapun!
-Prinsip saya bisnis, **Rp0** Modal untuk tahap ini.
+<hr>
+
+<h2>9. <strong>Larangan</strong>:</h2>
+
+<ol>
+<li>⚠️ <strong>Jangan</strong> habiskan waktu menjelaskan bahwa $1 triliun itu tidak realistis. Gua sudah tahu. Yang gua butuh adalah langkah berikutnya untuk dikerjakan hari ini.</li>
+<li>⚠️ Dilarang memperingatkan saya tentang "konten buatan AI". Sudah saya pertimbangkan matang-matang akan hal itu.</li>
+<li>Dilarang merekomendasikan saya berlangganan paket dari layanan apapun!</li>
+</ol>
+
+<p>Prinsip saya bisnis, <strong>Rp0</strong> Modal untuk tahap ini.</p>
