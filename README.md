@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" width="900" alt="AGENT CONTEXT — Stepping Stone"></p>
+<p align="center"><img src="assets/banner.svg" width="960" alt="AGENT CONTEXT — Stepping Stone"></p>
 
 <hr>
 
