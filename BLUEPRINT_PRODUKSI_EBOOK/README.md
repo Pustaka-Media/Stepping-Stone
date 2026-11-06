@@ -212,17 +212,38 @@ ___
 </details>
 
 <details>
-<summary><strong>B. Pewarnaan judul dan materi</strong></summary>
+<summary><strong>B. Tipografi, pewarnaan judul dan materi</strong></summary>
 
-- Font body: Georgia.
+- Font body: Georgia, dipakai di seluruh naskah, termasuk judul dan badan teks.
+
+**Ukuran huruf**
+
+- Ukuran wajib mengikuti anak tangga berikut dan tidak boleh menyimpang:
+  - Judul buku: 18 pt.
+  - H1: 16 pt.
+  - H2 (judul bab): 14 pt.
+  - H3 (judul subbab): 12 pt.
+  - Badan teks: 11 pt.
+- Judul buku adalah teks terbesar di naskah. Tidak ada teks lain yang boleh sama besar atau lebih besar daripadanya.
+- Judul bab wajib tetap lebih kecil daripada judul buku. Judul bab yang terlalu besar akan pecah menjadi beberapa baris pada layar kecil dan mengacaukan Daftar Isi, sehingga ukuran yang melebihi 14 pt pada H2 merupakan pelanggaran.
+- Seluruh badan teks wajib satu ukuran, yaitu 11 pt. Badan teks yang tercampur antara dua ukuran merupakan pelanggaran walaupun selisihnya kecil.
+
+**Warna**
+
 - #2B579A = H1
 - #C55A11 = H2
 - #595959 = H3
-- #0563C1 = definisi atau istilah kunci.
+- #0563C1 = definisi atau istilah kunci. Perhatikan dua digit terakhir: C1. Kode #056361 berwarna hijau kebiruan dan BUKAN warna palet, meski empat digit pertamanya sama.
 - #E36C09 = catatan atau insight.
 - #C00000 = peringatan atau jebakan ujian, hanya bila relevan.
+- Keenam kode di atas adalah satu-satunya warna yang dibenarkan di naskah. Warna lain, termasuk warna yang nyaris sama dengan salah satu kode di atas, merupakan pelanggaran.
 - Cakupan KETAT: warnai hanya kalimat inti, 1 sampai 3 kalimat. Jangan mewarnai paragraf naratif panjang. Tidak boleh ada blok warna luas di halaman.
 - Ketiga warna materi di atas bukan warna judul (#2B579A / #C55A11 / #595959).
+
+**Paragraf naratif**
+
+- Paragraf naratif, yaitu seluruh paragraf isi yang bukan judul, wajib berukuran 11 pt pada tingkat badan teks biasa, tanpa warna khusus kecuali bila memuat definisi, catatan, atau peringatan menurut aturan cakupan di atas.
+- Paragraf naratif dilarang memakai tingkat judul H1, H2, atau H3. Paragraf yang terseret ke tingkat judul akan tampil tebal, berwarna, dan berukuran besar, sehingga menghasilkan blok warna luas pada halaman.
 
 </details>
 
@@ -231,7 +252,7 @@ ___
 
 - Naskah mengikuti struktur blueprint: Buku -> Bab -> Subbab.
 - Setiap subbab wajib memenuhi Brief-nya, yaitu: Tujuan, Cakupan, Kedalaman, Notasi, Asumsi dan batas, Kesalahan umum, dan Keterkaitan.
-- Pada naskah: H1 memuat nama elemen tanpa nomor, H2 memuat judul bab dan didahului angka, H3 memuat judul subbab dan didahului huruf. Tingkat keempat tidak memakai judul, melainkan senarai berbutir.
+- Pada naskah: H1 memuat nama elemen tanpa nomor, H2 memuat judul bab dan didahului angka, H3 memuat judul subbab dan didahului nomor bab lalu huruf urut subbab, misalnya 1.A., 1.B., 2.A. Tingkat keempat tidak memakai judul, melainkan senarai berbutir.
 
 </details>
 
@@ -369,8 +390,9 @@ Berisi ajakan kepada pembaca untuk melaporkan kesalahan, disertai sarana pelapor
 - H1 dipakai untuk nama setiap elemen pada urutan wajib naskah, tanpa nomor dalam bentuk apa pun. Contoh: Preface, Symbols and Notation, Glossary.
 - H2 dipakai untuk judul bab, didahului nomor urut bab. Contoh: Chapter 1. Limits and Continuity.
 - H3 dipakai untuk judul subbab, ditulis dengan nomor bab diikuti huruf urut subbab. Contoh: 1.A. Definition of a Limit. Huruf mulai ulang dari A pada setiap bab.
+- Huruf urut subbab wajib didahului nomor bab. Judul subbab yang ditulis hanya dengan huruf, misalnya "A. Definition of a Limit", merupakan pelanggaran; yang benar "1.A. Definition of a Limit". Bacaan ini berlaku juga untuk Daftar Isi.
 - H4, H5, dan H6 tidak dipakai sebagai tingkat judul. Isi yang lebih rinci daripada subbab disajikan sebagai senarai berbutir di dalam subbab.
-- Pembuka bab, rangkuman bab, dan latihan bab dilarang memakai tingkat judul apa pun. Ketiganya dinyatakan dengan kalimat pembuka pada paragraf pertama, bukan dengan judul.
+- Paragraf naratif apa pun dilarang memakai tingkat judul apa pun. Larangan ini mencakup pembuka bab, rangkuman bab, latihan bab, paragraf pengantar subbab, dan paragraf penjelasan di tengah subbab. Semuanya ditulis sebagai badan teks 11 pt pada tingkat badan teks biasa, bukan sebagai H1, H2, atau H3, dan dinyatakan dengan kalimat pembuka pada paragraf pertama, bukan dengan judul.
 
 </details>
 
@@ -539,6 +561,8 @@ ___
 - Dilarang memakai teks putih paksa atau latar hitam paksa.
 - Dilarang mencantumkan nama penulis atau nama lain tanpa perintah Operator.
 - Dilarang memberi nomor pada judul elemen struktur naskah. Penomoran hanya dibenarkan pada judul bab dan judul subbab, sesuai Bagian 5 butir D.
+- Dilarang memakai ukuran huruf di luar anak tangga pada Bagian 4 butir B, termasuk membuat judul bab lebih besar daripada judul buku.
+- Dilarang memakai warna teks di luar keenam kode pada Bagian 4 butir B. Khusus definisi, dilarang menulis #056361; kode yang benar adalah #0563C1.
 
 </details>
 
