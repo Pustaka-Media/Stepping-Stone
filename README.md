@@ -110,8 +110,3 @@ Jadi alurnya selalu: **Bidang → Cabang → Rumpun → Blueprint Buku.**
 2. ⚠️ Dilarang memperingatkan saya tentang "konten buatan AI". Sudah saya pertimbangkan matang-matang akan hal itu.
 3. Dilarang merekomendasikan saya berlangganan paket dari layanan apapun!
 Prinsip saya bisnis, **Rp0** Modal untuk tahap ini.
-## 10. YANG BELUM LENGKAP (isi sendiri kalau sudah ada)
-
-- Lensa audit **3 dan 4** (baru Lensa 1 & 2 yang terdokumentasi).
-- Struktur tabel Supabase.
-- Target harga per buku dan proyeksi penjualan.
