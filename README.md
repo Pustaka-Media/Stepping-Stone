@@ -105,15 +105,22 @@ flowchart LR
     AU -->|"laporan"| OP
 ```
 
-<p><strong>Empat lensa audit</strong> (Lensa 1 dan 2 sudah terdokumentasi, Lensa 3–4 belum gua finalkan):</p>
+<p><strong>Tiga lensa audit</strong> — semuanya <strong>wajib</strong> dijalankan pada setiap audit. Rincian lengkapnya ada di <code>BLUEPRINT_PRODUKSI_EBOOK/README.md</code>.</p>
 
 ```mermaid
-flowchart LR
-    L1["Lensa 1 — Kebenaran materi<br/>sudah terdokumentasi<br/>verifikasi klaim, definisi, rumus,<br/>penalaran, contoh, dan fakta<br/>terhadap sumber internet tepercaya<br/>utamakan sumber primer dan otoritatif"] --> L2["Lensa 2 — Kualitas<br/>dibandingkan materi sebanding<br/>sudah terdokumentasi"]
-    L2 --> L3["Lensa 3<br/>belum difinalkan"]
-    L3 --> L4["Lensa 4<br/>belum difinalkan"]
-```
+flowchart TD
+    AUD["AUDITOR<br/>menjalankan ketiga lensa<br/>pada setiap audit"]
 
+    L1["Lensa 1 — Kebenaran materi dan pembahasan<br/>verifikasi klaim, definisi, rumus, penalaran,<br/>contoh, dan fakta dengan sumber internet<br/>yang relevan dan tepercaya.<br/>Utamakan sumber primer atau otoritatif.<br/>Cantumkan sumbernya."]
+
+    L2["Lensa 2 — Generik, gaya komunikasi AI,<br/>dan pengulangan<br/>cari pembahasan dangkal, frasa meta,<br/>pola kalimat mekanis, pernyataan berulang,<br/>pengulangan gagasan antarbagian.<br/>Sertakan lokasi dan bukti spesifik."]
+
+    L3["Lensa 3 — Kesesuaian dengan Blueprint dan panduan<br/>cocokkan naskah dengan metadata buku,<br/>urutan dan cakupan bab serta subbab,<br/>setiap Brief, struktur, format,<br/>serta seluruh ketentuan dan larangan."]
+
+    AUD --> L1
+    AUD --> L2
+    AUD --> L3
+```
 <hr>
 
 <h2>7. PREFERENSI KOMUNIKASI</h2>
