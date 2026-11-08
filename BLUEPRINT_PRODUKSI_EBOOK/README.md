@@ -206,6 +206,8 @@ ___
 <details>
 <summary><strong>A. Gambar dan visual</strong></summary>
 
+- Setiap bab wajib memiliki 2 sampai 7 visual yang membantu pembaca memahami materi pelajaran. Eksekutor wajib membuat dan menyisipkan visual tersebut bersamaan dengan penulisan naskah bab, sebelum bab dinyatakan selesai.
+- Visual tidak boleh hanya berisi teks, angka, atau rumus. Sertakan unsur visual yang menjelaskan materi, seperti diagram, grafik, ilustrasi, atau representasi geometris; teks, angka, dan rumus boleh digunakan sebagai label atau penjelas yang mendukung unsur visual tersebut.
 - Gambar inline, setara 300 dpi, ukuran lanskap.
 - Gambar disisipkan dalam format JPG (.jpg / .jpeg) atau PNG (.png) dengan alignment center; jangan copy-paste dari sumber lain.
 - Palet warna bebas, tetapi tampilan visual harus terang; jangan gunakan latar atau tema gelap. Gunakan warna teks dan garis yang cukup kontras terhadap latar. Ketentuan warna teks naskah pada bagian 4.B tidak membatasi palet di dalam gambar.
@@ -254,6 +256,8 @@ ___
 <summary><strong>C. Struktur naskah dan Brief</strong></summary>
 
 - Naskah mengikuti struktur blueprint: Buku -> Bab -> Subbab.
+- Setiap bab wajib memiliki 4.800 sampai 7.000 kata.
+- Setiap materi wajib dijelaskan secara teknis, terstruktur, rinci, dan mudah dipahami.
 - Setiap subbab wajib memenuhi Brief-nya, yaitu: Tujuan, Cakupan, Kedalaman, Notasi, Asumsi dan batas, Kesalahan umum, dan Keterkaitan.
 - Pada naskah: H1 memuat nama elemen tanpa nomor, H2 memuat judul bab dan didahului angka, H3 memuat judul subbab dan didahului nomor bab lalu huruf urut subbab, misalnya 1.A., 1.B., 2.A. Tingkat keempat tidak memakai judul, melainkan senarai berbutir.
 
