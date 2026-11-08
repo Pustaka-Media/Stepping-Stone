@@ -57,7 +57,7 @@ flowchart LR
 <h2>3. KENAPA INI PENTING UNTUK GUA (konteks emosional)</h2>
 
 <p>Karena Setiap hari Gua liat Orang di sekitar saya, nyangkul doang sampe. <strong>malah, mereka sakit aja pura-pura sehat supaya bisa tetap kerja.!</strong><br>
-Dem ngak Broo?</p>
+Dhem ngak Broo?</p>
 
 <p>Ketakutan gua bukan sekadar miskin — tapi menjadi mereka 30 tahun lagi. Karena itu gua butuh sistem yang <strong>tahan lama</strong>, bukan jalan pintas yang runtuh di tahun ketiga.</p>
 
