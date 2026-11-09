@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Kegagalan yang Berulang: Basis Pengetahuan dan Lessons Learned</h1></summary>
+
+**Batas Cakupan:** Manajemen pengetahuan kegagalan: basis data kegagalan (templet failure modes), coding system, trending antarplant; lessons learned yang efektif; pelacakan tindakan korektif sampai verifikasi; audit efektivitas; berbagi lintas departemen. TIDAK membahas knowledge management umum dan sistem TI penuh (di luar cakupan seri ini), tidak membahas CMMS (milik Buku 24), dan tidak membahas audit K3 (milik Buku 72).
+
+</details>
