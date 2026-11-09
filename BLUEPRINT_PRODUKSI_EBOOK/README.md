@@ -344,6 +344,12 @@ Mathematics of Calculus: Foundations and Differential Calculus
 
 Berisi tanda hak cipta beserta tahun dan nama penerbit, ISBN bila ada, pernyataan hak cipta, dan catatan penyusunan naskah. Catatan penyusunan wajib menyebutkan bahwa naskah ini disusun dengan bantuan kecerdasan buatan dan bahwa seluruh perhitungan di dalamnya telah diperiksa secara komputasi.
 
+Kebijakan identifier buku Pustaka Media (berlaku untuk seluruh naskah; jangan ditanyakan lagi):
+
+- Operator tidak membeli ISBN berbayar. ISBN diperoleh Operator secara gratis dari situs publishing (layanan ISBN gratis) bila dan kapan Operator memutuskan menerbitkannya; bila identifier itu belum tersedia saat naskah ditulis, tulis halaman hak cipta tanpa nomor ISBN dan jangan mengarang nomor.
+- Identifier edisi di etalase adalah ASIN (Amazon KDP) dan Google Play Books key ("ggkey"), yang ditetapkan otomatis oleh masing-masing platform pada saat unggah. Keduanya tidak ditulis di dalam naskah karena belum ada saat naskah dibuat.
+- Jangan meminta, membeli, atau mencantumkan ISBN/ASIN yang tidak diberikan Operator.
+
 **3. Kata pengantar**
 
 Menjelaskan alasan buku ini ditulis, kepada siapa buku ini ditujukan, dan apa yang dapat dilakukan pembaca setelah menyelesaikannya. Tidak lebih dari dua halaman.
@@ -401,6 +407,8 @@ Memuat seluruh sumber yang dipakai untuk memverifikasi materi. Sumber yang tidak
 **12. Umpan balik dan koreksi**
 
 Berisi ajakan kepada pembaca untuk melaporkan kesalahan, disertai sarana pelaporan yang ditentukan Operator.
+
+Sarana pelaporan resmi yang ditentukan Operator (berlaku untuk seluruh buku Pustaka Media; jangan diganti dengan alamat lain tanpa perintah Operator): pembaca melaporkan kesalahan dan koreksi ke **pusaka.media.id@gmail.com**. Kotak masuk ini terhubung ke kanal Gmail tim produksi dan dibaca oleh agen AI yang bertugas menindaklanjuti laporan, memperbaiki naskah, dan membalas bila diperlukan.
 
 </details>
 
