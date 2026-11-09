@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Studi Kasus Pabrik: dari Coil Baja ke Pengiriman</h1></summary>
+
+**Batas Cakupan:** Studi kasus terintegrasi: alur material dari coil baja → stamping → weld → paint → assembly → packing; metrik pabrik (OEE → Buku 25 di Rekayasa Terapan dan Keandalan; KPI perawatan → Buku 25); layout dan aliran; penanganan material (konveyor, AGV); perbandingan dengan pabrik Jepang sekilas; lessons learned di Indonesia. TIDAK membahas desain produk komponen (milik rumpun Metodologi Perancangan Produk di Konstruksi dan Perancangan Mekanikal), tidak membahas OEE sebagai subjek utama (milik Buku 25 di Rekayasa Terapan dan Keandalan), dan tidak membahas ekonomi bisnis otomotif (di luar cakupan seri ini).
+
+</details>
