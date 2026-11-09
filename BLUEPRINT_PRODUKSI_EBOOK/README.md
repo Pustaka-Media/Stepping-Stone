@@ -212,7 +212,7 @@ ___
 - Gambar disisipkan dalam format JPG (.jpg / .jpeg) atau PNG (.png) dengan alignment center; jangan copy-paste dari sumber lain.
 - Palet warna bebas, tetapi tampilan visual harus terang; jangan gunakan latar atau tema gelap. Gunakan warna teks dan garis yang cukup kontras terhadap latar. Ketentuan warna teks naskah pada bagian 4.B tidak membatasi palet di dalam gambar.
 - Teks dalam visual wajib jelas, tajam, dan mudah dibaca pada ukuran gambar saat disisipkan. Teks yang terlalu kecil, samar, atau buram dilarang. Periksa keterbacaan setelah penyisipan dan pada hasil ekspor; perbaiki sebelum visual dinyatakan selesai.
-- Ukuran setiap file gambar maksimal 88 KB (88.000 byte), termasuk gambar yang tertanam pada hasil ekspor. Pastikan batas ini terpenuhi tanpa mengorbankan ketajaman, keterbacaan, atau resolusi setara 300 dpi.
+- Ukuran setiap file gambar maksimal 72 KB (72.000 byte), termasuk gambar yang tertanam pada hasil ekspor. Pastikan batas ini terpenuhi tanpa mengorbankan ketajaman, keterbacaan, atau resolusi setara 300 dpi.
 
 </details>
 
