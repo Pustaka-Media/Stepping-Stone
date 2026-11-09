@@ -342,7 +342,7 @@ Mathematics of Calculus: Foundations and Differential Calculus
 
 **2. Halaman hak cipta**
 
-Berisi tanda hak cipta beserta tahun dan nama penerbit, ISBN bila ada, pernyataan hak cipta, dan catatan penyusunan naskah. Catatan penyusunan wajib menyebutkan bahwa naskah ini disusun dengan bantuan kecerdasan buatan dan bahwa seluruh perhitungan di dalamnya telah diperiksa secara komputasi.
+Berisi tanda hak cipta beserta tahun dan nama penerbit, ISBN bila ada, pernyataan hak cipta, dan catatan penyusunan naskah. Catatan penyusunan menyebutkan bahwa seluruh perhitungan di dalamnya telah diperiksa secara komputasi. Naskah dilarang memuat penyebutan atau pengungkapan penggunaan kecerdasan buatan (AI) dalam bentuk apa pun, termasuk pada catatan penyusunan, dan tidak boleh ada petunjuk sekecil apa pun bahwa naskah disusun dengan bantuan AI. Pengungkapan AI kepada platform penerbit (misalnya Amazon KDP atau Google Play Books) adalah tanggung jawab Operator sepenuhnya pada saat unggah dan bukan bagian dari naskah maupun dari tanggung jawab Eksekutor.
 
 Kebijakan identifier buku Pustaka Media (berlaku untuk seluruh naskah; jangan ditanyakan lagi):
 
@@ -409,6 +409,8 @@ Memuat seluruh sumber yang dipakai untuk memverifikasi materi. Sumber yang tidak
 Berisi ajakan kepada pembaca untuk melaporkan kesalahan, disertai sarana pelaporan yang ditentukan Operator.
 
 Sarana pelaporan resmi yang ditentukan Operator (berlaku untuk seluruh buku Pustaka Media; jangan diganti dengan alamat lain tanpa perintah Operator): pembaca melaporkan kesalahan dan koreksi ke **pusaka.media.id@gmail.com**. Kotak masuk ini terhubung ke kanal Gmail tim produksi dan dibaca oleh agen AI yang bertugas menindaklanjuti laporan, memperbaiki naskah, dan membalas bila diperlukan.
+
+Pada naskah, elemen ini hanya menampilkan ajakan pelaporan dan alamat surel tersebut beserta langkah dasar pelaporan (misalnya menyebut bab dan gambar yang dipermasalahkan). Proses internal penindakan laporan — termasuk keberadaan agen AI, alur kerja, atau sistem di balik kotak masuk — dilarang ditulis di dalam naskah.
 
 </details>
 
@@ -595,6 +597,7 @@ ___
 - Dilarang memakai warna teks di luar keenam kode pada Bagian 4 butir B. Khusus definisi, dilarang menulis #056361; kode yang benar adalah #0563C1.
 - Dilarang mencantumkan subbab, catatan, atau unsur apa pun selain bab pada daftar isi, baik di naskah maupun di EPUB.
 - Dilarang membuat daftar isi tanpa tautan yang berfungsi ke setiap bab.
+- Dilarang memuat penyebutan atau pengungkapan penggunaan kecerdasan buatan (AI) atau sebutan sejenisnya di mana pun dalam naskah, termasuk pada elemen Copyright dan Feedback and Corrections. Pengungkapan AI kepada platform penerbit adalah tanggung jawab Operator pada saat unggah, bukan bagian dari naskah.
 
 </details>
 
