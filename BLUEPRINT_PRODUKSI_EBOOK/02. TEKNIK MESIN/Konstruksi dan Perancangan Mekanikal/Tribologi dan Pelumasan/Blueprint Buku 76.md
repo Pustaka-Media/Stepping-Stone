@@ -1,6 +1,6 @@
 <details>
 <summary><h1>Film yang Menyelamatkan: Hidrodinamik dan Elasto-Hidrodinamik</h1></summary>
 
-**Batas Cakupan:** Persamaan Reynolds (tingkat pengantar, tanpa penurunan mendalam); solusi hidrodinamik untuk bantalan jurnal (bilangan Sommerfeld, rasio L/D, eksentrisitas, tebal film minimum); pelumasan elasto-hidrodinamik (EHL): ketebalan film, parameter lambda (Λ = h/σ), Palmgren, deformingkontak; regime EHL pada roda gigi dan bantalan gelinding. TIDAK membahas desain bantalan hidrodinamik lengkap untuk elemen mesin (milik Elemen Mesin, Buku 06 dan 07), teori tribologi kontak non-konformal/kontak konformal mendalam, dan tribologi mikro/nano.
+**Batas Cakupan:** Pembentukan film pelumasan: persamaan Reynolds tingkat pengantar; solusi hidrodinamik untuk bantalan jurnal — pembentukan filmnya dibahas di sini, sedangkan prosedur memilih ukuran bantalan, menghitung beban, dan memilih rasio L/D ada di Buku 06; tebal film minimum dan parameternya (eksentrisitas); pelumasan elasto-hidrodinamik (EHL): ketebalan film terpusat, parameter lambda (Λ = h/σ), deformasi kontak (kontak Hertz); regime EHL pada roda gigi dan bantalan gelinding. TIDAK membahas seleksi bantalan, parameter umur, dan diagnosis kegagalan (milik Buku 06 dan 07), teori tribologi kontak mendalam, dan tribologi mikro/nano (di luar cakupan seri ini).
 
 </details>

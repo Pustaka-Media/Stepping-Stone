@@ -1,6 +1,6 @@
 <details>
 <summary><h1>Bentuk Mode: Analisis Modal, Superposisi Modal, dan Pengujian Modal</h1></summary>
 
-**Batas Cakupan:** Ortogonalitas bentuk modus; superposisi modal dan decoupling persamaan; analisis modal eksperimental: palu impak, sensor akselerometer, dan fungsi respons frekuensi (FRF); estimasi parameter modal (frekuensi, redaman, mode shape); validasi model getaran terhadap pengukuran. TIDAK membahas operational modal analysis (OMA) mendalam, analisis modal berbasis FEA (milik rumpun Gambar Teknik, CAD, dan Simulasi), dan pengujian struktur sipil skala besar.
+**Batas Cakupan:** Ortogonalitas bentuk modus; superposisi modal dan decoupling persamaan; analisis modal eksperimental: palu impak, sensor akselerometer, dan fungsi respons frekuensi (FRF); estimasi parameter modal (frekuensi, redaman, mode shape); validasi model getaran terhadap pengukuran. TIDAK membahas operational modal analysis (OMA) — di luar cakupan seri ini — analisis modal berbasis FEA (disebut sebagai alat pembanding; prosedur dan validasinya milik Buku 23), dan tidak membahas pengujian struktur sipil skala besar (di luar cakupan seri ini).
 
 </details>
