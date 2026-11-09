@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Diagnosa Cerdas: Superheat, Subcooling, dan Kebocoran</h1></summary>
+
+**Batas Cakupan:** Troubleshooting sistem refrigerasi: parameter kunci — suction/discharge pressure & temp, superheat, subcooling; chart tekanan–temperatur refrigeran; diagnosis kurang refrigeran, overcharge, compressor inefficiency, restricted line, dirty coil, expansion valve fault; gangguan electrical (capacitor, contactor) tingkat pengantar; leak detection (electronic, UV, nitrogen); vacuum dan charging; penanganan refrigeran aman; studi kasus pengantar. TIDAK membahas pemrograman dan kontrol elektronik detail (milik Buku 54), tidak membahas brazing dan pemodelan perpipaan (di luar cakupan seri ini), dan tidak membahas refrigeran alternatif pemilihan (milik Buku 50).
+
+</details>
