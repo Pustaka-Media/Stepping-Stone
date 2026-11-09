@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Studi Kasus Operasi Pabrik: Otomotif, Elektronik, dan Mebel</h1></summary>
+
+**Batas Cakupan:** Studi kasus terintegrasi: lini perakitan otomotif (takt, balancing, kanban); pabrik elektronik (batch, SMT sekilas — peralatan milik bidang 04 KELISTRIKAN); pabrik mebel (jobbing/batch, customization); perbandingan alur, biaya, dan metrik; lessons learned. TIDAK membahas detail teknologi SMT dan elektronik (milik bidang 04 KELISTRIKAN), tidak membahas desain produk masing-masing kasus (milik rumpun Metodologi Perancangan Produk di Konstruksi dan Perancangan Mekanikal), dan tidak membahas strategi pemasaran (di luar cakupan seri ini).
+
+</details>
