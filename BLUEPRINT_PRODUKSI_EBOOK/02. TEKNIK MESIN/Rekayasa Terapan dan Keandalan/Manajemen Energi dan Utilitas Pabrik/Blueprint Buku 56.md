@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Utilitas Termal Pabrik: Dingin dan Panas yang Terkelola</h1></summary>
+
+**Batas Cakupan:** Utilitas termal: efisiensi chilled water plant (chiller sekilas — peralatan pendingin milik rumpun Refrigerasi dan Tata Udara di Konversi Energi dan Termofluida); penukar panas fouling dan U overall (milik Buku 42); cooling tower (pengolahan air dan blowdown); pompa sirkulasi; isolasi perpipaan (milik Buku 43 di Konversi Energi dan Termofluida); pengukuran dan target. TIDAK membahas desain sistem refrigerasi (milik rumpun Refrigerasi dan Tata Udara di Konversi Energi dan Termofluida), tidak membahas heat exchanger detail dan NTU (milik Buku 42 di Konversi Energi dan Termofluida), dan tidak membahas pengolahan air cooling tower kimia mendalam (di luar cakupan seri ini).
+
+</details>
