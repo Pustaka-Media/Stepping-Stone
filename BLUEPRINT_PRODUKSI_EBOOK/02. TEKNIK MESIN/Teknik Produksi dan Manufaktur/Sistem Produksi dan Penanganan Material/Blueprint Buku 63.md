@@ -1,6 +1,6 @@
 <details>
 <summary><h1>Assembly Line: Manusia dan Mesin dalam Satu Irama</h1></summary>
 
-**Batas Cakupan:** Assembly line dan line balancing: elemen kerja dan waktu baku; metode precedence diagram dan balancing (largest candidate rule); jumlah stasiun kerja minimum; efisiensi dan idle time; penugasan operator dan ergonomi sekilas (→ rumpun K3 dan Ergonomi Industri di Rekayasa Terapan dan Keandalan); contoh numerik balancing pabrik otomotif. TIDAK membahas analisis ergonomi postur penuh (milik Buku 66–68 di Rekayasa Terapan dan Keandalan), tidak membahas desain workstation detail (milik Buku 06 di cabang ini), dan tidak membahas takt time sebagai konsep dasar (milik Buku 05 di cabang ini).
+**Batas Cakupan:** Assembly line dan line balancing: elemen kerja dan waktu baku; metode precedence diagram dan balancing (largest candidate rule); jumlah stasiun kerja minimum; efisiensi dan idle time; penugasan operator dan ergonomi sekilas (→ rumpun K3 dan Ergonomi Industri) dan perhitungan angkat-angkut (manual material handling) ada di Buku 67 di Rekayasa Terapan dan Keandalan; contoh numerik balancing pabrik otomotif. TIDAK membahas analisis ergonomi postur penuh (milik Buku 66–68 di Rekayasa Terapan dan Keandalan), tidak membahas desain workstation detail (milik Buku 06 di cabang ini), dan tidak membahas takt time sebagai konsep dasar (milik Buku 05 di cabang ini).
 
 </details>
