@@ -607,6 +607,7 @@ ___
 - Dilarang membuat laporan atau instruksi sebagai berkas di workspace; laporan dan instruksi wajib disajikan dalam SATU blok kode Markdown di chat. Dua blok kode atau lebih, serta blok kode txt, tidak diterima. Di chat dan laporan, tabel diperbolehkan.
 - Dilarang mengubah bahasa target tanpa perintah Operator.
 - Dilarang membaca berkas blueprint di luar yang ditunjuk kode dokumen.
+- Dilarang menulis naskah dengan Python, karena naskah yang ditulis dengan Python menghasilkan banyak sekali kesalahan dan pembahasan berulang.
 
 </details>
 
