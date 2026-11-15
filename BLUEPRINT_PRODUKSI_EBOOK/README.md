@@ -19,32 +19,33 @@
 
 **Siklus 1: Produksi dan pemeriksaan mandiri**
 1. Baca Blueprint Produksi Ebook yang ditunjuk Operator sesuai aturan pemetaan pada Bagian 3. Pahami metadata buku, susunan bab, dan Brief yang diperlukan. Jangan menebak atau menambahkan isi di luar Blueprint.
-2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 1 bab selesai penuh, dengan mengikuti Blueprint dan semua ketentuan panduan.
-3. Setelah 1 bab selesai penuh, periksa bab tersebut menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
-4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, buat instruksi audit untuk Auditor dalam SATU blok kode Markdown. Instruksi itu wajib memuat dokumen Google Docs, nomor ronde, bab yang selesai ditulis, Blueprint rujukan, dan perintah untuk mengaudit naskah dengan tiga lensa: kebenaran materi dan pembahasan, pembahasan berulang, serta kesesuaian dengan Blueprint dan panduan. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
+2. Tulis naskah langsung ke dokumen master Google Docs yang ditentukan Operator. Kerjakan hingga 2 bab berurutan selesai penuh (satu ronde), dengan mengikuti Blueprint dan semua ketentuan panduan.
+3. Setelah 2 bab selesai penuh, periksa kedua bab tersebut menggunakan checklist mandiri: kesesuaian Blueprint dan Brief, struktur, cakupan, kedalaman, format, serta larangan dalam panduan.
+4. Jika ada ketidaksesuaian, perbaiki di Google Docs dan ulangi checklist. Jika sudah sesuai, buat instruksi audit untuk Auditor dalam SATU blok kode Markdown. Instruksi itu wajib memuat dokumen Google Docs, nomor ronde, kedua bab yang selesai ditulis, Blueprint rujukan, dan perintah untuk mengaudit naskah dengan tiga lensa: kebenaran materi dan pembahasan, pembahasan berulang, serta kesesuaian dengan Blueprint dan panduan. Audit ini hanya dilakukan satu kali untuk kedua bab dalam ronde tersebut. Setelah itu, hentikan penulisan dan tunggu laporan audit dari Operator.
 
 **Siklus 2: Tindak lanjut audit**
 1. Jika Operator membawa laporan audit berisi temuan, terapkan perbaikan yang diminta langsung di Google Docs. Jangan mengabaikan temuan atau mengubah cakupan Blueprint tanpa otorisasi Operator.
-2. Setelah perbaikan, periksa kembali bagian yang diubah dan bagian terkait agar tidak menimbulkan masalah baru. Sampaikan status perbaikan kepada Operator.
-3. Jika laporan audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 1 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk bab tersebut.
+2. Setelah perbaikan, periksa kembali bagian yang diubah dan bagian terkait secara mandiri agar tidak menimbulkan masalah baru. Sampaikan status perbaikan kepada Operator. Dilarang melakukan Re-Audit: hasil perbaikan tidak diaudit ulang, dan Eksekutor tidak boleh meminta audit ulang.
+3. Setelah perbaikan selesai dan status disampaikan, atau jika laporan audit tidak menemukan masalah yang perlu diperbaiki, baca ulang bagian Blueprint yang relevan, lalu lanjutkan menulis 2 bab berikutnya di dokumen Google Docs yang sama. Jalankan kembali Siklus 1 untuk kedua bab tersebut sebagai ronde berikutnya.
 
 **Pengulangan sampai selesai**
-Ulangi kedua siklus untuk setiap bab, satu bab per siklus. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, dan lulus audit Auditor.
+Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), dengan satu kali audit per ronde. Bila jumlah bab dalam Blueprint ganjil, ronde terakhir berisi 1 bab. Produksi hanya dinyatakan selesai setelah seluruh bab dalam Blueprint target ditulis, lolos checklist mandiri, telah diaudit satu kali pada rondenya, dan seluruh temuan audit telah diperbaiki.
 
 **Aturan ronde**
 
-1. Setiap kali Eksekutor menulis atau memperbarui naskah di Google Docs dihitung sebagai SATU ronde. Termasuk di dalamnya menulis bab baru, melanjutkan bab yang belum selesai, memperbaiki naskah atas temuan Auditor, dan memperbarui naskah atas perintah Operator.
-2. Nomor ronde bertambah satu pada setiap kejadian itu. Ronde pertama bernomor 1, kemudian 2, kemudian 3, dan seterusnya.
+1. SATU ronde = 2 bab. Satu ronde mencakup penulisan 2 bab berurutan di Google Docs, pemeriksaan mandiri, 1 kali audit, dan perbaikan atas temuan audit tersebut bila ada. Memperbaiki naskah atas temuan Auditor, melanjutkan bab yang belum selesai, dan memperbarui naskah atas perintah Operator di dalam ronde yang sama tidak menambah nomor ronde.
+2. Nomor ronde bertambah satu setiap kali ronde baru dimulai, yaitu setiap kali Eksekutor mulai menulis 2 bab berikutnya. Ronde pertama (bab 1 dan 2) bernomor 1, kemudian 2, kemudian 3, dan seterusnya.
 3. Nomor ronde ditulis sebagai satu angka utuh, tanpa titik, tanpa pemisah, dan tanpa tingkat. Yang benar: Ronde 1, Ronde 2, Ronde 10, Ronde 47. Yang dilarang: R 2.4.8.05, Ronde 1.2, Ronde 2.1.3, dan bentuk berjenjang lainnya.
 4. Nomor ronde dihitung per naskah. Setiap buku baru dimulai dari Ronde 1.
 5. Di dalam satu naskah yang sama, nomor ronde tidak pernah kembali ke nol dan tidak pernah melompat.
-6. Satu ronde dihitung untuk satu kali tindakan Eksekutor terhadap naskah, bukan per bab dan bukan per temuan yang diperbaiki.
+6. Satu ronde dihitung untuk 2 bab, bukan per bab tunggal dan bukan per temuan yang diperbaiki.
 7. Eksekutor wajib mencantumkan nomor ronde pada instruksi audit yang dikirimkan kepada Auditor, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
+8. Dilarang melakukan Re-Audit. Setiap ronde (2 bab) hanya diaudit 1 kali; setelah perbaikan atas temuan audit, naskah tidak diaudit ulang.
 
 **Auditor:**
 
 **Mandat dan kedalaman audit**
-1. Audit naskah secara teliti hingga tingkat H3, bukan hanya memeriksa judul bab atau membaca secara sepintas. Periksa seluruh bagian yang masuk dalam ruang lingkup audit yang ditentukan Operator.
+1. Audit naskah secara teliti hingga tingkat H3, bukan hanya memeriksa judul bab atau membaca secara sepintas. Periksa seluruh bagian yang masuk dalam ruang lingkup audit yang ditentukan Operator. Audit dilakukan satu kali per ronde untuk kedua bab; Auditor tidak melakukan Re-Audit atas hasil perbaikan.
 2. Jalankan ketiga lensa audit berikut secara wajib:
    - **Lensa 1: Kebenaran materi dan pembahasan.** Verifikasi klaim, definisi, rumus, penalaran, contoh, dan fakta dengan sumber internet yang relevan dan tepercaya. Utamakan sumber primer atau otoritatif. Cantumkan sumber yang mendukung temuan agar Executor dapat memverifikasinya.
    - **Lensa 2: Generik, gaya komunikasi AI, dan pengulangan.** Cari pembahasan yang dangkal atau generik, frasa meta, pola kalimat mekanis, pernyataan berulang, contoh yang berulang tanpa nilai tambah, serta pengulangan gagasan antarbagian. Sertakan lokasi dan bukti spesifik.
