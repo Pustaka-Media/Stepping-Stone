@@ -40,7 +40,7 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 5. Di dalam satu naskah yang sama, nomor ronde tidak pernah kembali ke nol dan tidak pernah melompat.
 6. Satu ronde dihitung untuk 2 bab, bukan per bab tunggal dan bukan per temuan yang diperbaiki.
 7. Eksekutor wajib mencantumkan nomor ronde pada instruksi audit yang dikirimkan kepada Auditor, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
-8. Dilarang melakukan Re-Audit. Setiap ronde (2 bab) hanya diaudit 1 kali; setelah perbaikan atas temuan audit, naskah tidak diaudit ulang.
+8. Executor Dilarang membuat instruksi Re-Audit. Setiap ronde (2 bab) hanya diaudit 1 kali; setelah perbaikan atas temuan audit, naskah tidak diaudit ulang tanpa keputusan operator.
 
 **Auditor:**
 
@@ -75,8 +75,6 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 4. Ringkasan jumlah temuan merupakan pengecualian yang hanya berlaku bagi Auditor: ringkasan itu ditulis sebagai teks biasa di luar blok kode, pada bagian atas laporan, dan tidak dihitung sebagai blok kode. Eksekutor tidak membuat ringkasan ini.
 5. Segala yang menyertainya selain ringkasan, yaitu temuan, saran opsional, batasan audit, dan kesimpulan, wajib berada di dalam blok kode yang sama atau ditulis sebagai teks biasa di luar blok kode.
 6. Operator hanya menerima instruksi dan laporan dalam bentuk ini. Yang tidak mengikuti aturan ini ditolak dan wajib disajikan ulang.
-
-Auditor hanya memeriksa dan melaporkan. Auditor tidak boleh mengubah naskah Google Docs atau memperbaiki produk secara langsung.
 
 Operator: 
 
