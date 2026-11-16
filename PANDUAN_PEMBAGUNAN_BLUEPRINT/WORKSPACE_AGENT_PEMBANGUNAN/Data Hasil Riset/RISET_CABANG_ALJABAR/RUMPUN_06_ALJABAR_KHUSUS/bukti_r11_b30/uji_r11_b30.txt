@@ -1,1 +1,0 @@
-PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN R11 B30; 96 full-authored, 96 exact cases, 192 valid procedure steps; graph remains partial.
