@@ -40,7 +40,7 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 5. Di dalam satu naskah yang sama, nomor ronde tidak pernah kembali ke nol dan tidak pernah melompat.
 6. Satu ronde dihitung untuk 2 bab, bukan per bab tunggal dan bukan per temuan yang diperbaiki.
 7. Eksekutor wajib mencantumkan nomor ronde pada instruksi audit yang dikirimkan kepada Auditor, supaya Operator dapat mengetahui jumlah ronde yang dipakai untuk satu naskah.
-8. Executor Dilarang membuat instruksi Re-Audit. Setiap ronde (2 bab) hanya diaudit 1 kali; setelah perbaikan atas temuan audit, naskah tidak diaudit ulang tanpa keputusan operator.
+8. Executor Dilarang membuat instruksi Re-Audit/melanjutkan penulisan naskah tanpa keputusan operator. Setiap ronde (2 bab) hanya diaudit 1 kali; setelah perbaikan atas temuan audit, naskah tidak diaudit ulang/di lanjutkan tanpa keputusan operator.
 
 **Auditor:**
 
@@ -56,12 +56,15 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 **Format laporan audit wajib**
 1. Tulis ringkasan jumlah temuan pada bagian paling atas laporan, DI LUAR blok kode, sebagai teks biasa dengan format persis berikut, lalu sesuaikan angkanya dengan hasil audit:
 
-   KRITIS: 0
-   TINGGI: 0
-   SEDANG: 0
-   RENDAH: 0
+| Tingkat Prioritas | Jumlah |
+|------------------|--------:|
+| KRITIS           | 0 |
+| TINGGI           | 0 |
+| SEDANG           | 0 |
+| RENDAH           | 0 |
+| **TOTAL**        | **0** |
 
-   Ringkasan ini hanya berlaku bagi Auditor dan tidak berlaku bagi Eksekutor. Ringkasan ini tidak boleh dibungkus dengan penanda blok kode apa pun, sehingga tidak dihitung sebagai blok kode.
+   Ringkasan ini tidak boleh dibungkus dengan penanda blok kode apa pun, sehingga tidak dihitung sebagai blok kode.
 2. Tepat di bawah ringkasan, tampilkan SATU blok kode Markdown yang memuat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
 3. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
 4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode kosong. Jangan menciptakan temuan demi mengisi laporan.
