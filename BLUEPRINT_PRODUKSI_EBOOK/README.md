@@ -56,7 +56,7 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 **Format laporan audit wajib**
 1. Tulis ringkasan jumlah temuan pada bagian paling atas laporan, DI LUAR blok kode, sebagai teks biasa dengan format persis berikut, lalu sesuaikan angkanya dengan hasil audit:
 
-| Tingkat Prioritas | Jumlah |
+| Tingkat Prioritas | Temuan |
 |------------------|--------:|
 | KRITIS           | 0 |
 | TINGGI           | 0 |
@@ -65,9 +65,13 @@ Ulangi kedua siklus untuk setiap dua bab, dua bab per siklus (satu ronde), denga
 | **TOTAL**        | **0** |
 
    Ringkasan ini tidak boleh dibungkus dengan penanda blok kode apa pun, sehingga tidak dihitung sebagai blok kode.
+
 2. Tepat di bawah ringkasan, tampilkan SATU blok kode Markdown yang memuat temuan yang membutuhkan perbaikan dan saran opsional Auditor. Pisahkan keduanya dengan label yang jelas, misalnya `TEMUAN YANG WAJIB DIPERBAIKI` dan `SARAN OPSIONAL (TIDAK WAJIB)`. Jangan masukkan pujian, bagian yang sudah benar, atau ringkasan umum ke dalam blok kode.
+
 3. Setiap temuan yang membutuhkan perbaikan wajib memuat: tingkat keparahan, lokasi persis (bab, subbab, dan H3 atau kutipan jangkar yang mudah ditemukan), masalah yang terbukti, alasan kuat mengapa harus diperbaiki, instruksi perbaikan yang lengkap dan spesifik, serta sumber/tautan bila temuan memerlukan verifikasi eksternal. Saran opsional wajib ditulis di blok kode yang sama, pada bagian terpisah, dengan lokasi bila relevan, penjelasan manfaatnya, dan usulan yang konkret. Tandai dengan jelas bahwa saran tersebut tidak wajib dan jangan memberinya tingkat keparahan seolah-olah merupakan temuan pelanggaran.
+
 4. Jika tidak ada temuan yang membutuhkan perbaikan, tulis angka 0 untuk semua tingkat keparahan. Blok kode tetap memuat saran opsional jika ada; jika tidak ada temuan maupun saran opsional, biarkan blok kode kosong. Jangan menciptakan temuan demi mengisi laporan.
+
 5. Semua penjelasan lain yang diperlukan, termasuk batasan audit, catatan pembanding, atau kesimpulan status audit, harus ditulis di luar blok kode, di bawah blok kode. Saran opsional Auditor merupakan pengecualian: saran tersebut wajib berada di dalam blok kode pada bagian khusus saran opsional.
 
 **Aturan instruksi dan laporan (berlaku untuk Eksekutor dan Auditor)**
