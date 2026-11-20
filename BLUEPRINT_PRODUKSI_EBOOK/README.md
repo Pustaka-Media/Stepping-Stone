@@ -348,14 +348,13 @@ Mathematics of Calculus: Foundations and Differential Calculus
 
 **2. Halaman hak cipta**
 
-Berisi tanda hak cipta beserta tahun dan nama penerbit, ISBN bila ada, pernyataan hak cipta, dan catatan penyusunan naskah. Catatan penyusunan menyebutkan bahwa seluruh perhitungan di dalamnya telah diperiksa secara komputasi. Naskah dilarang memuat penyebutan atau pengungkapan penggunaan kecerdasan buatan (AI) dalam bentuk apa pun, termasuk pada catatan penyusunan, dan tidak boleh ada petunjuk sekecil apa pun bahwa naskah disusun dengan bantuan AI. Pengungkapan AI kepada platform penerbit (misalnya Amazon KDP atau Google Play Books) adalah tanggung jawab Operator sepenuhnya pada saat unggah dan bukan bagian dari naskah maupun dari tanggung jawab Eksekutor.
+Berisi tanda hak cipta beserta tahun dan nama penerbit, ISBN tidak boleh ada jejak di Naskah, pernyataan hak cipta, dan catatan penyusunan naskah. Catatan penyusunan menyebutkan bahwa seluruh perhitungan di dalamnya telah diperiksa secara komputasi. Naskah dilarang memuat penyebutan atau pengungkapan penggunaan kecerdasan buatan (AI) dalam bentuk apa pun, termasuk pada catatan penyusunan, dan tidak boleh ada petunjuk sekecil apa pun bahwa naskah disusun dengan bantuan AI. Pengungkapan AI kepada platform penerbit (misalnya Amazon KDP atau Google Play Books) adalah tanggung jawab Operator sepenuhnya pada saat unggah dan bukan bagian dari naskah maupun dari tanggung jawab Eksekutor.
 
 Kebijakan identifier buku Pustaka Media (berlaku untuk seluruh naskah; jangan ditanyakan lagi):
 
-- Operator tidak membeli ISBN berbayar. ISBN diperoleh Operator secara gratis dari situs publishing (layanan ISBN gratis) bila dan kapan Operator memutuskan menerbitkannya; bila identifier itu belum tersedia saat naskah ditulis, tulis halaman hak cipta tanpa nomor ISBN dan jangan mengarang nomor.
-- Identifier edisi di etalase adalah ASIN (Amazon KDP) dan Google Play Books key ("ggkey"), yang ditetapkan otomatis oleh masing-masing platform pada saat unggah. Keduanya tidak ditulis di dalam naskah karena belum ada saat naskah dibuat.
-- Jangan meminta, membeli, atau mencantumkan ISBN/ASIN yang tidak diberikan Operator.
-
+- Operator tidak membeli ISBN berbayar. ISBN diperoleh Operator secara gratis dari situs publishing (layanan ISBN gratis), tulis halaman hak cipta tanpa nomor ISBN dan jangan sampai ada jejak ISBN di elemen ini.
+- Identifier edisi di etalase adalah ASIN (Amazon KDP) dan Google Play Books key ("GGKEY"), yang ditetapkan otomatis oleh masing-masing platform pada saat unggah. Keduanya tidak ditulis di dalam naskah karena belum ada saat naskah ditulis.
+.
 **3. Kata pengantar**
 
 Menjelaskan alasan buku ini ditulis, kepada siapa buku ini ditujukan, dan apa yang dapat dilakukan pembaca setelah menyelesaikannya. Tidak lebih dari dua halaman.
@@ -556,12 +555,6 @@ KDP memiliki kebijakan zero-tolerance untuk konten yang bertujuan mengiklan, mem
 - KRITIS: Chapter berulang yang juga salah label.
 - KRITIS: Lebih dari frasa pendek yang hilang; gambar hilang yang seharusnya ada; konten utama hanya bisa diakses melalui tautan eksternal.
 
-### 10. Konten yang Mengecewakan
-
-- DILARANG: konten yang dipasarkan sebagai langganan atau mengarahkan ke sumber eksternal untuk konten lengkap.
-- DILARANG: konten yang tersedia gratis di web (kecuali Anda pemilik hak cipta atau public domain).
-- DILARANG: konten yang tujuan utamanya mengiklan/mempromosikan, terlalu pendek, terjemahan buruk, bonus content sebelum konten utama.
-
 </details>
 
 <details>
@@ -603,6 +596,10 @@ ___
 - Dilarang memakai warna teks di luar keenam kode pada Bagian 4 butir B. Khusus definisi, dilarang menulis #056361; kode yang benar adalah #0563C1.
 - Dilarang mencantumkan subbab, catatan, atau unsur apa pun selain bab pada daftar isi, baik di naskah maupun di EPUB.
 - Dilarang membuat daftar isi tanpa tautan yang berfungsi ke setiap bab.
+- Jangan meminta, mengarang atau  ber urusan dengan ISBN/ASIN di Copyright.
+- DILARANG: konten yang dipasarkan sebagai langganan atau mengarahkan ke sumber eksternal untuk konten lengkap.
+- DILARANG: konten yang tersedia gratis di web (kecuali Anda pemilik hak cipta atau public domain).
+- DILARANG: konten yang tujuan utamanya mengiklan/mempromosikan, terlalu pendek, terjemahan buruk, bonus content sebelum konten utama.
 - Dilarang memuat penyebutan atau pengungkapan penggunaan kecerdasan buatan (AI) atau sebutan sejenisnya di mana pun dalam naskah, termasuk pada elemen Copyright dan Feedback and Corrections. Pengungkapan AI kepada platform penerbit adalah tanggung jawab Operator pada saat unggah, bukan bagian dari naskah.
 
 </details>
