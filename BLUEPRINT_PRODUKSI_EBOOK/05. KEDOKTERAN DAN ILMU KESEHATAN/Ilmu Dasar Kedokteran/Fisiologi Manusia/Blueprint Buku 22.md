@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Fisiologi Saraf: Potensial Aksi dan Sinaps</h1></summary>
+
+**Batas Cakupan:** Potensial membran istirahat, potensial aksi (depolarisasi, repolarisasi), sinaps (eksitatorik, inhibitorik), neurotransmiter (asetilkolin, dopamin), saraf otonom. TIDAK membahas farmakologi saraf (di cabang Farmakologi).
+
+</details>
