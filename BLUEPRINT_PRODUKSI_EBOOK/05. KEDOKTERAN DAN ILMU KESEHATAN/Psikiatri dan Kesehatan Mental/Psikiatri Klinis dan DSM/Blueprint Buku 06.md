@@ -1,0 +1,6 @@
+<details>
+<summary><h1>PTSD: Diagnosis dan Tatalaksana</h1></summary>
+
+**Batas Cakupan:** PTSD (reexperiencing, avoidance, hyperarousal, negative cognitions), kriteria DSM-5, tatalaksana (trauma-focused CBT, EMDR, SSRI), aplikasi pada korban trauma. TIDAK membahas trauma kompleks (di cabang Adiksi, Trauma, dan Kesehatan Mental Komunitas).
+
+</details>

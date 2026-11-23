@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Bunuh Diri: Risiko dan Pencegahan</h1></summary>
+
+**Batas Cakupan:** Bunuh diri (ide, rencana, usaha), faktor risiko (depresi, substance, riwayat keluarga), pengkajian (Columbia Suicide Severity Rating Scale), pencegahan (safety plan, 1:1 watch, edukasi keluarga). TIDAK membahas psikofarmakologi detail (di cabang Psikofarmakologi).
+
+</details>
