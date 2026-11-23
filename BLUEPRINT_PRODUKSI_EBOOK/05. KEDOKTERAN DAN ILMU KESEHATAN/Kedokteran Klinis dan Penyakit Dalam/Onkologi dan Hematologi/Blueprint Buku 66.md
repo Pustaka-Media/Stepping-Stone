@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Kanker Paru: NSCLC dan SCLC</h1></summary>
+
+**Batas Cakupan:** Kanker paru (NSCLC 85%: adenokarsinoma, SCC; SCLC 15%), skrining (CT low-dose pada perokok), staging, tatalaksana (bedah, kemoterapi, targeted therapy EGFR/ALK, imunoterapi). TIDAK membahas bronkoskopi (di cabang Pulmonologi).
+
+</details>
