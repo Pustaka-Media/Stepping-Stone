@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Mikrobiologi Klinik: Kultur Darah dan Urin</h1></summary>
+
+**Batas Cakupan:** Mikrobiologi klinik (kultur darah: sepsis; kultur urin: ISK; kultur dahak: TBC, pneumonia; kultur feses: diare; PCR), aplikasi diagnostik dan rumah sakit, antibiogram. TIDAK membahas farmakoterapi (di cabang Farmakoterapi).
+
+</details>

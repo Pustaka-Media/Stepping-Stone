@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Keracunan Pangan: Bakteri dan Toksin</h1></summary>
+
+**Batas Cakupan:** Keracunan pangan (Clostridium botulinum: botulinum toxin; Staphylococcus: enterotoksin; Bacillus cereus: muntah/diare; Salmonella: tifoid), aplikasi diagnostik dan penanganan. TIDAK membahas forensik (di cabang Kedokteran Forensik).
+
+</details>
