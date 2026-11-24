@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Industri Gula: Kristalisasi dan Rafinasi</h1></summary>
+
+**Batas Cakupan:** Industri gula (ekstraksi: tebu; clarifikasi; evaporasi; kristalisasi; rafinasi; molasses), aplikasi (industri pangan Indonesia: gula tebu), aplikasi industri. TIDAK membahas pangan (di cabang Kimia Pangan).
+
+</details>
