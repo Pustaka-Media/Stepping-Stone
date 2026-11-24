@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Analisis Malware: Static dan Dynamic</h1></summary>
+
+**Batas Cakupan:** Analisis malware (static: string, hash, YARA; dynamic: sandbox, debugger; aplikasi: antivirus, threat intelligence), aplikasi (CERT-ID, BSSN), aplikasi di Indonesia. TIDAK membahas ethical hacking (di cabang Keamanan Siber).
+
+</details>
