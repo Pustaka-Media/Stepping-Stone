@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Vitamin dan Mineral: Koenzim dan Kofaktor</h1></summary>
+
+**Batas Cakupan:** Vitamin (larut air: B-kompleks, C; larut lemak: A, D, E, K), mineral (Fe, Zn, Mg, Ca, I, Se), peran koenzim/kofaktor, aplikasi nutrisi dan defisiensi. TIDAK membahas nutrisi klinis (di cabang Biokimia Pangan dan Nutrisi).
+
+</details>
