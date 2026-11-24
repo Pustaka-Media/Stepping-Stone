@@ -1,6 +1,6 @@
 <details>
-<summary><h1>Limbah Tambang dan Pengolahan Tailing</h1></summary>
+<summary><h1>Limbah Smelter dan Slag: Pengolahan Logam</h1></summary>
 
-**Batas Cakupan:** Limbah tambang (tailing hingga smelter; kolam tailing hingga TSF; aplikasi: tambang emas, nikel, batubara di Indonesia), aplikasi di Indonesia (Freeport, Vale). TIDAK membahas AMDAL (di cabang AMDAL dan Penilaian Dampak Lingkungan).
+**Batas Cakupan:** Limbah smelter (slag hingga tailing proses; logam berat; aplikasi: tambang nikel hingga emas; aplikasi di Indonesia (Freeport, Vale, Inco)), aplikasi Indonesia. TIDAK membahas penyimpanan tailing (di cabang Pertambangan dan Lingkungan Tambang).
 
 </details>

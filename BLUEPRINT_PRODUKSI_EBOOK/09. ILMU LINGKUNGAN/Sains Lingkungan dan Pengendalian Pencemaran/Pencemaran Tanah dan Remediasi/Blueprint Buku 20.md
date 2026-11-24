@@ -1,6 +1,6 @@
 <details>
-<summary><h1>Remediasi Tanah: In-Situ hingga Ex-Situ</h1></summary>
+<summary><h1>Remediasi Tanah: Pencucian Tanah hingga Vapor Extraction</h1></summary>
 
-**Batas Cakupan:** Remediasi (in-situ: bioremediasi hingga phytoremediation hingga biopiles; ex-situ: excavation hingga washing; aplikasi: industri, SPBU), aplikasi di Indonesia. TIDAK membahas bioremediasi detail (di buku lain cabang ini).
+**Batas Cakupan:** Remediasi (pencucian tanah hingga soil vapor extraction; ekskavasi; aplikasi: industri, SPBU; logam hingga hidrokarbon), aplikasi di Indonesia. TIDAK membahas bioremediasi dan fitoremediasi (dibahas di buku lain cabang ini).
 
 </details>

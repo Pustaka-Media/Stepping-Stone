@@ -1,6 +1,6 @@
 <details>
-<summary><h1>Vulkanisme dan Gempabumi: Mekanisme Dasar</h1></summary>
+<summary><h1>Vulkanisme: Magma hingga Erupsi</h1></summary>
 
-**Batas Cakupan:** Vulkanisme hingga gempabumi (magma hingga aliran; sesar hingga subduksi; aplikasi: mitigasi hingga mitigasi), aplikasi di Indonesia (BMKG, PVMBG). TIDAK membahas monitoring (dibahas di buku lain cabang ini).
+**Batas Cakupan:** Vulkanisme (magma hingga intrusi hingga ekstrusi hingga letusan; aplikasi: geologi, mitigasi), aplikasi di Indonesia (PVMBG, ESDM). TIDAK membahas gempabumi (di cabang Geofisika dan Seismologi).
 
 </details>
