@@ -1,6 +1,6 @@
 <details>
-<summary><h1>Bendungan Urugan hingga Beton</h1></summary>
+<summary><h1>Bendungan PSN: Program 61 Bendungan Nasional</h1></summary>
 
-**Batas Cakupan:** Tipe bendungan (urugan: zoned hingga homogenous; beton: gravity hingga arch hingga CSG/RCC; aplikasi: proyek bendungan), aplikasi di Indonesia (PUPR). TIDAK membahas tipe umum (dibahas di buku lain cabang ini).
+**Batas Cakupan:** Bendungan PSN (program nasional: 61 bendungan; kebijakan hingga pendanaan hingga pelaksanaan; fungsi: PLTA hingga air baku hingga irigasi), aplikasi di Indonesia (PUPR, SMI). TIDAK membahas desain dan detail Jatigede (di buku lain cabang ini).
 
 </details>

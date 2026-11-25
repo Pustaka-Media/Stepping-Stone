@@ -1,6 +1,6 @@
 <details>
-<summary><h1>Beton Mutu Tinggi hingga SCC</h1></summary>
+<summary><h1>Beton Mutu Tinggi untuk Kolom Gedung Tinggi</h1></summary>
 
-**Batas Cakupan:** Beton khusus (mutu tinggi hingga UHPC hingga self-compacting concrete hingga beton ringan hingga serat; aplikasi: gedung tinggi, jembatan), aplikasi di Indonesia (industri beton). TIDAK membahas beton umum (dibahas di buku lain cabang ini).
+**Batas Cakupan:** Beton mutu tinggi (fc' 50-80 MPa; kolom gedung tinggi hingga jembatan; desain: SNI 2847:2019; aplikasi: gedung tinggi), aplikasi di Indonesia. TIDAK membahas beton ringan dan UHPC sebagai material (di cabang Konstruksi, Material, dan Manajemen Proyek).
 
 </details>
