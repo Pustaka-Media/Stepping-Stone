@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan proses stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat tak berubah oleh pergeseran waktu sampai memeriksa autokorelasi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan proses stasioner. Subbab A-F menyusun dari sifat tak berubah oleh pergeseran waktu sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Sifat tak berubah oleh pergeseran waktu</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Stasioner kuat dan lemah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa autokorelasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: stasioner kuat dan lemah. Subbab A-E menyusun dari contoh kasus sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Fungsi rata-rata dan autokovariansi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: fungsi rata-rata dan autokovariansi. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Autokorelasi ringkas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa autokorelasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: autokorelasi ringkas. Subbab A-F menyusun dari contoh kasus sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Contoh proses stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari derau putih sederhana sampai memeriksa autokorelasi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: contoh proses stasioner. Subbab A-E menyusun dari derau putih sederhana sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Derau putih sederhana</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Proses dengan tren</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: proses dengan tren. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Gagasan ergodik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rata-rata waktu mewakili rata-rata himpunan sampai memeriksa autokorelasi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan ergodik. Subbab A-F menyusun dari rata-rata waktu mewakili rata-rata himpunan sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Rata-rata waktu mewakili rata-rata himpunan</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Teorema ergodik pengantar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa autokorelasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: teorema ergodik pengantar. Subbab A-E menyusun dari contoh kasus sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Rata-rata waktu dan rata-rata lintasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rata-rata waktu dan rata-rata lintasan. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tafsiran ergodik pada pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa autokorelasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran ergodik pada pengukuran. Subbab A-F menyusun dari contoh kasus sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel sifat proses</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sifat sampai memeriksa autokorelasi, dengan penekanan pada kolom pernyataan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel sifat proses. Subbab A-E menyusun dari kolom sifat sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Kolom sifat</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum stasioner ergodik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyamakan stasioner dan ergodik sampai mencatat hasil, dengan penekanan pada mengabaikan tren.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum stasioner ergodik. Subbab A-E menyusun dari menyamakan stasioner dan ergodik sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menyamakan stasioner dan ergodik</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan stasioner lemah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal derau putih sampai memeriksa autokorelasi, dengan penekanan pada soal berpola musiman.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan stasioner lemah. Subbab A-F menyusun dari soal derau putih sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Soal derau putih</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan autokorelasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal lag satu sampai memeriksa autokorelasi, dengan penekanan pada soal lag dua.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan autokorelasi. Subbab A-E menyusun dari soal lag satu sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Soal lag satu</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita pengukuran getaran mesin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menguji stasioner.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita pengukuran getaran mesin. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir rata-rata dari satu lintasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa autokorelasi, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir rata-rata dari satu lintasan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Stasioner dan pemakaian praktis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa autokorelasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: stasioner dan pemakaian praktis. Subbab A-E menyusun dari contoh kasus sampai memeriksa autokorelasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus derau pada sinyal alat ukur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus derau pada sinyal alat ukur. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan transformasi peubah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari peubah baru dari peubah lama sampai memeriksa Jacobian, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan transformasi peubah. Subbab A-F menyusun dari peubah baru dari peubah lama sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Peubah baru dari peubah lama</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Metode fungsi kumulatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa Jacobian, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: metode fungsi kumulatif. Subbab A-E menyusun dari contoh kasus sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Metode substitusi densitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memetakan peubah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: metode substitusi densitas. Subbab A-E menyusun dari contoh kasus sampai latihan memetakan peubah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Transformasi naik dan turun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa Jacobian, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi naik dan turun. Subbab A-F menyusun dari contoh kasus sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Transformasi dua peubah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa Jacobian, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi dua peubah. Subbab A-E menyusun dari contoh kasus sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Jacobian determinan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memetakan peubah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jacobian determinan. Subbab A-E menyusun dari contoh kasus sampai latihan memetakan peubah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Transformasi linear</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa Jacobian, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi linear. Subbab A-F menyusun dari contoh kasus sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Transformasi ke bentuk normal baku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa Jacobian, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi ke bentuk normal baku. Subbab A-E menyusun dari contoh kasus sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Transformasi hasil jumlah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memetakan peubah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi hasil jumlah. Subbab A-E menyusun dari contoh kasus sampai latihan memetakan peubah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Transformasi hasil kali dan nisbah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa Jacobian, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi hasil kali dan nisbah. Subbab A-F menyusun dari contoh kasus sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel transformasi umum</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom transformasi sampai memeriksa Jacobian, dengan penekanan pada kolom densitas hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel transformasi umum. Subbab A-E menyusun dari kolom transformasi sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Kolom transformasi</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum transformasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lupa Jacobian sampai mencatat hasil, dengan penekanan pada salah memilih cabang invers.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum transformasi. Subbab A-E menyusun dari lupa Jacobian sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Lupa Jacobian</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan satu peubah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kuadrat sampai memeriksa Jacobian, dengan penekanan pada soal akar.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan satu peubah. Subbab A-F menyusun dari soal kuadrat sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Soal kuadrat</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan dua peubah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal linear sampai memeriksa Jacobian, dengan penekanan pada soal nisbah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua peubah. Subbab A-E menyusun dari soal linear sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Soal linear</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita skala pengukuran alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada mentransformasi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita skala pengukuran alat. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir densitas hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa Jacobian, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir densitas hasil. Subbab A-F menyusun dari contoh pembanding sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Transformasi dan simulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa Jacobian, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi dan simulasi. Subbab A-E menyusun dari contoh kasus sampai memeriksa Jacobian.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus konversi satuan pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus konversi satuan pengukuran. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

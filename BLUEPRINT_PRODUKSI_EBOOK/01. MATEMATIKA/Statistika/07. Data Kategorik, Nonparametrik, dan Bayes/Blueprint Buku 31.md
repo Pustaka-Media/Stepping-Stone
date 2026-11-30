@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan resampling</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai data sendiri berulang kali sampai memeriksa sebaran hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan resampling. Subbab A-F menyusun dari memakai data sendiri berulang kali sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Memakai data sendiri berulang kali</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Bootstrap untuk rata-rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bootstrap untuk rata-rata. Subbab A-E menyusun dari contoh kasus sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Bootstrap untuk statistik lain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menarik ulang contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bootstrap untuk statistik lain. Subbab A-E menyusun dari contoh kasus sampai latihan menarik ulang contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Sebaran bootstrap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran bootstrap. Subbab A-F menyusun dari contoh kasus sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Galat baku bootstrap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: galat baku bootstrap. Subbab A-E menyusun dari contoh kasus sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Selang kepercayaan bootstrap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menarik ulang contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang kepercayaan bootstrap. Subbab A-E menyusun dari contoh kasus sampai latihan menarik ulang contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Uji permutasi dua kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji permutasi dua kelompok. Subbab A-F menyusun dari contoh kasus sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Uji permutasi untuk korelasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji permutasi untuk korelasi. Subbab A-E menyusun dari contoh kasus sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Jumlah ulangan yang memadai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menarik ulang contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jumlah ulangan yang memadai. Subbab A-E menyusun dari contoh kasus sampai latihan menarik ulang contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tafsiran hasil resampling</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran hasil resampling. Subbab A-F menyusun dari contoh kasus sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel prosedur resampling</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom prosedur sampai memeriksa sebaran hasil, dengan penekanan pada kolom langkah singkat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel prosedur resampling. Subbab A-E menyusun dari kolom prosedur sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Kolom prosedur</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum resampling</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menarik contoh dengan cara keliru sampai mencatat hasil, dengan penekanan pada ulangan terlalu sedikit.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum resampling. Subbab A-E menyusun dari menarik contoh dengan cara keliru sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menarik contoh dengan cara keliru</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan bootstrap rata-rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal data kecil sampai memeriksa sebaran hasil, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan bootstrap rata-rata. Subbab A-F menyusun dari soal data kecil sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Soal data kecil</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan uji permutasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua kelompok sampai memeriksa sebaran hasil, dengan penekanan pada soal korelasi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan uji permutasi. Subbab A-E menyusun dari soal dua kelompok sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Soal dua kelompok</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita selang upah harian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada membootstrap.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita selang upah harian. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir galat baku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir galat baku. Subbab A-F menyusun dari contoh pembanding sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Resampling dan data terbatas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sebaran hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: resampling dan data terbatas. Subbab A-E menyusun dari contoh kasus sampai memeriksa sebaran hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus uji beda dua kelompok kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menguji.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus uji beda dua kelompok kecil. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan regresi berganda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari beberapa peubah penjelas sekaligus sampai memeriksa koefisien parsial, dengan penekanan pada contoh dua penjelas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan regresi berganda. Subbab A-F menyusun dari beberapa peubah penjelas sekaligus sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Beberapa peubah penjelas sekaligus</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Bentuk model dan notasi matriks ringkas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari matriks rancangan sampai memeriksa koefisien parsial, dengan penekanan pada contoh susunan matriks rancangan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bentuk model dan notasi matriks ringkas. Subbab A-E menyusun dari matriks rancangan sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Matriks rancangan</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Pendugaan koefisien</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus kuadrat terkecil bentuk matriks sampai mencatat hasil, dengan penekanan pada contoh hitung vektor koefisien.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pendugaan koefisien. Subbab A-E menyusun dari rumus kuadrat terkecil bentuk matriks sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Rumus kuadrat terkecil bentuk matriks</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Tafsiran koefisien parsial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari makna parsial dengan peubah lain tetap sampai memeriksa koefisien parsial, dengan penekanan pada contoh tafsiran dua penjelas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran koefisien parsial. Subbab A-F menyusun dari makna parsial dengan peubah lain tetap sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Makna parsial dengan peubah lain tetap</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Uji t parsial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hipotesis tiap koefisien sampai memeriksa koefisien parsial, dengan penekanan pada contoh uji satu koefisien.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji t parsial. Subbab A-E menyusun dari hipotesis tiap koefisien sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Hipotesis tiap koefisien</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Uji F simultan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hipotesis bersama seluruh koefisien sampai mencatat hasil, dengan penekanan pada contoh uji F model.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji F simultan. Subbab A-E menyusun dari hipotesis bersama seluruh koefisien sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Hipotesis bersama seluruh koefisien</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Koefisien determinasi berganda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari r-kuadrat model berganda sampai memeriksa koefisien parsial, dengan penekanan pada contoh hitung R-kuadrat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: koefisien determinasi berganda. Subbab A-F menyusun dari r-kuadrat model berganda sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. R-kuadrat model berganda</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Koefisien determinasi terkoreksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari koreksi derajat bebas sampai memeriksa koefisien parsial, dengan penekanan pada contoh banding R-kuadrat dan terkoreksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: koefisien determinasi terkoreksi. Subbab A-E menyusun dari koreksi derajat bebas sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Koreksi derajat bebas</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Masalah kolinearitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari gejala peubah penjelas berkorelasi sampai mencatat hasil, dengan penekanan pada contoh kolinearitas dua penjelas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: masalah kolinearitas. Subbab A-E menyusun dari gejala peubah penjelas berkorelasi sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Gejala peubah penjelas berkorelasi</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Pemilihan peubah bertahap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kriteria masuk dan keluar peubah sampai memeriksa koefisien parsial, dengan penekanan pada contoh seleksi maju.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pemilihan peubah bertahap. Subbab A-F menyusun dari kriteria masuk dan keluar peubah sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Kriteria masuk dan keluar peubah</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Regresi tanpa intersep</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari model lewat titik asal sampai memeriksa koefisien parsial, dengan penekanan pada contoh taksiran tanpa intersep.</p>
+<p><strong>Catatan:</strong> Inti bab ini: regresi tanpa intersep. Subbab A-E menyusun dari model lewat titik asal sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Model lewat titik asal</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum regresi berganda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menafsirkan koefisien parsial seperti hubungan sederhana sampai mencatat hasil, dengan penekanan pada menambah peubah demi R-kuadrat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum regresi berganda. Subbab A-E menyusun dari menafsirkan koefisien parsial seperti hubungan sederhana sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menafsirkan koefisien parsial seperti hubungan sederhana</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dua peubah penjelas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal data kecil sampai memeriksa koefisien parsial, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua peubah penjelas. Subbab A-F menyusun dari soal data kecil sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Soal data kecil</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan uji parsial dan simultan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal uji t sampai memeriksa koefisien parsial, dengan penekanan pada soal uji F.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan uji parsial dan simultan. Subbab A-E menyusun dari soal uji t sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Soal uji t</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita model nilai ujian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data nilai ujian sampai mencatat hasil, dengan penekanan pada menyusun matriks rancangan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita model nilai ujian. Subbab A-E menyusun dari membaca data nilai ujian sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data nilai ujian</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir sumbangan peubah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh banding sumbangan peubah sampai memeriksa koefisien parsial, dengan penekanan pada memeriksa kewajaran sumbangan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir sumbangan peubah. Subbab A-F menyusun dari contoh banding sumbangan peubah sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Contoh banding sumbangan peubah</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel ringkasan model</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom peubah sampai memeriksa koefisien parsial, dengan penekanan pada kolom koefisien.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel ringkasan model. Subbab A-E menyusun dari kolom peubah sampai memeriksa koefisien parsial.</p>
 
 <details>
 <summary><h3>A. Kolom peubah</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus model penjualan tiga peubah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data penjualan sampai menyusun laporan, dengan penekanan pada menyusun model tiga peubah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus model penjualan tiga peubah. Subbab A-E menyusun dari membaca data penjualan sampai menyusun laporan.</p>
 
 <details>
 <summary><h3>A. Membaca data penjualan</h3></summary>

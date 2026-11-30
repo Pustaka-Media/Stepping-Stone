@@ -768,7 +768,7 @@
    "batas": [
     "anuitas biasa (annuity-immediate) — faktor anuitas, nilai sekarang, nilai akhir, termasuk pembayaran berkali-kali dan kontinu; anuitas di muka serta ditunda menjadi milik Buku 07, anuitas bertumbuh serta perpetuitas menjadi milik Buku 08, konversi tingkat menjadi milik Buku 03, nilai sekarang-akhir uang tunggal menjadi milik Buku 01.",
     "anuitas di muka (annuity-due) dan anuitas ditunda — penempatan pembayaran pertama pada k+1 periode setelah akhir penundaan serta konversi antar jenis anuitas; anuitas level biasa menjadi milik Buku 06, anuitas bertumbuh menjadi milik Buku 08, penyeimbangan arus kas bertanggal menjadi milik Buku 09.",
-    "anuitas bertumbuh dan variabel — peningkatan aritmetika serta geometrika, dan perpetuitas (anuitas kekal); anuitas level menjadi milik Buku 06, penurunan formula perpetuitas melalui limit menjadi milik cabang Calculus Buku 29–34, anuitas kekal pada polis asuransi menjadi milik Buku 13.",
+    "anuitas bertumbuh dan variabel — peningkatan aritmetika serta geometrika, dan perpetuitas (anuitas kekal); anuitas level menjadi milik Buku 06, penurunan formula perpetuitas melalui limit menjadi milik cabang Calculus Buku 29–31, anuitas kekal pada polis asuransi menjadi milik Buku 13.",
     "arus kas tidak seragam dan penyeimbangan persamaan nilai pada tanggal setara; arus kas level menjadi milik Buku 06–08, perhitungan yield berbagai alternatif menjadi milik Buku 16, NPV serta IRR proyek investasi menjadi milik Buku 19, imunisasi serta pencocokan arus kas menjadi milik Buku 24."
    ]
   }

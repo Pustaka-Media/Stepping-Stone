@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 25</h2>
 
-<p><strong>Batas Cakupan:</strong> ANOVA satu arah beserta asumsinya dan uji tindak lanjut. Rancangan percobaan menjadi milik Buku 24, ANOVA majemuk serta interaksi menjadi milik Buku 26, versi nonparametriknya menjadi milik Buku 30.</p>
+<p><strong>Batas Cakupan:</strong> ANOVA satu arah beserta asumsinya dan uji tindak lanjut. Rancangan percobaan menjadi milik Buku 24, ANOVA majemuk serta interaksi menjadi milik Buku 26, versi nonparametriknya menjadi milik Buku 30, uji khi-kuadrat untuk tabel menjadi milik Buku 28, uji varians menjadi milik Buku 16.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan ANOVA satu arah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan beberapa rata-rata sekaligus sampai memeriksa kuadrat tengah, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan ANOVA satu arah. Subbab A-F menyusun dari membandingkan beberapa rata-rata sekaligus sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Membandingkan beberapa rata-rata sekaligus</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Keragaman antarkelompok dan dalam kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kuadrat tengah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: keragaman antarkelompok dan dalam kelompok. Subbab A-E menyusun dari contoh kasus sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Menghitung jumlah kuadrat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun tabel ANOVA, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung jumlah kuadrat. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun tabel ANOVA.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Derajat kebebasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kuadrat tengah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: derajat kebebasan. Subbab A-F menyusun dari contoh kasus sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Kuadrat tengah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kuadrat tengah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kuadrat tengah. Subbab A-E menyusun dari contoh kasus sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Statistik F</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun tabel ANOVA, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: statistik F. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun tabel ANOVA.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Tabel ANOVA lengkap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kuadrat tengah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel ANOVA lengkap. Subbab A-F menyusun dari contoh kasus sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Asumsi ANOVA</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kenormalan sampai memeriksa kuadrat tengah, dengan penekanan pada kesamaan ragam.</p>
+<p><strong>Catatan:</strong> Inti bab ini: asumsi ANOVA. Subbab A-E menyusun dari kenormalan sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Kenormalan</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Uji tindak lanjut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun tabel ANOVA, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji tindak lanjut. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun tabel ANOVA.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Membandingkan berpasangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kuadrat tengah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membandingkan berpasangan. Subbab A-F menyusun dari contoh kasus sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tafsiran hasil ANOVA</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kuadrat tengah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran hasil ANOVA. Subbab A-E menyusun dari contoh kasus sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum ANOVA</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai ANOVA saat ragam sangat berbeda sampai mencatat hasil, dengan penekanan pada melaporkan hanya nilai F tanpa tindak lanjut.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum ANOVA. Subbab A-E menyusun dari memakai ANOVA saat ragam sangat berbeda sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memakai ANOVA saat ragam sangat berbeda</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan tiga kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa kuadrat tengah, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan tiga kelompok. Subbab A-F menyusun dari soal sederhana sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan empat kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa kuadrat tengah, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan empat kelompok. Subbab A-E menyusun dari soal sederhana sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita tiga metode pengajaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun ANOVA.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita tiga metode pengajaran. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir selisih rata-rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa kuadrat tengah, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir selisih rata-rata. Subbab A-F menyusun dari contoh pembanding sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel ANOVA dan tafsirannya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sumber sampai memeriksa kuadrat tengah, dengan penekanan pada kolom kuadrat tengah dan F.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel ANOVA dan tafsirannya. Subbab A-E menyusun dari kolom sumber sampai memeriksa kuadrat tengah.</p>
 
 <details>
 <summary><h3>A. Kolom sumber</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus empat dosis pupuk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus empat dosis pupuk. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

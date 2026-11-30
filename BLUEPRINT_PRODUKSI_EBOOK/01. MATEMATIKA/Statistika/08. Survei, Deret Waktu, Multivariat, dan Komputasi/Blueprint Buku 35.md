@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan data multivariat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari banyak peubah diukur sekaligus sampai memeriksa struktur, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan data multivariat. Subbab A-F menyusun dari banyak peubah diukur sekaligus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Banyak peubah diukur sekaligus</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Matriks data dan matriks ragam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa struktur, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: matriks data dan matriks ragam. Subbab A-E menyusun dari contoh kasus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Membakukan peubah sebelum analisis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menata matriks data, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membakukan peubah sebelum analisis. Subbab A-E menyusun dari contoh kasus sampai latihan menata matriks data.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Jarak antarpengamatan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa struktur, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jarak antarpengamatan. Subbab A-F menyusun dari contoh kasus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Gagasan komponen utama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa struktur, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan komponen utama. Subbab A-E menyusun dari contoh kasus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Menghitung komponen utama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menata matriks data, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung komponen utama. Subbab A-E menyusun dari contoh kasus sampai latihan menata matriks data.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menafsirkan komponen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa struktur, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menafsirkan komponen. Subbab A-F menyusun dari contoh kasus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Gagasan analisis faktor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa struktur, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan analisis faktor. Subbab A-E menyusun dari contoh kasus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Analisis klaster</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menata matriks data, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: analisis klaster. Subbab A-E menyusun dari contoh kasus sampai latihan menata matriks data.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Analisis diskriminan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa struktur, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: analisis diskriminan. Subbab A-F menyusun dari contoh kasus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel ringkasan metode multivariat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom metode sampai memeriksa struktur, dengan penekanan pada kolom tujuan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel ringkasan metode multivariat. Subbab A-E menyusun dari kolom metode sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Kolom metode</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum multivariat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mereduksi dimensi tanpa membakukan sampai mencatat hasil, dengan penekanan pada menganggap klaster selalu bermakna.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum multivariat. Subbab A-E menyusun dari mereduksi dimensi tanpa membakukan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Mereduksi dimensi tanpa membakukan</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan jarak dan pembakuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua peubah sampai memeriksa struktur, dengan penekanan pada soal tiga peubah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan jarak dan pembakuan. Subbab A-F menyusun dari soal dua peubah sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Soal dua peubah</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan komponen utama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua komponen sampai memeriksa struktur, dengan penekanan pada soal penafsiran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan komponen utama. Subbab A-E menyusun dari soal dua komponen sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Soal dua komponen</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita pengelompokan sekolah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada mengelompokkan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita pengelompokan sekolah. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir banyak komponen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa struktur, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir banyak komponen. Subbab A-F menyusun dari contoh pembanding sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Multivariat dan penyederhanaan data</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa struktur, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: multivariat dan penyederhanaan data. Subbab A-E menyusun dari contoh kasus sampai memeriksa struktur.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pemetaan mutu layanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus pemetaan mutu layanan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

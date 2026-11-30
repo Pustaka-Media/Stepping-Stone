@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Selang kepercayaan proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang kepercayaan proporsi. Subbab A-F menyusun dari contoh kasus sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Selang proporsi dengan koreksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang proporsi dengan koreksi. Subbab A-E menyusun dari contoh kasus sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Menentukan ukuran contoh untuk proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memilih rumus selang, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menentukan ukuran contoh untuk proporsi. Subbab A-E menyusun dari contoh kasus sampai latihan memilih rumus selang.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Selang selisih dua rerata contoh besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang selisih dua rerata contoh besar. Subbab A-F menyusun dari contoh kasus sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Selang selisih dua rerata contoh kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang selisih dua rerata contoh kecil. Subbab A-E menyusun dari contoh kasus sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Selang selisih berpasangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memilih rumus selang, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang selisih berpasangan. Subbab A-E menyusun dari contoh kasus sampai latihan memilih rumus selang.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Selang beda dua proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang beda dua proporsi. Subbab A-F menyusun dari contoh kasus sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Selang varians dan simpangan baku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang varians dan simpangan baku. Subbab A-E menyusun dari contoh kasus sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Selang nisbah dua varians</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memilih rumus selang, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang nisbah dua varians. Subbab A-E menyusun dari contoh kasus sampai latihan memilih rumus selang.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Memilih rumus yang tepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih rumus yang tepat. Subbab A-F menyusun dari contoh pembanding sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel rumus selang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom parameter sampai memeriksa syarat, dengan penekanan pada kolom rumus dan syarat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel rumus selang. Subbab A-E menyusun dari kolom parameter sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Kolom parameter</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum selang khusus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah derajat kebebasan gabungan sampai mencatat hasil, dengan penekanan pada lupa syarat contoh besar.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum selang khusus. Subbab A-E menyusun dari salah derajat kebebasan gabungan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah derajat kebebasan gabungan</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu proporsi sampai memeriksa syarat, dengan penekanan pada soal beda dua proporsi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan proporsi. Subbab A-F menyusun dari soal satu proporsi sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Soal satu proporsi</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan selisih rerata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal contoh besar sampai memeriksa syarat, dengan penekanan pada soal contoh kecil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan selisih rerata. Subbab A-E menyusun dari soal contoh besar sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Soal contoh besar</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita perbandingan dua kelas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun selang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita perbandingan dua kelas. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir selisih nyata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa syarat, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir selisih nyata. Subbab A-F menyusun dari contoh pembanding sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Selang dan keputusan anggaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa syarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang dan keputusan anggaran. Subbab A-E menyusun dari contoh kasus sampai memeriksa syarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus selang beda dua mesin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus selang beda dua mesin. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

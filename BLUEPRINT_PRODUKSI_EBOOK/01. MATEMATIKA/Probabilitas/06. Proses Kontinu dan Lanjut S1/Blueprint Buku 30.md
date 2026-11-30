@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan proses Markov waktu kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari keadaan berubah kapan saja sampai memeriksa persamaan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan proses Markov waktu kontinu. Subbab A-F menyusun dari keadaan berubah kapan saja sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Keadaan berubah kapan saja</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Laju transisi antar keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa persamaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: laju transisi antar keadaan. Subbab A-E menyusun dari contoh kasus sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Matriks laju</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari baris berjumlah nol sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: matriks laju. Subbab A-E menyusun dari baris berjumlah nol sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Baris berjumlah nol</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Peluang transisi dalam selang kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa persamaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang transisi dalam selang kecil. Subbab A-F menyusun dari contoh kasus sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Persamaan Kolmogorov mundur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa persamaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: persamaan Kolmogorov mundur. Subbab A-E menyusun dari contoh kasus sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Persamaan Kolmogorov maju</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun laju transisi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: persamaan Kolmogorov maju. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun laju transisi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menyelesaikan dua keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa persamaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menyelesaikan dua keadaan. Subbab A-F menyusun dari contoh kasus sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Menyelesaikan tiga keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa persamaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menyelesaikan tiga keadaan. Subbab A-E menyusun dari contoh kasus sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Sebaran keadaan setelah waktu tertentu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun laju transisi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran keadaan setelah waktu tertentu. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun laju transisi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Keadaan seimbang waktu kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa persamaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: keadaan seimbang waktu kontinu. Subbab A-F menyusun dari contoh kasus sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel laju transisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom keadaan asal sampai memeriksa persamaan, dengan penekanan pada kolom laju keluar dan tujuan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel laju transisi. Subbab A-E menyusun dari kolom keadaan asal sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Kolom keadaan asal</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum Markov waktu kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari baris laju tak berjumlah nol sampai mencatat hasil, dengan penekanan pada tertukar maju dan mundur.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum Markov waktu kontinu. Subbab A-E menyusun dari baris laju tak berjumlah nol sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Baris laju tak berjumlah nol</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dua keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal rusak dan baik sampai memeriksa persamaan, dengan penekanan pada soal tutup dan buka.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua keadaan. Subbab A-F menyusun dari soal rusak dan baik sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Soal rusak dan baik</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan tiga keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua tahap kerusakan sampai memeriksa persamaan, dengan penekanan pada soal perpindahan tingkat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan tiga keadaan. Subbab A-E menyusun dari soal dua tahap kerusakan sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Soal dua tahap kerusakan</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita mesin beroperasi dan rusak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun laju.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita mesin beroperasi dan rusak. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang beroperasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa persamaan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang beroperasi. Subbab A-F menyusun dari contoh pembanding sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Markov kontinu dan keandalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa persamaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: markov kontinu dan keandalan. Subbab A-E menyusun dari contoh kasus sampai memeriksa persamaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus perpindahan status pelanggan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus perpindahan status pelanggan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

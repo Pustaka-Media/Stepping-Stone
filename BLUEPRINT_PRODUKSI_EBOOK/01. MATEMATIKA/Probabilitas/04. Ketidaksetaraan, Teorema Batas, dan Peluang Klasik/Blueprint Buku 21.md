@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan teorema batas Poisson</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kejadian jarang banyak percobaan sampai memeriksa parameter hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan teorema batas Poisson. Subbab A-F menyusun dari kejadian jarang banyak percobaan sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Kejadian jarang banyak percobaan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Pernyataan teorema batas Poisson</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari syarat dan bentuk sampai memeriksa parameter hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pernyataan teorema batas Poisson. Subbab A-E menyusun dari syarat dan bentuk sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Syarat dan bentuk</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Ketepatan hampiran Poisson</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menyusun konvolusi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ketepatan hampiran Poisson. Subbab A-E menyusun dari contoh pembanding sampai latihan menyusun konvolusi.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Gagasan konvolusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sebaran jumlah peubah bebas sampai memeriksa parameter hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan konvolusi. Subbab A-F menyusun dari sebaran jumlah peubah bebas sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Sebaran jumlah peubah bebas</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Konvolusi dua sebaran diskrit</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa parameter hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: konvolusi dua sebaran diskrit. Subbab A-E menyusun dari contoh kasus sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Konvolusi sebaran binomial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun konvolusi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: konvolusi sebaran binomial. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun konvolusi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Konvolusi sebaran Poisson</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa parameter hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: konvolusi sebaran Poisson. Subbab A-F menyusun dari contoh kasus sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Konvolusi sebaran kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa parameter hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: konvolusi sebaran kontinu. Subbab A-E menyusun dari contoh kasus sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Jumlah peubah seragam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun konvolusi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jumlah peubah seragam. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun konvolusi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Jumlah peubah eksponensial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa parameter hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jumlah peubah eksponensial. Subbab A-F menyusun dari contoh kasus sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel hasil konvolusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sebaran asal sampai memeriksa parameter hasil, dengan penekanan pada kolom sebaran jumlah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel hasil konvolusi. Subbab A-E menyusun dari kolom sebaran asal sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Kolom sebaran asal</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum konvolusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah batas integrasi sampai mencatat hasil, dengan penekanan pada lupa syarat bebas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum konvolusi. Subbab A-E menyusun dari salah batas integrasi sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah batas integrasi</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan batas Poisson</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kecelakaan sampai memeriksa parameter hasil, dengan penekanan pada soal salah cetak.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan batas Poisson. Subbab A-F menyusun dari soal kecelakaan sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Soal kecelakaan</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan konvolusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua Poisson sampai memeriksa parameter hasil, dengan penekanan pada soal dua seragam.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan konvolusi. Subbab A-E menyusun dari soal dua Poisson sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Soal dua Poisson</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita jumlah klaim kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghampiri.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita jumlah klaim kecil. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir parameter hasil jumlah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa parameter hasil, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir parameter hasil jumlah. Subbab A-F menyusun dari contoh pembanding sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Konvolusi dan fungsi pembangkit</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa parameter hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: konvolusi dan fungsi pembangkit. Subbab A-E menyusun dari contoh pembanding sampai memeriksa parameter hasil.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus jumlah kerusakan dua lini</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus jumlah kerusakan dua lini. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

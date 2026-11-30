@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan komputasi statistika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari perhitungan berulang untuk menjawab pertanyaan sampai memeriksa hasil ulangan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan komputasi statistika. Subbab A-F menyusun dari perhitungan berulang untuk menjawab pertanyaan sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Perhitungan berulang untuk menjawab pertanyaan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Simulasi untuk memeriksa sebaran sampel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: simulasi untuk memeriksa sebaran sampel. Subbab A-E menyusun dari contoh kasus sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Simulasi untuk memeriksa pengaruh ukuran contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menjalankan simulasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: simulasi untuk memeriksa pengaruh ukuran contoh. Subbab A-E menyusun dari contoh kasus sampai latihan menjalankan simulasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Simulasi daya uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: simulasi daya uji. Subbab A-F menyusun dari contoh kasus sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Simulasi untuk memeriksa kesahihan model</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: simulasi untuk memeriksa kesahihan model. Subbab A-E menyusun dari contoh kasus sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Peragaan teorema batas melalui simulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menjalankan simulasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peragaan teorema batas melalui simulasi. Subbab A-E menyusun dari contoh kasus sampai latihan menjalankan simulasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Peragaan kekeliruan penalaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peragaan kekeliruan penalaran. Subbab A-F menyusun dari contoh kasus sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Perangkat bantu hitung statistika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: perangkat bantu hitung statistika. Subbab A-E menyusun dari contoh kasus sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Menata data agar siap diolah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menjalankan simulasi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menata data agar siap diolah. Subbab A-E menyusun dari contoh kasus sampai latihan menjalankan simulasi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Memeriksa hasil perangkat bantu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memeriksa hasil perangkat bantu. Subbab A-F menyusun dari contoh kasus sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel pekerjaan dan alat bantu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom pekerjaan sampai memeriksa hasil ulangan, dengan penekanan pada kolom alat yang sesuai.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel pekerjaan dan alat bantu. Subbab A-E menyusun dari kolom pekerjaan sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Kolom pekerjaan</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum komputasi statistika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai keluaran tanpa memeriksa asumsi sampai mencatat hasil, dengan penekanan pada salah menata data.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum komputasi statistika. Subbab A-E menyusun dari memakai keluaran tanpa memeriksa asumsi sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memakai keluaran tanpa memeriksa asumsi</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan simulasi sebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal rata-rata sampai memeriksa hasil ulangan, dengan penekanan pada soal proporsi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan simulasi sebaran. Subbab A-F menyusun dari soal rata-rata sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Soal rata-rata</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan simulasi daya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal ukuran contoh kecil sampai memeriksa hasil ulangan, dengan penekanan pada soal ukuran contoh besar.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan simulasi daya. Subbab A-E menyusun dari soal ukuran contoh kecil sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Soal ukuran contoh kecil</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita memeriksa hasil hitung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca keluaran sampai mencatat hasil, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita memeriksa hasil hitung. Subbab A-E menyusun dari membaca keluaran sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca keluaran</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir kebutuhan ulangan simulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir kebutuhan ulangan simulasi. Subbab A-F menyusun dari contoh pembanding sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Komputasi dan pengajaran statistika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa hasil ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: komputasi dan pengajaran statistika. Subbab A-E menyusun dari contoh kasus sampai memeriksa hasil ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus simulasi program bantuan sosial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada mensimulasikan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus simulasi program bantuan sosial. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

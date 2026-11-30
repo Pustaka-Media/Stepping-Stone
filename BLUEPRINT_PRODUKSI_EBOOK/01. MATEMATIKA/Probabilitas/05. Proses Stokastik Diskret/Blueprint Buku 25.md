@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan jalan acak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari langkah naik atau turun sampai memeriksa peluang serapan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan jalan acak. Subbab A-F menyusun dari langkah naik atau turun sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Langkah naik atau turun</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Jalan acak simetris</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jalan acak simetris. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Posisi setelah n langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan melangkah acak, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: posisi setelah n langkah. Subbab A-E menyusun dari contoh kasus sampai latihan melangkah acak.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Harapan dan varian posisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan dan varian posisi. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Peluang kembali ke titik awal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang kembali ke titik awal. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Masalah penghancuran penjudi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan melangkah acak, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: masalah penghancuran penjudi. Subbab A-E menyusun dari contoh kasus sampai latihan melangkah acak.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Peluang mencapai batas atas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang mencapai batas atas. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Waktu serapan rata-rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: waktu serapan rata-rata. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Jalan acak dengan batas menyerap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan melangkah acak, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jalan acak dengan batas menyerap. Subbab A-E menyusun dari contoh kasus sampai latihan melangkah acak.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Jalan acak dengan batas memantul</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jalan acak dengan batas memantul. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Fungsi pembangkit pada jalan acak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: fungsi pembangkit pada jalan acak. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum jalan acak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah memasang syarat batas sampai mencatat hasil, dengan penekanan pada lupa peluang tidak simetris.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum jalan acak. Subbab A-E menyusun dari salah memasang syarat batas sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah memasang syarat batas</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan posisi setelah n langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal simetris sampai memeriksa peluang serapan, dengan penekanan pada soal tak simetris.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan posisi setelah n langkah. Subbab A-F menyusun dari soal simetris sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Soal simetris</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan penghancuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua batas sampai memeriksa peluang serapan, dengan penekanan pada soal tiga batas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan penghancuran. Subbab A-E menyusun dari soal dua batas sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Soal dua batas</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita modal pedagang kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca aturan sampai mencatat hasil, dengan penekanan pada menyusun jalan acak.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita modal pedagang kecil. Subbab A-E menyusun dari membaca aturan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca aturan</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang bangkrut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa peluang serapan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang bangkrut. Subbab A-F menyusun dari contoh pembanding sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Jalan acak dan model terapan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang serapan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jalan acak dan model terapan. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang serapan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus permainan lempar koin berhadiah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus permainan lempar koin berhadiah. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

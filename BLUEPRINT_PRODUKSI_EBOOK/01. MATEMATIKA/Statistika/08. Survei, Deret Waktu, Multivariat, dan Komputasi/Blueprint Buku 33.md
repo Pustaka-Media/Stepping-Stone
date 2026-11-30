@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan penarikan contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengambil sebagian untuk mewakili populasi sampai memeriksa galat, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan penarikan contoh. Subbab A-F menyusun dari mengambil sebagian untuk mewakili populasi sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Mengambil sebagian untuk mewakili populasi</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Kerangka contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari daftar satuan populasi sampai memeriksa galat, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kerangka contoh. Subbab A-E menyusun dari daftar satuan populasi sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Daftar satuan populasi</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Penarikan acak sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun kerangka contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penarikan acak sederhana. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun kerangka contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Penarikan sistematis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penarikan sistematis. Subbab A-F menyusun dari contoh kasus sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Penarikan berlapis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penarikan berlapis. Subbab A-E menyusun dari contoh kasus sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Penarikan berkelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun kerangka contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penarikan berkelompok. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun kerangka contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Penduga rasio dan regresi pada survei</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penduga rasio dan regresi pada survei. Subbab A-F menyusun dari contoh kasus sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Galat penarikan dan galat bukan penarikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: galat penarikan dan galat bukan penarikan. Subbab A-E menyusun dari contoh kasus sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Penanganan nonrespons</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun kerangka contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penanganan nonrespons. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun kerangka contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Menentukan besar contoh survei</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menentukan besar contoh survei. Subbab A-F menyusun dari contoh kasus sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel teknik penarikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom teknik sampai memeriksa galat, dengan penekanan pada kolom keadaan pemakaian.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel teknik penarikan. Subbab A-E menyusun dari kolom teknik sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Kolom teknik</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum survei</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kerangka contoh tak lengkap sampai mencatat hasil, dengan penekanan pada pertanyaan menggiring.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum survei. Subbab A-E menyusun dari kerangka contoh tak lengkap sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Kerangka contoh tak lengkap</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan acak sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal populasi kecil sampai memeriksa galat, dengan penekanan pada soal populasi sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan acak sederhana. Subbab A-F menyusun dari soal populasi kecil sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Soal populasi kecil</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan berlapis dan berkelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal berlapis sampai memeriksa galat, dengan penekanan pada soal berkelompok.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan berlapis dan berkelompok. Subbab A-E menyusun dari soal berlapis sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Soal berlapis</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita survei kepuasan warga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca rancangan sampai mencatat hasil, dengan penekanan pada menghitung penduga.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita survei kepuasan warga. Subbab A-E menyusun dari membaca rancangan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca rancangan</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir galat survei</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa galat, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir galat survei. Subbab A-F menyusun dari contoh pembanding sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Survei dan mutu kesimpulan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: survei dan mutu kesimpulan. Subbab A-E menyusun dari contoh kasus sampai memeriksa galat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus survei pasar produk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus survei pasar produk. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

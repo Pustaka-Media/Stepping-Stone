@@ -2,12 +2,12 @@
 
 <h2>Daftar Bab Buku 09</h2>
 
-<p><strong>Batas Cakupan:</strong> distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pengujian yang memakainya menjadi milik rumpun 04.</p>
+<p><strong>Batas Cakupan:</strong> distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan sebaran uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sebaran yang lahir dari contoh sampai memeriksa derajat kebebasan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan sebaran uji. Subbab A-F menyusun dari sebaran yang lahir dari contoh sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Sebaran yang lahir dari contoh</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Asal sebaran t</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nisbah normal dan akar khi-kuadrat sampai memeriksa derajat kebebasan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: asal sebaran t. Subbab A-E menyusun dari nisbah normal dan akar khi-kuadrat sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Nisbah normal dan akar khi-kuadrat</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Sifat sebaran t</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ekor lebih tebal sampai mencatat hasil, dengan penekanan pada menuju normal.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sifat sebaran t. Subbab A-E menyusun dari ekor lebih tebal sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Ekor lebih tebal</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Derajat kebebasan sebaran t</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa derajat kebebasan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: derajat kebebasan sebaran t. Subbab A-F menyusun dari contoh kasus sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Asal sebaran khi-kuadrat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah kuadrat normal baku sampai memeriksa derajat kebebasan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: asal sebaran khi-kuadrat. Subbab A-E menyusun dari jumlah kuadrat normal baku sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Jumlah kuadrat normal baku</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Sifat sebaran khi-kuadrat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kemencengan sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sifat sebaran khi-kuadrat. Subbab A-E menyusun dari kemencengan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Kemencengan</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Asal sebaran F</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nisbah dua khi-kuadrat terbagi sampai memeriksa derajat kebebasan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: asal sebaran F. Subbab A-F menyusun dari nisbah dua khi-kuadrat terbagi sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Nisbah dua khi-kuadrat terbagi</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Sifat sebaran F</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua derajat kebebasan sampai memeriksa derajat kebebasan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sifat sebaran F. Subbab A-E menyusun dari dua derajat kebebasan sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Dua derajat kebebasan</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Hubungan t dan F</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan membaca tabel, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hubungan t dan F. Subbab A-E menyusun dari contoh kasus sampai latihan membaca tabel.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Membaca tabel sebaran uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa derajat kebebasan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membaca tabel sebaran uji. Subbab A-F menyusun dari contoh kasus sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel sebaran uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sebaran sampai memeriksa derajat kebebasan, dengan penekanan pada kolom parameter.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel sebaran uji. Subbab A-E menyusun dari kolom sebaran sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Kolom sebaran</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum sebaran uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah menghitung derajat kebebasan sampai mencatat hasil, dengan penekanan pada memakai tabel dua sisi untuk satu sisi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum sebaran uji. Subbab A-E menyusun dari salah menghitung derajat kebebasan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah menghitung derajat kebebasan</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan sebaran t</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu sisi sampai memeriksa derajat kebebasan, dengan penekanan pada soal dua sisi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan sebaran t. Subbab A-F menyusun dari soal satu sisi sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Soal satu sisi</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan khi-kuadrat dan F</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal khi-kuadrat sampai memeriksa derajat kebebasan, dengan penekanan pada soal F.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan khi-kuadrat dan F. Subbab A-E menyusun dari soal khi-kuadrat sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Soal khi-kuadrat</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita memilih sebaran uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada memilih sebaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita memilih sebaran uji. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir nilai kritis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa derajat kebebasan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir nilai kritis. Subbab A-F menyusun dari contoh pembanding sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Sebaran uji dan ukuran contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa derajat kebebasan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran uji dan ukuran contoh. Subbab A-E menyusun dari contoh kasus sampai memeriksa derajat kebebasan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pembacaan tabel untuk dua kasus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada memilih sebaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus pembacaan tabel untuk dua kasus. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan dua peubah kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pasangan nilai di bidang sampai memeriksa marjinal, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan dua peubah kontinu. Subbab A-F menyusun dari pasangan nilai di bidang sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Pasangan nilai di bidang</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Densitas bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari luas total satu sampai menyimpulkan syarat densitas, dengan penekanan pada contoh hitung luas daerah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: densitas bersama. Subbab A-E menyusun dari luas total satu sampai menyimpulkan syarat densitas.</p>
 
 <details>
 <summary><h3>A. Luas total satu</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Densitas marjinal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengintegralkan satu peubah sampai menyimpulkan marjinal, dengan penekanan pada contoh integralkan arah tegak.</p>
+<p><strong>Catatan:</strong> Inti bab ini: densitas marjinal. Subbab A-E menyusun dari mengintegralkan satu peubah sampai menyimpulkan marjinal.</p>
 
 <details>
 <summary><h3>A. Mengintegralkan satu peubah</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Peubah saling bebas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hasil kali densitas marjinal sampai memeriksa marjinal, dengan penekanan pada contoh uji bebas dua peubah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peubah saling bebas. Subbab A-F menyusun dari hasil kali densitas marjinal sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Hasil kali densitas marjinal</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Densitas bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus pembagian sampai menyimpulkan bentuk bersyarat, dengan penekanan pada contoh rapat bersyarat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: densitas bersyarat. Subbab A-E menyusun dari rumus pembagian sampai menyimpulkan bentuk bersyarat.</p>
 
 <details>
 <summary><h3>A. Rumus pembagian</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Harapan bersyarat kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari definisi lewat integral sampai menyimpulkan harapan, dengan penekanan pada contoh harapan bersyarat garis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan bersyarat kontinu. Subbab A-E menyusun dari definisi lewat integral sampai menyimpulkan harapan.</p>
 
 <details>
 <summary><h3>A. Definisi lewat integral</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Harapan dan varian bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah dan selisih peubah sampai memeriksa marjinal, dengan penekanan pada contoh hitung ragam jumlah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan dan varian bersama. Subbab A-F menyusun dari jumlah dan selisih peubah sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Jumlah dan selisih peubah</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Kovariansi dan korelasi teori</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kovariansi dua peubah kontinu sampai memeriksa marjinal, dengan penekanan pada contoh hitung korelasi teori.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kovariansi dan korelasi teori. Subbab A-E menyusun dari kovariansi dua peubah kontinu sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Kovariansi dua peubah kontinu</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Daerah integrasi bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari batas daerah pada bidang sampai menyimpulkan batas benar, dengan penekanan pada contoh daerah segitiga.</p>
+<p><strong>Catatan:</strong> Inti bab ini: daerah integrasi bersama. Subbab A-E menyusun dari batas daerah pada bidang sampai menyimpulkan batas benar.</p>
 
 <details>
 <summary><h3>A. Batas daerah pada bidang</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Pengantar normal bivariat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk densitas sampai memeriksa marjinal, dengan penekanan pada contoh kurva normal dua peubah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengantar normal bivariat. Subbab A-F menyusun dari bentuk densitas sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Bentuk densitas</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Normal multivariat dan matriks kovariansi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari matriks kovariansi sampai menyimpulkan matriks kovariansi, dengan penekanan pada contoh dua peubah normal.</p>
+<p><strong>Catatan:</strong> Inti bab ini: normal multivariat dan matriks kovariansi. Subbab A-E menyusun dari matriks kovariansi sampai menyimpulkan matriks kovariansi.</p>
 
 <details>
 <summary><h3>A. Matriks kovariansi</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum dua peubah kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah batas integrasi sampai mencatat hasil, dengan penekanan pada lupa memeriksa luas satu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum dua peubah kontinu. Subbab A-E menyusun dari salah batas integrasi sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah batas integrasi</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan densitas bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal persegi sampai memeriksa marjinal, dengan penekanan pada soal segitiga.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan densitas bersama. Subbab A-F menyusun dari soal persegi sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Soal persegi</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan bersyarat kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal bersyarat sederhana sampai memeriksa marjinal, dengan penekanan pada soal harapan bersyarat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan bersyarat kontinu. Subbab A-E menyusun dari soal bersyarat sederhana sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Soal bersyarat sederhana</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita dua komponen seri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun densitas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita dua komponen seri. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh banding dua daerah sampai memeriksa marjinal, dengan penekanan pada menakar luas peluang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang bersama. Subbab A-F menyusun dari contoh banding dua daerah sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Contoh banding dua daerah</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel marjinal dan bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom peubah sampai memeriksa marjinal, dengan penekanan pada kolom densitas marjinal.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel marjinal dan bersyarat. Subbab A-E menyusun dari kolom peubah sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Kolom peubah</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus ketahanan dua bagian alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus ketahanan dua bagian alat. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

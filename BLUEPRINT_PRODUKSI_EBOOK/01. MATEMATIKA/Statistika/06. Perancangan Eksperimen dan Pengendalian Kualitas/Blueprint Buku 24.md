@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan perancangan percobaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan perlakuan secara adil sampai memeriksa pengacakan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan perancangan percobaan. Subbab A-F menyusun dari membandingkan perlakuan secara adil sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Membandingkan perlakuan secara adil</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Faktor dan taraf</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa pengacakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: faktor dan taraf. Subbab A-E menyusun dari contoh kasus sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Unit percobaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun rancangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: unit percobaan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun rancangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Randomisasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa pengacakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: randomisasi. Subbab A-F menyusun dari contoh kasus sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Replikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa pengacakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: replikasi. Subbab A-E menyusun dari contoh kasus sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Rancangan acak lengkap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun rancangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rancangan acak lengkap. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun rancangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Rancangan acak kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa pengacakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rancangan acak kelompok. Subbab A-F menyusun dari contoh kasus sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Rancangan bujur sangkar latin ringkas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa pengacakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rancangan bujur sangkar latin ringkas. Subbab A-E menyusun dari contoh kasus sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Galat percobaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun rancangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: galat percobaan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun rancangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Memilih rancangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa pengacakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih rancangan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel rancangan dan pemakaian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom rancangan sampai memeriksa pengacakan, dengan penekanan pada kolom keadaan pemakaian.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel rancangan dan pemakaian. Subbab A-E menyusun dari kolom rancangan sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Kolom rancangan</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum perancangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengacak setelah melihat hasil sampai mencatat hasil, dengan penekanan pada tidak mengulang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum perancangan. Subbab A-E menyusun dari mengacak setelah melihat hasil sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Mengacak setelah melihat hasil</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan randomisasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua perlakuan sampai memeriksa pengacakan, dengan penekanan pada soal empat perlakuan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan randomisasi. Subbab A-F menyusun dari soal dua perlakuan sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Soal dua perlakuan</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan memilih rancangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kebun sampai memeriksa pengacakan, dengan penekanan pada soal kelas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan memilih rancangan. Subbab A-E menyusun dari soal kebun sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Soal kebun</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita uji dua pupuk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca kebutuhan sampai mencatat hasil, dengan penekanan pada menyusun rancangan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita uji dua pupuk. Subbab A-E menyusun dari membaca kebutuhan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca kebutuhan</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir banyak ulangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa pengacakan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir banyak ulangan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Rancangan dan galat nyata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa pengacakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rancangan dan galat nyata. Subbab A-E menyusun dari contoh kasus sampai memeriksa pengacakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus percobaan empat varietas padi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus percobaan empat varietas padi. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

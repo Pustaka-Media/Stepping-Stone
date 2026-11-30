@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan ANOVA dua faktor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua faktor diuji sekaligus sampai memeriksa interaksi, dengan penekanan pada contoh dua faktor.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan ANOVA dua faktor. Subbab A-F menyusun dari dua faktor diuji sekaligus sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Dua faktor diuji sekaligus</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Efek utama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai memeriksa interaksi, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: efek utama. Subbab A-E menyusun dari contoh dua faktor sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Efek interaksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai latihan menyusun dua faktor, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: efek interaksi. Subbab A-E menyusun dari contoh dua faktor sampai latihan menyusun dua faktor.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Membaca interaksi pada grafik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai memeriksa interaksi, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membaca interaksi pada grafik. Subbab A-F menyusun dari contoh dua faktor sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Menghitung jumlah kuadrat dua faktor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai memeriksa interaksi, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung jumlah kuadrat dua faktor. Subbab A-E menyusun dari contoh dua faktor sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Derajat kebebasan faktorial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai latihan menyusun dua faktor, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: derajat kebebasan faktorial. Subbab A-E menyusun dari contoh dua faktor sampai latihan menyusun dua faktor.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Uji F untuk tiap sumber</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai memeriksa interaksi, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji F untuk tiap sumber. Subbab A-F menyusun dari contoh dua faktor sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Tabel ANOVA dua faktor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai memeriksa interaksi, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel ANOVA dua faktor. Subbab A-E menyusun dari contoh dua faktor sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Tafsiran interaksi yang berarti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai latihan menyusun dua faktor, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran interaksi yang berarti. Subbab A-E menyusun dari contoh dua faktor sampai latihan menyusun dua faktor.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tindak lanjut pada interaksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai memeriksa interaksi, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tindak lanjut pada interaksi. Subbab A-F menyusun dari contoh dua faktor sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel efek dan interaksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sumber sampai memeriksa interaksi, dengan penekanan pada kolom uji dan tafsiran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel efek dan interaksi. Subbab A-E menyusun dari kolom sumber sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Kolom sumber</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum faktorial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menafsirkan efek utama saat interaksi kuat sampai mencatat sel rata-rata, dengan penekanan pada salah derajat kebebasan interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum faktorial. Subbab A-E menyusun dari menafsirkan efek utama saat interaksi kuat sampai mencatat sel rata-rata.</p>
 
 <details>
 <summary><h3>A. Menafsirkan efek utama saat interaksi kuat</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dua kali dua</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa interaksi, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua kali dua. Subbab A-F menyusun dari soal sederhana sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan dua kali tiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa interaksi, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua kali tiga. Subbab A-E menyusun dari soal sederhana sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita dua jenis pupuk dan dua varietas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat sel rata-rata, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita dua jenis pupuk dan dua varietas. Subbab A-E menyusun dari membaca data sampai mencatat sel rata-rata.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir efek interaksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua susunan sel sampai memeriksa interaksi, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir efek interaksi. Subbab A-F menyusun dari contoh dua susunan sel sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua susunan sel</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Faktorial dan keputusan budidaya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua faktor sampai memeriksa interaksi, dengan penekanan pada memeriksa efek interaksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: faktorial dan keputusan budidaya. Subbab A-E menyusun dari contoh dua faktor sampai memeriksa interaksi.</p>
 
 <details>
 <summary><h3>A. Contoh dua faktor</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus dua suhu dan dua lama proses</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat sel rata-rata, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus dua suhu dan dua lama proses. Subbab A-E menyusun dari membaca data sampai mencatat sel rata-rata.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

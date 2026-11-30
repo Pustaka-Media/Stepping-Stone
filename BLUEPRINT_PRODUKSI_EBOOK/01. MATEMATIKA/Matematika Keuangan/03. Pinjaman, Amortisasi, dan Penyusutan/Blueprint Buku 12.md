@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan dana pelunasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menabung untuk melunasi utang sampai memeriksa beban tahunan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan dana pelunasan. Subbab A-F menyusun dari menabung untuk melunasi utang sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Menabung untuk melunasi utang</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Setoran dana pelunasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari besar setoran berkala sampai memeriksa beban tahunan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: setoran dana pelunasan. Subbab A-E menyusun dari besar setoran berkala sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Besar setoran berkala</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Perbandingan dengan amortisasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menyusun dana, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: perbandingan dengan amortisasi. Subbab A-E menyusun dari contoh pembanding sampai latihan menyusun dana.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Dana pelunasan dengan tingkat berbeda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa beban tahunan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: dana pelunasan dengan tingkat berbeda. Subbab A-F menyusun dari contoh kasus sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Gagasan penyusutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nilai aset menurun karena pemakaian sampai memeriksa beban tahunan, dengan penekanan pada contoh mesin.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan penyusutan. Subbab A-E menyusun dari nilai aset menurun karena pemakaian sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Nilai aset menurun karena pemakaian</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Metode garis lurus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari beban sama tiap tahun sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: metode garis lurus. Subbab A-E menyusun dari beban sama tiap tahun sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Beban sama tiap tahun</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Metode saldo menurun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa beban tahunan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: metode saldo menurun. Subbab A-F menyusun dari contoh kasus sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Metode jumlah angka tahun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa beban tahunan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: metode jumlah angka tahun. Subbab A-E menyusun dari contoh kasus sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Perbandingan metode penyusutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menyusun dana, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: perbandingan metode penyusutan. Subbab A-E menyusun dari contoh pembanding sampai latihan menyusun dana.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Nilai buku dan nilai sisa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa beban tahunan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: nilai buku dan nilai sisa. Subbab A-F menyusun dari contoh kasus sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel penyusutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom tahun sampai memeriksa beban tahunan, dengan penekanan pada kolom beban.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel penyusutan. Subbab A-E menyusun dari kolom tahun sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Kolom tahun</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum penyusutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lupa nilai sisa sampai mencatat hasil, dengan penekanan pada salah tarif penurunan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum penyusutan. Subbab A-E menyusun dari lupa nilai sisa sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Lupa nilai sisa</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dana pelunasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal setoran sampai memeriksa beban tahunan, dengan penekanan pada soal saldo dana.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dana pelunasan. Subbab A-F menyusun dari soal setoran sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Soal setoran</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan penyusutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal garis lurus sampai memeriksa beban tahunan, dengan penekanan pada soal saldo menurun.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan penyusutan. Subbab A-E menyusun dari soal garis lurus sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Soal garis lurus</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita pembelian mesin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data mesin sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita pembelian mesin. Subbab A-E menyusun dari membaca data mesin sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data mesin</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir beban penyusutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa beban tahunan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir beban penyusutan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan dana dan penyusutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa beban tahunan, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan dana dan penyusutan. Subbab A-E menyusun dari membaca soal sampai memeriksa beban tahunan.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus penggantian alat produksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus penggantian alat produksi. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

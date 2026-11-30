@@ -592,30 +592,30 @@
      [
       "sebaran normal dan baku",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
-       "memeriksa parameternya"
+       "bentuk lonceng dan parameternya",
+       "contoh data ukur normal",
+       "memeriksa luas daerah normal",
+       "menyimpulkan bentuk sebaran normal",
+       "mencatat nilai tabel z"
       ]
      ],
      [
       "menghitung peluang normal",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
-       "latihan memakai tabel sebaran"
+       "membakukan nilai ke z",
+       "contoh hitung peluang normal",
+       "memeriksa luas di bawah z",
+       "menyimpulkan peluang normal",
+       "mencatat nilai tabel"
       ]
      ],
      [
       "sebaran eksponensial untuk waktu tunggu",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
+       "laju dan rata-rata waktu tunggu",
+       "contoh waktu tunggu layanan",
+       "memeriksa sifat tanpa ingatan",
+       "menyimpulkan waktu tunggu",
        "latihan memakai tabel sebaran",
        "memeriksa parameternya"
       ]
@@ -623,30 +623,30 @@
      [
       "sebaran gamma untuk jumlah waktu",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
+       "bentuk dan parameter gamma",
+       "contoh jumlah waktu beberapa kejadian",
+       "memeriksa puncak gamma",
+       "menyimpulkan bentuk gamma",
        "memeriksa parameternya"
       ]
      ],
      [
       "sebaran beta untuk proporsi",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
-       "latihan memakai tabel sebaran"
+       "bentuk beta pada selang nol satu",
+       "contoh proporsi terbatas",
+       "memeriksa kelenturan bentuk beta",
+       "menyimpulkan bentuk beta",
+       "mencatat nilai tabel"
       ]
      ],
      [
       "sebaran seragam sebagai pembanding",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
+       "bentuk datar seragam",
+       "contoh pembanding seragam",
+       "memeriksa luas persegi",
+       "menyimpulkan batas seragam",
        "latihan memakai tabel sebaran",
        "memeriksa parameternya"
       ]
@@ -654,21 +654,21 @@
      [
       "memeriksa kesesuaian sebaran pada data",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
+       "langkah memeriksa kesesuaian",
+       "contoh plot kesesuaian",
+       "memeriksa simpangan kesesuaian",
+       "menyimpulkan kesesuaian",
        "memeriksa parameternya"
       ]
      ],
      [
       "transformasi menuju bentuk normal",
       [
-       "contoh data ukur",
-       "memeriksa luas daerah",
-       "menyimpulkan bentuk sebaran",
-       "mencatat nilai tabel",
-       "latihan memakai tabel sebaran"
+       "transformasi akar dan logaritma",
+       "contoh data dimiringkan",
+       "memeriksa kemiringan setelah transformasi",
+       "menyimpulkan transformasi terpilih",
+       "mencatat nilai tabel"
       ]
      ],
      [
@@ -959,7 +959,7 @@
     "aproksimasi distribusi sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.",
     "distribusi diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.",
     "distribusi kontinu — normal, eksponensial, gamma, dan beta — beserta sifat serta pemakaiannya pada data. Kalkulus penyusun densitas menjadi milik cabang Calculus, teori densitas umum menjadi milik cabang Probabilitas, distribusi uji sampel menjadi milik Buku 09.",
-    "distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pengujian yang memakainya menjadi milik rumpun 04."
+    "distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25."
    ]
   }
  }

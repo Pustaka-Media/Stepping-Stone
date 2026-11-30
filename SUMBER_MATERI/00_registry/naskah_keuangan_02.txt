@@ -49,7 +49,7 @@ BAB=gabungan di muka dan ditunda | membaca soal ~ menyesuaikan ~ menghitung ~ me
 BAB=kajian kasus kontrak sewa ruko | membaca kontrak ~ menghitung ~ membandingkan ~ menyimpulkan
 
 BUKU=Anuitas Bertumbuh, Anuitas Variabel, dan Perpetuitas
-BATAS=anuitas bertumbuh dan variabel — peningkatan aritmetika serta geometrika, dan perpetuitas (anuitas kekal); anuitas level menjadi milik Buku 06, penurunan formula perpetuitas melalui limit menjadi milik cabang Calculus Buku 29–34, anuitas kekal pada polis asuransi menjadi milik Buku 13.
+BATAS=anuitas bertumbuh dan variabel — peningkatan aritmetika serta geometrika, dan perpetuitas (anuitas kekal); anuitas level menjadi milik Buku 06, penurunan formula perpetuitas melalui limit menjadi milik cabang Calculus Buku 29–31, anuitas kekal pada polis asuransi menjadi milik Buku 13.
 TPL=latihan menyusun arus bertumbuh ~ memeriksa tingkat pertumbuhan ~ mencatat hasil
 BAB=anuitas bertumbuh | pembayaran naik dengan laju tetap ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=nilai sekarang anuitas bertumbuh | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil

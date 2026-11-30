@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan selang kepercayaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rentang nilai yang masuk akal sampai memeriksa taraf, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan selang kepercayaan. Subbab A-F menyusun dari rentang nilai yang masuk akal sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Rentang nilai yang masuk akal</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Tafsiran taraf kepercayaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti jangka panjang sampai memeriksa taraf, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran taraf kepercayaan. Subbab A-E menyusun dari arti jangka panjang sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Arti jangka panjang</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Salah tafsir selang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari peluang parameter berada di selang tertentu sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: salah tafsir selang. Subbab A-E menyusun dari peluang parameter berada di selang tertentu sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Peluang parameter berada di selang tertentu</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Selang kepercayaan rata-rata dengan varian diketahui</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa taraf, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang kepercayaan rata-rata dengan varian diketahui. Subbab A-F menyusun dari contoh kasus sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Selang kepercayaan rata-rata dengan varian tak diketahui</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa taraf, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang kepercayaan rata-rata dengan varian tak diketahui. Subbab A-E menyusun dari contoh kasus sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Pengaruh taraf kepercayaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun selang, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengaruh taraf kepercayaan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun selang.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Pengaruh ukuran contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa taraf, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengaruh ukuran contoh. Subbab A-F menyusun dari contoh kasus sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Menentukan ukuran contoh yang perlu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa taraf, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menentukan ukuran contoh yang perlu. Subbab A-E menyusun dari contoh kasus sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Selang kepercayaan satu sisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun selang, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang kepercayaan satu sisi. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun selang.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Hubungan selang dan uji hipotesis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa taraf, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hubungan selang dan uji hipotesis. Subbab A-F menyusun dari contoh kasus sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel langkah penyusunan selang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom langkah sampai memeriksa taraf, dengan penekanan pada kolom hasil antara.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel langkah penyusunan selang. Subbab A-E menyusun dari kolom langkah sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Kolom langkah</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum selang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyebut peluang parameter di dalam selang sampai mencatat hasil, dengan penekanan pada lupa membagi dua taraf.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum selang. Subbab A-E menyusun dari menyebut peluang parameter di dalam selang sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menyebut peluang parameter di dalam selang</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan selang rata-rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal varian diketahui sampai memeriksa taraf, dengan penekanan pada soal varian tak diketahui.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan selang rata-rata. Subbab A-F menyusun dari soal varian diketahui sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Soal varian diketahui</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan ukuran contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu sisi sampai memeriksa taraf, dengan penekanan pada soal dua sisi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan ukuran contoh. Subbab A-E menyusun dari soal satu sisi sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Soal satu sisi</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita selang berat produk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun selang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita selang berat produk. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir lebar selang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa taraf, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir lebar selang. Subbab A-F menyusun dari contoh pembanding sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Selang dan keputusan mutu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa taraf, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: selang dan keputusan mutu. Subbab A-E menyusun dari contoh kasus sampai memeriksa taraf.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus selang konsumsi listrik rumah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus selang konsumsi listrik rumah. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

@@ -5,7 +5,7 @@ CABANG=Matematika Keuangan
 RUMPUN=01. Nilai Waktu Uang dan Tingkat Bunga
 
 BUKU=Fondasi Nilai Waktu Uang: Nilai Sekarang dan Nilai Akhir
-BATAS=nilai waktu uang — nilai sekarang, nilai akhir, dan fungsi akumulasi beserta persamaan nilai sebagai pengantar; konversi tingkat rinci menjadi milik Buku 03, diskon serta daya bunga menjadi milik Buku 04, inflasi dan determinan tingkat menjadi milik Buku 05, persen serta rasio dasar menjadi milik cabang Aritmatika Buku 18–25, penurunan limit menjadi milik cabang Calculus Buku 29–34.
+BATAS=nilai waktu uang — nilai sekarang, nilai akhir, dan fungsi akumulasi beserta persamaan nilai sebagai pengantar; konversi tingkat rinci menjadi milik Buku 03, diskon serta daya bunga menjadi milik Buku 04, inflasi dan determinan tingkat menjadi milik Buku 05, persen serta rasio dasar menjadi milik cabang Aritmatika Buku 18–25, penurunan limit menjadi milik cabang Calculus Buku 29–31.
 TPL=latihan memindahkan nilai ~ memeriksa titik waktu ~ mencatat hasil hitung
 BAB=gagasan nilai waktu uang | uang kini lebih bernilai ~ alasan preferensi waktu ~ contoh dua tawaran ~ memeriksa hasil
 BAB=diagram waktu arus kas | menggambar garis waktu ~ menandai arus masuk dan keluar ~ contoh tiga periode ~ memeriksa gambar
@@ -49,7 +49,7 @@ BAB=gabungan bunga dan diskonto | membaca soal ~ memilih rumus ~ menghitung ~ me
 BAB=kajian kasus diskonto wesel dagang | membaca wesel ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Bunga Majemuk dan Konversi Tingkat Bunga
-BATAS=bunga majemuk — rumus dasar, manipulasi, dan konversi antara tingkat nominal, efektif, serta konversibel m-kali per tahun; diskon dan daya bunga menjadi milik Buku 04, anuitas beserta turunan deret geometri finansialnya menjadi milik Buku 06–08, inflasi serta suku bunga real menjadi milik Buku 05, konvergensi deret menjadi milik cabang Calculus Buku 29–34.
+BATAS=bunga majemuk — rumus dasar, manipulasi, dan konversi antara tingkat nominal, efektif, serta konversibel m-kali per tahun; diskon dan daya bunga menjadi milik Buku 04, anuitas beserta turunan deret geometri finansialnya menjadi milik Buku 06–08, inflasi serta suku bunga real menjadi milik Buku 05, konvergensi deret menjadi milik cabang Calculus Buku 29–31.
 TPL=latihan memajemukkan saldo ~ memeriksa frekuensi ~ mencatat hasil
 BAB=gagasan bunga majemuk | bunga menghasilkan bunga ~ perbedaan dengan bunga tunggal ~ contoh dua periode ~ memeriksa hasil
 BAB=nilai akhir bunga majemuk | rumus pemajemukan ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -71,7 +71,7 @@ BAB=gabungan konversi dan nilai waktu | membaca soal ~ mengonversi ~ menghitung 
 BAB=kajian kasus tabungan berjangka bank | membaca brosur ~ menghitung efektif ~ membandingkan ~ menyimpulkan
 
 BUKU=Tingkat Diskon, Diskon Tunai, dan Force of Interest
-BATAS=tingkat diskon, diskon tunai, dan daya bunga (force of interest) beserta konversinya; bunga majemuk diskrit menjadi milik Buku 03, pembayaran berkali-kali serta kontinu pada anuitas menjadi milik Buku 06, penurunan formula perpetuitas melalui limit menjadi milik cabang Calculus Buku 29–34.
+BATAS=tingkat diskon, diskon tunai, dan daya bunga (force of interest) beserta konversinya; bunga majemuk diskrit menjadi milik Buku 03, pembayaran berkali-kali serta kontinu pada anuitas menjadi milik Buku 06, penurunan formula perpetuitas melalui limit menjadi milik cabang Calculus Buku 29–31.
 TPL=latihan mengubah tingkat ~ memeriksa arah akumulasi ~ mencatat hasil
 BAB=gagasan tingkat diskon | diskonto dibayar di muka ~ hubungan dengan tingkat bunga ~ contoh kasus ~ memeriksa hasil
 BAB=diskon majemuk | faktor diskonto berpangkat ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan

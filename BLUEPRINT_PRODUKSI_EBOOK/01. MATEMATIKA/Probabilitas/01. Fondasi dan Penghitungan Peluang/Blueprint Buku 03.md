@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan inklusi-eksklusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menghindari penghitungan ganda sampai memeriksa irisan, dengan penekanan pada contoh dua himpunan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan inklusi-eksklusi. Subbab A-F menyusun dari menghindari penghitungan ganda sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Menghindari penghitungan ganda</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Gabungan dua peristiwa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus dasar sampai memeriksa irisan, dengan penekanan pada contoh kartu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan dua peristiwa. Subbab A-E menyusun dari rumus dasar sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Rumus dasar</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Gabungan tiga peristiwa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tiga suku irisan sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan tiga peristiwa. Subbab A-E menyusun dari tiga suku irisan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Tiga suku irisan</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Gabungan banyak peristiwa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pola tanda berganti sampai memeriksa irisan, dengan penekanan pada contoh empat himpunan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan banyak peristiwa. Subbab A-F menyusun dari pola tanda berganti sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Pola tanda berganti</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Peluang komplemen gabungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung yang tidak terjadi sampai memeriksa irisan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang komplemen gabungan. Subbab A-E menyusun dari menghitung yang tidak terjadi sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Menghitung yang tidak terjadi</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Peluang "paling sedikit satu"</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun gabungan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang "paling sedikit satu". Subbab A-E menyusun dari contoh kasus sampai latihan menyusun gabungan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Peristiwa majemuk dengan syarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa irisan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peristiwa majemuk dengan syarat. Subbab A-F menyusun dari contoh kasus sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Penempatan tanpa titik tetap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh surat salah amplop sampai memeriksa irisan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penempatan tanpa titik tetap. Subbab A-E menyusun dari contoh surat salah amplop sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Contoh surat salah amplop</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Peluang pada pengambilan berurutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun gabungan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang pada pengambilan berurutan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun gabungan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Membandingkan cara langsung dan komplemen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa irisan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membandingkan cara langsung dan komplemen. Subbab A-F menyusun dari contoh pembanding sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel irisan peristiwa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom irisan sampai memeriksa irisan, dengan penekanan pada kolom besar himpunan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel irisan peristiwa. Subbab A-E menyusun dari kolom irisan sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Kolom irisan</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum inklusi-eksklusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lupa mengurangi irisan sampai mencatat hasil, dengan penekanan pada salah tanda suku.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum inklusi-eksklusi. Subbab A-E menyusun dari lupa mengurangi irisan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Lupa mengurangi irisan</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dua peristiwa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dadu sampai memeriksa irisan, dengan penekanan pada soal kartu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua peristiwa. Subbab A-F menyusun dari soal dadu sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Soal dadu</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan tiga peristiwa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kuesioner sampai memeriksa irisan, dengan penekanan pada soal pendaftaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan tiga peristiwa. Subbab A-E menyusun dari soal kuesioner sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Soal kuesioner</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita survei minat siswa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data survei sampai mencatat hasil, dengan penekanan pada menyusun himpunan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita survei minat siswa. Subbab A-E menyusun dari membaca data survei sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data survei</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir besar irisan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa irisan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir besar irisan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Inklusi-eksklusi dan tabel kontingensi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa irisan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: inklusi-eksklusi dan tabel kontingensi. Subbab A-E menyusun dari contoh pembanding sampai memeriksa irisan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus peluang minimal satu kerusakan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus peluang minimal satu kerusakan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

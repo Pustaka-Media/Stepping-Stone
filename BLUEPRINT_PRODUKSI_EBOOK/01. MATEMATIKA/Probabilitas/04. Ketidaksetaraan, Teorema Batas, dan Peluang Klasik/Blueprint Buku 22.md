@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan peluang geometris</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hasil berupa titik di daerah sampai memeriksa ruang sampel, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan peluang geometris. Subbab A-F menyusun dari hasil berupa titik di daerah sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Hasil berupa titik di daerah</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Peluang sebagai nisbah luas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ruang sampel, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang sebagai nisbah luas. Subbab A-E menyusun dari contoh kasus sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Peluang pada ruas garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghitung luas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang pada ruas garis. Subbab A-E menyusun dari contoh kasus sampai latihan menghitung luas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Paradoks Bertrand</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tiga cara memilih tali sampai memeriksa ruang sampel, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: paradoks Bertrand. Subbab A-F menyusun dari tiga cara memilih tali sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Tiga cara memilih tali</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Ketergantungan pada cara memilih</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ruang sampel, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ketergantungan pada cara memilih. Subbab A-E menyusun dari contoh pembanding sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Eksperimen berulang tak berhingga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghitung luas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: eksperimen berulang tak berhingga. Subbab A-E menyusun dari contoh kasus sampai latihan menghitung luas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Peluang menunggu dalam selang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ruang sampel, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang menunggu dalam selang. Subbab A-F menyusun dari contoh kasus sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Pertemuan dua orang acak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ruang sampel, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pertemuan dua orang acak. Subbab A-E menyusun dari contoh kasus sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Peluang pada daerah berbentuk khusus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghitung luas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang pada daerah berbentuk khusus. Subbab A-E menyusun dari contoh kasus sampai latihan menghitung luas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Himpunan berukuran nol</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ruang sampel, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: himpunan berukuran nol. Subbab A-F menyusun dari contoh kasus sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel daerah dan peluang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom peristiwa sampai memeriksa ruang sampel, dengan penekanan pada kolom daerah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel daerah dan peluang. Subbab A-E menyusun dari kolom peristiwa sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Kolom peristiwa</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum peluang geometris</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah menetapkan ruang sampel sampai mencatat hasil, dengan penekanan pada mengabaikan ukuran daerah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum peluang geometris. Subbab A-E menyusun dari salah menetapkan ruang sampel sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah menetapkan ruang sampel</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan peluang pada ruas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua titik sampai memeriksa ruang sampel, dengan penekanan pada soal tiga titik.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan peluang pada ruas. Subbab A-F menyusun dari soal dua titik sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Soal dua titik</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan peluang pada bidang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal persegi sampai memeriksa ruang sampel, dengan penekanan pada soal lingkaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan peluang pada bidang. Subbab A-E menyusun dari soal persegi sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Soal persegi</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita waktu tunggu bus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca aturan sampai mencatat hasil, dengan penekanan pada menyusun daerah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita waktu tunggu bus. Subbab A-E menyusun dari membaca aturan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca aturan</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang bertemu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ruang sampel, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang bertemu. Subbab A-F menyusun dari contoh pembanding sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Geometris dan simulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ruang sampel, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: geometris dan simulasi. Subbab A-E menyusun dari contoh kasus sampai memeriksa ruang sampel.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus jarak dua titik acak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus jarak dua titik acak. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

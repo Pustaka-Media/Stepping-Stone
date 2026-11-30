@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan sebaran sampel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari statistik berubah antar contoh sampai memeriksa galat baku, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan sebaran sampel. Subbab A-F menyusun dari statistik berubah antar contoh sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Statistik berubah antar contoh</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Statistik sebagai peubah acak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat baku, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: statistik sebagai peubah acak. Subbab A-E menyusun dari contoh kasus sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Sebaran rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menurunkan sebaran contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran rata-rata contoh. Subbab A-E menyusun dari contoh kasus sampai latihan menurunkan sebaran contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Harapan dan varian rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat baku, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan dan varian rata-rata contoh. Subbab A-F menyusun dari contoh kasus sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Galat baku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat baku, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: galat baku. Subbab A-E menyusun dari contoh kasus sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Sebaran proporsi contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menurunkan sebaran contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran proporsi contoh. Subbab A-E menyusun dari contoh kasus sampai latihan menurunkan sebaran contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Sebaran varians contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat baku, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran varians contoh. Subbab A-F menyusun dari contoh kasus sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Pengaruh ukuran contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat baku, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengaruh ukuran contoh. Subbab A-E menyusun dari contoh kasus sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Penarikan dengan dan tanpa pengembalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menurunkan sebaran contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penarikan dengan dan tanpa pengembalian. Subbab A-E menyusun dari contoh kasus sampai latihan menurunkan sebaran contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Sebaran statistik lain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat baku, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran statistik lain. Subbab A-F menyusun dari contoh kasus sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel sebaran statistik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom statistik sampai memeriksa galat baku, dengan penekanan pada kolom harapan dan galat baku.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel sebaran statistik. Subbab A-E menyusun dari kolom statistik sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Kolom statistik</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum sebaran sampel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencampur simpangan baku data dan galat baku sampai mencatat hasil, dengan penekanan pada lupa membagi akar ukuran contoh.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum sebaran sampel. Subbab A-E menyusun dari mencampur simpangan baku data dan galat baku sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Mencampur simpangan baku data dan galat baku</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal contoh kecil sampai memeriksa galat baku, dengan penekanan pada soal contoh besar.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan rata-rata contoh. Subbab A-F menyusun dari soal contoh kecil sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Soal contoh kecil</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan proporsi contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa galat baku, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan proporsi contoh. Subbab A-E menyusun dari soal sederhana sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita rata-rata berat kemasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menurunkan sebaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita rata-rata berat kemasan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir ketelitian penarikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa galat baku, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir ketelitian penarikan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Sebaran sampel dan rancangan survei</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa galat baku, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran sampel dan rancangan survei. Subbab A-E menyusun dari contoh kasus sampai memeriksa galat baku.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pengendalian mutu contoh barang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus pengendalian mutu contoh barang. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

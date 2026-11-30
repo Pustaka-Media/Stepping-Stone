@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan statistik urutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari data terurut dari contoh acak sampai memeriksa kumulatif, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan statistik urutan. Subbab A-F menyusun dari data terurut dari contoh acak sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Data terurut dari contoh acak</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Sebaran nilai minimum</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pendekatan lewat kumulatif sampai memeriksa kumulatif, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran nilai minimum. Subbab A-E menyusun dari pendekatan lewat kumulatif sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Pendekatan lewat kumulatif</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Sebaran nilai maksimum</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun sebaran urutan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran nilai maksimum. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun sebaran urutan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Sebaran urutan ke-k</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kumulatif, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran urutan ke-k. Subbab A-F menyusun dari contoh kasus sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Densitas statistik urutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kumulatif, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: densitas statistik urutan. Subbab A-E menyusun dari contoh kasus sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Harapan statistik urutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun sebaran urutan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan statistik urutan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun sebaran urutan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Statistik urutan pada sebaran seragam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kumulatif, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: statistik urutan pada sebaran seragam. Subbab A-F menyusun dari contoh kasus sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Statistik urutan pada sebaran eksponensial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kumulatif, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: statistik urutan pada sebaran eksponensial. Subbab A-E menyusun dari contoh kasus sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Rentang contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun sebaran urutan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rentang contoh. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun sebaran urutan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Median contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kumulatif, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: median contoh. Subbab A-F menyusun dari contoh kasus sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Urutan bersama dua statistik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kumulatif, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: urutan bersama dua statistik. Subbab A-E menyusun dari contoh kasus sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum statistik urutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tertukar min dan maks sampai mencatat hasil, dengan penekanan pada salah pangkat kumulatif.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum statistik urutan. Subbab A-E menyusun dari tertukar min dan maks sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Tertukar min dan maks</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan minimum dan maksimum</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal seragam sampai memeriksa kumulatif, dengan penekanan pada soal eksponensial.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan minimum dan maksimum. Subbab A-F menyusun dari soal seragam sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Soal seragam</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan urutan ke-k</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal urutan kedua dari tiga sampai memeriksa kumulatif, dengan penekanan pada soal urutan ketiga dari lima.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan urutan ke-k. Subbab A-E menyusun dari soal urutan kedua dari tiga sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Soal urutan kedua dari tiga</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita umur komponen terpendek</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun sebaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita umur komponen terpendek. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir umur terpendek</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa kumulatif, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir umur terpendek. Subbab A-F menyusun dari contoh pembanding sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel sebaran urutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom urutan sampai memeriksa kumulatif, dengan penekanan pada kolom bentuk sebaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel sebaran urutan. Subbab A-E menyusun dari kolom urutan sampai memeriksa kumulatif.</p>
 
 <details>
 <summary><h3>A. Kolom urutan</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus waktu tunggu terakhir layanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus waktu tunggu terakhir layanan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

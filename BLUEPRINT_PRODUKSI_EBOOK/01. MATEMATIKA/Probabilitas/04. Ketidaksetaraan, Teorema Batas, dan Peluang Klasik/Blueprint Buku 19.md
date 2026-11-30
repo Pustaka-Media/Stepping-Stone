@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan hukum bilangan besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rata-rata menuju harapan sampai memeriksa banyak ulangan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan hukum bilangan besar. Subbab A-F menyusun dari rata-rata menuju harapan sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Rata-rata menuju harapan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Hukum lemah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pernyataan sampai memeriksa banyak ulangan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hukum lemah. Subbab A-E menyusun dari pernyataan sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Pernyataan</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Hukum kuat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pernyataan sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hukum kuat. Subbab A-E menyusun dari pernyataan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Pernyataan</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Perbedaan lemah dan kuat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa banyak ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: perbedaan lemah dan kuat. Subbab A-F menyusun dari contoh pembanding sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Bukti hukum lemah lewat Chebyshev</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa banyak ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bukti hukum lemah lewat Chebyshev. Subbab A-E menyusun dari contoh kasus sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Syarat varian berhingga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa rata-rata contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: syarat varian berhingga. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa rata-rata contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Hukum besar tanpa varian berhingga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa banyak ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hukum besar tanpa varian berhingga. Subbab A-F menyusun dari contoh kasus sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Kekonvergenan rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa banyak ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kekonvergenan rata-rata contoh. Subbab A-E menyusun dari contoh kasus sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Pengaruh banyak pengamatan pada ketelitian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa rata-rata contoh, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengaruh banyak pengamatan pada ketelitian. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa rata-rata contoh.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tafsiran hukum besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa banyak ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran hukum besar. Subbab A-F menyusun dari contoh kasus sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel perbandingan dua hukum</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom hukum sampai memeriksa banyak ulangan, dengan penekanan pada kolom syarat dan kesimpulan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel perbandingan dua hukum. Subbab A-E menyusun dari kolom hukum sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Kolom hukum</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum hukum besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menganggap menjamin hasil pasti sampai mencatat hasil, dengan penekanan pada salah memakai untuk peubah bergantung kuat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum hukum besar. Subbab A-E menyusun dari menganggap menjamin hasil pasti sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menganggap menjamin hasil pasti</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal koin sampai memeriksa banyak ulangan, dengan penekanan pada soal pengukuran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan rata-rata contoh. Subbab A-F menyusun dari soal koin sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Soal koin</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan banyak ulangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal ketelitian sampai memeriksa banyak ulangan, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan banyak ulangan. Subbab A-E menyusun dari soal ketelitian sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Soal ketelitian</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita penaksiran panen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menerapkan hukum.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita penaksiran panen. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir banyak ulangan yang perlu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa banyak ulangan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir banyak ulangan yang perlu. Subbab A-F menyusun dari contoh pembanding sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Hukum besar dan simulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa banyak ulangan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hukum besar dan simulasi. Subbab A-E menyusun dari contoh kasus sampai memeriksa banyak ulangan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pengukuran berulang alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus pengukuran berulang alat. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

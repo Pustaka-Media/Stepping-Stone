@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan uji hipotesis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menduga lalu menguji dugaan sampai memeriksa wilayah kritis, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan uji hipotesis. Subbab A-F menyusun dari menduga lalu menguji dugaan sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Menduga lalu menguji dugaan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Pernyataan hipotesis nol</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pernyataan hipotesis nol. Subbab A-E menyusun dari contoh kasus sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Pernyataan hipotesis alternatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari satu sisi kanan sampai mencatat hasil, dengan penekanan pada satu sisi kiri.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pernyataan hipotesis alternatif. Subbab A-E menyusun dari satu sisi kanan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Satu sisi kanan</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Memilih statistik uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih statistik uji. Subbab A-F menyusun dari contoh kasus sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Sebaran statistik uji di bawah hipotesis nol</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran statistik uji di bawah hipotesis nol. Subbab A-E menyusun dari contoh kasus sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Wilayah kritis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan merumuskan hipotesis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: wilayah kritis. Subbab A-E menyusun dari contoh kasus sampai latihan merumuskan hipotesis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Aturan putusan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: aturan putusan. Subbab A-F menyusun dari contoh kasus sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Langkah pengujian lengkap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: langkah pengujian lengkap. Subbab A-E menyusun dari contoh kasus sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Uji satu sisi dan dua sisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan merumuskan hipotesis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji satu sisi dan dua sisi. Subbab A-E menyusun dari contoh pembanding sampai latihan merumuskan hipotesis.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Memilih sisi berdasarkan pertanyaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih sisi berdasarkan pertanyaan. Subbab A-F menyusun dari contoh kasus sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel langkah pengujian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom langkah sampai memeriksa wilayah kritis, dengan penekanan pada kolom keluaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel langkah pengujian. Subbab A-E menyusun dari kolom langkah sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Kolom langkah</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum perumusan uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hipotesis ditentukan setelah melihat data sampai mencatat hasil, dengan penekanan pada salah memilih sisi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum perumusan uji. Subbab A-E menyusun dari hipotesis ditentukan setelah melihat data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Hipotesis ditentukan setelah melihat data</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan merumuskan hipotesis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal mutu sampai memeriksa wilayah kritis, dengan penekanan pada soal perbandingan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan merumuskan hipotesis. Subbab A-F menyusun dari soal mutu sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Soal mutu</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan wilayah kritis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu sisi sampai memeriksa wilayah kritis, dengan penekanan pada soal dua sisi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan wilayah kritis. Subbab A-E menyusun dari soal satu sisi sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Soal satu sisi</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita dugaan isi kemasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca keluhan sampai mencatat hasil, dengan penekanan pada merumuskan uji.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita dugaan isi kemasan. Subbab A-E menyusun dari membaca keluhan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca keluhan</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir kekuatan bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir kekuatan bukti. Subbab A-F menyusun dari contoh pembanding sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Hipotesis dan keputusan nyata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa wilayah kritis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hipotesis dan keputusan nyata. Subbab A-E menyusun dari contoh kasus sampai memeriksa wilayah kritis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pengujian klaim iklan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menguji.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus pengujian klaim iklan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

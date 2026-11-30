@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan sebaran diskrit sebagai alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari model data cacah dan kejadian langka sampai memeriksa parameternya, dengan penekanan pada contoh data cacah nyata.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan sebaran diskrit sebagai alat. Subbab A-F menyusun dari model data cacah dan kejadian langka sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Model data cacah dan kejadian langka</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Sebaran binomial untuk cacah keberhasilan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari cacah keberhasilan dalam n percobaan sampai memeriksa parameternya, dengan penekanan pada contoh hitung cacat per lot.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran binomial untuk cacah keberhasilan. Subbab A-E menyusun dari cacah keberhasilan dalam n percobaan sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Cacah keberhasilan dalam n percobaan</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Sebaran geometrik untuk waktu tunggu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menunggu keberhasilan pertama sampai mencatat hasil, dengan penekanan pada contoh hitung antrean inspeksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran geometrik untuk waktu tunggu. Subbab A-E menyusun dari menunggu keberhasilan pertama sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menunggu keberhasilan pertama</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Sebaran Poisson untuk kejadian langka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari laju kejadian per satuan waktu sampai memeriksa parameternya, dengan penekanan pada contoh hitung klaim harian.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran Poisson untuk kejadian langka. Subbab A-F menyusun dari laju kejadian per satuan waktu sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Laju kejadian per satuan waktu</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Sebaran hipergeometrik untuk populasi kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pengambilan tanpa pengembalian dari populasi kecil sampai memeriksa parameternya, dengan penekanan pada contoh hitung uji petik gudang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran hipergeometrik untuk populasi kecil. Subbab A-E menyusun dari pengambilan tanpa pengembalian dari populasi kecil sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Pengambilan tanpa pengembalian dari populasi kecil</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Sebaran negatif binomial untuk menunggu beberapa keberhasilan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memilih sebaran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran negatif binomial untuk menunggu beberapa keberhasilan. Subbab A-E menyusun dari contoh kasus sampai latihan memilih sebaran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menaksir peluang dan harapan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari peluang cacat satu shift sampai memeriksa parameternya, dengan penekanan pada contoh hitung peluang cacat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang dan harapan. Subbab A-F menyusun dari peluang cacat satu shift sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Peluang cacat satu shift</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Menaksir varian dan simpangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ragam cacat harian sampai memeriksa parameternya, dengan penekanan pada contoh hitung ragam cacat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir varian dan simpangan. Subbab A-E menyusun dari ragam cacat harian sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Ragam cacat harian</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Memilih sebaran untuk data nyata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kriteria memilih sebaran cacah sampai mencatat hasil, dengan penekanan pada contoh memilih sebaran klaim.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih sebaran untuk data nyata. Subbab A-E menyusun dari kriteria memilih sebaran cacah sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Kriteria memilih sebaran cacah</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Uji kesesuaian cepat dengan sebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari langkah uji kesesuaian cacah sampai memeriksa parameternya, dengan penekanan pada contoh uji kesesuaian cacat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji kesesuaian cepat dengan sebaran. Subbab A-F menyusun dari langkah uji kesesuaian cacah sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Langkah uji kesesuaian cacah</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel sebaran dan pemakaian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sebaran cacah sampai memeriksa parameternya, dengan penekanan pada kolom pemakaian pada data cacah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel sebaran dan pemakaian. Subbab A-E menyusun dari kolom sebaran cacah sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Kolom sebaran cacah</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum sebaran diskrit</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai binomial saat pengambilan tanpa pengembalian sampai mencatat hasil, dengan penekanan pada salah memasang laju Poisson.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum sebaran diskrit. Subbab A-E menyusun dari memakai binomial saat pengambilan tanpa pengembalian sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memakai binomial saat pengambilan tanpa pengembalian</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan binomial dan geometrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal cacat sampai memeriksa parameternya, dengan penekanan pada soal menunggu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan binomial dan geometrik. Subbab A-F menyusun dari soal cacat sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Soal cacat</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan Poisson dan hipergeometrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kedatangan sampai memeriksa parameternya, dengan penekanan pada soal uji petik.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan Poisson dan hipergeometrik. Subbab A-E menyusun dari soal kedatangan sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Soal kedatangan</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita cacat produk per shift</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data cacat per shift sampai mencatat hasil, dengan penekanan pada memilih sebaran cacat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita cacat produk per shift. Subbab A-E menyusun dari membaca data cacat per shift sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data cacat per shift</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang kejadian langka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh banding peluang langka sampai memeriksa parameternya, dengan penekanan pada memeriksa kewajaran peluang langka.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang kejadian langka. Subbab A-F menyusun dari contoh banding peluang langka sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Contoh banding peluang langka</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Sebaran diskrit dan keputusan mutu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh keputusan mutu cacat sampai memeriksa parameternya, dengan penekanan pada memeriksa dasar keputusan mutu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran diskrit dan keputusan mutu. Subbab A-E menyusun dari contoh keputusan mutu cacat sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Contoh keputusan mutu cacat</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus cacah klaim harian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus cacah klaim harian. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

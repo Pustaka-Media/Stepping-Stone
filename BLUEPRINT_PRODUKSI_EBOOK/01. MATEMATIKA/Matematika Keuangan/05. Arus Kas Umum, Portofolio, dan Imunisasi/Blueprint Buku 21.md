@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan portofolio</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari gabungan beberapa aset sampai memeriksa bobot aset, dengan penekanan pada manfaat penyebaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan portofolio. Subbab A-F menyusun dari gabungan beberapa aset sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Gabungan beberapa aset</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Hasil harapan portofolio</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rata-rata berbobot sampai memeriksa bobot aset, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hasil harapan portofolio. Subbab A-E menyusun dari rata-rata berbobot sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Rata-rata berbobot</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Risiko portofolio</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ragam gabungan dua aset sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: risiko portofolio. Subbab A-E menyusun dari ragam gabungan dua aset sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Ragam gabungan dua aset</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Korelasi dan manfaat penyebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa bobot aset, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: korelasi dan manfaat penyebaran. Subbab A-F menyusun dari contoh pembanding sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Garis alokasi modal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aset bebas risiko dan aset berisiko sampai memeriksa bobot aset, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: garis alokasi modal. Subbab A-E menyusun dari aset bebas risiko dan aset berisiko sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Aset bebas risiko dan aset berisiko</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Model penetapan harga aset modal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari beta dan premi pasar sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: model penetapan harga aset modal. Subbab A-E menyusun dari beta dan premi pasar sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Beta dan premi pasar</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menghitung beta portofolio</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa bobot aset, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung beta portofolio. Subbab A-F menyusun dari contoh kasus sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Garis pasar sekuritas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa bobot aset, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: garis pasar sekuritas. Subbab A-E menyusun dari contoh kasus sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Tabel hasil dan risiko aset</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom aset sampai mencatat hasil, dengan penekanan pada kolom hasil dan risiko.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel hasil dan risiko aset. Subbab A-E menyusun dari kolom aset sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Kolom aset</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Portofolio efisien sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa bobot aset, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: portofolio efisien sederhana. Subbab A-F menyusun dari contoh pembanding sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum portofolio</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah simpangan baku sampai memeriksa bobot aset, dengan penekanan pada melupakan korelasi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum portofolio. Subbab A-E menyusun dari menjumlah simpangan baku sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Menjumlah simpangan baku</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Latihan hasil portofolio</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua aset sampai mencatat hasil, dengan penekanan pada soal tiga aset.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan hasil portofolio. Subbab A-E menyusun dari soal dua aset sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Soal dua aset</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan model aset modal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal beta sampai memeriksa bobot aset, dengan penekanan pada soal premi risiko.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan model aset modal. Subbab A-F menyusun dari soal beta sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Soal beta</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita memilih komposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai memeriksa bobot aset, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita memilih komposisi. Subbab A-E menyusun dari membaca data sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Menaksir risiko portofolio</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menghitung return harapan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir risiko portofolio. Subbab A-E menyusun dari contoh pembanding sampai latihan menghitung return harapan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Penyebaran dan korelasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa bobot aset, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penyebaran dan korelasi. Subbab A-F menyusun dari contoh kasus sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan hasil dan risiko</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa bobot aset, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan hasil dan risiko. Subbab A-E menyusun dari membaca soal sampai memeriksa bobot aset.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus alokasi dana pensiun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus alokasi dana pensiun. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

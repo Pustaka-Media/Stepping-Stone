@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan klasifikasi keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari keadaan saling terjangkau sampai memeriksa stasioner, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan klasifikasi keadaan. Subbab A-F menyusun dari keadaan saling terjangkau sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Keadaan saling terjangkau</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Keadaan berulang dan sementara</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: keadaan berulang dan sementara. Subbab A-E menyusun dari contoh kasus sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Keadaan terminal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan mengelompokkan keadaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: keadaan terminal. Subbab A-E menyusun dari contoh kasus sampai latihan mengelompokkan keadaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Kelas komunikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kelas komunikasi. Subbab A-F menyusun dari contoh kasus sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Rantai tak tereduksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rantai tak tereduksi. Subbab A-E menyusun dari contoh kasus sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Periodisitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan mengelompokkan keadaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: periodisitas. Subbab A-E menyusun dari contoh kasus sampai latihan mengelompokkan keadaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Distribusi stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyelesaikan sistem keseimbangan sampai memeriksa stasioner, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: distribusi stasioner. Subbab A-F menyusun dari menyelesaikan sistem keseimbangan sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Menyelesaikan sistem keseimbangan</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Menghitung distribusi stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung distribusi stasioner. Subbab A-E menyusun dari contoh kasus sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Keberadaan dan ketunggalan stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan mengelompokkan keadaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: keberadaan dan ketunggalan stasioner. Subbab A-E menyusun dari contoh kasus sampai latihan mengelompokkan keadaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Peluang penyerapan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang penyerapan. Subbab A-F menyusun dari contoh kasus sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Rantai berbalik waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa stasioner, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rantai berbalik waktu. Subbab A-E menyusun dari contoh kasus sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum klasifikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menganggap semua keadaan berulang sampai mencatat hasil, dengan penekanan pada salah menentukan periodisitas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum klasifikasi. Subbab A-E menyusun dari menganggap semua keadaan berulang sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menganggap semua keadaan berulang</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan klasifikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua kelas sampai memeriksa stasioner, dengan penekanan pada soal tiga kelas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan klasifikasi. Subbab A-F menyusun dari soal dua kelas sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Soal dua kelas</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua keadaan sampai memeriksa stasioner, dengan penekanan pada soal tiga keadaan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan stasioner. Subbab A-E menyusun dari soal dua keadaan sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Soal dua keadaan</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita pangsa pasar jangka panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung stasioner.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita pangsa pasar jangka panjang. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir pangsa mantap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa stasioner, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir pangsa mantap. Subbab A-F menyusun dari contoh pembanding sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel klasifikasi keadaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom keadaan sampai memeriksa stasioner, dengan penekanan pada kolom sifat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel klasifikasi keadaan. Subbab A-E menyusun dari kolom keadaan sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Kolom keadaan</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus perpindahan pekerja antar divisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus perpindahan pekerja antar divisi. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

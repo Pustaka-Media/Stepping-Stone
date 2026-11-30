@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan asuransi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari risiko dibagi bersama sampai memeriksa peluang hidup, dengan penekanan pada premi sebagai biaya.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan asuransi. Subbab A-F menyusun dari risiko dibagi bersama sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Risiko dibagi bersama</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Premi bersih tunggal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nilai sekarang manfaat sampai memeriksa peluang hidup, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: premi bersih tunggal. Subbab A-E menyusun dari nilai sekarang manfaat sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Nilai sekarang manfaat</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Anuitas hidup pengantar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pembayaran bergantung hidup seseorang sampai mencatat hasil, dengan penekanan pada contoh tabel sederhana.</p>
+<p><strong>Catatan:</strong> Inti bab ini: anuitas hidup pengantar. Subbab A-E menyusun dari pembayaran bergantung hidup seseorang sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Pembayaran bergantung hidup seseorang</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Premi tahunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pembayaran berkala selama hidup sampai memeriksa peluang hidup, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: premi tahunan. Subbab A-F menyusun dari pembayaran berkala selama hidup sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Pembayaran berkala selama hidup</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Cadangan premi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dana yang terkumpul sampai memeriksa peluang hidup, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: cadangan premi. Subbab A-E menyusun dari dana yang terkumpul sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Dana yang terkumpul</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Asuransi berjangka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari manfaat bila peristiwa terjadi sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: asuransi berjangka. Subbab A-E menyusun dari manfaat bila peristiwa terjadi sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Manfaat bila peristiwa terjadi</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Asuransi seumur hidup</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang hidup, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: asuransi seumur hidup. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Endowmen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari gabungan proteksi dan tabungan sampai memeriksa peluang hidup, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: endowmen. Subbab A-E menyusun dari gabungan proteksi dan tabungan sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Gabungan proteksi dan tabungan</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Anuitas pasti dan anuitas hidup</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menghitung premi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: anuitas pasti dan anuitas hidup. Subbab A-E menyusun dari contoh pembanding sampai latihan menghitung premi.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tabel premi sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom jenis polis sampai memeriksa peluang hidup, dengan penekanan pada kolom rumus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel premi sederhana. Subbab A-F menyusun dari kolom jenis polis sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Kolom jenis polis</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum asuransi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari melupakan peluang hidup sampai memeriksa peluang hidup, dengan penekanan pada salah tingkat bunga.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum asuransi. Subbab A-E menyusun dari melupakan peluang hidup sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Melupakan peluang hidup</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Latihan premi tunggal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai mencatat hasil, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan premi tunggal. Subbab A-E menyusun dari soal sederhana sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan premi tahunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa peluang hidup, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan premi tahunan. Subbab A-F menyusun dari soal sederhana sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita memilih polis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca brosur polis sampai memeriksa peluang hidup, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita memilih polis. Subbab A-E menyusun dari membaca brosur polis sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Membaca brosur polis</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Menaksir beban premi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menghitung premi, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir beban premi. Subbab A-E menyusun dari contoh pembanding sampai latihan menghitung premi.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Asuransi untuk dana pendidikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang hidup, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: asuransi untuk dana pendidikan. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan premi dan cadangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa peluang hidup, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan premi dan cadangan. Subbab A-E menyusun dari membaca soal sampai memeriksa peluang hidup.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus perencanaan proteksi keluarga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca kebutuhan sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus perencanaan proteksi keluarga. Subbab A-E menyusun dari membaca kebutuhan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca kebutuhan</h3></summary>

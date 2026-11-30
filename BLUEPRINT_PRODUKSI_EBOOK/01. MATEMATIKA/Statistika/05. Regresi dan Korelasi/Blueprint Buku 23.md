@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan regresi tak lurus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pola melengkung pada data sampai memeriksa sisaan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan regresi tak lurus. Subbab A-F menyusun dari pola melengkung pada data sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Pola melengkung pada data</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Regresi polinomial derajat dua</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: regresi polinomial derajat dua. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Regresi polinomial derajat lebih tinggi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan mencocokkan lengkung, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: regresi polinomial derajat lebih tinggi. Subbab A-E menyusun dari contoh kasus sampai latihan mencocokkan lengkung.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Memilih derajat polinom</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih derajat polinom. Subbab A-F menyusun dari contoh pembanding sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Bahaya polinom berderajat tinggi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bahaya polinom berderajat tinggi. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Transformasi logaritma</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan mencocokkan lengkung, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi logaritma. Subbab A-E menyusun dari contoh kasus sampai latihan mencocokkan lengkung.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Transformasi kebalikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi kebalikan. Subbab A-F menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Transformasi akar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: transformasi akar. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Menaksir parameter model eksponensial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan mencocokkan lengkung, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir parameter model eksponensial. Subbab A-E menyusun dari contoh kasus sampai latihan mencocokkan lengkung.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kurva tumbuh dan batas jenuh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kurva tumbuh dan batas jenuh. Subbab A-F menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Membandingkan beberapa bentuk model</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membandingkan beberapa bentuk model. Subbab A-E menyusun dari contoh pembanding sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum model nonlinier</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih bentuk demi R-kuadrat sampai mencatat hasil, dengan penekanan pada lupa mengembalikan transformasi tafsiran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum model nonlinier. Subbab A-E menyusun dari memilih bentuk demi R-kuadrat sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memilih bentuk demi R-kuadrat</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan polinomial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal derajat dua sampai memeriksa sisaan, dengan penekanan pada soal derajat tiga.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan polinomial. Subbab A-F menyusun dari soal derajat dua sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Soal derajat dua</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan transformasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal logaritma sampai memeriksa sisaan, dengan penekanan pada soal kebalikan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan transformasi. Subbab A-E menyusun dari soal logaritma sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Soal logaritma</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita pertumbuhan hasil panen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada memilih bentuk.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita pertumbuhan hasil panen. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir nilai jenuh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa sisaan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir nilai jenuh. Subbab A-F menyusun dari contoh pembanding sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Model nonlinier dan ramalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: model nonlinier dan ramalan. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus kurva serapan pupuk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada mencocokkan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus kurva serapan pupuk. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

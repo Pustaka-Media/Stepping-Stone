@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan proses percabangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari individu menghasilkan keturunan sampai memeriksa peluang punah, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan proses percabangan. Subbab A-F menyusun dari individu menghasilkan keturunan sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Individu menghasilkan keturunan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Sebaran banyak keturunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang punah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran banyak keturunan. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Harapan banyak keturunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun keturunan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan banyak keturunan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun keturunan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Harapan banyak individu generasi ke-n</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang punah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan banyak individu generasi ke-n. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Peluang kepunahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang punah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang kepunahan. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Menyelesaikan persamaan kepunahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun keturunan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menyelesaikan persamaan kepunahan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun keturunan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Ambang kepunahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang punah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ambang kepunahan. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Proses dengan keturunan maksimum dua</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang punah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: proses dengan keturunan maksimum dua. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Fungsi pembangkit keturunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun keturunan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: fungsi pembangkit keturunan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun keturunan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Konvergensi banyak individu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang punah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: konvergensi banyak individu. Subbab A-F menyusun dari contoh kasus sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel sebaran keturunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom banyak keturunan sampai memeriksa peluang punah, dengan penekanan pada kolom peluang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel sebaran keturunan. Subbab A-E menyusun dari kolom banyak keturunan sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Kolom banyak keturunan</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum percabangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah menafsirkan harapan sebagai peluang sampai mencatat hasil, dengan penekanan pada lupa akar persamaan kepunahan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum percabangan. Subbab A-E menyusun dari salah menafsirkan harapan sebagai peluang sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah menafsirkan harapan sebagai peluang</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan harapan generasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua keturunan sampai memeriksa peluang punah, dengan penekanan pada soal tiga keturunan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan harapan generasi. Subbab A-F menyusun dari soal dua keturunan sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Soal dua keturunan</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan kepunahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa peluang punah, dengan penekanan pada soal dengan keturunan maksimum dua.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan kepunahan. Subbab A-E menyusun dari soal sederhana sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita penyebaran populasi serangga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita penyebaran populasi serangga. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang punah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa peluang punah, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang punah. Subbab A-F menyusun dari contoh pembanding sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Percabangan dan pengendalian populasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa peluang punah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: percabangan dan pengendalian populasi. Subbab A-E menyusun dari contoh kasus sampai memeriksa peluang punah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus penyebaran berita berantai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus penyebaran berita berantai. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

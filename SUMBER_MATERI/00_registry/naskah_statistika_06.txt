@@ -27,7 +27,7 @@ BAB=rancangan dan galat nyata | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ 
 BAB=kajian kasus percobaan empat varietas padi | membaca data ~ menganalisis ~ menyimpulkan ~ menyusun laporan
 
 BUKU=ANOVA Satu Arah: Pengujian dan Tindak Lanjut
-BATAS=ANOVA satu arah beserta asumsinya dan uji tindak lanjut. Rancangan percobaan menjadi milik Buku 24, ANOVA majemuk serta interaksi menjadi milik Buku 26, versi nonparametriknya menjadi milik Buku 30.
+BATAS=ANOVA satu arah beserta asumsinya dan uji tindak lanjut. Rancangan percobaan menjadi milik Buku 24, ANOVA majemuk serta interaksi menjadi milik Buku 26, versi nonparametriknya menjadi milik Buku 30, uji khi-kuadrat untuk tabel menjadi milik Buku 28, uji varians menjadi milik Buku 16.
 TPL=latihan menyusun tabel ANOVA ~ memeriksa kuadrat tengah ~ mencatat hasil
 BAB=gagasan ANOVA satu arah | membandingkan beberapa rata-rata sekaligus ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=keragaman antarkelompok dan dalam kelompok | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil

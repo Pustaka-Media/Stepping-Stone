@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan variabel acak kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nilai pada selang sampai memeriksa luas satu, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan variabel acak kontinu. Subbab A-F menyusun dari nilai pada selang sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Nilai pada selang</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Fungsi densitas peluang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari syarat tak negatif dan luas satu sampai memeriksa luas satu, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: fungsi densitas peluang. Subbab A-E menyusun dari syarat tak negatif dan luas satu sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Syarat tak negatif dan luas satu</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Peluang sebagai luas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun densitas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peluang sebagai luas. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun densitas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Fungsi distribusi kumulatif kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa luas satu, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: fungsi distribusi kumulatif kontinu. Subbab A-F menyusun dari contoh kasus sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Hubungan densitas dan kumulatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa luas satu, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hubungan densitas dan kumulatif. Subbab A-E menyusun dari contoh kasus sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Nilai harapan kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun densitas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: nilai harapan kontinu. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun densitas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Varian kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa luas satu, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: varian kontinu. Subbab A-F menyusun dari contoh kasus sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Sebaran seragam kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa luas satu, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran seragam kontinu. Subbab A-E menyusun dari contoh kasus sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Sebaran eksponensial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun densitas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran eksponensial. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun densitas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Sifat tanpa ingatan eksponensial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa luas satu, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sifat tanpa ingatan eksponensial. Subbab A-F menyusun dari contoh kasus sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Sebaran normal sebagai pengantar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk lonceng sampai memeriksa luas satu, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran normal sebagai pengantar. Subbab A-E menyusun dari bentuk lonceng sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Bentuk lonceng</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum variabel kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari peluang satu titik dianggap positif sampai mencatat hasil, dengan penekanan pada densitas dianggap peluang langsung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum variabel kontinu. Subbab A-E menyusun dari peluang satu titik dianggap positif sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Peluang satu titik dianggap positif</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan densitas sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal seragam sampai memeriksa luas satu, dengan penekanan pada soal eksponensial.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan densitas sederhana. Subbab A-F menyusun dari soal seragam sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Soal seragam</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan harapan dan varian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal seragam sampai memeriksa luas satu, dengan penekanan pada soal eksponensial.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan harapan dan varian. Subbab A-E menyusun dari soal seragam sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Soal seragam</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita lama layanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun densitas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita lama layanan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang di selang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa luas satu, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang di selang. Subbab A-F menyusun dari contoh pembanding sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel densitas dan momen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sebaran sampai memeriksa luas satu, dengan penekanan pada kolom harapan dan varian.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel densitas dan momen. Subbab A-E menyusun dari kolom sebaran sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Kolom sebaran</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus masa pakai komponen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus masa pakai komponen. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

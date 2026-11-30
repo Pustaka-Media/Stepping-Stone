@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan saham</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kepemilikan atas perusahaan sampai memeriksa asumsi pertumbuhan, dengan penekanan pada dividen sebagai bagian laba.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan saham. Subbab A-F menyusun dari kepemilikan atas perusahaan sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Kepemilikan atas perusahaan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Model diskonto dividen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nilai sekarang dividen masa depan sampai memeriksa asumsi pertumbuhan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: model diskonto dividen. Subbab A-E menyusun dari nilai sekarang dividen masa depan sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Nilai sekarang dividen masa depan</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Model pertumbuhan tetap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus pembagian selisih tingkat sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: model pertumbuhan tetap. Subbab A-E menyusun dari rumus pembagian selisih tingkat sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Rumus pembagian selisih tingkat</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Pertumbuhan dua tahap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa asumsi pertumbuhan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pertumbuhan dua tahap. Subbab A-F menyusun dari contoh kasus sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Rasio harga terhadap laba</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa asumsi pertumbuhan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rasio harga terhadap laba. Subbab A-E menyusun dari contoh kasus sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Dividen dan kebijakan perusahaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menilai saham, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: dividen dan kebijakan perusahaan. Subbab A-E menyusun dari contoh kasus sampai latihan menilai saham.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Imbal hasil saham harapan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa asumsi pertumbuhan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil saham harapan. Subbab A-F menyusun dari contoh kasus sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Saham preferen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dividen tetap sampai memeriksa asumsi pertumbuhan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: saham preferen. Subbab A-E menyusun dari dividen tetap sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Dividen tetap</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Tabel model penilaian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom model sampai mencatat hasil, dengan penekanan pada kolom rumus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel model penilaian. Subbab A-E menyusun dari kolom model sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Kolom model</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Penilaian dan asumsi pertumbuhan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa asumsi pertumbuhan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penilaian dan asumsi pertumbuhan. Subbab A-F menyusun dari contoh kasus sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum penilaian saham</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah tingkat pertumbuhan sampai memeriksa asumsi pertumbuhan, dengan penekanan pada lupa tahun awal.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum penilaian saham. Subbab A-E menyusun dari salah tingkat pertumbuhan sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Salah tingkat pertumbuhan</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Latihan model pertumbuhan tetap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai mencatat hasil, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan model pertumbuhan tetap. Subbab A-E menyusun dari soal sederhana sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan pertumbuhan dua tahap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa asumsi pertumbuhan, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan pertumbuhan dua tahap. Subbab A-F menyusun dari soal sederhana sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita memilih saham</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai memeriksa asumsi pertumbuhan, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita memilih saham. Subbab A-E menyusun dari membaca data sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Menaksir nilai intrinsik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menilai saham, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir nilai intrinsik. Subbab A-E menyusun dari contoh pembanding sampai latihan menilai saham.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Saham dan risiko</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa asumsi pertumbuhan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: saham dan risiko. Subbab A-F menyusun dari contoh kasus sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan model penilaian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa asumsi pertumbuhan, dengan penekanan pada memilih model.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan model penilaian. Subbab A-E menyusun dari membaca soal sampai memeriksa asumsi pertumbuhan.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus analisis laporan tahunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus analisis laporan tahunan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

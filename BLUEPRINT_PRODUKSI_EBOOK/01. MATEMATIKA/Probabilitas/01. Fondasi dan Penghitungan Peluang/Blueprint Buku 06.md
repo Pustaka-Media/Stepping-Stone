@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan paradoks peluang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hasil berlawanan intuisi sampai memeriksa asumsi tersembunyi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan paradoks peluang. Subbab A-F menyusun dari hasil berlawanan intuisi sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Hasil berlawanan intuisi</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Paradoks Monty Hall</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tiga pintu dan pembawa acara sampai memeriksa asumsi tersembunyi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: paradoks Monty Hall. Subbab A-E menyusun dari tiga pintu dan pembawa acara sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Tiga pintu dan pembawa acara</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Penjelasan Monty Hall dengan Bayes</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menelusuri penalaran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penjelasan Monty Hall dengan Bayes. Subbab A-E menyusun dari contoh kasus sampai latihan menelusuri penalaran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Paradoks dua anak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari informasi yang berbeda menghasilkan jawaban berbeda sampai memeriksa asumsi tersembunyi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: paradoks dua anak. Subbab A-F menyusun dari informasi yang berbeda menghasilkan jawaban berbeda sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Informasi yang berbeda menghasilkan jawaban berbeda</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Paradoks Linda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari penalaran gabungan lawan dasar sampai memeriksa asumsi tersembunyi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: paradoks Linda. Subbab A-E menyusun dari penalaran gabungan lawan dasar sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Penalaran gabungan lawan dasar</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Paradoks hari ulang tahun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari peluang kesamaan tanggal sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: paradoks hari ulang tahun. Subbab A-E menyusun dari peluang kesamaan tanggal sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Peluang kesamaan tanggal</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Paradoks titik acak pada lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh Bertrand sampai memeriksa asumsi tersembunyi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: paradoks titik acak pada lingkaran. Subbab A-F menyusun dari contoh Bertrand sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Contoh Bertrand</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Kesalahan penjudi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari anggapan hasil menyeimbangkan diri sampai memeriksa asumsi tersembunyi, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan penjudi. Subbab A-E menyusun dari anggapan hasil menyeimbangkan diri sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Anggapan hasil menyeimbangkan diri</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Kesalahan penyebut peluang dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh uji penyakit sampai latihan menelusuri penalaran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan penyebut peluang dasar. Subbab A-E menyusun dari contoh uji penyakit sampai latihan menelusuri penalaran.</p>
 
 <details>
 <summary><h3>A. Contoh uji penyakit</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Salah tafsir peluang kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kejadian langka sampai memeriksa asumsi tersembunyi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: salah tafsir peluang kecil. Subbab A-F menyusun dari contoh kejadian langka sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Contoh kejadian langka</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Perbedaan peluang dan kebenaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa asumsi tersembunyi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: perbedaan peluang dan kebenaran. Subbab A-E menyusun dari contoh kasus sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum penalaran peluang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengabaikan informasi yang diperoleh sampai mencatat hasil, dengan penekanan pada menyamakan peluang nol dengan kemustahilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum penalaran peluang. Subbab A-E menyusun dari mengabaikan informasi yang diperoleh sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Mengabaikan informasi yang diperoleh</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan Monty Hall</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal tiga pintu sampai memeriksa asumsi tersembunyi, dengan penekanan pada soal empat pintu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan Monty Hall. Subbab A-F menyusun dari soal tiga pintu sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Soal tiga pintu</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan hari ulang tahun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua puluh orang sampai memeriksa asumsi tersembunyi, dengan penekanan pada soal tiga puluh orang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan hari ulang tahun. Subbab A-E menyusun dari soal dua puluh orang sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Soal dua puluh orang</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita hasil tes positif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menelusuri penalaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita hasil tes positif. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang yang menipu intuisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa asumsi tersembunyi, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang yang menipu intuisi. Subbab A-F menyusun dari contoh pembanding sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Paradoks dan pengajaran peluang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa asumsi tersembunyi, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: paradoks dan pengajaran peluang. Subbab A-E menyusun dari contoh kasus sampai memeriksa asumsi tersembunyi.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus salah tafsir berita peluang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca berita sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus salah tafsir berita peluang. Subbab A-E menyusun dari membaca berita sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca berita</h3></summary>

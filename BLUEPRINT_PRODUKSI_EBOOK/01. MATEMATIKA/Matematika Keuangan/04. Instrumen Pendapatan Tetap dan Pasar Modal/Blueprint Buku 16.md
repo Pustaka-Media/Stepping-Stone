@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan imbal hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ukuran hasil investasi obligasi sampai memeriksa harga yang dipakai, dengan penekanan pada jenis ukuran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan imbal hasil. Subbab A-F menyusun dari ukuran hasil investasi obligasi sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Ukuran hasil investasi obligasi</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Imbal hasil berjalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kupon dibagi harga pasar sampai memeriksa harga yang dipakai, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil berjalan. Subbab A-E menyusun dari kupon dibagi harga pasar sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Kupon dibagi harga pasar</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Imbal hasil sampai jatuh tempo</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tingkat yang menyamakan harga sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil sampai jatuh tempo. Subbab A-E menyusun dari tingkat yang menyamakan harga sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Tingkat yang menyamakan harga</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Menaksir imbal hasil dengan interpolasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harga yang dipakai, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir imbal hasil dengan interpolasi. Subbab A-F menyusun dari contoh kasus sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Imbal hasil sampai pelunasan dini</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harga yang dipakai, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil sampai pelunasan dini. Subbab A-E menyusun dari contoh kasus sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Imbal hasil selama pemilikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghitung imbal hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil selama pemilikan. Subbab A-E menyusun dari contoh kasus sampai latihan menghitung imbal hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Imbal hasil total obligasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kupon dan perubahan harga sampai memeriksa harga yang dipakai, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil total obligasi. Subbab A-F menyusun dari kupon dan perubahan harga sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Kupon dan perubahan harga</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Imbal hasil nominal dan real</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harga yang dipakai, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil nominal dan real. Subbab A-E menyusun dari contoh kasus sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Tabel perbandingan ukuran imbal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom ukuran sampai mencatat hasil, dengan penekanan pada kolom rumus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel perbandingan ukuran imbal. Subbab A-E menyusun dari kolom ukuran sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Kolom ukuran</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Imbal hasil dan risiko reinvestasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harga yang dipakai, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil dan risiko reinvestasi. Subbab A-F menyusun dari contoh kasus sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum imbal hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencampur harga bersih dan kotor sampai memeriksa harga yang dipakai, dengan penekanan pada salah frekuensi kupon.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum imbal hasil. Subbab A-E menyusun dari mencampur harga bersih dan kotor sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Mencampur harga bersih dan kotor</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Latihan imbal hasil berjalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai mencatat hasil, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan imbal hasil berjalan. Subbab A-E menyusun dari soal sederhana sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan imbal hasil jatuh tempo</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kupon tahunan sampai memeriksa harga yang dipakai, dengan penekanan pada soal semesteran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan imbal hasil jatuh tempo. Subbab A-F menyusun dari soal kupon tahunan sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Soal kupon tahunan</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita memilih obligasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai memeriksa harga yang dipakai, dengan penekanan pada menghitung imbal hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita memilih obligasi. Subbab A-E menyusun dari membaca data sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Menaksir imbal hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menghitung imbal hasil, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir imbal hasil. Subbab A-E menyusun dari contoh pembanding sampai latihan menghitung imbal hasil.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Imbal hasil dan harga berlawanan arah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harga yang dipakai, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: imbal hasil dan harga berlawanan arah. Subbab A-F menyusun dari contoh kasus sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan jenis imbal hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa harga yang dipakai, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan jenis imbal hasil. Subbab A-E menyusun dari membaca soal sampai memeriksa harga yang dipakai.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus laporan imbal hasil reksa dana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca laporan sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus laporan imbal hasil reksa dana. Subbab A-E menyusun dari membaca laporan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca laporan</h3></summary>

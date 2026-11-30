@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan pengendalian kualitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memisahkan ragam wajar dan tak wajar sampai memeriksa batas, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan pengendalian kualitas. Subbab A-F menyusun dari memisahkan ragam wajar dan tak wajar sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Memisahkan ragam wajar dan tak wajar</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Ragam sebab umum dan sebab khusus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa batas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ragam sebab umum dan sebab khusus. Subbab A-E menyusun dari contoh kasus sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Peta kendali rata-rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun peta kendali, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peta kendali rata-rata. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun peta kendali.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Peta kendali rentang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa batas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peta kendali rentang. Subbab A-F menyusun dari contoh kasus sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Peta kendali proporsi cacat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa batas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peta kendali proporsi cacat. Subbab A-E menyusun dari contoh kasus sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Peta kendali cacah cacat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun peta kendali, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peta kendali cacah cacat. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun peta kendali.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Membaca pola tak wajar pada peta</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa batas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membaca pola tak wajar pada peta. Subbab A-F menyusun dari contoh kasus sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Kemampuan proses</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa batas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kemampuan proses. Subbab A-E menyusun dari contoh kasus sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Menghitung indeks kemampuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun peta kendali, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung indeks kemampuan. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun peta kendali.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Menentukan batas kendali dari data</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa batas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menentukan batas kendali dari data. Subbab A-F menyusun dari contoh kasus sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel peta kendali</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom jenis data sampai memeriksa batas, dengan penekanan pada kolom peta yang cocok.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel peta kendali. Subbab A-E menyusun dari kolom jenis data sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Kolom jenis data</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum pengendalian mutu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai batas spesifikasi sebagai batas kendali sampai mencatat hasil, dengan penekanan pada menyetel proses karena satu titik.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum pengendalian mutu. Subbab A-E menyusun dari memakai batas spesifikasi sebagai batas kendali sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memakai batas spesifikasi sebagai batas kendali</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan peta rata-rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal data kecil sampai memeriksa batas, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan peta rata-rata. Subbab A-F menyusun dari soal data kecil sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Soal data kecil</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan peta proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal cacat sampai memeriksa batas, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan peta proporsi. Subbab A-E menyusun dari soal cacat sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Soal cacat</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita pengendalian pengisian botol</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada membuat peta.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita pengendalian pengisian botol. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir kemampuan proses</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa batas, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir kemampuan proses. Subbab A-F menyusun dari contoh pembanding sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Mutu dan biaya pemeriksaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa batas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: mutu dan biaya pemeriksaan. Subbab A-E menyusun dari contoh kasus sampai memeriksa batas.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus peta kendali lini pengemasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus peta kendali lini pengemasan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

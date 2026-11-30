@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan deret waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari data berurutan menurut waktu sampai memeriksa ramalan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan deret waktu. Subbab A-F menyusun dari data berurutan menurut waktu sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Data berurutan menurut waktu</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Menggambar dan membaca deret</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ramalan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menggambar dan membaca deret. Subbab A-E menyusun dari contoh kasus sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Pola tren</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa pola deret, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pola tren. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa pola deret.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Pola musiman</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ramalan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pola musiman. Subbab A-F menyusun dari contoh kasus sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Pola siklik dan tak beraturan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ramalan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pola siklik dan tak beraturan. Subbab A-E menyusun dari contoh kasus sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Perataan bergerak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa pola deret, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: perataan bergerak. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa pola deret.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Penghalusan eksponensial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ramalan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penghalusan eksponensial. Subbab A-F menyusun dari contoh kasus sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Mengurai deret</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ramalan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: mengurai deret. Subbab A-E menyusun dari contoh kasus sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Model autoregresif sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeriksa pola deret, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: model autoregresif sederhana. Subbab A-E menyusun dari contoh kasus sampai latihan memeriksa pola deret.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Model rata-rata bergerak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ramalan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: model rata-rata bergerak. Subbab A-F menyusun dari contoh kasus sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Pengantar ARIMA</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ramalan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengantar ARIMA. Subbab A-E menyusun dari contoh kasus sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum peramalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai ramalan jauh di luar jangkauan sampai mencatat hasil, dengan penekanan pada mengabaikan musim.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum peramalan. Subbab A-E menyusun dari memakai ramalan jauh di luar jangkauan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memakai ramalan jauh di luar jangkauan</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan perataan bergerak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal tiga periode sampai memeriksa ramalan, dengan penekanan pada soal lima periode.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan perataan bergerak. Subbab A-F menyusun dari soal tiga periode sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Soal tiga periode</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan penghalusan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu parameter sampai memeriksa ramalan, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan penghalusan. Subbab A-E menyusun dari soal satu parameter sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Soal satu parameter</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita ramalan penjualan bulanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada memilih model.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita ramalan penjualan bulanan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir ketepatan ramalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ramalan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir ketepatan ramalan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel ketepatan ramalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom metode sampai memeriksa ramalan, dengan penekanan pada kolom ukuran galat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel ketepatan ramalan. Subbab A-E menyusun dari kolom metode sampai memeriksa ramalan.</p>
 
 <details>
 <summary><h3>A. Kolom metode</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus peramalan permintaan listrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus peramalan permintaan listrik. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

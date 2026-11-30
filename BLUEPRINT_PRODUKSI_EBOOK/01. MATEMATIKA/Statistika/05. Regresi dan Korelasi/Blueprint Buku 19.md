@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan regresi linier</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menerangkan peubah dengan peubah lain sampai memeriksa sisaan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan regresi linier. Subbab A-F menyusun dari menerangkan peubah dengan peubah lain sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Menerangkan peubah dengan peubah lain</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Diagram sebar dan arah hubungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: diagram sebar dan arah hubungan. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Bentuk model regresi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari intersep dan kemiringan sampai mencatat hasil, dengan penekanan pada suku sisaan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bentuk model regresi. Subbab A-E menyusun dari intersep dan kemiringan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Intersep dan kemiringan</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Garis kuadrat terkecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: garis kuadrat terkecil. Subbab A-F menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Menghitung kemiringan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung kemiringan. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Menghitung intersep</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memasang garis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung intersep. Subbab A-E menyusun dari contoh kasus sampai latihan memasang garis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menafsirkan kemiringan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menafsirkan kemiringan. Subbab A-F menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Menafsirkan intersep dan batasnya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menafsirkan intersep dan batasnya. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Meramal dengan model</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memasang garis, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: meramal dengan model. Subbab A-E menyusun dari contoh kasus sampai latihan memasang garis.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Sisaan dan maknanya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sisaan dan maknanya. Subbab A-F menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel hitung regresi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom pengamatan sampai memeriksa sisaan, dengan penekanan pada kolom hasil kali dan kuadrat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel hitung regresi. Subbab A-E menyusun dari kolom pengamatan sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Kolom pengamatan</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum regresi sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menafsirkan intersep di luar jangkauan sampai mencatat hasil, dengan penekanan pada menukar peubah penjelas dan respon.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum regresi sederhana. Subbab A-E menyusun dari menafsirkan intersep di luar jangkauan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menafsirkan intersep di luar jangkauan</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan menghitung garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal data kecil sampai memeriksa sisaan, dengan penekanan pada soal data sedang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan menghitung garis. Subbab A-F menyusun dari soal data kecil sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Soal data kecil</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan menafsirkan koefisien</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kemiringan sampai memeriksa sisaan, dengan penekanan pada soal intersep.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan menafsirkan koefisien. Subbab A-E menyusun dari soal kemiringan sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Soal kemiringan</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita hubungan pupuk dan hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada memasang garis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita hubungan pupuk dan hasil. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir nilai ramalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa sisaan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir nilai ramalan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Regresi dan kebijakan sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa sisaan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: regresi dan kebijakan sederhana. Subbab A-E menyusun dari contoh kasus sampai memeriksa sisaan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus hubungan suhu dan pemakaian listrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus hubungan suhu dan pemakaian listrik. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

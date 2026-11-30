@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan kontrak swap suku bunga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tukar pembayaran bunga sampai memeriksa tingkat acuan, dengan penekanan pada pihak tetap dan mengambang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan kontrak swap suku bunga. Subbab A-F menyusun dari tukar pembayaran bunga sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Tukar pembayaran bunga</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Struktur pembayaran swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jadwal pembayaran sampai memeriksa tingkat acuan, dengan penekanan pada dasar perhitungan bunga.</p>
+<p><strong>Catatan:</strong> Inti bab ini: struktur pembayaran swap. Subbab A-E menyusun dari jadwal pembayaran sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Jadwal pembayaran</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Pembayaran bersih</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hanya selisih yang dibayar sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pembayaran bersih. Subbab A-E menyusun dari hanya selisih yang dibayar sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Hanya selisih yang dibayar</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Nilai swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nilai sekarang selisih pembayaran sampai memeriksa tingkat acuan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: nilai swap. Subbab A-F menyusun dari nilai sekarang selisih pembayaran sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Nilai sekarang selisih pembayaran</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Swap sebagai tukar obligasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari obligasi bunga tetap dan mengambang sampai memeriksa tingkat acuan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: swap sebagai tukar obligasi. Subbab A-E menyusun dari obligasi bunga tetap dan mengambang sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Obligasi bunga tetap dan mengambang</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Swap dan lindung nilai utang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah bunga mengambang jadi tetap sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: swap dan lindung nilai utang. Subbab A-E menyusun dari mengubah bunga mengambang jadi tetap sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Mengubah bunga mengambang jadi tetap</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Faktor diskonto pada swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa tingkat acuan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: faktor diskonto pada swap. Subbab A-F menyusun dari contoh kasus sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Swap pada beberapa periode</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tabel pembayaran sampai memeriksa tingkat acuan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: swap pada beberapa periode. Subbab A-E menyusun dari tabel pembayaran sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Tabel pembayaran</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Tabel jadwal swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom periode sampai mencatat hasil, dengan penekanan pada kolom pembayaran tetap dan mengambang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel jadwal swap. Subbab A-E menyusun dari kolom periode sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Kolom periode</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Risiko dalam swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari risiko suku bunga sampai memeriksa tingkat acuan, dengan penekanan pada risiko kredit pihak lawan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: risiko dalam swap. Subbab A-F menyusun dari risiko suku bunga sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Risiko suku bunga</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah dasar hari sampai memeriksa tingkat acuan, dengan penekanan pada lupa pembayaran bersih.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum swap. Subbab A-E menyusun dari salah dasar hari sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Salah dasar hari</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Latihan pembayaran bersih</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai mencatat hasil, dengan penekanan pada soal dua periode.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan pembayaran bersih. Subbab A-E menyusun dari soal sederhana sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan nilai swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa tingkat acuan, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan nilai swap. Subbab A-F menyusun dari soal sederhana sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita perusahaan berutang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca struktur utang sampai memeriksa tingkat acuan, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita perusahaan berutang. Subbab A-E menyusun dari membaca struktur utang sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Membaca struktur utang</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Menaksir manfaat swap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menghitung pembayaran bersih, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir manfaat swap. Subbab A-E menyusun dari contoh pembanding sampai latihan menghitung pembayaran bersih.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Swap dan struktur jatuh tempo</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa tingkat acuan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: swap dan struktur jatuh tempo. Subbab A-F menyusun dari contoh kasus sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan pembayaran dan nilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa tingkat acuan, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan pembayaran dan nilai. Subbab A-E menyusun dari membaca soal sampai memeriksa tingkat acuan.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus pengelolaan utang daerah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus pengelolaan utang daerah. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

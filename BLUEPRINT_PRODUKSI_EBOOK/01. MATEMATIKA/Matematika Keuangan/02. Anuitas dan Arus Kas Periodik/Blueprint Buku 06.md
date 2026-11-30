@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan anuitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pembayaran berkala sama besar sampai memeriksa jumlah pembayaran, dengan penekanan pada contoh cicilan tetap.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan anuitas. Subbab A-F menyusun dari pembayaran berkala sama besar sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Pembayaran berkala sama besar</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Nilai akhir anuitas biasa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus jumlah akumulasi sampai memeriksa jumlah pembayaran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: nilai akhir anuitas biasa. Subbab A-E menyusun dari rumus jumlah akumulasi sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Rumus jumlah akumulasi</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Nilai sekarang anuitas biasa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus jumlah diskonto sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: nilai sekarang anuitas biasa. Subbab A-E menyusun dari rumus jumlah diskonto sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Rumus jumlah diskonto</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Hubungan kedua faktor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus penghubung sampai memeriksa jumlah pembayaran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hubungan kedua faktor. Subbab A-F menyusun dari rumus penghubung sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Rumus penghubung</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Pembayaran dari nilai akhir</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari besar setoran sampai memeriksa jumlah pembayaran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pembayaran dari nilai akhir. Subbab A-E menyusun dari mencari besar setoran sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Mencari besar setoran</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Pembayaran dari nilai sekarang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari besar angsuran sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pembayaran dari nilai sekarang. Subbab A-E menyusun dari mencari besar angsuran sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Mencari besar angsuran</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menghitung jumlah periode</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lama menabung dari target sampai memeriksa jumlah pembayaran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung jumlah periode. Subbab A-F menyusun dari lama menabung dari target sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Lama menabung dari target</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Tingkat bunga tersirat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir tingkat dari data sampai memeriksa jumlah pembayaran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tingkat bunga tersirat. Subbab A-E menyusun dari menaksir tingkat dari data sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Menaksir tingkat dari data</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Anuitas dengan setoran tambahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai mencatat hasil, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: anuitas dengan setoran tambahan. Subbab A-E menyusun dari contoh kasus sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tabel faktor anuitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom periode sampai memeriksa jumlah pembayaran, dengan penekanan pada kolom faktor.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel faktor anuitas. Subbab A-F menyusun dari kolom periode sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Kolom periode</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum anuitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah menghitung banyak pembayaran sampai memeriksa jumlah pembayaran, dengan penekanan pada salah titik waktu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum anuitas. Subbab A-E menyusun dari salah menghitung banyak pembayaran sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Salah menghitung banyak pembayaran</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Latihan nilai akhir</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal faktor akumulasi sampai mencatat hasil, dengan penekanan pada soal besar setoran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan nilai akhir. Subbab A-E menyusun dari soal faktor akumulasi sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Soal faktor akumulasi</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan nilai sekarang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal faktor diskonto sampai memeriksa jumlah pembayaran, dengan penekanan pada soal besar angsuran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan nilai sekarang. Subbab A-F menyusun dari soal faktor diskonto sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Soal faktor diskonto</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita menabung rutin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca rencana sampai memeriksa jumlah pembayaran, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita menabung rutin. Subbab A-E menyusun dari membaca rencana sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Membaca rencana</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Menaksir hasil anuitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan memakai faktor anuitas, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir hasil anuitas. Subbab A-E menyusun dari contoh pembanding sampai latihan memakai faktor anuitas.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Anuitas untuk dana pendidikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa jumlah pembayaran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: anuitas untuk dana pendidikan. Subbab A-F menyusun dari contoh kasus sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan nilai sekarang dan akhir</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa jumlah pembayaran, dengan penekanan pada memilih rumus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan nilai sekarang dan akhir. Subbab A-E menyusun dari membaca soal sampai memeriksa jumlah pembayaran.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus simpanan bulanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus simpanan bulanan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

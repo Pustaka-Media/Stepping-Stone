@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan gerak Brown</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari partikel tertumbuk molekul sampai memeriksa kenaikan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan gerak Brown. Subbab A-F menyusun dari partikel tertumbuk molekul sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Partikel tertumbuk molekul</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Ciri khas proses Wiener</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kenaikan bebas dan stasioner sampai memeriksa kenaikan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ciri khas proses Wiener. Subbab A-E menyusun dari kenaikan bebas dan stasioner sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Kenaikan bebas dan stasioner</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Sebaran posisi pada satu waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menelusuri lintasan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran posisi pada satu waktu. Subbab A-E menyusun dari contoh kasus sampai latihan menelusuri lintasan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Sebaran kenaikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kenaikan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran kenaikan. Subbab A-F menyusun dari contoh kasus sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Kovariansi antar waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kenaikan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kovariansi antar waktu. Subbab A-E menyusun dari contoh kasus sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Lintasan kontinu tetapi tak mulus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menelusuri lintasan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: lintasan kontinu tetapi tak mulus. Subbab A-E menyusun dari contoh kasus sampai latihan menelusuri lintasan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Variasi kuadrat sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kenaikan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: variasi kuadrat sederhana. Subbab A-F menyusun dari contoh kasus sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Proses Wiener dengan geseran dan skala</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kenaikan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: proses Wiener dengan geseran dan skala. Subbab A-E menyusun dari contoh kasus sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Gerak Brown sebagai batas jalan acak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menelusuri lintasan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gerak Brown sebagai batas jalan acak. Subbab A-E menyusun dari contoh kasus sampai latihan menelusuri lintasan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Contoh penerapan sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kenaikan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: contoh penerapan sederhana. Subbab A-F menyusun dari contoh kasus sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel sifat proses Wiener</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sifat sampai memeriksa kenaikan, dengan penekanan pada kolom pernyataan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel sifat proses Wiener. Subbab A-E menyusun dari kolom sifat sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Kolom sifat</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum gerak Brown</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menganggap lintasan dapat diturunkan sampai mencatat hasil, dengan penekanan pada salah memasang varian kenaikan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum gerak Brown. Subbab A-E menyusun dari menganggap lintasan dapat diturunkan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menganggap lintasan dapat diturunkan</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan sebaran posisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu waktu sampai memeriksa kenaikan, dengan penekanan pada soal dua waktu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan sebaran posisi. Subbab A-F menyusun dari soal satu waktu sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Soal satu waktu</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan kenaikan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal selang pendek sampai memeriksa kenaikan, dengan penekanan pada soal selang panjang.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan kenaikan. Subbab A-E menyusun dari soal selang pendek sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Soal selang pendek</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita harga saham sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun model.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita harga saham sederhana. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang melewati batas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa kenaikan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang melewati batas. Subbab A-F menyusun dari contoh pembanding sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gerak Brown dan simulasi lintasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kenaikan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gerak Brown dan simulasi lintasan. Subbab A-E menyusun dari contoh kasus sampai memeriksa kenaikan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus getaran partikel dalam zat cair</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus getaran partikel dalam zat cair. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

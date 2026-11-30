@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan pinjaman</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pokok yang dipinjam sampai memeriksa saldo pokok, dengan penekanan pada bunga sebagai biaya.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan pinjaman. Subbab A-F menyusun dari pokok yang dipinjam sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Pokok yang dipinjam</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Angsuran tetap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari besar angsuran dari pokok sampai memeriksa saldo pokok, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: angsuran tetap. Subbab A-E menyusun dari besar angsuran dari pokok sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Besar angsuran dari pokok</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Skedul angsuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom bunga pokok dan saldo sampai mencatat angsuran, dengan penekanan pada contoh pengisian.</p>
+<p><strong>Catatan:</strong> Inti bab ini: skedul angsuran. Subbab A-E menyusun dari kolom bunga pokok dan saldo sampai mencatat angsuran.</p>
 
 <details>
 <summary><h3>A. Kolom bunga pokok dan saldo</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Saldo pinjaman setelah pembayaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa saldo pokok, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: saldo pinjaman setelah pembayaran. Subbab A-F menyusun dari contoh kasus sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Bagian bunga dan bagian pokok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pola berubah tiap periode sampai memeriksa saldo pokok, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bagian bunga dan bagian pokok. Subbab A-E menyusun dari pola berubah tiap periode sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Pola berubah tiap periode</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Pinjaman dengan uang muka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pokok berkurang sampai mencatat angsuran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pinjaman dengan uang muka. Subbab A-E menyusun dari pokok berkurang sampai mencatat angsuran.</p>
 
 <details>
 <summary><h3>A. Pokok berkurang</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Pinjaman dengan masa tenggang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bunga tetap berjalan sampai memeriksa saldo pokok, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pinjaman dengan masa tenggang. Subbab A-F menyusun dari bunga tetap berjalan sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Bunga tetap berjalan</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Pembayaran tambahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mempercepat pelunasan sampai memeriksa saldo pokok, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pembayaran tambahan. Subbab A-E menyusun dari mempercepat pelunasan sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Mempercepat pelunasan</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Biaya provisi dan administrasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai mencatat angsuran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: biaya provisi dan administrasi. Subbab A-E menyusun dari contoh kasus sampai mencatat angsuran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tabel skedul pinjaman</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom periode sampai memeriksa saldo pokok, dengan penekanan pada kolom komponen angsuran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel skedul pinjaman. Subbab A-F menyusun dari kolom periode sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Kolom periode</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Kesalahan umum pinjaman</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah menghitung jumlah periode sampai memeriksa saldo pokok, dengan penekanan pada lupa uang muka.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum pinjaman. Subbab A-E menyusun dari salah menghitung jumlah periode sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Salah menghitung jumlah periode</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Latihan besar angsuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal langsung sampai mencatat angsuran, dengan penekanan pada soal dengan uang muka.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan besar angsuran. Subbab A-E menyusun dari soal langsung sampai mencatat angsuran.</p>
 
 <details>
 <summary><h3>A. Soal langsung</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan skedul</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua periode sampai memeriksa saldo pokok, dengan penekanan pada soal lima periode.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan skedul. Subbab A-F menyusun dari soal dua periode sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Soal dua periode</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Soal cerita kredit kendaraan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca brosur kredit sampai memeriksa saldo pokok, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita kredit kendaraan. Subbab A-E menyusun dari membaca brosur kredit sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Membaca brosur kredit</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Menaksir total bunga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai mencatat angsuran, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir total bunga. Subbab A-E menyusun dari contoh pembanding sampai mencatat angsuran.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Angsuran dan kemampuan bayar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa saldo pokok, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: angsuran dan kemampuan bayar. Subbab A-F menyusun dari contoh kasus sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan skedul dan saldo</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa saldo pokok, dengan penekanan pada menyusun.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan skedul dan saldo. Subbab A-E menyusun dari membaca soal sampai memeriksa saldo pokok.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus kredit rumah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca penawaran sampai mencatat angsuran, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus kredit rumah. Subbab A-E menyusun dari membaca penawaran sampai mencatat angsuran.</p>
 
 <details>
 <summary><h3>A. Membaca penawaran</h3></summary>

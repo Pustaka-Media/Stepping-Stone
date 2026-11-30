@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan uji proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan bagian dengan dugaan sampai memeriksa syarat contoh, dengan penekanan pada contoh data cacah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan uji proporsi. Subbab A-F menyusun dari membandingkan bagian dengan dugaan sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Membandingkan bagian dengan dugaan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Uji proporsi satu sampel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai memeriksa syarat contoh, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji proporsi satu sampel. Subbab A-E menyusun dari contoh data cacah sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Uji proporsi dengan koreksi kesinambungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai latihan memilih uji proporsi, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji proporsi dengan koreksi kesinambungan. Subbab A-E menyusun dari contoh data cacah sampai latihan memilih uji proporsi.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Uji beda dua proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai memeriksa syarat contoh, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji beda dua proporsi. Subbab A-F menyusun dari contoh data cacah sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Uji gabung proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai memeriksa syarat contoh, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji gabung proporsi. Subbab A-E menyusun dari contoh data cacah sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Uji proporsi untuk contoh kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai latihan memilih uji proporsi, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji proporsi untuk contoh kecil. Subbab A-E menyusun dari contoh data cacah sampai latihan memilih uji proporsi.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Uji beda dua proporsi berpasangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai memeriksa syarat contoh, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji beda dua proporsi berpasangan. Subbab A-F menyusun dari contoh data cacah sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Menentukan ukuran contoh untuk uji proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai memeriksa syarat contoh, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menentukan ukuran contoh untuk uji proporsi. Subbab A-E menyusun dari contoh data cacah sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Memilih uji proporsi yang tepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua tingkat kelulusan sampai latihan memilih uji proporsi, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih uji proporsi yang tepat. Subbab A-E menyusun dari contoh dua tingkat kelulusan sampai latihan memilih uji proporsi.</p>
 
 <details>
 <summary><h3>A. Contoh dua tingkat kelulusan</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tafsiran hasil uji proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai memeriksa syarat contoh, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran hasil uji proporsi. Subbab A-F menyusun dari contoh data cacah sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel peta uji proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom keadaan sampai memeriksa syarat contoh, dengan penekanan pada kolom uji yang dipakai.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel peta uji proporsi. Subbab A-E menyusun dari kolom keadaan sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Kolom keadaan</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum uji proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lupa syarat kecukupan cacah sampai mencatat nilai z hitung, dengan penekanan pada salah memakai galat baku gabung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum uji proporsi. Subbab A-E menyusun dari lupa syarat kecukupan cacah sampai mencatat nilai z hitung.</p>
 
 <details>
 <summary><h3>A. Lupa syarat kecukupan cacah</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan satu proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa syarat contoh, dengan penekanan pada soal dengan koreksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan satu proporsi. Subbab A-F menyusun dari soal sederhana sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan dua proporsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal bebas sampai memeriksa syarat contoh, dengan penekanan pada soal berpasangan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua proporsi. Subbab A-E menyusun dari soal bebas sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Soal bebas</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita uji klaim tingkat kelulusan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat nilai z hitung, dengan penekanan pada memilih uji.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita uji klaim tingkat kelulusan. Subbab A-E menyusun dari membaca data sampai mencatat nilai z hitung.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir beda proporsi nyata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua tingkat kelulusan sampai memeriksa syarat contoh, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir beda proporsi nyata. Subbab A-F menyusun dari contoh dua tingkat kelulusan sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh dua tingkat kelulusan</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Uji proporsi dan kebijakan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh data cacah sampai memeriksa syarat contoh, dengan penekanan pada memeriksa cacah keberhasilan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji proporsi dan kebijakan. Subbab A-E menyusun dari contoh data cacah sampai memeriksa syarat contoh.</p>
 
 <details>
 <summary><h3>A. Contoh data cacah</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus perbandingan dua kampanye</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat nilai z hitung, dengan penekanan pada menguji.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus perbandingan dua kampanye. Subbab A-E menyusun dari membaca data sampai mencatat nilai z hitung.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

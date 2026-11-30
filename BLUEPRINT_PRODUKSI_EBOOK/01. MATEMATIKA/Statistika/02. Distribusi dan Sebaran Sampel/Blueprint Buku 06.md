@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan aproksimasi distribusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari alasan bentuk rumit didekati bentuk baku sampai memeriksa ketepatan, dengan penekanan pada syarat bentuk baku yang dipakai.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan aproksimasi distribusi. Subbab A-F menyusun dari alasan bentuk rumit didekati bentuk baku sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Alasan bentuk rumit didekati bentuk baku</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Teorema batas pusat sebagai alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pernyataan teorema batas pusat sampai menyimpulkan syarat pemakaian, dengan penekanan pada syarat ukuran contoh.</p>
+<p><strong>Catatan:</strong> Inti bab ini: teorema batas pusat sebagai alat. Subbab A-E menyusun dari pernyataan teorema batas pusat sampai menyimpulkan syarat pemakaian.</p>
 
 <details>
 <summary><h3>A. Pernyataan teorema batas pusat</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Menghampiri sebaran rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk baku rata-rata contoh sampai mencatat nilai z rata-rata, dengan penekanan pada contoh hitung peluang rata-rata.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghampiri sebaran rata-rata contoh. Subbab A-E menyusun dari bentuk baku rata-rata contoh sampai mencatat nilai z rata-rata.</p>
 
 <details>
 <summary><h3>A. Bentuk baku rata-rata contoh</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Menghampiri sebaran jumlah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk baku jumlah peubah sampai memeriksa ketepatan, dengan penekanan pada contoh hitung peluang jumlah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghampiri sebaran jumlah. Subbab A-F menyusun dari bentuk baku jumlah peubah sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Bentuk baku jumlah peubah</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Menghampiri binomial dengan normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari syarat hamparan sebaran binomial sampai mencatat nilai z binomial, dengan penekanan pada contoh hitung peluang binomial.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghampiri binomial dengan normal. Subbab A-E menyusun dari syarat hamparan sebaran binomial sampai mencatat nilai z binomial.</p>
 
 <details>
 <summary><h3>A. Syarat hamparan sebaran binomial</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Koreksi kesinambungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghampiri sebaran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: koreksi kesinambungan. Subbab A-E menyusun dari contoh kasus sampai latihan menghampiri sebaran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menghampiri Poisson dengan normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghampiri Poisson dengan normal. Subbab A-F menyusun dari contoh kasus sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Syarat kecukupan aproksimasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: syarat kecukupan aproksimasi. Subbab A-E menyusun dari contoh kasus sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Memeriksa ketepatan aproksimasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan menghampiri sebaran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memeriksa ketepatan aproksimasi. Subbab A-E menyusun dari contoh pembanding sampai latihan menghampiri sebaran.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Memilih aproksimasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ketepatan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: memilih aproksimasi. Subbab A-F menyusun dari contoh pembanding sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel syarat aproksimasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sebaran asal sampai memeriksa ketepatan, dengan penekanan pada kolom syarat pemakaian.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel syarat aproksimasi. Subbab A-E menyusun dari kolom sebaran asal sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Kolom sebaran asal</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum aproksimasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai hampiran normal untuk contoh sangat kecil sampai mencatat hasil, dengan penekanan pada lupa koreksi kesinambungan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum aproksimasi. Subbab A-E menyusun dari memakai hampiran normal untuk contoh sangat kecil sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memakai hampiran normal untuk contoh sangat kecil</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan binomial ke normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal tanpa koreksi sampai memeriksa ketepatan, dengan penekanan pada soal dengan koreksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan binomial ke normal. Subbab A-F menyusun dari soal tanpa koreksi sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Soal tanpa koreksi</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan rata-rata dan jumlah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal rata-rata sampai memeriksa ketepatan, dengan penekanan pada soal jumlah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan rata-rata dan jumlah. Subbab A-E menyusun dari soal rata-rata sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Soal rata-rata</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita peluang total belanja</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghampiri.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita peluang total belanja. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir galat hampiran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ketepatan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir galat hampiran. Subbab A-F menyusun dari contoh pembanding sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Aproksimasi dan rancangan contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: aproksimasi dan rancangan contoh. Subbab A-E menyusun dari contoh kasus sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus peluang antrean melebihi kapasitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus peluang antrean melebihi kapasitas. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

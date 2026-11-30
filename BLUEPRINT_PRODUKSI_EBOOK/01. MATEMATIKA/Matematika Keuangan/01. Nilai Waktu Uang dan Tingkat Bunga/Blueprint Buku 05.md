@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan inflasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari daya beli menurun sampai memeriksa daya beli, dengan penekanan pada indeks harga sebagai ukuran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan inflasi. Subbab A-F menyusun dari daya beli menurun sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Daya beli menurun</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Suku bunga nominal dan real</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus Fisher sederhana sampai memeriksa daya beli, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: suku bunga nominal dan real. Subbab A-E menyusun dari rumus Fisher sederhana sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Rumus Fisher sederhana</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Menghitung tingkat real</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari nominal dan inflasi sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung tingkat real. Subbab A-E menyusun dari dari nominal dan inflasi sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Dari nominal dan inflasi</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Inflasi kumulatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari indeks dari tahun ke tahun sampai memeriksa daya beli, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: inflasi kumulatif. Subbab A-F menyusun dari indeks dari tahun ke tahun sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Indeks dari tahun ke tahun</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Nilai riil arus kas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mendiskonto dengan tingkat real sampai memeriksa daya beli, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: nilai riil arus kas. Subbab A-E menyusun dari mendiskonto dengan tingkat real sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Mendiskonto dengan tingkat real</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Penyesuaian gaji dan inflasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari daya beli gaji tetap sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: penyesuaian gaji dan inflasi. Subbab A-E menyusun dari daya beli gaji tetap sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Daya beli gaji tetap</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Membaca indeks harga konsumen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca angka indeks sampai memeriksa daya beli, dengan penekanan pada menghitung perubahan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membaca indeks harga konsumen. Subbab A-F menyusun dari membaca angka indeks sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Membaca angka indeks</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Determinan tingkat bunga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari permintaan dana sampai memeriksa daya beli, dengan penekanan pada penawaran dana.</p>
+<p><strong>Catatan:</strong> Inti bab ini: determinan tingkat bunga. Subbab A-E menyusun dari permintaan dana sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Permintaan dana</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Struktur risiko tingkat bunga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari premi risiko pinjaman sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: struktur risiko tingkat bunga. Subbab A-E menyusun dari premi risiko pinjaman sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Premi risiko pinjaman</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tingkat bunga dan kebijakan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari suku bunga acuan sampai memeriksa daya beli, dengan penekanan pada dampak ke tabungan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tingkat bunga dan kebijakan. Subbab A-F menyusun dari suku bunga acuan sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Suku bunga acuan</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel perbandingan tingkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom jenis tingkat sampai memeriksa daya beli, dengan penekanan pada kolom rumus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel perbandingan tingkat. Subbab A-E menyusun dari kolom jenis tingkat sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Kolom jenis tingkat</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum inflasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengurangi langsung dua persen sampai mencatat hasil, dengan penekanan pada lupa sifat kumulatif.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum inflasi. Subbab A-E menyusun dari mengurangi langsung dua persen sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Mengurangi langsung dua persen</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan tingkat real</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal Fisher sampai memeriksa daya beli, dengan penekanan pada soal kumulatif.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan tingkat real. Subbab A-F menyusun dari soal Fisher sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Soal Fisher</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan daya beli</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal gaji sampai memeriksa daya beli, dengan penekanan pada soal tabungan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan daya beli. Subbab A-E menyusun dari soal gaji sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Soal gaji</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita kenaikan harga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data harga sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita kenaikan harga. Subbab A-E menyusun dari membaca data harga sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data harga</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir dampak inflasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa daya beli, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir dampak inflasi. Subbab A-F menyusun dari contoh pembanding sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Gabungan inflasi dan nilai waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal sampai memeriksa daya beli, dengan penekanan pada menyesuaikan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gabungan inflasi dan nilai waktu. Subbab A-E menyusun dari membaca soal sampai memeriksa daya beli.</p>
 
 <details>
 <summary><h3>A. Membaca soal</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus target dana pensiun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca target sampai mencatat hasil, dengan penekanan pada menyesuaikan inflasi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus target dana pensiun. Subbab A-E menyusun dari membaca target sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca target</h3></summary>

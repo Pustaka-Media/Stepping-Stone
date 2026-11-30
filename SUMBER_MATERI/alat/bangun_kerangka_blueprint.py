@@ -71,8 +71,9 @@ def bangun(dasar: Path, nomor: int, judul: str, bab: list, pola: list[int],
         asli = [rapi(x) for x in subbab]
         kecil = lambda x: (x[:1].lower() + x[1:]) if x else x
         catatan = (
-            f"Bab ini bergerak dari {kecil(asli[0])} sampai {kecil(asli[-1])}, "
-            f"dengan penekanan pada {kecil(asli[min(1, len(asli) - 1)])}."
+            f"Inti bab ini: {kecil(judul_bab)}. "
+            f"Subbab {HURUF[0]}-{HURUF[len(sub) - 1]} menyusun dari {kecil(asli[0])} "
+            f"sampai {kecil(asli[-1])}."
         )
         baris += [
             "<details>",

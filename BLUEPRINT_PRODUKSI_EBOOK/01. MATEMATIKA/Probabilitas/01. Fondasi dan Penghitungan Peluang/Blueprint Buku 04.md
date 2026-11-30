@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan peluang bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari peluang dengan informasi tambahan sampai memeriksa ketergantungan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan peluang bersyarat. Subbab A-F menyusun dari peluang dengan informasi tambahan sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Peluang dengan informasi tambahan</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Definisi peluang bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus nisbah sampai memeriksa ketergantungan, dengan penekanan pada contoh dua dadu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: definisi peluang bersyarat. Subbab A-E menyusun dari rumus nisbah sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Rumus nisbah</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Aturan perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari peluang irisan dari bersyarat sampai mencatat hasil, dengan penekanan pada contoh pengambilan tanpa pengembalian.</p>
+<p><strong>Catatan:</strong> Inti bab ini: aturan perkalian. Subbab A-E menyusun dari peluang irisan dari bersyarat sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Peluang irisan dari bersyarat</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Peristiwa saling bebas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari definisi sampai memeriksa ketergantungan, dengan penekanan pada uji dengan rumus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peristiwa saling bebas. Subbab A-F menyusun dari definisi sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Definisi</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Membedakan lepas dan bebas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ketergantungan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membedakan lepas dan bebas. Subbab A-E menyusun dari contoh pembanding sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Ketergantungan positif dan negatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghitung bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ketergantungan positif dan negatif. Subbab A-E menyusun dari contoh kasus sampai latihan menghitung bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Hukum peluang total</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilah menurut kasus sampai memeriksa ketergantungan, dengan penekanan pada contoh dua pabrik.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hukum peluang total. Subbab A-F menyusun dari memilah menurut kasus sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Memilah menurut kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Pohon peluang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menggambar cabang sampai memeriksa ketergantungan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pohon peluang. Subbab A-E menyusun dari menggambar cabang sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Menggambar cabang</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Pengambilan tanpa pengembalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua bola sampai latihan menghitung bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengambilan tanpa pengembalian. Subbab A-E menyusun dari contoh dua bola sampai latihan menghitung bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh dua bola</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Pengambilan dengan pengembalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua bola sampai memeriksa ketergantungan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengambilan dengan pengembalian. Subbab A-F menyusun dari contoh dua bola sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Contoh dua bola</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel kontingensi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketergantungan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel kontingensi. Subbab A-E menyusun dari contoh kasus sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum peluang bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tertukar arah syarat sampai mencatat hasil, dengan penekanan pada mengalikan peristiwa tak bebas seolah bebas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum peluang bersyarat. Subbab A-E menyusun dari tertukar arah syarat sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Tertukar arah syarat</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan bersyarat dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal kartu sampai memeriksa ketergantungan, dengan penekanan pada soal bola berwarna.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan bersyarat dasar. Subbab A-F menyusun dari soal kartu sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Soal kartu</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan hukum total</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua jalur produksi sampai memeriksa ketergantungan, dengan penekanan pada soal dua kotak.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan hukum total. Subbab A-E menyusun dari soal dua jalur produksi sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Soal dua jalur produksi</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita uji mutu dua mesin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data mesin sampai mencatat hasil, dengan penekanan pada menghitung bersyarat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita uji mutu dua mesin. Subbab A-E menyusun dari membaca data mesin sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data mesin</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir dampak informasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ketergantungan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir dampak informasi. Subbab A-F menyusun dari contoh pembanding sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel bersyarat lengkap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom peristiwa sampai memeriksa ketergantungan, dengan penekanan pada kolom peluang bersyarat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel bersyarat lengkap. Subbab A-E menyusun dari kolom peristiwa sampai memeriksa ketergantungan.</p>
 
 <details>
 <summary><h3>A. Kolom peristiwa</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus peluang lolos seleksi bertahap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus peluang lolos seleksi bertahap. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

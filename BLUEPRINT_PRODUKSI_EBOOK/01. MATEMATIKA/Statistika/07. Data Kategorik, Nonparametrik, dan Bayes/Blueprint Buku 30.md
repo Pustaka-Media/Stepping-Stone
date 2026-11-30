@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan metode nonparametrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tak bergantung bentuk sebaran sampai memeriksa statistik uji, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan metode nonparametrik. Subbab A-F menyusun dari tak bergantung bentuk sebaran sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Tak bergantung bentuk sebaran</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Uji tanda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa statistik uji, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji tanda. Subbab A-E menyusun dari contoh kasus sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Uji peringkat bertanda Wilcoxon</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeringkat data, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji peringkat bertanda Wilcoxon. Subbab A-E menyusun dari contoh kasus sampai latihan memeringkat data.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Uji Mann-Whitney</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa statistik uji, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji Mann-Whitney. Subbab A-F menyusun dari contoh kasus sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Uji Kruskal-Wallis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa statistik uji, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji Kruskal-Wallis. Subbab A-E menyusun dari contoh kasus sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Uji kesesuaian khi-kuadrat pada data peringkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan memeringkat data, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji kesesuaian khi-kuadrat pada data peringkat. Subbab A-E menyusun dari contoh kasus sampai latihan memeringkat data.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Korelasi peringkat sebagai alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa statistik uji, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: korelasi peringkat sebagai alat. Subbab A-F menyusun dari contoh kasus sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Kapan memilih nonparametrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa statistik uji, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kapan memilih nonparametrik. Subbab A-E menyusun dari contoh pembanding sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Membandingkan daya dengan uji parametrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai latihan memeringkat data, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membandingkan daya dengan uji parametrik. Subbab A-E menyusun dari contoh pembanding sampai latihan memeringkat data.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tafsiran hasil nonparametrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa statistik uji, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran hasil nonparametrik. Subbab A-F menyusun dari contoh kasus sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel pilihan uji nonparametrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom keadaan data sampai memeriksa statistik uji, dengan penekanan pada kolom uji yang dipakai.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel pilihan uji nonparametrik. Subbab A-E menyusun dari kolom keadaan data sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Kolom keadaan data</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum nonparametrik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai uji peringkat untuk data berpasangan salah susun sampai mencatat hasil, dengan penekanan pada mengabaikan peringkat kembar.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum nonparametrik. Subbab A-E menyusun dari memakai uji peringkat untuk data berpasangan salah susun sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Memakai uji peringkat untuk data berpasangan salah susun</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dua kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal Wilcoxon sampai memeriksa statistik uji, dengan penekanan pada soal Mann-Whitney.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua kelompok. Subbab A-F menyusun dari soal Wilcoxon sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Soal Wilcoxon</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan banyak kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal Kruskal-Wallis sampai memeriksa statistik uji, dengan penekanan pada soal pembanding.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan banyak kelompok. Subbab A-E menyusun dari soal Kruskal-Wallis sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Soal Kruskal-Wallis</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita perbandingan dua obat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada memilih uji.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita perbandingan dua obat. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir kekuatan bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa statistik uji, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir kekuatan bukti. Subbab A-F menyusun dari contoh pembanding sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Nonparametrik dan data kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa statistik uji, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: nonparametrik dan data kecil. Subbab A-E menyusun dari contoh kasus sampai memeriksa statistik uji.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus uji skor kepuasan tiga layanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menganalisis.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus uji skor kepuasan tiga layanan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

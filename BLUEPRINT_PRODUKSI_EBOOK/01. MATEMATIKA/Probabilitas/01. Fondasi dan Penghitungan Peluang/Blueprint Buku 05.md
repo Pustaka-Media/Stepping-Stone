@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan penalaran sebab-mundur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari akibat menuju sebab sampai memeriksa posterior, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan penalaran sebab-mundur. Subbab A-F menyusun dari dari akibat menuju sebab sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Dari akibat menuju sebab</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Rumus Bayes dua hipotesis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa posterior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rumus Bayes dua hipotesis. Subbab A-E menyusun dari contoh kasus sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Rumus Bayes banyak hipotesis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun prior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: rumus Bayes banyak hipotesis. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun prior.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Prior dan posterior</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti keduanya sampai memeriksa posterior, dengan penekanan pada contoh pembaruan keyakinan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: prior dan posterior. Subbab A-F menyusun dari arti keduanya sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Arti keduanya</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Menyusun tabel Bayes</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom hipotesis sampai memeriksa posterior, dengan penekanan pada kolom peluang dan hasil kali.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menyusun tabel Bayes. Subbab A-E menyusun dari kolom hipotesis sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Kolom hipotesis</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Pohon peluang terbalik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun prior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pohon peluang terbalik. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun prior.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Bayes pada uji penyakit</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa posterior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bayes pada uji penyakit. Subbab A-F menyusun dari contoh kasus sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Pengaruh peluang dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa posterior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengaruh peluang dasar. Subbab A-E menyusun dari contoh pembanding sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Bayes berulang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua kali pembaruan sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bayes berulang. Subbab A-E menyusun dari dua kali pembaruan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Dua kali pembaruan</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Bayes untuk pemilihan sumber</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa posterior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bayes untuk pemilihan sumber. Subbab A-F menyusun dari contoh kasus sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Menaksir dampak hasil uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa posterior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir dampak hasil uji. Subbab A-E menyusun dari contoh kasus sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum Bayes</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membalik syarat tanpa menimbang prior sampai mencatat hasil, dengan penekanan pada lupa menjumlah penyebut.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum Bayes. Subbab A-E menyusun dari membalik syarat tanpa menimbang prior sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membalik syarat tanpa menimbang prior</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan dua hipotesis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua kotak sampai memeriksa posterior, dengan penekanan pada soal dua mesin.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan dua hipotesis. Subbab A-F menyusun dari soal dua kotak sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Soal dua kotak</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan uji diagnostik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal penyakit langka sampai memeriksa posterior, dengan penekanan pada soal penyakit umum.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan uji diagnostik. Subbab A-E menyusun dari soal penyakit langka sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Soal penyakit langka</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita hasil uji saring</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data uji sampai mencatat hasil, dengan penekanan pada menghitung posterior.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita hasil uji saring. Subbab A-E menyusun dari membaca data uji sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data uji</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir keyakinan akhir</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa posterior, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir keyakinan akhir. Subbab A-F menyusun dari contoh pembanding sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Bayes dan keputusan lanjutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa posterior, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bayes dan keputusan lanjutan. Subbab A-E menyusun dari contoh kasus sampai memeriksa posterior.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus penelusuran sumber cacat produk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus penelusuran sumber cacat produk. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

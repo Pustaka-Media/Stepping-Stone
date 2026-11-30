@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan bersyarat pada tingkat peubah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari informasi mengubah sebaran sampai memeriksa harapan bersyarat, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan bersyarat pada tingkat peubah. Subbab A-F menyusun dari informasi mengubah sebaran sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Informasi mengubah sebaran</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Massa bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus pembagian sampai memeriksa harapan bersyarat, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: massa bersyarat. Subbab A-E menyusun dari rumus pembagian sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Rumus pembagian</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Harapan bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rata-rata pada satu nilai syarat sampai mencatat hasil, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan bersyarat. Subbab A-E menyusun dari rata-rata pada satu nilai syarat sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Rata-rata pada satu nilai syarat</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Harapan bersyarat sebagai fungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harapan bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan bersyarat sebagai fungsi. Subbab A-F menyusun dari contoh kasus sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Hukum harapan total</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harapan bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hukum harapan total. Subbab A-E menyusun dari contoh kasus sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Hukum varian total</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghitung bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hukum varian total. Subbab A-E menyusun dari contoh kasus sampai latihan menghitung bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Harapan bersyarat pada dua tahap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harapan bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan bersyarat pada dua tahap. Subbab A-F menyusun dari contoh kasus sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Peramalan dengan harapan bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harapan bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: peramalan dengan harapan bersyarat. Subbab A-E menyusun dari contoh kasus sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Varian bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghitung bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: varian bersyarat. Subbab A-E menyusun dari contoh kasus sampai latihan menghitung bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Tafsiran harapan bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harapan bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran harapan bersyarat. Subbab A-F menyusun dari contoh kasus sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel harapan per kelompok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom kelompok sampai memeriksa harapan bersyarat, dengan penekanan pada kolom peluang dan harapan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel harapan per kelompok. Subbab A-E menyusun dari kolom kelompok sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Kolom kelompok</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tertukar arah syarat sampai mencatat hasil, dengan penekanan pada lupa menimbang peluang kelompok.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum bersyarat. Subbab A-E menyusun dari tertukar arah syarat sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Tertukar arah syarat</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan massa bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua kotak sampai memeriksa harapan bersyarat, dengan penekanan pada soal dua kelompok.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan massa bersyarat. Subbab A-F menyusun dari soal dua kotak sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Soal dua kotak</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan hukum total</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal harapan total sampai memeriksa harapan bersyarat, dengan penekanan pada soal varian total.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan hukum total. Subbab A-E menyusun dari soal harapan total sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Soal harapan total</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita peramalan permintaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun bersyarat.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita peramalan permintaan. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir perbaikan ramalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa harapan bersyarat, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir perbaikan ramalan. Subbab A-F menyusun dari contoh pembanding sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Bersyarat dan pengambilan keputusan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa harapan bersyarat, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bersyarat dan pengambilan keputusan. Subbab A-E menyusun dari contoh kasus sampai memeriksa harapan bersyarat.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus panen dengan dua cuaca</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus panen dengan dua cuaca. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>

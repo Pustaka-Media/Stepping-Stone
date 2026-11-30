@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan regresi untuk respon biner</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hasil dua kategori sampai memeriksa kelayakan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan regresi untuk respon biner. Subbab A-F menyusun dari hasil dua kategori sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Hasil dua kategori</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Hubungan peluang dan logaritma odds</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari odds dan logit sampai memeriksa kelayakan, dengan penekanan pada contoh mengubah peluang ke logit.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hubungan peluang dan logaritma odds. Subbab A-E menyusun dari odds dan logit sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Odds dan logit</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Bentuk model logistik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk linear pada skala logit sampai mencatat hasil, dengan penekanan pada contoh kurva logistik.</p>
+<p><strong>Catatan:</strong> Inti bab ini: bentuk model logistik. Subbab A-E menyusun dari bentuk linear pada skala logit sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Bentuk linear pada skala logit</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Pendugaan koefisien logistik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kemungkinan maksimum untuk respon biner sampai memeriksa kelayakan, dengan penekanan pada contoh taksiran satu peubah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pendugaan koefisien logistik. Subbab A-F menyusun dari kemungkinan maksimum untuk respon biner sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Kemungkinan maksimum untuk respon biner</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: Tafsiran rasio odds</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rasio odds dari koefisien sampai memeriksa kelayakan, dengan penekanan pada contoh tafsir rasio odds.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tafsiran rasio odds. Subbab A-E menyusun dari rasio odds dari koefisien sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Rasio odds dari koefisien</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Uji keberartian koefisien</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari uji Wald koefisien logistik sampai mencatat hasil, dengan penekanan pada contoh uji satu koefisien.</p>
+<p><strong>Catatan:</strong> Inti bab ini: uji keberartian koefisien. Subbab A-E menyusun dari uji Wald koefisien logistik sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Uji Wald koefisien logistik</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menilai kelayakan model logistik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ukuran kelayakan model logistik sampai memeriksa kelayakan, dengan penekanan pada contoh penilaian kelayakan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menilai kelayakan model logistik. Subbab A-F menyusun dari ukuran kelayakan model logistik sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Ukuran kelayakan model logistik</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Ramalan peluang dengan model</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kelayakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ramalan peluang dengan model. Subbab A-E menyusun dari contoh kasus sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Regresi Poisson untuk data cacah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun model peluang, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: regresi Poisson untuk data cacah. Subbab A-E menyusun dari contoh kasus sampai latihan menyusun model peluang.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Model log-linear untuk tabel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kelayakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: model log-linear untuk tabel. Subbab A-F menyusun dari contoh kasus sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Gagasan model linier terumumkan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa kelayakan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan model linier terumumkan. Subbab A-E menyusun dari contoh kasus sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum regresi logistik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menafsirkan koefisien sebagai perubahan peluang sampai mencatat hasil, dengan penekanan pada mengabaikan kolinearitas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum regresi logistik. Subbab A-E menyusun dari menafsirkan koefisien sebagai perubahan peluang sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menafsirkan koefisien sebagai perubahan peluang</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan odds dan logit</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua kategori sampai memeriksa kelayakan, dengan penekanan pada soal satu peubah penjelas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan odds dan logit. Subbab A-F menyusun dari soal dua kategori sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Soal dua kategori</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan tafsiran rasio odds</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa kelayakan, dengan penekanan pada soal dua peubah.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan tafsiran rasio odds. Subbab A-E menyusun dari soal sederhana sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita model kelulusan siswa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data kelulusan sampai mencatat hasil, dengan penekanan pada menyusun model logistik kelulusan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita model kelulusan siswa. Subbab A-E menyusun dari membaca data kelulusan sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data kelulusan</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang kejadian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa kelayakan, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang kejadian. Subbab A-F menyusun dari contoh pembanding sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Tabel koefisien dan rasio odds</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom peubah sampai memeriksa kelayakan, dengan penekanan pada kolom koefisien.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel koefisien dan rasio odds. Subbab A-E menyusun dari kolom peubah sampai memeriksa kelayakan.</p>
 
 <details>
 <summary><h3>A. Kolom peubah</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus model kejadian gagal mesin</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data kegagalan mesin sampai mencatat hasil, dengan penekanan pada menganalisis model kegagalan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus model kejadian gagal mesin. Subbab A-E menyusun dari membaca data kegagalan mesin sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data kegagalan mesin</h3></summary>

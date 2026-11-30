@@ -7,7 +7,7 @@
 <details>
 <summary><h2>Bab 1: Gagasan teorema batas pusat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah menuju bentuk lonceng sampai memeriksa ketepatan hampiran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan teorema batas pusat. Subbab A-F menyusun dari jumlah menuju bentuk lonceng sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Jumlah menuju bentuk lonceng</h3></summary>
@@ -44,7 +44,7 @@
 <details>
 <summary><h2>Bab 2: Pernyataan teorema batas pusat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari syarat dan bentuk sampai memeriksa ketepatan hampiran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pernyataan teorema batas pusat. Subbab A-E menyusun dari syarat dan bentuk sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Syarat dan bentuk</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Membakukan rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan membakukan jumlah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: membakukan rata-rata contoh. Subbab A-E menyusun dari contoh kasus sampai latihan membakukan jumlah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -108,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Menghitung peluang dengan hampiran normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan hampiran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung peluang dengan hampiran normal. Subbab A-F menyusun dari contoh kasus sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -145,7 +145,7 @@
 <details>
 <summary><h2>Bab 5: De Moivre-Laplace</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hampiran binomial dengan normal sampai memeriksa ketepatan hampiran, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Inti bab ini: de Moivre-Laplace. Subbab A-E menyusun dari hampiran binomial dengan normal sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Hampiran binomial dengan normal</h3></summary>
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Koreksi kesinambungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan membakukan jumlah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: koreksi kesinambungan. Subbab A-E menyusun dari contoh kasus sampai latihan membakukan jumlah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -209,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Ketepatan hampiran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ketepatan hampiran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: ketepatan hampiran. Subbab A-F menyusun dari contoh pembanding sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -246,7 +246,7 @@
 <details>
 <summary><h2>Bab 8: Pengaruh ukuran contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan hampiran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: pengaruh ukuran contoh. Subbab A-E menyusun dari contoh kasus sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -278,7 +278,7 @@
 <details>
 <summary><h2>Bab 9: Hampiran untuk sebaran Poisson</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan membakukan jumlah, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: hampiran untuk sebaran Poisson. Subbab A-E menyusun dari contoh kasus sampai latihan membakukan jumlah.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -310,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Jumlah peubah tak sejenis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan hampiran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: jumlah peubah tak sejenis. Subbab A-F menyusun dari contoh kasus sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -347,7 +347,7 @@
 <details>
 <summary><h2>Bab 11: Tabel nilai normal baku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom nilai z sampai memeriksa ketepatan hampiran, dengan penekanan pada kolom luas.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel nilai normal baku. Subbab A-E menyusun dari kolom nilai z sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Kolom nilai z</h3></summary>
@@ -379,7 +379,7 @@
 <details>
 <summary><h2>Bab 12: Kesalahan umum teorema batas pusat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lupa membagi simpangan baku sampai mencatat hasil, dengan penekanan pada lupa koreksi kesinambungan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum teorema batas pusat. Subbab A-E menyusun dari lupa membagi simpangan baku sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Lupa membagi simpangan baku</h3></summary>
@@ -411,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Latihan rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal koin sampai memeriksa ketepatan hampiran, dengan penekanan pada soal pengukuran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan rata-rata contoh. Subbab A-F menyusun dari soal koin sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Soal koin</h3></summary>
@@ -448,7 +448,7 @@
 <details>
 <summary><h2>Bab 14: Latihan binomial dengan normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal tanpa koreksi sampai memeriksa ketepatan hampiran, dengan penekanan pada soal dengan koreksi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: latihan binomial dengan normal. Subbab A-E menyusun dari soal tanpa koreksi sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Soal tanpa koreksi</h3></summary>
@@ -480,7 +480,7 @@
 <details>
 <summary><h2>Bab 15: Soal cerita beban listrik harian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghampiri.</p>
+<p><strong>Catatan:</strong> Inti bab ini: soal cerita beban listrik harian. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
@@ -512,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menaksir peluang melebihi batas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa ketepatan hampiran, dengan penekanan pada memeriksa kewajaran.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menaksir peluang melebihi batas. Subbab A-F menyusun dari contoh pembanding sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Contoh pembanding</h3></summary>
@@ -549,7 +549,7 @@
 <details>
 <summary><h2>Bab 17: Teorema batas pusat dan rancangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan hampiran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: teorema batas pusat dan rancangan. Subbab A-E menyusun dari contoh kasus sampai memeriksa ketepatan hampiran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -581,7 +581,7 @@
 <details>
 <summary><h2>Bab 18: Kajian kasus antrean muatan gudang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kajian kasus antrean muatan gudang. Subbab A-E menyusun dari membaca data sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Membaca data</h3></summary>
