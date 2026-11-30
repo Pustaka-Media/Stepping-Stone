@@ -1,1 +1,0 @@
-PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN R09 PARSIAL; full_authoring_added= 5 procedures_rewritten= 41 new_claim_tests= 9

@@ -1,1 +1,0 @@
-PASS_LOKAL_BUKAN_AUDIT_INDEPENDEN R12; T1/T2/T4/T5/T6/T7/T8/T9 checked locally; T3 remains partial because legacy cases without text binding are preserved; audit remains BELUM_LULUS.
