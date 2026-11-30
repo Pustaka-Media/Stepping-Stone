@@ -3,37 +3,37 @@
 <h2>Daftar Bab Buku 31</h2>
 
 <details>
-<summary><h2>Bab 1: Besaran dan satuan</h2></summary>
+<summary><h2>Bab 1: Besaran panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari besaran yang diukur sampai kesalahan membaca alat, dengan penekanan pada satuan baku dan tidak baku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti panjang sampai memeriksa hasil ukur, dengan penekanan pada satuan baku.</p>
 
 <details>
-<summary><h3>A. Besaran yang diukur</h3></summary>
+<summary><h3>A. Arti panjang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Satuan baku dan tidak baku</h3></summary>
+<summary><h3>B. Satuan baku</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis hasil ukur dengan satuan</h3></summary>
+<summary><h3>C. Alat ukur panjang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Ketelitian alat ukur</h3></summary>
+<summary><h3>D. Contoh benda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Kesalahan membaca alat</h3></summary>
+<summary><h3>E. Memeriksa hasil ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Besaran yang diukur pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Arti panjang pada soal sehari-hari</h3></summary>
 
 </details>
 
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Satuan panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari milimeter sampai kilometer sampai memilih satuan yang tepat, dengan penekanan pada hubungan antar satuan panjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari milimeter sampai kilometer sampai mengukur ulang dengan alat lain, dengan penekanan pada hubungan antar satuan.</p>
 
 <details>
 <summary><h3>A. Milimeter sampai kilometer</h3></summary>
@@ -50,609 +50,609 @@
 </details>
 
 <details>
-<summary><h3>B. Hubungan antar satuan panjang</h3></summary>
+<summary><h3>B. Hubungan antar satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengubah satuan naik</h3></summary>
+<summary><h3>C. Memilih satuan tepat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengubah satuan turun</h3></summary>
+<summary><h3>D. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih satuan yang tepat</h3></summary>
+<summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Mengukur panjang</h2></summary>
+<summary><h2>Bab 3: Mengubah satuan ke satuan lebih kecil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur dengan penggaris sampai menghitung selisih ukuran, dengan penekanan pada mengukur dengan meteran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan perkalian sepuluh sampai menulis catatan ukur, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Mengukur dengan penggaris</h3></summary>
+<summary><h3>A. Aturan perkalian sepuluh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengukur dengan meteran</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengukur benda tidak lurus</h3></summary>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mencatat hasil ukur</h3></summary>
+<summary><h3>D. Membaca skala dengan teliti</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghitung selisih ukuran</h3></summary>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengukur dengan penggaris pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Aturan perkalian sepuluh pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengukur dengan penggaris</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Aturan perkalian sepuluh</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Keliling dan panjang total</h2></summary>
+<summary><h2>Bab 4: Mengubah satuan ke satuan lebih besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari keliling bangun sederhana sampai memeriksa hasil dengan gambar, dengan penekanan pada panjang tali yang dibutuhkan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan pembagian sepuluh sampai menulis catatan ukur, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Keliling bangun sederhana</h3></summary>
+<summary><h3>A. Aturan pembagian sepuluh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Panjang tali yang dibutuhkan</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jarak tempuh berkeliling</h3></summary>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung sisa bahan</h3></summary>
+<summary><h3>D. Membaca skala dengan teliti</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Satuan massa</h2></summary>
+<summary><h2>Bab 5: Mengukur dengan penggaris</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari gram sampai kilogram sampai memilih satuan yang tepat, dengan penekanan pada hubungan antar satuan massa.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca skala sampai mengukur ulang dengan alat lain, dengan penekanan pada ketelitian alat.</p>
 
 <details>
-<summary><h3>A. Gram sampai kilogram</h3></summary>
+<summary><h3>A. Membaca skala</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Hubungan antar satuan massa</h3></summary>
+<summary><h3>B. Ketelitian alat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengubah satuan massa</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menimbang bahan</h3></summary>
+<summary><h3>D. Kesalahan lazim</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih satuan yang tepat</h3></summary>
+<summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Gram sampai kilogram pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Membaca skala pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Bruto, netto, tara pada kemasan</h2></summary>
+<summary><h2>Bab 6: Mengukur dengan meteran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca label kemasan sampai memeriksa kewajaran label, dengan penekanan pada menghitung isi bersih.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari benda panjang sampai menulis catatan ukur, dengan penekanan pada membaca angka.</p>
 
 <details>
-<summary><h3>A. Membaca label kemasan</h3></summary>
+<summary><h3>A. Benda panjang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghitung isi bersih</h3></summary>
+<summary><h3>B. Membaca angka</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Berat kemasan</h3></summary>
+<summary><h3>C. Mencatat hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Total berat belanja</h3></summary>
+<summary><h3>D. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa kewajaran label</h3></summary>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Satuan waktu</h2></summary>
+<summary><h2>Bab 7: Mengukur benda tidak lurus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari detik, menit, jam sampai menjumlah waktu kegiatan, dengan penekanan pada hubungan antar satuan waktu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memakai tali sampai menulis catatan ukur, dengan penekanan pada menandai titik.</p>
 
 <details>
-<summary><h3>A. Detik, menit, jam</h3></summary>
+<summary><h3>A. Memakai tali</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Hubungan antar satuan waktu</h3></summary>
+<summary><h3>B. Menandai titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengubah jam ke menit</h3></summary>
+<summary><h3>C. Mengukur tali</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung selang waktu</h3></summary>
+<summary><h3>D. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjumlah waktu kegiatan</h3></summary>
+<summary><h3>E. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Detik, menit, jam pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Memakai tali pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Detik, menit, jam</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memakai tali</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Kalender dan tanggal</h2></summary>
+<summary><h2>Bab 8: Keliling bangun datar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari nama bulan dan jumlah hari sampai menentukan hari pada tanggal, dengan penekanan pada tahun kabisat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari persegi sampai mengukur ulang dengan alat lain, dengan penekanan pada persegi panjang.</p>
 
 <details>
-<summary><h3>A. Nama bulan dan jumlah hari</h3></summary>
+<summary><h3>A. Persegi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Tahun kabisat</h3></summary>
+<summary><h3>B. Persegi panjang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung selisih tanggal</h3></summary>
+<summary><h3>C. Bangun gabungan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung umur</h3></summary>
+<summary><h3>D. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menentukan hari pada tanggal</h3></summary>
+<summary><h3>E. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Nama bulan dan jumlah hari pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Persegi pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Jadwal dan durasi</h2></summary>
+<summary><h2>Bab 9: Panjang sambungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun jadwal harian sampai memeriksa jadwal yang mungkin, dengan penekanan pada menghitung durasi kegiatan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyambung potongan sampai ukuran lain yang setara, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Menyusun jadwal harian</h3></summary>
+<summary><h3>A. Menyambung potongan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghitung durasi kegiatan</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Waktu mulai dan selesai</h3></summary>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung istirahat</h3></summary>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa jadwal yang mungkin</h3></summary>
+<summary><h3>E. Ukuran lain yang setara</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Satuan luas</h2></summary>
+<summary><h2>Bab 10: Selisih panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sentimeter persegi dan meter persegi sampai memilih satuan luas, dengan penekanan pada mengubah satuan luas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan dua ukuran sampai ukuran lain yang setara, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Sentimeter persegi dan meter persegi</h3></summary>
+<summary><h3>A. Membandingkan dua ukuran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengubah satuan luas</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas persegi dan persegi panjang</h3></summary>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas bangun gabungan</h3></summary>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih satuan luas</h3></summary>
+<summary><h3>E. Ukuran lain yang setara</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Sentimeter persegi dan meter persegi pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Membandingkan dua ukuran pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Sentimeter persegi dan meter persegi</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membandingkan dua ukuran</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Satuan volume</h2></summary>
+<summary><h2>Bab 11: Jarak pada peta</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kubik dan liter sampai memilih satuan volume, dengan penekanan pada hubungan liter dan mililiter.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memakai skala sampai membaca skala dengan teliti, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Kubik dan liter</h3></summary>
+<summary><h3>A. Memakai skala</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Hubungan liter dan mililiter</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Volume balok</h3></summary>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Volume bangun gabungan</h3></summary>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih satuan volume</h3></summary>
+<summary><h3>E. Membaca skala dengan teliti</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Kapasitas dan debit</h2></summary>
+<summary><h2>Bab 12: Jarak tempuh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari volume per satuan waktu sampai memeriksa hasil dengan taksiran, dengan penekanan pada menghitung waktu pengisian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah rute sampai ukuran lain yang setara, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Volume per satuan waktu</h3></summary>
+<summary><h3>A. Menjumlah rute</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghitung waktu pengisian</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung volume terisi</h3></summary>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengubah satuan debit</h3></summary>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil dengan taksiran</h3></summary>
+<summary><h3>E. Ukuran lain yang setara</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Volume per satuan waktu pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menjumlah rute pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Satuan suhu</h2></summary>
+<summary><h2>Bab 13: Taksiran panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari celcius dan reamur sampai memeriksa titik tetap, dengan penekanan pada fahrenheit.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir tanpa alat sampai membaca skala dengan teliti, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Celcius dan reamur</h3></summary>
+<summary><h3>A. Menaksir tanpa alat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Fahrenheit</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengubah antarskala</h3></summary>
+<summary><h3>C. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Suhu pada soal cerita</h3></summary>
+<summary><h3>D. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa titik tetap</h3></summary>
+<summary><h3>E. Membaca skala dengan teliti</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Satuan lain dan kecepatan</h2></summary>
+<summary><h2>Bab 14: Kesalahan lazim panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari satuan kecepatan sampai memilih satuan yang lazim, dengan penekanan pada mengubah kilometer per jam ke meter per detik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari salah satuan sampai latihan bertingkat, dengan penekanan pada salah membaca skala.</p>
 
 <details>
-<summary><h3>A. Satuan kecepatan</h3></summary>
+<summary><h3>A. Salah satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengubah kilometer per jam ke meter per detik</h3></summary>
+<summary><h3>B. Salah membaca skala</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Satuan energi sederhana</h3></summary>
+<summary><h3>C. Salah konversi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Satuan pada label produk</h3></summary>
+<summary><h3>D. Cara memeriksa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih satuan yang lazim</h3></summary>
+<summary><h3>E. Latihan bertingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Satuan kecepatan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Salah satuan pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Satuan kecepatan</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Salah satuan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Konversi bertingkat</h2></summary>
+<summary><h2>Bab 15: Soal cerita panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua kali mengubah satuan sampai memeriksa hasil akhir, dengan penekanan pada satuan campuran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun langkah sampai menyusun soal serupa, dengan penekanan pada mengukur ulang dengan alat lain.</p>
 
 <details>
-<summary><h3>A. Dua kali mengubah satuan</h3></summary>
+<summary><h3>A. Menyusun langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Satuan campuran</h3></summary>
+<summary><h3>B. Mengukur ulang dengan alat lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengubah sebelum menghitung</h3></summary>
+<summary><h3>C. Menulis catatan ukur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Kesalahan karena lupa mengubah</h3></summary>
+<summary><h3>D. Ukuran lain yang setara</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil akhir</h3></summary>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Dua kali mengubah satuan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menyusun langkah pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Taksiran hasil ukur</h2></summary>
+<summary><h2>Bab 16: Proyek mengukur ruangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan hasil ukur sampai membandingkan dengan hasil ukur, dengan penekanan pada menaksir panjang tanpa alat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyiapkan alat sampai menilai hasil, dengan penekanan pada mengumpulkan data.</p>
 
 <details>
-<summary><h3>A. Membulatkan hasil ukur</h3></summary>
+<summary><h3>A. Menyiapkan alat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menaksir panjang tanpa alat</h3></summary>
+<summary><h3>B. Mengumpulkan data</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menaksir berat</h3></summary>
+<summary><h3>C. Menyajikan hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menilai kewajaran taksiran</h3></summary>
+<summary><h3>D. Memeriksa data</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dengan hasil ukur</h3></summary>
+<summary><h3>E. Menilai hasil</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Soal cerita pengukuran</h2></summary>
+<summary><h2>Bab 17: Laporan pengukuran panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih operasi sampai menulis kesimpulan, dengan penekanan pada menyamakan satuan lebih dahulu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun tabel sampai menilai laporan, dengan penekanan pada menulis satuan.</p>
 
 <details>
-<summary><h3>A. Memilih operasi</h3></summary>
+<summary><h3>A. Menyusun tabel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyamakan satuan lebih dahulu</h3></summary>
+<summary><h3>B. Menulis satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyusun langkah</h3></summary>
+<summary><h3>C. Menghitung rata-rata</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa satuan jawaban</h3></summary>
+<summary><h3>D. Memeriksa data</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis kesimpulan</h3></summary>
+<summary><h3>E. Menilai laporan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memilih operasi pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menyusun tabel pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun laporan pengukuran</h2></summary>
+<summary><h2>Bab 18: Menguji panjang dan jarak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencatat data dalam tabel sampai memeriksa konsistensi data, dengan penekanan pada menulis satuan pada setiap angka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan strategi, dengan penekanan pada soal campuran.</p>
 
 <details>
-<summary><h3>A. Mencatat data dalam tabel</h3></summary>
+<summary><h3>A. Soal cepat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menulis satuan pada setiap angka</h3></summary>
+<summary><h3>B. Soal campuran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung rata-rata sederhana</h3></summary>
+<summary><h3>C. Soal cerita</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyajikan hasil</h3></summary>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa konsistensi data</h3></summary>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mencatat data dalam tabel pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mencatat data dalam tabel</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 

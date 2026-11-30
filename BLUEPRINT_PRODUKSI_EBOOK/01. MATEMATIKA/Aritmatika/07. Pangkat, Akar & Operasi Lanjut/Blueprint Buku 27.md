@@ -3,281 +3,318 @@
 <h2>Daftar Bab Buku 27</h2>
 
 <details>
-<summary><h2>Bab 1: Arti pangkat</h2></summary>
+<summary><h2>Bab 1: Arti akar kuadrat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pangkat sebagai perkalian berulang sampai menulis hasil dalam bentuk pangkat, dengan penekanan pada basis dan eksponen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kebalikan pangkat dua sampai memeriksa dengan kuadrat, dengan penekanan pada lambang akar.</p>
 
 <details>
-<summary><h3>A. Pangkat sebagai perkalian berulang</h3></summary>
+<summary><h3>A. Kebalikan pangkat dua</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Basis dan eksponen</h3></summary>
+<summary><h3>B. Lambang akar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pangkat dua dan pangkat tiga</h3></summary>
+<summary><h3>C. Contoh kuadrat sempurna</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung pangkat bilangan kecil</h3></summary>
+<summary><h3>D. Akar sebagai sisi persegi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis hasil dalam bentuk pangkat</h3></summary>
+<summary><h3>E. Memeriksa dengan kuadrat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Pangkat sebagai perkalian berulang pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Sifat perkalian pangkat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari basis sama dikalikan sampai menyederhanakan bentuk, dengan penekanan pada menjumlahkan eksponen.</p>
-
-<details>
-<summary><h3>A. Basis sama dikalikan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menjumlahkan eksponen</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Memeriksa dengan uraian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pangkat pada variabel</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menyederhanakan bentuk</h3></summary>
+<summary><h3>F. penerapan Kebalikan pangkat dua pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Sifat pembagian pangkat</h2></summary>
+<summary><h2>Bab 2: Akar kuadrat sempurna</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari basis sama dibagi sampai menyederhanakan pecahan berpangkat, dengan penekanan pada mengurangkan eksponen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari daftar 1 sampai 20 sampai latihan bertingkat, dengan penekanan pada menghafal hasil.</p>
 
 <details>
-<summary><h3>A. Basis sama dibagi</h3></summary>
+<summary><h3>A. Daftar 1 sampai 20</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengurangkan eksponen</h3></summary>
+<summary><h3>B. Menghafal hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Hasil eksponen nol</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Eksponen negatif</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyederhanakan pecahan berpangkat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Basis sama dibagi pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Basis sama dibagi</h3></summary>
+<summary><h3>E. Latihan bertingkat</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Pangkat dari pangkat</h2></summary>
+<summary><h2>Bab 3: Menaksir akar bukan sempurna</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan eksponen sampai menyederhanakan bertahap, dengan penekanan pada pangkat pada hasil kali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari letak di antara dua kuadrat sampai latihan, dengan penekanan pada contoh taksiran.</p>
 
 <details>
-<summary><h3>A. Mengalikan eksponen</h3></summary>
+<summary><h3>A. Letak di antara dua kuadrat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pangkat pada hasil kali</h3></summary>
+<summary><h3>B. Contoh taksiran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pangkat pada pecahan</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan contoh angka</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyederhanakan bertahap</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Pangkat nol dan negatif</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengapa pangkat nol sama dengan satu sampai memeriksa pola, dengan penekanan pada arti eksponen negatif.</p>
-
-<details>
-<summary><h3>A. Mengapa pangkat nol sama dengan satu</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Arti eksponen negatif</h3></summary>
+<summary><h3>F. penerapan Letak di antara dua kuadrat pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis ulang sebagai pecahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung nilai eksponen negatif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa pola</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Mengapa pangkat nol sama dengan satu pada soal sehari-hari</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Letak di antara dua kuadrat</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Akar kuadrat</h2></summary>
+<summary><h2>Bab 4: Akar kuadrat pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari akar sebagai kebalikan pangkat dua sampai memeriksa hasil dengan kuadrat, dengan penekanan pada akar kuadrat sempurna.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari akar pembilang dan penyebut sampai latihan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Akar sebagai kebalikan pangkat dua</h3></summary>
+<summary><h3>A. Akar pembilang dan penyebut</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Akar kuadrat sempurna</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menaksir akar bukan sempurna</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Akar pada pecahan</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil dengan kuadrat</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Sifat akar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari akar dari hasil kali sampai membandingkan dua akar, dengan penekanan pada akar dari hasil bagi.</p>
-
-<details>
-<summary><h3>A. Akar dari hasil kali</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Akar dari hasil bagi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menyederhanakan akar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menjumlah akar sejenis</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan dua akar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Akar dari hasil kali pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Akar dari hasil kali</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Akar pangkat tiga</h2></summary>
+<summary><h2>Bab 5: Sifat akar pada perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti akar pangkat tiga sampai memeriksa dengan kubik, dengan penekanan pada kubik sempurna.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari akar hasil kali sampai menulis kesimpulan, dengan penekanan pada menyederhanakan.</p>
 
 <details>
-<summary><h3>A. Arti akar pangkat tiga</h3></summary>
+<summary><h3>A. Akar hasil kali</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Kubik sempurna</h3></summary>
+<summary><h3>B. Menyederhanakan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Tanda negatif pada akar pangkat tiga</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menaksir akar pangkat tiga</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Akar hasil kali pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Sifat akar pada pembagian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari akar hasil bagi sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Akar hasil bagi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Menyederhanakan bentuk akar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencari faktor kuadrat sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Mencari faktor kuadrat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mencari faktor kuadrat pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mencari faktor kuadrat</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Menjumlah bentuk akar sejenis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali sejenis sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Mengenali sejenis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mengenali sejenis pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Arti akar pangkat tiga</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari kebalikan pangkat tiga sampai memeriksa dengan kubik, dengan penekanan pada lambang.</p>
+
+<details>
+<summary><h3>A. Kebalikan pangkat tiga</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Lambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Kubik sempurna</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh</h3></summary>
 
 </details>
 
@@ -286,234 +323,123 @@
 
 </details>
 
+</details>
+
 <details>
-<summary><h3>F. penerapan Arti akar pangkat tiga pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 10: Akar pangkat tiga bilangan negatif</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari tanda hasil sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Tanda hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Tanda hasil pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Tanda hasil</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Bilangan irasional sederhana</h2></summary>
+<summary><h2>Bab 11: Menaksir akar pangkat tiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari akar yang bukan bilangan bulat sampai kapan bentuk akar dibutuhkan, dengan penekanan pada menaksir letak pada garis bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari letak di antara dua kubik sampai latihan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Akar yang bukan bilangan bulat</h3></summary>
+<summary><h3>A. Letak di antara dua kubik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menaksir letak pada garis bilangan</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membandingkan dua bentuk akar</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyederhanakan bentuk akar</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Kapan bentuk akar dibutuhkan</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Notasi ilmiah lanjutan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah bilangan besar sampai menjumlah dengan eksponen sama, dengan penekanan pada mengubah bilangan kecil.</p>
-
-<details>
-<summary><h3>A. Mengubah bilangan besar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Mengubah bilangan kecil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Perkalian pada notasi ilmiah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pembagian pada notasi ilmiah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menjumlah dengan eksponen sama</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Mengubah bilangan besar pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengubah bilangan besar</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Operasi campuran berpangkat</h2></summary>
+<summary><h2>Bab 12: Akar dan faktorisasi prima</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari urutan operasi sampai memeriksa tanda hasil, dengan penekanan pada tanda kurung pada pangkat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengelompokkan faktor sampai latihan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Urutan operasi</h3></summary>
+<summary><h3>A. Mengelompokkan faktor</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Tanda kurung pada pangkat</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pangkat pada bilangan negatif</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyusun langkah</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa tanda hasil</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Faktorisasi dengan pangkat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari faktorisasi prima berpangkat sampai memeriksa hasil, dengan penekanan pada menyederhanakan dengan FPB.</p>
-
-<details>
-<summary><h3>A. Faktorisasi prima berpangkat</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyederhanakan dengan FPB</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. KPK dalam bentuk pangkat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Akar dari faktorisasi prima</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Faktorisasi prima berpangkat pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Mengelompokkan faktor pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pertumbuhan dan pelipatan</h2></summary>
+<summary><h2>Bab 13: Akar pada geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pelipatan dua berulang sampai menaksir nilai berikutnya, dengan penekanan pada pertumbuhan penduduk sederhana.</p>
-
-<details>
-<summary><h3>A. Pelipatan dua berulang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Pertumbuhan penduduk sederhana</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Bunga berbunga sederhana</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Membaca tabel pertumbuhan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menaksir nilai berikutnya</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Pangkat pada pengukuran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari satuan luas dan pangkat dua sampai menghitung volume kubus, dengan penekanan pada satuan volume dan pangkat tiga.</p>
-
-<details>
-<summary><h3>A. Satuan luas dan pangkat dua</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Satuan volume dan pangkat tiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Mengubah satuan berpangkat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung luas dari sisi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menghitung volume kubus</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Satuan luas dan pangkat dua pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Satuan luas dan pangkat dua</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Akar pada geometri</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari sisi dari luas persegi sampai memeriksa hasil dengan gambar, dengan penekanan pada diagonal persegi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sisi dari luas persegi sampai memeriksa hasil, dengan penekanan pada diagonal persegi.</p>
 
 <details>
 <summary><h3>A. Sisi dari luas persegi</h3></summary>
@@ -526,81 +452,44 @@
 </details>
 
 <details>
-<summary><h3>C. Teorema Pythagoras sederhana</h3></summary>
+<summary><h3>C. Sisi miring segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menaksir panjang</h3></summary>
+<summary><h3>D. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Sisi dari luas persegi pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Taksiran dan ketelitian</h2></summary>
+<summary><h2>Bab 14: Bentuk irasional</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan hasil akar sampai menulis hasil akhir rapi, dengan penekanan pada menentukan banyak angka penting.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti bilangan irasional sampai menulis kesimpulan, dengan penekanan pada letak pada garis bilangan.</p>
 
 <details>
-<summary><h3>A. Membulatkan hasil akar</h3></summary>
+<summary><h3>A. Arti bilangan irasional</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menentukan banyak angka penting</h3></summary>
+<summary><h3>B. Letak pada garis bilangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menaksir hasil perkalian pangkat</h3></summary>
+<summary><h3>C. Membandingkan dua bentuk</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menilai kewajaran jawaban</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis hasil akhir rapi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Soal cerita pangkat dan akar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali besaran berpangkat sampai menulis kesimpulan, dengan penekanan pada memilih operasi.</p>
-
-<details>
-<summary><h3>A. Mengenali besaran berpangkat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Memilih operasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menyusun langkah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa satuan</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
@@ -610,49 +499,160 @@
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengenali besaran berpangkat pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Arti bilangan irasional pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti bilangan irasional</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun tabel dan pola</h2></summary>
+<summary><h2>Bab 15: Kesalahan lazim akar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membuat tabel pangkat sampai menjelaskan pola yang ditemukan, dengan penekanan pada menemukan pola eksponen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlahkan akar berbeda sampai latihan bertingkat, dengan penekanan pada akar dari jumlah.</p>
 
 <details>
-<summary><h3>A. Membuat tabel pangkat</h3></summary>
+<summary><h3>A. Menjumlahkan akar berbeda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menemukan pola eksponen</h3></summary>
+<summary><h3>B. Akar dari jumlah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Memprediksi suku berikutnya</h3></summary>
+<summary><h3>C. Salah tanda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa prediksi dengan hitungan</h3></summary>
+<summary><h3>D. Cara memeriksa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjelaskan pola yang ditemukan</h3></summary>
+<summary><h3>E. Latihan bertingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membuat tabel pangkat pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menjumlahkan akar berbeda pada soal sehari-hari</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membuat tabel pangkat</h3></summary>
+<summary><h2>Bab 16: Soal cerita akar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih operasi sampai menyusun soal serupa, dengan penekanan pada menyusun langkah.</p>
+
+<details>
+<summary><h3>A. Memilih operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyusun langkah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Proyek taksiran akar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun tabel sampai menilai hasil, dengan penekanan pada menaksir.</p>
+
+<details>
+<summary><h3>A. Menyusun tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menaksir</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyajikan hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa taksiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menilai hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Menyusun tabel pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji akar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan strategi, dengan penekanan pada soal campuran.</p>
+
+<details>
+<summary><h3>A. Soal cepat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Soal campuran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal cerita</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 

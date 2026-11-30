@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Mengenali pola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pola gambar berulang sampai menulis aturan pola, dengan penekanan pada pola bilangan naik tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pola gambar berulang sampai melanjutkan pola, dengan penekanan pada pola bilangan naik.</p>
 
 <details>
 <summary><h3>A. Pola gambar berulang</h3></summary>
@@ -13,22 +13,22 @@
 </details>
 
 <details>
-<summary><h3>B. Pola bilangan naik tetap</h3></summary>
+<summary><h3>B. Pola bilangan naik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pola selisih bertingkat</h3></summary>
+<summary><h3>C. Selisih tetap</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Pola bergantian dua aturan</h3></summary>
+<summary><h3>D. Aturan pembentuk pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis aturan pola</h3></summary>
+<summary><h3>E. Melanjutkan pola</h3></summary>
 
 </details>
 
@@ -40,619 +40,619 @@
 </details>
 
 <details>
-<summary><h2>Bab 2: Barisan aritmatika sederhana</h2></summary>
+<summary><h2>Bab 2: Barisan aritmatika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari beda tetap sampai memeriksa dengan tabel, dengan penekanan pada mencari suku berikutnya.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan beda sampai menjelaskan aturan pola, dengan penekanan pada suku berikutnya.</p>
 
 <details>
-<summary><h3>A. Beda tetap</h3></summary>
+<summary><h3>A. Menentukan beda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mencari suku berikutnya</h3></summary>
+<summary><h3>B. Suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mencari suku ke-n</h3></summary>
+<summary><h3>C. Suku ke-n</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Jumlah beberapa suku</h3></summary>
+<summary><h3>D. Membuat tabel pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan tabel</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Barisan geometri sederhana</h2></summary>
+<summary><h2>Bab 3: Jumlah suku barisan aritmatika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rasio tetap sampai penerapan pada pertumbuhan, dengan penekanan pada melipat berulang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlahkan berpasangan sampai memeriksa suku berikutnya, dengan penekanan pada rumus jumlah.</p>
 
 <details>
-<summary><h3>A. Rasio tetap</h3></summary>
+<summary><h3>A. Menjumlahkan berpasangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Melipat berulang</h3></summary>
+<summary><h3>B. Rumus jumlah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mencari suku berikutnya</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membandingkan dengan aritmatika</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada pertumbuhan</h3></summary>
+<summary><h3>E. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Rasio tetap pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menjumlahkan berpasangan pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Rasio tetap</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menjumlahkan berpasangan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Pola pada bangun</h2></summary>
+<summary><h2>Bab 4: Barisan geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah batang korek api sampai memeriksa dengan gambar, dengan penekanan pada pola ubin.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan rasio sampai menjelaskan aturan pola, dengan penekanan pada suku berikutnya.</p>
 
 <details>
-<summary><h3>A. Jumlah batang korek api</h3></summary>
+<summary><h3>A. Menentukan rasio</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pola ubin</h3></summary>
+<summary><h3>B. Suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung keliling bertingkat</h3></summary>
+<summary><h3>C. Suku ke-n</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memprediksi bangun berikutnya</h3></summary>
+<summary><h3>D. Membuat tabel pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan gambar</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Teka-teki bilangan</h2></summary>
+<summary><h2>Bab 5: Barisan bertingkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menebak bilangan dari petunjuk sampai memeriksa jawaban dengan semua petunjuk, dengan penekanan pada bilangan yang hilang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari selisih tingkat kedua sampai membuat tabel pola, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Menebak bilangan dari petunjuk</h3></summary>
+<summary><h3>A. Selisih tingkat kedua</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bilangan yang hilang</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Teka-teki umur</h3></summary>
+<summary><h3>C. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Teka-teki timbangan</h3></summary>
+<summary><h3>D. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa jawaban dengan semua petunjuk</h3></summary>
+<summary><h3>E. Membuat tabel pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menebak bilangan dari petunjuk pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Selisih tingkat kedua pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Teka-teki logika aritmatika</h2></summary>
+<summary><h2>Bab 6: Pola dua aturan bergantian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pernyataan benar dan salah sampai menyingkirkan kemungkinan, dengan penekanan pada menyusun urutan dari petunjuk.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali dua aturan sampai membuat tabel pola, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Pernyataan benar dan salah</h3></summary>
+<summary><h3>A. Mengenali dua aturan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyusun urutan dari petunjuk</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menentukan siapa memiliki berapa</h3></summary>
+<summary><h3>C. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Tabel kemungkinan</h3></summary>
+<summary><h3>D. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyingkirkan kemungkinan</h3></summary>
+<summary><h3>E. Membuat tabel pola</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Strategi menghitung cepat</h2></summary>
+<summary><h2>Bab 7: Pola pada susunan benda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengelompokkan yang berjumlah sepuluh sampai memeriksa hasil cara biasa, dengan penekanan pada memakai sifat penyebaran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari batang korek api sampai menjelaskan aturan pola, dengan penekanan pada ubin lantai.</p>
 
 <details>
-<summary><h3>A. Mengelompokkan yang berjumlah sepuluh</h3></summary>
+<summary><h3>A. Batang korek api</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memakai sifat penyebaran</h3></summary>
+<summary><h3>B. Ubin lantai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengalikan dengan 5 dan 25</h3></summary>
+<summary><h3>C. Keliling bertingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengurangkan dari bilangan bulat</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil cara biasa</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengelompokkan yang berjumlah sepuluh pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Batang korek api pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengelompokkan yang berjumlah sepuluh</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Batang korek api</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Sifat bilangan untuk berhitung</h2></summary>
+<summary><h2>Bab 8: Pola pada tabel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bilangan genap dan ganjil sampai memeriksa dengan contoh, dengan penekanan pada jumlah bilangan berurutan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun tabel sampai membuat tabel pola, dengan penekanan pada membaca tabel.</p>
 
 <details>
-<summary><h3>A. Bilangan genap dan ganjil</h3></summary>
+<summary><h3>A. Menyusun tabel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Jumlah bilangan berurutan</h3></summary>
+<summary><h3>B. Membaca tabel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Selisih kuadrat</h3></summary>
+<summary><h3>C. Memprediksi isi sel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Keterbagian sebagai jalan pintas</h3></summary>
+<summary><h3>D. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan contoh</h3></summary>
+<summary><h3>E. Membuat tabel pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Bilangan genap dan ganjil pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menyusun tabel pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Perhitungan mundur</h2></summary>
+<summary><h2>Bab 9: Pola berulang bercabang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bekerja dari hasil akhir sampai memilih kapan cara ini dipakai, dengan penekanan pada membalik operasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan periode sampai memeriksa suku berikutnya, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Bekerja dari hasil akhir</h3></summary>
+<summary><h3>A. Menentukan periode</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Membalik operasi</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyusun diagram alur</h3></summary>
+<summary><h3>C. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan maju</h3></summary>
+<summary><h3>D. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih kapan cara ini dipakai</h3></summary>
+<summary><h3>E. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Masalah usia</h2></summary>
+<summary><h2>Bab 10: Menebak suku ke-n tanpa rumus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari usia sekarang dan beberapa tahun lagi sampai memeriksa jawaban, dengan penekanan pada selisih usia tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengamati selisih sampai membuat tabel pola, dengan penekanan pada mencoba suku kecil.</p>
 
 <details>
-<summary><h3>A. Usia sekarang dan beberapa tahun lagi</h3></summary>
+<summary><h3>A. Mengamati selisih</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Selisih usia tetap</h3></summary>
+<summary><h3>B. Mencoba suku kecil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Perbandingan usia</h3></summary>
+<summary><h3>C. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyusun persamaan sederhana</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa jawaban</h3></summary>
+<summary><h3>E. Membuat tabel pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Usia sekarang dan beberapa tahun lagi pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Mengamati selisih pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Usia sekarang dan beberapa tahun lagi</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengamati selisih</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Masalah kerja bersama</h2></summary>
+<summary><h2>Bab 11: Pola pada sisa pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari laju kerja per hari sampai variasi jumlah pekerja, dengan penekanan pada bekerja bersama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sisa berulang sampai menjelaskan aturan pola, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Laju kerja per hari</h3></summary>
+<summary><h3>A. Sisa berulang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bekerja bersama</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Waktu selesai bersama</h3></summary>
+<summary><h3>C. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan bagian pekerjaan</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Variasi jumlah pekerja</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Masalah campuran dan timbangan</h2></summary>
+<summary><h2>Bab 12: Pola pada bilangan kuadrat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencampur dua bahan sampai memeriksa total berat, dengan penekanan pada kadar campuran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari selisih bilangan kuadrat sampai menjelaskan aturan pola, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Mencampur dua bahan</h3></summary>
+<summary><h3>A. Selisih bilangan kuadrat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Kadar campuran</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menimbang dengan dua anak timbangan</h3></summary>
+<summary><h3>C. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mencari komposisi</h3></summary>
+<summary><h3>D. Membuat tabel pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa total berat</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mencampur dua bahan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Selisih bilangan kuadrat pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Menghitung banyak cara sederhana</h2></summary>
+<summary><h2>Bab 13: Pola pada segitiga bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aturan perkalian sampai memeriksa tidak ada yang terlewat, dengan penekanan pada menyusun bilangan dari angka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun baris sampai menjelaskan aturan pola, dengan penekanan pada membaca pola.</p>
 
 <details>
-<summary><h3>A. Aturan perkalian</h3></summary>
+<summary><h3>A. Menyusun baris</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyusun bilangan dari angka</h3></summary>
+<summary><h3>B. Membaca pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Memilih pasangan</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mendaftar kemungkinan</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa tidak ada yang terlewat</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Prinsip kandang merpati sederhana</h2></summary>
+<summary><h2>Bab 14: Taksiran suku besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi benda ke kotak sampai menjelaskan alasan jaminan, dengan penekanan pada menjamin dua benda sekotak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir nilai sampai menjelaskan aturan pola, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Membagi benda ke kotak</h3></summary>
+<summary><h3>A. Menaksir nilai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menjamin dua benda sekotak</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menerapkan pada tanggal lahir</h3></summary>
+<summary><h3>C. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menerapkan pada warna</h3></summary>
+<summary><h3>D. Membuat tabel pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjelaskan alasan jaminan</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membagi benda ke kotak pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menaksir nilai pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membagi benda ke kotak</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menaksir nilai</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Soal olimpiade bilangan</h2></summary>
+<summary><h2>Bab 15: Kesalahan lazim pada pola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal dengan teliti sampai menuliskan jawaban disertai alasan, dengan penekanan pada menulis yang diketahui.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari salah menentukan selisih sampai memeriksa suku berikutnya, dengan penekanan pada terlalu cepat menyimpulkan.</p>
 
 <details>
-<summary><h3>A. Membaca soal dengan teliti</h3></summary>
+<summary><h3>A. Salah menentukan selisih</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menulis yang diketahui</h3></summary>
+<summary><h3>B. Terlalu cepat menyimpulkan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mencoba kasus kecil</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menemukan pola</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menuliskan jawaban disertai alasan</h3></summary>
+<summary><h3>E. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membaca soal dengan teliti pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Salah menentukan selisih pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Soal olimpiade kombinatorik</h2></summary>
+<summary><h2>Bab 16: Soal cerita pola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung susunan sampai memeriksa dengan cara lain, dengan penekanan pada menghitung pilihan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun tabel sampai membuat tabel pola, dengan penekanan pada menentukan aturan.</p>
 
 <details>
-<summary><h3>A. Menghitung susunan</h3></summary>
+<summary><h3>A. Menyusun tabel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghitung pilihan</h3></summary>
+<summary><h3>B. Menentukan aturan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghindari hitung ganda</h3></summary>
+<summary><h3>C. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membuat daftar sistematis</h3></summary>
+<summary><h3>D. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan cara lain</h3></summary>
+<summary><h3>E. Membuat tabel pola</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Pembuktian sederhana</h2></summary>
+<summary><h2>Bab 17: Proyek galeri pola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membuktikan dengan contoh lengkap sampai memeriksa celah argumen, dengan penekanan pada membuktikan dengan kontradiksi sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengumpulkan contoh pola sampai memeriksa suku berikutnya, dengan penekanan pada menjelaskan aturan.</p>
 
 <details>
-<summary><h3>A. Membuktikan dengan contoh lengkap</h3></summary>
+<summary><h3>A. Mengumpulkan contoh pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Membuktikan dengan kontradiksi sederhana</h3></summary>
+<summary><h3>B. Menjelaskan aturan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membuktikan dengan parity</h3></summary>
+<summary><h3>C. Menyajikan hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menulis argumen runtut</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa celah argumen</h3></summary>
+<summary><h3>E. Memeriksa suku berikutnya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membuktikan dengan contoh lengkap pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Mengumpulkan contoh pola pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun soal sendiri</h2></summary>
+<summary><h2>Bab 18: Menguji pola dan barisan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah soal yang sudah ada sampai menilai kualitas soal, dengan penekanan pada menyusun soal berpola.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan aturan pola, dengan penekanan pada soal campuran.</p>
 
 <details>
-<summary><h3>A. Mengubah soal yang sudah ada</h3></summary>
+<summary><h3>A. Soal cepat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyusun soal berpola</h3></summary>
+<summary><h3>B. Soal campuran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyusun soal bertingkat kesulitan</h3></summary>
+<summary><h3>C. Soal cerita</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menukar soal dengan teman</h3></summary>
+<summary><h3>D. Melanjutkan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai kualitas soal</h3></summary>
+<summary><h3>E. Menjelaskan aturan pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengubah soal yang sudah ada pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengubah soal yang sudah ada</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 
