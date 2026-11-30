@@ -1,0 +1,6 @@
+<details>
+<summary><h1>Work-Life Balance: Hybrid hingga Right to Disconnect</h1></summary>
+
+**Batas Cakupan:** WLB (hybrid hingga fleksibel hingga right to disconnect; aplikasi: karyawan hingga HR hingga kebijakan; aplikasi di Indonesia: pascapandemi), aplikasi di Indonesia. TIDAK membahas burnout (dibahas di Buku 05).
+
+</details>
