@@ -15,10 +15,10 @@
   "hasil_sementara": {
     "rekaman_tersedia": 7,
     "bab_punya_minimal_1_rekaman": 7,
-    "bab_punya_minimal_2_rekaman": 1,
+    "bab_punya_minimal_2_rekaman": 2,
     "bab_tanpa_rekaman": 12,
-    "keputusan": "BUKU BELUM BOLEH DITULIS ULANG - gerbang G10 gagal pada 18 dari 19 bab. Buku ini sudah lulus audit struktur, tetapi belum punya cukup bahan baru; menulis ulang sekarang hanya akan menghasilkan pengulangan isi yang sudah ada.",
-    "catatan_lisensi": "0 dari 7 rekaman berlisensi T1/T2. Semuanya T4 (boleh dirujuk, tidak boleh disalin) kecuali 1 rekaman T5 yang harus ditolak."
+    "keputusan": "BUKU BELUM BOLEH DITULIS ULANG - gerbang G10 gagal pada 17 dari 19 bab (bab yang punya 2 rekaman: [11, 15]). Buku ini sudah lulus audit struktur, tetapi belum punya cukup bahan; menulis ulang sekarang hanya akan mengulang isi yang sudah ada.",
+    "catatan_lisensi": "0 dari 7 rekaman berlisensi T1/T2. Enam berstatus T4 (boleh dirujuk, tidak boleh disalin) dan 1 berstatus T5 sehingga ditolak."
   },
   "bab": [
     {
