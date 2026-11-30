@@ -185,11 +185,8 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
 
     # --- H1 judul buku ----------------------------------------------------
     h1 = POLA_H1.findall(teks)
-    bentuk_h1_html = False
     if not h1:
         h1 = POLA_H1_HTML.findall(teks)
-        if h1:
-            bentuk_h1_html = True
     if not h1:
         if re.search(r"<summary>\s*<h1>", teks, re.I):
             err("P3A-02", "Judul buku masih dibungkus <details><summary><h1> "

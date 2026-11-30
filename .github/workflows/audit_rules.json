@@ -29,7 +29,7 @@
   "batas & ruang lingkup": "batas cakupan"
  },
  "format_lama_diizinkan": true,
- "_catatan_bentuk": "Bentuk baru (PANDUAN_PEMBAGUNAN_BLUEPRINT Aturan 5-6): Bab=<h2>, Subbab=<h3>, Label=<h4> di dalam <details>. Bentuk lama tetap diterima sampai Operator memerintahkan migrasi, tetapi diberi WARN P7-05/P8-11 dan belum diwajibkan label ke-8.",
+ "_catatan_bentuk": "Bentuk baru (PANDUAN_PEMBAGUNAN_BLUEPRINT Aturan 5-6): Bab=<h2>, Subbab=<h3>, Label=<h4> di dalam <details>. Bentuk lama tetap diterima sampai Operator memerintahkan migrasi, tetapi diberi WARN P7-05 dan belum diwajibkan label ke-8.",
  "frasa_brief_terlarang": [
   "jelaskan konsep dasar",
   "bahas materi secara lengkap",
