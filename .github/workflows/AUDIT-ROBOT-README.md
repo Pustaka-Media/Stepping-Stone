@@ -1,136 +1,208 @@
 # Robot Penjaga Gerbang Blueprint
 
-**1 robot, 2 file, 1 folder.** Menolak merge kalau blueprint melanggar Memori Induk
-(Pasal 3A layout, Pasal 6 jumlah bab, Pasal 7 jumlah subbab, Pasal 8 label Brief).
+**Satu robot, empat berkas, satu folder.** Tugasnya satu: menolak commit yang menyentuh
+`BLUEPRINT_PRODUKSI_EBOOK` bila berkasnya tidak sesuai
+`PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md` (Aturan 1–6 dan Larangan tumpang tindih /
+duplikat / generik).
 
-Robot ini **hanya memeriksa**. Tidak pernah menulis atau mengubah blueprint —
-sesuai aturan Operator bahwa penulisan tetap lewat `python3 -m blueprint_tools run`.
+Robot ini **hanya memeriksa**. Tidak pernah menulis atau mengubah blueprint.
 
 ---
 
-## 1. Isi paket (semua di dalam `.github/workflows/`)
+## 1. Dua lapis, dan alasannya
+
+| Lapis | Job | Memeriksa | Bila melanggar |
+|---|---|---|---|
+| Gerbang | `gerbang` | **hanya berkas Blueprint yang berubah** pada PR/push, mode tegas | **job gagal → merge terkunci** |
+| Laporan | `laporan` | seluruh 3.663 berkas, mode lapor | tidak memblokir, hanya artefak + ringkasan |
+| Panduan | `panduan` | bentuk `PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md` | **job gagal** |
+
+Kenapa dipisah: 3.630 dari 3.663 berkas warisan masih belum patuh. Kalau lapis laporan
+ikut memblokir, tidak ada satu pun commit yang bisa masuk — aturan yang menolak
+semuanya sama saja dengan tidak ada aturan. Yang dijaga ketat adalah **pekerjaan baru**;
+utang lama dilunasi bertahap.
+
+---
+
+## 2. Isi paket (semua di `.github/workflows/`)
 
 | Berkas | Fungsi |
 |---|---|
-| `.github/workflows/audit_blueprint.py` | Mesin pemeriksa (Python murni, tanpa library tambahan) |
-| `.github/workflows/audit_rules.json` | Semua angka & aturan. **Di sini tempat menambah aturan baru** |
-| `.github/workflows/audit-blueprint.yml` | Robot GitHub Actions yang menolak merge |
-| `.github/workflows/AUDIT-ROBOT-README.md` | Dokumen ini |
-| `.github/workflows/LAPORAN-AUDIT-2026-10-28.md` | Hasil audit 500 berkas |
+| `audit_blueprint.py` | Mesin pemeriksa berkas Blueprint (Python murni, tanpa library luar) |
+| `audit_rules.json` | Semua angka, daftar label, ambang kemiripan, daftar frasa terlarang |
+| `validasi_panduan.py` | Memeriksa bentuk panduan: HTML, 1 H1, 3 H2 (Tujuan/Aturan/Larangan) |
+| `audit-blueprint.yml` | Rangkaian GitHub Actions: `panduan` → `gerbang` → `laporan` |
+| `AUDIT-ROBOT-README.md` | Dokumen ini |
 
-## 2. Cara pasang (10 menit, sekali saja)
+---
+
+## 3. Cara memasang penolakan yang benar-benar mengunci
 
 ```text
-1. Berkas sudah ada di repo, semuanya di dalam .github/workflows/
-   (sudah di-merge ke main lewat PR #22).
+1. Push berkas ini ke main.
 
-2. Push ke main.
-
-3. Buka: Settings → Branches → Add branch protection rule
+2. Settings → Branches → Add branch protection rule
    - Branch name pattern : main
    - Centang "Require status checks to pass before merging"
-   - Pilih status check  : "Periksa kepatuhan blueprint"
+   - Pilih DUA status check:
+       • "Bentuk panduan (HTML, 1 H1, 3 H2)"
+       • "Gerbang commit (berkas Blueprint yang berubah)"
+   - Centang "Require branches to be up to date before merging"
 
-4. Selesai. Mulai sekarang setiap PR yang menyentuh BLUEPRINT_PRODUKSI_EBOOK
-   akan diperiksa otomatis. Kalau ada ERROR, tombol merge dikunci.
+3. Selesai. PR yang menyentuh BLUEPRINT_PRODUKSI_EBOOK diperiksa otomatis;
+   ada ERROR = tombol merge mati.
 ```
 
-## 3. Cara pakai manual (tanpa GitHub)
+Jujur soal batasnya: **push langsung ke `main` tidak bisa dibatalkan** oleh GitHub Actions
+— status merah muncul setelah commit-nya masuk. Yang benar-benar mengunci adalah
+branch protection di atas, sehingga semua perubahan wajib lewat PR.
 
-Jalankan dari **akar repo**.
+---
+
+## 4. Cara pakai manual (dari akar repo)
 
 ```bash
-# audit seluruh blueprint
+# gerbang: berkas berubah, mode tegas (yang dipakai CI)
+python3 .github/workflows/audit_blueprint.py --changed-only --gerbang \
+  --config .github/workflows/audit_rules.json
+
+# laporan: seluruh berkas, mode lapor
 python3 .github/workflows/audit_blueprint.py --config .github/workflows/audit_rules.json
 
-# audit satu berkas
-python3 .github/workflows/audit_blueprint.py "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 01.md"
+# satu berkas, mode tegas
+python3 .github/workflows/audit_blueprint.py \
+  "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 01.md" \
+  --gerbang --config .github/workflows/audit_rules.json
 
-# audit hanya yang berubah (seperti di PR)
-python3 .github/workflows/audit_blueprint.py --changed-only --config .github/workflows/audit_rules.json
+# hasil untuk alat lain
+python3 .github/workflows/audit_blueprint.py --format json --out hasil.json \
+  --config .github/workflows/audit_rules.json
 
-# simpan hasil untuk alat lain
-python3 .github/workflows/audit_blueprint.py --format json --out hasil.json --config .github/workflows/audit_rules.json
-python3 .github/workflows/audit_blueprint.py --format md   --out ringkasan.md --config .github/workflows/audit_rules.json
+# periksa bentuk panduan
+python3 .github/workflows/validasi_panduan.py
 ```
 
-Kode keluar: **0 = lulus** (boleh merge), **1 = ditolak**, **2 = salah konfigurasi**.
+Kode keluar: **0 = lulus**, **1 = ditolak**, **2 = salah konfigurasi**.
 
-## 4. Cara menambah aturan baru (tanpa menyentuh kode)
+Perbedaan dua mode:
+
+| | Mode lapor (tanpa `--gerbang`) | Mode tegas (`--gerbang`) |
+|---|---|---|
+| Bentuk HTML (Aturan 5–6) | WARN `B1-01` / `P7-05` | **ERROR** |
+| Brief tanpa sumber | WARN `G7-01` | **ERROR** |
+| Frasa generik | WARN `G8-01` | **ERROR** |
+| Brief mirip / berkas mirip | WARN `G9-01` / `G9-02` | **ERROR** |
+| Himpunan sumber mirip | WARN `G5-01` | **ERROR** |
+
+Daftar kode yang dinaikkan ada di `audit_rules.json` → `promosi_gerbang_tegas`.
+
+---
+
+## 5. Daftar kode pelanggaran
+
+### Bentuk dan susunan (Aturan 1–4, 6)
+
+| Kode | Arti |
+|---|---|
+| `B1-01` | Bentuk bukan markup HTML sesuai Aturan 5–6 (`<h1>`, `<h2>Daftar Bab Buku NN</h2>`, `<summary><h2>Bab`, `<summary><h3>Subbab`, `<h4>Label`) |
+| `P7-05` | Bab/subbab masih memakai bentuk lama `<summary><strong>` |
+| `P3A-02` | Tidak ada judul buku H1 di baris pertama |
+| `P3A-05` | Tidak ada `Daftar Bab Buku NN` |
+| `P3A-07` | Nomor pada H2 tidak sama dengan nomor nama berkas |
+| `P11-01` | Toggle `<details>` tidak seimbang |
+
+### Angka (Aturan 1–3)
+
+| Kode | Arti |
+|---|---|
+| `P6-01` | Tidak ada bab terdeteksi |
+| `P6-02` | Nomor bab tidak berurutan |
+| `P6-03` | Jumlah bab di luar 18–24 |
+| `P7-01` | Bab tanpa subbab |
+| `P7-02` | Jumlah subbab di luar 5–7 |
+| `P7-03` | Huruf subbab tidak berurutan A, B, C… |
+| `P7-04` | Semua bab berjumlah subbab sama (wajib variasi) |
+| `P8-01` / `P8-02` | Subbab tanpa Brief / lebih dari satu Brief |
+| `P8-03` | Label wajib ada yang hilang |
+| `P8-06` | Urutan label tidak sesuai |
+| `P8-07` | "Kesalahan umum" (opsional) tidak di urutan terakhir |
+| `P8-08` | Tujuan / Poin bahasan / Batas Cakupan masih `—` |
+| `P8-10` | Masih memakai 10 komponen Brief lama |
+| `STUB` | Berkas < 1.000 byte |
+
+### Larangan (bagian Larangan pada panduan)
+
+| Kode | Arti | Ambang |
+|---|---|---|
+| `G9-01` | Tumpang tindih: dua Brief dalam satu buku mirip | > 0,20 (`ambang_kemiripan_brief_dalam_buku`) |
+| `G9-02` | Tumpang tindih: berkas mirip dengan buku serumpun | > 0,15 (`ambang_kemiripan_antar_buku`) |
+| `G5-01` | Tumpang tindih sumber: himpunan sumber mirip buku serumpun | > 0,30 (`ambang_tumpang_tindih_sumber`) |
+| `G7-01` | Generik: Brief tanpa penanda sumber | — |
+| `G8-01` | Generik: frasa pengisi wacana terlarang | 15 frasa |
+| `REPO-01` | Duplikat: judul buku dipakai berkas lain | — |
+| `REPO-02` | Duplikat: nomor buku dobel dalam satu folder | — |
+| `OP-001/002/900` | Aturan tambahan dari `audit_rules.json` | — |
+
+Kemiripan diukur dengan **Jaccard** atas **shingle 5 kata**: teks dipotong menjadi
+potongan berurutan lima kata, lalu dua teks dibandingkan perbandingan potongan yang
+sama dibagi gabungannya, 0 = tidak mirip, 1 = sama persis.
+
+---
+
+## 6. Angka dasar (diukur 2026-11-30, bukan perkiraan)
+
+| Ukuran | Nilai |
+|---|---|
+| Berkas diperiksa (laporan penuh) | 3.663 |
+| Lulus | 33 |
+| Gagal | 3.630 |
+| ERROR total | 15.519 |
+| WARN total | 351 (`G9-01` 108, `P7-05` 78, `B1-01` 78, `G7-01` 42, `P3A-03` 40, `OP-900` 5) |
+| Kemiripan tertinggi antar-buku serumpun (Aljabar) | 0,023 — jauh di bawah ambang 0,15 |
+| Kemiripan tertinggi antar-Brief dalam satu buku | 0,46 (Buku 02, label "Batas & asumsi" berulang) |
+| Waktu laporan penuh | ± 9 detik |
+
+Ambang 0,15 dan 0,20 sengaja dipilih setelah diukur, bukan dikira-kira: ambang yang
+terlalu ketat akan menolak tulisan yang wajar, dan gerbang yang menolak semuanya tidak
+akan dipakai siapa pun.
+
+---
+
+## 7. Cara menambah aturan tanpa menyentuh kode
 
 Semua aturan tambahan ditulis di `audit_rules.json`, bagian `aturan_tambahan`.
-Robot langsung memakainya.
 
-Tipe yang sudah tersedia:
-
-| tipe | Arti | Parameter |
+| Tipe | Arti | Parameter |
 |---|---|---|
-| `larang_regex` | Pola ini TIDAK boleh muncul | `pola` |
-| `wajib_regex` | Pola ini WAJIB muncul | `pola` |
-| `larang_kata` | Kata ini TIDAK boleh muncul | `kata` (daftar) |
-| `wajib_kata` | Kata ini WAJIB muncul | `kata` (daftar) |
+| `larang_regex` | Pola ini tidak boleh muncul | `pola` |
+| `wajib_regex` | Pola ini wajib muncul | `pola` |
+| `larang_kata` | Kata ini tidak boleh muncul | `kata` |
+| `wajib_kata` | Kata ini wajib muncul | `kata` |
 | `min_kata` | Panjang minimum berkas | `nilai` |
-
-Contoh menambah aturan:
 
 ```json
 {
   "id": "010",
   "nama": "Setiap buku wajib menyebut prasyarat",
   "tipe": "wajib_regex",
-  "pola": "\\*\\*Keterkaitan:\\*\\*",
+  "pola": "<h4>Keterkaitan</h4>",
   "pesan": "Blueprint tidak menyebut keterkaitan dengan buku sebelumnya.",
   "tingkat": "ERROR"
 }
 ```
 
-`tingkat`: `ERROR` = menolak merge, `WARN` = cuma dilaporkan.
+`tingkat`: `ERROR` = menolak, `WARN` = hanya dilaporkan.
 
-## 5. Daftar kode pelanggaran
+---
 
-| Kode | Arti |
-|---|---|
-| `P3A-02` | Judul buku tidak ditulis sebagai `# judul` di baris pertama |
-| `P3A-05` | Tidak ada `## Daftar Bab Buku NN` |
-| `P3A-07` | Nomor di H2 tidak sama dengan nomor di nama berkas |
-| `P6-01` | Tidak ada bab sama sekali |
-| `P6-02` | Nomor bab tidak berurutan 1..N |
-| `P6-03` | Jumlah bab di luar 18–24 |
-| `P7-01` | Bab tanpa subbab |
-| `P7-02` | Jumlah subbab di luar 5–7 |
-| `P7-03` | Huruf subbab tidak berurutan A, B, C… |
-| `P7-04` | Semua bab berjumlah subbab sama (Pasal 7 wajib variasi) |
-| `P8-01` / `P8-02` | Subbab tanpa Brief / punya lebih dari 1 Brief |
-| `P8-03` | Label Brief ada yang hilang |
-| `P8-08` | Tujuan / Poin bahasan / Batas & asumsi masih `—` |
-| `P8-09` | Brief generik ("Jelaskan konsep dasar", dll.) |
-| `P8-10` | Brief masih memakai **10 komponen lama** yang sudah dihapus Pasal 8 |
-| `P11-01` | Toggle `<details>` tidak seimbang |
-| `STUB` | Berkas < 1000 byte — masih tulang kosong |
-| `REPO-01` | Judul buku duplikat antar berkas |
+## 8. Batas kejujuran robot ini
 
-## 6. Batas kejujuran robot ini
-
-- Yang diperiksa **struktur & kelengkapan**, bukan **kebenaran matematika** isi Brief.
-  Mutu substansi tetap tugas Auditor.
-- Kalau gaya penulisan blueprint berubah (misalnya ringkasan bab bukan lagi
-  `<strong>Bab N: …</strong>`), robot harus ikut disesuaikan. Jangan dilonggarkan
-  aturannya — sesuaikan polanya.
-- Melonggarkan validator dilarang Memori Induk (Bagian 3A butir 17). Karena itu
-  skrip ini menolak opsi `--lenient-empty`.
-
-## 7. Kapan robot menggagalkan build
-
-| Kejadian | Perilaku |
-|---|---|
-| Pull request yang menyentuh blueprint | **Gagal (merah) kalau ada ERROR** — tombol merge terkunci |
-| Run manual (`workflow_dispatch`) | Sama seperti PR: gagal kalau ada ERROR |
-| Push ke `main` | **Hanya melapor** (kuning), tidak menggagalkan build |
-
-Alasannya: saat kode sudah masuk `main`, menggagalkan build tidak mencegah apa pun —
-hanya membuat `main` merah permanen sampai 467 berkas dibenerin. Gerbang yang
-sebenarnya menjaga adalah status check di pull request.
-
-Kalau kamu tetap ingin `main` ikut merah, ubah langkah **Putusan akhir** di
-`audit-blueprint.yml`: hapus blok `if [ "${{ github.event_name }}" = "push" ]`
-sebelum `exit 0` terakhir.
+- Yang diperiksa **struktur dan larangan yang bisa diukur**, bukan **kebenaran isi**.
+  Salah hitung di dalam Brief tetap lolos; itu tugas penelaah manusia.
+- `G7-01` hanya memeriksa **ada-tidaknya penanda sumber**, bukan mutu sumbernya.
+- `G5-01` baru bekerja bila buku punya pasangan `Blueprint Buku NN.bahan.json` di
+  `SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/`. Hari ini baru 1 buku punya, jadi
+  praktis belum ada yang diperiksa.
+- Melonggarkan validator dilarang; karena itu skrip menolak opsi `--lenient-empty`.
+- Bila bentuk wajib berubah lagi, **ubah pola di skrip dan angka di JSON** — jangan
+  melonggarkan pemeriksaan.

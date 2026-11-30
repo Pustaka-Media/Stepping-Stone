@@ -1,144 +1,188 @@
-name: Audit Blueprint
+name: Gerbang Blueprint
 
-# Robot penjaga gerbang: menolak merge kalau blueprint tidak sesuai
-# Memori Induk Arena Agent AI (Pasal 3A, 6, 7, 8, 10, 11).
+# Dua lapis penjaga, sengaja dipisah:
 #
-# Semua berkas robot disimpan di folder ini juga:
-#   .github/workflows/audit_blueprint.py
-#   .github/workflows/audit_rules.json
-#   .github/workflows/AUDIT-ROBOT-README.md
-#   .github/workflows/LAPORAN-AUDIT-2026-10-28.md
+#   1. `gerbang`  — MEMBLOKIR. Hanya memeriksa berkas Blueprint yang berubah pada
+#      PR/push ini, memakai mode tegas (--gerbang). Satu berkas melanggar
+#      PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md = job gagal = merge terkunci.
+#   2. `laporan`  — TIDAK memblokir. Mengaudit seluruh 3.663 berkas untuk memberi
+#      gambaran utang teknis yang masih ada (3.630 berkas warisan belum patuh).
+#      Kalau lapis ini ikut memblokir, tidak ada satu pun commit yang bisa masuk.
+#
+# Kenapa dipisah begitu: aturan yang menolak semuanya sama saja dengan tidak ada
+# aturan. Yang dijaga ketat adalah pekerjaan baru; yang lama dilunasi bertahap.
+#
+# Berkas robot (semua di folder ini):
+#   .github/workflows/audit_blueprint.py    pemeriksa berkas Blueprint
+#   .github/workflows/audit_rules.json      angka & daftar aturan
+#   .github/workflows/validasi_panduan.py   pemeriksa bentuk panduan
+#   .github/workflows/AUDIT-ROBOT-README.md penjelasan
 
 on:
   pull_request:
     paths:
       - 'BLUEPRINT_PRODUKSI_EBOOK/**'
-      - '.github/workflows/audit_blueprint.py'
-      - '.github/workflows/audit_rules.json'
-      - '.github/workflows/audit-blueprint.yml'
+      - 'PANDUAN_PEMBAGUNAN_BLUEPRINT/**'
+      - 'SUMBER_MATERI/00_registry/**'
+      - 'SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/**'
+      - '.github/workflows/**'
   push:
     branches: [main]
     paths:
       - 'BLUEPRINT_PRODUKSI_EBOOK/**'
+      - 'PANDUAN_PEMBAGUNAN_BLUEPRINT/**'
+      - '.github/workflows/**'
+  schedule:
+    - cron: '0 18 * * *'   # laporan penuh harian, 18:00 UTC
   workflow_dispatch:
     inputs:
       audit_semua:
-        description: 'Audit seluruh 500 blueprint (bukan hanya yang berubah)'
+        description: 'Jalankan juga laporan penuh (3.663 berkas)'
         type: boolean
         default: true
 
 permissions:
   contents: read
-  pull-requests: write   # untuk menempel komentar hasil audit
+  pull-requests: write   # untuk menempel ringkasan di PR
 
 concurrency:
-  group: audit-blueprint-${{ github.ref }}
+  group: gerbang-blueprint-${{ github.ref }}
   cancel-in-progress: true
 
 env:
   SKRIP: .github/workflows/audit_blueprint.py
   ATURAN: .github/workflows/audit_rules.json
+  VALIDATOR: .github/workflows/validasi_panduan.py
+  PANDUAN: PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md
 
 jobs:
-  audit:
-    name: Periksa kepatuhan blueprint
+  # ---------------------------------------------------------------- panduan
+  panduan:
+    name: Bentuk panduan (HTML, 1 H1, 3 H2)
     runs-on: ubuntu-latest
-    timeout-minutes: 10
-
+    timeout-minutes: 5
     steps:
       - name: Ambil repo
         uses: actions/checkout@v4
-        with:
-          fetch-depth: 0        # perlu riwayat untuk git diff melawan base branch
 
       - name: Siapkan Python
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Cek berkas robot ada
+      - name: Periksa bentuk panduan
+        run: python3 "$VALIDATOR" "$PANDUAN"
+
+  # ----------------------------------------------------------------- gerbang
+  gerbang:
+    name: Gerbang commit (berkas Blueprint yang berubah)
+    needs: panduan
+    if: github.event_name != 'schedule'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Ambil repo (riwayat penuh untuk git diff)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Cek berkas robot
         run: |
-          ls -l "$SKRIP" "$ATURAN"
+          ls -l "$SKRIP" "$ATURAN" "$VALIDATOR"
           python3 -c "import json;json.load(open('$ATURAN'));print('audit_rules.json valid')"
+          python3 -c "import ast;ast.parse(open('$SKRIP').read());print('audit_blueprint.py valid')"
 
-      - name: Tentukan mode audit
-        id: mode
-        run: |
-          if [ "${{ github.event_name }}" = "pull_request" ]; then
-            echo "arg=--changed-only" >> "$GITHUB_OUTPUT"
-            echo "Mode: hanya berkas yang berubah di PR ini"
-          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.audit_semua }}" = "false" ]; then
-            echo "arg=--changed-only" >> "$GITHUB_OUTPUT"
-            echo "Mode: hanya berkas berubah"
-          else
-            echo "arg=" >> "$GITHUB_OUTPUT"
-            echo "Mode: seluruh blueprint"
-          fi
-
-      - name: Jalankan audit
-        id: audit
+      - name: Audit berkas berubah (mode tegas)
+        id: gerbang
         continue-on-error: true
         run: |
           set +e
-          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
+          python3 "$SKRIP" --changed-only --gerbang \
             --config "$ATURAN" \
-            --format text \
-            --max-detail 40 \
-            --out hasil-audit.txt
+            --format text --max-detail 40 \
+            --out hasil-gerbang.txt
           echo "exit=$?" >> "$GITHUB_OUTPUT"
+          cat hasil-gerbang.txt
 
-      - name: Tulis ringkasan Markdown
+      - name: Ringkasan Markdown untuk PR
         if: always()
         run: |
-          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
-            --config "$ATURAN" \
-            --format md \
-            --out ringkasan-audit.md > /dev/null 2>&1 || true
-          cat ringkasan-audit.md >> "$GITHUB_STEP_SUMMARY" || true
-
-      - name: Tampilkan hasil di log
-        if: always()
-        run: cat hasil-audit.txt || true
-
-      - name: Unggah hasil (JSON untuk alat lain)
-        if: always()
-        continue-on-error: true
-        run: |
-          python3 "$SKRIP" ${{ steps.mode.outputs.arg }} \
-            --config "$ATURAN" --format json --out hasil-audit.json > /dev/null 2>&1 || true
+          python3 "$SKRIP" --changed-only --gerbang --config "$ATURAN" \
+            --format md --out ringkasan-gerbang.md > /dev/null 2>&1 || true
+          [ -f ringkasan-gerbang.md ] && cat ringkasan-gerbang.md >> "$GITHUB_STEP_SUMMARY" || true
 
       - name: Simpan artefak
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: hasil-audit-blueprint
+          name: gerbang-blueprint
           path: |
-            hasil-audit.txt
-            hasil-audit.json
-            ringkasan-audit.md
+            hasil-gerbang.txt
+            ringkasan-gerbang.md
           retention-days: 30
 
-      - name: Komentar di Pull Request
+      - name: Tempel ringkasan di Pull Request
         if: github.event_name == 'pull_request' && always()
-        uses: marocchino/sticky-pull-request-comment@v2
         continue-on-error: true
+        uses: marocchino/sticky-pull-request-comment@v2
         with:
-          header: audit-blueprint
-          path: ringkasan-audit.md
+          header: gerbang-blueprint
+          path: ringkasan-gerbang.md
 
-      # GERBANG: di Pull Request, pelanggaran = job gagal = tombol merge terkunci.
-      # Di push ke main, audit hanya melapor (tidak menggagalkan build), karena
-      # kodenya sudah masuk. Laporan tetap tersimpan sebagai artefak + ringkasan.
-      - name: Putusan akhir
+      - name: Putusan gerbang
         if: always()
         run: |
-          if [ "${{ steps.audit.outputs.exit }}" = "0" ]; then
-            echo "::notice title=Blueprint lulus::Tidak ada pelanggaran ERROR."
+          if [ "${{ steps.gerbang.outputs.exit }}" = "0" ]; then
+            echo "::notice title=Blueprint patuh::Berkas yang berubah sudah sesuai PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md."
             exit 0
           fi
-          if [ "${{ github.event_name }}" = "pull_request" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            echo "::error title=Blueprint ditolak::Ada pelanggaran ERROR. Merge dikunci sampai diperbaiki."
-            exit 1
-          fi
-          echo "::warning title=Blueprint belum patuh::Ada pelanggaran ERROR, tetapi ini push ke main sehingga hanya dilaporkan. Cek artefak hasil-audit-blueprint."
-          exit 0
+          echo "::group::Yang harus diperbaiki"
+          grep -E "ERROR " hasil-gerbang.txt || true
+          echo "::endgroup::"
+          echo "::error title=Commit ditolak::Ada berkas Blueprint yang tidak sesuai panduan. Lihat kode ERROR di atas; padanannya ada di PANDUAN_PEMBAGUNAN_BLUEPRINT/README.md bagian Aturan dan Larangan."
+          exit 1
+
+  # ----------------------------------------------------------------- laporan
+  laporan:
+    name: Laporan penuh (tidak memblokir)
+    needs: panduan
+    if: github.event_name == 'schedule' || github.event_name == 'push' || (github.event_name == 'workflow_dispatch' && inputs.audit_semua)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    continue-on-error: true
+
+    steps:
+      - name: Ambil repo
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Audit seluruh blueprint (mode lapor)
+        run: |
+          python3 "$SKRIP" --config "$ATURAN" --format text --max-detail 30 --out hasil-penuh.txt || true
+          python3 "$SKRIP" --config "$ATURAN" --format json --out hasil-penuh.json || true
+          python3 "$SKRIP" --config "$ATURAN" --format md --out ringkasan-penuh.md || true
+          cat hasil-penuh.txt || true
+
+      - name: Tempel ringkasan di halaman Actions
+        run: cat ringkasan-penuh.md >> "$GITHUB_STEP_SUMMARY" || true
+
+      - name: Simpan artefak
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: laporan-penuh-blueprint
+          path: |
+            hasil-penuh.txt
+            hasil-penuh.json
+            ringkasan-penuh.md
+          retention-days: 30
