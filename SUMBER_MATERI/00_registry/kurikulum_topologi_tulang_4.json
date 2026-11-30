@@ -1,0 +1,776 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Topologi",
+ "rumpun": {
+  "04. Separasi, Keterbilangan, dan Metrisasi": {
+   "buku": [
+    "Aksioma Separasi: Hausdorff, Regular, dan Normal",
+    "Lemma Urysohn dan Teorema Tietze",
+    "Aksioma Keterbilangan dan Keterpisahan",
+    "Teorema Metrisasi dan Parakompak"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan aksioma separasi",
+      [
+       "seberapa baik titik dapat dipisahkan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memisahkan titik",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "ruang T0",
+      [
+       "titik dibedakan oleh himpunan terbuka",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "ruang T1",
+      [
+       "titik tunggal tertutup",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "ruang Hausdorff",
+      [
+       "dua titik punya persekitaran lepas",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memisahkan titik",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "sifat ruang Hausdorff",
+      [
+       "ketunggalan limit",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "ruang regular",
+      [
+       "titik dan himpunan tertutup terpisah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "ruang normal",
+      [
+       "dua himpunan tertutup terpisah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memisahkan titik",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "contoh ruang tidak Hausdorff",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "pewarisan aksioma pada subruang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan titik"
+      ]
+     ],
+     [
+      "pewarisan pada hasil kali",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan titik",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "tabel hierarki separasi",
+      [
+       "kolom aksioma",
+       "kolom syarat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "kesalahan umum separasi",
+      [
+       "menganggap T1 sudah Hausdorff",
+       "menyimpulkan normal dari Hausdorff",
+       "salah memilih himpunan uji",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan Hausdorff",
+      [
+       "soal dua titik",
+       "soal barisan konvergen",
+       "soal campuran",
+       "pembahasan",
+       "latihan memisahkan titik",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "latihan regular dan normal",
+      [
+       "soal titik dan tertutup",
+       "soal dua tertutup",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "soal cerita memisahkan dua daerah",
+      [
+       "membaca data",
+       "menguji aksioma",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir tingkat separasi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan titik",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "separasi dan sifat ruang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "kajian kasus aksioma pada topologi kolom",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan memisahkan dengan fungsi",
+      [
+       "bukan hanya himpunan terbuka tetapi nilai fungsi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun fungsi pemisah",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "lemma Urysohn",
+      [
+       "fungsi kontinu bernilai nol dan satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "syarat lemma Urysohn",
+      [
+       "kebutuhan sifat normal",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menerapkan lemma Urysohn",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pemisah",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "teorema perluasan Tietze",
+      [
+       "memperluas fungsi dari himpunan tertutup",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "syarat teorema Tietze",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pemisah"
+      ]
+     ],
+     [
+      "menerapkan teorema Tietze",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pemisah",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "hubungan kedua hasil",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "tafsiran hasil pada ruang metrik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pemisah"
+      ]
+     ],
+     [
+      "pemakaian pada metrisasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pemisah",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "tabel syarat dan hasil",
+      [
+       "kolom hasil",
+       "kolom syarat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "kesalahan umum Urysohn Tietze",
+      [
+       "memakai hasil pada ruang tak normal",
+       "salah memasang nilai batas fungsi",
+       "lupa memeriksa kekontinuan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan lemma Urysohn",
+      [
+       "soal dua himpunan tertutup",
+       "soal penyusunan fungsi",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun fungsi pemisah",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "latihan perluasan Tietze",
+      [
+       "soal fungsi terbatas",
+       "soal perluasan pada subruang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "soal cerita menyusun fungsi penanda halus",
+      [
+       "membaca data",
+       "menyusun fungsi",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir nilai fungsi pemisah",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pemisah",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "Urysohn dan partisi kesatuan",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa perluasan"
+      ]
+     ],
+     [
+      "kajian kasus pemisahan dua kurva tertutup",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan keterbilangan",
+      [
+       "seberapa kecil keluarga himpunan yang diperlukan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa basis terhitung",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "aksioma keterbilangan pertama",
+      [
+       "basis lokal terhitung di setiap titik",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "aksioma keterbilangan kedua",
+      [
+       "basis terhitung untuk seluruh ruang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "hubungan dua aksioma",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa basis terhitung",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "ruang terhitung-terpisahkan",
+      [
+       "himpunan padat terhitung",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "ruang Lindelof",
+      [
+       "setiap penutup terbuka punya bagian terhitung",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "contoh ruang dengan aksioma terpenuhi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa basis terhitung",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "contoh ruang yang gagal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "interaksi dengan kekompakan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa basis terhitung"
+      ]
+     ],
+     [
+      "interaksi dengan separasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa basis terhitung",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "tabel aksioma dan sifat",
+      [
+       "kolom aksioma",
+       "kolom sifat yang dijamin",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "kesalahan umum keterbilangan",
+      [
+       "mencampur dua aksioma",
+       "menganggap padat terhitung selalu ada",
+       "salah menyusun basis lokal",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan keterbilangan pertama",
+      [
+       "soal garis",
+       "soal bidang",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa basis terhitung",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "latihan keterbilangan kedua",
+      [
+       "soal basis terhitung",
+       "soal ruang khusus",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "soal cerita memilih basis hemat",
+      [
+       "membaca data",
+       "memeriksa aksioma",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir ukuran basis",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa basis terhitung",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "keterbilangan dan metrisasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa keterpisahan"
+      ]
+     ],
+     [
+      "kajian kasus aksioma pada topologi urutan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan metrisasi",
+      [
+       "kapan ruang topologi berasal dari metrik",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa penutup lokal hingga",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "penutup lokal hingga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "ruang parakompak",
+      [
+       "definisi dan contoh",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "sifat ruang parakompak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa penutup lokal hingga",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "teorema Nagata-Smirnov",
+      [
+       "syarat metrisasi lewat penutup lokal hingga",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "teorema Smirnov",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa penutup lokal hingga"
+      ]
+     ],
+     [
+      "menerapkan kriteria metrisasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa penutup lokal hingga",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "metrisasi dan aksioma separasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "metrisasi dan aksioma keterbilangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa penutup lokal hingga"
+      ]
+     ],
+     [
+      "parakompak dan partisi kesatuan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa penutup lokal hingga",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "tabel syarat metrisasi",
+      [
+       "kolom teorema",
+       "kolom syarat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "kesalahan umum metrisasi",
+      [
+       "memakai teorema lama tanpa syarat penuh",
+       "menganggap semua ruang normal metrisasi",
+       "salah memeriksa lokal hingga",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan penutup lokal hingga",
+      [
+       "soal penutup berhingga",
+       "soal penutup terhitung",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa penutup lokal hingga",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "latihan kriteria metrisasi",
+      [
+       "soal ruang khusus",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "soal cerita memutuskan ruang bermetrik",
+      [
+       "membaca data",
+       "menguji syarat",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kelayakan metrisasi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa penutup lokal hingga",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "metrisasi dan pemodelan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa metrisasi"
+      ]
+     ],
+     [
+      "kajian kasus uji metrisasi ruang hasil kali",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "hirarki aksioma separasi T0–T4 — Hausdorff, regular, normal — beserta contoh pemisahannya dan pewarisan pada subruang, hasil-produk, dan kuotient; aksioma keterbilangan menjadi milik Buku 17, dan sifat separasi khas ruang metrik menjadi milik rumpun 01.",
+    "pemisahan dua himpunan tertutup lewat fungsi kontinu — lemma Urysohn dan teorema perluasan Tietze beserta penerapannya; aksioma separasi yang menjadi syaratnya menjadi milik Buku 15, dan kriteria metrisasi yang memakainya menjadi milik Buku 18.",
+    "aksioma keterbilangan pertama dan kedua, ruang terhitung-terpisahkan, Lindelof, serta interaksinya dengan kekompakan; kardinalitas himpunan tak-hingga menjadi milik cabang Logika Matematika Buku 24, dan topologi khusus pada bilangan real menjadi milik cabang Calculus Buku 39.",
+    "kriteria metrisasi Nagata-Smirnov dan Smirnov beserta peran penutup lokal-hingga serta sifat parakompak; contoh ruang metrik beserta kelengkapan menjadi milik rumpun 01, dan pemakaian partisi kesatuan menjadi milik Buku 14."
+   ]
+  }
+ }
+}
