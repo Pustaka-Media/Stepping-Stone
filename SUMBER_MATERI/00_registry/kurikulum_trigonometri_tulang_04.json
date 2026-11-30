@@ -1,0 +1,808 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Trigonometri",
+ "rumpun": {
+  "04. Segitiga dan Aplikasi Bidang": {
+   "buku": [
+    "Hukum Sinus: Kasus Ambigu dan Penyelesaian Segitiga",
+    "Hukum Kosinus dan Luas Segitiga",
+    "Vektor Bidang dan Produk Titik dalam Aplikasi",
+    "Aplikasi Trigonometri: Fisika, Teknik, dan Astronomi"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan hukum sinus",
+      [
+       "nisbah sisi dan sinus sudut lawan",
+       "contoh segitiga 6-8-10",
+       "memeriksa nisbah",
+       "menyimpulkan",
+       "menyusun pasangan sisi sudut",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "menurunkan hukum sinus",
+      [
+       "garis tinggi sebagai perantara",
+       "contoh segitiga lancip",
+       "memeriksa dua persamaan",
+       "mencatat",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "perbandingan sisi dan sudut",
+      [
+       "sisi besar berhadapan sudut besar",
+       "contoh segitiga dengan sudut 80",
+       "memeriksa urutan",
+       "mencatat",
+       "mencatat sudut tersisa"
+      ]
+     ],
+     [
+      "menyelesaikan segitiga dengan dua sudut dan satu sisi",
+      [
+       "sudut ketiga dicari",
+       "contoh sudut 40 dan 60",
+       "memeriksa sisi",
+       "mencatat",
+       "menyusun pasangan sisi sudut",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "menyelesaikan segitiga dengan satu sisi dan dua sudut di ujungnya",
+      [
+       "susunan sudut sisi sudut",
+       "contoh sisi 12",
+       "memeriksa hasil",
+       "mencatat",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "kasus ambigu dua sisi dan satu sudut",
+      [
+       "dua kemungkinan segitiga",
+       "contoh sisi 8 dan 12",
+       "memeriksa sudut",
+       "menyimpulkan",
+       "mencatat sudut tersisa"
+      ]
+     ],
+     [
+      "menguji banyak solusi pada kasus ambigu",
+      [
+       "membandingkan tinggi dan sisi",
+       "contoh tinggi 5",
+       "memeriksa syarat",
+       "mencatat",
+       "menyusun pasangan sisi sudut",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "luas lewat hukum sinus",
+      [
+       "setengah hasil kali dua sisi sinus apit",
+       "contoh sisi 7 dan 9",
+       "memeriksa luas",
+       "mencatat",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "tabel kasus penyelesaian",
+      [
+       "kolom data diketahui",
+       "kolom cara penyelesaian",
+       "contoh pengisian",
+       "memeriksa ketelitian",
+       "mencatat sudut tersisa"
+      ]
+     ],
+     [
+      "kesalahan umum hukum sinus",
+      [
+       "memakai kasus ambigu tanpa uji",
+       "salah memasangkan sudut",
+       "lupa sudut tumpul",
+       "cara memperbaiki",
+       "menyusun pasangan sisi sudut",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "latihan susunan sudut sisi sudut",
+      [
+       "soal satu sisi",
+       "soal dua sisi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "latihan kasus ambigu",
+      [
+       "soal satu solusi",
+       "soal dua solusi",
+       "soal tanpa solusi",
+       "pembahasan",
+       "mencatat sudut tersisa"
+      ]
+     ],
+     [
+      "soal cerita jarak dua kapal",
+      [
+       "membaca dua sudut",
+       "memakai hukum sinus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menyusun pasangan sisi sudut",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "menaksir banyak segitiga yang mungkin",
+      [
+       "contoh data SSA",
+       "memeriksa tinggi",
+       "menyimpulkan banyaknya",
+       "mencatat",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "hukum sinus dan pengukuran lapangan",
+      [
+       "jarak tak terjangkau",
+       "contoh dua titik ukur",
+       "memeriksa hasil",
+       "mencatat",
+       "mencatat sudut tersisa"
+      ]
+     ],
+     [
+      "gabungan hukum sinus dan Pythagoras",
+      [
+       "segitiga dengan garis tinggi",
+       "contoh pembagian dua segitiga",
+       "memeriksa sisi",
+       "mencatat",
+       "menyusun pasangan sisi sudut",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "pemeriksaan hasil",
+      [
+       "memeriksa jumlah sudut",
+       "contoh hasil 179 derajat",
+       "memeriksa selisih",
+       "mencatat",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "segitiga sembarang dan skala",
+      [
+       "gambar berskala",
+       "contoh skala 1 banding 200",
+       "memeriksa panjang",
+       "mencatat",
+       "mencatat sudut tersisa"
+      ]
+     ],
+     [
+      "kajian kasus pengukuran lahan miring",
+      [
+       "membaca dua sudut ukur",
+       "menyusun segitiga",
+       "memeriksa sisi",
+       "menyusun laporan",
+       "menyusun pasangan sisi sudut",
+       "memeriksa banyak solusi"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan hukum kosinus",
+      [
+       "sisi ketiga dari dua sisi dan sudut apit",
+       "contoh sisi 5 dan 7 dengan sudut 60",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menghitung sisi ketiga",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "menurunkan hukum kosinus",
+      [
+       "proyeksi pada satu sisi",
+       "contoh segitiga lancip",
+       "memeriksa suku kosinus",
+       "mencatat",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "menyelesaikan sisi ketiga",
+      [
+       "memasukkan dua sisi dan sudut",
+       "contoh sudut 120 derajat",
+       "memeriksa tanda kosinus",
+       "mencatat",
+       "mencatat luas hasil"
+      ]
+     ],
+     [
+      "menyelesaikan sudut dari tiga sisi",
+      [
+       "membalik rumus",
+       "contoh sisi 7 8 9",
+       "memeriksa sudut terbesar",
+       "mencatat",
+       "menghitung sisi ketiga",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "membedakan kapan sinus dan kosinus dipakai",
+      [
+       "melihat data yang ada",
+       "contoh tiga sisi",
+       "contoh dua sisi dan sudut apit",
+       "menyimpulkan",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "luas dengan dua sisi dan sudut apit",
+      [
+       "setengah hasil kali sinus",
+       "contoh sisi 6 dan 8 sudut 30",
+       "memeriksa luas",
+       "mencatat",
+       "mencatat luas hasil"
+      ]
+     ],
+     [
+      "rumus Heron",
+      [
+       "luas dari tiga sisi",
+       "contoh sisi 13 14 15",
+       "memeriksa setengah keliling",
+       "mencatat",
+       "menghitung sisi ketiga",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "luas segitiga sembarang",
+      [
+       "memilih rumus luas",
+       "contoh dua sudut satu sisi",
+       "memeriksa hasil",
+       "mencatat",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "luas segi banyak lewat pemecahan",
+      [
+       "membagi menjadi segitiga",
+       "contoh segi lima",
+       "memeriksa jumlah luas",
+       "mencatat",
+       "mencatat luas hasil"
+      ]
+     ],
+     [
+      "tabel pilihan rumus",
+      [
+       "kolom data diketahui",
+       "kolom rumus terpakai",
+       "contoh pengisian",
+       "memeriksa ketelitian",
+       "menghitung sisi ketiga",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "kesalahan umum hukum kosinus",
+      [
+       "salah menempatkan sudut apit",
+       "lupa tanda minus",
+       "memakai derajat sebagai radian",
+       "cara memperbaiki",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "latihan sisi ketiga",
+      [
+       "soal sudut lancip",
+       "soal sudut tumpul",
+       "soal campuran",
+       "pembahasan",
+       "mencatat luas hasil"
+      ]
+     ],
+     [
+      "latihan sudut",
+      [
+       "soal tiga sisi",
+       "soal sudut terbesar",
+       "soal campuran",
+       "pembahasan",
+       "menghitung sisi ketiga",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "latihan luas",
+      [
+       "soal sudut apit",
+       "soal Heron",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "soal cerita luas lahan tak beraturan",
+      [
+       "membaca ukuran sisi",
+       "memilih rumus luas",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat luas hasil"
+      ]
+     ],
+     [
+      "menaksir galat pengukuran",
+      [
+       "selisih ukuran kecil",
+       "contoh sisi lebih 0,5 meter",
+       "memeriksa pengaruh",
+       "mencatat",
+       "menghitung sisi ketiga",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "hukum kosinus dan vektor",
+      [
+       "selisih dua vektor",
+       "contoh resultan dua gaya",
+       "memeriksa panjang",
+       "mencatat",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "gabungan hukum sinus kosinus",
+      [
+       "segitiga diselesaikan bertahap",
+       "contoh satu sudut diketahui",
+       "memeriksa urutan",
+       "mencatat",
+       "mencatat luas hasil"
+      ]
+     ],
+     [
+      "pemeriksaan hasil hitung",
+      [
+       "memeriksa luas dengan dua rumus",
+       "contoh hasil sama",
+       "memeriksa selisih",
+       "mencatat",
+       "menghitung sisi ketiga",
+       "memeriksa sudut apit"
+      ]
+     ],
+     [
+      "kajian kasus pembagian bidang tanah",
+      [
+       "membaca ukuran batas",
+       "membagi menjadi segitiga",
+       "memeriksa luas total",
+       "menyusun laporan",
+       "memeriksa sudut apit"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan vektor bidang",
+      [
+       "besar dan arah",
+       "contoh perpindahan 3 ke timur 4 ke utara",
+       "memeriksa panjang",
+       "menyimpulkan",
+       "menyusun komponen vektor",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "komponen dan besar vektor",
+      [
+       "uraian pada dua sumbu",
+       "contoh vektor 5 dengan sudut 37",
+       "memeriksa komponen",
+       "mencatat",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "penjumlahan vektor",
+      [
+       "menjumlah komponen",
+       "contoh dua vektor miring",
+       "memeriksa resultan",
+       "mencatat",
+       "mencatat besar vektor"
+      ]
+     ],
+     [
+      "pengurangan vektor",
+      [
+       "selisih komponen",
+       "contoh dua vektor berlawanan",
+       "memeriksa arah",
+       "mencatat",
+       "menyusun komponen vektor",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "sudut antara dua vektor",
+      [
+       "sudut dari komponen",
+       "contoh dua vektor tegak lurus",
+       "memeriksa 90 derajat",
+       "mencatat",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "produk titik",
+      [
+       "hasil kali besar dan kosinus sudut",
+       "contoh vektor 3-4 dan 1-0",
+       "memeriksa hasil",
+       "mencatat",
+       "mencatat besar vektor"
+      ]
+     ],
+     [
+      "proyeksi skalar",
+      [
+       "panjang bayangan vektor",
+       "contoh proyeksi pada sumbu mendatar",
+       "memeriksa nilai",
+       "mencatat",
+       "menyusun komponen vektor",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "proyeksi vektor",
+      [
+       "vektor bayangan penuh",
+       "contoh proyeksi gaya miring",
+       "memeriksa komponen",
+       "mencatat",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "kerja sebagai produk titik",
+      [
+       "gaya dan perpindahan",
+       "contoh gaya 10 newton sejauh 5 meter",
+       "memeriksa hasil",
+       "mencatat",
+       "mencatat besar vektor"
+      ]
+     ],
+     [
+      "tabel pasangan vektor",
+      [
+       "kolom dua vektor",
+       "kolom produk titik",
+       "contoh pengisian",
+       "memeriksa ketelitian",
+       "menyusun komponen vektor",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "kesalahan umum vektor",
+      [
+       "menjumlah besar tanpa arah",
+       "salah tanda komponen",
+       "mencampur sudut dan arah",
+       "cara memperbaiki",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "latihan komponen",
+      [
+       "soal satu vektor",
+       "soal dua vektor",
+       "soal campuran",
+       "pembahasan",
+       "mencatat besar vektor"
+      ]
+     ],
+     [
+      "latihan produk titik",
+      [
+       "soal tegak lurus",
+       "soal sudut lancip",
+       "soal campuran",
+       "pembahasan",
+       "menyusun komponen vektor",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "soal cerita resultan gaya",
+      [
+       "membaca dua gaya",
+       "menyusun komponen",
+       "memeriksa resultan",
+       "menyimpulkan",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "menaksir arah resultan",
+      [
+       "contoh gaya 30 dan 60 newton",
+       "memeriksa sudut hasil",
+       "menyimpulkan arah",
+       "mencatat",
+       "mencatat besar vektor"
+      ]
+     ],
+     [
+      "vektor dan segitiga",
+      [
+       "sisi sebagai vektor",
+       "contoh segitiga tertutup",
+       "memeriksa jumlah nol",
+       "mencatat",
+       "menyusun komponen vektor",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "gabungan vektor dan trigonometri",
+      [
+       "komponen lewat sinus kosinus",
+       "contoh gaya miring 45 derajat",
+       "memeriksa komponen",
+       "mencatat",
+       "memeriksa arah resultan"
+      ]
+     ],
+     [
+      "kajian kasus penarikan benda pada bidang miring",
+      [
+       "membaca berat dan sudut",
+       "menguraikan komponen",
+       "memeriksa gaya sejajar bidang",
+       "menyusun laporan",
+       "mencatat besar vektor"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan penerapan trigonometri",
+      [
+       "sudut menjadi alat ukur",
+       "contoh tinggi tiang",
+       "memeriksa data",
+       "menyimpulkan",
+       "mengukur besaran lapangan",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "pengukuran tinggi tak terjangkau",
+      [
+       "sudut elevasi dari dua titik",
+       "contoh menara 40 meter",
+       "memeriksa jarak",
+       "mencatat",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "triangulasi",
+      [
+       "dua titik ukur dan satu sasaran",
+       "contoh basis 100 meter",
+       "memeriksa sudut",
+       "mencatat",
+       "mencatat hasil terapan"
+      ]
+     ],
+     [
+      "jarak pada survei",
+      [
+       "jarak lewat sudut dan basis",
+       "contoh dua patok",
+       "memeriksa hasil",
+       "mencatat",
+       "mengukur besaran lapangan",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "gaya dan komponen",
+      [
+       "menguraikan gaya miring",
+       "contoh gaya 50 newton sudut 30",
+       "memeriksa komponen",
+       "mencatat",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "kemiringan dan gesekan",
+      [
+       "sudut bidang miring",
+       "contoh bidang 20 derajat",
+       "memeriksa gaya normal",
+       "mencatat",
+       "mencatat hasil terapan"
+      ]
+     ],
+     [
+      "arus bolak-balik sebagai gelombang",
+      [
+       "nilai berubah periodik",
+       "contoh tegangan puncak",
+       "memeriksa fase",
+       "mencatat",
+       "mengukur besaran lapangan",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "getaran dan periode",
+      [
+       "simpangan berulang",
+       "contoh pegas bergetar",
+       "memeriksa periode",
+       "mencatat",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "sudut pada mesin",
+      [
+       "sudut poros dan sabuk",
+       "contoh dua katrol",
+       "memeriksa panjang sabuk",
+       "mencatat",
+       "mencatat hasil terapan"
+      ]
+     ],
+     [
+      "tabel penerapan",
+      [
+       "kolom bidang",
+       "kolom besaran yang dicari",
+       "contoh pengisian",
+       "memeriksa ketelitian",
+       "mengukur besaran lapangan",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "kesalahan umum penerapan",
+      [
+       "lupa satuan sudut",
+       "memakai model datar untuk bumi",
+       "mengabaikan tinggi alat",
+       "cara memperbaiki",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "latihan pengukuran",
+      [
+       "soal tinggi",
+       "soal jarak",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil terapan"
+      ]
+     ],
+     [
+      "latihan gaya",
+      [
+       "soal komponen",
+       "soal resultan",
+       "soal campuran",
+       "pembahasan",
+       "mengukur besaran lapangan",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "soal cerita tinggi gedung",
+      [
+       "membaca sudut elevasi",
+       "menghitung tinggi",
+       "memeriksa tinggi alat",
+       "menyimpulkan",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "menaksir jarak dengan sudut kecil",
+      [
+       "contoh sudut 1 derajat",
+       "memeriksa hampiran",
+       "menyimpulkan jarak",
+       "mencatat",
+       "mencatat hasil terapan"
+      ]
+     ],
+     [
+      "penerapan dan asumsi",
+      [
+       "model datar dan bola",
+       "contoh jarak jauh",
+       "memeriksa galat",
+       "mencatat",
+       "mengukur besaran lapangan",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "gabungan fisika dan teknik",
+      [
+       "gaya dan geometri",
+       "contoh rangka batang",
+       "memeriksa sudut sambungan",
+       "mencatat",
+       "memeriksa asumsi ukur"
+      ]
+     ],
+     [
+      "kajian kasus pengukuran menara air",
+      [
+       "membaca data ukur",
+       "menyusun segitiga",
+       "memeriksa hasil",
+       "menyusun laporan",
+       "mencatat hasil terapan"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "hukum sinus, kasus ambigu SSA, dan penyelesaian segitiga siku-siku maupun segitiga sembarang; hukum kosinus serta rumus luas menjadi milik Buku 17, perbandingan trigonometri segitiga siku-siku menjadi milik Buku 02.",
+    "hukum kosinus serta luas segitiga melalui dua sisi dan sinus di antaranya beserta penerapannya; hukum sinus serta kasus ambigunya menjadi milik Buku 16, rumus dasar luas segitiga beserta rumus Heron menjadi milik cabang Geometri Buku 09, dan vektor bidang menjadi milik Buku 18.",
+    "vektor bidang, proyeksi skalar, dan produk titik untuk segitiga serta gaya; vektor ruang tiga dimensi menjadi milik Geometri Buku 17, dan kalkulus vektor menjadi milik cabang Calculus.",
+    "penerapan perbandingan dan hukum trigonometri pada fisika, teknik, serta pengukuran astronomi; analisis gelombang mendalam dan deret Fourier menjadi milik cabang Calculus Buku 34, trigonometri sferis menjadi milik Buku 20-24."
+   ]
+  }
+ }
+}
