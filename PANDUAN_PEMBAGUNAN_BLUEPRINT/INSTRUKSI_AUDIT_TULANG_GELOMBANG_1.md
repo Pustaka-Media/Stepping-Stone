@@ -1,13 +1,10 @@
 # Instruksi Audit Tulang Blueprint — Gelombang 1 (Matematika)
 
-Berkas ini berisi dua blok: (1) instruksi yang ditempel ke sesi AI lain, (2) template keluaran yang wajib dipakai sesi tersebut.
-Cabang yang diaudit gelombang 1: **Statistika, Probabilitas, Matematika Keuangan**. Aljabar dan Calculus dikecualikan atas perintah Operator; Trigonometri belum bertulang.
-
-Untuk menukar cabang, ubah hanya bagian "0. RUANG LINGKUP" pada blok pertama; sisa instruksi tidak berubah.
+Satu blok: instruksi di Bagian A, template keluaran wajib di Bagian B. Tempel seluruh isi blok ke sesi AI lain, sekali jalan.
+Cabang gelombang 1: **Statistika, Probabilitas, Matematika Keuangan**. Aljabar dan Calculus dikecualikan atas perintah Operator; Trigonometri belum bertulang.
+Untuk menukar cabang, ubah hanya tabel pada §0; sisa instruksi tidak berubah.
 
 ---
-
-## Blok 1 — Instruksi
 
 ```markdown
 # PERAN: AUDITOR TULANG BLUEPRINT (bukan pembangun)
@@ -22,6 +19,10 @@ Acuan commit: c51648e (tulang Topologi selesai; 11 cabang bertulang di bidang 01
 Bahasa laporan: Indonesia. Istilah asing dikutip ("...") sesuai README.md §8.
 Gaya: angka, bukan perasaan. Kalau bisa dihitung, hitung (README.md §7).
 
+===========================================================
+BAGIAN A — TUGAS, LENSA, DAN CARA KERJA
+===========================================================
+
 ## 0. RUANG LINGKUP — GELOMBANG 1
 
 Audit TIGA cabang ini saja:
@@ -35,7 +36,7 @@ Audit TIGA cabang ini saja:
 
 Alasan ketiganya didahulukan: irisan materinya paling rapat (sebaran vs peluang, uji
 hipotesis vs regresi, anuitas vs deret bunga), dan gerbang otomatis TIDAK memeriksa
-irisan itu (lihat §3.A2 dan §3.A3).
+irisan itu (lihat §2.A2 dan §2.A3).
 
 DI LUAR CAKUPAN AUDIT ANDA — jangan dikomentari, jangan "sekalian diperiksa":
 - Cabang Aljabar dan Calculus: dibekukan atas perintah Operator.
@@ -54,7 +55,7 @@ Berkas blueprint dibangun berantai tiga tahap. Pahami ini sebelum menilai:
 3. Blueprint HTML: BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/<Cabang>/<NN. Rumpun>/Blueprint Buku NN.md
 
 Pemetaan nomor: naskah memakai 2 digit (01..08), kurikulum memakai 1 digit (1..8),
-nomor buku berjalan menerus alphabetical antar rumpun (Buku 01–36 untuk Statistika).
+nomor buku berjalan menerus antar rumpun (Buku 01–36 untuk Statistika).
 
 Karena itu: TEMUAN YANG BAIK SELALU MENUNJUK DUA LOKASI — berkas .md yang dibaca
 manusia, dan baris naskah .txt yang harus diubah agar perbaikan tidak hilang saat
@@ -115,8 +116,8 @@ DOMINASINYA sampai buku kehilangan identitas. Laporkan per buku dengan angka
 C1. Urutan pedagogis: subbab A harus bahan/definisi, bukan "Contoh kasus". Bab yang dibuka
     dengan contoh sebelum ada definisi = cacat urutan.
 C2. Keselarasan judul bab <-> subbab: judul bab menjanjikan X, subbab tidak menyebut X.
-C3. Salah jenjang: materi S2/S3 masuk buku S1 (mis. Tor/Ext, homotopi orde tinggi,
-    proses stokastik lanjut di buku dasar), atau sebaliknya materi SD masuk buku lanjut.
+C3. Salah jenjang: materi S2/S3 masuk buku S1 (mis. proses stokastik lanjut di buku dasar,
+    turunan Ito di buku pengantar), atau sebaliknya materi SD masuk buku lanjut.
 C4. Kelengkapan turunan: judul bab menjanjikan "dan pemilihan model" tetapi tidak ada bab
     pemilihan model di seluruh buku.
 C5. Konsistensi istilah dalam satu cabang: sebaran vs distribusi, peluang vs probabilitas,
@@ -128,7 +129,7 @@ C7. Keseragaman mekanis yang mematikan variasi: SEMUA buku 18 bab dan semua bab 
     ERROR begitu blok Brief diisi dan berkas dinyatakan lulus. Verifikasi angkanya, lalu
     laporkan sebagai temuan struktural, bukan sebagai 99 temuan.
 
-## 3. LANGKAH KERJA — KERJAKAN BERURUT, JANGAN LOMPAT
+## 3. LANGKAH KERJA — BERURUT, JANGAN LOMPAT
 
 Langkah 1 — Inventaris dan verifikasi angka.
   Hitung sendiri buku/bab/subbab ketiga cabang; bandingkan dengan tabel §0.
@@ -144,7 +145,7 @@ Langkah 2 — Jalankan gerbang resmi sebagai garis dasar, bukan sebagai audit.
     --config .github/workflows/audit_rules.json --gerbang --format md --out /tmp/gerbang.md
   JANGAN mengubah audit_rules.json, jangan memakai --lenient-empty.
 
-Langkah 3 — Probe kemiripan pada TIGA sumbu (dalam buku, dalam rumpun, lintas rumpun/cabang).
+Langkah 3 — Probe kemiripan pada TIGA sumbu (dalam rumpun, lintas rumpun, lintas cabang).
   Simpan sebagai /tmp/probe.py lalu jalankan; angkanya masuk laporan.
 
   import glob, itertools, os, sys
@@ -186,10 +187,10 @@ Langkah 6 — Kuantifikasi Generik dan Kualitas pada ketiga cabang penuh dengan 
   (jangan manual): hitung x/y subbab stok per buku, jumlah Catatan kembar per buku,
   jumlah bab dengan >= 3 subbab stok, jumlah bab yang dibuka "Contoh kasus".
 
-Langkah 7 — Susun laporan memakai TEMPLATE KELUARAN yang diberikan Operator.
-  Tiap temuan wajib punya: Temuan, Bukti (kutipan verbatim + path + nomor baris naskah),
-  Alasan (kenapa merusak buku, bukan kenapa tidak enak dibaca), Instruksi perbaikan
-  (old -> new yang bisa ditempel), Dampak (gerbang/kesinambungan), Prioritas P1/P2/P3.
+Langkah 7 — Susun laporan memakai BAGIAN B di bawah. Tiap temuan wajib punya: Temuan,
+  Bukti (kutipan verbatim + path + nomor baris naskah), Alasan (kenapa merusak buku,
+  bukan kenapa tidak enak dibaca), Instruksi perbaikan (old -> new yang bisa ditempel),
+  Dampak (gerbang/kesinambungan), Prioritas P1/P2/P3.
 
 ## 4. GARIS DASAR YANG HARUS ANDA VERIFIKASI (bukan Anda percaya)
 
@@ -200,11 +201,11 @@ Diukur pada commit c51648e. Cocokkan; kalau berbeda, laporkan selisihnya.
 | Buku / bab / subbab | 36 / 648 / 3.456 | 33 / 594 / 3.168 | 30 / 540 / 2.880 |
 | Kemiripan maks DALAM rumpun (G9-02) | 0,149 | 0,149 | 0,143 |
 | Kemiripan maks LINTAS rumpun (tidak digerbang) | 0,175 (Buku 21 vs 29) | 0,166 (Buku 08 vs 13) | < 0,15 |
-| Kemiripan maks LINTAS cabang (tidak digerbang) | 0,193 (Statistika Buku 32 vs Probabilitas Buku 05), 0,191 (Statistika 07 vs Probabilitas 10), 0,187 (Statistika 06 vs Probabilitas 20) | | |
+| Kemiripan maks LINTAS cabang (tidak digerbang) | 0,193 (Statistika Buku 32 vs Probabilitas Buku 05); 0,191 (Statistika 07 vs Probabilitas 10); 0,187 (Statistika 06 vs Probabilitas 20) | | |
 | Bab dengan Catatan kembar dalam satu buku | 252 | 168 | 65 |
 | Subbab berkategori stok | 2.058 / 3.456 (60%) | 1.937 / 3.168 (61%) | 1.422 / 2.880 (49%) |
 | Buku berjumlah 18 bab | 36/36 | 33/33 | 30/30 |
-| Bab berjumlah subbab 5 atau 6 (tidak ada 7) | 5: 1.188, 6: 594 | idem pola | idem pola |
+| Bab dengan 5 atau 6 subbab (tidak ada 7) | 5: 1.188, 6: 594 | pola sama | pola sama |
 
 Tiga fakta yang paling menentukan laporan Anda:
 1. Ada pasangan di atas 0,15 yang lolos karena scoping gerbang per rumpun (A2/A3).
@@ -225,22 +226,7 @@ Bila sebuah cacat terjadi di semua buku, tulis SATU temuan tingkat cabang dengan
 buku terdampak, bukan 36 temuan kembar. Kosong itu jujur: bila sebuah lensa bersih,
 tulis "tidak ada temuan" beserta angka yang mendukungnya.
 
-## 6. FORMAT KELUARAN
-
-Patuhi TEMPLATE KELUARAN yang diberikan Operator, termasuk nama kolom dan urutannya.
-Tidak ada narasi pembuka panjang: empat baris ringkasan, satu tabel, lalu detail.
-Instruksi perbaikan harus berbentuk siap tempel pada naskah .txt, contoh:
-
-  berkas: SUMBER_MATERI/00_registry/naskah_statistika_05.txt
-  baris 27: BAB=uji parsial dan simultan | ...
-  menjadi : BAB=uji parsial dan simultan | ...
-  lalu    : python3 SUMBER_MATERI/alat/rakit_tulang.py <naskah> <json>
-             python3 SUMBER_MATERI/alat/bangun_kerangka_blueprint.py <json>
-
-Bila perbaikan menuntut perubahan jumlah bab atau judul buku, tulis jelas bahwa itu
-perubahan struktur dan butuh keputusan Operator — jangan diam-diam menyuruh mengubah.
-
-## 7. LARANGAN
+## 6. LARANGAN
 
 - Dilarang mengedit berkas apa pun (termasuk .md, .txt, .json, audit_rules.json).
 - Dilarang menjalankan rakit_tulang.py atau bangun_kerangka_blueprint.py tanpa perintah.
@@ -252,9 +238,8 @@ perubahan struktur dan butuh keputusan Operator — jangan diam-diam menyuruh me
 - Dilarang menyimpulkan dari judul berkas saja: buka berkasnya, kutip isinya.
 - Dilarang memberi penilaian rasa ("menarik", "kurang berbobot") tanpa angka atau kutipan.
 
-## 8. DEFINISI SELESAI
+## 7. DEFINISI SELESAI
 
-Laporan dinyatakan selesai bila:
 [ ] angka inventaris ketiga cabang cocok dengan §0, atau selisihnya dilaporkan
 [ ] gerbang resmi dijalankan pada root repo (bukan per cabang) dan hasilnya dicatat
 [ ] semua pasangan lintas-rumpun dan lintas-cabang > 0,15 terdaftar lengkap
@@ -263,13 +248,12 @@ Laporan dinyatakan selesai bila:
 [ ] REPO-03 (18 bab seragam) diverifikasi angkanya dan dilaporkan sekali
 [ ] tidak ada temuan yang jatuh di luar tiga cabang
 [ ] laporan memuat bagian "yang sudah benar" agar audit berikutnya tidak mengulang
-```
 
----
+===========================================================
+BAGIAN B — TEMPLATE KELUARAN (WAJIB DIPAKAI APA ADANYA)
+Isi templat ini, jangan ubah nama kolom atau urutannya.
+===========================================================
 
-## Blok 2 — Template keluaran (wajib dipakai apa adanya)
-
-```markdown
 # LAPORAN AUDIT TULANG — GELOMBANG 1
 Cabang: Statistika · Probabilitas · Matematika Keuangan
 Commit acuan: <hash> · Tanggal: <YYYY-MM-DD> · Auditor: <sesi/model>
@@ -277,13 +261,13 @@ Metode: gerbang resmi + probe kemiripan 3 sumbu + peta tema + baca penuh <n> buk
 Cakupan diperiksa: <99> buku / <1.782> bab / <9.504> subbab
 
 ## 0. EMPAT BARIS RINGKASAN
-1. Temuan: <P1 x · P2 y · P3 z> pada <cabang>.
+1. Temuan: P1 <x> · P2 <y> · P3 <z>, tersebar di <cabang>.
 2. Yang paling merusak: <satu kalimat, sebut nomor temuan>.
 3. Yang menahan gerbang: <kode gerbang + jumlah berkas, atau "tidak ada">.
-4. Rekomendasi urutan perbaikan: <T-01, T-04, T-07 ...>.
+4. Urutan perbaikan yang saya sarankan: <T-01, T-04, T-07 ...>.
 
 ## 1. ANGKA DASAR (hasil hitung saya, bukan salinan instruksi)
-| Ukuran | Statistika | Probabilitas | Mat. Keuangan | Cocok dengan §4? |
+| Ukuran | Statistika | Probabilitas | Mat. Keuangan | Cocok §4? |
 |---|---|---|---|---|
 | Buku / bab / subbab | | | | |
 | Maks kemiripan dalam rumpun | | | | |
@@ -291,7 +275,7 @@ Cakupan diperiksa: <99> buku / <1.782> bab / <9.504> subbab
 | Maks kemiripan lintas cabang | | | | |
 | Bab Catatan kembar | | | | |
 | Subbab stok (x/y) | | | | |
-| Buku 18 bab | | | | |
+| Buku berjumlah 18 bab | | | | |
 
 Status gerbang (konteks, bukan temuan): G9-02 <n>, G9-01 <n>, P8-01 <n>, G7-01 <n>,
 G5-01 <n>, B1-01 <n>, REPO-03 <belum/sudah>.
@@ -304,30 +288,30 @@ Catatan: pada tahap tulang, merahnya P8-01/G7-01/B1-01 memang diharapkan.
 | T-02 | P1 | C7 | ketiga | 99 buku | struktur buku | semua buku 18 bab | REPO-03 akan menolak | REPO-03 |
 | T-03 | P2 | B2 | Probabilitas | 08 | Bab 3–11 | 7 dari 9 bab >= 3 subbab stok | buku kehilangan identitas | — |
 
-## 3. DETAIL PER TEMUAN (satu subbagian per ID, urut P1 lalu ID)
+## 3. DETAIL PER TEMUAN (satu subbagian per ID, urut P1 lalu P2 lalu P3)
 
 ### T-01 — <judul temuan>
 - **Lensa:** A2 (tumpang tindih lintas rumpun)
 - **Lokasi baca:** `BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Statistika/05. Regresi dan Korelasi/Blueprint Buku 21.md`
-  dan `.../07. Data Kategorik, Nonparametrik, dan Bayes/Blueprint Buku 29.md`
+  dan `.../Statistika/07. Data Kategorik, Nonparametrik, dan Bayes/Blueprint Buku 29.md`
 - **Bukti (verbatim):**
   - Buku 21, Bab 4: `<summary><h2>Bab 4: ...</h2></summary>` + subbab `A. ...`
   - Buku 29, Bab 2: `<summary><h2>Bab 2: ...</h2></summary>` + subbab `A. ...`
   - Angka: Jaccard 0,175 (shingle 5), di atas ambang 0,15
-- **Alasan:** <mengapa ini merugikan pembaca/buku, bukan sekadar mengulang aturan.
+- **Alasan:** <mengapa ini merugikan pembaca dan buku, bukan sekadar mengulang aturan.
   Sebutkan materi mana yang jadi milik siapa dan apa yang hilang bila dibiarkan.>
 - **Instruksi perbaikan (siap tempel):**
   - berkas: `SUMBER_MATERI/00_registry/naskah_statistika_05.txt`
   - baris `<n>`: `BAB=<lama> | <butir> ~ <butir> ...`
   - menjadi: `BAB=<baru> | <butir> ~ <butir> ...`
-  - berkas alasan (opsional, bila cakupan berubah): `BATAS=` baris `<n>` -> `<teks baru>`
+  - bila cakupan ikut berubah, sebutkan baris `BATAS=` yang diganti
   - jalankan: `python3 SUMBER_MATERI/alat/rakit_tulang.py SUMBER_MATERI/00_registry/naskah_statistika_05.txt SUMBER_MATERI/00_registry/kurikulum_statistika_tulang_5.json`
   - lalu: `python3 SUMBER_MATERI/alat/bangun_kerangka_blueprint.py SUMBER_MATERI/00_registry/kurikulum_statistika_tulang_5.json`
-- **Verifikasi setelah perbaikan:** probe ulang -> nilai harus <= 0,15; `audit_blueprint.py` -> G9-02 tidak muncul.
-- **Keputusan Operator diperlukan?** tidak / ya (bila mengubah jumlah bab, judul buku, atau cakupan cabang)
+- **Verifikasi setelah perbaikan:** probe ulang -> nilai harus <= 0,15; audit_blueprint.py -> G9-02 tidak muncul.
+- **Perlu keputusan Operator?** tidak / ya (bila mengubah jumlah bab, judul buku, atau cakupan cabang)
 
 ### T-02 — <judul temuan>
-<struktur sama>
+<struktur sama dengan T-01>
 
 ## 4. KUMPULAN PERBAIKAN (urut eksekusi)
 | Urut | ID | Berkas naskah | Baris | Jenis ubahan | Alasan singkat |
@@ -342,10 +326,10 @@ Catatan: pada tahap tulang, merahnya P8-01/G7-01/B1-01 memang diharapkan.
 
 ## 6. RISIKO DAN PERTANYAAN TERBUKA
 - <hal yang butuh keputusan Operator: ubah jumlah bab? pindahkan bab antar buku?
-  ubah judul buku? tambah buku? — tulis dampaknya, jangan memutuskan sendiri>
+  ubah judul buku? tambah buku? tulis dampaknya, jangan memutuskan sendiri>
 - Temuan yang saya TIDAK laporkan karena di luar wewenang: <...>
 
 ## 7. LAMPIRAN: DATA MENTAH
-- `/tmp/probe.py` keluaran lengkap (40 pasangan teratas), `/tmp/audit.json` ringkasan,
-  hitungan stok per buku (99 baris) — tempel atau sebutkan path-nya.
+- keluaran /tmp/probe.py (40 pasangan teratas), ringkasan /tmp/audit.json,
+  dan hitungan stok per buku (99 baris) — tempel isinya atau sebutkan path-nya.
 ```
