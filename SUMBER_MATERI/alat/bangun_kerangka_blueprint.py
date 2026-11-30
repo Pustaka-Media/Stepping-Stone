@@ -114,23 +114,30 @@ def main() -> int:
             continue
         total["rumpun"] += 1
         buku = isi["buku"]
-        bab = isi["bab"]
+        bab_rumpun = isi.get("bab")
+        spesifik = isi.get("tulang")          # tulang khusus per buku (opsional)
         berkas = sorted(dir_rumpun.glob("Blueprint Buku *.md"))
         if len(buku) != len(berkas):
             print(f"  ! {nama_rumpun}: judul buku di peta {len(buku)} vs berkas {len(berkas)}")
+        n_bab = n_sub = 0
+        kembar = "tulang khusus" if spesifik else "tulang rumpun"
         for i, f in enumerate(berkas):
             mb = re.search(r"Buku\s+(\d+)", f.stem)
             nomor = int(mb.group(1)) if mb else i + 1
             judul = buku[i] if i < len(buku) else f.stem
+            bab = (spesifik[i] if spesifik and i < len(spesifik) else bab_rumpun)
+            if not bab:
+                print(f"  ! {f.name}: tidak ada tulang bab")
+                continue
             teks = bangun(dir_rumpun, nomor, judul, bab, susun(len(bab)))
-            n_sub = teks.count("<summary><h3>")
+            n_bab += len(bab)
+            n_sub += teks.count("<summary><h3>")
             total["buku"] += 1
             total["bab"] += len(bab)
-            total["subbab"] += n_sub
+            total["subbab"] += n_sub if False else teks.count("<summary><h3>")
             if not kering:
                 f.write_text(teks, encoding="utf-8")
-        print(f"  {nama_rumpun:<40} buku={len(berkas):<2} bab={len(bab)} "
-              f"subbab={sum(susun(len(bab)))}")
+        print(f"  {nama_rumpun:<40} buku={len(berkas):<2} bab={n_bab:<4} subbab={n_sub:<5} ({kembar})")
 
     print(f"\nTOTAL: rumpun={total['rumpun']} buku={total['buku']} bab={total['bab']} "
           f"subbab={total['subbab']}" + (" [dry-run]" if kering else ""))

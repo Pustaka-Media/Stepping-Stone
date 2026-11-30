@@ -3,656 +3,656 @@
 <h2>Daftar Bab Buku 13</h2>
 
 <details>
-<summary><h2>Bab 1: Pembagian bersisa</h2></summary>
+<summary><h2>Bab 1: Arti pembagian rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti sisa sampai sisa pada soal sehari-hari, dengan penekanan pada sisa selalu lebih kecil dari pembagi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi sama banyak sampai memeriksa hasil, dengan penekanan pada sisa nol.</p>
 
 <details>
-<summary><h3>A. Arti sisa</h3></summary>
+<summary><h3>A. Membagi sama banyak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sisa selalu lebih kecil dari pembagi</h3></summary>
+<summary><h3>B. Sisa nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis hasil bagi dan sisa</h3></summary>
+<summary><h3>C. Syarat pembagian rata</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan perkalian</h3></summary>
+<summary><h3>D. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Sisa pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Arti sisa pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Membagi sama banyak pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Aturan keterbagian 2, 5, dan 10</h2></summary>
+<summary><h2>Bab 2: Mengelompokkan barang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari melihat angka terakhir sampai membuktikan aturan dengan contoh, dengan penekanan pada bilangan genap dan ganjil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari banyak kelompok sampai menulis kesimpulan, dengan penekanan pada isi tiap kelompok.</p>
 
 <details>
-<summary><h3>A. Melihat angka terakhir</h3></summary>
+<summary><h3>A. Banyak kelompok</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bilangan genap dan ganjil</h3></summary>
+<summary><h3>B. Isi tiap kelompok</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kelipatan lima</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Kelipatan sepuluh</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membuktikan aturan dengan contoh</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Aturan keterbagian 4 dan 8</h2></summary>
+<summary><h2>Bab 3: FPB untuk kelompok terbanyak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua angka terakhir untuk empat sampai menggabungkan dengan aturan lain, dengan penekanan pada tiga angka terakhir untuk delapan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih FPB sampai variasi soal, dengan penekanan pada langkah.</p>
 
 <details>
-<summary><h3>A. Dua angka terakhir untuk empat</h3></summary>
+<summary><h3>A. Memilih FPB</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Tiga angka terakhir untuk delapan</h3></summary>
+<summary><h3>B. Langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengapa aturannya begitu</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menguji bilangan besar</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menggabungkan dengan aturan lain</h3></summary>
+<summary><h3>E. Variasi soal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Dua angka terakhir untuk empat pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Memilih FPB pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Dua angka terakhir untuk empat</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memilih FPB</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Aturan keterbagian 3 dan 9</h2></summary>
+<summary><h2>Bab 4: Membagi bahan sama panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah angka sebagai uji sampai memakai untuk penyederhanaan, dengan penekanan pada keterbagian sembilan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari panjang potongan sampai variasi soal, dengan penekanan pada fPB.</p>
 
 <details>
-<summary><h3>A. Jumlah angka sebagai uji</h3></summary>
+<summary><h3>A. Panjang potongan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Keterbagian sembilan</h3></summary>
+<summary><h3>B. FPB</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membedakan tiga dan sembilan</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menguji bilangan berdigit banyak</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memakai untuk penyederhanaan</h3></summary>
+<summary><h3>E. Variasi soal</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Aturan keterbagian 6 dan 12</h2></summary>
+<summary><h2>Bab 5: FPB dua bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari keterbagian enam sebagai gabungan sampai menyusun aturan sendiri, dengan penekanan pada keterbagian dua belas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langkah sampai menulis kesimpulan, dengan penekanan pada contoh dalam kehidupan.</p>
 
 <details>
-<summary><h3>A. Keterbagian enam sebagai gabungan</h3></summary>
+<summary><h3>A. Langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Keterbagian dua belas</h3></summary>
+<summary><h3>B. Contoh dalam kehidupan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membagi bertahap</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menguji bilangan campuran</h3></summary>
+<summary><h3>D. Variasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyusun aturan sendiri</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Keterbagian enam sebagai gabungan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Langkah pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Faktor bilangan</h2></summary>
+<summary><h2>Bab 6: FPB tiga bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti faktor sampai faktor pada susunan persegi, dengan penekanan pada mencari pasangan faktor.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langkah sampai menulis kesimpulan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Arti faktor</h3></summary>
+<summary><h3>A. Langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mencari pasangan faktor</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Faktor dari bilangan besar</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Jumlah faktor</h3></summary>
+<summary><h3>D. Variasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Faktor pada susunan persegi</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Bilangan prima</h2></summary>
+<summary><h2>Bab 7: FPB dan sisa yang sama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ciri bilangan prima sampai menguji keprimaan dengan pembagian, dengan penekanan pada menyaring bilangan prima.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk soal sampai menulis kesimpulan, dengan penekanan pada langkah.</p>
 
 <details>
-<summary><h3>A. Ciri bilangan prima</h3></summary>
+<summary><h3>A. Bentuk soal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyaring bilangan prima</h3></summary>
+<summary><h3>B. Langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Prima terbesar di bawah seratus</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengapa satu bukan prima</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menguji keprimaan dengan pembagian</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Ciri bilangan prima pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Bentuk soal pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Ciri bilangan prima</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Bentuk soal</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Faktorisasi prima</h2></summary>
+<summary><h2>Bab 8: FPB ketika satu bilangan kelipatan yang lain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pohon faktor sampai menghitung ulang hasil faktorisasi, dengan penekanan pada membagi berturut-turut.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan khusus sampai menulis kesimpulan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Pohon faktor</h3></summary>
+<summary><h3>A. Aturan khusus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Membagi berturut-turut</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis dalam bentuk pangkat</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Faktorisasi bilangan besar</h3></summary>
+<summary><h3>D. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghitung ulang hasil faktorisasi</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Pohon faktor pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Aturan khusus pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Kelipatan dan kelipatan persekutuan</h2></summary>
+<summary><h2>Bab 9: FPB bilangan saling prima</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kelipatan suatu bilangan sampai menaksir kelipatan berikutnya, dengan penekanan pada mendaftar kelipatan dua bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti saling prima sampai menulis kesimpulan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Kelipatan suatu bilangan</h3></summary>
+<summary><h3>A. Arti saling prima</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mendaftar kelipatan dua bilangan</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kelipatan persekutuan pertama</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Kelipatan pada jadwal</h3></summary>
+<summary><h3>D. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menaksir kelipatan berikutnya</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: KPK dengan daftar</h2></summary>
+<summary><h2>Bab 10: Euclid dalam soal cerita</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun daftar kelipatan sampai memeriksa hasil KPK, dengan penekanan pada menemukan yang pertama sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langkah Euclid sampai menulis kesimpulan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Menyusun daftar kelipatan</h3></summary>
+<summary><h3>A. Langkah Euclid</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menemukan yang pertama sama</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. KPK tiga bilangan</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. KPK pada bilangan besar</h3></summary>
+<summary><h3>D. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil KPK</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menyusun daftar kelipatan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Langkah Euclid pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menyusun daftar kelipatan</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Langkah Euclid</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: KPK dengan faktorisasi prima</h2></summary>
+<summary><h2>Bab 11: Memilih FPB atau KPK</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengambil pangkat tertinggi sampai membandingkan dua cara, dengan penekanan pada menggabungkan faktor.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ciri soal FPB sampai menulis kesimpulan, dengan penekanan pada ciri soal KPK.</p>
 
 <details>
-<summary><h3>A. Mengambil pangkat tertinggi</h3></summary>
+<summary><h3>A. Ciri soal FPB</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menggabungkan faktor</h3></summary>
+<summary><h3>B. Ciri soal KPK</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. KPK yang lebih cepat</h3></summary>
+<summary><h3>C. Contoh pembanding</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. KPK dan bilangan yang saling prima</h3></summary>
+<summary><h3>D. Memeriksa pilihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dua cara</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: FPB dengan daftar faktor</h2></summary>
+<summary><h2>Bab 12: Pembagian rata dengan sisa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari faktor persekutuan sampai memeriksa hasil FPB, dengan penekanan pada memilih yang terbesar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sisa barang sampai menulis kesimpulan, dengan penekanan pada keputusan pembulatan.</p>
 
 <details>
-<summary><h3>A. Faktor persekutuan</h3></summary>
+<summary><h3>A. Sisa barang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memilih yang terbesar</h3></summary>
+<summary><h3>B. Keputusan pembulatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. FPB tiga bilangan</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. FPB ketika salah satu faktor dari yang lain</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil FPB</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Faktor persekutuan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Sisa barang pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: FPB dengan faktorisasi prima</h2></summary>
+<summary><h2>Bab 13: FPB pada pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengambil pangkat terendah sampai menghitung FPB lewat KPK, dengan penekanan pada fPB bilangan besar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyederhanakan sampai menulis kesimpulan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Mengambil pangkat terendah</h3></summary>
+<summary><h3>A. Menyederhanakan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. FPB bilangan besar</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. FPB sama dengan satu</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Hubungan KPK dan FPB</h3></summary>
+<summary><h3>D. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghitung FPB lewat KPK</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Algoritma Euclid</h2></summary>
+<summary><h2>Bab 14: Taksiran dan pemeriksaan hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pembagian berulang sampai membandingkan dengan faktorisasi, dengan penekanan pada sisa sebagai pembagi berikutnya.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir sampai menulis kesimpulan, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
-<summary><h3>A. Pembagian berulang</h3></summary>
+<summary><h3>A. Menaksir</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sisa sebagai pembagi berikutnya</h3></summary>
+<summary><h3>B. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengakhiri ketika sisa nol</h3></summary>
+<summary><h3>C. Kapan cukup</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Euclid pada bilangan besar</h3></summary>
+<summary><h3>D. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dengan faktorisasi</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Pembagian berulang pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menaksir pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Pembagian berulang</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menaksir</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Masalah KPK</h2></summary>
+<summary><h2>Bab 15: Kesalahan lazim soal FPB</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jadwal dua kegiatan bertemu kembali sampai memilih KPK atau FPB, dengan penekanan pada lampu berkedip bersama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih KPK sampai latihan bertingkat, dengan penekanan pada salah faktorisasi.</p>
 
 <details>
-<summary><h3>A. Jadwal dua kegiatan bertemu kembali</h3></summary>
+<summary><h3>A. Memilih KPK</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Lampu berkedip bersama</h3></summary>
+<summary><h3>B. Salah faktorisasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Roda gigi yang sefase</h3></summary>
+<summary><h3>C. Salah pangkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. KPK pada pecahan</h3></summary>
+<summary><h3>D. Memeriksa ulang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih KPK atau FPB</h3></summary>
+<summary><h3>E. Latihan bertingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Jadwal dua kegiatan bertemu kembali pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Memilih KPK pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Masalah FPB</h2></summary>
+<summary><h2>Bab 16: Soal cerita FPB</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi rata sebanyak mungkin sampai menyimpulkan dari sisa, dengan penekanan pada mengelompokkan barang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun langkah sampai menyusun soal serupa, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
-<summary><h3>A. Membagi rata sebanyak mungkin</h3></summary>
+<summary><h3>A. Menyusun langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengelompokkan barang</h3></summary>
+<summary><h3>B. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Memotong bahan sama panjang</h3></summary>
+<summary><h3>C. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. FPB pada pecahan</h3></summary>
+<summary><h3>D. Variasi soal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyimpulkan dari sisa</h3></summary>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Keterkaitan KPK dan FPB</h2></summary>
+<summary><h2>Bab 17: Proyek pembagian rata</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus hasil kali sampai memeriksa konsistensi, dengan penekanan pada menguji dengan contoh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun rencana sampai menilai rencana, dengan penekanan pada menghitung dengan FPB.</p>
 
 <details>
-<summary><h3>A. Rumus hasil kali</h3></summary>
+<summary><h3>A. Menyusun rencana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menguji dengan contoh</h3></summary>
+<summary><h3>B. Menghitung dengan FPB</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kapan rumus berlaku</h3></summary>
+<summary><h3>C. Menyajikan hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai untuk soal gabungan</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa konsistensi</h3></summary>
+<summary><h3>E. Menilai rencana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Rumus hasil kali pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menyusun rencana pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Soal cerita keterbagian</h2></summary>
+<summary><h2>Bab 18: Menguji FPB</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca pertanyaan dengan teliti sampai menyusun soal sendiri, dengan penekanan pada memilih KPK atau FPB.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan strategi, dengan penekanan pada soal campuran.</p>
 
 <details>
-<summary><h3>A. Membaca pertanyaan dengan teliti</h3></summary>
+<summary><h3>A. Soal cepat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memilih KPK atau FPB</h3></summary>
+<summary><h3>B. Soal campuran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis langkah penyelesaian</h3></summary>
+<summary><h3>C. Soal cerita</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa kewajaran</h3></summary>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyusun soal sendiri</h3></summary>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membaca pertanyaan dengan teliti pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membaca pertanyaan dengan teliti</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 

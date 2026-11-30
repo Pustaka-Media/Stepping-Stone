@@ -3,631 +3,382 @@
 <h2>Daftar Bab Buku 05</h2>
 
 <details>
-<summary><h2>Bab 1: Membilang dan urutan bilangan</h2></summary>
+<summary><h2>Bab 1: Mengapa perlu urutan operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membilang benda sampai 100 sampai membandingkan dua kumpulan, dengan penekanan pada urutan naik dan turun.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua orang dua hasil berbeda sampai latihan mengenali, dengan penekanan pada kesepakatan yang dipakai bersama.</p>
 
 <details>
-<summary><h3>A. Membilang benda sampai 100</h3></summary>
+<summary><h3>A. Dua orang dua hasil berbeda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Urutan naik dan turun</h3></summary>
+<summary><h3>B. Kesepakatan yang dipakai bersama</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sebelum dan sesudah suatu bilangan</h3></summary>
+<summary><h3>C. Contoh dari kehidupan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Bilangan sebelum nol</h3></summary>
+<summary><h3>D. Aturan dasar urutan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dua kumpulan</h3></summary>
+<summary><h3>E. Latihan mengenali</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membilang benda sampai 100 pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Dua orang dua hasil berbeda pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Nilai tempat satuan dan puluhan</h2></summary>
+<summary><h2>Bab 2: Kali dan bagi dikerjakan lebih dahulu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menukar 10 satuan jadi 1 puluhan sampai menyusun bilangan dari uraian, dengan penekanan pada menulis bilangan dua angka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan dasar sampai cerita belanja, dengan penekanan pada contoh dengan dua operasi.</p>
 
 <details>
-<summary><h3>A. Menukar 10 satuan jadi 1 puluhan</h3></summary>
+<summary><h3>A. Aturan dasar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menulis bilangan dua angka</h3></summary>
+<summary><h3>B. Contoh dengan dua operasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengurai bilangan jadi puluhan dan satuan</h3></summary>
+<summary><h3>C. Kesalahan lazim</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Nilai tempat pada bilangan 0</h3></summary>
+<summary><h3>D. Memeriksa dengan cara lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyusun bilangan dari uraian</h3></summary>
+<summary><h3>E. Cerita belanja</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Garis bilangan sebagai alat</h2></summary>
+<summary><h2>Bab 3: Tanda kurung mengubah urutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari melompat maju pada garis bilangan sampai menaksir posisi bilangan, dengan penekanan pada melompat mundur.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti tanda kurung sampai cerita berkurung, dengan penekanan pada contoh berkurung.</p>
 
 <details>
-<summary><h3>A. Melompat maju pada garis bilangan</h3></summary>
+<summary><h3>A. Arti tanda kurung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Melompat mundur</h3></summary>
+<summary><h3>B. Contoh berkurung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jarak antar dua bilangan</h3></summary>
+<summary><h3>C. Kurung di dalam kurung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Garis bilangan melewati puluhan</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menaksir posisi bilangan</h3></summary>
+<summary><h3>E. Cerita berkurung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Melompat maju pada garis bilangan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Arti tanda kurung pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Melompat maju pada garis bilangan</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti tanda kurung</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Penjumlahan tanpa menyimpan</h2></summary>
+<summary><h2>Bab 4: Rantai operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah satuan dengan satuan sampai menjumlah dengan nol, dengan penekanan pada menjumlah puluhan dengan puluhan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengerjakan dari kiri ke kanan sampai cerita rantai operasi, dengan penekanan pada campuran tambah dan kurang.</p>
 
 <details>
-<summary><h3>A. Menjumlah satuan dengan satuan</h3></summary>
+<summary><h3>A. Mengerjakan dari kiri ke kanan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menjumlah puluhan dengan puluhan</h3></summary>
+<summary><h3>B. Campuran tambah dan kurang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis hasil bersusun rapi</h3></summary>
+<summary><h3>C. Menyusun langkah rapi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menjumlah tiga bilangan</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjumlah dengan nol</h3></summary>
+<summary><h3>E. Cerita rantai operasi</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Penjumlahan dengan menyimpan</h2></summary>
+<summary><h2>Bab 5: Menyusun kalimat matematika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali satuan yang melampaui sembilan sampai menjumlah bilangan tiga angka, dengan penekanan pada menyimpan satu ke puluhan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari cerita ke lambang sampai menulis kesimpulan, dengan penekanan pada dari gambar ke lambang.</p>
 
 <details>
-<summary><h3>A. Mengenali satuan yang melampaui sembilan</h3></summary>
+<summary><h3>A. Dari cerita ke lambang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyimpan satu ke puluhan</h3></summary>
+<summary><h3>B. Dari gambar ke lambang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menjumlah bersusun dua baris</h3></summary>
+<summary><h3>C. Memilih operasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa hasil dengan membalik urutan</h3></summary>
+<summary><h3>D. Memeriksa kesesuaian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjumlah bilangan tiga angka</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengenali satuan yang melampaui sembilan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Dari cerita ke lambang pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Pengurangan tanpa meminjam</h2></summary>
+<summary><h2>Bab 6: Sifat operasi untuk memudahkan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengurangkan satuan dari satuan sampai mengurangkan dari bilangan bulat puluhan, dengan penekanan pada mengurangkan puluhan dari puluhan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pertukaran sampai memeriksa hasil, dengan penekanan pada pengelompokan.</p>
 
 <details>
-<summary><h3>A. Mengurangkan satuan dari satuan</h3></summary>
+<summary><h3>A. Pertukaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengurangkan puluhan dari puluhan</h3></summary>
+<summary><h3>B. Pengelompokan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis pengurangan bersusun</h3></summary>
+<summary><h3>C. Penyebaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengurangkan bilangan yang sama</h3></summary>
+<summary><h3>D. Memilih sifat yang membantu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengurangkan dari bilangan bulat puluhan</h3></summary>
+<summary><h3>E. Memeriksa hasil</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Pengurangan dengan meminjam</h2></summary>
+<summary><h2>Bab 7: Operasi campuran dengan nol</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari meminjam satu puluhan jadi sepuluh satuan sampai menyelesaikan soal cerita pengurangan, dengan penekanan pada mengurangkan ketika satuan lebih kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menambah nol sampai memeriksa hasil, dengan penekanan pada mengalikan dengan nol.</p>
 
 <details>
-<summary><h3>A. Meminjam satu puluhan jadi sepuluh satuan</h3></summary>
+<summary><h3>A. Menambah nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengurangkan ketika satuan lebih kecil</h3></summary>
+<summary><h3>B. Mengalikan dengan nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Meminjam berantai pada tiga angka</h3></summary>
+<summary><h3>C. Membagi dengan nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa hasil dengan penjumlahan</h3></summary>
+<summary><h3>D. Kesalahan lazim</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyelesaikan soal cerita pengurangan</h3></summary>
+<summary><h3>E. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Meminjam satu puluhan jadi sepuluh satuan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menambah nol pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan jadi sepuluh satuan</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menambah nol</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Arti perkalian</h2></summary>
+<summary><h2>Bab 8: Operasi campuran bilangan besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari perkalian sebagai penjumlahan berulang sampai sifat tukar dalam perkalian, dengan penekanan pada faktor dan hasil kali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langkah bersusun sampai cerita bilangan besar, dengan penekanan pada menyimpan dan meminjam.</p>
 
 <details>
-<summary><h3>A. Perkalian sebagai penjumlahan berulang</h3></summary>
+<summary><h3>A. Langkah bersusun</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Faktor dan hasil kali</h3></summary>
+<summary><h3>B. Menyimpan dan meminjam</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Perkalian pada susunan baris-kolom</h3></summary>
+<summary><h3>C. Memeriksa dengan taksiran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Perkalian dengan 0 dan 1</h3></summary>
+<summary><h3>D. Menyusun langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Sifat tukar dalam perkalian</h3></summary>
+<summary><h3>E. Cerita bilangan besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Perkalian sebagai penjumlahan berulang pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Langkah bersusun pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Tabel perkalian dan hafalan bermakna</h2></summary>
+<summary><h2>Bab 9: Membaca soal dua operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pola perkalian dengan 2, 5, dan 10 sampai menemukan hasil yang terlupa, dengan penekanan pada pola perkalian dengan 3 dan 4.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari penanda operasi pada soal sampai menulis kesimpulan, dengan penekanan pada menentukan urutan.</p>
 
 <details>
-<summary><h3>A. Pola perkalian dengan 2, 5, dan 10</h3></summary>
+<summary><h3>A. Penanda operasi pada soal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pola perkalian dengan 3 dan 4</h3></summary>
+<summary><h3>B. Menentukan urutan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pola perkalian dengan 6 sampai 9</h3></summary>
+<summary><h3>C. Memilih operasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengingat lewat faktor yang sudah dikenal</h3></summary>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menemukan hasil yang terlupa</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Perkalian bersusun</h2></summary>
+<summary><h2>Bab 10: Soal dua langkah bertingkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan puluhan dengan satuan sampai memeriksa hasil dengan taksiran, dengan penekanan pada menyimpan hasil perkalian satuan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah langkah sampai menyusun soal serupa, dengan penekanan pada menulis kalimat matematika.</p>
 
 <details>
-<summary><h3>A. Mengalikan puluhan dengan satuan</h3></summary>
+<summary><h3>A. Memecah langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyimpan hasil perkalian satuan</h3></summary>
+<summary><h3>B. Menulis kalimat matematika</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengalikan dua bilangan dua angka</h3></summary>
+<summary><h3>C. Memeriksa tiap langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menjumlah baris hasil antara</h3></summary>
+<summary><h3>D. Menilai kewajaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil dengan taksiran</h3></summary>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengalikan puluhan dengan satuan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Memecah langkah pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengalikan puluhan dengan satuan</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memecah langkah</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Arti pembagian</h2></summary>
+<summary><h2>Bab 11: Soal tiga langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pembagian sebagai pembagian rata sampai pembagian oleh 1 dan dirinya sendiri, dengan penekanan pada pembagian sebagai pengurangan berulang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun rencana sampai menulis kesimpulan, dengan penekanan pada menentukan urutan.</p>
 
 <details>
-<summary><h3>A. Pembagian sebagai pembagian rata</h3></summary>
+<summary><h3>A. Menyusun rencana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pembagian sebagai pengurangan berulang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Hubungan bagi dengan kali</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pembagian bersisa</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Pembagian oleh 1 dan dirinya sendiri</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Pembagian panjang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi bilangan dua angka sampai pembagian pada soal sehari-hari, dengan penekanan pada menulis sisa pada pembagian.</p>
-
-<details>
-<summary><h3>A. Membagi bilangan dua angka</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menulis sisa pada pembagian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menurunkan angka berikutnya</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa hasil dengan perkalian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Pembagian pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membagi bilangan dua angka pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 13: Urutan operasi campuran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari kali dan bagi dikerjakan lebih dahulu sampai menulis langkah pengerjaan, dengan penekanan pada tanda kurung mengubah urutan.</p>
-
-<details>
-<summary><h3>A. Kali dan bagi dikerjakan lebih dahulu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Tanda kurung mengubah urutan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menyelesaikan rantai operasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memilih urutan yang menghasilkan bilangan bulat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis langkah pengerjaan</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Sifat pertukaran dan pengelompokan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pertukaran pada penjumlahan sampai memilih pengelompokan yang memudahkan, dengan penekanan pada pertukaran pada perkalian.</p>
-
-<details>
-<summary><h3>A. Pertukaran pada penjumlahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Pertukaran pada perkalian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Pengelompokan pada penjumlahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pengelompokan pada perkalian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memilih pengelompokan yang memudahkan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Pertukaran pada penjumlahan pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Pertukaran pada penjumlahan</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Sifat penyebaran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan bilangan dengan jumlah sampai memeriksa hasil dengan cara lain, dengan penekanan pada memecah puluhan dan satuan.</p>
-
-<details>
-<summary><h3>A. Mengalikan bilangan dengan jumlah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Memecah puluhan dan satuan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menghitung cepat dengan penyebaran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Penyebaran pada pengurangan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa hasil dengan cara lain</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Taksiran dan pembulatan hasil</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke puluhan terdekat sampai memutuskan taksiran cukup atau tidak, dengan penekanan pada membulatkan ke ratusan terdekat.</p>
-
-<details>
-<summary><h3>A. Membulatkan ke puluhan terdekat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Membulatkan ke ratusan terdekat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menaksir hasil penjumlahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menaksir hasil perkalian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memutuskan taksiran cukup atau tidak</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Soal cerita satu langkah</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali kata kunci yang menyesatkan sampai menuliskan kesimpulan jawaban, dengan penekanan pada memilih operasi dari situasi.</p>
-
-<details>
-<summary><h3>A. Mengenali kata kunci yang menyesatkan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Memilih operasi dari situasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menulis kalimat matematika</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa kewajaran jawaban</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menuliskan kesimpulan jawaban</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Mengenali kata kunci yang menyesatkan pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Soal cerita dua langkah</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari memecah masalah menjadi dua langkah sampai menyusun soal serupa sendiri, dengan penekanan pada menentukan urutan langkah.</p>
-
-<details>
-<summary><h3>A. Memecah masalah menjadi dua langkah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menentukan urutan langkah</h3></summary>
+<summary><h3>B. Menentukan urutan</h3></summary>
 
 </details>
 
@@ -637,22 +388,271 @@
 </details>
 
 <details>
-<summary><h3>D. Memeriksa setiap langkah</h3></summary>
+<summary><h3>D. Memeriksa hasil akhir</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyusun soal serupa sendiri</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memecah masalah menjadi dua langkah pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 12: Memilih strategi menghitung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari hitung langsung sampai membandingkan strategi, dengan penekanan pada memakai penyebaran.</p>
+
+<details>
+<summary><h3>A. Hitung langsung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memecah masalah menjadi dua langkah</h3></summary>
+<summary><h3>B. Memakai penyebaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Mengelompokkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menaksir</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Membandingkan strategi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Hitung langsung pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Taksiran pada operasi campuran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan bilangan sampai memeriksa dengan hasil tepat, dengan penekanan pada menaksir hasil.</p>
+
+<details>
+<summary><h3>A. Membulatkan bilangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menaksir hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menilai kewajaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memilih taksiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa dengan hasil tepat</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Kesalahan lazim urutan operasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengerjakan dari kiri tanpa aturan sampai cara memeriksa, dengan penekanan pada lupa tanda kurung.</p>
+
+<details>
+<summary><h3>A. Mengerjakan dari kiri tanpa aturan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Lupa tanda kurung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Salah tanda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Salah memilih operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Cara memeriksa</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mengerjakan dari kiri tanpa aturan pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengerjakan dari kiri tanpa aturan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Operasi campuran dalam kehidupan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari belanja harian sampai menulis kesimpulan, dengan penekanan pada mengikuti resep.</p>
+
+<details>
+<summary><h3>A. Belanja harian</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Mengikuti resep</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menghitung waktu perjalanan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mengatur uang jajan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Belanja harian pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Permainan dan teka-teki operasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengisi tanda operasi sampai menjelaskan alasan, dengan penekanan pada membuat hasil tertentu.</p>
+
+<details>
+<summary><h3>A. Mengisi tanda operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Membuat hasil tertentu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menebak operasi yang hilang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan alasan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Menyusun soal sendiri</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah soal yang ada sampai menilai kualitas soal, dengan penekanan pada menyusun soal dua langkah.</p>
+
+<details>
+<summary><h3>A. Mengubah soal yang ada</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyusun soal dua langkah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memastikan jawaban tunggal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menukar soal dengan teman</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menilai kualitas soal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mengubah soal yang ada pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji operasi campuran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari hitung cepat sampai menjelaskan strategi, dengan penekanan pada soal berkurung.</p>
+
+<details>
+<summary><h3>A. Hitung cepat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Soal berkurung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal cerita</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Hitung cepat pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Hitung cepat</h3></summary>
 
 </details>
 

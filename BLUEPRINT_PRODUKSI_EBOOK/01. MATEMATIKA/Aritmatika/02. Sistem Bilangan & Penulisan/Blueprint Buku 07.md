@@ -3,128 +3,229 @@
 <h2>Daftar Bab Buku 07</h2>
 
 <details>
-<summary><h2>Bab 1: Jenis bilangan dan hubungannya</h2></summary>
+<summary><h2>Bab 1: Nilai tempat sampai ribuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bilangan cacah dan asli sampai menyebut jenis dari contoh bilangan, dengan penekanan pada bilangan bulat dan pecahan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari satuan sampai ribuan sampai membaca bilangan ribuan, dengan penekanan pada menguraikan bilangan.</p>
 
 <details>
-<summary><h3>A. Bilangan cacah dan asli</h3></summary>
+<summary><h3>A. Satuan sampai ribuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bilangan bulat dan pecahan</h3></summary>
+<summary><h3>B. Menguraikan bilangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Letak tiap jenis pada garis bilangan</h3></summary>
+<summary><h3>C. Peran angka nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Bilangan yang termasuk dua jenis</h3></summary>
+<summary><h3>D. Menyusun bilangan dari uraian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyebut jenis dari contoh bilangan</h3></summary>
+<summary><h3>E. Membaca bilangan ribuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Bilangan cacah dan asli pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Nilai tempat sampai jutaan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari satuan hingga ribuan sampai menulis bilangan dari ucapan, dengan penekanan pada puluh ribuan dan ratus ribuan.</p>
-
-<details>
-<summary><h3>A. Satuan hingga ribuan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Puluh ribuan dan ratus ribuan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Juta dan penulisannya</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Membaca bilangan berpanjang banyak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis bilangan dari ucapan</h3></summary>
+<summary><h3>F. penerapan Satuan sampai ribuan pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Membaca bilangan besar</h2></summary>
+<summary><h2>Bab 2: Puluh ribuan dan ratus ribuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memecah bilangan jadi kelompok tiga angka sampai menghindari salah baca, dengan penekanan pada kata ribu dan juta.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kelompok ribuan sampai membandingkan dua bilangan, dengan penekanan pada membaca bilangan.</p>
 
 <details>
-<summary><h3>A. Memecah bilangan jadi kelompok tiga angka</h3></summary>
+<summary><h3>A. Kelompok ribuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Kata ribu dan juta</h3></summary>
+<summary><h3>B. Membaca bilangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Bilangan dengan angka nol di tengah</h3></summary>
+<summary><h3>C. Menulis bilangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membaca bilangan pada dokumen resmi</h3></summary>
+<summary><h3>D. Nol di tengah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghindari salah baca</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Memecah bilangan jadi kelompok tiga angka pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memecah bilangan jadi kelompok tiga angka</h3></summary>
+<summary><h3>E. Membandingkan dua bilangan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Membandingkan dan mengurutkan</h2></summary>
+<summary><h2>Bab 3: Jutaan dan miliaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan dari angka paling kiri sampai membandingkan bilangan negatif, dengan penekanan pada bilangan dengan banyak angka sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kelompok tiga angka sampai contoh jumlah penduduk, dengan penekanan pada membaca bilangan juta.</p>
 
 <details>
-<summary><h3>A. Membandingkan dari angka paling kiri</h3></summary>
+<summary><h3>A. Kelompok tiga angka</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bilangan dengan banyak angka sama</h3></summary>
+<summary><h3>B. Membaca bilangan juta</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menulis bilangan miliar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Nol berderet</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Contoh jumlah penduduk</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Kelompok tiga angka pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Kelompok tiga angka</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Membaca bilangan berpanjang banyak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah menjadi kelompok sampai memeriksa hasil, dengan penekanan pada kata ribu, juta, miliar.</p>
+
+<details>
+<summary><h3>A. Memecah menjadi kelompok</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Kata ribu, juta, miliar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Latihan membaca</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Kesalahan lazim</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Menulis bilangan dari ucapan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mendengar lalu menulis sampai latihan bertingkat, dengan penekanan pada menandai kelompok.</p>
+
+<details>
+<summary><h3>A. Mendengar lalu menulis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menandai kelompok</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menempatkan nol</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan bertingkat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mendengar lalu menulis pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Membandingkan bilangan besar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung banyak angka dulu sampai memeriksa hasil, dengan penekanan pada membandingkan angka paling kiri.</p>
+
+<details>
+<summary><h3>A. Menghitung banyak angka dulu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Membandingkan angka paling kiri</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memakai tanda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mengurutkan tiga bilangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Mengurutkan bilangan besar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari urutan naik sampai konteks data penduduk, dengan penekanan pada urutan turun.</p>
+
+<details>
+<summary><h3>A. Urutan naik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Urutan turun</h3></summary>
 
 </details>
 
@@ -134,463 +235,293 @@
 </details>
 
 <details>
-<summary><h3>D. Memakai tanda lebih besar dan lebih kecil</h3></summary>
+<summary><h3>D. Bilangan di antara</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan bilangan negatif</h3></summary>
+<summary><h3>E. Konteks data penduduk</h3></summary>
 
 </details>
 
-</details>
-
-<details>
-<summary><h2>Bab 5: Pembulatan dan nilai tempat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke ribuan sampai menulis hasil pembulatan dengan tanda, dengan penekanan pada membulatkan ke jutaan.</p>
-
-<details>
-<summary><h3>A. Membulatkan ke ribuan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Membulatkan ke jutaan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Pembulatan pada laporan keuangan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pengaruh pembulatan pada jumlah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis hasil pembulatan dengan tanda</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membulatkan ke ribuan pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Bilangan negatif</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti negatif sebagai lawan arah sampai utang sebagai bilangan negatif, dengan penekanan pada menulis negatif dengan tanda kurang.</p>
-
-<details>
-<summary><h3>A. Arti negatif sebagai lawan arah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menulis negatif dengan tanda kurang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Suhu di bawah nol</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Kedalaman di bawah permukaan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Utang sebagai bilangan negatif</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Membandingkan bilangan bulat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari urutan pada garis bilangan sampai mengurutkan campuran positif dan negatif, dengan penekanan pada negatif yang lebih kecil angkanya lebih besar.</p>
-
-<details>
-<summary><h3>A. Urutan pada garis bilangan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Negatif yang lebih kecil angkanya lebih besar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Jarak ke nol</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Lawan suatu bilangan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Mengurutkan campuran positif dan negatif</h3></summary>
-
-</details>
-
 <details>
-<summary><h3>F. penerapan Urutan pada garis bilangan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Urutan naik pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Urutan pada garis bilangan</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Urutan naik</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 8: Penjumlahan bilangan bulat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah dua bilangan positif sampai menjumlah tiga bilangan bertanda, dengan penekanan pada menjumlah dua bilangan negatif.</p>
 
 <details>
-<summary><h3>A. Menjumlah dua bilangan positif</h3></summary>
+<summary><h2>Bab 8: Pembulatan ke ribuan</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan pembulatan sampai konteks laporan, dengan penekanan pada contoh pembulatan.</p>
 
 <details>
-<summary><h3>B. Menjumlah dua bilangan negatif</h3></summary>
+<summary><h3>A. Aturan pembulatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menjumlah berbeda tanda</h3></summary>
+<summary><h3>B. Contoh pembulatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai garis bilangan</h3></summary>
+<summary><h3>C. Pengaruh pada jumlah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjumlah tiga bilangan bertanda</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menjumlah dua bilangan positif pada soal sehari-hari</h3></summary>
-
-</details>
+<summary><h3>E. Konteks laporan</h3></summary>
 
 </details>
-
-<details>
-<summary><h2>Bab 9: Pengurangan bilangan bulat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengurangi sebagai menambah lawan sampai soal suhu dan ketinggian, dengan penekanan pada hasil negatif dari pengurangan.</p>
 
 <details>
-<summary><h3>A. Mengurangi sebagai menambah lawan</h3></summary>
+<summary><h3>F. penerapan Aturan pembulatan pada soal sehari-hari</h3></summary>
 
 </details>
-
-<details>
-<summary><h3>B. Hasil negatif dari pengurangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pengurangan berantai</h3></summary>
+<summary><h2>Bab 9: Pembulatan ke jutaan</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan pembulatan sampai konteks statistik, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>D. Memeriksa dengan penjumlahan</h3></summary>
+<summary><h3>A. Aturan pembulatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Soal suhu dan ketinggian</h3></summary>
-
-</details>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
-
-<details>
-<summary><h2>Bab 10: Perkalian dan pembagian bertanda</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari aturan tanda pada perkalian sampai memeriksa konsistensi tanda, dengan penekanan pada aturan tanda pada pembagian.</p>
 
 <details>
-<summary><h3>A. Aturan tanda pada perkalian</h3></summary>
+<summary><h3>C. Pengaruh pada laporan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Aturan tanda pada pembagian</h3></summary>
+<summary><h3>D. Memeriksa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Perkalian banyak faktor negatif</h3></summary>
+<summary><h3>E. Konteks statistik</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>D. Pembagian dengan sisa bertanda</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>E. Memeriksa konsistensi tanda</h3></summary>
+<summary><h2>Bab 10: Taksiran dengan pembulatan</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir jumlah sampai memeriksa hasil, dengan penekanan pada menaksir selisih.</p>
 
 <details>
-<summary><h3>F. penerapan Aturan tanda pada perkalian pada soal sehari-hari</h3></summary>
+<summary><h3>A. Menaksir jumlah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Aturan tanda pada perkalian</h3></summary>
+<summary><h3>B. Menaksir selisih</h3></summary>
 
 </details>
 
-</details>
-
-<details>
-<summary><h2>Bab 11: Urutan pada bilangan bulat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari operasi campuran bertanda sampai memeriksa dengan nilai mutlak, dengan penekanan pada tanda kurung pada bilangan negatif.</p>
-
 <details>
-<summary><h3>A. Operasi campuran bertanda</h3></summary>
+<summary><h3>C. Menilai kewajaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Tanda kurung pada bilangan negatif</h3></summary>
+<summary><h3>D. Memilih taksiran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghindari salah tanda</h3></summary>
+<summary><h3>E. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyusun langkah rapi</h3></summary>
+<summary><h3>F. penerapan Menaksir jumlah pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan nilai mutlak</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menaksir jumlah</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 12: Nilai mutlak sebagai jarak</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti nilai mutlak sampai nilai mutlak pada selisih, dengan penekanan pada jarak ke nol.</p>
 
 <details>
-<summary><h3>A. Arti nilai mutlak</h3></summary>
+<summary><h2>Bab 11: Pengenalan notasi ilmiah</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pangkat sepuluh sampai membandingkan dua bilangan, dengan penekanan pada menulis bilangan besar.</p>
 
 <details>
-<summary><h3>B. Jarak ke nol</h3></summary>
+<summary><h3>A. Pangkat sepuluh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menulis hasil tanpa tanda</h3></summary>
+<summary><h3>B. Menulis bilangan besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Persamaan nilai mutlak sederhana</h3></summary>
+<summary><h3>C. Menulis bilangan kecil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Nilai mutlak pada selisih</h3></summary>
+<summary><h3>D. Mengubah ke bentuk biasa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Arti nilai mutlak pada soal sehari-hari</h3></summary>
+<summary><h3>E. Membandingkan dua bilangan</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 13: Sistem penulisan bilangan kuno</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari angka Romawi dan aturannya sampai membandingkan dengan sistem kita, dengan penekanan pada pengurangan pada Romawi.</p>
 
 <details>
-<summary><h3>A. Angka Romawi dan aturannya</h3></summary>
+<summary><h2>Bab 12: Bilangan pada tabel dan laporan</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca tabel sampai menulis ringkas, dengan penekanan pada memperhatikan satuan.</p>
 
 <details>
-<summary><h3>B. Pengurangan pada Romawi</h3></summary>
+<summary><h3>A. Membaca tabel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Batas angka Romawi</h3></summary>
+<summary><h3>B. Memperhatikan satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Angka Maya dan basis dua puluh</h3></summary>
+<summary><h3>C. Angka nol pada tabel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dengan sistem kita</h3></summary>
-
-</details>
+<summary><h3>D. Kesalahan membaca</h3></summary>
 
 </details>
-
-<details>
-<summary><h2>Bab 14: Sistem basis lain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari basis dua dan bilangan biner sampai mengapa basis sepuluh dipakai, dengan penekanan pada basis delapan.</p>
-
 <details>
-<summary><h3>A. Basis dua dan bilangan biner</h3></summary>
+<summary><h3>E. Menulis ringkas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Basis delapan</h3></summary>
+<summary><h3>F. penerapan Membaca tabel pada soal sehari-hari</h3></summary>
 
 </details>
-
-<details>
-<summary><h3>C. Basis enam belas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengubah basis ke basis sepuluh</h3></summary>
+<summary><h2>Bab 13: Bilangan pada dokumen resmi</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari nomor identitas sampai kesalahan lazim, dengan penekanan pada kode pos.</p>
 
 <details>
-<summary><h3>E. Mengapa basis sepuluh dipakai</h3></summary>
+<summary><h3>A. Nomor identitas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Basis dua dan bilangan biner pada soal sehari-hari</h3></summary>
+<summary><h3>B. Kode pos</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Basis dua dan bilangan biner</h3></summary>
+<summary><h3>C. Nomor rekening</h3></summary>
 
 </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Notasi ilmiah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menulis bilangan sangat besar sampai membandingkan dua notasi ilmiah, dengan penekanan pada menulis bilangan sangat kecil.</p>
-
 <details>
-<summary><h3>A. Menulis bilangan sangat besar</h3></summary>
+<summary><h3>D. Membaca kelompok angka</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menulis bilangan sangat kecil</h3></summary>
+<summary><h3>E. Kesalahan lazim</h3></summary>
 
 </details>
-
-<details>
-<summary><h3>C. Pangkat sepuluh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengubah ke notasi biasa</h3></summary>
+<summary><h2>Bab 14: Satuan kelompok angka</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ribu sampai contoh pada berita, dengan penekanan pada juta.</p>
 
 <details>
-<summary><h3>E. Membandingkan dua notasi ilmiah</h3></summary>
+<summary><h3>A. Ribu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menulis bilangan sangat besar pada soal sehari-hari</h3></summary>
+<summary><h3>B. Juta</h3></summary>
 
 </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Bilangan pada label dan dokumen</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca nomor identitas sampai menulis angka pada formulir, dengan penekanan pada kode pos dan nomor telepon.</p>
 
 <details>
-<summary><h3>A. Membaca nomor identitas</h3></summary>
+<summary><h3>C. Miliar dan triliun</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Kode pos dan nomor telepon</h3></summary>
+<summary><h3>D. Mengubah antar satuan kata</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Angka pada tabel statistik</h3></summary>
+<summary><h3>E. Contoh pada berita</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Kesalahan membaca nol di depan</h3></summary>
+<summary><h3>F. penerapan Ribu pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis angka pada formulir</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Ribu</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Ketelitian dan angka penting</h2></summary>
+<summary><h2>Bab 15: Ketelitian angka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari angka penting pada pengukuran sampai menilai kewajaran hasil, dengan penekanan pada membulatkan sesuai ketelitian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari angka penting sederhana sampai menulis hasil akhir, dengan penekanan pada membulatkan hasil.</p>
 
 <details>
-<summary><h3>A. Angka penting pada pengukuran</h3></summary>
+<summary><h3>A. Angka penting sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Membulatkan sesuai ketelitian</h3></summary>
+<summary><h3>B. Membulatkan hasil</h3></summary>
 
 </details>
 
@@ -600,59 +531,128 @@
 </details>
 
 <details>
-<summary><h3>D. Satuan pada laporan ilmiah</h3></summary>
+<summary><h3>D. Menilai kewajaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai kewajaran hasil</h3></summary>
+<summary><h3>E. Menulis hasil akhir</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Angka penting pada pengukuran pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Angka penting sederhana pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun soal tentang bilangan</h2></summary>
+<summary><h2>Bab 16: Kesalahan lazim menulis bilangan besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membuat soal nilai tempat sampai memeriksa soal buatan sendiri, dengan penekanan pada membuat soal bilangan negatif.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kurang satu nol sampai cara memeriksa, dengan penekanan pada kelebihan nol.</p>
 
 <details>
-<summary><h3>A. Membuat soal nilai tempat</h3></summary>
+<summary><h3>A. Kurang satu nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Membuat soal bilangan negatif</h3></summary>
+<summary><h3>B. Kelebihan nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membuat soal basis bilangan</h3></summary>
+<summary><h3>C. Salah memecah kelompok</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menukar soal dengan teman</h3></summary>
+<summary><h3>D. Salah satuan kata</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa soal buatan sendiri</h3></summary>
+<summary><h3>E. Cara memeriksa</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membuat soal nilai tempat pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 17: Soal cerita bilangan besar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih data yang dipakai sampai menulis kesimpulan, dengan penekanan pada menghitung selisih.</p>
+
+<details>
+<summary><h3>A. Memilih data yang dipakai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membuat soal nilai tempat</h3></summary>
+<summary><h3>B. Menghitung selisih</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menaksir total</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Memilih data yang dipakai pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji membaca dan menulis bilangan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan strategi, dengan penekanan pada membaca tabel.</p>
+
+<details>
+<summary><h3>A. Soal cepat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Membaca tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal cerita</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 
