@@ -5,15 +5,15 @@
 <details>
 <summary><h2>Bab 1: Arti perbandingan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan dua besaran sampai satuan yang harus disamakan, dengan penekanan pada menulis perbandingan dengan titik dua.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua besaran sejenis sampai contoh sehari-hari, dengan penekanan pada menulis dengan titik dua.</p>
 
 <details>
-<summary><h3>A. Membandingkan dua besaran</h3></summary>
+<summary><h3>A. Dua besaran sejenis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menulis perbandingan dengan titik dua</h3></summary>
+<summary><h3>B. Menulis dengan titik dua</h3></summary>
 
 </details>
 
@@ -23,552 +23,44 @@
 </details>
 
 <details>
-<summary><h3>D. Perbandingan tiga besaran</h3></summary>
+<summary><h3>D. Menyamakan satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Satuan yang harus disamakan</h3></summary>
+<summary><h3>E. Contoh sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Membandingkan dua besaran pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Dua besaran sejenis pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Perbandingan senilai</h2></summary>
+<summary><h2>Bab 2: Perbandingan tiga besaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ciri besaran senilai sampai memeriksa kewajaran hasil, dengan penekanan pada tabel nilai berpasangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menulis tiga bagian sampai menulis kesimpulan, dengan penekanan pada menyederhanakan.</p>
 
 <details>
-<summary><h3>A. Ciri besaran senilai</h3></summary>
+<summary><h3>A. Menulis tiga bagian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Tabel nilai berpasangan</h3></summary>
+<summary><h3>B. Menyederhanakan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung nilai yang hilang</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Perkalian silang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kewajaran hasil</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Perbandingan berbalik nilai</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari ciri berbalik nilai sampai membedakan dari senilai, dengan penekanan pada pekerja dan waktu.</p>
-
-<details>
-<summary><h3>A. Ciri berbalik nilai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Pekerja dan waktu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Kecepatan dan waktu tempuh</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung nilai yang hilang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membedakan dari senilai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Ciri berbalik nilai pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Ciri berbalik nilai</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 4: Skala pada gambar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti skala sampai memilih skala yang masuk akal, dengan penekanan pada jarak pada peta ke jarak nyata.</p>
-
-<details>
-<summary><h3>A. Arti skala</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Jarak pada peta ke jarak nyata</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Jarak nyata ke gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Skala pada denah rumah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memilih skala yang masuk akal</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Rasio pada campuran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari resep dan perbandingan bahan sampai memeriksa kekentalan hasil, dengan penekanan pada menggandakan campuran.</p>
-
-<details>
-<summary><h3>A. Resep dan perbandingan bahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menggandakan campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Memperkecil campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Kadar dalam campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kekentalan hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Resep dan perbandingan bahan pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Rasio bagian dan keseluruhan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi jumlah menurut rasio sampai memeriksa jumlah akhir, dengan penekanan pada menentukan bagian terbesar.</p>
-
-<details>
-<summary><h3>A. Membagi jumlah menurut rasio</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menentukan bagian terbesar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Selisih dua bagian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Rasio dengan tiga bagian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa jumlah akhir</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Kecepatan sebagai perbandingan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari jarak per satuan waktu sampai kecepatan rata-rata perjalanan, dengan penekanan pada menghitung jarak.</p>
-
-<details>
-<summary><h3>A. Jarak per satuan waktu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menghitung jarak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menghitung waktu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Mengubah satuan kecepatan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Kecepatan rata-rata perjalanan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Jarak per satuan waktu pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Jarak per satuan waktu</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Harga satuan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari harga per kilogram sampai menghitung belanja campuran, dengan penekanan pada harga per lembar.</p>
-
-<details>
-<summary><h3>A. Harga per kilogram</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Harga per lembar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Memilih kemasan lebih murah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Harga satuan berbeda satuan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menghitung belanja campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Harga per kilogram pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Untung dan rugi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari harga beli dan harga jual sampai menentukan persentase rugi, dengan penekanan pada untung sebagai selisih.</p>
-
-<details>
-<summary><h3>A. Harga beli dan harga jual</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Untung sebagai selisih</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Rugi sebagai selisih</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menentukan persentase untung</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menentukan persentase rugi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Harga jual dari persentase</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung harga jual sampai soal pedagang pasar, dengan penekanan pada menghitung harga beli dari untung.</p>
-
-<details>
-<summary><h3>A. Menghitung harga jual</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menghitung harga beli dari untung</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menghitung harga beli dari rugi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa dengan persentase</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Soal pedagang pasar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Menghitung harga jual pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menghitung harga jual</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 11: Diskon dan rabat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari diskon tunggal sampai membandingkan dua toko, dengan penekanan pada diskon berganda.</p>
-
-<details>
-<summary><h3>A. Diskon tunggal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Diskon berganda</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Harga setelah diskon</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Diskon dan pajak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan dua toko</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Bruto, netto, dan tara</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti bruto dan netto sampai memeriksa berat pada label, dengan penekanan pada tara sebagai kemasan.</p>
-
-<details>
-<summary><h3>A. Arti bruto dan netto</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Tara sebagai kemasan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Persentase tara</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung harga bersih</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa berat pada label</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Arti bruto dan netto pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 13: Bunga tunggal dan pajak</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari bunga per tahun sampai memilih tabungan lebih untung, dengan penekanan pada bunga per bulan.</p>
-
-<details>
-<summary><h3>A. Bunga per tahun</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Bunga per bulan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Saldo setelah menabung</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pajak sebagai persen</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memilih tabungan lebih untung</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Angsuran dan sisa hutang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari angsuran tetap sampai membandingkan dua penawaran, dengan penekanan pada sisa setelah beberapa bulan.</p>
-
-<details>
-<summary><h3>A. Angsuran tetap</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Sisa setelah beberapa bulan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Bunga pada angsuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Total pembayaran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan dua penawaran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Angsuran tetap pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Angsuran tetap</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 15: Grafik dan tabel perbandingan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca tabel nilai sampai grafik berbalik nilai, dengan penekanan pada membaca grafik garis lurus.</p>
-
-<details>
-<summary><h3>A. Membaca tabel nilai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Membaca grafik garis lurus</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menentukan nilai dari grafik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menggambar grafik dari tabel</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Grafik berbalik nilai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membaca tabel nilai pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 16: Soal cerita perbandingan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih senilai atau berbalik sampai menulis kesimpulan, dengan penekanan pada menyusun tabel bantu.</p>
-
-<details>
-<summary><h3>A. Memilih senilai atau berbalik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menyusun tabel bantu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menulis langkah penyelesaian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa satuan</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
@@ -580,79 +72,587 @@
 </details>
 
 <details>
-<summary><h2>Bab 17: Taksiran pada aritmatika sosial</h2></summary>
+<summary><h2>Bab 3: Ciri perbandingan senilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir harga belanja sampai membandingkan dengan hasil tepat, dengan penekanan pada menaksir untung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari naik bersama sampai memeriksa ciri, dengan penekanan pada tabel nilai.</p>
 
 <details>
-<summary><h3>A. Menaksir harga belanja</h3></summary>
+<summary><h3>A. Naik bersama</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menaksir untung</h3></summary>
+<summary><h3>B. Tabel nilai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menaksir diskon</h3></summary>
+<summary><h3>C. Grafik garis lurus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memutuskan taksiran cukup</h3></summary>
+<summary><h3>D. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dengan hasil tepat</h3></summary>
+<summary><h3>E. Memeriksa ciri</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menaksir harga belanja pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Naik bersama pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Naik bersama</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun rencana belanja</h2></summary>
+<summary><h2>Bab 4: Menghitung nilai hilang senilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun daftar kebutuhan sampai menulis laporan singkat, dengan penekanan pada memilih kemasan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari tabel bantu sampai menulis kesimpulan, dengan penekanan pada perkalian silang.</p>
 
 <details>
-<summary><h3>A. Menyusun daftar kebutuhan</h3></summary>
+<summary><h3>A. Tabel bantu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memilih kemasan</h3></summary>
+<summary><h3>B. Perkalian silang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung total dan kembalian</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa sisa uang</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis laporan singkat</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menyusun daftar kebutuhan pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 5: Ciri perbandingan berbalik nilai</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari satu naik satu turun sampai memeriksa ciri, dengan penekanan pada tabel nilai.</p>
+
+<details>
+<summary><h3>A. Satu naik satu turun</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menyusun daftar kebutuhan</h3></summary>
+<summary><h3>B. Tabel nilai</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Hasil kali tetap</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa ciri</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Satu naik satu turun pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Menghitung nilai hilang berbalik nilai</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari hasil kali tetap sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Hasil kali tetap</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Membedakan dua jenis perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari ciri pembeda sampai menulis kesimpulan, dengan penekanan pada contoh pembanding.</p>
+
+<details>
+<summary><h3>A. Ciri pembeda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh pembanding</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memilih jenis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa pilihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Ciri pembeda pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Ciri pembeda</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Pekerja dan waktu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh sampai menulis kesimpulan, dengan penekanan pada menghitung.</p>
+
+<details>
+<summary><h3>A. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menghitung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Variasi soal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Contoh pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Kecepatan dan waktu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh sampai menulis kesimpulan, dengan penekanan pada menghitung.</p>
+
+<details>
+<summary><h3>A. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menghitung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Variasi soal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Grafik perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca grafik sampai menulis kesimpulan, dengan penekanan pada menggambar grafik.</p>
+
+<details>
+<summary><h3>A. Membaca grafik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menggambar grafik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menafsirkan bentuk</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Membaca grafik pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membaca grafik</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Perbandingan pada resep</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggandakan sampai menulis kesimpulan, dengan penekanan pada memperkecil.</p>
+
+<details>
+<summary><h3>A. Menggandakan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memperkecil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Perbandingan pada skala</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti skala sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Arti skala</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Arti skala pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Taksiran hasil perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir sampai latihan, dengan penekanan pada menilai kewajaran.</p>
+
+<details>
+<summary><h3>A. Menaksir</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menilai kewajaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Masalah perbandingan bertingkat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua tahap sampai variasi soal, dengan penekanan pada menyusun langkah.</p>
+
+<details>
+<summary><h3>A. Dua tahap</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyusun langkah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Variasi soal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Dua tahap pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Dua tahap</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Kesalahan lazim perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari salah memilih jenis sampai latihan bertingkat, dengan penekanan pada satuan belum sama.</p>
+
+<details>
+<summary><h3>A. Salah memilih jenis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Satuan belum sama</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Salah menyilang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Cara memeriksa</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan bertingkat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Salah memilih jenis pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Soal cerita perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih jenis sampai menyusun soal serupa, dengan penekanan pada menyusun langkah.</p>
+
+<details>
+<summary><h3>A. Memilih jenis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyusun langkah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Proyek tabel perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengumpulkan data sampai menilai hasil, dengan penekanan pada menyusun tabel.</p>
+
+<details>
+<summary><h3>A. Mengumpulkan data</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyusun tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menggambar grafik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyajikan hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menilai hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mengumpulkan data pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji perbandingan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan strategi, dengan penekanan pada soal campuran.</p>
+
+<details>
+<summary><h3>A. Soal cepat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Soal campuran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal cerita</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 

@@ -3,152 +3,221 @@
 <h2>Daftar Bab Buku 15</h2>
 
 <details>
-<summary><h2>Bab 1: Arti pecahan</h2></summary>
+<summary><h2>Bab 1: Arti pecahan senilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pembilang dan penyebut sampai membaca lambang pecahan, dengan penekanan pada pecahan dari benda utuh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari nilai sama lambang beda sampai menyimpulkan aturan, dengan penekanan pada contoh pasangan senilai.</p>
 
 <details>
-<summary><h3>A. Pembilang dan penyebut</h3></summary>
+<summary><h3>A. Nilai sama lambang beda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pecahan dari benda utuh</h3></summary>
+<summary><h3>B. Contoh pasangan senilai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pecahan pada kumpulan benda</h3></summary>
+<summary><h3>C. Bukan senilai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Pecahan nol dan pecahan satu</h3></summary>
+<summary><h3>D. Memeriksa dengan gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membaca lambang pecahan</h3></summary>
+<summary><h3>E. Menyimpulkan aturan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Pembilang dan penyebut pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Pecahan pada garis bilangan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi satuan jadi bagian sama sampai membandingkan lewat posisi, dengan penekanan pada menempatkan pecahan sederhana.</p>
-
-<details>
-<summary><h3>A. Membagi satuan jadi bagian sama</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menempatkan pecahan sederhana</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Pecahan yang lebih dari satu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Jarak antar pecahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan lewat posisi</h3></summary>
+<summary><h3>F. penerapan Nilai sama lambang beda pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Pecahan senilai</h2></summary>
+<summary><h2>Bab 2: Memperbanyak pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memperbanyak pembilang dan penyebut sampai memakai senilai untuk membandingkan, dengan penekanan pada mengenali pasangan senilai.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan pembilang dan penyebut sampai menulis kesimpulan, dengan penekanan pada contoh memperbanyak.</p>
 
 <details>
-<summary><h3>A. Memperbanyak pembilang dan penyebut</h3></summary>
+<summary><h3>A. Mengalikan pembilang dan penyebut</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengenali pasangan senilai</h3></summary>
+<summary><h3>B. Contoh memperbanyak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pecahan senilai pada gambar</h3></summary>
+<summary><h3>C. Deret pecahan senilai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menentukan senilai atau tidak</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memakai senilai untuk membandingkan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Memperbanyak pembilang dan penyebut pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memperbanyak pembilang dan penyebut</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Menyederhanakan pecahan</h2></summary>
+<summary><h2>Bab 3: Menyederhanakan dengan FPB</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi dengan FPB sampai memeriksa hasil penyederhanaan, dengan penekanan pada menyederhanakan bertahap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencari FPB sampai latihan bertingkat, dengan penekanan pada membagi keduanya.</p>
 
 <details>
-<summary><h3>A. Membagi dengan FPB</h3></summary>
+<summary><h3>A. Mencari FPB</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menyederhanakan bertahap</h3></summary>
+<summary><h3>B. Membagi keduanya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pecahan paling sederhana</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyederhanakan pecahan besar</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil penyederhanaan</h3></summary>
+<summary><h3>E. Latihan bertingkat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mencari FPB pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mencari FPB</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Membandingkan pecahan</h2></summary>
+<summary><h2>Bab 4: Menyederhanakan bertahap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari penyebut sama sampai mengurutkan tiga pecahan, dengan penekanan pada pembilang sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi dengan dua sampai memilih cara tercepat, dengan penekanan pada membagi dengan tiga.</p>
+
+<details>
+<summary><h3>A. Membagi dengan dua</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Membagi dengan tiga</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Membagi dengan FPB langsung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memilih cara tercepat</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Ciri pecahan paling sederhana</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari fPB sama dengan satu sampai latihan, dengan penekanan pada memeriksa dengan FPB.</p>
+
+<details>
+<summary><h3>A. FPB sama dengan satu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa dengan FPB</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh benar dan salah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Kesalahan lazim</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan FPB sama dengan satu pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Membandingkan penyebut berbeda</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencari penyebut persekutuan sampai mengurutkan, dengan penekanan pada perkalian silang.</p>
+
+<details>
+<summary><h3>A. Mencari penyebut persekutuan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Perkalian silang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mengurutkan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Mengurutkan beberapa pecahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari penyebut sama sampai memeriksa hasil, dengan penekanan pada pembilang sama.</p>
 
 <details>
 <summary><h3>A. Penyebut sama</h3></summary>
@@ -161,192 +230,12 @@
 </details>
 
 <details>
-<summary><h3>C. Mencari penyebut persekutuan</h3></summary>
+<summary><h3>C. Penyebut berbeda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membandingkan dengan satu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Mengurutkan tiga pecahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Penyebut sama pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Pecahan campuran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah campuran ke biasa sampai memakai pada pengukuran, dengan penekanan pada mengubah biasa ke campuran.</p>
-
-<details>
-<summary><h3>A. Mengubah campuran ke biasa</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Mengubah biasa ke campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menempatkan pada garis bilangan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Membandingkan campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memakai pada pengukuran</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Penjumlahan penyebut sama</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah pembilang sampai soal cerita penjumlahan, dengan penekanan pada menyederhanakan hasil.</p>
-
-<details>
-<summary><h3>A. Menjumlah pembilang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menyederhanakan hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menjumlah tiga pecahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Hasil lebih dari satu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Soal cerita penjumlahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Menjumlah pembilang pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menjumlah pembilang</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Penjumlahan penyebut berbeda</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari KPK penyebut sampai memeriksa kewajaran hasil, dengan penekanan pada menyamakan penyebut.</p>
-
-<details>
-<summary><h3>A. Mencari KPK penyebut</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menyamakan penyebut</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menjumlah setelah disamakan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menjumlah campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kewajaran hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Mencari KPK penyebut pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Pengurangan pecahan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pengurangan penyebut sama sampai memeriksa dengan penjumlahan, dengan penekanan pada pengurangan penyebut berbeda.</p>
-
-<details>
-<summary><h3>A. Pengurangan penyebut sama</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Pengurangan penyebut berbeda</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Meminjam dari bilangan bulat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pengurangan campuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan penjumlahan</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Perkalian pecahan dengan bilangan bulat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti perkalian berulang sampai memeriksa hasil, dengan penekanan pada mengalikan pembilang.</p>
-
-<details>
-<summary><h3>A. Arti perkalian berulang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Mengalikan pembilang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menyederhanakan sebelum mengalikan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Perkalian pada resep</h3></summary>
+<summary><h3>D. Mengurutkan lima pecahan</h3></summary>
 
 </details>
 
@@ -356,108 +245,182 @@
 </details>
 
 <details>
-<summary><h3>F. penerapan Arti perkalian berulang pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Penyebut sama pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti perkalian berulang</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 11: Perkalian pecahan dengan pecahan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti sebagian dari sebagian sampai memeriksa kewajaran hasil, dengan penekanan pada mengalikan pembilang dan penyebut.</p>
-
-<details>
-<summary><h3>A. Arti sebagian dari sebagian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Mengalikan pembilang dan penyebut</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Perkalian pada luas</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menyederhanakan silang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kewajaran hasil</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Penyebut sama</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Pembagian pecahan</h2></summary>
+<summary><h2>Bab 8: Senilai pada gambar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti pembagian pecahan sampai memeriksa dengan perkalian, dengan penekanan pada kebalikan dan perkalian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arsiran setara sampai latihan, dengan penekanan pada memilih gambar senilai.</p>
 
 <details>
-<summary><h3>A. Arti pembagian pecahan</h3></summary>
+<summary><h3>A. Arsiran setara</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Kebalikan dan perkalian</h3></summary>
+<summary><h3>B. Memilih gambar senilai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membagi bilangan bulat dengan pecahan</h3></summary>
+<summary><h3>C. Menjelaskan alasan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Pembagian campuran</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan perkalian</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Arti pembagian pecahan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Arsiran setara pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Pecahan dalam soal cerita</h2></summary>
+<summary><h2>Bab 9: Senilai untuk satuan yang lazim</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih operasi yang tepat sampai menulis kesimpulan, dengan penekanan pada menulis kalimat matematika.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari setengah dan perempat sampai memeriksa hasil, dengan penekanan pada perdelapan.</p>
 
 <details>
-<summary><h3>A. Memilih operasi yang tepat</h3></summary>
+<summary><h3>A. Setengah dan perempat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menulis kalimat matematika</h3></summary>
+<summary><h3>B. Perdelapan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyelesaikan bertahap</h3></summary>
+<summary><h3>C. Hubungan antar satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa satuan jawaban</h3></summary>
+<summary><h3>D. Contoh pengukuran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Pecahan senilai dengan desimal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari setengah sama dengan nol koma lima sampai memeriksa hasil, dengan penekanan pada perempat.</p>
+
+<details>
+<summary><h3>A. Setengah sama dengan nol koma lima</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Perempat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Perlima</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mengubah bolak-balik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Setengah sama dengan nol koma lima pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Setengah sama dengan nol koma lima</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Penyebut seratus</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah ke persen sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Mengubah ke persen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Menyederhanakan sebelum menghitung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari pada perkalian sampai menulis kesimpulan, dengan penekanan pada pada pembagian.</p>
+
+<details>
+<summary><h3>A. Pada perkalian</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Pada pembagian</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
@@ -466,163 +429,94 @@
 
 </details>
 
-</details>
-
 <details>
-<summary><h2>Bab 14: Pecahan pada ukuran dan resep</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menggandakan resep sampai menyajikan hasil akhir, dengan penekanan pada memperkecil porsi.</p>
-
-<details>
-<summary><h3>A. Menggandakan resep</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Memperkecil porsi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menjumlah bahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Mengubah satuan ukur</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menyajikan hasil akhir</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Menggandakan resep pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menggandakan resep</h3></summary>
+<summary><h3>F. penerapan Pada perkalian pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Pecahan dan pembagian</h2></summary>
+<summary><h2>Bab 13: Pecahan campuran dan senilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pecahan sebagai hasil bagi sampai memilih bentuk yang memudahkan, dengan penekanan pada membagi kue untuk beberapa orang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah ke biasa sampai latihan, dengan penekanan pada menyederhanakan bagian pecahan.</p>
 
 <details>
-<summary><h3>A. Pecahan sebagai hasil bagi</h3></summary>
+<summary><h3>A. Mengubah ke biasa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Membagi kue untuk beberapa orang</h3></summary>
+<summary><h3>B. Menyederhanakan bagian pecahan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pecahan dari sisa</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Hubungan pecahan dan desimal</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih bentuk yang memudahkan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Pecahan sebagai hasil bagi pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Membandingkan tiga bentuk</h2></summary>
+<summary><h2>Bab 14: Kesalahan lazim penyederhanaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pecahan, desimal, dan persen sampai memilih bentuk paling rapi, dengan penekanan pada mengubah pecahan ke desimal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi hanya pembilang sampai latihan bertingkat, dengan penekanan pada salah menentukan FPB.</p>
 
 <details>
-<summary><h3>A. Pecahan, desimal, dan persen</h3></summary>
+<summary><h3>A. Membagi hanya pembilang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengubah pecahan ke desimal</h3></summary>
+<summary><h3>B. Salah menentukan FPB</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengubah desimal ke persen</h3></summary>
+<summary><h3>C. Berhenti terlalu awal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengurutkan campuran bentuk</h3></summary>
+<summary><h3>D. Cara memeriksa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih bentuk paling rapi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Taksiran dengan pecahan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke setengah sampai membandingkan taksiran dan hasil, dengan penekanan pada menaksir jumlah pecahan.</p>
-
-<details>
-<summary><h3>A. Membulatkan ke setengah</h3></summary>
+<summary><h3>E. Latihan bertingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menaksir jumlah pecahan</h3></summary>
+<summary><h3>F. penerapan Membagi hanya pembilang pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menaksir hasil perkalian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memutuskan taksiran cukup</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan taksiran dan hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membulatkan ke setengah pada soal sehari-hari</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membagi hanya pembilang</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Soal pecahan bertingkat</h2></summary>
+<summary><h2>Bab 15: Soal cerita pecahan senilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pecahan dari pecahan sampai menyusun soal serupa, dengan penekanan pada menyusun langkah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih pecahan setara sampai menyusun soal serupa, dengan penekanan pada menyusun langkah.</p>
 
 <details>
-<summary><h3>A. Pecahan dari pecahan</h3></summary>
+<summary><h3>A. Memilih pecahan setara</h3></summary>
 
 </details>
 
@@ -632,12 +526,12 @@
 </details>
 
 <details>
-<summary><h3>C. Memeriksa tiap tahap</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyajikan jawaban sederhana</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
@@ -647,12 +541,118 @@
 </details>
 
 <details>
-<summary><h3>F. penerapan Pecahan dari pecahan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Memilih pecahan setara pada soal sehari-hari</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Pecahan dari pecahan</h3></summary>
+<summary><h2>Bab 16: Menyusun tabel pecahan senilai</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan kolom sampai menjelaskan pola, dengan penekanan pada mengisi pola.</p>
+
+<details>
+<summary><h3>A. Menentukan kolom</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Mengisi pola</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memakai tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa isi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan pola</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Proyek kartu pecahan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari membuat kartu sampai menilai hasil, dengan penekanan pada mencocokkan pasangan.</p>
+
+<details>
+<summary><h3>A. Membuat kartu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Mencocokkan pasangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyajikan permainan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa pasangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menilai hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Membuat kartu pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji senilai dan penyederhanaan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan strategi, dengan penekanan pada soal campuran.</p>
+
+<details>
+<summary><h3>A. Soal cepat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Soal campuran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal cerita</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 

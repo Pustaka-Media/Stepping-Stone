@@ -3,332 +3,78 @@
 <h2>Daftar Bab Buku 19</h2>
 
 <details>
-<summary><h2>Bab 1: Nilai tempat desimal</h2></summary>
+<summary><h2>Bab 1: Arti persen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari persepuluhan sampai menulis desimal dari ucapan, dengan penekanan pada perseratusan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari perbandingan per seratus sampai memeriksa hasil, dengan penekanan pada lambang persen.</p>
 
 <details>
-<summary><h3>A. Persepuluhan</h3></summary>
+<summary><h3>A. Perbandingan per seratus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Perseratusan</h3></summary>
+<summary><h3>B. Lambang persen</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Perseribuan</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membaca desimal dengan benar</h3></summary>
+<summary><h3>D. Persen dari kumpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis desimal dari ucapan</h3></summary>
+<summary><h3>E. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Persepuluhan pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Desimal pada garis bilangan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menempatkan persepuluhan sampai membandingkan lewat posisi, dengan penekanan pada menempatkan perseratusan.</p>
-
-<details>
-<summary><h3>A. Menempatkan persepuluhan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menempatkan perseratusan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Jarak antar desimal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Desimal di antara dua bilangan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan lewat posisi</h3></summary>
+<summary><h3>F. penerapan Perbandingan per seratus pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Membandingkan desimal</h2></summary>
+<summary><h2>Bab 2: Persen pada gambar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan digit per digit sampai memeriksa dengan pecahan, dengan penekanan pada menambahkan nol di belakang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari diagram seratus kotak sampai menjelaskan alasan, dengan penekanan pada mengarsir persen.</p>
 
 <details>
-<summary><h3>A. Membandingkan digit per digit</h3></summary>
+<summary><h3>A. Diagram seratus kotak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menambahkan nol di belakang</h3></summary>
+<summary><h3>B. Mengarsir persen</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengurutkan lima desimal</h3></summary>
+<summary><h3>C. Membandingkan dua arsiran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Desimal yang tampak lebih panjang</h3></summary>
+<summary><h3>D. Memilih gambar benar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan pecahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membandingkan digit per digit pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membandingkan digit per digit</h3></summary>
+<summary><h3>E. Menjelaskan alasan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Penjumlahan desimal</h2></summary>
+<summary><h2>Bab 3: Mengubah pecahan ke persen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyejajarkan tanda koma sampai memeriksa dengan taksiran, dengan penekanan pada menjumlah persepuluhan.</p>
-
-<details>
-<summary><h3>A. Menyejajarkan tanda koma</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menjumlah persepuluhan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menyimpan pada desimal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menjumlah tiga desimal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan taksiran</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Pengurangan desimal</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyejajarkan tanda koma sampai memeriksa dengan penjumlahan, dengan penekanan pada meminjam pada desimal.</p>
-
-<details>
-<summary><h3>A. Menyejajarkan tanda koma</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Meminjam pada desimal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Mengurangkan dari bilangan bulat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pengurangan berantai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan penjumlahan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Menyejajarkan tanda koma pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Perkalian desimal</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan tanpa koma dahulu sampai memeriksa kewajaran hasil, dengan penekanan pada menempatkan koma pada hasil.</p>
-
-<details>
-<summary><h3>A. Mengalikan tanpa koma dahulu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menempatkan koma pada hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Mengalikan dengan 10 dan 100</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Perkalian dua desimal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kewajaran hasil</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Pembagian desimal</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi desimal dengan bilangan bulat sampai memeriksa dengan perkalian, dengan penekanan pada pembagi desimal dijadikan bulat.</p>
-
-<details>
-<summary><h3>A. Membagi desimal dengan bilangan bulat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Pembagi desimal dijadikan bulat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Hasil desimal berulang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Membagi dengan 10 dan 100</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan perkalian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membagi desimal dengan bilangan bulat pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membagi desimal dengan bilangan bulat</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Pembulatan desimal</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke persepuluhan sampai menulis hasil dengan tepat, dengan penekanan pada membulatkan ke perseratusan.</p>
-
-<details>
-<summary><h3>A. Membulatkan ke persepuluhan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Membulatkan ke perseratusan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Pembulatan pada uang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pengaruh pembulatan berantai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis hasil dengan tepat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membulatkan ke persepuluhan pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Persen sebagai per seratus</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti persen sampai menulis persen dari pecahan, dengan penekanan pada persen dari kumpulan.</p>
-
-<details>
-<summary><h3>A. Arti persen</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Persen dari kumpulan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Persen pada diagram</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Persen lebih dari seratus</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis persen dari pecahan</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Mengubah pecahan ke persen</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyamakan penyebut seratus sampai memeriksa hasil, dengan penekanan pada memakai pembagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyamakan penyebut seratus sampai menulis kesimpulan, dengan penekanan pada memakai pembagian.</p>
 
 <details>
 <summary><h3>A. Menyamakan penyebut seratus</h3></summary>
@@ -341,17 +87,17 @@
 </details>
 
 <details>
-<summary><h3>C. Persen yang tidak bulat</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Persen dari pecahan campuran</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
@@ -368,152 +114,364 @@
 </details>
 
 <details>
-<summary><h2>Bab 11: Mengubah desimal dan persen</h2></summary>
+<summary><h2>Bab 4: Mengubah persen ke pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari desimal ke persen sampai mengurutkan campuran bentuk, dengan penekanan pada persen ke desimal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyederhanakan sampai latihan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Desimal ke persen</h3></summary>
+<summary><h3>A. Menyederhanakan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Persen ke desimal</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Dua angka di belakang koma</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengubah bilangan bulat</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengurutkan campuran bentuk</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Menghitung persen dari bilangan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari persen sepuluh dan dua puluh lima sampai memeriksa dengan taksiran, dengan penekanan pada persen lima puluh.</p>
-
-<details>
-<summary><h3>A. Persen sepuluh dan dua puluh lima</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Persen lima puluh</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Persen tidak bulat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memakai pecahan senilai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan taksiran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Persen sepuluh dan dua puluh lima pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Menghitung bagian dan keseluruhan</h2></summary>
+<summary><h2>Bab 5: Persen dan desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari bagian bila persen diketahui sampai soal diskon, dengan penekanan pada mencari keseluruhan dari bagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggeser koma sampai latihan, dengan penekanan pada contoh.</p>
 
 <details>
-<summary><h3>A. Mencari bagian bila persen diketahui</h3></summary>
+<summary><h3>A. Menggeser koma</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mencari keseluruhan dari bagian</h3></summary>
+<summary><h3>B. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mencari persen dari dua bilangan</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan perkalian silang</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Soal diskon</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Diskon dan pajak</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung potongan harga sampai membandingkan dua penawaran, dengan penekanan pada harga setelah diskon.</p>
-
-<details>
-<summary><h3>A. Menghitung potongan harga</h3></summary>
+<summary><h3>E. Latihan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Harga setelah diskon</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Pajak pertambahan nilai</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Diskon berganda</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan dua penawaran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Menghitung potongan harga pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menghitung potongan harga</h3></summary>
+<summary><h3>F. penerapan Menggeser koma pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Bunga tunggal</h2></summary>
+<summary><h2>Bab 6: Menghitung persen dari bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bunga per tahun sampai memeriksa hasil dengan taksiran, dengan penekanan pada bunga untuk bulan tertentu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sepuluh persen sampai memeriksa hasil, dengan penekanan pada dua puluh lima persen.</p>
+
+<details>
+<summary><h3>A. Sepuluh persen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Dua puluh lima persen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Lima puluh persen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Persen yang tidak bulat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua belas koma lima persen sampai latihan, dengan penekanan pada tiga puluh tiga persen.</p>
+
+<details>
+<summary><h3>A. Dua belas koma lima persen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Tiga puluh tiga persen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Dua belas koma lima persen pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Dua belas koma lima persen</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Mencari bagian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari persen diketahui sampai variasi soal, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Persen diketahui</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Variasi soal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Persen diketahui pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Mencari keseluruhan</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari bagian diketahui sampai variasi soal, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Bagian diketahui</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Variasi soal</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Mencari persen</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari dua bilangan sampai latihan, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Dari dua bilangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Dari dua bilangan pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Dari dua bilangan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Persen lebih dari seratus</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti sampai variasi soal, dengan penekanan pada contoh.</p>
+
+<details>
+<summary><h3>A. Arti</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Variasi soal</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Diskon</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari potongan harga sampai menulis kesimpulan, dengan penekanan pada harga akhir.</p>
+
+<details>
+<summary><h3>A. Potongan harga</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Harga akhir</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Potongan harga pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Pajak</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari persen pajak sampai menulis kesimpulan, dengan penekanan pada total pembayaran.</p>
+
+<details>
+<summary><h3>A. Persen pajak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Total pembayaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Bunga tunggal</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari bunga per tahun sampai menulis kesimpulan, dengan penekanan pada bunga per bulan.</p>
 
 <details>
 <summary><h3>A. Bunga per tahun</h3></summary>
@@ -521,22 +479,22 @@
 </details>
 
 <details>
-<summary><h3>B. Bunga untuk bulan tertentu</h3></summary>
+<summary><h3>B. Bunga per bulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung saldo akhir</h3></summary>
+<summary><h3>C. Contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membandingkan dua suku bunga</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil dengan taksiran</h3></summary>
+<summary><h3>E. Menulis kesimpulan</h3></summary>
 
 </details>
 
@@ -545,114 +503,156 @@
 
 </details>
 
-</details>
-
 <details>
-<summary><h2>Bab 16: Desimal pada uang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menulis rupiah dengan desimal sampai memeriksa struk, dengan penekanan pada menjumlah belanja.</p>
-
-<details>
-<summary><h3>A. Menulis rupiah dengan desimal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menjumlah belanja</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menghitung kembalian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Membulatkan pada pembayaran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa struk</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Bunga per tahun</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Desimal pada pengukuran</h2></summary>
+<summary><h2>Bab 15: Kesalahan lazim persen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari meter dan sentimeter sampai menjumlah ukuran berbeda satuan, dengan penekanan pada kilogram dan gram.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari salah memilih basis sampai latihan bertingkat, dengan penekanan pada salah menggeser koma.</p>
 
 <details>
-<summary><h3>A. Meter dan sentimeter</h3></summary>
+<summary><h3>A. Salah memilih basis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Kilogram dan gram</h3></summary>
+<summary><h3>B. Salah menggeser koma</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Liter dan mililiter</h3></summary>
+<summary><h3>C. Salah pembulatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengubah satuan desimal</h3></summary>
+<summary><h3>D. Cara memeriksa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjumlah ukuran berbeda satuan</h3></summary>
+<summary><h3>E. Latihan bertingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Meter dan sentimeter pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Salah memilih basis pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Soal campuran bentuk</h2></summary>
+<summary><h2>Bab 16: Soal cerita persen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih bentuk paling mudah sampai menyajikan jawaban rapi, dengan penekanan pada mengubah sebelum menghitung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih operasi sampai menyusun soal serupa, dengan penekanan pada menyusun langkah.</p>
 
 <details>
-<summary><h3>A. Memilih bentuk paling mudah</h3></summary>
+<summary><h3>A. Memilih operasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengubah sebelum menghitung</h3></summary>
+<summary><h3>B. Menyusun langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyusun langkah</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa hasil akhir</h3></summary>
+<summary><h3>D. Menulis kesimpulan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyajikan jawaban rapi</h3></summary>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memilih bentuk paling mudah pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 17: Proyek survei kelas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengumpulkan data sampai menilai hasil, dengan penekanan pada menghitung persen.</p>
+
+<details>
+<summary><h3>A. Mengumpulkan data</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memilih bentuk paling mudah</h3></summary>
+<summary><h3>B. Menghitung persen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyajikan hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hitungan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menilai hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Mengumpulkan data pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Menguji persen</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan strategi, dengan penekanan pada soal campuran.</p>
+
+<details>
+<summary><h3>A. Soal cepat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Soal campuran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal cerita</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menjelaskan strategi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 
