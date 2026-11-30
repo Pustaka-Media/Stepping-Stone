@@ -121,7 +121,11 @@ def main() -> int:
                 if isinstance(bab, list):       # sudah ditulis tangan
                     judul, sub = bab
                     if len(sub) == 4 and b["templat"]:   # lengkapi butir kelima khas buku
-                        sub = sub + [b["templat"][j % len(b["templat"])]]
+                        for d in range(len(b["templat"])):
+                            calon = b["templat"][(j + d) % len(b["templat"])]
+                            if calon not in sub:
+                                sub = sub + [calon]
+                                break
                     # variasi jumlah subbab antar bab (Pasal 7 / P7-04): sebagian bab 6 butir
                     if len(sub) == 5 and j % 3 == 0 and b["templat"]:
                         for d in range(1, len(b["templat"]) + 1):
