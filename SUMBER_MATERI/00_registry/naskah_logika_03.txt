@@ -5,6 +5,7 @@ CABANG=Logika Matematika
 RUMPUN=03. Pembuktian Matematis
 
 BUKU=Bahasa dan Penulisan Bukti Matematis
+BATAS=bahasa penulisan matematis — definisi, teorema, lemma, bukti, dan cara menulis langkah formal; metode pembuktian menjadi milik Buku 15–17, induksi matematis menjadi milik Buku 18–19, dasar logika menjadi milik rumpun 01.
 TPL=latihan menuliskan bukti pendek ~ memeriksa alasan tiap langkah ~ mencatat kesalahan penulisan
 BAB=apa itu bukti | bukti sebagai argumen sahih ~ dari yang diketahui ke klaim ~ contoh klaim kecil ~ membaca bukti
 BAB=pernyataan dan klaim | menuliskan klaim jelas ~ membedakan definisi dan teorema ~ contoh klaim salah ~ memeriksa rumusan
@@ -26,6 +27,7 @@ BAB=soal cerita menyusun argumen | membaca klaim ~ menyusun langkah ~ memeriksa 
 BAB=kajian kasus menilai pekerjaan teman | membaca bukti teman ~ menandai celah ~ memberi saran ~ menyimpulkan
 
 BUKU=Pembuktian Langsung dan Kontraposisi
+BATAS=pembuktian langsung (hipotesis ke kesimpulan) dan pembuktian kontraposisi; pembuktian kontradiksi menjadi milik Buku 16, contoh berlawanan serta analisis kasus menjadi milik Buku 17, aturan logikanya menjadi milik rumpun 02.
 TPL=latihan membuktikan langsung ~ memeriksa arah implikasi ~ menuliskan kesimpulan akhir
 BAB=gagasan pembuktian langsung | dari hipotesis ke kesimpulan ~ contoh sederhana ~ kapan dipakai ~ menyimpulkan
 BAB=membuktikan pernyataan bersyarat | menuliskan andaikan p ~ menurunkan q ~ contoh bilangan ~ memeriksa hasil
@@ -47,6 +49,7 @@ BAB=soal cerita bersyarat | membaca klaim ~ memilih cara ~ menuliskan bukti ~ me
 BAB=kajian kasus klaim tentang rata-rata nilai | membaca klaim ~ membuktikan langsung ~ memeriksa hasil ~ menyimpulkan
 
 BUKU=Pembuktian Kontradiksi
+BATAS=pembuktian kontradiksi — asumsi penyangkal hingga benturan — beserta kesiapan negasi pernyataan sebagai prasyaratnya; negasi berkuantor menjadi milik Buku 10, pembuktian langsung menjadi milik Buku 15, konstruksi eksplisit menjadi milik Buku 17.
 TPL=latihan mengandaikan negasi ~ mencari pertentangan ~ menutup dengan simpulan
 BAB=gagasan pembuktian kontradiksi | mengandaikan negasi ~ menurunkan kemustahilan ~ contoh sederhana ~ menyimpulkan
 BAB=struktur bukti kontradiksi | andaikan bukan klaim ~ deret langkah ~ menemukan pertentangan ~ menutup bukti
@@ -68,6 +71,7 @@ BAB=soal cerita klaim ketiadaan | membaca klaim ~ menyusun pengandaian ~ menulis
 BAB=kajian kasus klaim jadwal mustahil | membaca aturan ~ mengandaikan jadwal ada ~ menemukan pertentangan ~ menyimpulkan
 
 BUKU=Contoh Berlawanan, Analisis Kasus, dan Pembuktian Konstruktif
+BATAS=contoh berlawanan, pembuktian per kasus, dan konstruksi eksplisit; pembuktian kontradiksi menjadi milik Buku 16, bahasa penulisan bukti menjadi milik Buku 14, enumerasi setengah jalan ditegaskan keliru di buku ini.
 TPL=latihan mencari contoh penyangkal ~ memeriksa kelengkapan kasus ~ menuliskan simpulan
 BAB=contoh berlawanan | satu contoh cukup menyangkal ~ contoh bilangan prima ~ memeriksa hasil ~ menyimpulkan
 BAB=menyusun contoh berlawanan | memilih domain kecil ~ menguji beberapa nilai ~ mencatat hasil ~ menyimpulkan
@@ -89,6 +93,7 @@ BAB=soal cerita pembuktian konstruktif | membaca klaim ada ~ menyusun objek ~ me
 BAB=kajian kasus klaim tentang nilai kelas | membaca klaim ~ memilih cara ~ menuliskan bukti ~ menyimpulkan
 
 BUKU=Induksi Matematis: Langkah Dasar dan Langkah Induksi
+BATAS=induksi matematis — langkah dasar, langkah induksi, dan prinsip variabel sembarang; induksi kuat serta definisi rekursif menjadi milik Buku 19, pembagian-keterbagian hanya sebagai ilustrasi ringkas dengan teorinya menjadi milik cabang Teori Bilangan.
 TPL=latihan menulis langkah dasar ~ memeriksa langkah induksi ~ mencatat simpulan
 BAB=gagasan induksi matematis | dari satu ke berikutnya ~ domino sebagai gambaran ~ kapan dipakai ~ menyimpulkan
 BAB=langkah dasar | memeriksa kasus pertama ~ contoh n sama dengan satu ~ memeriksa hasil ~ menyimpulkan
@@ -110,6 +115,7 @@ BAB=soal cerita pola berulang | membaca pola ~ menebak rumus ~ membuktikan denga
 BAB=kajian kasus tabungan bertahap | membaca aturan setoran tetap ~ menebak saldo ke n ~ membuktikan dengan induksi ~ menyimpulkan
 
 BUKU=Induksi Kuat dan Definisi Rekursif
+BATAS=induksi kuat, definisi rekursif, dan bukti induksi pada formula; induksi dasar menjadi milik Buku 18, program rekursif tingkat lanjut menjadi milik cabang Ilmu Komputer, struktur formula proposisi menjadi milik Buku 07.
 TPL=latihan memakai asumsi lebih luas ~ memeriksa basis rekursif ~ menuliskan simpulan
 BAB=batas induksi biasa | hanya memakai satu kasus sebelumnya ~ contoh soal perlu dua kasus ~ membandingkan ~ menyimpulkan
 BAB=gagasan induksi kuat | memakai semua kasus sebelumnya ~ langkah dasar ganda ~ contoh bilangan ~ menyimpulkan

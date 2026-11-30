@@ -22,7 +22,8 @@
        "dari yang diketahui ke klaim",
        "contoh klaim kecil",
        "membaca bukti",
-       "latihan menuliskan bukti pendek"
+       "latihan menuliskan bukti pendek",
+       "memeriksa alasan tiap langkah"
       ]
      ],
      [
@@ -52,7 +53,8 @@
        "asumsi sementara",
        "contoh aksioma bilangan",
        "memakai asumsi",
-       "latihan menuliskan bukti pendek"
+       "latihan menuliskan bukti pendek",
+       "memeriksa alasan tiap langkah"
       ]
      ],
      [
@@ -82,7 +84,8 @@
        "maka",
        "oleh karena itu",
        "dengan demikian",
-       "latihan menuliskan bukti pendek"
+       "latihan menuliskan bukti pendek",
+       "memeriksa alasan tiap langkah"
       ]
      ],
      [
@@ -112,7 +115,8 @@
        "menyebut sifat bilangan",
        "contoh dua langkah",
        "memeriksa hasil",
-       "latihan menuliskan bukti pendek"
+       "latihan menuliskan bukti pendek",
+       "memeriksa alasan tiap langkah"
       ]
      ],
      [
@@ -142,7 +146,8 @@
        "menandai alasan",
        "memeriksa celah",
        "menilai",
-       "latihan menuliskan bukti pendek"
+       "latihan menuliskan bukti pendek",
+       "memeriksa alasan tiap langkah"
       ]
      ],
      [
@@ -172,7 +177,8 @@
        "soal sifat pembagian",
        "soal himpunan",
        "pembahasan",
-       "latihan menuliskan bukti pendek"
+       "latihan menuliskan bukti pendek",
+       "memeriksa alasan tiap langkah"
       ]
      ],
      [
@@ -204,7 +210,8 @@
        "contoh sederhana",
        "kapan dipakai",
        "menyimpulkan",
-       "latihan membuktikan langsung"
+       "latihan membuktikan langsung",
+       "memeriksa arah implikasi"
       ]
      ],
      [
@@ -234,7 +241,8 @@
        "contoh kelipatan tiga",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membuktikan langsung"
+       "latihan membuktikan langsung",
+       "memeriksa arah implikasi"
       ]
      ],
      [
@@ -264,7 +272,8 @@
        "setara dengan asal",
        "contoh bilangan",
        "memeriksa hasil",
-       "latihan membuktikan langsung"
+       "latihan membuktikan langsung",
+       "memeriksa arah implikasi"
       ]
      ],
      [
@@ -294,7 +303,8 @@
        "memeriksa hasil",
        "menyimpulkan",
        "menuliskan rapi",
-       "latihan membuktikan langsung"
+       "latihan membuktikan langsung",
+       "memeriksa arah implikasi"
       ]
      ],
      [
@@ -324,7 +334,8 @@
        "contoh bilangan bulat",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membuktikan langsung"
+       "latihan membuktikan langsung",
+       "memeriksa arah implikasi"
       ]
      ],
      [
@@ -354,7 +365,8 @@
        "mencari celah",
        "memperbaiki",
        "menyimpulkan",
-       "latihan membuktikan langsung"
+       "latihan membuktikan langsung",
+       "memeriksa arah implikasi"
       ]
      ],
      [
@@ -386,7 +398,8 @@
        "menurunkan kemustahilan",
        "contoh sederhana",
        "menyimpulkan",
-       "latihan mengandaikan negasi"
+       "latihan mengandaikan negasi",
+       "mencari pertentangan"
       ]
      ],
      [
@@ -416,7 +429,8 @@
        "menurunkan pertentangan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan mengandaikan negasi"
+       "latihan mengandaikan negasi",
+       "mencari pertentangan"
       ]
      ],
      [
@@ -446,7 +460,8 @@
        "contoh bilangan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan mengandaikan negasi"
+       "latihan mengandaikan negasi",
+       "mencari pertentangan"
       ]
      ],
      [
@@ -476,7 +491,8 @@
        "contoh soal",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan mengandaikan negasi"
+       "latihan mengandaikan negasi",
+       "mencari pertentangan"
       ]
      ],
      [
@@ -506,7 +522,8 @@
        "klaim tentang ketiadaan",
        "contoh dua kasus",
        "menyimpulkan",
-       "latihan mengandaikan negasi"
+       "latihan mengandaikan negasi",
+       "mencari pertentangan"
       ]
      ],
      [
@@ -536,7 +553,8 @@
        "kontraposisi",
        "kontradiksi",
        "memilih cara",
-       "latihan mengandaikan negasi"
+       "latihan mengandaikan negasi",
+       "mencari pertentangan"
       ]
      ],
      [
@@ -568,7 +586,8 @@
        "contoh bilangan prima",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan mencari contoh penyangkal"
+       "latihan mencari contoh penyangkal",
+       "memeriksa kelengkapan kasus"
       ]
      ],
      [
@@ -598,7 +617,8 @@
        "contoh kesalahan umum",
        "menilai",
        "menyimpulkan",
-       "latihan mencari contoh penyangkal"
+       "latihan mencari contoh penyangkal",
+       "memeriksa kelengkapan kasus"
       ]
      ],
      [
@@ -628,7 +648,8 @@
        "memeriksa hasil",
        "menyimpulkan",
        "menuliskan rapi",
-       "latihan mencari contoh penyangkal"
+       "latihan mencari contoh penyangkal",
+       "memeriksa kelengkapan kasus"
       ]
      ],
      [
@@ -658,7 +679,8 @@
        "contoh bilangan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan mencari contoh penyangkal"
+       "latihan mencari contoh penyangkal",
+       "memeriksa kelengkapan kasus"
       ]
      ],
      [
@@ -688,7 +710,8 @@
        "menilai kegunaan",
        "menyimpulkan",
        "mencatat perbedaan",
-       "latihan mencari contoh penyangkal"
+       "latihan mencari contoh penyangkal",
+       "memeriksa kelengkapan kasus"
       ]
      ],
      [
@@ -718,7 +741,8 @@
        "soal tanda",
        "soal sisa",
        "pembahasan",
-       "latihan mencari contoh penyangkal"
+       "latihan mencari contoh penyangkal",
+       "memeriksa kelengkapan kasus"
       ]
      ],
      [
@@ -750,7 +774,8 @@
        "domino sebagai gambaran",
        "kapan dipakai",
        "menyimpulkan",
-       "latihan menulis langkah dasar"
+       "latihan menulis langkah dasar",
+       "memeriksa langkah induksi"
       ]
      ],
      [
@@ -780,7 +805,8 @@
        "menutup dengan simpulan",
        "contoh bukti jadi",
        "memeriksa kerapian",
-       "latihan menulis langkah dasar"
+       "latihan menulis langkah dasar",
+       "memeriksa langkah induksi"
       ]
      ],
      [
@@ -810,7 +836,8 @@
        "memeriksa hasil",
        "menyimpulkan",
        "menuliskan rapi",
-       "latihan menulis langkah dasar"
+       "latihan menulis langkah dasar",
+       "memeriksa langkah induksi"
       ]
      ],
      [
@@ -840,7 +867,8 @@
        "memeriksa hasil",
        "menyimpulkan",
        "cara memperbaiki",
-       "latihan menulis langkah dasar"
+       "latihan menulis langkah dasar",
+       "memeriksa langkah induksi"
       ]
      ],
      [
@@ -870,7 +898,8 @@
        "contoh mulai dari tiga",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menulis langkah dasar"
+       "latihan menulis langkah dasar",
+       "memeriksa langkah induksi"
       ]
      ],
      [
@@ -900,7 +929,8 @@
        "mencari celah",
        "memberi saran",
        "menyimpulkan",
-       "latihan menulis langkah dasar"
+       "latihan menulis langkah dasar",
+       "memeriksa langkah induksi"
       ]
      ],
      [
@@ -932,7 +962,8 @@
        "contoh soal perlu dua kasus",
        "membandingkan",
        "menyimpulkan",
-       "latihan memakai asumsi lebih luas"
+       "latihan memakai asumsi lebih luas",
+       "memeriksa basis rekursif"
       ]
      ],
      [
@@ -962,7 +993,8 @@
        "memeriksa hasil",
        "menyimpulkan",
        "menuliskan rapi",
-       "latihan memakai asumsi lebih luas"
+       "latihan memakai asumsi lebih luas",
+       "memeriksa basis rekursif"
       ]
      ],
      [
@@ -992,7 +1024,8 @@
        "contoh faktorial",
        "membaca definisi",
        "memeriksa hasil",
-       "latihan memakai asumsi lebih luas"
+       "latihan memakai asumsi lebih luas",
+       "memeriksa basis rekursif"
       ]
      ],
      [
@@ -1022,7 +1055,8 @@
        "contoh faktorial",
        "menghitung nilai",
        "memeriksa hasil",
-       "latihan memakai asumsi lebih luas"
+       "latihan memakai asumsi lebih luas",
+       "memeriksa basis rekursif"
       ]
      ],
      [
@@ -1052,7 +1086,8 @@
        "asumsi terlalu lemah",
        "salah menutup bukti",
        "cara memperbaiki",
-       "latihan memakai asumsi lebih luas"
+       "latihan memakai asumsi lebih luas",
+       "memeriksa basis rekursif"
       ]
      ],
      [
@@ -1082,7 +1117,8 @@
        "contoh dua bukti",
        "menilai efisiensi",
        "menyimpulkan",
-       "latihan memakai asumsi lebih luas"
+       "latihan memakai asumsi lebih luas",
+       "memeriksa basis rekursif"
       ]
      ],
      [
@@ -1106,6 +1142,14 @@
       ]
      ]
     ]
+   ],
+   "batas": [
+    "bahasa penulisan matematis — definisi, teorema, lemma, bukti, dan cara menulis langkah formal; metode pembuktian menjadi milik Buku 15–17, induksi matematis menjadi milik Buku 18–19, dasar logika menjadi milik rumpun 01.",
+    "pembuktian langsung (hipotesis ke kesimpulan) dan pembuktian kontraposisi; pembuktian kontradiksi menjadi milik Buku 16, contoh berlawanan serta analisis kasus menjadi milik Buku 17, aturan logikanya menjadi milik rumpun 02.",
+    "pembuktian kontradiksi — asumsi penyangkal hingga benturan — beserta kesiapan negasi pernyataan sebagai prasyaratnya; negasi berkuantor menjadi milik Buku 10, pembuktian langsung menjadi milik Buku 15, konstruksi eksplisit menjadi milik Buku 17.",
+    "contoh berlawanan, pembuktian per kasus, dan konstruksi eksplisit; pembuktian kontradiksi menjadi milik Buku 16, bahasa penulisan bukti menjadi milik Buku 14, enumerasi setengah jalan ditegaskan keliru di buku ini.",
+    "induksi matematis — langkah dasar, langkah induksi, dan prinsip variabel sembarang; induksi kuat serta definisi rekursif menjadi milik Buku 19, pembagian-keterbagian hanya sebagai ilustrasi ringkas dengan teorinya menjadi milik cabang Teori Bilangan.",
+    "induksi kuat, definisi rekursif, dan bukti induksi pada formula; induksi dasar menjadi milik Buku 18, program rekursif tingkat lanjut menjadi milik cabang Ilmu Komputer, struktur formula proposisi menjadi milik Buku 07."
    ]
   }
  }

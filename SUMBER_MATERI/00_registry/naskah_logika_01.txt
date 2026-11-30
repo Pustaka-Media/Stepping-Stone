@@ -5,6 +5,7 @@ CABANG=Logika Matematika
 RUMPUN=01. Logika Proposisional
 
 BUKU=Pengantar Logika: Pernyataan, Argumen, dan Kebenaran
+BATAS=pengantar — pernyataan vs bukan pernyataan, argumen, serta kebenaran yang berbeda dari kevalidan; kata hubung menjadi milik Buku 03–04, tabel kebenaran menjadi milik Buku 05, falasi menjadi milik Buku 31.
 TPL=latihan menandai pernyataan ~ memeriksa argumen dengan contoh sendiri ~ menuliskan catatan belajar
 BAB=apa itu logika | asal kata logos ~ logika sebagai alat berpikir ~ logika formal dan informal ~ manfaat bagi pelajar
 BAB=pernyataan dan bukan pernyataan | kalimat berita yang dapat dinilai ~ pertanyaan bukan pernyataan ~ perintah dan harapan ~ kalimat terbuka
@@ -26,6 +27,7 @@ BAB=latihan campuran pernyataan dan argumen | soal menandai pernyataan ~ soal me
 BAB=kajian kasus debat sekolah | memilih mosi ~ memilah premis ~ menilai argumen lawan ~ menyimpulkan hasil
 
 BUKU=Proposisi dan Nilai Kebenaran
+BATAS=proposisi atomik dan majemuk beserta nilai kebenarannya; kata hubung rinci menjadi milik Buku 03–04, kalkulus proposisional menjadi milik Buku 05–06, logika predikat menjadi milik rumpun 02.
 TPL=latihan menilai kebenaran ~ memeriksa contoh dengan fakta ~ menuliskan alasan penilaian
 BAB=pengertian proposisi | kalimat yang bernilai benar atau salah ~ ciri proposisi ~ contoh dan bukan contoh ~ membedakan dengan kalimat terbuka
 BAB=proposisi atomik | satu klaim tunggal ~ tidak memuat kata hubung ~ contoh pernyataan fakta ~ menandai atom
@@ -47,6 +49,7 @@ BAB=kesalahan umum penetapan nilai | mengira pertanyaan punya nilai ~ mengabaika
 BAB=kajian kasus daftar klaim berita | memilih lima klaim ~ menilai kebenaran ~ mencatat alasan ~ menyusun laporan
 
 BUKU=Kata Hubung: Negasi, Konjungsi, dan Disjungsi
+BATAS=negasi, konjungsi, dan disjungsi beserta sifat dasarnya; implikasi serta biimplikasi menjadi milik Buku 04, ekuivalensi logis menjadi milik Buku 06, penerjemahan ke operasi himpunan menjadi milik Buku 23.
 TPL=latihan menerjemahkan kalimat ~ memeriksa hasil dengan tabel ~ menuliskan lambangnya
 BAB=kata hubung logika | fungsi penghubung ~ jenis utama ~ lambang masing-masing ~ contoh kalimat
 BAB=negasi | tanda bukan ~ membalik nilai ~ contoh sederhana ~ membaca negasi ganda
@@ -68,6 +71,7 @@ BAB=latihan campuran | soal menerjemahkan ~ soal tabel ~ soal negasi ~ pembahasa
 BAB=kajian kasus aturan pendaftaran | membaca syarat ~ menuliskan lambang ~ menguji pendaftar ~ menyimpulkan
 
 BUKU=Implikasi dan Biimplikasi
+BATAS=implikasi dan biimplikasi — konvers, invers, kontraposisi, hanya-jika, serta negasi implikasi menjadi p dan tidak q; aturan inferensi menjadi milik Buku 12, pola argumen keliru menjadi milik Buku 31, kuantor menjadi milik rumpun 02.
 TPL=latihan menuliskan lambang ~ memeriksa arah implikasi ~ mencatat kesimpulan
 BAB=implikasi dan arahnya | jika maka ~ anteseden dan konsekuen ~ arah tidak bolak-balik ~ contoh kalimat
 BAB=tabel kebenaran implikasi | salah hanya saat benar lalu salah ~ empat baris ~ contoh kasus ~ memeriksa hasil
@@ -89,6 +93,7 @@ BAB=soal cerita bersyarat | membaca aturan ~ menyusun implikasi ~ menilai kasus 
 BAB=kajian kasus jaminan produk | membaca syarat garansi ~ menuliskan implikasi ~ menguji klaim ~ menyimpulkan
 
 BUKU=Tabel Kebenaran dan Keterpenuhan
+BATAS=tabel kebenaran, tautologi, kontradiksi, kontinjensi, dan keterpenuhan; hukum ekuivalensi menjadi milik Buku 06, bentuk normal serta fungsi Boolean menjadi milik Buku 07, penilaian argumen menjadi milik Buku 32.
 TPL=latihan mengisi tabel ~ memeriksa jumlah baris ~ menuliskan kesimpulan
 BAB=kegunaan tabel kebenaran | memeriksa semua kemungkinan ~ jumlah baris ~ contoh satu atom ~ contoh dua atom
 BAB=tabel satu dan dua atom | dua baris ~ empat baris ~ urutan nilai ~ memeriksa hasil
@@ -110,6 +115,7 @@ BAB=soal cerita tabel kebenaran | membaca aturan ~ menyusun rumus ~ mengisi tabe
 BAB=kajian kasus pengaturan lampu | membaca aturan nyala ~ menyusun rumus ~ mengisi tabel ~ menyimpulkan
 
 BUKU=Ekuivalensi Logis dan Hukum De Morgan
+BATAS=hukum logika — asosiatif, komutatif, distributif, adsorpsi, dan De Morgan untuk proposisi; korespondensi dengan operasi himpunan dibahas pada Buku 22–23, bentuk normal menjadi milik Buku 07.
 TPL=latihan menyetarakan rumus ~ memeriksa tiap langkah ~ mencatat hukum yang dipakai
 BAB=pengertian ekuivalensi logis | dua rumus nilai sama ~ lambang ekuivalen ~ contoh sederhana ~ memeriksa
 BAB=hukum identitas dan dominasi | p atau salah sama p ~ p dan benar sama p ~ contoh ~ memeriksa
@@ -131,6 +137,7 @@ BAB=soal cerita syarat majemuk | membaca aturan ~ menyusun rumus ~ menyederhanak
 BAB=kajian kasus penyederhanaan aturan | membaca dua syarat ~ menyusun rumus ~ menyederhanakan ~ menilai hasil
 
 BUKU=Bentuk Normal dan Fungsi Boolean
+BATAS=bentuk normal konjungsi-disjungsi dan fungsi Boolean sebagai struktur kebenaran; SAT sebagai algoritma serta rangkaian gerbang menjadi milik cabang Ilmu Komputer, hukum logika dasar menjadi milik Buku 06, kombinatorika bit menjadi milik cabang Matematika Diskrit.
 TPL=latihan menyusun bentuk normal ~ memeriksa tabel keluaran ~ menuliskan fungsi akhir
 BAB=literal dan suku | literal sebagai atom atau negasinya ~ suku konjungsi ~ suku disjungsi ~ contoh
 BAB=bentuk normal disjungtif | gabungan suku konjungsi ~ contoh dua suku ~ membaca bentuk ~ memeriksa

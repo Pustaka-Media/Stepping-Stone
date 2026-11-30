@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 14</h2>
 
+<p><strong>Batas Cakupan:</strong> bahasa penulisan matematis — definisi, teorema, lemma, bukti, dan cara menulis langkah formal; metode pembuktian menjadi milik Buku 15–17, induksi matematis menjadi milik Buku 18–19, dasar logika menjadi milik rumpun 01.</p>
+
 <details>
 <summary><h2>Bab 1: Apa itu bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bukti sebagai argumen sahih sampai latihan menuliskan bukti pendek, dengan penekanan pada dari yang diketahui ke klaim.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bukti sebagai argumen sahih sampai memeriksa alasan tiap langkah, dengan penekanan pada dari yang diketahui ke klaim.</p>
 
 <details>
 <summary><h3>A. Bukti sebagai argumen sahih</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan bukti pendek</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan tiap langkah</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Aksioma dan asumsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aksioma sebagai titik mula sampai latihan menuliskan bukti pendek, dengan penekanan pada asumsi sementara.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aksioma sebagai titik mula sampai memeriksa alasan tiap langkah, dengan penekanan pada asumsi sementara.</p>
 
 <details>
 <summary><h3>A. Aksioma sebagai titik mula</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan bukti pendek</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan tiap langkah</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Kata sambung dalam bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari andaikan sampai latihan menuliskan bukti pendek, dengan penekanan pada maka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari andaikan sampai memeriksa alasan tiap langkah, dengan penekanan pada maka.</p>
 
 <details>
 <summary><h3>A. Andaikan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan bukti pendek</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan tiap langkah</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Menjelaskan alasan tiap langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyebut definisi yang dipakai sampai latihan menuliskan bukti pendek, dengan penekanan pada menyebut sifat bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyebut definisi yang dipakai sampai memeriksa alasan tiap langkah, dengan penekanan pada menyebut sifat bilangan.</p>
 
 <details>
 <summary><h3>A. Menyebut definisi yang dipakai</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan bukti pendek</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan tiap langkah</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Membaca bukti orang lain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menandai klaim sampai latihan menuliskan bukti pendek, dengan penekanan pada menandai alasan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menandai klaim sampai memeriksa alasan tiap langkah, dengan penekanan pada menandai alasan.</p>
 
 <details>
 <summary><h3>A. Menandai klaim</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan bukti pendek</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan tiap langkah</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan menulis bukti pendek</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal penjumlahan bilangan sampai latihan menuliskan bukti pendek, dengan penekanan pada soal sifat pembagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal penjumlahan bilangan sampai memeriksa alasan tiap langkah, dengan penekanan pada soal sifat pembagian.</p>
 
 <details>
 <summary><h3>A. Soal penjumlahan bilangan</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan bukti pendek</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan tiap langkah</h3></summary>
 
 </details>
 

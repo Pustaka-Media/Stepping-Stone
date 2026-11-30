@@ -5,6 +5,7 @@ CABANG=Logika Matematika
 RUMPUN=04. Teori Himpunan
 
 BUKU=Teori Himpunan: Definisi dan Notasi
+BATAS=definisi, notasi, dan cara menyatakan himpunan (penulisan eksplisit serta set-builder); diagram Venn menjadi milik Buku 21, operasi menjadi milik Buku 22–23, relasi antar-himpunan menjadi milik rumpun 05.
 TPL=latihan menuliskan himpunan ~ memeriksa keanggotaan ~ mencatat notasi yang dipakai
 BAB=gagasan himpunan | kumpulan objek yang jelas ~ contoh himpunan benda ~ contoh himpunan bilangan ~ manfaat himpunan
 BAB=cara menyatakan himpunan | mendaftar anggota ~ menuliskan aturan pembentuk ~ menuliskan sifat anggota ~ contoh tiga cara
@@ -26,6 +27,7 @@ BAB=soal cerita himpunan | membaca data ~ menuliskan himpunan ~ menentukan anggo
 BAB=kajian kasus data kelas | mendata siswa ~ menyusun himpunan ~ memeriksa anggota ~ menyimpulkan
 
 BUKU=Diagram Venn dan Penalaran Visual
+BATAS=diagram Venn sebagai alat representasi dan penalaran visual; notasi himpunan menjadi milik Buku 20, pembuktian identitas secara formal menjadi milik Buku 23, peluang berbasis Venn menjadi milik cabang Probabilitas.
 TPL=latihan menggambar diagram ~ memeriksa angka tiap daerah ~ mencatat total
 BAB=kegunaan diagram Venn | menggambarkan himpunan ~ membandingkan daerah ~ contoh satu himpunan ~ membaca diagram
 BAB=diagram satu dan dua himpunan | satu lingkaran ~ dua lingkaran berpotongan ~ daerah irisan ~ memeriksa gambar
@@ -47,6 +49,7 @@ BAB=soal cerita angket kelas | membaca angket ~ menggambar diagram ~ menghitung 
 BAB=kajian kasus pendataan ekstrakurikuler | mendata pilihan siswa ~ menggambar diagram ~ menghitung siswa ~ menyimpulkan
 
 BUKU=Operasi Himpunan
+BATAS=operasi gabungan, irisan, selisih, dan komplemen beserta cara menghitungnya; hukum serta identitas operasi menjadi milik Buku 23, representasi visualnya menjadi milik Buku 21, hukum logika proposisional setara menjadi milik Buku 06.
 TPL=latihan mengerjakan operasi ~ memeriksa dengan diagram ~ menuliskan hasilnya
 BAB=irisan himpunan | anggota bersama ~ lambang irisan ~ contoh dua himpunan ~ memeriksa hasil
 BAB=gabungan himpunan | semua anggota kedua himpunan ~ lambang gabungan ~ contoh dua himpunan ~ memeriksa hasil
@@ -68,6 +71,7 @@ BAB=soal cerita dua kelompok | membaca data ~ menyusun operasi ~ menghitung angg
 BAB=kajian kasus pembagian tugas panitia | membaca pembagian tugas ~ menyusun himpunan ~ menghitung irisan ~ menyimpulkan
 
 BUKU=Hukum dan Identitas Himpunan
+BATAS=hukum De Morgan himpunan, identitas, adsorpsi, serta pembuktian identitas; operasi dasar menjadi milik Buku 22, ekuivalensi logis proposisi menjadi milik Buku 06, korespondensi logika-himpunan dibahas pada buku ini.
 TPL=latihan membuktikan identitas ~ memeriksa dua arah anggota ~ mencatat hukum yang dipakai
 BAB=hukum identitas himpunan | gabungan dengan kosong ~ irisan dengan semesta ~ contoh ~ memeriksa hasil
 BAB=hukum idempoten | irisan dengan dirinya ~ gabungan dengan dirinya ~ contoh ~ memeriksa hasil
@@ -89,6 +93,7 @@ BAB=soal cerita penyederhanaan syarat | membaca syarat berlapis ~ menyusun ekspr
 BAB=kajian kasus penyaringan data siswa | membaca kriteria ~ menyusun ekspresi himpunan ~ menyederhanakan ~ menyimpulkan
 
 BUKU=Pasangan Kartesian, Himpunan Kuasa, dan Kardinalitas
+BATAS=pasangan kartesian, himpunan kuasa, dan kardinalitas termasuk pengantar himpunan tak hingga; operasi himpunan menjadi milik Buku 22–23, fungsi sebagai relasi kartesian menjadi milik Buku 29–30, teori kardinalitas lanjut menjadi milik jenjang S2.
 TPL=latihan mendaftar anggota ~ memeriksa jumlah anggota ~ mencatat pola hitungan
 BAB=pasangan berurutan | urutan penting ~ lambang kurung ~ contoh koordinat ~ membedakan dengan himpunan
 BAB=perkalian Kartesian dua himpunan | semua pasangan ~ contoh dua himpunan kecil ~ menghitung jumlah ~ memeriksa hasil
@@ -110,6 +115,7 @@ BAB=soal cerita pilihan menu | membaca daftar menu ~ menyusun perkalian Kartesia
 BAB=kajian kasus kombinasi seragam sekolah | membaca pilihan atasan dan bawahan ~ menyusun pasangan ~ menghitung kemungkinan ~ menyimpulkan
 
 BUKU=Partisi Himpunan
+BATAS=pembagian partisi himpunan — bagian-bagian yang saling lepas beserta penutupannya; prinsip inklusi-eksklusi beserta rumus serta pembuktian umumnya menjadi milik cabang Matematika Diskrit Buku 09, perhitungan peluang kombinatorial menjadi milik cabang Probabilitas Buku 03, kelas ekuivalen dari relasi menjadi milik Buku 28, kombinatorika lanjut menjadi milik cabang Matematika Diskrit.
 TPL=latihan memeriksa syarat partisi ~ mencatat bagian yang terbentuk ~ memeriksa kelengkapan
 BAB=gagasan partisi | membagi menjadi bagian ~ bagian tak kosong ~ bagian saling lepas ~ menutup semua anggota
 BAB=partisi dua bagian | contoh siswa laki dan perempuan ~ memeriksa syarat ~ menyusun partisi ~ menyimpulkan

@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 33</h2>
 
+<p><strong>Batas Cakupan:</strong> karakteristik penalaran deduktif dan induktif — kekuatan, batas, serta bentuk hasilnya; metode pembuktian matematis menjadi milik rumpun 03, penalaran ilmiah terapan menjadi milik Buku 34, penalaran berbasis peluang menjadi milik cabang Probabilitas.</p>
+
 <details>
 <summary><h2>Bab 1: Dua jalur penalaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari umum ke khusus sampai latihan membedakan jalur, dengan penekanan pada dari khusus ke umum.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari umum ke khusus sampai menilai kekuatan dugaan, dengan penekanan pada dari khusus ke umum.</p>
 
 <details>
 <summary><h3>A. Dari umum ke khusus</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan membedakan jalur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai kekuatan dugaan</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Generalisasi induktif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari sampel ke populasi sampai latihan membedakan jalur, dengan penekanan pada contoh survei kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari sampel ke populasi sampai menilai kekuatan dugaan, dengan penekanan pada contoh survei kecil.</p>
 
 <details>
 <summary><h3>A. Dari sampel ke populasi</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan membedakan jalur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai kekuatan dugaan</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Kekuatan bukti induktif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah kasus sampai latihan membedakan jalur, dengan penekanan pada keragaman kasus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah kasus sampai menilai kekuatan dugaan, dengan penekanan pada keragaman kasus.</p>
 
 <details>
 <summary><h3>A. Jumlah kasus</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan membedakan jalur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai kekuatan dugaan</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Penalaran dalam sains</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hipotesis dan data sampai latihan membedakan jalur, dengan penekanan pada contoh percobaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari hipotesis dan data sampai menilai kekuatan dugaan, dengan penekanan pada contoh percobaan.</p>
 
 <details>
 <summary><h3>A. Hipotesis dan data</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan membedakan jalur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai kekuatan dugaan</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum memilih jalur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memakai induktif untuk kepastian sampai latihan membedakan jalur, dengan penekanan pada memakai deduktif pada data kasar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memakai induktif untuk kepastian sampai menilai kekuatan dugaan, dengan penekanan pada memakai deduktif pada data kasar.</p>
 
 <details>
 <summary><h3>A. Memakai induktif untuk kepastian</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan membedakan jalur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai kekuatan dugaan</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menyusun argumen dua jalur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih jalur tepat sampai latihan membedakan jalur, dengan penekanan pada menuliskan langkah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih jalur tepat sampai menilai kekuatan dugaan, dengan penekanan pada menuliskan langkah.</p>
 
 <details>
 <summary><h3>A. Memilih jalur tepat</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan membedakan jalur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai kekuatan dugaan</h3></summary>
 
 </details>
 

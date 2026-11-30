@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 04</h2>
 
+<p><strong>Batas Cakupan:</strong> implikasi dan biimplikasi — konvers, invers, kontraposisi, hanya-jika, serta negasi implikasi menjadi p dan tidak q; aturan inferensi menjadi milik Buku 12, pola argumen keliru menjadi milik Buku 31, kuantor menjadi milik rumpun 02.</p>
+
 <details>
 <summary><h2>Bab 1: Implikasi dan arahnya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jika maka sampai latihan menuliskan lambang, dengan penekanan pada anteseden dan konsekuen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jika maka sampai memeriksa arah implikasi, dengan penekanan pada anteseden dan konsekuen.</p>
 
 <details>
 <summary><h3>A. Jika maka</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan lambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Konvers invers dan kontraposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari konvers membalik arah sampai latihan menuliskan lambang, dengan penekanan pada invers menegasikan kedua.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari konvers membalik arah sampai memeriksa arah implikasi, dengan penekanan pada invers menegasikan kedua.</p>
 
 <details>
 <summary><h3>A. Konvers membalik arah</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan lambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Tabel kebenaran biimplikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari empat baris sampai latihan menuliskan lambang, dengan penekanan pada pola sama nilai.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari empat baris sampai memeriksa arah implikasi, dengan penekanan pada pola sama nilai.</p>
 
 <details>
 <summary><h3>A. Empat baris</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan lambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Negasi implikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bukan dari jika maka sampai latihan menuliskan lambang, dengan penekanan pada setara p dan bukan q.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bukan dari jika maka sampai memeriksa arah implikasi, dengan penekanan pada setara p dan bukan q.</p>
 
 <details>
 <summary><h3>A. Bukan dari jika maka</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan lambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Mengubah kalimat menjadi implikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menemukan syarat sampai latihan menuliskan lambang, dengan penekanan pada menentukan arah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menemukan syarat sampai memeriksa arah implikasi, dengan penekanan pada menentukan arah.</p>
 
 <details>
 <summary><h3>A. Menemukan syarat</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan lambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan tabel implikasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal empat baris sampai latihan menuliskan lambang, dengan penekanan pada soal biimplikasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal empat baris sampai memeriksa arah implikasi, dengan penekanan pada soal biimplikasi.</p>
 
 <details>
 <summary><h3>A. Soal empat baris</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan lambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 

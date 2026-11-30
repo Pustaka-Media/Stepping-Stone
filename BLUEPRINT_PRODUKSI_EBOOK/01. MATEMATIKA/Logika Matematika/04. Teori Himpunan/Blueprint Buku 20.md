@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 20</h2>
 
+<p><strong>Batas Cakupan:</strong> definisi, notasi, dan cara menyatakan himpunan (penulisan eksplisit serta set-builder); diagram Venn menjadi milik Buku 21, operasi menjadi milik Buku 22–23, relasi antar-himpunan menjadi milik rumpun 05.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kumpulan objek yang jelas sampai latihan menuliskan himpunan, dengan penekanan pada contoh himpunan benda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kumpulan objek yang jelas sampai memeriksa keanggotaan, dengan penekanan pada contoh himpunan benda.</p>
 
 <details>
 <summary><h3>A. Kumpulan objek yang jelas</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan himpunan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa keanggotaan</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Himpunan berhingga dan tak berhingga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah anggota terbatas sampai latihan menuliskan himpunan, dengan penekanan pada jumlah anggota tak terbatas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah anggota terbatas sampai memeriksa keanggotaan, dengan penekanan pada jumlah anggota tak terbatas.</p>
 
 <details>
 <summary><h3>A. Jumlah anggota terbatas</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan himpunan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa keanggotaan</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Himpunan bagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari definisi himpunan bagian sampai latihan menuliskan himpunan, dengan penekanan pada menyebut setiap anggota.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari definisi himpunan bagian sampai memeriksa keanggotaan, dengan penekanan pada menyebut setiap anggota.</p>
 
 <details>
 <summary><h3>A. Definisi himpunan bagian</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan himpunan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa keanggotaan</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Himpunan bagian dari himpunan kosong</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kosong termasuk semua himpunan sampai latihan menuliskan himpunan, dengan penekanan pada contoh penulisan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kosong termasuk semua himpunan sampai memeriksa keanggotaan, dengan penekanan pada contoh penulisan.</p>
 
 <details>
 <summary><h3>A. Kosong termasuk semua himpunan</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan himpunan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa keanggotaan</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Interval sebagai himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari interval tertutup sampai latihan menuliskan himpunan, dengan penekanan pada interval terbuka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari interval tertutup sampai memeriksa keanggotaan, dengan penekanan pada interval terbuka.</p>
 
 <details>
 <summary><h3>A. Interval tertutup</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan himpunan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa keanggotaan</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Himpunan dalam kehidupan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kelompok siswa sampai latihan menuliskan himpunan, dengan penekanan pada kumpulan buku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kelompok siswa sampai memeriksa keanggotaan, dengan penekanan pada kumpulan buku.</p>
 
 <details>
 <summary><h3>A. Kelompok siswa</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menuliskan himpunan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa keanggotaan</h3></summary>
 
 </details>
 

@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 17</h2>
 
+<p><strong>Batas Cakupan:</strong> contoh berlawanan, pembuktian per kasus, dan konstruksi eksplisit; pembuktian kontradiksi menjadi milik Buku 16, bahasa penulisan bukti menjadi milik Buku 14, enumerasi setengah jalan ditegaskan keliru di buku ini.</p>
+
 <details>
 <summary><h2>Bab 1: Contoh berlawanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari satu contoh cukup menyangkal sampai latihan mencari contoh penyangkal, dengan penekanan pada contoh bilangan prima.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari satu contoh cukup menyangkal sampai memeriksa kelengkapan kasus, dengan penekanan pada contoh bilangan prima.</p>
 
 <details>
 <summary><h3>A. Satu contoh cukup menyangkal</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan mencari contoh penyangkal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa kelengkapan kasus</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Batas contoh berlawanan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tidak membuktikan kebenaran sampai latihan mencari contoh penyangkal, dengan penekanan pada contoh kesalahan umum.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari tidak membuktikan kebenaran sampai memeriksa kelengkapan kasus, dengan penekanan pada contoh kesalahan umum.</p>
 
 <details>
 <summary><h3>A. Tidak membuktikan kebenaran</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan mencari contoh penyangkal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa kelengkapan kasus</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Analisis kasus tiga kemungkinan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh sisa pembagian tiga sampai latihan mencari contoh penyangkal, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh sisa pembagian tiga sampai memeriksa kelengkapan kasus, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Contoh sisa pembagian tiga</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan mencari contoh penyangkal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa kelengkapan kasus</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Pembuktian konstruktif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menunjukkan objek yang ada sampai latihan mencari contoh penyangkal, dengan penekanan pada contoh bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menunjukkan objek yang ada sampai memeriksa kelengkapan kasus, dengan penekanan pada contoh bilangan.</p>
 
 <details>
 <summary><h3>A. Menunjukkan objek yang ada</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan mencari contoh penyangkal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa kelengkapan kasus</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Membedakan konstruktif dan tak konstruktif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua gaya sampai latihan mencari contoh penyangkal, dengan penekanan pada menilai kegunaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua gaya sampai memeriksa kelengkapan kasus, dengan penekanan pada menilai kegunaan.</p>
 
 <details>
 <summary><h3>A. Contoh dua gaya</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan mencari contoh penyangkal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa kelengkapan kasus</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan analisis kasus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal paritas sampai latihan mencari contoh penyangkal, dengan penekanan pada soal tanda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal paritas sampai memeriksa kelengkapan kasus, dengan penekanan pada soal tanda.</p>
 
 <details>
 <summary><h3>A. Soal paritas</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan mencari contoh penyangkal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa kelengkapan kasus</h3></summary>
 
 </details>
 

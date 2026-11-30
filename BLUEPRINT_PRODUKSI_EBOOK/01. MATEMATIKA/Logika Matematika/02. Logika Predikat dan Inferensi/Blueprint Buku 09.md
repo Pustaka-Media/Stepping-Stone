@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 09</h2>
 
+<p><strong>Batas Cakupan:</strong> kuantor universal dan eksistensial beserta pembacaan kalimat berkuantor; kuantor bersarang serta negasinya menjadi milik Buku 10, terjemahan bahasa alami menjadi milik Buku 11, dasar negasi definisi kalkulus dipakai oleh cabang Calculus Buku 03.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan kuantor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyatakan semua sampai latihan membaca lambang kuantor, dengan penekanan pada menyatakan ada.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyatakan semua sampai memeriksa contoh dan penyangkal, dengan penekanan pada menyatakan ada.</p>
 
 <details>
 <summary><h3>A. Menyatakan semua</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan membaca lambang kuantor</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dan penyangkal</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Semesta pembicaraan kuantor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari domain menentukan nilai sampai latihan membaca lambang kuantor, dengan penekanan pada domain sempit.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari domain menentukan nilai sampai memeriksa contoh dan penyangkal, dengan penekanan pada domain sempit.</p>
 
 <details>
 <summary><h3>A. Domain menentukan nilai</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan membaca lambang kuantor</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dan penyangkal</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Negasi kuantor universal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bukan untuk setiap sampai latihan membaca lambang kuantor, dengan penekanan pada setara ada yang tidak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bukan untuk setiap sampai memeriksa contoh dan penyangkal, dengan penekanan pada setara ada yang tidak.</p>
 
 <details>
 <summary><h3>A. Bukan untuk setiap</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan membaca lambang kuantor</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dan penyangkal</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Menerjemahkan kalimat sehari-hari</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menemukan kata setiap sampai latihan membaca lambang kuantor, dengan penekanan pada menemukan kata ada.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menemukan kata setiap sampai memeriksa contoh dan penyangkal, dengan penekanan pada menemukan kata ada.</p>
 
 <details>
 <summary><h3>A. Menemukan kata setiap</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan membaca lambang kuantor</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dan penyangkal</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum kuantor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membalik negasi sampai latihan membaca lambang kuantor, dengan penekanan pada menukar urutan kuantor.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membalik negasi sampai memeriksa contoh dan penyangkal, dengan penekanan pada menukar urutan kuantor.</p>
 
 <details>
 <summary><h3>A. Membalik negasi</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan membaca lambang kuantor</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dan penyangkal</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Kuantor pada dua tempat berpasangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari setiap pasangan sampai latihan membaca lambang kuantor, dengan penekanan pada contoh relasi lebih besar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari setiap pasangan sampai memeriksa contoh dan penyangkal, dengan penekanan pada contoh relasi lebih besar.</p>
 
 <details>
 <summary><h3>A. Setiap pasangan</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan membaca lambang kuantor</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dan penyangkal</h3></summary>
 
 </details>
 

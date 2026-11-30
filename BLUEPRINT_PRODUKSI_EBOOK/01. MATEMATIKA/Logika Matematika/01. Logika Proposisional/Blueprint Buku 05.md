@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 05</h2>
 
+<p><strong>Batas Cakupan:</strong> tabel kebenaran, tautologi, kontradiksi, kontinjensi, dan keterpenuhan; hukum ekuivalensi menjadi milik Buku 06, bentuk normal serta fungsi Boolean menjadi milik Buku 07, penilaian argumen menjadi milik Buku 32.</p>
+
 <details>
 <summary><h2>Bab 1: Kegunaan tabel kebenaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memeriksa semua kemungkinan sampai latihan mengisi tabel, dengan penekanan pada jumlah baris.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memeriksa semua kemungkinan sampai memeriksa jumlah baris, dengan penekanan pada jumlah baris.</p>
 
 <details>
 <summary><h3>A. Memeriksa semua kemungkinan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan mengisi tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah baris</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Membangun tabel bertahap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom bantu sampai latihan mengisi tabel, dengan penekanan pada mengisi bagian dalam.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kolom bantu sampai memeriksa jumlah baris, dengan penekanan pada mengisi bagian dalam.</p>
 
 <details>
 <summary><h3>A. Kolom bantu</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan mengisi tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah baris</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Kontradiksi lewat tabel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari semua baris salah sampai latihan mengisi tabel, dengan penekanan pada contoh rumus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari semua baris salah sampai memeriksa jumlah baris, dengan penekanan pada contoh rumus.</p>
 
 <details>
 <summary><h3>A. Semua baris salah</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan mengisi tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah baris</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Konsistensi kumpulan rumus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari baris yang memenuhi semua sampai latihan mengisi tabel, dengan penekanan pada contoh dua rumus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencari baris yang memenuhi semua sampai memeriksa jumlah baris, dengan penekanan pada contoh dua rumus.</p>
 
 <details>
 <summary><h3>A. Mencari baris yang memenuhi semua</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan mengisi tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah baris</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Tabel untuk tiga hubung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh campuran sampai latihan mengisi tabel, dengan penekanan pada kolom bantu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh campuran sampai memeriksa jumlah baris, dengan penekanan pada kolom bantu.</p>
 
 <details>
 <summary><h3>A. Contoh campuran</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan mengisi tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah baris</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan tabel campuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua atom sampai latihan mengisi tabel, dengan penekanan pada soal tiga atom.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua atom sampai memeriksa jumlah baris, dengan penekanan pada soal tiga atom.</p>
 
 <details>
 <summary><h3>A. Soal dua atom</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan mengisi tabel</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah baris</h3></summary>
 
 </details>
 

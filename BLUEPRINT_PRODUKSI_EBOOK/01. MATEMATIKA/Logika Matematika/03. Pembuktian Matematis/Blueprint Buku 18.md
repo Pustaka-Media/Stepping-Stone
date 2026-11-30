@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 18</h2>
 
+<p><strong>Batas Cakupan:</strong> induksi matematis — langkah dasar, langkah induksi, dan prinsip variabel sembarang; induksi kuat serta definisi rekursif menjadi milik Buku 19, pembagian-keterbagian hanya sebagai ilustrasi ringkas dengan teorinya menjadi milik cabang Teori Bilangan.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan induksi matematis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari satu ke berikutnya sampai latihan menulis langkah dasar, dengan penekanan pada domino sebagai gambaran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari satu ke berikutnya sampai memeriksa langkah induksi, dengan penekanan pada domino sebagai gambaran.</p>
 
 <details>
 <summary><h3>A. Dari satu ke berikutnya</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa langkah induksi</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Menuliskan bukti induksi lengkap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua langkah wajib sampai latihan menulis langkah dasar, dengan penekanan pada menutup dengan simpulan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua langkah wajib sampai memeriksa langkah induksi, dengan penekanan pada menutup dengan simpulan.</p>
 
 <details>
 <summary><h3>A. Dua langkah wajib</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa langkah induksi</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Induksi pada pertidaksamaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua pangkat n sampai latihan menulis langkah dasar, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua pangkat n sampai memeriksa langkah induksi, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Contoh dua pangkat n</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa langkah induksi</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kesalahan melewatkan langkah dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh klaim salah sampai latihan menulis langkah dasar, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh klaim salah sampai memeriksa langkah induksi, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Contoh klaim salah</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa langkah induksi</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Induksi mulai dari bilangan selain satu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari langkah dasar di kasus lain sampai latihan menulis langkah dasar, dengan penekanan pada contoh mulai dari tiga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langkah dasar di kasus lain sampai memeriksa langkah induksi, dengan penekanan pada contoh mulai dari tiga.</p>
 
 <details>
 <summary><h3>A. Langkah dasar di kasus lain</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa langkah induksi</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Memeriksa bukti induksi teman</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menandai dua langkah sampai latihan menulis langkah dasar, dengan penekanan pada mencari celah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menandai dua langkah sampai memeriksa langkah induksi, dengan penekanan pada mencari celah.</p>
 
 <details>
 <summary><h3>A. Menandai dua langkah</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menulis langkah dasar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa langkah induksi</h3></summary>
 
 </details>
 

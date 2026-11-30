@@ -22,7 +22,8 @@
        "kesulitan argumen umum",
        "contoh dua kalimat",
        "perlunya predikat",
-       "latihan menilai predikat"
+       "latihan menilai predikat",
+       "memeriksa contoh pada domain"
       ]
      ],
      [
@@ -52,7 +53,8 @@
        "memilih domain sempit",
        "pengaruh domain pada nilai",
        "contoh bilangan asli",
-       "latihan menilai predikat"
+       "latihan menilai predikat",
+       "memeriksa contoh pada domain"
       ]
      ],
      [
@@ -82,7 +84,8 @@
        "huruf predikat",
        "contoh atom benar",
        "contoh atom salah",
-       "latihan menilai predikat"
+       "latihan menilai predikat",
+       "memeriksa contoh pada domain"
       ]
      ],
      [
@@ -112,7 +115,8 @@
        "kakak dari",
        "contoh silsilah",
        "menilai pasangan",
-       "latihan menilai predikat"
+       "latihan menilai predikat",
+       "memeriksa contoh pada domain"
       ]
      ],
      [
@@ -142,7 +146,8 @@
        "salah memilih domain",
        "tertukar tempat argumen",
        "cara memperbaiki",
-       "latihan menilai predikat"
+       "latihan menilai predikat",
+       "memeriksa contoh pada domain"
       ]
      ],
      [
@@ -172,7 +177,8 @@
        "contoh uji bilangan",
        "memeriksa keluaran",
        "menilai kegunaan",
-       "latihan menilai predikat"
+       "latihan menilai predikat",
+       "memeriksa contoh pada domain"
       ]
      ],
      [
@@ -204,7 +210,8 @@
        "menyatakan ada",
        "lambang masing-masing",
        "contoh kalimat",
-       "latihan membaca lambang kuantor"
+       "latihan membaca lambang kuantor",
+       "memeriksa contoh dan penyangkal"
       ]
      ],
      [
@@ -234,7 +241,8 @@
        "domain sempit",
        "domain luas",
        "contoh dua domain",
-       "latihan membaca lambang kuantor"
+       "latihan membaca lambang kuantor",
+       "memeriksa contoh dan penyangkal"
       ]
      ],
      [
@@ -264,7 +272,8 @@
        "setara ada yang tidak",
        "contoh kalimat",
        "memeriksa hasil",
-       "latihan membaca lambang kuantor"
+       "latihan membaca lambang kuantor",
+       "memeriksa contoh dan penyangkal"
       ]
      ],
      [
@@ -294,7 +303,8 @@
        "menemukan kata ada",
        "menuliskan lambang",
        "memeriksa hasil",
-       "latihan membaca lambang kuantor"
+       "latihan membaca lambang kuantor",
+       "memeriksa contoh dan penyangkal"
       ]
      ],
      [
@@ -324,7 +334,8 @@
        "menukar urutan kuantor",
        "lupa domain",
        "cara memperbaiki",
-       "latihan membaca lambang kuantor"
+       "latihan membaca lambang kuantor",
+       "memeriksa contoh dan penyangkal"
       ]
      ],
      [
@@ -354,7 +365,8 @@
        "contoh relasi lebih besar",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membaca lambang kuantor"
+       "latihan membaca lambang kuantor",
+       "memeriksa contoh dan penyangkal"
       ]
      ],
      [
@@ -386,7 +398,8 @@
        "membaca dari luar",
        "contoh setiap ada",
        "contoh ada setiap",
-       "latihan menegasikan dari luar"
+       "latihan menegasikan dari luar",
+       "memeriksa urutan kuantor"
       ]
      ],
      [
@@ -416,7 +429,8 @@
        "contoh dua bilangan",
        "memeriksa kebenaran",
        "menyimpulkan",
-       "latihan menegasikan dari luar"
+       "latihan menegasikan dari luar",
+       "memeriksa urutan kuantor"
       ]
      ],
      [
@@ -446,7 +460,8 @@
        "contoh dua kuantor",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menegasikan dari luar"
+       "latihan menegasikan dari luar",
+       "memeriksa urutan kuantor"
       ]
      ],
      [
@@ -476,7 +491,8 @@
        "contoh bilangan prima",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menegasikan dari luar"
+       "latihan menegasikan dari luar",
+       "memeriksa urutan kuantor"
       ]
      ],
      [
@@ -506,7 +522,8 @@
        "menandai syarat dalam",
        "memeriksa contoh",
        "menyimpulkan",
-       "latihan menegasikan dari luar"
+       "latihan menegasikan dari luar",
+       "memeriksa urutan kuantor"
       ]
      ],
      [
@@ -536,7 +553,8 @@
        "penyangkal untuk universal",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menegasikan dari luar"
+       "latihan menegasikan dari luar",
+       "memeriksa urutan kuantor"
       ]
      ],
      [
@@ -568,7 +586,8 @@
        "menandai sifat",
        "menandai hubungan",
        "menyusun lambang",
-       "latihan menerjemahkan kalimat"
+       "latihan menerjemahkan kalimat",
+       "memeriksa domain yang dipakai"
       ]
      ],
      [
@@ -598,7 +617,8 @@
        "contoh kalimat berita",
        "menuliskan lambang",
        "memeriksa hasil",
-       "latihan menerjemahkan kalimat"
+       "latihan menerjemahkan kalimat",
+       "memeriksa domain yang dipakai"
       ]
      ],
      [
@@ -628,7 +648,8 @@
        "contoh kalimat",
        "menuliskan lambang",
        "memeriksa hasil",
-       "latihan menerjemahkan kalimat"
+       "latihan menerjemahkan kalimat",
+       "memeriksa domain yang dipakai"
       ]
      ],
      [
@@ -658,7 +679,8 @@
        "paling besar",
        "contoh bilangan",
        "menuliskan lambang",
-       "memeriksa hasil"
+       "memeriksa hasil",
+       "memeriksa domain yang dipakai"
       ]
      ],
      [
@@ -688,7 +710,8 @@
        "menyeragamkan domain",
        "menuliskan lambang",
        "memeriksa hasil",
-       "latihan menerjemahkan kalimat"
+       "latihan menerjemahkan kalimat",
+       "memeriksa domain yang dipakai"
       ]
      ],
      [
@@ -718,7 +741,8 @@
        "soal dua kuantor",
        "soal paragraf",
        "pembahasan",
-       "latihan menerjemahkan kalimat"
+       "latihan menerjemahkan kalimat",
+       "memeriksa domain yang dipakai"
       ]
      ],
      [
@@ -750,7 +774,8 @@
        "bentuk baku argumen",
        "lambang turunan",
        "contoh singkat",
-       "latihan memilih aturan"
+       "latihan memilih aturan",
+       "memeriksa sah tidaknya langkah"
       ]
      ],
      [
@@ -780,7 +805,8 @@
        "menyimpulkan ujung ke ujung",
        "contoh tiga langkah",
        "memeriksa hasil",
-       "latihan memilih aturan"
+       "latihan memilih aturan",
+       "memeriksa sah tidaknya langkah"
       ]
      ],
      [
@@ -810,7 +836,8 @@
        "contoh kalimat",
        "memeriksa hasil",
        "kegunaan",
-       "latihan memilih aturan"
+       "latihan memilih aturan",
+       "memeriksa sah tidaknya langkah"
       ]
      ],
      [
@@ -840,7 +867,8 @@
        "memeriksa dengan tabel",
        "menyimpulkan",
        "cara menghindari",
-       "latihan memilih aturan"
+       "latihan memilih aturan",
+       "memeriksa sah tidaknya langkah"
       ]
      ],
      [
@@ -870,7 +898,8 @@
        "contoh argumen empat premis",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan memilih aturan"
+       "latihan memilih aturan",
+       "memeriksa sah tidaknya langkah"
       ]
      ],
      [
@@ -900,7 +929,8 @@
        "memakai aturan salah",
        "lupa menulis alasan",
        "cara memperbaiki",
-       "latihan memilih aturan"
+       "latihan memilih aturan",
+       "memeriksa sah tidaknya langkah"
       ]
      ],
      [
@@ -932,7 +962,8 @@
        "contoh bilangan asli",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menyusun deret"
+       "latihan menyusun deret",
+       "memeriksa nama saksi"
       ]
      ],
      [
@@ -962,7 +993,8 @@
        "contoh bilangan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menyusun deret"
+       "latihan menyusun deret",
+       "memeriksa nama saksi"
       ]
      ],
      [
@@ -992,7 +1024,8 @@
        "contoh nilai satu siswa",
        "memeriksa hasil",
        "cara menghindari",
-       "latihan menyusun deret"
+       "latihan menyusun deret",
+       "memeriksa nama saksi"
       ]
      ],
      [
@@ -1022,7 +1055,8 @@
        "contoh tidak ada bilangan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menyusun deret"
+       "latihan menyusun deret",
+       "memeriksa nama saksi"
       ]
      ],
      [
@@ -1052,7 +1086,8 @@
        "menandai predikat",
        "memeriksa aturan",
        "menilai",
-       "latihan menyusun deret"
+       "latihan menyusun deret",
+       "memeriksa nama saksi"
       ]
      ],
      [
@@ -1082,7 +1117,8 @@
        "contoh gabungan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menyusun deret"
+       "latihan menyusun deret",
+       "memeriksa nama saksi"
       ]
      ],
      [
@@ -1106,6 +1142,14 @@
       ]
      ]
     ]
+   ],
+   "batas": [
+    "sintaksis logika predikat — predikat, variabel bebas-terikat, dan domain pembicaraan; kuantor menjadi milik Buku 09–10, aturan inferensi predikat menjadi milik Buku 13, kalkulus resolusi serta Skolem menjadi milik jenjang S2 dan cabang Ilmu Komputer.",
+    "kuantor universal dan eksistensial beserta pembacaan kalimat berkuantor; kuantor bersarang serta negasinya menjadi milik Buku 10, terjemahan bahasa alami menjadi milik Buku 11, dasar negasi definisi kalkulus dipakai oleh cabang Calculus Buku 03.",
+    "kuantor bersarang, urutan kuantor, dan negasi kalimat berkuantor; kuantor dasar menjadi milik Buku 09, aturan inferensi berkuantor menjadi milik Buku 13, penerapan negasi definisi kalkulus menjadi milik cabang Calculus Buku 03.",
+    "menerjemahkan bahasa alami ke rumus proposisional dan predikat dengan simbol yang tepat; dasar proposisi menjadi milik Buku 02–04, dasar predikat menjadi milik Buku 08–10, penelaahan kesalahan terjemahan menjadi milik Buku 31.",
+    "aturan inferensi proposisional — modus ponens, modus tollens, silogisme hipotetis, disjungsi sederhana — beserta uji kevalidan argumen; falasi menjadi milik Buku 31, inferensi berkuantor menjadi milik Buku 13, anatomi argumen menjadi milik Buku 32.",
+    "aturan inferensi predikat — generalisasi, instantiasi, dan contoh penyangkal — beserta argumen berkuantor; aturan proposisional menjadi milik Buku 12, negasi berkuantor menjadi milik Buku 10, pembuktian formal menjadi milik rumpun 03."
    ]
   }
  }

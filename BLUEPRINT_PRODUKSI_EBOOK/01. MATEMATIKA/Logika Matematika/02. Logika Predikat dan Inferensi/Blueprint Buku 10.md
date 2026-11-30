@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 10</h2>
 
+<p><strong>Batas Cakupan:</strong> kuantor bersarang, urutan kuantor, dan negasi kalimat berkuantor; kuantor dasar menjadi milik Buku 09, aturan inferensi berkuantor menjadi milik Buku 13, penerapan negasi definisi kalkulus menjadi milik cabang Calculus Buku 03.</p>
+
 <details>
 <summary><h2>Bab 1: Kuantor bersarang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua kuantor berturut sampai latihan menegasikan dari luar, dengan penekanan pada membaca dari luar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua kuantor berturut sampai memeriksa urutan kuantor, dengan penekanan pada membaca dari luar.</p>
 
 <details>
 <summary><h3>A. Dua kuantor berturut</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan kuantor</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Kuantor eksistensial ganda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ada x dan y sampai latihan menegasikan dari luar, dengan penekanan pada contoh dua bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ada x dan y sampai memeriksa urutan kuantor, dengan penekanan pada contoh dua bilangan.</p>
 
 <details>
 <summary><h3>A. Ada x dan y</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan kuantor</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Negasi kuantor bersarang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menegasikan dari luar ke dalam sampai latihan menegasikan dari luar, dengan penekanan pada contoh dua kuantor.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menegasikan dari luar ke dalam sampai memeriksa urutan kuantor, dengan penekanan pada contoh dua kuantor.</p>
 
 <details>
 <summary><h3>A. Menegasikan dari luar ke dalam</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan kuantor</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kuantor dengan konjungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ada yang dan sampai latihan menegasikan dari luar, dengan penekanan pada contoh bilangan prima.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ada yang dan sampai memeriksa urutan kuantor, dengan penekanan pada contoh bilangan prima.</p>
 
 <details>
 <summary><h3>A. Ada yang dan</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan kuantor</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Membaca pernyataan matematis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menandai kuantor luar sampai latihan menegasikan dari luar, dengan penekanan pada menandai syarat dalam.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menandai kuantor luar sampai memeriksa urutan kuantor, dengan penekanan pada menandai syarat dalam.</p>
 
 <details>
 <summary><h3>A. Menandai kuantor luar</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan kuantor</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Kuantor dan bukti singkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh saksi untuk eksistensial sampai latihan menegasikan dari luar, dengan penekanan pada penyangkal untuk universal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh saksi untuk eksistensial sampai memeriksa urutan kuantor, dengan penekanan pada penyangkal untuk universal.</p>
 
 <details>
 <summary><h3>A. Contoh saksi untuk eksistensial</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menegasikan dari luar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan kuantor</h3></summary>
 
 </details>
 

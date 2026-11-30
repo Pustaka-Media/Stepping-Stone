@@ -20,7 +20,8 @@
        "contoh iklan",
        "mengapa mudah tertipu",
        "menilai bahaya",
-       "latihan menandai pola keliru"
+       "latihan menandai pola keliru",
+       "memeriksa alasan bantahan"
       ]
      ],
      [
@@ -50,7 +51,8 @@
        "contoh pemilihan kelas",
        "memeriksa kelayakan",
        "menyimpulkan",
-       "latihan menandai pola keliru"
+       "latihan menandai pola keliru",
+       "memeriksa alasan bantahan"
       ]
      ],
      [
@@ -80,7 +82,8 @@
        "contoh debat",
        "memeriksa kelayakan",
        "menyimpulkan",
-       "latihan menandai pola keliru"
+       "latihan menandai pola keliru",
+       "memeriksa alasan bantahan"
       ]
      ],
      [
@@ -110,7 +113,8 @@
        "contoh iklan",
        "memeriksa kelayakan",
        "menyimpulkan",
-       "latihan menandai pola keliru"
+       "latihan menandai pola keliru",
+       "memeriksa alasan bantahan"
       ]
      ],
      [
@@ -140,7 +144,8 @@
        "menandai pola",
        "menilai isi",
        "menyimpulkan",
-       "latihan menandai pola keliru"
+       "latihan menandai pola keliru",
+       "memeriksa alasan bantahan"
       ]
      ],
      [
@@ -170,7 +175,8 @@
        "memisahkan klaim",
        "menyusun bantahan",
        "menyimpulkan",
-       "latihan menandai pola keliru"
+       "latihan menandai pola keliru",
+       "memeriksa alasan bantahan"
       ]
      ],
      [
@@ -202,7 +208,8 @@
        "menuliskan bentuk baku",
        "contoh paragraf",
        "memeriksa hasil",
-       "latihan memilah premis"
+       "latihan memilah premis",
+       "menilai validitas"
       ]
      ],
      [
@@ -232,7 +239,8 @@
        "contoh argumen valid",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan memilah premis"
+       "latihan memilah premis",
+       "menilai validitas"
       ]
      ],
      [
@@ -262,7 +270,8 @@
        "modus tollens",
        "silogisme",
        "memeriksa hasil",
-       "latihan memilah premis"
+       "latihan memilah premis",
+       "menilai validitas"
       ]
      ],
      [
@@ -292,7 +301,8 @@
        "menunjukkan kesalahan bentuk",
        "contoh dua cara",
        "menyimpulkan",
-       "latihan memilah premis"
+       "latihan memilah premis",
+       "menilai validitas"
       ]
      ],
      [
@@ -322,7 +332,8 @@
        "mencampur validitas dan kebenaran",
        "lupa premis tersembunyi",
        "cara memperbaiki",
-       "latihan memilah premis"
+       "latihan memilah premis",
+       "menilai validitas"
       ]
      ],
      [
@@ -352,7 +363,8 @@
        "kolom kesimpulan",
        "kolom penilaian",
        "contoh pengisian",
-       "latihan memilah premis"
+       "latihan memilah premis",
+       "menilai validitas"
       ]
      ],
      [
@@ -384,7 +396,8 @@
        "dari khusus ke umum",
        "contoh dua kalimat",
        "membandingkan",
-       "latihan membedakan jalur"
+       "latihan membedakan jalur",
+       "menilai kekuatan dugaan"
       ]
      ],
      [
@@ -414,7 +427,8 @@
        "contoh survei kecil",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membedakan jalur"
+       "latihan membedakan jalur",
+       "menilai kekuatan dugaan"
       ]
      ],
      [
@@ -444,7 +458,8 @@
        "keragaman kasus",
        "contoh pembanding",
        "menyimpulkan",
-       "latihan membedakan jalur"
+       "latihan membedakan jalur",
+       "menilai kekuatan dugaan"
       ]
      ],
      [
@@ -474,7 +489,8 @@
        "contoh percobaan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membedakan jalur"
+       "latihan membedakan jalur",
+       "menilai kekuatan dugaan"
       ]
      ],
      [
@@ -504,7 +520,8 @@
        "memakai deduktif pada data kasar",
        "contoh kasus",
        "cara memperbaiki",
-       "latihan membedakan jalur"
+       "latihan membedakan jalur",
+       "menilai kekuatan dugaan"
       ]
      ],
      [
@@ -534,7 +551,8 @@
        "menuliskan langkah",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membedakan jalur"
+       "latihan membedakan jalur",
+       "menilai kekuatan dugaan"
       ]
      ],
      [
@@ -566,7 +584,8 @@
        "hipotesis",
        "uji",
        "kesimpulan",
-       "latihan merumuskan hipotesis"
+       "latihan merumuskan hipotesis",
+       "memeriksa data pengamatan"
       ]
      ],
      [
@@ -596,7 +615,8 @@
        "menyiapkan alat",
        "mencatat data",
        "memeriksa hasil",
-       "latihan merumuskan hipotesis"
+       "latihan merumuskan hipotesis",
+       "memeriksa data pengamatan"
       ]
      ],
      [
@@ -626,7 +646,8 @@
        "contoh dua hasil",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan merumuskan hipotesis"
+       "latihan merumuskan hipotesis",
+       "memeriksa data pengamatan"
       ]
      ],
      [
@@ -656,7 +677,8 @@
        "pengulangan pengukuran",
        "contoh data",
        "menyimpulkan",
-       "latihan merumuskan hipotesis"
+       "latihan merumuskan hipotesis",
+       "memeriksa data pengamatan"
       ]
      ],
      [
@@ -686,7 +708,8 @@
        "uji sebagai modus tollens",
        "contoh kasus",
        "menyimpulkan",
-       "latihan merumuskan hipotesis"
+       "latihan merumuskan hipotesis",
+       "memeriksa data pengamatan"
       ]
      ],
      [
@@ -716,7 +739,8 @@
        "kolom hasil",
        "kolom simpulan",
        "contoh pengisian",
-       "latihan merumuskan hipotesis"
+       "latihan merumuskan hipotesis",
+       "memeriksa data pengamatan"
       ]
      ],
      [
@@ -740,6 +764,12 @@
       ]
      ]
     ]
+   ],
+   "batas": [
+    "falasi logis — converse error, affirming consequent, penyangkal-pembalikan, penalaran bulat-saling, serta enumerasi tak lengkap; aturan inferensi yang benar menjadi milik Buku 12–13, analisis argumen utuh menjadi milik Buku 32, penalaran berpeluang menjadi milik cabang Probabilitas.",
+    "anatomi argumen — premis, kesimpulan, kevalidan yang berbeda dari kebenaran — dan cara menelaah klaim; aturan inferensi menjadi milik Buku 12–13, daftar falasi menjadi milik Buku 31, uji penalaran pada data menjadi milik cabang Statistika.",
+    "karakteristik penalaran deduktif dan induktif — kekuatan, batas, serta bentuk hasilnya; metode pembuktian matematis menjadi milik rumpun 03, penalaran ilmiah terapan menjadi milik Buku 34, penalaran berbasis peluang menjadi milik cabang Probabilitas.",
+    "siklus penalaran ilmiah — hipotesis, pengumpulan bukti, uji, dan kesimpulan — beserta batas generalisasi empiris; induksi matematis sebagai pembuktian ketat menjadi milik Buku 18–19, inferensi statistika menjadi milik cabang Statistika, peluang penalaran menjadi milik cabang Probabilitas Buku 05."
    ]
   }
  }

@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 23</h2>
 
+<p><strong>Batas Cakupan:</strong> hukum De Morgan himpunan, identitas, adsorpsi, serta pembuktian identitas; operasi dasar menjadi milik Buku 22, ekuivalensi logis proposisi menjadi milik Buku 06, korespondensi logika-himpunan dibahas pada buku ini.</p>
+
 <details>
 <summary><h2>Bab 1: Hukum identitas himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari gabungan dengan kosong sampai latihan membuktikan identitas, dengan penekanan pada irisan dengan semesta.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari gabungan dengan kosong sampai memeriksa dua arah anggota, dengan penekanan pada irisan dengan semesta.</p>
 
 <details>
 <summary><h3>A. Gabungan dengan kosong</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan identitas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dua arah anggota</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Hukum komutatif dan asosiatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari urutan tak berpengaruh sampai latihan membuktikan identitas, dengan penekanan pada pengelompokan tak berpengaruh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari urutan tak berpengaruh sampai memeriksa dua arah anggota, dengan penekanan pada pengelompokan tak berpengaruh.</p>
 
 <details>
 <summary><h3>A. Urutan tak berpengaruh</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan identitas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dua arah anggota</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Hukum absorpsi himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari irisan dengan gabungan sampai latihan membuktikan identitas, dengan penekanan pada contoh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari irisan dengan gabungan sampai memeriksa dua arah anggota, dengan penekanan pada contoh.</p>
 
 <details>
 <summary><h3>A. Irisan dengan gabungan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan identitas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dua arah anggota</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Membuktikan identitas dengan diagram</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua gambar pembanding sampai latihan membuktikan identitas, dengan penekanan pada contoh De Morgan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua gambar pembanding sampai memeriksa dua arah anggota, dengan penekanan pada contoh De Morgan.</p>
 
 <details>
 <summary><h3>A. Dua gambar pembanding</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan identitas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dua arah anggota</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Identitas dengan tiga himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh distributif sampai latihan membuktikan identitas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh distributif sampai memeriksa dua arah anggota, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Contoh distributif</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan identitas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dua arah anggota</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan penyederhanaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua hukum sampai latihan membuktikan identitas, dengan penekanan pada soal tiga hukum.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua hukum sampai memeriksa dua arah anggota, dengan penekanan pada soal tiga hukum.</p>
 
 <details>
 <summary><h3>A. Soal dua hukum</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan identitas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dua arah anggota</h3></summary>
 
 </details>
 

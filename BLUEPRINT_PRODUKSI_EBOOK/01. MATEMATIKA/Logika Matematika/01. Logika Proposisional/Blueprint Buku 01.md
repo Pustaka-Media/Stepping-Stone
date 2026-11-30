@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 01</h2>
 
+<p><strong>Batas Cakupan:</strong> pengantar — pernyataan vs bukan pernyataan, argumen, serta kebenaran yang berbeda dari kevalidan; kata hubung menjadi milik Buku 03–04, tabel kebenaran menjadi milik Buku 05, falasi menjadi milik Buku 31.</p>
+
 <details>
 <summary><h2>Bab 1: Apa itu logika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari asal kata logos sampai latihan menandai pernyataan, dengan penekanan pada logika sebagai alat berpikir.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari asal kata logos sampai memeriksa argumen dengan contoh sendiri, dengan penekanan pada logika sebagai alat berpikir.</p>
 
 <details>
 <summary><h3>A. Asal kata logos</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pernyataan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa argumen dengan contoh sendiri</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Pernyataan majemuk sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menggabungkan dua pernyataan sampai latihan menandai pernyataan, dengan penekanan pada kata hubung sebagai penyambung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggabungkan dua pernyataan sampai memeriksa argumen dengan contoh sendiri, dengan penekanan pada kata hubung sebagai penyambung.</p>
 
 <details>
 <summary><h3>A. Menggabungkan dua pernyataan</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pernyataan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa argumen dengan contoh sendiri</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Validitas berbeda dari kebenaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari argumen valid berkesimpulan salah sampai latihan menandai pernyataan, dengan penekanan pada premis salah kesimpulan benar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari argumen valid berkesimpulan salah sampai memeriksa argumen dengan contoh sendiri, dengan penekanan pada premis salah kesimpulan benar.</p>
 
 <details>
 <summary><h3>A. Argumen valid berkesimpulan salah</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pernyataan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa argumen dengan contoh sendiri</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Penalaran induktif awal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari khusus ke umum sampai latihan menandai pernyataan, dengan penekanan pada kesimpulan bersifat dugaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari khusus ke umum sampai memeriksa argumen dengan contoh sendiri, dengan penekanan pada kesimpulan bersifat dugaan.</p>
 
 <details>
 <summary><h3>A. Dari khusus ke umum</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pernyataan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa argumen dengan contoh sendiri</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan bernalar sehari-hari</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyimpulkan terlalu cepat sampai latihan menandai pernyataan, dengan penekanan pada mengikuti suara terbanyak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyimpulkan terlalu cepat sampai memeriksa argumen dengan contoh sendiri, dengan penekanan pada mengikuti suara terbanyak.</p>
 
 <details>
 <summary><h3>A. Menyimpulkan terlalu cepat</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pernyataan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa argumen dengan contoh sendiri</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Simbol dan bahasa logika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari huruf sebagai pengganti pernyataan sampai latihan menandai pernyataan, dengan penekanan pada tanda hubung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari huruf sebagai pengganti pernyataan sampai memeriksa argumen dengan contoh sendiri, dengan penekanan pada tanda hubung.</p>
 
 <details>
 <summary><h3>A. Huruf sebagai pengganti pernyataan</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pernyataan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa argumen dengan contoh sendiri</h3></summary>
 
 </details>
 

@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 34</h2>
 
+<p><strong>Batas Cakupan:</strong> siklus penalaran ilmiah — hipotesis, pengumpulan bukti, uji, dan kesimpulan — beserta batas generalisasi empiris; induksi matematis sebagai pembuktian ketat menjadi milik Buku 18–19, inferensi statistika menjadi milik cabang Statistika, peluang penalaran menjadi milik cabang Probabilitas Buku 05.</p>
+
 <details>
 <summary><h2>Bab 1: Langkah penalaran ilmiah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pengamatan sampai latihan merumuskan hipotesis, dengan penekanan pada hipotesis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pengamatan sampai memeriksa data pengamatan, dengan penekanan pada hipotesis.</p>
 
 <details>
 <summary><h3>A. Pengamatan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa data pengamatan</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Merancang uji sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih perlakuan sampai latihan merumuskan hipotesis, dengan penekanan pada menyiapkan alat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih perlakuan sampai memeriksa data pengamatan, dengan penekanan pada menyiapkan alat.</p>
 
 <details>
 <summary><h3>A. Memilih perlakuan</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa data pengamatan</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Menguji hipotesis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan data dengan dugaan sampai latihan merumuskan hipotesis, dengan penekanan pada contoh dua hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan data dengan dugaan sampai memeriksa data pengamatan, dengan penekanan pada contoh dua hasil.</p>
 
 <details>
 <summary><h3>A. Membandingkan data dengan dugaan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa data pengamatan</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Galat pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ketelitian alat sampai latihan merumuskan hipotesis, dengan penekanan pada pengulangan pengukuran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ketelitian alat sampai memeriksa data pengamatan, dengan penekanan pada pengulangan pengukuran.</p>
 
 <details>
 <summary><h3>A. Ketelitian alat</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa data pengamatan</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Penalaran ilmiah dan logika formal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hipotesis sebagai implikasi sampai latihan merumuskan hipotesis, dengan penekanan pada uji sebagai modus tollens.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari hipotesis sebagai implikasi sampai memeriksa data pengamatan, dengan penekanan pada uji sebagai modus tollens.</p>
 
 <details>
 <summary><h3>A. Hipotesis sebagai implikasi</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa data pengamatan</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menyusun tabel uji</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom perlakuan sampai latihan merumuskan hipotesis, dengan penekanan pada kolom hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kolom perlakuan sampai memeriksa data pengamatan, dengan penekanan pada kolom hasil.</p>
 
 <details>
 <summary><h3>A. Kolom perlakuan</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan merumuskan hipotesis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa data pengamatan</h3></summary>
 
 </details>
 

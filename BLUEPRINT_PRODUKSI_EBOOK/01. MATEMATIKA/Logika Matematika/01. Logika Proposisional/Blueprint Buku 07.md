@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 07</h2>
 
+<p><strong>Batas Cakupan:</strong> bentuk normal konjungsi-disjungsi dan fungsi Boolean sebagai struktur kebenaran; SAT sebagai algoritma serta rangkaian gerbang menjadi milik cabang Ilmu Komputer, hukum logika dasar menjadi milik Buku 06, kombinatorika bit menjadi milik cabang Matematika Diskrit.</p>
+
 <details>
 <summary><h2>Bab 1: Literal dan suku</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari literal sebagai atom atau negasinya sampai latihan menyusun bentuk normal, dengan penekanan pada suku konjungsi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari literal sebagai atom atau negasinya sampai memeriksa tabel keluaran, dengan penekanan pada suku konjungsi.</p>
 
 <details>
 <summary><h3>A. Literal sebagai atom atau negasinya</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun bentuk normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tabel keluaran</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Membuat bentuk normal dari tabel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengambil baris benar sampai latihan menyusun bentuk normal, dengan penekanan pada menuliskan suku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengambil baris benar sampai memeriksa tabel keluaran, dengan penekanan pada menuliskan suku.</p>
 
 <details>
 <summary><h3>A. Mengambil baris benar</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun bentuk normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tabel keluaran</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Fungsi Boolean</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari masukan dan keluaran dua nilai sampai latihan menyusun bentuk normal, dengan penekanan pada tabel fungsi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari masukan dan keluaran dua nilai sampai memeriksa tabel keluaran, dengan penekanan pada tabel fungsi.</p>
 
 <details>
 <summary><h3>A. Masukan dan keluaran dua nilai</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun bentuk normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tabel keluaran</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Peta Karnaugh dua variabel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kotak empat sel sampai latihan menyusun bentuk normal, dengan penekanan pada mengelompokkan satu pasang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kotak empat sel sampai memeriksa tabel keluaran, dengan penekanan pada mengelompokkan satu pasang.</p>
 
 <details>
 <summary><h3>A. Kotak empat sel</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun bentuk normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tabel keluaran</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Rangkaian dari bentuk normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun gerbang sampai latihan menyusun bentuk normal, dengan penekanan pada contoh dua minterm.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun gerbang sampai memeriksa tabel keluaran, dengan penekanan pada contoh dua minterm.</p>
 
 <details>
 <summary><h3>A. Menyusun gerbang</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun bentuk normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tabel keluaran</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan bentuk normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua atom sampai latihan menyusun bentuk normal, dengan penekanan pada soal tiga atom.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal dua atom sampai memeriksa tabel keluaran, dengan penekanan pada soal tiga atom.</p>
 
 <details>
 <summary><h3>A. Soal dua atom</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun bentuk normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tabel keluaran</h3></summary>
 
 </details>
 

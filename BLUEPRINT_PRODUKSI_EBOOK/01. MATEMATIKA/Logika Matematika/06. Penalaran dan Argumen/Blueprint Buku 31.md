@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 31</h2>
 
+<p><strong>Batas Cakupan:</strong> falasi logis — converse error, affirming consequent, penyangkal-pembalikan, penalaran bulat-saling, serta enumerasi tak lengkap; aturan inferensi yang benar menjadi milik Buku 12–13, analisis argumen utuh menjadi milik Buku 32, penalaran berpeluang menjadi milik cabang Probabilitas.</p>
+
 <details>
 <summary><h2>Bab 1: Apa itu falasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kesalahan penalaran yang tampak meyakinkan sampai latihan menandai pola keliru, dengan penekanan pada contoh iklan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kesalahan penalaran yang tampak meyakinkan sampai memeriksa alasan bantahan, dengan penekanan pada contoh iklan.</p>
 
 <details>
 <summary><h3>A. Kesalahan penalaran yang tampak meyakinkan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pola keliru</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan bantahan</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Falasi suara terbanyak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kebanyakan dianggap benar sampai latihan menandai pola keliru, dengan penekanan pada contoh pemilihan kelas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kebanyakan dianggap benar sampai memeriksa alasan bantahan, dengan penekanan pada contoh pemilihan kelas.</p>
 
 <details>
 <summary><h3>A. Kebanyakan dianggap benar</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pola keliru</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan bantahan</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Falasi menggeser beban bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menuntut lawan membuktikan sampai latihan menandai pola keliru, dengan penekanan pada contoh debat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menuntut lawan membuktikan sampai memeriksa alasan bantahan, dengan penekanan pada contoh debat.</p>
 
 <details>
 <summary><h3>A. Menuntut lawan membuktikan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pola keliru</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan bantahan</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Falasi ancaman dan rayuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menekan atau memikat lawan sampai latihan menandai pola keliru, dengan penekanan pada contoh iklan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menekan atau memikat lawan sampai memeriksa alasan bantahan, dengan penekanan pada contoh iklan.</p>
 
 <details>
 <summary><h3>A. Menekan atau memikat lawan</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pola keliru</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan bantahan</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Mengenali falasi dalam berita</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca judul sampai latihan menandai pola keliru, dengan penekanan pada menandai pola.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca judul sampai memeriksa alasan bantahan, dengan penekanan pada menandai pola.</p>
 
 <details>
 <summary><h3>A. Membaca judul</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pola keliru</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan bantahan</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Cara menangkis falasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari meminta alasan sampai latihan menandai pola keliru, dengan penekanan pada memisahkan klaim.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari meminta alasan sampai memeriksa alasan bantahan, dengan penekanan pada memisahkan klaim.</p>
 
 <details>
 <summary><h3>A. Meminta alasan</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menandai pola keliru</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa alasan bantahan</h3></summary>
 
 </details>
 

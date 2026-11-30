@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 28</h2>
 
+<p><strong>Batas Cakupan:</strong> relasi ekuivalen, kelas ekuivalen, kaitannya dengan partisi, serta relasi urutan parsial beserta diagram Hasse; sifat dasar relasi menjadi milik Buku 26, partisi himpunan murni menjadi milik Buku 25, teori urutan lanjut menjadi milik jenjang S2.</p>
+
 <details>
 <summary><h2>Bab 1: Relasi ekuivalen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari refleksif simetris transitif sampai latihan membentuk kelas, dengan penekanan pada contoh kesamaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari refleksif simetris transitif sampai memeriksa tiga sifat, dengan penekanan pada contoh kesamaan.</p>
 
 <details>
 <summary><h3>A. Refleksif simetris transitif</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan membentuk kelas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiga sifat</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Relasi ekuivalen membentuk partisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari setiap anggota di satu kelas sampai latihan membentuk kelas, dengan penekanan pada contoh pembagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari setiap anggota di satu kelas sampai memeriksa tiga sifat, dengan penekanan pada contoh pembagian.</p>
 
 <details>
 <summary><h3>A. Setiap anggota di satu kelas</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan membentuk kelas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiga sifat</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Kelas kongruensi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kelas sisa nol sampai latihan membentuk kelas, dengan penekanan pada kelas sisa satu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kelas sisa nol sampai memeriksa tiga sifat, dengan penekanan pada kelas sisa satu.</p>
 
 <details>
 <summary><h3>A. Kelas sisa nol</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan membentuk kelas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiga sifat</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Unsur minimal dan maksimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari definisi kedua istilah sampai latihan membentuk kelas, dengan penekanan pada contoh pembagi bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari definisi kedua istilah sampai memeriksa tiga sifat, dengan penekanan pada contoh pembagi bilangan.</p>
 
 <details>
 <summary><h3>A. Definisi kedua istilah</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan membentuk kelas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiga sifat</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum relasi ekuivalen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari melewatkan sifat refleksif sampai latihan membentuk kelas, dengan penekanan pada salah menyusun kelas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari melewatkan sifat refleksif sampai memeriksa tiga sifat, dengan penekanan pada salah menyusun kelas.</p>
 
 <details>
 <summary><h3>A. Melewatkan sifat refleksif</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan membentuk kelas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiga sifat</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Relasi ekuivalen dalam pengelompokan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembagian kelas sampai latihan membentuk kelas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembagian kelas sampai memeriksa tiga sifat, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Contoh pembagian kelas</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan membentuk kelas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiga sifat</h3></summary>
 
 </details>
 

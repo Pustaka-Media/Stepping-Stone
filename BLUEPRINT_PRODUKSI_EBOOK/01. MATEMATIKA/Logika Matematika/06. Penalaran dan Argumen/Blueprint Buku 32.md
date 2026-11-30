@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 32</h2>
 
+<p><strong>Batas Cakupan:</strong> anatomi argumen — premis, kesimpulan, kevalidan yang berbeda dari kebenaran — dan cara menelaah klaim; aturan inferensi menjadi milik Buku 12–13, daftar falasi menjadi milik Buku 31, uji penalaran pada data menjadi milik cabang Statistika.</p>
+
 <details>
 <summary><h2>Bab 1: Memilah premis dan kesimpulan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menandai penanda kata sampai latihan memilah premis, dengan penekanan pada menuliskan bentuk baku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menandai penanda kata sampai menilai validitas, dengan penekanan pada menuliskan bentuk baku.</p>
 
 <details>
 <summary><h3>A. Menandai penanda kata</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan memilah premis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai validitas</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Menilai validitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari uji dengan pengandaian sampai latihan memilah premis, dengan penekanan pada contoh argumen valid.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari uji dengan pengandaian sampai menilai validitas, dengan penekanan pada contoh argumen valid.</p>
 
 <details>
 <summary><h3>A. Uji dengan pengandaian</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan memilah premis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai validitas</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Bentuk argumen umum</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari modus ponens sampai latihan memilah premis, dengan penekanan pada modus tollens.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari modus ponens sampai menilai validitas, dengan penekanan pada modus tollens.</p>
 
 <details>
 <summary><h3>A. Modus ponens</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan memilah premis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai validitas</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Membantah argumen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyerang premis sampai latihan memilah premis, dengan penekanan pada menunjukkan kesalahan bentuk.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyerang premis sampai menilai validitas, dengan penekanan pada menunjukkan kesalahan bentuk.</p>
 
 <details>
 <summary><h3>A. Menyerang premis</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan memilah premis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai validitas</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum analisis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menilai orang bukan argumen sampai latihan memilah premis, dengan penekanan pada mencampur validitas dan kebenaran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menilai orang bukan argumen sampai menilai validitas, dengan penekanan pada mencampur validitas dan kebenaran.</p>
 
 <details>
 <summary><h3>A. Menilai orang bukan argumen</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan memilah premis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai validitas</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Menyusun tabel analisis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kolom premis sampai latihan memilah premis, dengan penekanan pada kolom kesimpulan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kolom premis sampai menilai validitas, dengan penekanan pada kolom kesimpulan.</p>
 
 <details>
 <summary><h3>A. Kolom premis</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan memilah premis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Menilai validitas</h3></summary>
 
 </details>
 

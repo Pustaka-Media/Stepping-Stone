@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 15</h2>
 
+<p><strong>Batas Cakupan:</strong> pembuktian langsung (hipotesis ke kesimpulan) dan pembuktian kontraposisi; pembuktian kontradiksi menjadi milik Buku 16, contoh berlawanan serta analisis kasus menjadi milik Buku 17, aturan logikanya menjadi milik rumpun 02.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan pembuktian langsung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari hipotesis ke kesimpulan sampai latihan membuktikan langsung, dengan penekanan pada contoh sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari hipotesis ke kesimpulan sampai memeriksa arah implikasi, dengan penekanan pada contoh sederhana.</p>
 
 <details>
 <summary><h3>A. Dari hipotesis ke kesimpulan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan langsung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Pembuktian langsung keterbagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari definisi habis dibagi sampai latihan membuktikan langsung, dengan penekanan pada contoh kelipatan tiga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari definisi habis dibagi sampai memeriksa arah implikasi, dengan penekanan pada contoh kelipatan tiga.</p>
 
 <details>
 <summary><h3>A. Definisi habis dibagi</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan langsung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Gagasan kontraposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membuktikan bukan q maka bukan p sampai latihan membuktikan langsung, dengan penekanan pada setara dengan asal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membuktikan bukan q maka bukan p sampai memeriksa arah implikasi, dengan penekanan pada setara dengan asal.</p>
 
 <details>
 <summary><h3>A. Membuktikan bukan q maka bukan p</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan langsung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Pembuktian kontraposisi himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh jika bukan gabungan sampai latihan membuktikan langsung, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh jika bukan gabungan sampai memeriksa arah implikasi, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Contoh jika bukan gabungan</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan langsung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Pembuktian langsung dengan dua syarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua hipotesis sekaligus sampai latihan membuktikan langsung, dengan penekanan pada contoh bilangan bulat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua hipotesis sekaligus sampai memeriksa arah implikasi, dengan penekanan pada contoh bilangan bulat.</p>
 
 <details>
 <summary><h3>A. Dua hipotesis sekaligus</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan langsung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Memeriksa bukti sendiri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menandai langkah sampai latihan membuktikan langsung, dengan penekanan pada mencari celah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menandai langkah sampai memeriksa arah implikasi, dengan penekanan pada mencari celah.</p>
 
 <details>
 <summary><h3>A. Menandai langkah</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan membuktikan langsung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa arah implikasi</h3></summary>
 
 </details>
 

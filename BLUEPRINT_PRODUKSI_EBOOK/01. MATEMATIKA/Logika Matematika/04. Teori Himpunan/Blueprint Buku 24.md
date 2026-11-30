@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 24</h2>
 
+<p><strong>Batas Cakupan:</strong> pasangan kartesian, himpunan kuasa, dan kardinalitas termasuk pengantar himpunan tak hingga; operasi himpunan menjadi milik Buku 22–23, fungsi sebagai relasi kartesian menjadi milik Buku 29–30, teori kardinalitas lanjut menjadi milik jenjang S2.</p>
+
 <details>
 <summary><h2>Bab 1: Pasangan berurutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari urutan penting sampai latihan mendaftar anggota, dengan penekanan pada lambang kurung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari urutan penting sampai memeriksa jumlah anggota, dengan penekanan pada lambang kurung.</p>
 
 <details>
 <summary><h3>A. Urutan penting</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan mendaftar anggota</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah anggota</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Sifat perkalian Kartesian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bukan komutatif sampai latihan mendaftar anggota, dengan penekanan pada contoh pembanding.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bukan komutatif sampai memeriksa jumlah anggota, dengan penekanan pada contoh pembanding.</p>
 
 <details>
 <summary><h3>A. Bukan komutatif</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan mendaftar anggota</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah anggota</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Kardinalitas himpunan berhingga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lambang banyak anggota sampai latihan mendaftar anggota, dengan penekanan pada contoh himpunan kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari lambang banyak anggota sampai memeriksa jumlah anggota, dengan penekanan pada contoh himpunan kecil.</p>
 
 <details>
 <summary><h3>A. Lambang banyak anggota</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan mendaftar anggota</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah anggota</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kardinalitas perkalian Kartesian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari perkalian banyak anggota sampai latihan mendaftar anggota, dengan penekanan pada contoh dua himpunan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari perkalian banyak anggota sampai memeriksa jumlah anggota, dengan penekanan pada contoh dua himpunan.</p>
 
 <details>
 <summary><h3>A. Perkalian banyak anggota</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan mendaftar anggota</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah anggota</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum kardinalitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung anggota dua kali sampai latihan mendaftar anggota, dengan penekanan pada lupa irisan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung anggota dua kali sampai memeriksa jumlah anggota, dengan penekanan pada lupa irisan.</p>
 
 <details>
 <summary><h3>A. Menghitung anggota dua kali</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan mendaftar anggota</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah anggota</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan kardinalitas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal gabungan sampai latihan mendaftar anggota, dengan penekanan pada soal kuasa.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal gabungan sampai memeriksa jumlah anggota, dengan penekanan pada soal kuasa.</p>
 
 <details>
 <summary><h3>A. Soal gabungan</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan mendaftar anggota</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa jumlah anggota</h3></summary>
 
 </details>
 

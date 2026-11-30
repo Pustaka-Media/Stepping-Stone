@@ -5,6 +5,7 @@ CABANG=Logika Matematika
 RUMPUN=06. Penalaran dan Argumen
 
 BUKU=Falasi Logis: Pola Argumen yang Keliru
+BATAS=falasi logis — converse error, affirming consequent, penyangkal-pembalikan, penalaran bulat-saling, serta enumerasi tak lengkap; aturan inferensi yang benar menjadi milik Buku 12–13, analisis argumen utuh menjadi milik Buku 32, penalaran berpeluang menjadi milik cabang Probabilitas.
 TPL=latihan menandai pola keliru ~ memeriksa alasan bantahan ~ mencatat nama polanya
 BAB=apa itu falasi | kesalahan penalaran yang tampak meyakinkan ~ contoh iklan ~ mengapa mudah tertipu ~ menilai bahaya
 BAB=falasi menyerang pribadi | menyerang penutur bukan gagasan ~ contoh percakapan ~ memeriksa kelayakan ~ menyimpulkan
@@ -26,6 +27,7 @@ BAB=soal cerita argumen keliru | membaca paragraf ~ menandai pola ~ menuliskan b
 BAB=kajian kasus diskusi media sosial | membaca utas ~ menandai falasi ~ menyusun catatan ~ menyimpulkan
 
 BUKU=Analisis Argumen: Premis, Validitas, dan Kebenaran
+BATAS=anatomi argumen — premis, kesimpulan, kevalidan yang berbeda dari kebenaran — dan cara menelaah klaim; aturan inferensi menjadi milik Buku 12–13, daftar falasi menjadi milik Buku 31, uji penalaran pada data menjadi milik cabang Statistika.
 TPL=latihan memilah premis ~ menilai validitas ~ mencatat kesimpulan
 BAB=memilah premis dan kesimpulan | menandai penanda kata ~ menuliskan bentuk baku ~ contoh paragraf ~ memeriksa hasil
 BAB=premis tersembunyi | alasan yang tak tertulis ~ contoh iklan ~ menambahkan premis ~ memeriksa hasil
@@ -47,6 +49,7 @@ BAB=soal cerita surat pembaca | membaca surat ~ memilah premis ~ menilai ~ menyi
 BAB=kajian kasus debat calon ketua | mendengar argumen ~ memilah premis ~ menilai validitas ~ menyimpulkan
 
 BUKU=Logika Deduktif dan Induktif
+BATAS=karakteristik penalaran deduktif dan induktif — kekuatan, batas, serta bentuk hasilnya; metode pembuktian matematis menjadi milik rumpun 03, penalaran ilmiah terapan menjadi milik Buku 34, penalaran berbasis peluang menjadi milik cabang Probabilitas.
 TPL=latihan membedakan jalur ~ menilai kekuatan dugaan ~ menuliskan simpulan
 BAB=dua jalur penalaran | dari umum ke khusus ~ dari khusus ke umum ~ contoh dua kalimat ~ membandingkan
 BAB=ciri penalaran deduktif | kesimpulan pasti bila premis benar ~ contoh silogisme ~ memeriksa hasil ~ menyimpulkan
@@ -68,6 +71,7 @@ BAB=soal cerita data penjualan | membaca data ~ menebak pola ~ menilai dugaan ~ 
 BAB=kajian kasus ramalan cuaca | membaca data harian ~ menyusun dugaan ~ menilai kekuatan ~ menyimpulkan
 
 BUKU=Penalaran Ilmiah: Hipotesis, Uji, dan Kesimpulan
+BATAS=siklus penalaran ilmiah — hipotesis, pengumpulan bukti, uji, dan kesimpulan — beserta batas generalisasi empiris; induksi matematis sebagai pembuktian ketat menjadi milik Buku 18–19, inferensi statistika menjadi milik cabang Statistika, peluang penalaran menjadi milik cabang Probabilitas Buku 05.
 TPL=latihan merumuskan hipotesis ~ memeriksa data pengamatan ~ menuliskan simpulan
 BAB=langkah penalaran ilmiah | pengamatan ~ hipotesis ~ uji ~ kesimpulan
 BAB=merumuskan hipotesis | pernyataan yang dapat diuji ~ contoh dua hipotesis ~ memilih yang paling teruji ~ memeriksa hasil

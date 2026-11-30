@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 19</h2>
 
+<p><strong>Batas Cakupan:</strong> induksi kuat, definisi rekursif, dan bukti induksi pada formula; induksi dasar menjadi milik Buku 18, program rekursif tingkat lanjut menjadi milik cabang Ilmu Komputer, struktur formula proposisi menjadi milik Buku 07.</p>
+
 <details>
 <summary><h2>Bab 1: Batas induksi biasa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hanya memakai satu kasus sebelumnya sampai latihan memakai asumsi lebih luas, dengan penekanan pada contoh soal perlu dua kasus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari hanya memakai satu kasus sebelumnya sampai memeriksa basis rekursif, dengan penekanan pada contoh soal perlu dua kasus.</p>
 
 <details>
 <summary><h3>A. Hanya memakai satu kasus sebelumnya</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan memakai asumsi lebih luas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa basis rekursif</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Induksi kuat pada faktorisasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh setiap bilangan punya faktor prima sampai latihan memakai asumsi lebih luas, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh setiap bilangan punya faktor prima sampai memeriksa basis rekursif, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
 <summary><h3>A. Contoh setiap bilangan punya faktor prima</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan memakai asumsi lebih luas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa basis rekursif</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Definisi rekursif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari basis dan langkah sampai latihan memakai asumsi lebih luas, dengan penekanan pada contoh faktorial.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari basis dan langkah sampai memeriksa basis rekursif, dengan penekanan pada contoh faktorial.</p>
 
 <details>
 <summary><h3>A. Basis dan langkah</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan memakai asumsi lebih luas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa basis rekursif</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Fungsi rekursif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari definisi bertingkat sampai latihan memakai asumsi lebih luas, dengan penekanan pada contoh faktorial.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari definisi bertingkat sampai memeriksa basis rekursif, dengan penekanan pada contoh faktorial.</p>
 
 <details>
 <summary><h3>A. Definisi bertingkat</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan memakai asumsi lebih luas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa basis rekursif</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum induksi kuat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari langkah dasar kurang sampai latihan memakai asumsi lebih luas, dengan penekanan pada asumsi terlalu lemah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langkah dasar kurang sampai memeriksa basis rekursif, dengan penekanan pada asumsi terlalu lemah.</p>
 
 <details>
 <summary><h3>A. Langkah dasar kurang</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan memakai asumsi lebih luas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa basis rekursif</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Membandingkan induksi biasa dan kuat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kebutuhan asumsi sampai latihan memakai asumsi lebih luas, dengan penekanan pada contoh dua bukti.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kebutuhan asumsi sampai memeriksa basis rekursif, dengan penekanan pada contoh dua bukti.</p>
 
 <details>
 <summary><h3>A. Kebutuhan asumsi</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan memakai asumsi lebih luas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa basis rekursif</h3></summary>
 
 </details>
 

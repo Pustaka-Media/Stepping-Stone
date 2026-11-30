@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 21</h2>
 
+<p><strong>Batas Cakupan:</strong> diagram Venn sebagai alat representasi dan penalaran visual; notasi himpunan menjadi milik Buku 20, pembuktian identitas secara formal menjadi milik Buku 23, peluang berbasis Venn menjadi milik cabang Probabilitas.</p>
+
 <details>
 <summary><h2>Bab 1: Kegunaan diagram Venn</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menggambarkan himpunan sampai latihan menggambar diagram, dengan penekanan pada membandingkan daerah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggambarkan himpunan sampai memeriksa angka tiap daerah, dengan penekanan pada membandingkan daerah.</p>
 
 <details>
 <summary><h3>A. Menggambarkan himpunan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa angka tiap daerah</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Irisan pada diagram</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari daerah bersama sampai latihan menggambar diagram, dengan penekanan pada menandai irisan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari daerah bersama sampai memeriksa angka tiap daerah, dengan penekanan pada menandai irisan.</p>
 
 <details>
 <summary><h3>A. Daerah bersama</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa angka tiap daerah</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Komplemen pada diagram</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari daerah di luar himpunan sampai latihan menggambar diagram, dengan penekanan pada semesta sebagai kotak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari daerah di luar himpunan sampai memeriksa angka tiap daerah, dengan penekanan pada semesta sebagai kotak.</p>
 
 <details>
 <summary><h3>A. Daerah di luar himpunan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa angka tiap daerah</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Masalah tiga himpunan dengan angka</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengisi irisan tiga sampai latihan menggambar diagram, dengan penekanan pada mengisi irisan dua.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengisi irisan tiga sampai memeriksa angka tiap daerah, dengan penekanan pada mengisi irisan dua.</p>
 
 <details>
 <summary><h3>A. Mengisi irisan tiga</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa angka tiap daerah</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan menempatkan anggota</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh anggota di daerah keliru sampai latihan menggambar diagram, dengan penekanan pada cara memeriksa ulang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh anggota di daerah keliru sampai memeriksa angka tiap daerah, dengan penekanan pada cara memeriksa ulang.</p>
 
 <details>
 <summary><h3>A. Contoh anggota di daerah keliru</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa angka tiap daerah</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan diagram tiga himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai latihan menggambar diagram, dengan penekanan pada soal survei.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal sederhana sampai memeriksa angka tiap daerah, dengan penekanan pada soal survei.</p>
 
 <details>
 <summary><h3>A. Soal sederhana</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa angka tiap daerah</h3></summary>
 
 </details>
 

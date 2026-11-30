@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 25</h2>
 
+<p><strong>Batas Cakupan:</strong> pembagian partisi himpunan — bagian-bagian yang saling lepas beserta penutupannya; prinsip inklusi-eksklusi beserta rumus serta pembuktian umumnya menjadi milik cabang Matematika Diskrit Buku 09, perhitungan peluang kombinatorial menjadi milik cabang Probabilitas Buku 03, kelas ekuivalen dari relasi menjadi milik Buku 28, kombinatorika lanjut menjadi milik cabang Matematika Diskrit.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan partisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi menjadi bagian sampai latihan memeriksa syarat partisi, dengan penekanan pada bagian tak kosong.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi menjadi bagian sampai mencatat bagian yang terbentuk, dengan penekanan pada bagian tak kosong.</p>
 
 <details>
 <summary><h3>A. Membagi menjadi bagian</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa syarat partisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat bagian yang terbentuk</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Bagian saling lepas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari irisan kosong sampai latihan memeriksa syarat partisi, dengan penekanan pada contoh dua bagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari irisan kosong sampai mencatat bagian yang terbentuk, dengan penekanan pada contoh dua bagian.</p>
 
 <details>
 <summary><h3>A. Irisan kosong</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa syarat partisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat bagian yang terbentuk</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Partisi dan relasi ekuivalen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pengantar hubungan sampai latihan memeriksa syarat partisi, dengan penekanan pada contoh kelas paralel.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pengantar hubungan sampai mencatat bagian yang terbentuk, dengan penekanan pada contoh kelas paralel.</p>
 
 <details>
 <summary><h3>A. Pengantar hubungan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa syarat partisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat bagian yang terbentuk</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Partisi kasar dan halus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sedikit bagian besar sampai latihan memeriksa syarat partisi, dengan penekanan pada banyak bagian kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sedikit bagian besar sampai mencatat bagian yang terbentuk, dengan penekanan pada banyak bagian kecil.</p>
 
 <details>
 <summary><h3>A. Sedikit bagian besar</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa syarat partisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat bagian yang terbentuk</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Partisi dalam pengelompokan tugas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari membagi anggota kelompok sampai latihan memeriksa syarat partisi, dengan penekanan pada memeriksa keseimbangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi anggota kelompok sampai mencatat bagian yang terbentuk, dengan penekanan pada memeriksa keseimbangan.</p>
 
 <details>
 <summary><h3>A. Membagi anggota kelompok</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa syarat partisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat bagian yang terbentuk</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Partisi dan diagram Venn</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari gambar bagian terpisah sampai latihan memeriksa syarat partisi, dengan penekanan pada memeriksa daerah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari gambar bagian terpisah sampai mencatat bagian yang terbentuk, dengan penekanan pada memeriksa daerah.</p>
 
 <details>
 <summary><h3>A. Gambar bagian terpisah</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa syarat partisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat bagian yang terbentuk</h3></summary>
 
 </details>
 

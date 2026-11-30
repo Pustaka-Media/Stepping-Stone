@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 06</h2>
 
+<p><strong>Batas Cakupan:</strong> hukum logika — asosiatif, komutatif, distributif, adsorpsi, dan De Morgan untuk proposisi; korespondensi dengan operasi himpunan dibahas pada Buku 22–23, bentuk normal menjadi milik Buku 07.</p>
+
 <details>
 <summary><h2>Bab 1: Pengertian ekuivalensi logis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua rumus nilai sama sampai latihan menyetarakan rumus, dengan penekanan pada lambang ekuivalen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua rumus nilai sama sampai memeriksa tiap langkah, dengan penekanan pada lambang ekuivalen.</p>
 
 <details>
 <summary><h3>A. Dua rumus nilai sama</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menyetarakan rumus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiap langkah</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Hukum negasi ganda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bukan bukan p sama p sampai latihan menyetarakan rumus, dengan penekanan pada contoh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bukan bukan p sama p sampai memeriksa tiap langkah, dengan penekanan pada contoh.</p>
 
 <details>
 <summary><h3>A. Bukan bukan p sama p</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menyetarakan rumus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiap langkah</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Hukum distributif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyebarkan konjungsi sampai latihan menyetarakan rumus, dengan penekanan pada menyebarkan disjungsi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyebarkan konjungsi sampai memeriksa tiap langkah, dengan penekanan pada menyebarkan disjungsi.</p>
 
 <details>
 <summary><h3>A. Menyebarkan konjungsi</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menyetarakan rumus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiap langkah</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Hukum absorpsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari p dan p atau q sama p sampai latihan menyetarakan rumus, dengan penekanan pada contoh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari p dan p atau q sama p sampai memeriksa tiap langkah, dengan penekanan pada contoh.</p>
 
 <details>
 <summary><h3>A. P dan p atau q sama p</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menyetarakan rumus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiap langkah</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Membuktikan ekuivalensi tanpa tabel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari deret penyetaraan sampai latihan menyetarakan rumus, dengan penekanan pada contoh De Morgan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari deret penyetaraan sampai mencatat hukum yang dipakai, dengan penekanan pada contoh De Morgan.</p>
 
 <details>
 <summary><h3>A. Deret penyetaraan</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menyetarakan rumus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat hukum yang dipakai</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan penyetaraan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu hukum sampai latihan menyetarakan rumus, dengan penekanan pada soal dua hukum.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu hukum sampai memeriksa tiap langkah, dengan penekanan pada soal dua hukum.</p>
 
 <details>
 <summary><h3>A. Soal satu hukum</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menyetarakan rumus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa tiap langkah</h3></summary>
 
 </details>
 

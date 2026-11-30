@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 29</h2>
 
+<p><strong>Batas Cakupan:</strong> sifat fungsi — injektif, surjektif, dan bijektif — beserta pembuktian sifatnya; komposisi serta invers fungsi menjadi milik Buku 30, fungsi aljabar beserta operasinya menjadi milik cabang Aljabar Buku 06, transformasi grafik fungsi menjadi milik cabang Calculus Buku 02.</p>
+
 <details>
 <summary><h2>Bab 1: Pengertian fungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aturan pemasangan sampai latihan menguji sifat fungsi, dengan penekanan pada satu masukan satu keluaran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan pemasangan sampai memeriksa pasangan masukan keluaran, dengan penekanan pada satu masukan satu keluaran.</p>
 
 <details>
 <summary><h3>A. Aturan pemasangan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menguji sifat fungsi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa pasangan masukan keluaran</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Menyajikan fungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus sampai latihan menguji sifat fungsi, dengan penekanan pada tabel.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus sampai memeriksa pasangan masukan keluaran, dengan penekanan pada tabel.</p>
 
 <details>
 <summary><h3>A. Rumus</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menguji sifat fungsi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa pasangan masukan keluaran</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Fungsi bijektif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari injektif sekaligus surjektif sampai latihan menguji sifat fungsi, dengan penekanan pada contoh fungsi linear.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari injektif sekaligus surjektif sampai memeriksa pasangan masukan keluaran, dengan penekanan pada contoh fungsi linear.</p>
 
 <details>
 <summary><h3>A. Injektif sekaligus surjektif</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menguji sifat fungsi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa pasangan masukan keluaran</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Banyaknya fungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aturan perkalian sampai latihan menguji sifat fungsi, dengan penekanan pada contoh domain tiga kodomain dua.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan perkalian sampai memeriksa pasangan masukan keluaran, dengan penekanan pada contoh domain tiga kodomain dua.</p>
 
 <details>
 <summary><h3>A. Aturan perkalian</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menguji sifat fungsi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa pasangan masukan keluaran</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum fungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari satu masukan dua keluaran sampai latihan menguji sifat fungsi, dengan penekanan pada tertukar domain dan kodomain.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari satu masukan dua keluaran sampai memeriksa pasangan masukan keluaran, dengan penekanan pada tertukar domain dan kodomain.</p>
 
 <details>
 <summary><h3>A. Satu masukan dua keluaran</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menguji sifat fungsi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa pasangan masukan keluaran</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Fungsi dalam kehidupan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari harga barang sampai latihan menguji sifat fungsi, dengan penekanan pada suhu harian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari harga barang sampai memeriksa pasangan masukan keluaran, dengan penekanan pada suhu harian.</p>
 
 <details>
 <summary><h3>A. Harga barang</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menguji sifat fungsi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa pasangan masukan keluaran</h3></summary>
 
 </details>
 

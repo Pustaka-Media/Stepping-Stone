@@ -58,8 +58,11 @@ def rapi(teks: str) -> str:
     return teks[:1].upper() + teks[1:] if teks else teks
 
 
-def bangun(dasar: Path, nomor: int, judul: str, bab: list, pola: list[int]) -> str:
+def bangun(dasar: Path, nomor: int, judul: str, bab: list, pola: list[int],
+           batas: str = "") -> str:
     baris = [f"<h1>{rapi(judul)}</h1>", "", f"<h2>Daftar Bab Buku {nomor:02d}</h2>", ""]
+    if batas:
+        baris += [f"<p><strong>Batas Cakupan:</strong> {batas}</p>", ""]
     for i, (judul_bab, subbab) in enumerate(bab):
         judul_bab = rapi(judul_bab)
         subbab = [rapi(x) for x in subbab]
@@ -117,6 +120,7 @@ def main() -> int:
         buku = isi["buku"]
         bab_rumpun = isi.get("bab")
         spesifik = isi.get("tulang")          # tulang khusus per buku (opsional)
+        daftar_batas = isi.get("batas") or []  # catatan batas cakupan per buku (opsional)
         berkas = sorted(dir_rumpun.glob("Blueprint Buku *.md"))
         if len(buku) != len(berkas):
             print(f"  ! {nama_rumpun}: judul buku di peta {len(buku)} vs berkas {len(berkas)}")
@@ -130,7 +134,8 @@ def main() -> int:
             if not bab:
                 print(f"  ! {f.name}: tidak ada tulang bab")
                 continue
-            teks = bangun(dir_rumpun, nomor, judul, bab, susun(len(bab)))
+            batas = daftar_batas[i] if i < len(daftar_batas) else ""
+            teks = bangun(dir_rumpun, nomor, judul, bab, susun(len(bab)), batas)
             n_bab += len(bab)
             n_sub += teks.count("<summary><h3>")
             total["buku"] += 1

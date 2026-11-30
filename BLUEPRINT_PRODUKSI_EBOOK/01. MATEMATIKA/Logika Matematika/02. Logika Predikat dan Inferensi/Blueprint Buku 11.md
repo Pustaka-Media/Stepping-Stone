@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 11</h2>
 
+<p><strong>Batas Cakupan:</strong> menerjemahkan bahasa alami ke rumus proposisional dan predikat dengan simbol yang tepat; dasar proposisi menjadi milik Buku 02–04, dasar predikat menjadi milik Buku 08–10, penelaahan kesalahan terjemahan menjadi milik Buku 31.</p>
+
 <details>
 <summary><h2>Bab 1: Langkah menerjemahkan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menandai objek sampai latihan menerjemahkan kalimat, dengan penekanan pada menandai sifat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menandai objek sampai memeriksa domain yang dipakai, dengan penekanan pada menandai sifat.</p>
 
 <details>
 <summary><h3>A. Menandai objek</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa domain yang dipakai</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Kata ada dan beberapa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari padanan kuantor eksistensial sampai latihan menerjemahkan kalimat, dengan penekanan pada contoh kalimat berita.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari padanan kuantor eksistensial sampai memeriksa domain yang dipakai, dengan penekanan pada contoh kalimat berita.</p>
 
 <details>
 <summary><h3>A. Padanan kuantor eksistensial</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa domain yang dipakai</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Kata kecuali</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun pengecualian sampai latihan menerjemahkan kalimat, dengan penekanan pada contoh kalimat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun pengecualian sampai memeriksa domain yang dipakai, dengan penekanan pada contoh kalimat.</p>
 
 <details>
 <summary><h3>A. Menyusun pengecualian</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa domain yang dipakai</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kalimat perbandingan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari lebih besar sampai memeriksa hasil, dengan penekanan pada paling besar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari lebih besar sampai memeriksa domain yang dipakai, dengan penekanan pada paling besar.</p>
 
 <details>
 <summary><h3>A. Lebih besar</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa domain yang dipakai</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Menerjemahkan paragraf penuh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memecah menjadi kalimat sampai latihan menerjemahkan kalimat, dengan penekanan pada menyeragamkan domain.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah menjadi kalimat sampai memeriksa domain yang dipakai, dengan penekanan pada menyeragamkan domain.</p>
 
 <details>
 <summary><h3>A. Memecah menjadi kalimat</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa domain yang dipakai</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan terjemahan bertingkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu kuantor sampai latihan menerjemahkan kalimat, dengan penekanan pada soal dua kuantor.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal satu kuantor sampai memeriksa domain yang dipakai, dengan penekanan pada soal dua kuantor.</p>
 
 <details>
 <summary><h3>A. Soal satu kuantor</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa domain yang dipakai</h3></summary>
 
 </details>
 

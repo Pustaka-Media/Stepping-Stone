@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 12</h2>
 
+<p><strong>Batas Cakupan:</strong> aturan inferensi proposisional — modus ponens, modus tollens, silogisme hipotetis, disjungsi sederhana — beserta uji kevalidan argumen; falasi menjadi milik Buku 31, inferensi berkuantor menjadi milik Buku 13, anatomi argumen menjadi milik Buku 32.</p>
+
 <details>
 <summary><h2>Bab 1: Apa itu aturan inferensi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari langkah sah dari premis sampai latihan memilih aturan, dengan penekanan pada bentuk baku argumen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langkah sah dari premis sampai memeriksa sah tidaknya langkah, dengan penekanan pada bentuk baku argumen.</p>
 
 <details>
 <summary><h3>A. Langkah sah dari premis</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan memilih aturan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Silogisme hipotetis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rantai implikasi sampai latihan memilih aturan, dengan penekanan pada menyimpulkan ujung ke ujung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rantai implikasi sampai memeriksa sah tidaknya langkah, dengan penekanan pada menyimpulkan ujung ke ujung.</p>
 
 <details>
 <summary><h3>A. Rantai implikasi</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan memilih aturan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Aturan penambahan disjungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari p menyimpulkan p atau q sampai latihan memilih aturan, dengan penekanan pada contoh kalimat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari p menyimpulkan p atau q sampai memeriksa sah tidaknya langkah, dengan penekanan pada contoh kalimat.</p>
 
 <details>
 <summary><h3>A. Dari p menyimpulkan p atau q</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan memilih aturan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kesalahan mengafirmasi konsekuen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh sesat sampai latihan memilih aturan, dengan penekanan pada memeriksa dengan tabel.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh sesat sampai memeriksa sah tidaknya langkah, dengan penekanan pada memeriksa dengan tabel.</p>
 
 <details>
 <summary><h3>A. Contoh sesat</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan memilih aturan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Pembuktian dengan aturan inferensi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih aturan tepat sampai latihan memilih aturan, dengan penekanan pada contoh argumen empat premis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih aturan tepat sampai memeriksa sah tidaknya langkah, dengan penekanan pada contoh argumen empat premis.</p>
 
 <details>
 <summary><h3>A. Memilih aturan tepat</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan memilih aturan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan umum deret pembuktian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari melompati langkah sampai latihan memilih aturan, dengan penekanan pada memakai aturan salah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari melompati langkah sampai memeriksa sah tidaknya langkah, dengan penekanan pada memakai aturan salah.</p>
 
 <details>
 <summary><h3>A. Melompati langkah</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan memilih aturan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa sah tidaknya langkah</h3></summary>
 
 </details>
 

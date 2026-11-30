@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 13</h2>
 
+<p><strong>Batas Cakupan:</strong> aturan inferensi predikat — generalisasi, instantiasi, dan contoh penyangkal — beserta argumen berkuantor; aturan proposisional menjadi milik Buku 12, negasi berkuantor menjadi milik Buku 10, pembuktian formal menjadi milik rumpun 03.</p>
+
 <details>
 <summary><h2>Bab 1: Aturan instansiasi universal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari semua ke satu contoh sampai latihan menyusun deret, dengan penekanan pada contoh bilangan asli.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari semua ke satu contoh sampai memeriksa nama saksi, dengan penekanan pada contoh bilangan asli.</p>
 
 <details>
 <summary><h3>A. Dari semua ke satu contoh</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun deret</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa nama saksi</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Generalisasi eksistensial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari satu contoh ke ada sampai latihan menyusun deret, dengan penekanan pada contoh bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari satu contoh ke ada sampai memeriksa nama saksi, dengan penekanan pada contoh bilangan.</p>
 
 <details>
 <summary><h3>A. Dari satu contoh ke ada</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun deret</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa nama saksi</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Kesalahan generalisasi terlalu cepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dari satu contoh ke semua sampai latihan menyusun deret, dengan penekanan pada contoh nilai satu siswa.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dari satu contoh ke semua sampai memeriksa nama saksi, dengan penekanan pada contoh nilai satu siswa.</p>
 
 <details>
 <summary><h3>A. Dari satu contoh ke semua</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun deret</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa nama saksi</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Pembuktian dengan kontradiksi berkuantor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengandaikan negasi sampai latihan menyusun deret, dengan penekanan pada contoh tidak ada bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengandaikan negasi sampai memeriksa nama saksi, dengan penekanan pada contoh tidak ada bilangan.</p>
 
 <details>
 <summary><h3>A. Mengandaikan negasi</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun deret</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa nama saksi</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Membaca argumen berkuantor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menandai kuantor sampai latihan menyusun deret, dengan penekanan pada menandai predikat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menandai kuantor sampai memeriksa nama saksi, dengan penekanan pada menandai predikat.</p>
 
 <details>
 <summary><h3>A. Menandai kuantor</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun deret</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa nama saksi</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Hubungan proposisional dan predikat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aturan proposisional tetap dipakai sampai latihan menyusun deret, dengan penekanan pada contoh gabungan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan proposisional tetap dipakai sampai memeriksa nama saksi, dengan penekanan pada contoh gabungan.</p>
 
 <details>
 <summary><h3>A. Aturan proposisional tetap dipakai</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menyusun deret</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa nama saksi</h3></summary>
 
 </details>
 

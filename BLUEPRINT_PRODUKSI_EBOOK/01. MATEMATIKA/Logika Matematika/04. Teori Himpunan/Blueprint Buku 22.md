@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 22</h2>
 
+<p><strong>Batas Cakupan:</strong> operasi gabungan, irisan, selisih, dan komplemen beserta cara menghitungnya; hukum serta identitas operasi menjadi milik Buku 23, representasi visualnya menjadi milik Buku 21, hukum logika proposisional setara menjadi milik Buku 06.</p>
+
 <details>
 <summary><h2>Bab 1: Irisan himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari anggota bersama sampai latihan mengerjakan operasi, dengan penekanan pada lambang irisan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari anggota bersama sampai memeriksa dengan diagram, dengan penekanan pada lambang irisan.</p>
 
 <details>
 <summary><h3>A. Anggota bersama</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan mengerjakan operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dengan diagram</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Komplemen himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari anggota semesta di luar himpunan sampai latihan mengerjakan operasi, dengan penekanan pada lambang komplemen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari anggota semesta di luar himpunan sampai memeriksa dengan diagram, dengan penekanan pada lambang komplemen.</p>
 
 <details>
 <summary><h3>A. Anggota semesta di luar himpunan</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan mengerjakan operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dengan diagram</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Sifat komutatif operasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari irisan komutatif sampai latihan mengerjakan operasi, dengan penekanan pada gabungan komutatif.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari irisan komutatif sampai memeriksa dengan diagram, dengan penekanan pada gabungan komutatif.</p>
 
 <details>
 <summary><h3>A. Irisan komutatif</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan mengerjakan operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dengan diagram</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Operasi dengan himpunan kosong</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari irisan dengan kosong sampai latihan mengerjakan operasi, dengan penekanan pada gabungan dengan kosong.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari irisan dengan kosong sampai memeriksa dengan diagram, dengan penekanan pada gabungan dengan kosong.</p>
 
 <details>
 <summary><h3>A. Irisan dengan kosong</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan mengerjakan operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dengan diagram</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Operasi himpunan dalam program</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kumpulan data sampai latihan mengerjakan operasi, dengan penekanan pada contoh irisan dua daftar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kumpulan data sampai memeriksa dengan diagram, dengan penekanan pada contoh irisan dua daftar.</p>
 
 <details>
 <summary><h3>A. Kumpulan data</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan mengerjakan operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dengan diagram</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan operasi campuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal tiga himpunan sampai latihan mengerjakan operasi, dengan penekanan pada soal komplemen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal tiga himpunan sampai memeriksa dengan diagram, dengan penekanan pada soal komplemen.</p>
 
 <details>
 <summary><h3>A. Soal tiga himpunan</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan mengerjakan operasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa dengan diagram</h3></summary>
 
 </details>
 

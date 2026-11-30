@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 08</h2>
 
+<p><strong>Batas Cakupan:</strong> sintaksis logika predikat — predikat, variabel bebas-terikat, dan domain pembicaraan; kuantor menjadi milik Buku 09–10, aturan inferensi predikat menjadi milik Buku 13, kalkulus resolusi serta Skolem menjadi milik jenjang S2 dan cabang Ilmu Komputer.</p>
+
 <details>
 <summary><h2>Bab 1: Batas logika proposisional</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari atom tak dapat dipecah sampai latihan menilai predikat, dengan penekanan pada kesulitan argumen umum.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari atom tak dapat dipecah sampai memeriksa contoh pada domain, dengan penekanan pada kesulitan argumen umum.</p>
 
 <details>
 <summary><h3>A. Atom tak dapat dipecah</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai predikat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh pada domain</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Domain pembicaraan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari semesta pembicaraan sampai latihan menilai predikat, dengan penekanan pada memilih domain sempit.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari semesta pembicaraan sampai memeriksa contoh pada domain, dengan penekanan pada memilih domain sempit.</p>
 
 <details>
 <summary><h3>A. Semesta pembicaraan</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai predikat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh pada domain</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Atom dalam logika predikat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari predikat yang sudah terisi sampai latihan menilai predikat, dengan penekanan pada huruf predikat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari predikat yang sudah terisi sampai memeriksa contoh pada domain, dengan penekanan pada huruf predikat.</p>
 
 <details>
 <summary><h3>A. Predikat yang sudah terisi</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai predikat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh pada domain</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Predikat dan hubungan keluarga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari ayah dari sampai latihan menilai predikat, dengan penekanan pada kakak dari.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ayah dari sampai memeriksa contoh pada domain, dengan penekanan pada kakak dari.</p>
 
 <details>
 <summary><h3>A. Ayah dari</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai predikat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh pada domain</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum predikat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengira predikat sudah bernilai sampai latihan menilai predikat, dengan penekanan pada salah memilih domain.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengira predikat sudah bernilai sampai memeriksa contoh pada domain, dengan penekanan pada salah memilih domain.</p>
 
 <details>
 <summary><h3>A. Mengira predikat sudah bernilai</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai predikat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh pada domain</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Predikat dalam program komputer</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari fungsi bernilai benar salah sampai latihan menilai predikat, dengan penekanan pada contoh uji bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari fungsi bernilai benar salah sampai memeriksa contoh pada domain, dengan penekanan pada contoh uji bilangan.</p>
 
 <details>
 <summary><h3>A. Fungsi bernilai benar salah</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai predikat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh pada domain</h3></summary>
 
 </details>
 

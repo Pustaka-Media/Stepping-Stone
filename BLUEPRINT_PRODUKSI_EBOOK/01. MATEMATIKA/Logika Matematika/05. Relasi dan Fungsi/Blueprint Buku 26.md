@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 26</h2>
 
+<p><strong>Batas Cakupan:</strong> relasi sebagai himpunan pasangan berurutan beserta sifat refleksif, simetris, antisimetris, dan transitif; cara menyajikan relasi menjadi milik Buku 27, relasi ekuivalen serta urutan menjadi milik Buku 28, dasar teori himpunan menjadi milik rumpun 04.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan relasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari hubungan antar anggota sampai latihan memeriksa sifat relasi, dengan penekanan pada contoh lebih dari.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari hubungan antar anggota sampai mencatat pasangan yang diuji, dengan penekanan pada contoh lebih dari.</p>
 
 <details>
 <summary><h3>A. Hubungan antar anggota</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa sifat relasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat pasangan yang diuji</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Relasi pada satu himpunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari anggota dari himpunan yang sama sampai latihan memeriksa sifat relasi, dengan penekanan pada contoh bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari anggota dari himpunan yang sama sampai mencatat pasangan yang diuji, dengan penekanan pada contoh bilangan.</p>
 
 <details>
 <summary><h3>A. Anggota dari himpunan yang sama</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa sifat relasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat pasangan yang diuji</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Sifat transitif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rantai hubungan sampai latihan memeriksa sifat relasi, dengan penekanan pada contoh lebih besar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rantai hubungan sampai mencatat pasangan yang diuji, dengan penekanan pada contoh lebih besar.</p>
 
 <details>
 <summary><h3>A. Rantai hubungan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa sifat relasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat pasangan yang diuji</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Relasi urutan parsial awal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari refleksif antisimetris transitif sampai latihan memeriksa sifat relasi, dengan penekanan pada contoh pembagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari refleksif antisimetris transitif sampai mencatat pasangan yang diuji, dengan penekanan pada contoh pembagian.</p>
 
 <details>
 <summary><h3>A. Refleksif antisimetris transitif</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa sifat relasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat pasangan yang diuji</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum sifat relasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memeriksa satu contoh saja sampai latihan memeriksa sifat relasi, dengan penekanan pada lupa domain.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memeriksa satu contoh saja sampai mencatat pasangan yang diuji, dengan penekanan pada lupa domain.</p>
 
 <details>
 <summary><h3>A. Memeriksa satu contoh saja</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa sifat relasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat pasangan yang diuji</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Relasi pada bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari habis membagi sampai latihan memeriksa sifat relasi, dengan penekanan pada lebih kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari habis membagi sampai mencatat pasangan yang diuji, dengan penekanan pada lebih kecil.</p>
 
 <details>
 <summary><h3>A. Habis membagi</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan memeriksa sifat relasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencatat pasangan yang diuji</h3></summary>
 
 </details>
 

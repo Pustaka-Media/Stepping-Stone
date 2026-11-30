@@ -91,9 +91,13 @@ def main() -> int:
         elif kunci == "BUKU":
             if rumpun is None:
                 raise SystemExit("BUKU muncul sebelum RUMPUN")
-            buku = {"judul": nilai, "templat": [], "bab": []}
+            buku = {"judul": nilai, "templat": [], "bab": [], "batas": ""}
             rumpun["buku"].append(buku)
             n_naskah += 1
+        elif kunci == "BATAS":
+            if buku is None:
+                raise SystemExit("BATAS muncul sebelum BUKU")
+            buku["batas"] = nilai
         elif kunci == "TPL":
             if buku is None:
                 raise SystemExit("TPL muncul sebelum BUKU")
@@ -118,6 +122,13 @@ def main() -> int:
                     judul, sub = bab
                     if len(sub) == 4 and b["templat"]:   # lengkapi butir kelima khas buku
                         sub = sub + [b["templat"][j % len(b["templat"])]]
+                    # variasi jumlah subbab antar bab (Pasal 7 / P7-04): sebagian bab 6 butir
+                    if len(sub) == 5 and j % 3 == 0 and b["templat"]:
+                        for d in range(1, len(b["templat"]) + 1):
+                            calon = b["templat"][(j + d) % len(b["templat"])]
+                            if calon not in sub:
+                                sub = sub + [calon]
+                                break
                     if not 5 <= len(sub) <= 7:
                         raise SystemExit(f"{nama} / {b['judul']}: bab '{judul}' punya {len(sub)} subbab, harus 5-7")
                     if len(set(sub)) != len(sub):
@@ -129,8 +140,9 @@ def main() -> int:
                 tulang.append([bab, subbab_bab(bab, b["templat"], POLA_SUBBAB[j], j)])
             isi["tulang"].append(tulang)
         isi.pop("templat", None)
+        isi["batas"] = [b["batas"] for b in isi["buku"]]
         # judul buku dikembalikan sebagai daftar string (dipakai alat kerangka)
-        isi["buku"] = [b if isinstance(b, str) else b["judul"] for b in isi["buku"]]
+        isi["buku"] = [b["judul"] for b in isi["buku"]]
 
     Path(sys.argv[2]).write_text(json.dumps(peta, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     jumlah_bab = sum(len(t) for isi in peta["rumpun"].values() for t in isi["tulang"])

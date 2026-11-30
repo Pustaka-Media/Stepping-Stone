@@ -21,7 +21,8 @@
        "contoh lebih dari",
        "contoh bersaudara",
        "manfaat relasi",
-       "latihan memeriksa sifat relasi"
+       "latihan memeriksa sifat relasi",
+       "mencatat pasangan yang diuji"
       ]
      ],
      [
@@ -51,7 +52,8 @@
        "contoh bilangan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan memeriksa sifat relasi"
+       "latihan memeriksa sifat relasi",
+       "mencatat pasangan yang diuji"
       ]
      ],
      [
@@ -81,7 +83,8 @@
        "contoh lebih besar",
        "contoh tidak transitif",
        "menyimpulkan",
-       "latihan memeriksa sifat relasi"
+       "latihan memeriksa sifat relasi",
+       "mencatat pasangan yang diuji"
       ]
      ],
      [
@@ -111,7 +114,8 @@
        "contoh pembagian",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan memeriksa sifat relasi"
+       "latihan memeriksa sifat relasi",
+       "mencatat pasangan yang diuji"
       ]
      ],
      [
@@ -141,7 +145,8 @@
        "lupa domain",
        "tertukar simetris dan antisimetris",
        "cara memperbaiki",
-       "latihan memeriksa sifat relasi"
+       "latihan memeriksa sifat relasi",
+       "mencatat pasangan yang diuji"
       ]
      ],
      [
@@ -171,7 +176,8 @@
        "lebih kecil",
        "contoh pemeriksaan",
        "menyimpulkan",
-       "latihan memeriksa sifat relasi"
+       "latihan memeriksa sifat relasi",
+       "mencatat pasangan yang diuji"
       ]
      ],
      [
@@ -203,7 +209,8 @@
        "matriks",
        "diagram panah",
        "memilih cara yang sesuai",
-       "latihan menggambar diagram panah"
+       "latihan menggambar diagram panah",
+       "memeriksa isi matriks"
       ]
      ],
      [
@@ -233,7 +240,8 @@
        "kolom untuk range",
        "angka nol dan satu",
        "contoh matriks kecil",
-       "latihan menggambar diagram panah"
+       "latihan menggambar diagram panah",
+       "memeriksa isi matriks"
       ]
      ],
      [
@@ -263,7 +271,8 @@
        "contoh pembanding",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menggambar diagram panah"
+       "latihan menggambar diagram panah",
+       "memeriksa isi matriks"
       ]
      ],
      [
@@ -293,7 +302,8 @@
        "contoh hitungan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menggambar diagram panah"
+       "latihan menggambar diagram panah",
+       "memeriksa isi matriks"
       ]
      ],
      [
@@ -323,7 +333,8 @@
        "salah membaca baris kolom",
        "panah terbalik",
        "cara memperbaiki",
-       "latihan menggambar diagram panah"
+       "latihan menggambar diagram panah",
+       "memeriksa isi matriks"
       ]
      ],
      [
@@ -353,7 +364,8 @@
        "kelebihan matriks",
        "kelebihan diagram",
        "menyimpulkan",
-       "latihan menggambar diagram panah"
+       "latihan menggambar diagram panah",
+       "memeriksa isi matriks"
       ]
      ],
      [
@@ -385,7 +397,8 @@
        "contoh kesamaan",
        "contoh kongruensi",
        "memeriksa hasil",
-       "latihan membentuk kelas"
+       "latihan membentuk kelas",
+       "memeriksa tiga sifat"
       ]
      ],
      [
@@ -415,7 +428,8 @@
        "contoh pembagian",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membentuk kelas"
+       "latihan membentuk kelas",
+       "memeriksa tiga sifat"
       ]
      ],
      [
@@ -445,7 +459,8 @@
        "kelas sisa satu",
        "contoh himpunan sisa",
        "memeriksa hasil",
-       "latihan membentuk kelas"
+       "latihan membentuk kelas",
+       "memeriksa tiga sifat"
       ]
      ],
      [
@@ -475,7 +490,8 @@
        "contoh pembagi bilangan",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan membentuk kelas"
+       "latihan membentuk kelas",
+       "memeriksa tiga sifat"
       ]
      ],
      [
@@ -505,7 +521,8 @@
        "salah menyusun kelas",
        "tertukar urutan parsial",
        "cara memperbaiki",
-       "latihan membentuk kelas"
+       "latihan membentuk kelas",
+       "memeriksa tiga sifat"
       ]
      ],
      [
@@ -535,7 +552,8 @@
        "memeriksa hasil",
        "menyimpulkan",
        "menuliskan rapi",
-       "latihan membentuk kelas"
+       "latihan membentuk kelas",
+       "memeriksa tiga sifat"
       ]
      ],
      [
@@ -567,7 +585,8 @@
        "satu masukan satu keluaran",
        "contoh dua bukan fungsi",
        "memeriksa hasil",
-       "latihan menguji sifat fungsi"
+       "latihan menguji sifat fungsi",
+       "memeriksa pasangan masukan keluaran"
       ]
      ],
      [
@@ -597,7 +616,8 @@
        "tabel",
        "grafik",
        "contoh tiga cara",
-       "latihan menguji sifat fungsi"
+       "latihan menguji sifat fungsi",
+       "memeriksa pasangan masukan keluaran"
       ]
      ],
      [
@@ -627,7 +647,8 @@
        "contoh fungsi linear",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menguji sifat fungsi"
+       "latihan menguji sifat fungsi",
+       "memeriksa pasangan masukan keluaran"
       ]
      ],
      [
@@ -657,7 +678,8 @@
        "contoh domain tiga kodomain dua",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menguji sifat fungsi"
+       "latihan menguji sifat fungsi",
+       "memeriksa pasangan masukan keluaran"
       ]
      ],
      [
@@ -687,7 +709,8 @@
        "tertukar domain dan kodomain",
        "salah menguji injektif",
        "cara memperbaiki",
-       "latihan menguji sifat fungsi"
+       "latihan menguji sifat fungsi",
+       "memeriksa pasangan masukan keluaran"
       ]
      ],
      [
@@ -717,7 +740,8 @@
        "suhu harian",
        "contoh data",
        "menilai kegunaan",
-       "latihan menguji sifat fungsi"
+       "latihan menguji sifat fungsi",
+       "memeriksa pasangan masukan keluaran"
       ]
      ],
      [
@@ -749,7 +773,8 @@
        "urutan berpengaruh",
        "contoh dua rumus",
        "memeriksa hasil",
-       "latihan menghitung komposisi"
+       "latihan menghitung komposisi",
+       "memeriksa urutan pengerjaan"
       ]
      ],
      [
@@ -779,7 +804,8 @@
        "membandingkan hasil",
        "memeriksa",
        "menyimpulkan",
-       "latihan menghitung komposisi"
+       "latihan menghitung komposisi",
+       "memeriksa urutan pengerjaan"
       ]
      ],
      [
@@ -809,7 +835,8 @@
        "contoh pembanding",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menghitung komposisi"
+       "latihan menghitung komposisi",
+       "memeriksa urutan pengerjaan"
       ]
      ],
      [
@@ -839,7 +866,8 @@
        "contoh grafik",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan menghitung komposisi"
+       "latihan menghitung komposisi",
+       "memeriksa urutan pengerjaan"
       ]
      ],
      [
@@ -869,7 +897,8 @@
        "lupa domain",
        "menganggap selalu komutatif",
        "cara memperbaiki",
-       "latihan menghitung komposisi"
+       "latihan menghitung komposisi",
+       "memeriksa urutan pengerjaan"
       ]
      ],
      [
@@ -899,7 +928,8 @@
        "contoh dua langkah",
        "memeriksa hasil",
        "menilai kegunaan",
-       "latihan menghitung komposisi"
+       "latihan menghitung komposisi",
+       "memeriksa urutan pengerjaan"
       ]
      ],
      [
@@ -923,6 +953,13 @@
       ]
      ]
     ]
+   ],
+   "batas": [
+    "relasi sebagai himpunan pasangan berurutan beserta sifat refleksif, simetris, antisimetris, dan transitif; cara menyajikan relasi menjadi milik Buku 27, relasi ekuivalen serta urutan menjadi milik Buku 28, dasar teori himpunan menjadi milik rumpun 04.",
+    "representasi relasi lewat matriks relasi dan diagram panah; sifat relasi menjadi milik Buku 26, graf sebagai struktur diskrit menjadi milik cabang Matematika Diskrit, teori matriks sebagai struktur menjadi milik cabang Aljabar.",
+    "relasi ekuivalen, kelas ekuivalen, kaitannya dengan partisi, serta relasi urutan parsial beserta diagram Hasse; sifat dasar relasi menjadi milik Buku 26, partisi himpunan murni menjadi milik Buku 25, teori urutan lanjut menjadi milik jenjang S2.",
+    "sifat fungsi — injektif, surjektif, dan bijektif — beserta pembuktian sifatnya; komposisi serta invers fungsi menjadi milik Buku 30, fungsi aljabar beserta operasinya menjadi milik cabang Aljabar Buku 06, transformasi grafik fungsi menjadi milik cabang Calculus Buku 02.",
+    "komposisi fungsi, fungsi invers, dan sifat balikan; sifat dasar fungsi menjadi milik Buku 29, fungsi aljabar komputasional menjadi milik cabang Aljabar Buku 06, fungsi invers trigonometri pada tingkat dasar (definisi-grafik) menjadi milik cabang Trigonometri Buku 09, dan pemilihan cabang utama untuk keperluan kalkulus beserta turunan serta antiturundannya menjadi milik cabang Calculus Buku 07."
    ]
   }
  }

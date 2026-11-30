@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 30</h2>
 
+<p><strong>Batas Cakupan:</strong> komposisi fungsi, fungsi invers, dan sifat balikan; sifat dasar fungsi menjadi milik Buku 29, fungsi aljabar komputasional menjadi milik cabang Aljabar Buku 06, fungsi invers trigonometri pada tingkat dasar (definisi-grafik) menjadi milik cabang Trigonometri Buku 09, dan pemilihan cabang utama untuk keperluan kalkulus beserta turunan serta antiturundannya menjadi milik cabang Calculus Buku 07.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan komposisi fungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua fungsi berurutan sampai latihan menghitung komposisi, dengan penekanan pada urutan berpengaruh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua fungsi berurutan sampai memeriksa urutan pengerjaan, dengan penekanan pada urutan berpengaruh.</p>
 
 <details>
 <summary><h3>A. Dua fungsi berurutan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menghitung komposisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan pengerjaan</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Sifat komposisi tidak komutatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua urutan sampai latihan menghitung komposisi, dengan penekanan pada membandingkan hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh dua urutan sampai memeriksa urutan pengerjaan, dengan penekanan pada membandingkan hasil.</p>
 
 <details>
 <summary><h3>A. Contoh dua urutan</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menghitung komposisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan pengerjaan</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Fungsi identitas pada komposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari tidak mengubah hasil sampai latihan menghitung komposisi, dengan penekanan pada contoh pembanding.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari tidak mengubah hasil sampai memeriksa urutan pengerjaan, dengan penekanan pada contoh pembanding.</p>
 
 <details>
 <summary><h3>A. Tidak mengubah hasil</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menghitung komposisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan pengerjaan</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Invers dan grafik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pencerminan terhadap garis diagonal sampai latihan menghitung komposisi, dengan penekanan pada contoh grafik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pencerminan terhadap garis diagonal sampai memeriksa urutan pengerjaan, dengan penekanan pada contoh grafik.</p>
 
 <details>
 <summary><h3>A. Pencerminan terhadap garis diagonal</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menghitung komposisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan pengerjaan</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum komposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari salah urutan sampai latihan menghitung komposisi, dengan penekanan pada lupa domain.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari salah urutan sampai memeriksa urutan pengerjaan, dengan penekanan pada lupa domain.</p>
 
 <details>
 <summary><h3>A. Salah urutan</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menghitung komposisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan pengerjaan</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Komposisi dalam pemrograman</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari fungsi bertingkat sampai latihan menghitung komposisi, dengan penekanan pada contoh dua langkah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari fungsi bertingkat sampai memeriksa urutan pengerjaan, dengan penekanan pada contoh dua langkah.</p>
 
 <details>
 <summary><h3>A. Fungsi bertingkat</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menghitung komposisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa urutan pengerjaan</h3></summary>
 
 </details>
 

@@ -5,6 +5,7 @@ CABANG=Logika Matematika
 RUMPUN=05. Relasi dan Fungsi
 
 BUKU=Relasi dan Sifat-Sifatnya
+BATAS=relasi sebagai himpunan pasangan berurutan beserta sifat refleksif, simetris, antisimetris, dan transitif; cara menyajikan relasi menjadi milik Buku 27, relasi ekuivalen serta urutan menjadi milik Buku 28, dasar teori himpunan menjadi milik rumpun 04.
 TPL=latihan memeriksa sifat relasi ~ mencatat pasangan yang diuji ~ memberi contoh penyangkal
 BAB=gagasan relasi | hubungan antar anggota ~ contoh lebih dari ~ contoh bersaudara ~ manfaat relasi
 BAB=relasi sebagai himpunan pasangan | pasangan berurutan ~ contoh relasi kecil ~ membaca daftar pasangan ~ memeriksa hasil
@@ -26,6 +27,7 @@ BAB=soal cerita relasi | membaca data ~ menyusun pasangan ~ memeriksa sifat ~ me
 BAB=kajian kasus peta pertemanan kelas | mendata pertemanan ~ memeriksa sifat ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Representasi Relasi: Matriks dan Diagram Panah
+BATAS=representasi relasi lewat matriks relasi dan diagram panah; sifat relasi menjadi milik Buku 26, graf sebagai struktur diskrit menjadi milik cabang Matematika Diskrit, teori matriks sebagai struktur menjadi milik cabang Aljabar.
 TPL=latihan menggambar diagram panah ~ memeriksa isi matriks ~ mencatat hasil bacaan
 BAB=cara merepresentasikan relasi | daftar pasangan ~ matriks ~ diagram panah ~ memilih cara yang sesuai
 BAB=diagram panah | titik domain dan range ~ anak panah ~ contoh relasi kecil ~ memeriksa gambar
@@ -47,6 +49,7 @@ BAB=soal cerita representasi | membaca data ~ memilih representasi ~ memeriksa h
 BAB=kajian kasus jadwal pelajaran | menyusun relasi guru dan kelas ~ memilih representasi ~ memeriksa hasil ~ menyimpulkan
 
 BUKU=Relasi Ekuivalen, Partisi, dan Urutan Parsial
+BATAS=relasi ekuivalen, kelas ekuivalen, kaitannya dengan partisi, serta relasi urutan parsial beserta diagram Hasse; sifat dasar relasi menjadi milik Buku 26, partisi himpunan murni menjadi milik Buku 25, teori urutan lanjut menjadi milik jenjang S2.
 TPL=latihan membentuk kelas ~ memeriksa tiga sifat ~ mencatat hasil pembagian
 BAB=relasi ekuivalen | refleksif simetris transitif ~ contoh kesamaan ~ contoh kongruensi ~ memeriksa hasil
 BAB=kelas ekuivalen | kumpulan anggota setara ~ contoh kelas sisa ~ memeriksa hasil ~ menyimpulkan
@@ -68,6 +71,7 @@ BAB=soal cerita pengelompokan siswa | membaca aturan ~ membentuk kelas ~ memerik
 BAB=kajian kasus pengelompokan barang | membaca kriteria ~ membentuk kelas ~ memeriksa hasil ~ menyimpulkan
 
 BUKU=Fungsi: Injektif, Surjektif, dan Bijektif
+BATAS=sifat fungsi — injektif, surjektif, dan bijektif — beserta pembuktian sifatnya; komposisi serta invers fungsi menjadi milik Buku 30, fungsi aljabar beserta operasinya menjadi milik cabang Aljabar Buku 06, transformasi grafik fungsi menjadi milik cabang Calculus Buku 02.
 TPL=latihan menguji sifat fungsi ~ memeriksa pasangan masukan keluaran ~ mencatat kesimpulan
 BAB=pengertian fungsi | aturan pemasangan ~ satu masukan satu keluaran ~ contoh dua bukan fungsi ~ memeriksa hasil
 BAB=notasi fungsi | lambang fungsi ~ menuliskan nilai fungsi ~ contoh dua fungsi ~ memeriksa hasil
@@ -89,6 +93,7 @@ BAB=soal cerita fungsi | membaca aturan pemasangan ~ menentukan sifat ~ memeriks
 BAB=kajian kasus konversi satuan | menghubungkan dua satuan ~ memeriksa bijektif ~ menyimpulkan ~ menuliskan laporan
 
 BUKU=Komposisi dan Invers Fungsi
+BATAS=komposisi fungsi, fungsi invers, dan sifat balikan; sifat dasar fungsi menjadi milik Buku 29, fungsi aljabar komputasional menjadi milik cabang Aljabar Buku 06, fungsi invers trigonometri pada tingkat dasar (definisi-grafik) menjadi milik cabang Trigonometri Buku 09, dan pemilihan cabang utama untuk keperluan kalkulus beserta turunan serta antiturundannya menjadi milik cabang Calculus Buku 07.
 TPL=latihan menghitung komposisi ~ memeriksa urutan pengerjaan ~ menuliskan rumus akhir
 BAB=gagasan komposisi fungsi | dua fungsi berurutan ~ urutan berpengaruh ~ contoh dua rumus ~ memeriksa hasil
 BAB=notasi komposisi | lambang komposisi ~ membaca arah pengerjaan ~ contoh hitung ~ memeriksa hasil

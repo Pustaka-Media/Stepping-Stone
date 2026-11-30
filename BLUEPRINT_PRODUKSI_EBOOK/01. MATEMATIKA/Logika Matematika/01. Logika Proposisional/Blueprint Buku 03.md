@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 03</h2>
 
+<p><strong>Batas Cakupan:</strong> negasi, konjungsi, dan disjungsi beserta sifat dasarnya; implikasi serta biimplikasi menjadi milik Buku 04, ekuivalensi logis menjadi milik Buku 06, penerjemahan ke operasi himpunan menjadi milik Buku 23.</p>
+
 <details>
 <summary><h2>Bab 1: Kata hubung logika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari fungsi penghubung sampai latihan menerjemahkan kalimat, dengan penekanan pada jenis utama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari fungsi penghubung sampai memeriksa hasil dengan tabel, dengan penekanan pada jenis utama.</p>
 
 <details>
 <summary><h3>A. Fungsi penghubung</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa hasil dengan tabel</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Disjungsi inklusif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kata atau salah satu sampai latihan menerjemahkan kalimat, dengan penekanan pada benar bila minimal satu benar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kata atau salah satu sampai memeriksa hasil dengan tabel, dengan penekanan pada benar bila minimal satu benar.</p>
 
 <details>
 <summary><h3>A. Kata atau salah satu</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa hasil dengan tabel</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Tabel kebenaran disjungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari empat baris sampai latihan menerjemahkan kalimat, dengan penekanan pada kolom hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari empat baris sampai memeriksa hasil dengan tabel, dengan penekanan pada kolom hasil.</p>
 
 <details>
 <summary><h3>A. Empat baris</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa hasil dengan tabel</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Negasi konjungsi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bukan dari p dan q sampai latihan menerjemahkan kalimat, dengan penekanan pada setara bukan p atau bukan q.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bukan dari p dan q sampai memeriksa hasil dengan tabel, dengan penekanan pada setara bukan p atau bukan q.</p>
 
 <details>
 <summary><h3>A. Bukan dari p dan q</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa hasil dengan tabel</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kata hubung dalam bahasa Indonesia</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dan juga sampai latihan menerjemahkan kalimat, dengan penekanan pada maupun.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dan juga sampai memeriksa hasil dengan tabel, dengan penekanan pada maupun.</p>
 
 <details>
 <summary><h3>A. Dan juga</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa hasil dengan tabel</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Kesalahan umum kata hubung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyamakan atau inklusif dan eksklusif sampai latihan menerjemahkan kalimat, dengan penekanan pada salah menempatkan kurung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyamakan atau inklusif dan eksklusif sampai memeriksa hasil dengan tabel, dengan penekanan pada salah menempatkan kurung.</p>
 
 <details>
 <summary><h3>A. Menyamakan atau inklusif dan eksklusif</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menerjemahkan kalimat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa hasil dengan tabel</h3></summary>
 
 </details>
 

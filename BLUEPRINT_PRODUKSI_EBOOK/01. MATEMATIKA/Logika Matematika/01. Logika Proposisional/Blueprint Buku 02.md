@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 02</h2>
 
+<p><strong>Batas Cakupan:</strong> proposisi atomik dan majemuk beserta nilai kebenarannya; kata hubung rinci menjadi milik Buku 03–04, kalkulus proposisional menjadi milik Buku 05–06, logika predikat menjadi milik rumpun 02.</p>
+
 <details>
 <summary><h2>Bab 1: Pengertian proposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kalimat yang bernilai benar atau salah sampai latihan menilai kebenaran, dengan penekanan pada ciri proposisi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kalimat yang bernilai benar atau salah sampai memeriksa contoh dengan fakta, dengan penekanan pada ciri proposisi.</p>
 
 <details>
 <summary><h3>A. Kalimat yang bernilai benar atau salah</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai kebenaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Variabel proposisional</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memberi nama p q r sampai latihan menilai kebenaran, dengan penekanan pada kegunaan penamaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memberi nama p q r sampai memeriksa contoh dengan fakta, dengan penekanan pada kegunaan penamaan.</p>
 
 <details>
 <summary><h3>A. Memberi nama p q r</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai kebenaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Proposisi yang selalu salah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kontradiksi sebagai istilah sampai latihan menilai kebenaran, dengan penekanan pada contoh sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kontradiksi sebagai istilah sampai memeriksa contoh dengan fakta, dengan penekanan pada contoh sederhana.</p>
 
 <details>
 <summary><h3>A. Kontradiksi sebagai istilah</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai kebenaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kebenaran dan konteks</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kalimat bergantung waktu sampai latihan menilai kebenaran, dengan penekanan pada kalimat bergantung tempat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kalimat bergantung waktu sampai memeriksa contoh dengan fakta, dengan penekanan pada kalimat bergantung tempat.</p>
 
 <details>
 <summary><h3>A. Kalimat bergantung waktu</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai kebenaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kekonsistenan kumpulan proposisi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kumpulan dapat benar bersama sampai latihan menilai kebenaran, dengan penekanan pada kumpulan bertentangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kumpulan dapat benar bersama sampai memeriksa contoh dengan fakta, dengan penekanan pada kumpulan bertentangan.</p>
 
 <details>
 <summary><h3>A. Kumpulan dapat benar bersama</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai kebenaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Latihan menilai kebenaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari soal pernyataan tunggal sampai latihan menilai kebenaran, dengan penekanan pada soal pernyataan majemuk.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal pernyataan tunggal sampai memeriksa contoh dengan fakta, dengan penekanan pada soal pernyataan majemuk.</p>
 
 <details>
 <summary><h3>A. Soal pernyataan tunggal</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menilai kebenaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa contoh dengan fakta</h3></summary>
 
 </details>
 

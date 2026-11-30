@@ -5,6 +5,7 @@ CABANG=Logika Matematika
 RUMPUN=02. Logika Predikat dan Inferensi
 
 BUKU=Logika Predikat: Predikat, Variabel, dan Domain
+BATAS=sintaksis logika predikat — predikat, variabel bebas-terikat, dan domain pembicaraan; kuantor menjadi milik Buku 09–10, aturan inferensi predikat menjadi milik Buku 13, kalkulus resolusi serta Skolem menjadi milik jenjang S2 dan cabang Ilmu Komputer.
 TPL=latihan menilai predikat ~ memeriksa contoh pada domain ~ menuliskan lambangnya
 BAB=batas logika proposisional | atom tak dapat dipecah ~ kesulitan argumen umum ~ contoh dua kalimat ~ perlunya predikat
 BAB=predikat sebagai fungsi pernyataan | predikat butuh isi ~ contoh predikat bilangan prima ~ predikat dua tempat ~ menilai predikat
@@ -26,6 +27,7 @@ BAB=soal cerita berpredikat | membaca pernyataan ~ menentukan domain ~ menuliska
 BAB=kajian kasus daftar nilai siswa | memilih predikat lulus ~ menetapkan domain ~ menilai siswa ~ menyimpulkan
 
 BUKU=Kuantor Universal dan Eksistensial
+BATAS=kuantor universal dan eksistensial beserta pembacaan kalimat berkuantor; kuantor bersarang serta negasinya menjadi milik Buku 10, terjemahan bahasa alami menjadi milik Buku 11, dasar negasi definisi kalkulus dipakai oleh cabang Calculus Buku 03.
 TPL=latihan membaca lambang kuantor ~ memeriksa contoh dan penyangkal ~ menuliskan kesimpulan
 BAB=gagasan kuantor | menyatakan semua ~ menyatakan ada ~ lambang masing-masing ~ contoh kalimat
 BAB=kuantor universal | untuk setiap ~ membaca lambang ~ contoh pada bilangan asli ~ menilai kebenaran
@@ -47,6 +49,7 @@ BAB=soal cerita berkuantor | membaca pernyataan ~ menetapkan domain ~ menilai ke
 BAB=kajian kasus aturan perpustakaan | membaca aturan ~ menuliskan kuantor ~ menguji kasus ~ menyimpulkan
 
 BUKU=Kuantor Bersarang dan Negasi Kalimat Berkuantor
+BATAS=kuantor bersarang, urutan kuantor, dan negasi kalimat berkuantor; kuantor dasar menjadi milik Buku 09, aturan inferensi berkuantor menjadi milik Buku 13, penerapan negasi definisi kalkulus menjadi milik cabang Calculus Buku 03.
 TPL=latihan menegasikan dari luar ~ memeriksa urutan kuantor ~ menuliskan hasil akhir
 BAB=kuantor bersarang | dua kuantor berturut ~ membaca dari luar ~ contoh setiap ada ~ contoh ada setiap
 BAB=urutan kuantor mempengaruhi arti | setiap lalu ada ~ ada lalu setiap ~ contoh bilangan ~ membandingkan dua kalimat
@@ -68,6 +71,7 @@ BAB=soal cerita kuantor bersarang | membaca pernyataan ~ memilih urutan ~ menila
 BAB=kajian kasus jadwal kelas | membaca aturan jadwal ~ menuliskan kuantor ~ menguji kasus ~ menyimpulkan
 
 BUKU=Bahasa Alami ke Rumus Predikat
+BATAS=menerjemahkan bahasa alami ke rumus proposisional dan predikat dengan simbol yang tepat; dasar proposisi menjadi milik Buku 02–04, dasar predikat menjadi milik Buku 08–10, penelaahan kesalahan terjemahan menjadi milik Buku 31.
 TPL=latihan menerjemahkan kalimat ~ memeriksa domain yang dipakai ~ menuliskan ulang rumus
 BAB=langkah menerjemahkan | menandai objek ~ menandai sifat ~ menandai hubungan ~ menyusun lambang
 BAB=memilih domain yang tepat | domain bilangan ~ domain orang ~ domain benda ~ akibat pilihan domain
@@ -89,6 +93,7 @@ BAB=soal cerita aturan sekolah | membaca tata tertib ~ menuliskan rumus ~ menguj
 BAB=kajian kasus pengumuman beasiswa | membaca pengumuman ~ menuliskan syarat ~ menguji pelamar ~ menyimpulkan
 
 BUKU=Aturan Inferensi Proposisional
+BATAS=aturan inferensi proposisional — modus ponens, modus tollens, silogisme hipotetis, disjungsi sederhana — beserta uji kevalidan argumen; falasi menjadi milik Buku 31, inferensi berkuantor menjadi milik Buku 13, anatomi argumen menjadi milik Buku 32.
 TPL=latihan memilih aturan ~ memeriksa sah tidaknya langkah ~ menuliskan alasan tiap baris
 BAB=apa itu aturan inferensi | langkah sah dari premis ~ bentuk baku argumen ~ lambang turunan ~ contoh singkat
 BAB=modus ponens | jika p maka q dan p ~ menyimpulkan q ~ contoh kalimat ~ memeriksa hasil
@@ -110,6 +115,7 @@ BAB=soal cerita berantai | membaca aturan berlapis ~ menyusun rantai ~ menyimpul
 BAB=kajian kasus keputusan organisasi | membaca notulen rapat ~ menandai premis ~ menerapkan aturan ~ menyimpulkan
 
 BUKU=Aturan Inferensi Predikat dan Argumen Berkuantor
+BATAS=aturan inferensi predikat — generalisasi, instantiasi, dan contoh penyangkal — beserta argumen berkuantor; aturan proposisional menjadi milik Buku 12, negasi berkuantor menjadi milik Buku 10, pembuktian formal menjadi milik rumpun 03.
 TPL=latihan menyusun deret ~ memeriksa nama saksi ~ menuliskan kesimpulan
 BAB=aturan instansiasi universal | dari semua ke satu contoh ~ contoh bilangan asli ~ memeriksa hasil ~ menyimpulkan
 BAB=generalisasi universal | dari sembarang contoh ke semua ~ syarat unsur sembarang ~ contoh pembuktian ~ memeriksa hasil

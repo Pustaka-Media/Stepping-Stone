@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 16</h2>
 
+<p><strong>Batas Cakupan:</strong> pembuktian kontradiksi — asumsi penyangkal hingga benturan — beserta kesiapan negasi pernyataan sebagai prasyaratnya; negasi berkuantor menjadi milik Buku 10, pembuktian langsung menjadi milik Buku 15, konstruksi eksplisit menjadi milik Buku 17.</p>
+
 <details>
 <summary><h2>Bab 1: Gagasan pembuktian kontradiksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengandaikan negasi sampai latihan mengandaikan negasi, dengan penekanan pada menurunkan kemustahilan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengandaikan negasi sampai mencari pertentangan, dengan penekanan pada menurunkan kemustahilan.</p>
 
 <details>
 <summary><h3>A. Mengandaikan negasi</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan mengandaikan negasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencari pertentangan</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Kontradiksi pada ketakhinggaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh bilangan prima tak hingga sampai latihan mengandaikan negasi, dengan penekanan pada menurunkan pertentangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh bilangan prima tak hingga sampai mencari pertentangan, dengan penekanan pada menurunkan pertentangan.</p>
 
 <details>
 <summary><h3>A. Contoh bilangan prima tak hingga</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan mengandaikan negasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencari pertentangan</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Mencari pertentangan yang tepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih dua klaim bertentangan sampai latihan mengandaikan negasi, dengan penekanan pada contoh bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih dua klaim bertentangan sampai mencari pertentangan, dengan penekanan pada contoh bilangan.</p>
 
 <details>
 <summary><h3>A. Memilih dua klaim bertentangan</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan mengandaikan negasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencari pertentangan</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Kontradiksi pada persamaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengandaikan ada solusi sampai latihan mengandaikan negasi, dengan penekanan pada contoh soal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengandaikan ada solusi sampai mencari pertentangan, dengan penekanan pada contoh soal.</p>
 
 <details>
 <summary><h3>A. Mengandaikan ada solusi</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan mengandaikan negasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencari pertentangan</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kapan kontradiksi lebih baik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari klaim berbentuk negasi sampai latihan mengandaikan negasi, dengan penekanan pada klaim tentang ketiadaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari klaim berbentuk negasi sampai mencari pertentangan, dengan penekanan pada klaim tentang ketiadaan.</p>
 
 <details>
 <summary><h3>A. Klaim berbentuk negasi</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan mengandaikan negasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencari pertentangan</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Membandingkan tiga cara bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari langsung sampai latihan mengandaikan negasi, dengan penekanan pada kontraposisi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari langsung sampai mencari pertentangan, dengan penekanan pada kontraposisi.</p>
 
 <details>
 <summary><h3>A. Langsung</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan mengandaikan negasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Mencari pertentangan</h3></summary>
 
 </details>
 

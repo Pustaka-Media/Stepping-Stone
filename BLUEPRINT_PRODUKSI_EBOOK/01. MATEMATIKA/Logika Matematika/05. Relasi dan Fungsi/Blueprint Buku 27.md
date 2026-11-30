@@ -2,10 +2,12 @@
 
 <h2>Daftar Bab Buku 27</h2>
 
+<p><strong>Batas Cakupan:</strong> representasi relasi lewat matriks relasi dan diagram panah; sifat relasi menjadi milik Buku 26, graf sebagai struktur diskrit menjadi milik cabang Matematika Diskrit, teori matriks sebagai struktur menjadi milik cabang Aljabar.</p>
+
 <details>
 <summary><h2>Bab 1: Cara merepresentasikan relasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari daftar pasangan sampai latihan menggambar diagram panah, dengan penekanan pada matriks.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari daftar pasangan sampai memeriksa isi matriks, dengan penekanan pada matriks.</p>
 
 <details>
 <summary><h3>A. Daftar pasangan</h3></summary>
@@ -29,6 +31,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram panah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa isi matriks</h3></summary>
 
 </details>
 
@@ -101,7 +108,7 @@
 <details>
 <summary><h2>Bab 4: Matriks relasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari baris untuk domain sampai latihan menggambar diagram panah, dengan penekanan pada kolom untuk range.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari baris untuk domain sampai memeriksa isi matriks, dengan penekanan pada kolom untuk range.</p>
 
 <details>
 <summary><h3>A. Baris untuk domain</h3></summary>
@@ -125,6 +132,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram panah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa isi matriks</h3></summary>
 
 </details>
 
@@ -197,7 +209,7 @@
 <details>
 <summary><h2>Bab 7: Matriks relasi simetris</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari matriks sama dengan transposnya sampai latihan menggambar diagram panah, dengan penekanan pada contoh pembanding.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari matriks sama dengan transposnya sampai memeriksa isi matriks, dengan penekanan pada contoh pembanding.</p>
 
 <details>
 <summary><h3>A. Matriks sama dengan transposnya</h3></summary>
@@ -221,6 +233,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram panah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa isi matriks</h3></summary>
 
 </details>
 
@@ -293,7 +310,7 @@
 <details>
 <summary><h2>Bab 10: Relasi invers dalam matriks</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari transpos matriks sampai latihan menggambar diagram panah, dengan penekanan pada contoh hitungan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari transpos matriks sampai memeriksa isi matriks, dengan penekanan pada contoh hitungan.</p>
 
 <details>
 <summary><h3>A. Transpos matriks</h3></summary>
@@ -317,6 +334,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram panah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa isi matriks</h3></summary>
 
 </details>
 
@@ -389,7 +411,7 @@
 <details>
 <summary><h2>Bab 13: Kesalahan umum representasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari urutan anggota tak konsisten sampai latihan menggambar diagram panah, dengan penekanan pada salah membaca baris kolom.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari urutan anggota tak konsisten sampai memeriksa isi matriks, dengan penekanan pada salah membaca baris kolom.</p>
 
 <details>
 <summary><h3>A. Urutan anggota tak konsisten</h3></summary>
@@ -413,6 +435,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram panah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa isi matriks</h3></summary>
 
 </details>
 
@@ -485,7 +512,7 @@
 <details>
 <summary><h2>Bab 16: Membandingkan tiga representasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kelebihan daftar sampai latihan menggambar diagram panah, dengan penekanan pada kelebihan matriks.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kelebihan daftar sampai memeriksa isi matriks, dengan penekanan pada kelebihan matriks.</p>
 
 <details>
 <summary><h3>A. Kelebihan daftar</h3></summary>
@@ -509,6 +536,11 @@
 
 <details>
 <summary><h3>E. Latihan menggambar diagram panah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa isi matriks</h3></summary>
 
 </details>
 
