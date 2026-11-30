@@ -1,0 +1,1112 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Logika Matematika",
+ "rumpun": {
+  "02. Logika Predikat dan Inferensi": {
+   "buku": [
+    "Logika Predikat: Predikat, Variabel, dan Domain",
+    "Kuantor Universal dan Eksistensial",
+    "Kuantor Bersarang dan Negasi Kalimat Berkuantor",
+    "Bahasa Alami ke Rumus Predikat",
+    "Aturan Inferensi Proposisional",
+    "Aturan Inferensi Predikat dan Argumen Berkuantor"
+   ],
+   "tulang": [
+    [
+     [
+      "batas logika proposisional",
+      [
+       "atom tak dapat dipecah",
+       "kesulitan argumen umum",
+       "contoh dua kalimat",
+       "perlunya predikat",
+       "latihan menilai predikat"
+      ]
+     ],
+     [
+      "predikat sebagai fungsi pernyataan",
+      [
+       "predikat butuh isi",
+       "contoh predikat bilangan prima",
+       "predikat dua tempat",
+       "menilai predikat",
+       "memeriksa contoh pada domain"
+      ]
+     ],
+     [
+      "variabel dan konstanta",
+      [
+       "variabel sebagai tempat kosong",
+       "konstanta sebagai isi tetap",
+       "contoh campuran",
+       "membedakan keduanya",
+       "menuliskan lambangnya"
+      ]
+     ],
+     [
+      "domain pembicaraan",
+      [
+       "semesta pembicaraan",
+       "memilih domain sempit",
+       "pengaruh domain pada nilai",
+       "contoh bilangan asli",
+       "latihan menilai predikat"
+      ]
+     ],
+     [
+      "kalimat berpredikat satu tempat",
+      [
+       "contoh dengan satu isi",
+       "menilai pada domain",
+       "contoh bilangan genap",
+       "memeriksa hasil",
+       "memeriksa contoh pada domain"
+      ]
+     ],
+     [
+      "predikat dua tempat",
+      [
+       "relasi antar dua objek",
+       "contoh lebih besar dari",
+       "contoh bersahabat dengan",
+       "menilai pasangan",
+       "menuliskan lambangnya"
+      ]
+     ],
+     [
+      "atom dalam logika predikat",
+      [
+       "predikat yang sudah terisi",
+       "huruf predikat",
+       "contoh atom benar",
+       "contoh atom salah",
+       "latihan menilai predikat"
+      ]
+     ],
+     [
+      "menerjemahkan kalimat sederhana",
+      [
+       "menemukan predikat",
+       "menetapkan variabel",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "memeriksa contoh pada domain"
+      ]
+     ],
+     [
+      "predikat dan sifat matematika",
+      [
+       "genap dan ganjil",
+       "prima dan komposit",
+       "sejajar dan tegak lurus",
+       "menilai contoh",
+       "menuliskan lambangnya"
+      ]
+     ],
+     [
+      "predikat dan hubungan keluarga",
+      [
+       "ayah dari",
+       "kakak dari",
+       "contoh silsilah",
+       "menilai pasangan",
+       "latihan menilai predikat"
+      ]
+     ],
+     [
+      "himpunan kebenaran predikat",
+      [
+       "kumpulan objek yang memenuhi",
+       "contoh pada domain kecil",
+       "membaca anggota",
+       "memeriksa hasil",
+       "memeriksa contoh pada domain"
+      ]
+     ],
+     [
+      "predikat tanpa isi",
+      [
+       "variabel bebas",
+       "kalimat terbuka berpredikat",
+       "contoh",
+       "mengisi untuk menilai",
+       "menuliskan lambangnya"
+      ]
+     ],
+     [
+      "kesalahan umum predikat",
+      [
+       "mengira predikat sudah bernilai",
+       "salah memilih domain",
+       "tertukar tempat argumen",
+       "cara memperbaiki",
+       "latihan menilai predikat"
+      ]
+     ],
+     [
+      "latihan menerjemahkan",
+      [
+       "soal satu tempat",
+       "soal dua tempat",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa contoh pada domain"
+      ]
+     ],
+     [
+      "dari proposisional ke predikat",
+      [
+       "menulis ulang atom",
+       "memecah klaim umum",
+       "contoh dua kalimat",
+       "memeriksa hasil",
+       "menuliskan lambangnya"
+      ]
+     ],
+     [
+      "predikat dalam program komputer",
+      [
+       "fungsi bernilai benar salah",
+       "contoh uji bilangan",
+       "memeriksa keluaran",
+       "menilai kegunaan",
+       "latihan menilai predikat"
+      ]
+     ],
+     [
+      "soal cerita berpredikat",
+      [
+       "membaca pernyataan",
+       "menentukan domain",
+       "menuliskan predikat",
+       "menilai",
+       "memeriksa contoh pada domain"
+      ]
+     ],
+     [
+      "kajian kasus daftar nilai siswa",
+      [
+       "memilih predikat lulus",
+       "menetapkan domain",
+       "menilai siswa",
+       "menyimpulkan",
+       "menuliskan lambangnya"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kuantor",
+      [
+       "menyatakan semua",
+       "menyatakan ada",
+       "lambang masing-masing",
+       "contoh kalimat",
+       "latihan membaca lambang kuantor"
+      ]
+     ],
+     [
+      "kuantor universal",
+      [
+       "untuk setiap",
+       "membaca lambang",
+       "contoh pada bilangan asli",
+       "menilai kebenaran",
+       "memeriksa contoh dan penyangkal"
+      ]
+     ],
+     [
+      "kuantor eksistensial",
+      [
+       "ada sekurang-kurangnya satu",
+       "membaca lambang",
+       "contoh pada bilangan bulat",
+       "menilai kebenaran",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "semesta pembicaraan kuantor",
+      [
+       "domain menentukan nilai",
+       "domain sempit",
+       "domain luas",
+       "contoh dua domain",
+       "latihan membaca lambang kuantor"
+      ]
+     ],
+     [
+      "kuantor universal yang salah",
+      [
+       "satu penyangkal cukup",
+       "mencari contoh berlawanan",
+       "contoh bilangan prima",
+       "memeriksa hasil",
+       "memeriksa contoh dan penyangkal"
+      ]
+     ],
+     [
+      "kuantor eksistensial yang benar",
+      [
+       "satu contoh cukup",
+       "contoh saksi",
+       "contoh bilangan kuadrat",
+       "memeriksa hasil",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "negasi kuantor universal",
+      [
+       "bukan untuk setiap",
+       "setara ada yang tidak",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "latihan membaca lambang kuantor"
+      ]
+     ],
+     [
+      "negasi kuantor eksistensial",
+      [
+       "bukan ada",
+       "setara semua tidak",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "memeriksa contoh dan penyangkal"
+      ]
+     ],
+     [
+      "kuantor dan predikat dua tempat",
+      [
+       "urutan kuantor",
+       "contoh setiap orang mengenal seseorang",
+       "membaca arti",
+       "memeriksa hasil",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "menerjemahkan kalimat sehari-hari",
+      [
+       "menemukan kata setiap",
+       "menemukan kata ada",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "latihan membaca lambang kuantor"
+      ]
+     ],
+     [
+      "kuantor dalam definisi matematika",
+      [
+       "definisi bilangan genap",
+       "definisi bilangan prima",
+       "membaca lambang",
+       "menilai contoh",
+       "memeriksa contoh dan penyangkal"
+      ]
+     ],
+     [
+      "kuantor terbatas pada himpunan",
+      [
+       "membatasi domain",
+       "menuliskan syarat",
+       "contoh bilangan asli lebih dari lima",
+       "memeriksa hasil",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "kesalahan umum kuantor",
+      [
+       "membalik negasi",
+       "menukar urutan kuantor",
+       "lupa domain",
+       "cara memperbaiki",
+       "latihan membaca lambang kuantor"
+      ]
+     ],
+     [
+      "latihan menilai kalimat berkuantor",
+      [
+       "soal universal",
+       "soal eksistensial",
+       "soal negasi",
+       "pembahasan",
+       "memeriksa contoh dan penyangkal"
+      ]
+     ],
+     [
+      "kuantor dan himpunan kebenaran",
+      [
+       "hubungan dengan himpunan",
+       "contoh pada domain kecil",
+       "memeriksa anggota",
+       "menyimpulkan",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "kuantor pada dua tempat berpasangan",
+      [
+       "setiap pasangan",
+       "contoh relasi lebih besar",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membaca lambang kuantor"
+      ]
+     ],
+     [
+      "soal cerita berkuantor",
+      [
+       "membaca pernyataan",
+       "menetapkan domain",
+       "menilai kebenaran",
+       "menuliskan alasan",
+       "memeriksa contoh dan penyangkal"
+      ]
+     ],
+     [
+      "kajian kasus aturan perpustakaan",
+      [
+       "membaca aturan",
+       "menuliskan kuantor",
+       "menguji kasus",
+       "menyimpulkan",
+       "menuliskan kesimpulan"
+      ]
+     ]
+    ],
+    [
+     [
+      "kuantor bersarang",
+      [
+       "dua kuantor berturut",
+       "membaca dari luar",
+       "contoh setiap ada",
+       "contoh ada setiap",
+       "latihan menegasikan dari luar"
+      ]
+     ],
+     [
+      "urutan kuantor mempengaruhi arti",
+      [
+       "setiap lalu ada",
+       "ada lalu setiap",
+       "contoh bilangan",
+       "membandingkan dua kalimat",
+       "memeriksa urutan kuantor"
+      ]
+     ],
+     [
+      "kuantor universal ganda",
+      [
+       "untuk setiap x dan y",
+       "contoh sifat komutatif",
+       "memeriksa kebenaran",
+       "menyimpulkan",
+       "menuliskan hasil akhir"
+      ]
+     ],
+     [
+      "kuantor eksistensial ganda",
+      [
+       "ada x dan y",
+       "contoh dua bilangan",
+       "memeriksa kebenaran",
+       "menyimpulkan",
+       "latihan menegasikan dari luar"
+      ]
+     ],
+     [
+      "pola setiap ada",
+      [
+       "contoh teman sekelas",
+       "memilih saksi bergantung x",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan kuantor"
+      ]
+     ],
+     [
+      "pola ada setiap",
+      [
+       "contoh satu orang untuk semua",
+       "memeriksa hasil",
+       "membandingkan dengan pola sebelumnya",
+       "menyimpulkan",
+       "menuliskan hasil akhir"
+      ]
+     ],
+     [
+      "negasi kuantor bersarang",
+      [
+       "menegasikan dari luar ke dalam",
+       "contoh dua kuantor",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menegasikan dari luar"
+      ]
+     ],
+     [
+      "menerjemahkan kalimat kompleks",
+      [
+       "memecah kalimat panjang",
+       "menandai kuantor",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "memeriksa urutan kuantor"
+      ]
+     ],
+     [
+      "kuantor dengan implikasi",
+      [
+       "untuk setiap jika maka",
+       "contoh bilangan asli",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan hasil akhir"
+      ]
+     ],
+     [
+      "kuantor dengan konjungsi",
+      [
+       "ada yang dan",
+       "contoh bilangan prima",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menegasikan dari luar"
+      ]
+     ],
+     [
+      "domain kosong dan kebenaran",
+      [
+       "kuantor universal pada domain kosong",
+       "kuantor eksistensial pada domain kosong",
+       "contoh pembahasan",
+       "menyimpulkan",
+       "memeriksa urutan kuantor"
+      ]
+     ],
+     [
+      "kuantor pada relasi ekuivalen",
+      [
+       "setiap x berelasi dengan x",
+       "contoh kesamaan bilangan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan hasil akhir"
+      ]
+     ],
+     [
+      "membaca pernyataan matematis",
+      [
+       "menandai kuantor luar",
+       "menandai syarat dalam",
+       "memeriksa contoh",
+       "menyimpulkan",
+       "latihan menegasikan dari luar"
+      ]
+     ],
+     [
+      "kesalahan umum kuantor bersarang",
+      [
+       "menukar urutan tanpa alasan",
+       "salah menegasikan",
+       "melupakan domain",
+       "cara memperbaiki",
+       "memeriksa urutan kuantor"
+      ]
+     ],
+     [
+      "latihan negasi berkuantor",
+      [
+       "soal satu kuantor",
+       "soal dua kuantor",
+       "soal campuran",
+       "pembahasan",
+       "menuliskan hasil akhir"
+      ]
+     ],
+     [
+      "kuantor dan bukti singkat",
+      [
+       "contoh saksi untuk eksistensial",
+       "penyangkal untuk universal",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menegasikan dari luar"
+      ]
+     ],
+     [
+      "soal cerita kuantor bersarang",
+      [
+       "membaca pernyataan",
+       "memilih urutan",
+       "menilai kebenaran",
+       "menuliskan alasan",
+       "memeriksa urutan kuantor"
+      ]
+     ],
+     [
+      "kajian kasus jadwal kelas",
+      [
+       "membaca aturan jadwal",
+       "menuliskan kuantor",
+       "menguji kasus",
+       "menyimpulkan",
+       "menuliskan hasil akhir"
+      ]
+     ]
+    ],
+    [
+     [
+      "langkah menerjemahkan",
+      [
+       "menandai objek",
+       "menandai sifat",
+       "menandai hubungan",
+       "menyusun lambang",
+       "latihan menerjemahkan kalimat"
+      ]
+     ],
+     [
+      "memilih domain yang tepat",
+      [
+       "domain bilangan",
+       "domain orang",
+       "domain benda",
+       "akibat pilihan domain",
+       "memeriksa domain yang dipakai"
+      ]
+     ],
+     [
+      "kata semua dan setiap",
+      [
+       "padanan kuantor universal",
+       "contoh kalimat berita",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "menuliskan ulang rumus"
+      ]
+     ],
+     [
+      "kata ada dan beberapa",
+      [
+       "padanan kuantor eksistensial",
+       "contoh kalimat berita",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "latihan menerjemahkan kalimat"
+      ]
+     ],
+     [
+      "kata tidak ada",
+      [
+       "gabungan negasi dan kuantor",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa domain yang dipakai"
+      ]
+     ],
+     [
+      "kata hanya",
+      [
+       "membatasi cakupan",
+       "contoh hanya siswa kelas sepuluh",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "menuliskan ulang rumus"
+      ]
+     ],
+     [
+      "kata kecuali",
+      [
+       "menyusun pengecualian",
+       "contoh kalimat",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "latihan menerjemahkan kalimat"
+      ]
+     ],
+     [
+      "kata jika dan hanya jika pada bahasa alami",
+      [
+       "menemukan syarat ganda",
+       "contoh kalimat",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "memeriksa domain yang dipakai"
+      ]
+     ],
+     [
+      "kalimat berlapis majemuk",
+      [
+       "dua predikat sekaligus",
+       "contoh siswa rajin dan tepat waktu",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "menuliskan ulang rumus"
+      ]
+     ],
+     [
+      "kalimat perbandingan",
+      [
+       "lebih besar",
+       "paling besar",
+       "contoh bilangan",
+       "menuliskan lambang",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "kalimat kepemilikan",
+      [
+       "setiap orang punya ibu",
+       "contoh keluarga",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "memeriksa domain yang dipakai"
+      ]
+     ],
+     [
+      "kalimat berkonteks waktu",
+      [
+       "setiap saat",
+       "ada saat",
+       "contoh jadwal",
+       "menuliskan lambang",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "menerjemahkan paragraf penuh",
+      [
+       "memecah menjadi kalimat",
+       "menyeragamkan domain",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "latihan menerjemahkan kalimat"
+      ]
+     ],
+     [
+      "menerjemahkan definisi matematika",
+      [
+       "definisi fungsi naik",
+       "definisi bilangan prima",
+       "menuliskan lambang",
+       "memeriksa hasil",
+       "memeriksa domain yang dipakai"
+      ]
+     ],
+     [
+      "kesalahan umum penerjemahan",
+      [
+       "domain tidak konsisten",
+       "tertukar dan dengan jika maka",
+       "salah menempatkan negasi",
+       "cara memperbaiki",
+       "menuliskan ulang rumus"
+      ]
+     ],
+     [
+      "latihan terjemahan bertingkat",
+      [
+       "soal satu kuantor",
+       "soal dua kuantor",
+       "soal paragraf",
+       "pembahasan",
+       "latihan menerjemahkan kalimat"
+      ]
+     ],
+     [
+      "soal cerita aturan sekolah",
+      [
+       "membaca tata tertib",
+       "menuliskan rumus",
+       "menguji kasus",
+       "menyimpulkan",
+       "memeriksa domain yang dipakai"
+      ]
+     ],
+     [
+      "kajian kasus pengumuman beasiswa",
+      [
+       "membaca pengumuman",
+       "menuliskan syarat",
+       "menguji pelamar",
+       "menyimpulkan",
+       "menuliskan ulang rumus"
+      ]
+     ]
+    ],
+    [
+     [
+      "apa itu aturan inferensi",
+      [
+       "langkah sah dari premis",
+       "bentuk baku argumen",
+       "lambang turunan",
+       "contoh singkat",
+       "latihan memilih aturan"
+      ]
+     ],
+     [
+      "modus ponens",
+      [
+       "jika p maka q dan p",
+       "menyimpulkan q",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "memeriksa sah tidaknya langkah"
+      ]
+     ],
+     [
+      "modus tollens",
+      [
+       "jika p maka q dan bukan q",
+       "menyimpulkan bukan p",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "menuliskan alasan tiap baris"
+      ]
+     ],
+     [
+      "silogisme hipotetis",
+      [
+       "rantai implikasi",
+       "menyimpulkan ujung ke ujung",
+       "contoh tiga langkah",
+       "memeriksa hasil",
+       "latihan memilih aturan"
+      ]
+     ],
+     [
+      "silogisme disjungtif",
+      [
+       "p atau q dan bukan p",
+       "menyimpulkan q",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "memeriksa sah tidaknya langkah"
+      ]
+     ],
+     [
+      "konjungsi dan penyederhanaan",
+      [
+       "menambah konjungsi",
+       "mengambil salah satu bagian",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "menuliskan alasan tiap baris"
+      ]
+     ],
+     [
+      "aturan penambahan disjungsi",
+      [
+       "dari p menyimpulkan p atau q",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "kegunaan",
+       "latihan memilih aturan"
+      ]
+     ],
+     [
+      "dilema konstruktif",
+      [
+       "dua implikasi dan dua pilihan",
+       "contoh kalimat",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa sah tidaknya langkah"
+      ]
+     ],
+     [
+      "aturan resolusi",
+      [
+       "dua klausa bertentangan",
+       "menghasilkan klausa baru",
+       "contoh sederhana",
+       "memeriksa hasil",
+       "menuliskan alasan tiap baris"
+      ]
+     ],
+     [
+      "kesalahan mengafirmasi konsekuen",
+      [
+       "contoh sesat",
+       "memeriksa dengan tabel",
+       "menyimpulkan",
+       "cara menghindari",
+       "latihan memilih aturan"
+      ]
+     ],
+     [
+      "kesalahan menegasi anteseden",
+      [
+       "contoh sesat",
+       "memeriksa dengan tabel",
+       "menyimpulkan",
+       "cara menghindari",
+       "memeriksa sah tidaknya langkah"
+      ]
+     ],
+     [
+      "deret pembuktian formal",
+      [
+       "menuliskan nomor langkah",
+       "menuliskan alasan tiap langkah",
+       "contoh tiga langkah",
+       "memeriksa hasil",
+       "menuliskan alasan tiap baris"
+      ]
+     ],
+     [
+      "pembuktian dengan aturan inferensi",
+      [
+       "memilih aturan tepat",
+       "contoh argumen empat premis",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memilih aturan"
+      ]
+     ],
+     [
+      "latihan memilih aturan",
+      [
+       "soal modus ponens",
+       "soal silogisme",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sah tidaknya langkah"
+      ]
+     ],
+     [
+      "aturan inferensi dan argumen sehari-hari",
+      [
+       "membaca iklan",
+       "membaca editorial",
+       "menandai aturan",
+       "menilai",
+       "menuliskan alasan tiap baris"
+      ]
+     ],
+     [
+      "kesalahan umum deret pembuktian",
+      [
+       "melompati langkah",
+       "memakai aturan salah",
+       "lupa menulis alasan",
+       "cara memperbaiki",
+       "latihan memilih aturan"
+      ]
+     ],
+     [
+      "soal cerita berantai",
+      [
+       "membaca aturan berlapis",
+       "menyusun rantai",
+       "menyimpulkan",
+       "memeriksa hasil",
+       "memeriksa sah tidaknya langkah"
+      ]
+     ],
+     [
+      "kajian kasus keputusan organisasi",
+      [
+       "membaca notulen rapat",
+       "menandai premis",
+       "menerapkan aturan",
+       "menyimpulkan",
+       "menuliskan alasan tiap baris"
+      ]
+     ]
+    ],
+    [
+     [
+      "aturan instansiasi universal",
+      [
+       "dari semua ke satu contoh",
+       "contoh bilangan asli",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun deret"
+      ]
+     ],
+     [
+      "generalisasi universal",
+      [
+       "dari sembarang contoh ke semua",
+       "syarat unsur sembarang",
+       "contoh pembuktian",
+       "memeriksa hasil",
+       "memeriksa nama saksi"
+      ]
+     ],
+     [
+      "instansiasi eksistensial",
+      [
+       "dari ada ke satu saksi",
+       "memberi nama saksi",
+       "contoh bilangan",
+       "memeriksa hasil",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "generalisasi eksistensial",
+      [
+       "dari satu contoh ke ada",
+       "contoh bilangan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun deret"
+      ]
+     ],
+     [
+      "urutan pemakaian aturan",
+      [
+       "instansiasi lebih dulu",
+       "contoh dua kuantor",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa nama saksi"
+      ]
+     ],
+     [
+      "argumen berkuantor sah",
+      [
+       "contoh semua manusia fana",
+       "menyusun deret",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "kesalahan generalisasi terlalu cepat",
+      [
+       "dari satu contoh ke semua",
+       "contoh nilai satu siswa",
+       "memeriksa hasil",
+       "cara menghindari",
+       "latihan menyusun deret"
+      ]
+     ],
+     [
+      "kesalahan saksi yang salah",
+      [
+       "memakai nama yang sudah dipakai",
+       "contoh dua eksistensial",
+       "memeriksa hasil",
+       "cara memperbaiki",
+       "memeriksa nama saksi"
+      ]
+     ],
+     [
+      "menyusun pembuktian berkuantor",
+      [
+       "menuliskan target",
+       "memilih aturan",
+       "menuliskan langkah",
+       "memeriksa hasil",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "pembuktian dengan kontradiksi berkuantor",
+      [
+       "mengandaikan negasi",
+       "contoh tidak ada bilangan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun deret"
+      ]
+     ],
+     [
+      "penerapan pada teori bilangan",
+      [
+       "contoh jumlah dua bilangan ganjil",
+       "menyusun argumen",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa nama saksi"
+      ]
+     ],
+     [
+      "penerapan pada himpunan",
+      [
+       "contoh setiap anggota",
+       "menyusun argumen",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "membaca argumen berkuantor",
+      [
+       "menandai kuantor",
+       "menandai predikat",
+       "memeriksa aturan",
+       "menilai",
+       "latihan menyusun deret"
+      ]
+     ],
+     [
+      "kesalahan umum inferensi predikat",
+      [
+       "menukar urutan kuantor",
+       "salah memberi nama saksi",
+       "melupakan domain",
+       "cara memperbaiki",
+       "memeriksa nama saksi"
+      ]
+     ],
+     [
+      "latihan deret berkuantor",
+      [
+       "soal satu kuantor",
+       "soal dua kuantor",
+       "soal campuran",
+       "pembahasan",
+       "menuliskan kesimpulan"
+      ]
+     ],
+     [
+      "hubungan proposisional dan predikat",
+      [
+       "aturan proposisional tetap dipakai",
+       "contoh gabungan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun deret"
+      ]
+     ],
+     [
+      "soal cerita berkuantor",
+      [
+       "membaca pernyataan",
+       "menyusun deret",
+       "menyimpulkan",
+       "memeriksa hasil",
+       "memeriksa nama saksi"
+      ]
+     ],
+     [
+      "kajian kasus data sensus sekolah",
+      [
+       "membaca data",
+       "menyusun pernyataan berkuantor",
+       "menilai klaim",
+       "menyimpulkan",
+       "menuliskan kesimpulan"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}
