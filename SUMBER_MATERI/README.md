@@ -99,16 +99,27 @@ SUMBER_MATERI/
 ├─ 02_pilot_01_aljabar_elementer/
 │  ├─ peta_materi.json                peta bahan 19 bab Buku 01 + status per bab
 │  └─ contoh_rekaman.jsonl            7 rekaman nyata, lolos validasi skema
-└─ 03_korpus/                         tempat teks penuh (di luar Git, lihat README-nya)
+├─ 03_korpus/                         tempat teks penuh (di luar Git, lihat README-nya)
+├─ BAHAN_PEMBANGUNAN_BLUEPRINT/       cermin struktur untuk n8n (lihat README-nya)
+│  ├─ manifest.json                   12 bidang, 95 cabang bernomor, 578 rumpun, 3.663 slot
+│  └─ <bidang>/<nn. cabang>/<rumpun>/
+│     ├─ _indeks_bahan.json           daftar buku + status + nama berkas bahan
+│     └─ Blueprint Buku NN.bahan.json diisi n8n (1 contoh sudah ada)
+└─ alat/                              dua skrip pembangun, keduanya idempoten
+   ├─ bangun_peta_cabang.py
+   └─ bangun_bahan_folder.py
 ```
 
 Perintah untuk membangun ulang `peta_cabang.json` setelah struktur blueprint berubah:
 
 ```bash
-python3 SUMBER_MATERI/alat/bangun_peta_cabang.py
+python3 SUMBER_MATERI/alat/bangun_peta_cabang.py    # 95 cabang + 578 rumpun
+python3 SUMBER_MATERI/alat/bangun_bahan_folder.py   # cermin BAHAN_PEMBANGUNAN_BLUEPRINT
 ```
 
-Keluaran yang sekarang: 12 bidang, 95 cabang, 578 rumpun, 3.663 buku, 8 rumpun sudah berbahan, 15 cabang berstatus pemetaan manual.
+Keluaran `peta_cabang.json`: 12 bidang, 95 cabang, 578 rumpun, 3.663 buku, 8 rumpun sudah berbahan, 15 cabang berstatus pemetaan manual.
+
+Keluaran `BAHAN_PEMBANGUNAN_BLUEPRINT`: 578 berkas indeks, 3.663 slot bahan, 1 contoh bahan terisi. Kedua skrip tidak pernah menghapus berkas bahan hasil n8n.
 
 ---
 

@@ -1,0 +1,143 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "02. TEKNIK MESIN",
+ "nomor_cabang_dalam_bidang": 2,
+ "nomor_cabang_global": 16,
+ "cabang": "Kontrol Mekatronika dan Robotika",
+ "cabang_bernomor": "02. Kontrol Mekatronika dan Robotika",
+ "rumpun": "Robotika dan Sistem Robot Cerdas",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Kontrol Mekatronika dan Robotika/Robotika dan Sistem Robot Cerdas",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/Robotika dan Sistem Robot Cerdas",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 12,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 12
+ },
+ "buku": [
+  {
+   "nomor_buku": 25,
+   "nama_blueprint": "Blueprint Buku 25.md",
+   "nama_berkas_bahan": "Blueprint Buku 25.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 26,
+   "nama_blueprint": "Blueprint Buku 26.md",
+   "nama_berkas_bahan": "Blueprint Buku 26.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 27,
+   "nama_blueprint": "Blueprint Buku 27.md",
+   "nama_berkas_bahan": "Blueprint Buku 27.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 28,
+   "nama_blueprint": "Blueprint Buku 28.md",
+   "nama_berkas_bahan": "Blueprint Buku 28.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 29,
+   "nama_blueprint": "Blueprint Buku 29.md",
+   "nama_berkas_bahan": "Blueprint Buku 29.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 30,
+   "nama_blueprint": "Blueprint Buku 30.md",
+   "nama_berkas_bahan": "Blueprint Buku 30.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 31,
+   "nama_blueprint": "Blueprint Buku 31.md",
+   "nama_berkas_bahan": "Blueprint Buku 31.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 32,
+   "nama_blueprint": "Blueprint Buku 32.md",
+   "nama_berkas_bahan": "Blueprint Buku 32.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 33,
+   "nama_blueprint": "Blueprint Buku 33.md",
+   "nama_berkas_bahan": "Blueprint Buku 33.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 34,
+   "nama_blueprint": "Blueprint Buku 34.md",
+   "nama_berkas_bahan": "Blueprint Buku 34.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 35,
+   "nama_blueprint": "Blueprint Buku 35.md",
+   "nama_berkas_bahan": "Blueprint Buku 35.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 36,
+   "nama_blueprint": "Blueprint Buku 36.md",
+   "nama_berkas_bahan": "Blueprint Buku 36.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

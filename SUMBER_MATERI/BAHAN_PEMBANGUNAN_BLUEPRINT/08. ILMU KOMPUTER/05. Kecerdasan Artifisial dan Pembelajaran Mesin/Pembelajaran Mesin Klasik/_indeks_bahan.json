@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "08. ILMU KOMPUTER",
+ "nomor_cabang_dalam_bidang": 5,
+ "nomor_cabang_global": 64,
+ "cabang": "Kecerdasan Artifisial dan Pembelajaran Mesin",
+ "cabang_bernomor": "05. Kecerdasan Artifisial dan Pembelajaran Mesin",
+ "rumpun": "Pembelajaran Mesin Klasik",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Kecerdasan Artifisial dan Pembelajaran Mesin/Pembelajaran Mesin Klasik",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Pembelajaran Mesin Klasik",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 6
+ },
+ "buku": [
+  {
+   "nomor_buku": 6,
+   "nama_blueprint": "Blueprint Buku 06.md",
+   "nama_berkas_bahan": "Blueprint Buku 06.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 7,
+   "nama_blueprint": "Blueprint Buku 07.md",
+   "nama_berkas_bahan": "Blueprint Buku 07.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 8,
+   "nama_blueprint": "Blueprint Buku 08.md",
+   "nama_berkas_bahan": "Blueprint Buku 08.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 9,
+   "nama_blueprint": "Blueprint Buku 09.md",
+   "nama_berkas_bahan": "Blueprint Buku 09.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 10,
+   "nama_blueprint": "Blueprint Buku 10.md",
+   "nama_berkas_bahan": "Blueprint Buku 10.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 11,
+   "nama_blueprint": "Blueprint Buku 11.md",
+   "nama_berkas_bahan": "Blueprint Buku 11.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

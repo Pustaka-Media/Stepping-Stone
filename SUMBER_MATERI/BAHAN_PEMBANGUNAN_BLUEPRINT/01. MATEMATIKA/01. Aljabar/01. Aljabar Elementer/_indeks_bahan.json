@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "01. MATEMATIKA",
+ "nomor_cabang_dalam_bidang": 1,
+ "nomor_cabang_global": 1,
+ "cabang": "Aljabar",
+ "cabang_bernomor": "01. Aljabar",
+ "rumpun": "01. Aljabar Elementer",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/01. Aljabar Elementer",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 118,
+  "subbab": 664,
+  "brief": 664,
+  "berbahan": 6,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 0
+ },
+ "buku": [
+  {
+   "nomor_buku": 1,
+   "nama_blueprint": "Blueprint Buku 01.md",
+   "nama_berkas_bahan": "Blueprint Buku 01.bahan.json",
+   "sudah_ada_bahan": true,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 111,
+   "jumlah_brief": 111,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 2,
+   "nama_blueprint": "Blueprint Buku 02.md",
+   "nama_berkas_bahan": "Blueprint Buku 02.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 21,
+   "jumlah_subbab": 117,
+   "jumlah_brief": 117,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 3,
+   "nama_blueprint": "Blueprint Buku 03.md",
+   "nama_berkas_bahan": "Blueprint Buku 03.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 20,
+   "jumlah_subbab": 112,
+   "jumlah_brief": 112,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 4,
+   "nama_blueprint": "Blueprint Buku 04.md",
+   "nama_berkas_bahan": "Blueprint Buku 04.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 105,
+   "jumlah_brief": 105,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 5,
+   "nama_blueprint": "Blueprint Buku 05.md",
+   "nama_berkas_bahan": "Blueprint Buku 05.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 109,
+   "jumlah_brief": 109,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 6,
+   "nama_blueprint": "Blueprint Buku 06.md",
+   "nama_berkas_bahan": "Blueprint Buku 06.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 20,
+   "jumlah_subbab": 110,
+   "jumlah_brief": 110,
+   "status": "berbahan"
+  }
+ ]
+}

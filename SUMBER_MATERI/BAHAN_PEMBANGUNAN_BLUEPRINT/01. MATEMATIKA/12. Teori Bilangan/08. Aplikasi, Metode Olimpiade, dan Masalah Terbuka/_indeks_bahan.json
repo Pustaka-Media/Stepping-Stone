@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "01. MATEMATIKA",
+ "nomor_cabang_dalam_bidang": 12,
+ "nomor_cabang_global": 12,
+ "cabang": "Teori Bilangan",
+ "cabang_bernomor": "12. Teori Bilangan",
+ "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Teori Bilangan/08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 6
+ },
+ "buku": [
+  {
+   "nomor_buku": 34,
+   "nama_blueprint": "Blueprint Buku 34.md",
+   "nama_berkas_bahan": "Blueprint Buku 34.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 35,
+   "nama_blueprint": "Blueprint Buku 35.md",
+   "nama_berkas_bahan": "Blueprint Buku 35.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 36,
+   "nama_blueprint": "Blueprint Buku 36.md",
+   "nama_berkas_bahan": "Blueprint Buku 36.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 37,
+   "nama_blueprint": "Blueprint Buku 37.md",
+   "nama_berkas_bahan": "Blueprint Buku 37.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 38,
+   "nama_blueprint": "Blueprint Buku 38.md",
+   "nama_berkas_bahan": "Blueprint Buku 38.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 39,
+   "nama_blueprint": "Blueprint Buku 39.md",
+   "nama_berkas_bahan": "Blueprint Buku 39.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

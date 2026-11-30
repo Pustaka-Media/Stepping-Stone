@@ -1,0 +1,73 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "12. PSIKOLOGI",
+ "nomor_cabang_dalam_bidang": 4,
+ "nomor_cabang_global": 91,
+ "cabang": "Psikologi Kognitif dan Neuropsikologi",
+ "cabang_bernomor": "04. Psikologi Kognitif dan Neuropsikologi",
+ "rumpun": "Kesadaran, Tidur, dan Mimpi",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Kognitif dan Neuropsikologi/Kesadaran, Tidur, dan Mimpi",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/04. Psikologi Kognitif dan Neuropsikologi/Kesadaran, Tidur, dan Mimpi",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 5,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 5
+ },
+ "buku": [
+  {
+   "nomor_buku": 7,
+   "nama_blueprint": "Blueprint Buku 07.md",
+   "nama_berkas_bahan": "Blueprint Buku 07.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 8,
+   "nama_blueprint": "Blueprint Buku 08.md",
+   "nama_berkas_bahan": "Blueprint Buku 08.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 9,
+   "nama_blueprint": "Blueprint Buku 09.md",
+   "nama_berkas_bahan": "Blueprint Buku 09.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 10,
+   "nama_blueprint": "Blueprint Buku 10.md",
+   "nama_berkas_bahan": "Blueprint Buku 10.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 11,
+   "nama_blueprint": "Blueprint Buku 11.md",
+   "nama_berkas_bahan": "Blueprint Buku 11.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

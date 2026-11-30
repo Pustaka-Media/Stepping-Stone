@@ -1,0 +1,103 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "03. FISIKA",
+ "nomor_cabang_dalam_bidang": 5,
+ "nomor_cabang_global": 25,
+ "cabang": "Fisika Nuklir dan Partikel",
+ "cabang_bernomor": "05. Fisika Nuklir dan Partikel",
+ "rumpun": "Struktur Inti dan Model Nuklir",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika Nuklir dan Partikel/Struktur Inti dan Model Nuklir",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/05. Fisika Nuklir dan Partikel/Struktur Inti dan Model Nuklir",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 8,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 8
+ },
+ "buku": [
+  {
+   "nomor_buku": 41,
+   "nama_blueprint": "Blueprint Buku 41.md",
+   "nama_berkas_bahan": "Blueprint Buku 41.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 42,
+   "nama_blueprint": "Blueprint Buku 42.md",
+   "nama_berkas_bahan": "Blueprint Buku 42.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 43,
+   "nama_blueprint": "Blueprint Buku 43.md",
+   "nama_berkas_bahan": "Blueprint Buku 43.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 44,
+   "nama_blueprint": "Blueprint Buku 44.md",
+   "nama_berkas_bahan": "Blueprint Buku 44.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 45,
+   "nama_blueprint": "Blueprint Buku 45.md",
+   "nama_berkas_bahan": "Blueprint Buku 45.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 46,
+   "nama_blueprint": "Blueprint Buku 46.md",
+   "nama_berkas_bahan": "Blueprint Buku 46.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 47,
+   "nama_blueprint": "Blueprint Buku 47.md",
+   "nama_berkas_bahan": "Blueprint Buku 47.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 48,
+   "nama_blueprint": "Blueprint Buku 48.md",
+   "nama_berkas_bahan": "Blueprint Buku 48.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

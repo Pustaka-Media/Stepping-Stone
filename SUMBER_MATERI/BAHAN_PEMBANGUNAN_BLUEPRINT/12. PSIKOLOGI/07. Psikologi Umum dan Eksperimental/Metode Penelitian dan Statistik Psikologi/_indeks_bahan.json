@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "12. PSIKOLOGI",
+ "nomor_cabang_dalam_bidang": 7,
+ "nomor_cabang_global": 94,
+ "cabang": "Psikologi Umum dan Eksperimental",
+ "cabang_bernomor": "07. Psikologi Umum dan Eksperimental",
+ "rumpun": "Metode Penelitian dan Statistik Psikologi",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Umum dan Eksperimental/Metode Penelitian dan Statistik Psikologi",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Metode Penelitian dan Statistik Psikologi",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 6
+ },
+ "buku": [
+  {
+   "nomor_buku": 1,
+   "nama_blueprint": "Blueprint Buku 01.md",
+   "nama_berkas_bahan": "Blueprint Buku 01.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 2,
+   "nama_blueprint": "Blueprint Buku 02.md",
+   "nama_berkas_bahan": "Blueprint Buku 02.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 3,
+   "nama_blueprint": "Blueprint Buku 03.md",
+   "nama_berkas_bahan": "Blueprint Buku 03.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 4,
+   "nama_blueprint": "Blueprint Buku 04.md",
+   "nama_berkas_bahan": "Blueprint Buku 04.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 5,
+   "nama_blueprint": "Blueprint Buku 05.md",
+   "nama_berkas_bahan": "Blueprint Buku 05.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 6,
+   "nama_blueprint": "Blueprint Buku 06.md",
+   "nama_berkas_bahan": "Blueprint Buku 06.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

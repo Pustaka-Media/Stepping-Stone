@@ -1,0 +1,93 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "04. KELISTRIKAN",
+ "nomor_cabang_dalam_bidang": 3,
+ "nomor_cabang_global": 32,
+ "cabang": "Mesin Listrik, Motor, dan Transformator",
+ "cabang_bernomor": "03. Mesin Listrik, Motor, dan Transformator",
+ "rumpun": "Penggerak Elektrik dan Kontrol Motor",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Mesin Listrik, Motor, dan Transformator/Penggerak Elektrik dan Kontrol Motor",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator/Penggerak Elektrik dan Kontrol Motor",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 7,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 7
+ },
+ "buku": [
+  {
+   "nomor_buku": 30,
+   "nama_blueprint": "Blueprint Buku 30.md",
+   "nama_berkas_bahan": "Blueprint Buku 30.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 31,
+   "nama_blueprint": "Blueprint Buku 31.md",
+   "nama_berkas_bahan": "Blueprint Buku 31.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 32,
+   "nama_blueprint": "Blueprint Buku 32.md",
+   "nama_berkas_bahan": "Blueprint Buku 32.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 33,
+   "nama_blueprint": "Blueprint Buku 33.md",
+   "nama_berkas_bahan": "Blueprint Buku 33.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 34,
+   "nama_blueprint": "Blueprint Buku 34.md",
+   "nama_berkas_bahan": "Blueprint Buku 34.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 35,
+   "nama_blueprint": "Blueprint Buku 35.md",
+   "nama_berkas_bahan": "Blueprint Buku 35.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 36,
+   "nama_blueprint": "Blueprint Buku 36.md",
+   "nama_berkas_bahan": "Blueprint Buku 36.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

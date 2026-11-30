@@ -1,0 +1,393 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": true,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 01.md",
+  "judul": "Bahasa Aljabar: Bilangan, Notasi, dan Manipulasi Ekspresi Simbolik",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "Aljabar",
+  "rumpun": "01. Aljabar Elementer",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 111,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "1f49141bde06504268edcacebeb495de",
+   "judul": "Aljabar linear dan matriks",
+   "tahun": 2014,
+   "id_sumber": "openalex",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "tolak",
+   "bab_dilayani": []
+  },
+  {
+   "id_rekaman": "e6ead3f7ae2fb087d2af6ce6e6b650b3",
+   "judul": "Aljabar Lanjutan",
+   "tahun": 2026,
+   "id_sumber": "openalex",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "dipakai",
+   "bab_dilayani": []
+  },
+  {
+   "id_rekaman": "9dc6f3fb73a6dfa73ed845467c8cb84b",
+   "judul": "Aljabar Matriks Dasar",
+   "tahun": 2016,
+   "id_sumber": "openalex",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "dipakai",
+   "bab_dilayani": [
+    15,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "f62ea6c344f3c0a6d83f5ab82b7fa7c7",
+   "judul": "ALJABAR LINIER DAN APLIKASINYA DALAM KOMPUTASI",
+   "tahun": 2026,
+   "id_sumber": "openalex",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "dipakai",
+   "bab_dilayani": [
+    11,
+    15
+   ]
+  },
+  {
+   "id_rekaman": "e02f78ff6932ac8745e56c34b64deea0",
+   "judul": "Buku Ajar Mata Kuliah Dasar-Dasar Aljabar Linear",
+   "tahun": 2020,
+   "id_sumber": "crossref",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "dipakai",
+   "bab_dilayani": [
+    5,
+    11
+   ]
+  },
+  {
+   "id_rekaman": "57fb4c707a5a192522e4e99a4f10b2c8",
+   "judul": "Profil Numerasi Calon Guru Sekolah Dasar",
+   "tahun": 2023,
+   "id_sumber": "doaj",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "dipakai",
+   "bab_dilayani": [
+    9,
+    12,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "f320c9409d2961b8d8e4736592c5b43d",
+   "judul": "Formal Theories for Linear Algebra",
+   "tahun": 2012,
+   "id_sumber": "arxiv",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "karantina",
+   "bab_dilayani": []
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Dari kalimat ke simbol - peran bahasa aljabar",
+   "kebutuhan_bahan": "definisi",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "notasi aljabar",
+    "algebraic notation",
+    "mathematical language ambiguity"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Himpunan bilangan - N, Z, Q, dan R",
+   "kebutuhan_bahan": "definisi",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "sistem bilangan real",
+    "number system natural integer rational"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Notasi himpunan dan simbol-simbol pembacanya",
+   "kebutuhan_bahan": "definisi",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "notasi himpunan",
+    "set notation"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Garis bilangan dan urutan bilangan real",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "garis bilangan",
+    "number line ordering"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Sifat-sifat operasi di atas bilangan real",
+   "kebutuhan_bahan": "rumus",
+   "rekaman": [
+    "e02f78ff6932ac8745e56c34b64deea0"
+   ],
+   "jumlah_rekaman": 1,
+   "kueri_disarankan": [
+    "sifat operasi bilangan real",
+    "field axioms real numbers"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Bilangan bulat dan operasi bertanda",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "operasi bilangan bulat",
+    "integer operations signs"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Bilangan rasional - operasi pecahan dan bentuk desimalnya",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "operasi pecahan",
+    "rational numbers decimal"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Bilangan irasional - mengenal, menempatkan, membandingkan",
+   "kebutuhan_bahan": "definisi",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "bilangan irasional",
+    "irrational numbers"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Pembulatan dan estimasi - menjaga ketepatan hitungan",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [
+    "57fb4c707a5a192522e4e99a4f10b2c8"
+   ],
+   "jumlah_rekaman": 1,
+   "kueri_disarankan": [
+    "pembulatan estimasi",
+    "rounding estimation numeracy"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Nilai mutlak sebagai notasi jarak",
+   "kebutuhan_bahan": "definisi",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "nilai mutlak",
+    "absolute value distance"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Anatomi ekspresi aljabar - suku, koefisien, variabel",
+   "kebutuhan_bahan": "definisi",
+   "rekaman": [
+    "e02f78ff6932ac8745e56c34b64deea0",
+    "f62ea6c344f3c0a6d83f5ab82b7fa7c7"
+   ],
+   "jumlah_rekaman": 2,
+   "kueri_disarankan": [
+    "suku koefisien variabel",
+    "algebraic expression terms"
+   ],
+   "status": "cukup_secara_jumlah"
+  },
+  {
+   "bab": 12,
+   "judul": "Menerjemahkan bahasa sehari-hari menjadi ekspresi",
+   "kebutuhan_bahan": "contoh",
+   "rekaman": [
+    "57fb4c707a5a192522e4e99a4f10b2c8"
+   ],
+   "jumlah_rekaman": 1,
+   "kueri_disarankan": [
+    "menerjemahkan kalimat ke ekspresi",
+    "translating word problems"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Urutan operasi dalam ekspresi aljabar",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "urutan operasi",
+    "order of operations"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Tanda kurung dan aturan membukanya",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "sifat distributif tanda kurung",
+    "distributive property parentheses"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Gabung suku sejenis dan penyederhanaan ekspresi",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [
+    "9dc6f3fb73a6dfa73ed845467c8cb84b",
+    "f62ea6c344f3c0a6d83f5ab82b7fa7c7"
+   ],
+   "jumlah_rekaman": 2,
+   "kueri_disarankan": [
+    "suku sejenis penyederhanaan",
+    "combining like terms"
+   ],
+   "status": "cukup_secara_jumlah"
+  },
+  {
+   "bab": 16,
+   "judul": "Pecahan aljabar dan larangan penyebut nol",
+   "kebutuhan_bahan": "rumus",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "pecahan aljabar",
+    "algebraic fractions undefined"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Notasi ilmiah untuk bilangan besar dan kecil",
+   "kebutuhan_bahan": "prosedur",
+   "rekaman": [],
+   "jumlah_rekaman": 0,
+   "kueri_disarankan": [
+    "notasi ilmiah",
+    "scientific notation"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Substitusi nilai dan evaluasi ekspresi",
+   "kebutuhan_bahan": "contoh",
+   "rekaman": [
+    "9dc6f3fb73a6dfa73ed845467c8cb84b"
+   ],
+   "jumlah_rekaman": 1,
+   "kueri_disarankan": [
+    "substitusi ekspresi",
+    "evaluating expressions"
+   ],
+   "status": "belum_cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Disiplin notasi, kesalahan umum, dan jembatan ke buku berikutnya",
+   "kebutuhan_bahan": "contoh",
+   "rekaman": [
+    "57fb4c707a5a192522e4e99a4f10b2c8"
+   ],
+   "jumlah_rekaman": 1,
+   "kueri_disarankan": [
+    "kesalahan umum aljabar",
+    "common algebra errors"
+   ],
+   "status": "belum_cukup"
+  }
+ ],
+ "gerbang": {
+  "G7_kepadatan_bukti": {
+   "lulus": false,
+   "catatan": "belum ada Brief baru yang ditulis dari bahan ini"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": false,
+   "bab_gagal": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19
+   ],
+   "jumlah_bab_gagal": 17,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "tahan",
+ "alasan_keputusan": "G10 gagal pada 17 dari 19 bab. Buku sudah lulus audit struktur, tetapi belum punya cukup bahan baru; menulis ulang sekarang hanya mengulang isi yang sudah ada.",
+ "langkah_berikutnya": [
+  "Jalankan alur n8n untuk 19 kueri di atas (19 permintaan + 19 permintaan cadangan Crossref).",
+  "Kueri berbahasa Indonesia diarahkan ke Crossref dan DOAJ lebih dulu, karena OpenAlex hanya memberi 222 buku OA berbahasa Indonesia untuk kata 'aljabar'.",
+  "Setelah panen, ulangi penyusunan peta ini dengan skrip, jangan disusun manual.",
+  "Bila setelah 3 putaran panen sebuah bab tetap tanpa rekaman, bab itu ditandai 'bahan tidak tersedia' dan buku ditahan - bukan ditulis dengan karangan."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "oleh": "agen",
+  "dari": [
+   "SUMBER_MATERI/02_pilot_01_aljabar_elementer/peta_materi.json",
+   "SUMBER_MATERI/02_pilot_01_aljabar_elementer/contoh_rekaman.jsonl"
+  ],
+  "versi_skema": "1.0.0"
+ }
+}

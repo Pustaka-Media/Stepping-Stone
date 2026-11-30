@@ -1,0 +1,63 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "01. MATEMATIKA",
+ "nomor_cabang_dalam_bidang": 9,
+ "nomor_cabang_global": 9,
+ "cabang": "Persamaan Diferensial",
+ "cabang_bernomor": "09. Persamaan Diferensial",
+ "rumpun": "02. Persamaan Linier Orde Tinggi dan Metode Solusinya",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Persamaan Diferensial/02. Persamaan Linier Orde Tinggi dan Metode Solusinya",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/02. Persamaan Linier Orde Tinggi dan Metode Solusinya",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 4,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 4
+ },
+ "buku": [
+  {
+   "nomor_buku": 4,
+   "nama_blueprint": "Blueprint Buku 04.md",
+   "nama_berkas_bahan": "Blueprint Buku 04.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 5,
+   "nama_blueprint": "Blueprint Buku 05.md",
+   "nama_berkas_bahan": "Blueprint Buku 05.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 6,
+   "nama_blueprint": "Blueprint Buku 06.md",
+   "nama_berkas_bahan": "Blueprint Buku 06.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 7,
+   "nama_blueprint": "Blueprint Buku 07.md",
+   "nama_berkas_bahan": "Blueprint Buku 07.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

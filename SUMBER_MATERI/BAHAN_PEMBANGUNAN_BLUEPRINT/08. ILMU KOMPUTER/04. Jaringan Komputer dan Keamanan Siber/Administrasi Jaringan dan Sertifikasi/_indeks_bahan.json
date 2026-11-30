@@ -1,0 +1,73 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "08. ILMU KOMPUTER",
+ "nomor_cabang_dalam_bidang": 4,
+ "nomor_cabang_global": 63,
+ "cabang": "Jaringan Komputer dan Keamanan Siber",
+ "cabang_bernomor": "04. Jaringan Komputer dan Keamanan Siber",
+ "rumpun": "Administrasi Jaringan dan Sertifikasi",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Jaringan Komputer dan Keamanan Siber/Administrasi Jaringan dan Sertifikasi",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/Administrasi Jaringan dan Sertifikasi",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 5,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 5
+ },
+ "buku": [
+  {
+   "nomor_buku": 31,
+   "nama_blueprint": "Blueprint Buku 31.md",
+   "nama_berkas_bahan": "Blueprint Buku 31.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 32,
+   "nama_blueprint": "Blueprint Buku 32.md",
+   "nama_berkas_bahan": "Blueprint Buku 32.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 33,
+   "nama_blueprint": "Blueprint Buku 33.md",
+   "nama_berkas_bahan": "Blueprint Buku 33.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 34,
+   "nama_blueprint": "Blueprint Buku 34.md",
+   "nama_berkas_bahan": "Blueprint Buku 34.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 35,
+   "nama_blueprint": "Blueprint Buku 35.md",
+   "nama_berkas_bahan": "Blueprint Buku 35.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

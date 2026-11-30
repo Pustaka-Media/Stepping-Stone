@@ -1,0 +1,133 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "02. TEKNIK MESIN",
+ "nomor_cabang_dalam_bidang": 6,
+ "nomor_cabang_global": 20,
+ "cabang": "Teknik Produksi dan Manufaktur",
+ "cabang_bernomor": "06. Teknik Produksi dan Manufaktur",
+ "rumpun": "Sistem Produksi dan Penanganan Material",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Teknik Produksi dan Manufaktur/Sistem Produksi dan Penanganan Material",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Sistem Produksi dan Penanganan Material",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 11,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 11
+ },
+ "buku": [
+  {
+   "nomor_buku": 62,
+   "nama_blueprint": "Blueprint Buku 62.md",
+   "nama_berkas_bahan": "Blueprint Buku 62.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 63,
+   "nama_blueprint": "Blueprint Buku 63.md",
+   "nama_berkas_bahan": "Blueprint Buku 63.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 64,
+   "nama_blueprint": "Blueprint Buku 64.md",
+   "nama_berkas_bahan": "Blueprint Buku 64.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 65,
+   "nama_blueprint": "Blueprint Buku 65.md",
+   "nama_berkas_bahan": "Blueprint Buku 65.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 66,
+   "nama_blueprint": "Blueprint Buku 66.md",
+   "nama_berkas_bahan": "Blueprint Buku 66.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 67,
+   "nama_blueprint": "Blueprint Buku 67.md",
+   "nama_berkas_bahan": "Blueprint Buku 67.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 68,
+   "nama_blueprint": "Blueprint Buku 68.md",
+   "nama_berkas_bahan": "Blueprint Buku 68.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 69,
+   "nama_blueprint": "Blueprint Buku 69.md",
+   "nama_berkas_bahan": "Blueprint Buku 69.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 70,
+   "nama_blueprint": "Blueprint Buku 70.md",
+   "nama_berkas_bahan": "Blueprint Buku 70.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 71,
+   "nama_blueprint": "Blueprint Buku 71.md",
+   "nama_berkas_bahan": "Blueprint Buku 71.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 72,
+   "nama_blueprint": "Blueprint Buku 72.md",
+   "nama_berkas_bahan": "Blueprint Buku 72.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

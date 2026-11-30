@@ -1,0 +1,93 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "03. FISIKA",
+ "nomor_cabang_dalam_bidang": 9,
+ "nomor_cabang_global": 29,
+ "cabang": "Termodinamika dan Fisika Statistik",
+ "cabang_bernomor": "09. Termodinamika dan Fisika Statistik",
+ "rumpun": "Transisi Fasa dan Fenomena Kritis",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Termodinamika dan Fisika Statistik/Transisi Fasa dan Fenomena Kritis",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/09. Termodinamika dan Fisika Statistik/Transisi Fasa dan Fenomena Kritis",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 7,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 7
+ },
+ "buku": [
+  {
+   "nomor_buku": 31,
+   "nama_blueprint": "Blueprint Buku 31.md",
+   "nama_berkas_bahan": "Blueprint Buku 31.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 32,
+   "nama_blueprint": "Blueprint Buku 32.md",
+   "nama_berkas_bahan": "Blueprint Buku 32.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 33,
+   "nama_blueprint": "Blueprint Buku 33.md",
+   "nama_berkas_bahan": "Blueprint Buku 33.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 34,
+   "nama_blueprint": "Blueprint Buku 34.md",
+   "nama_berkas_bahan": "Blueprint Buku 34.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 35,
+   "nama_blueprint": "Blueprint Buku 35.md",
+   "nama_berkas_bahan": "Blueprint Buku 35.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 36,
+   "nama_blueprint": "Blueprint Buku 36.md",
+   "nama_berkas_bahan": "Blueprint Buku 36.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 37,
+   "nama_blueprint": "Blueprint Buku 37.md",
+   "nama_berkas_bahan": "Blueprint Buku 37.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

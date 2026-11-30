@@ -1,0 +1,73 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "09. ILMU LINGKUNGAN",
+ "nomor_cabang_dalam_bidang": 3,
+ "nomor_cabang_global": 70,
+ "cabang": "Iklim, Atmosfer, dan Cuaca",
+ "cabang_bernomor": "03. Iklim, Atmosfer, dan Cuaca",
+ "rumpun": "Cuaca Ekstrem dan Bahaya Hidrometeorologi",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Iklim, Atmosfer, dan Cuaca/Cuaca Ekstrem dan Bahaya Hidrometeorologi",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/03. Iklim, Atmosfer, dan Cuaca/Cuaca Ekstrem dan Bahaya Hidrometeorologi",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 5,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 5
+ },
+ "buku": [
+  {
+   "nomor_buku": 19,
+   "nama_blueprint": "Blueprint Buku 19.md",
+   "nama_berkas_bahan": "Blueprint Buku 19.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 20,
+   "nama_blueprint": "Blueprint Buku 20.md",
+   "nama_berkas_bahan": "Blueprint Buku 20.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 21,
+   "nama_blueprint": "Blueprint Buku 21.md",
+   "nama_berkas_bahan": "Blueprint Buku 21.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 22,
+   "nama_blueprint": "Blueprint Buku 22.md",
+   "nama_berkas_bahan": "Blueprint Buku 22.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 23,
+   "nama_blueprint": "Blueprint Buku 23.md",
+   "nama_berkas_bahan": "Blueprint Buku 23.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

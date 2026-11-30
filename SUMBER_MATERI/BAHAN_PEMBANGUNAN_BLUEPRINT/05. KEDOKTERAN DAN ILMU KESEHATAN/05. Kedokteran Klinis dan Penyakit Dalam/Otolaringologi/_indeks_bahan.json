@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "05. KEDOKTERAN DAN ILMU KESEHATAN",
+ "nomor_cabang_dalam_bidang": 5,
+ "nomor_cabang_global": 41,
+ "cabang": "Kedokteran Klinis dan Penyakit Dalam",
+ "cabang_bernomor": "05. Kedokteran Klinis dan Penyakit Dalam",
+ "rumpun": "Otolaringologi",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Kedokteran Klinis dan Penyakit Dalam/Otolaringologi",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Otolaringologi",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 6
+ },
+ "buku": [
+  {
+   "nomor_buku": 67,
+   "nama_blueprint": "Blueprint Buku 67.md",
+   "nama_berkas_bahan": "Blueprint Buku 67.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 68,
+   "nama_blueprint": "Blueprint Buku 68.md",
+   "nama_berkas_bahan": "Blueprint Buku 68.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 69,
+   "nama_blueprint": "Blueprint Buku 69.md",
+   "nama_berkas_bahan": "Blueprint Buku 69.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 70,
+   "nama_blueprint": "Blueprint Buku 70.md",
+   "nama_berkas_bahan": "Blueprint Buku 70.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 71,
+   "nama_blueprint": "Blueprint Buku 71.md",
+   "nama_berkas_bahan": "Blueprint Buku 71.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 72,
+   "nama_blueprint": "Blueprint Buku 72.md",
+   "nama_berkas_bahan": "Blueprint Buku 72.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}
