@@ -1,0 +1,1674 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/02. Aljabar Linier/Blueprint Buku 08.md",
+  "judul": "Matriks dan Determinan: Operasi, Invers, dan Penyelesaian Sistem",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "02. Aljabar Linier",
+  "jumlah_bab": 20,
+  "jumlah_subbab": 110,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "a6dcaf9bf234b6f4a1f8b66420af9d39",
+   "judul": "Linear Algebra Done Right",
+   "tahun": 2014,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-319-11080-6",
+   "doi": "10.1007/978-3-319-11080-6",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id_rekaman": "2e277b57e0431f5b4b51b8a9c459be77",
+   "judul": "Linear Algebra: Vector and Inner Product Spaces",
+   "tahun": 2024,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1515/9783111516035",
+   "doi": "10.1515/9783111516035",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id_rekaman": "af0e1f8f87b45f5452fb1b8f3f8da293",
+   "judul": "The Less Is More Linear Algebra of Vector Spaces and Matrices",
+   "tahun": 2022,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1137/1.9781611977400",
+   "doi": "10.1137/1.9781611977400",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Entri, ukuran, dan identitas matriks",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. posisi",
+    "B. ukuran sama",
+    "C. ukuran 1×n",
+    "D. Oₘₙ",
+    "E. diagonal utama"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Indeks baris dan kolom",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "posisi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kesamaan matriks dan ukuran",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ukuran sama"
+    },
+    {
+     "huruf": "C",
+     "judul": "Matriks baris dan matriks kolom",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ukuran 1×n"
+    },
+    {
+     "huruf": "D",
+     "judul": "Matriks nol dan identitas yang sesuai",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "Oₘₙ"
+    },
+    {
+     "huruf": "E",
+     "judul": "Persegi, diagonal, dan submatriks",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "diagonal utama"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Penjumlahan, skalar, dan persamaan entri",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. penjumlahan lokal",
+    "B. faktor real",
+    "C. −B",
+    "D. koefisien skalar",
+    "E. hukum real"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Penjumlahan pada ukuran yang sama",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "penjumlahan lokal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kelipatan skalar seluruh matriks",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "faktor real"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pengurangan dan lawan aditif",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "−B"
+    },
+    {
+     "huruf": "D",
+     "judul": "Persamaan linear dalam entri matriks",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "koefisien skalar"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pembuktian distributivitas skalar melalui entri",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "hukum real"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Perkalian matriks yang terdefinisi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. dimensi dalam cocok",
+    "B. baris A",
+    "C. kolom bⱼ",
+    "D. produk baris-kolom",
+    "E. tahap kanan dahulu",
+    "F. ukuran"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Syarat ukuran produk dan bentuk hasil",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "dimensi dalam cocok"
+    },
+    {
+     "huruf": "B",
+     "judul": "Aturan baris-kolom dan penjumlahan indeks",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "baris A"
+    },
+    {
+     "huruf": "C",
+     "judul": "Produk sebagai kumpulan aksi pada kolom",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kolom bⱼ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perbedaan produk biasa dan produk per entri",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "produk baris-kolom"
+    },
+    {
+     "huruf": "E",
+     "judul": "Perkalian berurutan pada masukan",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "tahap kanan dahulu"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pemeriksa satu entri dan satu kolom",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ukuran"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Hukum produk dan kegagalan aturan skalar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. pengelompokan",
+    "B. A(B+C)",
+    "C. produk terdefinisi",
+    "D. urutan silang",
+    "E. pembagi nol",
+    "F. faktor singular"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Asosiativitas tanpa pertukaran faktor",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "pengelompokan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Distributivitas kiri dan kanan",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "A(B+C)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Nonkomutativitas pada ukuran sama",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "produk terdefinisi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kuadrat jumlah dengan dua suku silang",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "urutan silang"
+    },
+    {
+     "huruf": "E",
+     "judul": "Hasil kali nol dengan faktor tidak nol",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "pembagi nol"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pembatalan yang gagal tanpa hipotesis",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "faktor singular"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Transpose, simetri, dan jejak",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. indeks terbalik",
+    "B. indeks per entri",
+    "C. faktor terbalik",
+    "D. Sᵀ=S",
+    "E. jumlah diagonal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Transpose dan ukuran hasil",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "indeks terbalik"
+    },
+    {
+     "huruf": "B",
+     "judul": "Transpose jumlah dan kelipatan skalar",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "indeks per entri"
+    },
+    {
+     "huruf": "C",
+     "judul": "Transpose hasil kali membalik urutan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "faktor terbalik"
+    },
+    {
+     "huruf": "D",
+     "judul": "Simetris dan antisimetris real",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "Sᵀ=S"
+    },
+    {
+     "huruf": "E",
+     "judul": "Jejak dan siklus dua faktor",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "jumlah diagonal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Matriks terstruktur dan pangkat eksak",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. diagonal pengali",
+    "B. posisi i&gt",
+    "C. A⁰=Iₙ",
+    "D. N²=O",
+    "E. idempoten",
+    "F. konstanta c₀I"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Perkalian diagonal kiri dan kanan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "diagonal pengali"
+    },
+    {
+     "huruf": "B",
+     "judul": "Penutupan produk segitiga",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "posisi i&gt"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pangkat nol dan pangkat positif",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "A⁰=Iₙ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Nilpoten dan berakhirnya pangkat",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "N²=O"
+    },
+    {
+     "huruf": "E",
+     "judul": "Idempoten dan pangkat yang menetap",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "idempoten"
+    },
+    {
+     "huruf": "F",
+     "judul": "Evaluasi polinomial pada satu matriks",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "konstanta c₀I"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Partisi dan aritmetika blok",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. potongan baris",
+    "B. empat blok keluaran",
+    "C. nol silang",
+    "D. segitiga blok",
+    "E. blok tidak komutatif"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Memilih partisi yang kompatibel",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "potongan baris"
+    },
+    {
+     "huruf": "B",
+     "judul": "Aturan produk dua kali dua blok",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "empat blok keluaran"
+    },
+    {
+     "huruf": "C",
+     "judul": "Blok diagonal sebagai masalah terpisah",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "nol silang"
+    },
+    {
+     "huruf": "D",
+     "judul": "Blok segitiga dengan pengaruh searah",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "segitiga blok"
+    },
+    {
+     "huruf": "E",
+     "judul": "Mengapa rumus ad−bc tidak berlaku untuk blok sembarang",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "blok tidak komutatif"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Matriks elementer dan jejak operasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. operasi pada I",
+    "B. diagonal pengali",
+    "C. sumber dan sasaran",
+    "D. operasi pertama di kanan",
+    "E. EA tidak harus A"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pertukaran baris melalui matriks permutasi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "operasi pada I"
+    },
+    {
+     "huruf": "B",
+     "judul": "Penskalaan baris sebagai perkalian kiri",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "diagonal pengali"
+    },
+    {
+     "huruf": "C",
+     "judul": "Penambahan kelipatan baris sebagai matriks",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "sumber dan sasaran"
+    },
+    {
+     "huruf": "D",
+     "judul": "Urutan produk operasi elementer",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "operasi pertama di kanan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membedakan ekuivalensi baris dan kesamaan matriks",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "EA tidak harus A"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Invers sebagai pembalik dua arah",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. matriks persegi",
+    "B. invers kiri dan kanan",
+    "C. konflik v=A⁻¹Av=0",
+    "D. kedua faktor invertibel",
+    "E. transpose"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi invers dan verifikasi dua produk",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "matriks persegi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Keunikan invers dengan asosiativitas",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "invers kiri dan kanan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Saksi singular dari vektor tak nol",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "konflik v=A⁻¹Av=0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Invers produk dan pembalikan urutan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "kedua faktor invertibel"
+    },
+    {
+     "huruf": "E",
+     "judul": "Transpose, skalar, dan pangkat invers",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "transpose"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Menghitung invers dan batasnya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. pertukaran diagonal",
+    "B. n ruas kanan",
+    "C. perkalian seluruh jejak",
+    "D. pivot kurang dari n",
+    "E. nilpoten",
+    "F. ukuran berbeda"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Rumus invers dua kali dua",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "pertukaran diagonal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Reduksi matriks diperbesar dengan identitas",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "n ruas kanan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Jejak elementer yang menghasilkan invers",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "perkalian seluruh jejak"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kegagalan blok kiri menjadi identitas",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "pivot kurang dari n"
+    },
+    {
+     "huruf": "E",
+     "judul": "Invers dari identitas polinomial pendek",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "nilpoten"
+    },
+    {
+     "huruf": "F",
+     "judul": "Invers satu sisi pada matriks persegi panjang",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "ukuran berbeda"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Persamaan matriks dan penyelesaian sistem",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. A persegi invertibel",
+    "B. ukuran X",
+    "C. invers kiri A",
+    "D. AB=AC",
+    "E. setiap b",
+    "F. AX=B per kolom"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Persamaan AX=B dengan pengali kiri",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "A persegi invertibel"
+    },
+    {
+     "huruf": "B",
+     "judul": "Persamaan XA=B dengan pengali kanan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "ukuran X"
+    },
+    {
+     "huruf": "C",
+     "judul": "Persamaan dua sisi AXB=C",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "invers kiri A"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pemulihan hukum pembatalan dengan invers",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "AB=AC"
+    },
+    {
+     "huruf": "E",
+     "judul": "Keunikan Ax=b untuk semua ruas kanan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "setiap b"
+    },
+    {
+     "huruf": "F",
+     "judul": "Persamaan singular dengan beberapa kolom target",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "AX=B per kolom"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Determinan ukuran kecil dan maknanya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. domain persegi",
+    "B. dua hasil kali",
+    "C. tiga suku positif",
+    "D. kolom proporsional",
+    "E. kolom sisi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Determinan sebagai skalar, bukan matriks",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "domain persegi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Determinan dua kali dua dan tanda",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "dua hasil kali"
+    },
+    {
+     "huruf": "C",
+     "judul": "Rumus enam suku dan Sarrus tiga kali tiga",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "tiga suku positif"
+    },
+    {
+     "huruf": "D",
+     "judul": "Determinan nol dan hilangnya informasi",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kolom proporsional"
+    },
+    {
+     "huruf": "E",
+     "judul": "Luas sebagai nilai mutlak determinan",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kolom sisi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Determinan melalui operasi baris",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. det(I)=1",
+    "B. det baru c kali lama",
+    "C. baris berbeda",
+    "D. segitiga atas/bawah",
+    "E. banyak pertukaran s",
+    "F. baris sama"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Tiga sifat operasi dan normalisasi",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "det(I)=1"
+    },
+    {
+     "huruf": "B",
+     "judul": "Penskalaan satu baris dan pencatatan faktor",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "det baru c kali lama"
+    },
+    {
+     "huruf": "C",
+     "judul": "Penambahan kelipatan baris tanpa perubahan",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "baris berbeda"
+    },
+    {
+     "huruf": "D",
+     "judul": "Determinan segitiga dan diagonal nol",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "segitiga atas/bawah"
+    },
+    {
+     "huruf": "E",
+     "judul": "Eliminasi dengan pertukaran dan faktor gabungan",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "banyak pertukaran s"
+    },
+    {
+     "huruf": "F",
+     "judul": "Mendeteksi nol dari baris dependen",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "baris sama"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Minor, kofaktor, dan ekspansi Laplace",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. hapus satu baris dan kolom",
+    "B. papan tanda",
+    "C. baris tetap",
+    "D. kolom tetap",
+    "E. baris jarang",
+    "F. basis ukuran satu"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Submatriks terhapus dan determinan minor",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "hapus satu baris dan kolom"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pola tanda kofaktor dan matriks kofaktor",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "papan tanda"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ekspansi sepanjang satu baris",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "baris tetap"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ekspansi sepanjang satu kolom",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kolom tetap"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ekspansi jarang untuk ukuran empat",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "baris jarang"
+    },
+    {
+     "huruf": "F",
+     "judul": "Konstruksi dan keunikan fungsi determinan",
+     "sumber": [
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "basis ukuran satu"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Identitas determinan dan syarat invertibel",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "2e277b57e0431f5b4b51b8a9c459be77",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. n pivot",
+    "B. n baris terskala",
+    "C. faktor singular",
+    "D. produk identitas",
+    "E. transpose",
+    "F. perubahan banyak baris"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Determinan tak nol ekuivalen invertibel",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "n pivot"
+    },
+    {
+     "huruf": "B",
+     "judul": "Skala seluruh matriks dan homogenitas derajat n",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "n baris terskala"
+    },
+    {
+     "huruf": "C",
+     "judul": "Determinan produk melalui matriks elementer",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "faktor singular"
+    },
+    {
+     "huruf": "D",
+     "judul": "Determinan invers dan pangkat",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "produk identitas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Determinan transpose dan operasi kolom",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "transpose"
+    },
+    {
+     "huruf": "F",
+     "judul": "Determinan jumlah bukan jumlah determinan",
+     "sumber": [
+      "2e277b57e0431f5b4b51b8a9c459be77",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293"
+     ],
+     "kunci_pembeda": "perubahan banyak baris"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Adjugat dan aturan Cramer",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. matriks kofaktor C",
+    "B. diagonal dari ekspansi",
+    "C. Aⱼ dari kolom j diganti b",
+    "D. b=Σxₖaₖ",
+    "E. penyebut nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Adjugat sebagai transpose kofaktor",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "matriks kofaktor C"
+    },
+    {
+     "huruf": "B",
+     "judul": "Identitas adjugat termasuk kasus singular",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "diagonal dari ekspansi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Cramer pada sistem dua dan tiga variabel",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "Aⱼ dari kolom j diganti b"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pembuktian Cramer melalui multilinear kolom",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "b=Σxₖaₖ"
+    },
+    {
+     "huruf": "E",
+     "judul": "Mengapa Cramer tidak mengklasifikasi semua kasus singular",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "penyebut nol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Faktorisasi segitiga secara aljabar eksak",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. invers E",
+    "B. E₂E₁A=U",
+    "C. substitusi maju",
+    "D. P A",
+    "E. det(P)=±1"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Membangun L dari satu pengali eliminasi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "invers E"
+    },
+    {
+     "huruf": "B",
+     "judul": "Urutan invers jejak dan faktor bawah",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "E₂E₁A=U"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menyelesaikan Ly=b lalu Ux=y",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "substitusi maju"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pertukaran dan bentuk PA=LU",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "P A"
+    },
+    {
+     "huruf": "E",
+     "judul": "Determinan dari faktor segitiga dan permutasi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "det(P)=±1"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Invers blok dan komplemen Schur",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. A,D persegi",
+    "B. A invertibel",
+    "C. A,D invertibel",
+    "D. M=[A B",
+    "E. Sy=g−CA⁻¹f"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Invers dan determinan blok diagonal",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "A,D persegi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Eliminasi blok dan definisi Schur",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "A invertibel"
+    },
+    {
+     "huruf": "C",
+     "judul": "Invers blok segitiga",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "A,D invertibel"
+    },
+    {
+     "huruf": "D",
+     "judul": "Determinan blok melalui faktorisasi Schur",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "M=[A B"
+    },
+    {
+     "huruf": "E",
+     "judul": "Menyelesaikan sistem blok dengan syarat tambahan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "Sy=g−CA⁻¹f"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Matriks berparameter dan kasus singular",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. t tetap",
+    "B. adjugat polinomial",
+    "C. t=1",
+    "D. keluaran yang dicapai",
+    "E. diagonal t dan t−2",
+    "F. skala"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Domain invers dari polinomial determinan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "t tetap"
+    },
+    {
+     "huruf": "B",
+     "judul": "Rumus invers dengan pengecualian eksplisit",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "adjugat polinomial"
+    },
+    {
+     "huruf": "C",
+     "judul": "Sistem pada dua parameter kritis",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "t=1"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pengaruh ruas kanan pada parameter yang sama",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "keluaran yang dicapai"
+    },
+    {
+     "huruf": "E",
+     "judul": "Parameter dalam struktur segitiga",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "diagonal t dan t−2"
+    },
+    {
+     "huruf": "F",
+     "judul": "Determinan kecil tidak cukup mengukur kepekaan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "skala"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 20,
+   "judul": "Tugas integratif dan pemilihan metode",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "af0e1f8f87b45f5452fb1b8f3f8da293",
+    "2e277b57e0431f5b4b51b8a9c459be77"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ukuran tahap",
+    "B. tiga target",
+    "C. syarat produk identitas",
+    "D. total masukan",
+    "E. blok A 2×2",
+    "F. matriks singular"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Rangkaian dua tahap dengan data persegi panjang",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "ukuran tahap"
+    },
+    {
+     "huruf": "B",
+     "judul": "Beberapa target dengan satu invers yang disimpan",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "tiga target"
+    },
+    {
+     "huruf": "C",
+     "judul": "Audit hasil invers dan determinan yang saling terkait",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "syarat produk identitas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Model masukan internal tanpa deret tak hingga",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "total masukan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Sistem terpartisi dengan pemeriksaan Schur",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "blok A 2×2"
+    },
+    {
+     "huruf": "F",
+     "judul": "Klasifikasi lengkap dan pembandingan metode",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "af0e1f8f87b45f5452fb1b8f3f8da293",
+      "2e277b57e0431f5b4b51b8a9c459be77"
+     ],
+     "kunci_pembeda": "matriks singular"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 20
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

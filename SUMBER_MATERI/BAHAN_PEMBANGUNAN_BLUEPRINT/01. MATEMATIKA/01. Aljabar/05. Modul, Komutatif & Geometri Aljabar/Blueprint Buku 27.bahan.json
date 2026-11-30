@@ -1,0 +1,1608 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/05. Modul, Komutatif & Geometri Aljabar/Blueprint Buku 27.md",
+  "judul": "Geometri Aljabar: Himpunan Aljabar, Kurva, dan Cincin Koordinat",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "05. Modul, Komutatif & Geometri Aljabar",
+  "jumlah_bab": 20,
+  "jumlah_subbab": 104,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "bbfdded6995bbf81482dae0b247a937c",
+   "judul": "Commutative Algebra: Noetherian and Non-Noetherian Perspectives",
+   "tahun": 2010,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4419-6990-3",
+   "doi": "10.1007/978-1-4419-6990-3",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id_rekaman": "b6a5d5b458256979d6485bb536e3b97f",
+   "judul": "Homological Algebra",
+   "tahun": 1994,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-642-57911-0",
+   "doi": "10.1007/978-3-642-57911-0",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id_rekaman": "c1aea2f6537f275a5194309ffb3ebcc3",
+   "judul": "Progress in Commutative Algebra 2: Closures, Finiteness and Factorization",
+   "tahun": 2012,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1515/9783110278606",
+   "doi": "10.1515/9783110278606",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Ruang afin dan evaluasi polynomial",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Struktur medan",
+    "B. • Substitusi polynomial",
+    "C. • Identitas telescoping",
+    "D. • Evaluasi onto",
+    "E. • Daftar unsur"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ruang afin sebagai himpunan",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Struktur medan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Evaluasi sebagai map algebra",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Substitusi polynomial"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kernel evaluasi titik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Identitas telescoping"
+    },
+    {
+     "huruf": "D",
+     "judul": "Maximal ideal dari titik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Evaluasi onto"
+    },
+    {
+     "huruf": "E",
+     "judul": "Medan infinite dari closure algebraic",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Daftar unsur"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Himpunan aljabar dari persamaan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Keluarga persamaan",
+    "B. • Kombinasi polynomial",
+    "C. • Lingkup kuantor",
+    "D. • Product nilai field",
+    "E. • Field asal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Zero set keluarga polynomial",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Keluarga persamaan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengganti keluarga oleh ideal",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kombinasi polynomial"
+    },
+    {
+     "huruf": "C",
+     "judul": "Intersection zero sets",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Lingkup kuantor"
+    },
+    {
+     "huruf": "D",
+     "judul": "Union dua zero sets",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Product nilai field"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ketergantungan pada medan",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Field asal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Vanishing ideal dan fungsi polynomial",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kuantor titik",
+    "B. • Evaluasi pangkat",
+    "C. • Kuantor silang",
+    "D. • Pembatasan fungsi",
+    "E. • Dua unsur",
+    "F. • Zero set"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi I(X)",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kuantor titik"
+    },
+    {
+     "huruf": "B",
+     "judul": "Vanishing ideal radical",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Evaluasi pangkat"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua inclusion universal",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kuantor silang"
+    },
+    {
+     "huruf": "D",
+     "judul": "Fungsi polynomial pada X",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pembatasan fungsi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Field dua unsur dan fungsi identik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua unsur"
+    },
+    {
+     "huruf": "F",
+     "judul": "Dua ideal untuk satu underlying set",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Zero set"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Topologi Zariski klasik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Himpunan kosong",
+    "B. • Himpunan komplemen",
+    "C. • Akar polynomial",
+    "D. • Topologi kofinite",
+    "E. • Wakil modulo I(X)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksioma topologi",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Himpunan kosong"
+    },
+    {
+     "huruf": "B",
+     "judul": "Principal opens pada himpunan",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Himpunan komplemen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Garis afin infinite cofinite",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Akar polynomial"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tidak Hausdorff pada garis infinite",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Topologi kofinite"
+    },
+    {
+     "huruf": "E",
+     "judul": "Topology subspace dan coordinate functions",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Wakil modulo I(X)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Lemma algebraic untuk Nullstellensatz",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kebebasan algebraic",
+    "B. • Monic equation",
+    "C. • Pangkat terbatas",
+    "D. • Pilih c",
+    "E. • Subset independent"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Memilih subset bebas algebraic",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kebebasan algebraic"
+    },
+    {
+     "huruf": "B",
+     "judul": "Integrality setelah membersihkan denominator",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Monic equation"
+    },
+    {
+     "huruf": "C",
+     "judul": "Finite integral algebra dan field descent",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pangkat terbatas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Polynomial localized bukan field bila ada variabel",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pilih c"
+    },
+    {
+     "huruf": "E",
+     "judul": "Zariski lemma dalam konteks yang dibutuhkan",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Subset independent"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Weak Nullstellensatz dengan maximal existence yang tersedia",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Hilbert Noetherian",
+    "B. • Quotient field",
+    "C. • Coordinate images",
+    "D. • Maximal pemuat",
+    "E. • Contrapositive weak"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Maximal existence pada polynomial quotient",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Hilbert Noetherian"
+    },
+    {
+     "huruf": "B",
+     "judul": "Residue algebra maximal",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Quotient field"
+    },
+    {
+     "huruf": "C",
+     "judul": "Maximal adalah ideal titik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Coordinate images"
+    },
+    {
+     "huruf": "D",
+     "judul": "Proper ideal memiliki titik nol",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Maximal pemuat"
+    },
+    {
+     "huruf": "E",
+     "judul": "Empty zero set certificate",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Contrapositive weak"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Strong Nullstellensatz dan radical",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pangkat masuk",
+    "B. • Variabel baru",
+    "C. • Finite certificate",
+    "D. • Arah mudah",
+    "E. • Empty real zero",
+    "F. • Strong theorem"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Inclusion radical ke vanishing ideal",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pangkat masuk"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ideal Rabinowitsch",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Variabel baru"
+    },
+    {
+     "huruf": "C",
+     "judul": "Substitusi inverse dan clear denominator",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Finite certificate"
+    },
+    {
+     "huruf": "D",
+     "judul": "Equality I(V(J))=√J",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Arah mudah"
+    },
+    {
+     "huruf": "E",
+     "judul": "Counterexample real untuk converse",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Empty real zero"
+    },
+    {
+     "huruf": "F",
+     "judul": "Radical–algebraic set correspondence",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Strong theorem"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Cincin koordinat dan data fungsi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Konstruksi hasil bagi",
+    "B. • Lift ideal",
+    "C. • Wakil fungsi",
+    "D. • Ideal radical",
+    "E. • Lagrange polynomials"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi coordinate algebra",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Konstruksi hasil bagi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ideals fungsi dan closed subsets",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Lift ideal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Evaluation point pada coordinate ring",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Wakil fungsi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Reduced tidak berarti domain",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Ideal radical"
+    },
+    {
+     "huruf": "E",
+     "judul": "Finite set coordinate algebra",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Lagrange polynomials"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Irreducibility dan domain",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Himpunan tidak kosong",
+    "B. • Product vanishing",
+    "C. • Prime ideal",
+    "D. • Himpunan komplemen",
+    "E. • Closed closure"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi irreducible closed set",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Himpunan tidak kosong"
+    },
+    {
+     "huruf": "B",
+     "judul": "Prime vanishing ideal iff irreducible",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Product vanishing"
+    },
+    {
+     "huruf": "C",
+     "judul": "Coordinate ring domain",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Prime ideal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Open subsets nonempty beririsan",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Himpunan komplemen"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dense nonempty open pada irreducible",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Closed closure"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Noetherian topology dan finite components",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "b6a5d5b458256979d6485bb536e3b97f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • I/V reversal",
+    "B. • Minimal bad closed",
+    "C. • Containment finite union",
+    "D. • Inclusion reversal",
+    "E. • Product zeros"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Descending chain closed sets",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "b6a5d5b458256979d6485bb536e3b97f"
+     ],
+     "kunci_pembeda": "• I/V reversal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Finite irreducible decomposition closed",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "b6a5d5b458256979d6485bb536e3b97f"
+     ],
+     "kunci_pembeda": "• Minimal bad closed"
+    },
+    {
+     "huruf": "C",
+     "judul": "Komponen maximal irreducible",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "b6a5d5b458256979d6485bb536e3b97f"
+     ],
+     "kunci_pembeda": "• Containment finite union"
+    },
+    {
+     "huruf": "D",
+     "judul": "Minimal primes dan components",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "b6a5d5b458256979d6485bb536e3b97f"
+     ],
+     "kunci_pembeda": "• Inclusion reversal"
+    },
+    {
+     "huruf": "E",
+     "judul": "Contoh tiga garis",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "b6a5d5b458256979d6485bb536e3b97f"
+     ],
+     "kunci_pembeda": "• Product zeros"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Morphism affine melalui polynomial functions",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Fungsi koordinat",
+    "B. • Substitusi polynomial",
+    "C. • Nested polynomial",
+    "D. • Equations pulled back",
+    "E. • Infinite field"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi polynomial morphism",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "• Fungsi koordinat"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menguji image dengan ideal Y",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "• Substitusi polynomial"
+    },
+    {
+     "huruf": "C",
+     "judul": "Composition morphism",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "• Nested polynomial"
+    },
+    {
+     "huruf": "D",
+     "judul": "Morphism continuous",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "• Equations pulled back"
+    },
+    {
+     "huruf": "E",
+     "judul": "Set map yang bukan polynomial",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "• Infinite field"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Pullback dan dualitas affine terbatas",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Prakomposisi peta",
+    "B. • Generators coordinate",
+    "C. • Coordinate recovery",
+    "D. • Domain dan codomain",
+    "E. • Vanishing ideals",
+    "F. • Inverse set"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pullback fungsi",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Prakomposisi peta"
+    },
+    {
+     "huruf": "B",
+     "judul": "Map algebra menentukan coordinates",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Generators coordinate"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua konstruksi inverse",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Coordinate recovery"
+    },
+    {
+     "huruf": "D",
+     "judul": "Composition berbalik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Domain dan codomain"
+    },
+    {
+     "huruf": "E",
+     "judul": "Closed inclusion menjadi quotient map",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Vanishing ideals"
+    },
+    {
+     "huruf": "F",
+     "judul": "Membedakan bijeksi dan iso",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Inverse set"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Isomorfisme dan perubahan koordinat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Dua morphisms",
+    "B. • Pullback fungsi",
+    "C. • Matrix inverse",
+    "D. • Equations y_j−f_j(x)",
+    "E. • Ring iso"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi affine isomorphism",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua morphisms"
+    },
+    {
+     "huruf": "B",
+     "judul": "Criterion ring iso",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pullback fungsi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Automorphism linear affine",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Matrix inverse"
+    },
+    {
+     "huruf": "D",
+     "judul": "Graph polynomial sebagai closed subset",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Equations y_j−f_j(x)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Invariant ring untuk menolak iso",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Ring iso"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Parabola sebagai certificate lengkap",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Citra generator",
+    "B. • Monic division y",
+    "C. • First iso",
+    "D. • Image equation",
+    "E. • Ring transport"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Map substitution ke k[t]",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Citra generator"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel tepat(y−x²)",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Monic division y"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ring quotient dan coordinate ring",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• First iso"
+    },
+    {
+     "huruf": "D",
+     "judul": "Parametrization dan projection inverse",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Image equation"
+    },
+    {
+     "huruf": "E",
+     "judul": "Fungsi dan principal opens parabola",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Ring transport"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Kurva bidang dan cusp",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Komponen irreducible",
+    "B. • Persamaan kurva",
+    "C. • Monic division y",
+    "D. • Semigroup exponent",
+    "E. • Linear substitution"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua sumbu sebagai reducible curve",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Komponen irreducible"
+    },
+    {
+     "huruf": "B",
+     "judul": "Parametrization cusp",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Persamaan kurva"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kernel cusp dan subalgebra",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Monic division y"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bijective cusp map bukan iso",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Semigroup exponent"
+    },
+    {
+     "huruf": "E",
+     "judul": "Circle complex dan bentuk persamaan",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Linear substitution"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Ruang singgung dari persamaan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Derivative polynomial",
+    "B. • Product rule",
+    "C. • Jacobian row",
+    "D. • Gradient(−3x²,2y)",
+    "E. • Taylor order1",
+    "F. • Derivation at a"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Linearisasi di titik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Derivative polynomial"
+    },
+    {
+     "huruf": "B",
+     "judul": "Cukup cek generator ideal",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Product rule"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tangent parabola dan dua sumbu",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Jacobian row"
+    },
+    {
+     "huruf": "D",
+     "judul": "Cusp singular di origin",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Gradient(−3x²,2y)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dual numbers menjelaskan tangent vectors",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Taylor order1"
+    },
+    {
+     "huruf": "F",
+     "judul": "Intrinsic m/m² sebagai cotangent",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Derivation at a"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Fungsi lokal dan ring lokal kurva",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Nonvanishing denominator",
+    "B. • Universal evaluation",
+    "C. • Domain fraction equality",
+    "D. • Iso ring",
+    "E. • Denominator x"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Localization di maximal titik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Nonvanishing denominator"
+    },
+    {
+     "huruf": "B",
+     "judul": "Nilai fungsi lokal",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Universal evaluation"
+    },
+    {
+     "huruf": "C",
+     "judul": "Fungsi rational tidak regular di semua titik",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Domain fraction equality"
+    },
+    {
+     "huruf": "D",
+     "judul": "Parabola local ring transport",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Iso ring"
+    },
+    {
+     "huruf": "E",
+     "judul": "Cusp open inverse menjadi regular lokal",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Denominator x"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Fungsi rational dan opens",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Ring domain",
+    "B. • Dense open",
+    "C. • Tambahan inverse variable",
+    "D. • Domain open",
+    "E. • Function field"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Field fungsi",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Ring domain"
+    },
+    {
+     "huruf": "B",
+     "judul": "Rational function pada principal open",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dense open"
+    },
+    {
+     "huruf": "C",
+     "judul": "Coordinate algebra principal open sebagai affine model",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Tambahan inverse variable"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rational map dan equivalence domain",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Domain open"
+    },
+    {
+     "huruf": "E",
+     "judul": "Birational cusp dan line",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Function field"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Sertifikat persamaan kurva dan karakteristik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Generator inverse",
+    "B. • Unit polynomial",
+    "C. • Freshman identity",
+    "D. • Constant/linear terms",
+    "E. • Successive monic reduction"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Hyperbola sebagai torus satu dimensi",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Generator inverse"
+    },
+    {
+     "huruf": "B",
+     "judul": "Line bukan hyperbola",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Unit polynomial"
+    },
+    {
+     "huruf": "C",
+     "judul": "Persamaan pangkat dalam characteristic p",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Freshman identity"
+    },
+    {
+     "huruf": "D",
+     "judul": "Node dengan dua tangent directions",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Constant/linear terms"
+    },
+    {
+     "huruf": "E",
+     "judul": "Eliminasi melalui substitusi bukan Gröbner",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Successive monic reduction"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 20,
+   "judul": "Penutup: audit medan, ring dan peta",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b6a5d5b458256979d6485bb536e3b97f",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Easy inclusion",
+    "B. • Ring domain",
+    "C. • Global functions",
+    "D. • Weak theorem",
+    "E. • Struktur medan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Checklist Nullstellensatz",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Easy inclusion"
+    },
+    {
+     "huruf": "B",
+     "judul": "Checklist tiga kurva",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Ring domain"
+    },
+    {
+     "huruf": "C",
+     "judul": "Checklist jenis map",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Global functions"
+    },
+    {
+     "huruf": "D",
+     "judul": "Jembatan Spec dan points",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Weak theorem"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas pemilik dan kesiapan naskah",
+     "sumber": [
+      "b6a5d5b458256979d6485bb536e3b97f",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Struktur medan"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 20
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

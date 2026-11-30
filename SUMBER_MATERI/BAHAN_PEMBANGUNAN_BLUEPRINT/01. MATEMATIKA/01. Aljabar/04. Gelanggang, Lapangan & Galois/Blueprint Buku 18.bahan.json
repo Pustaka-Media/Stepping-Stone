@@ -1,0 +1,1556 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 18.md",
+  "judul": "Ideal, Kernel, dan Gelanggang Hasil Bagi: Teorema Isomorfisme",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "04. Gelanggang, Lapangan & Galois",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 101,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "b65eff5124c36ee1cac045e525247717",
+   "judul": "Algebra: Groups, Rings, and Fields",
+   "tahun": 2018,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1201/9781315275598",
+   "doi": "10.1201/9781315275598",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "38a3bee82b0ea3f9cc44a9181aba6a9f",
+   "judul": "Field and Galois Theory",
+   "tahun": 1996,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4612-4040-2",
+   "doi": "10.1007/978-1-4612-4040-2",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "024ccee35626f7a279dffccafd5ff764",
+   "judul": "Localization in Noetherian Rings",
+   "tahun": 1986,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1017/cbo9780511661938",
+   "doi": "10.1017/cbo9780511661938",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Homomorfisme dua operasi dan konvensi satuan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Domain dan target",
+    "B. • Pembatalan aditif",
+    "C. • Citra satuan",
+    "D. • Syarat tambahan",
+    "E. • Map scalar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua persamaan pelestarian",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Domain dan target"
+    },
+    {
+     "huruf": "B",
+     "judul": "Nol dan negatif ditentukan tambah",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Pembatalan aditif"
+    },
+    {
+     "huruf": "C",
+     "judul": "Satuan citra tidak selalu satuan target",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Citra satuan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Homomorfisme unital",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Syarat tambahan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Peta aditif yang gagal kali",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Map scalar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Kernel sebagai ideal dua sisi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Preimage nol",
+    "B. • Nol",
+    "C. • Perkalian kiri",
+    "D. • Arah perlu",
+    "E. • Equality image"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi dan ambient kernel",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Preimage nol"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel subgroup aditif",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Absorpsi kiri dan kanan kernel",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Perkalian kiri"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kernel trivial dan injektif",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Arah perlu"
+    },
+    {
+     "huruf": "E",
+     "judul": "Fiber sebagai kelas aditif",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Equality image"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Image dan preimage substruktur",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Preimage dua anggota",
+    "B. • Nol terangkat",
+    "C. • Identitas image",
+    "D. • Tandingan inklusi",
+    "E. • Subgroup preimage"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Image sebagai subring",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Preimage dua anggota"
+    },
+    {
+     "huruf": "B",
+     "judul": "Preimage subring",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Nol terangkat"
+    },
+    {
+     "huruf": "C",
+     "judul": "Image ring ber-1",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Identitas image"
+    },
+    {
+     "huruf": "D",
+     "judul": "Image ideal perlu onto",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Tandingan inklusi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Preimage ideal tanpa onto",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Subgroup preimage"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Ideal dan penyerapan multiplier ambient",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Subgroup tambah",
+    "B. • Subring sah",
+    "C. • Absorpsi satuan",
+    "D. • Memilih unsur nonzero",
+    "E. • Absorpsi nol",
+    "F. • Kasus nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi ideal dua sisi",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Subgroup tambah"
+    },
+    {
+     "huruf": "B",
+     "judul": "Subring yang bukan ideal",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Subring sah"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ideal yang memuat satuan",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Absorpsi satuan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ideal dalam field",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Memilih unsur nonzero"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ideal nol dan ideal seluruh ring",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Absorpsi nol"
+    },
+    {
+     "huruf": "F",
+     "judul": "Semua ideal integer berbentuk nZ",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Kasus nol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Ideal satu sisi pada ring nonkomutatif",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Subgroup tambah",
+    "B. • Closure selisih",
+    "C. • Kesamaan coset",
+    "D. • Irisan additive",
+    "E. • Memilih entri"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ideal kiri",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Subgroup tambah"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ideal kanan",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Closure selisih"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kegagalan perkalian coset satu sisi",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Kesamaan coset"
+    },
+    {
+     "huruf": "D",
+     "judul": "Irisan kiri dan kanan bukan otomatis ideal dua sisi",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Irisan additive"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ideal dua sisi M2(Q)",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Memilih entri"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Ideal yang dibangkitkan dan kombinasi finite",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Closure",
+    "B. • Linear combination ring",
+    "C. • Multiplier dua sisi",
+    "D. • Konstanta produk",
+    "E. • Ambient multiplier"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ideal principal komutatif",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Closure"
+    },
+    {
+     "huruf": "B",
+     "judul": "Beberapa generator",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Linear combination ring"
+    },
+    {
+     "huruf": "C",
+     "judul": "Generator dua sisi nonkomutatif",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Multiplier dua sisi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ideal polinomial evaluasi nol",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Konstanta produk"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pembangkitan tak sama dengan pembangkitan subring",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Ambient multiplier"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Irisan, jumlah dan produk ideal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Nol bersama",
+    "B. • Closure jumlah",
+    "C. • Dua anggota",
+    "D. • Definisi jumlah finite",
+    "E. • Absorpsi tiap faktor"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Irisan ideal dua sisi",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Nol bersama"
+    },
+    {
+     "huruf": "B",
+     "judul": "Jumlah dua ideal",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Closure jumlah"
+    },
+    {
+     "huruf": "C",
+     "judul": "Union ideal berantai",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Dua anggota"
+    },
+    {
+     "huruf": "D",
+     "judul": "Produk ideal",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Definisi jumlah finite"
+    },
+    {
+     "huruf": "E",
+     "judul": "Produk termuat irisan",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Absorpsi tiap faktor"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Koset aditif dan himpunan hasil bagi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Arah perlu",
+    "B. • Kelas identitas",
+    "C. • Penggantian wakil",
+    "D. • Coset seragam",
+    "E. • Kelas singleton"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Equality kelas melalui selisih",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Arah perlu"
+    },
+    {
+     "huruf": "B",
+     "judul": "Nol quotient dan fiber proyeksi",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Kelas identitas"
+    },
+    {
+     "huruf": "C",
+     "judul": "Penjumlahan kelas bebas wakil",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Penggantian wakil"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ukuran quotient finite",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Coset seragam"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dua quotient ekstrem",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Kelas singleton"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Perkalian kelas dan aksioma quotient ring",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Ekspansi dua perubahan",
+    "B. • Tipe input",
+    "C. • Asosiatif kali",
+    "D. • Satuan kelas",
+    "E. • Equality dua kelas",
+    "F. • Subgroup sah"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengapa ideal dua sisi diperlukan",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Ekspansi dua perubahan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Operasi kali pada quotient",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Tipe input"
+    },
+    {
+     "huruf": "C",
+     "judul": "Asosiatif dan distributif diwarisi",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Asosiatif kali"
+    },
+    {
+     "huruf": "D",
+     "judul": "Satuan dan komutativitas quotient",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Satuan kelas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Quotient nonnol iff ideal proper",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Equality dua kelas"
+    },
+    {
+     "huruf": "F",
+     "judul": "Subring bukan modulus ring",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Subgroup sah"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Proyeksi alami dan peta yang turun",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi π",
+    "B. • Nol target",
+    "C. • Kebutuhan kelas nol",
+    "D. • Dua operasi kelas",
+    "E. • Kernel quotient"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Proyeksi ke kelas",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Definisi π"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel proyeksi tepat ideal",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Nol target"
+    },
+    {
+     "huruf": "C",
+     "judul": "Syarat map turun",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Kebutuhan kelas nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pelestarian dan keunikan map faktor",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Dua operasi kelas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kapan map faktor injektif",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Kernel quotient"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Teorema isomorfisme pertama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kernel ideal",
+    "B. • Equality coset",
+    "C. • Jumlah kelas",
+    "D. • Kernel tepat",
+    "E. • Map dua koordinat"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Merumuskan domain quotient dan image",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Kernel ideal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Bebas wakil pada peta isomorfisme",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Equality coset"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua operasi dijaga peta kelas",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Jumlah kelas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bijeksi ke image",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Kernel tepat"
+    },
+    {
+     "huruf": "E",
+     "judul": "Quotient segitiga menjadi diagonal",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Map dua koordinat"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Evaluasi polinomial dan kernel linear",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Substitusi finite",
+    "B. • Division algorithm",
+    "C. • Kernel",
+    "D. • Dua evaluasi",
+    "E. • Image diagonal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Evaluasi ke koefisien",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Substitusi finite"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel evaluasi satu titik",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Division algorithm"
+    },
+    {
+     "huruf": "C",
+     "judul": "Quotient evaluasi menjadi field",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Kernel"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dua titik dan kernel irisan",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Dua evaluasi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ketika dua titik berimpit",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Image diagonal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Quotient polinomial dan contoh struktural",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pembagian",
+    "B. • Simbol kelas x",
+    "C. • Parameter koefisien",
+    "D. • Faktor proper",
+    "E. • Map koefisien rendah",
+    "F. • Kombinasi nonzero minimum",
+    "G. • Reducible obstruction"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Wakil derajat terbatas",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Pembagian"
+    },
+    {
+     "huruf": "B",
+     "judul": "Relasi modulus untuk product",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Simbol kelas x"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menghitung ukuran quotient finite",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Parameter koefisien"
+    },
+    {
+     "huruf": "D",
+     "judul": "Modulus reducible memberi nol-pembagi",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Faktor proper"
+    },
+    {
+     "huruf": "E",
+     "judul": "Modulus kuadrat dan nilpoten",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Map koefisien rendah"
+    },
+    {
+     "huruf": "F",
+     "judul": "Lemma kombinasi untuk invers kelas",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Kombinasi nonzero minimum"
+    },
+    {
+     "huruf": "G",
+     "judul": "Criterion field dari irreducibility",
+     "sumber": [
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717"
+     ],
+     "kunci_pembeda": "• Reducible obstruction"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Korespondensi substruktur melalui quotient",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Preimage ideal",
+    "B. • Image projection",
+    "C. • Onto π",
+    "D. • Inklusi dua arah",
+    "E. • Subring lift"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengangkat ideal dari quotient",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Preimage ideal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menurunkan ideal pemuat I",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Image projection"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua operasi saling invers",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Onto π"
+    },
+    {
+     "huruf": "D",
+     "judul": "Inklusi dan maximal di atas kernel",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Inklusi dua arah"
+    },
+    {
+     "huruf": "E",
+     "judul": "Subring pemuat ideal",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Subring lift"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Teorema isomorfisme kedua",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Selisih",
+    "B. • Subgroup intersection",
+    "C. • Well-defined target",
+    "D. • Domain kernel",
+    "E. • Subring konstanta"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Membangun subring S+I",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Selisih"
+    },
+    {
+     "huruf": "B",
+     "judul": "Irisan S dengan I sebagai ideal S",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Subgroup intersection"
+    },
+    {
+     "huruf": "C",
+     "judul": "Peta pembatasan proyeksi",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Well-defined target"
+    },
+    {
+     "huruf": "D",
+     "judul": "Isomorfisme quotient pembatasan",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Domain kernel"
+    },
+    {
+     "huruf": "E",
+     "judul": "Contoh unital yang tidak mengasumsikan ideal S",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Subring konstanta"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Teorema isomorfisme ketiga",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Containment",
+    "B. • Nol target",
+    "C. • Surjektivitas",
+    "D. • Ukuran tahap pertama",
+    "E. • Subset wajib"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Rantai ideal dan target peta",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Containment"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel quotient-ke-quotient",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Nol target"
+    },
+    {
+     "huruf": "C",
+     "judul": "Isomorfisme quotient dua tahap",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Surjektivitas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Sertifikat ukuran dua tahap",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Ukuran tahap pertama"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kesalahan pembalikan rantai",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Subset wajib"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Ideal prima dan quotient domain",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Proper",
+    "B. • Proper quotient nonnol",
+    "C. • Ideal nol",
+    "D. • Domain Z",
+    "E. • Containment"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi ideal prima proper",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Proper"
+    },
+    {
+     "huruf": "B",
+     "judul": "Prima iff quotient tanpa nol-pembagi",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Proper quotient nonnol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ideal nol dan nilpoten quotient",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Ideal nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Prima tak selalu maximal",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Domain Z"
+    },
+    {
+     "huruf": "E",
+     "judul": "Mengangkat dan menurunkan prima",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Containment"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Ideal maksimal dan quotient field",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Proper ideal",
+    "B. • Menambah elemen luar",
+    "C. • Field tanpa nol-pembagi",
+    "D. • Irreducible",
+    "E. • Maximal dua sisi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi maksimal dan ideal antara",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Proper ideal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Maksimal iff quotient field",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Menambah elemen luar"
+    },
+    {
+     "huruf": "C",
+     "judul": "Maksimal selalu prima",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Field tanpa nol-pembagi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ideal polynomial dari modulus irreducible",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Irreducible"
+    },
+    {
+     "huruf": "E",
+     "judul": "Maksimal sebagai ideal bukan subring",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764"
+     ],
+     "kunci_pembeda": "• Maximal dua sisi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Teorema sisa Cina sebagai isomorfisme ring",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b65eff5124c36ee1cac045e525247717",
+    "024ccee35626f7a279dffccafd5ff764",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Jumlah ideal",
+    "B. • Dua projection",
+    "C. • Memilih witness",
+    "D. • Kernel",
+    "E. • Syarat paritas",
+    "F. • Inverse map",
+    "G. • Pairwise condition"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Comaximal melalui kombinasi satuan",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Jumlah ideal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Map dua reduksi dan kernel",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Dua projection"
+    },
+    {
+     "huruf": "C",
+     "judul": "Onto dari witness comaximal",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Memilih witness"
+    },
+    {
+     "huruf": "D",
+     "judul": "Isomorfisme quotient ke produk",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Kernel"
+    },
+    {
+     "huruf": "E",
+     "judul": "Jika comaximal gagal",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Syarat paritas"
+    },
+    {
+     "huruf": "F",
+     "judul": "Idempoten koordinat dari CRT",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Inverse map"
+    },
+    {
+     "huruf": "G",
+     "judul": "Banyak faktor dan titik evaluasi berbeda",
+     "sumber": [
+      "b65eff5124c36ee1cac045e525247717",
+      "024ccee35626f7a279dffccafd5ff764",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• Pairwise condition"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

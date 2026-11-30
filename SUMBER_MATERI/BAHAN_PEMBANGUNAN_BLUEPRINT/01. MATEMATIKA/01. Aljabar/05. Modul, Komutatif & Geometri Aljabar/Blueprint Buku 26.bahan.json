@@ -1,0 +1,1556 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/05. Modul, Komutatif & Geometri Aljabar/Blueprint Buku 26.md",
+  "judul": "Aljabar Homologis: Urutan Eksak, Tor, dan Ext",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "05. Modul, Komutatif & Geometri Aljabar",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 101,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "2be36ccd8e3d88dfc44b20365e416f38",
+   "judul": "Abelian Groups, Rings, Modules, and Homological Algebra",
+   "tahun": 2016,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1201/9781420010763",
+   "doi": "10.1201/9781420010763",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "bbfdded6995bbf81482dae0b247a937c",
+   "judul": "Commutative Algebra: Noetherian and Non-Noetherian Perspectives",
+   "tahun": 2010,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4419-6990-3",
+   "doi": "10.1007/978-1-4419-6990-3",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "3d0ae2f7946daf477032a877ad19711f",
+   "judul": "Homological Algebra of Semimodules and Semicontramodules",
+   "tahun": 2010,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-0346-0436-9",
+   "doi": "10.1007/978-3-0346-0436-9",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Urutan eksak sebagai kernel sama image",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Image peta",
+    "B. • Image nol",
+    "C. • Kernel map nol",
+    "D. • Tiga posisi",
+    "E. • Syarat chain complex"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Eksak di satu posisi",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Image peta"
+    },
+    {
+     "huruf": "B",
+     "judul": "Nol di ujung kiri",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Image nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Nol di ujung kanan",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kernel map nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Short exact sequence",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Tiga posisi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Composite nol yang tidak eksak",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Syarat chain complex"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Splitting dan extension nonsplit",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Arah map",
+    "B. • Map penjumlahan",
+    "C. • Idempotent correction",
+    "D. • Relasi kali2",
+    "E. • Pemilihan basis"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Section map kanan",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Arah map"
+    },
+    {
+     "huruf": "B",
+     "judul": "Section memberi dekomposisi",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Map penjumlahan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Retraction map kiri",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Idempotent correction"
+    },
+    {
+     "huruf": "D",
+     "judul": "Extension integer tidak split",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Relasi kali2"
+    },
+    {
+     "huruf": "E",
+     "judul": "Quotient free memberi split",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pemilihan basis"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Hom dan arah exactness",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Domain dan codomain",
+    "B. • Domain dan codomain",
+    "C. • Injektivitas peta",
+    "D. • Prakomposisi peta",
+    "E. • Identifikasi Hom"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Covariant pada target",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Domain dan codomain"
+    },
+    {
+     "huruf": "B",
+     "judul": "Contravariant pada sumber",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Domain dan codomain"
+    },
+    {
+     "huruf": "C",
+     "judul": "Left exact pada target",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Injektivitas peta"
+    },
+    {
+     "huruf": "D",
+     "judul": "Left exact contravariant",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Prakomposisi peta"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kegagalan onto pada Hom",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Identifikasi Hom"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Tensor product dari relasi bilinear",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Dua distribusi",
+    "B. • Generator simbol",
+    "C. • Map bebas",
+    "D. • Map inverse",
+    "E. • Pure tensors",
+    "F. • Residue scalar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Balanced bilinear map",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua distribusi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Konstruksi quotient bebas",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Generator simbol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Sifat universal tensor",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Map bebas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tensor dengan R dan free modules",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Map inverse"
+    },
+    {
+     "huruf": "E",
+     "judul": "Functoriality tensor",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pure tensors"
+    },
+    {
+     "huruf": "F",
+     "judul": "Tensor quotient cyclic",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Residue scalar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Right exactness tensor dan kegagalan kiri",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pure tensor lift",
+    "B. • Quotient relations",
+    "C. • Cokernel peta",
+    "D. • Map asal injective",
+    "E. • Peta proyeksi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Tensor map onto",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pure tensor lift"
+    },
+    {
+     "huruf": "B",
+     "judul": "Cokernel tensor",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Quotient relations"
+    },
+    {
+     "huruf": "C",
+     "judul": "Right exactness",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Cokernel peta"
+    },
+    {
+     "huruf": "D",
+     "judul": "Injection yang hilang",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Map asal injective"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tensor finite direct sum",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Peta proyeksi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Kompleks dan chain maps",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pembagian degree",
+    "B. • Penutupan submodul",
+    "C. • Degree tetap",
+    "D. • Dua squares",
+    "E. • Notasi superscript degree"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi chain complex",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pembagian degree"
+    },
+    {
+     "huruf": "B",
+     "judul": "Cycles dan boundaries",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Penutupan submodul"
+    },
+    {
+     "huruf": "C",
+     "judul": "Chain map",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Degree tetap"
+    },
+    {
+     "huruf": "D",
+     "judul": "Identity dan komposisi chain maps",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua squares"
+    },
+    {
+     "huruf": "E",
+     "judul": "Cochain convention",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Notasi superscript degree"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Homology dan cohomology konkret",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Arah inklusi",
+    "B. • Quotient nol",
+    "C. • Cycle dijaga",
+    "D. • Kernel peta",
+    "E. • Kernel degree0",
+    "F. • Chain vs cochain"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi homology",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Arah inklusi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Vanishing iff exact",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Quotient nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Map pada homology",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Cycle dijaga"
+    },
+    {
+     "huruf": "D",
+     "judul": "Homology complex cyclic",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kernel peta"
+    },
+    {
+     "huruf": "E",
+     "judul": "Cohomology dua-term",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kernel degree0"
+    },
+    {
+     "huruf": "F",
+     "judul": "Tidak mengidentifikasi Tor dengan Ext",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Chain vs cochain"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Homotopy sebagai sertifikat map homologis",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c",
+    "3d0ae2f7946daf477032a877ad19711f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Degree+1",
+    "B. • Unsur cycle",
+    "C. • Identity induced",
+    "D. • Pelestarian penjumlahan",
+    "E. • Arrow reversal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Formula chain homotopy",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Degree+1"
+    },
+    {
+     "huruf": "B",
+     "judul": "Cycle difference menjadi boundary",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Unsur cycle"
+    },
+    {
+     "huruf": "C",
+     "judul": "Contractible mengakibatkan acyclic",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Identity induced"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tensor menjaga homotopy",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Pelestarian penjumlahan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Hom membalik homotopy",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Arrow reversal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Resolusi bebas dan prinsip pilihan eksplisit",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Map augmentasi",
+    "B. • Penutup bebas",
+    "C. • Pilihan per indeks",
+    "D. • Kernel fg",
+    "E. • Square zero"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Augmentasi resolusi",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Map augmentasi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Membangun resolusi berulang",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Penutup bebas"
+    },
+    {
+     "huruf": "C",
+     "judul": "Lift basis arbitrary",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Pilihan per indeks"
+    },
+    {
+     "huruf": "D",
+     "judul": "Resolusi finite free atas Noetherian",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Kernel fg"
+    },
+    {
+     "huruf": "E",
+     "judul": "Resolusi periodic dual numbers",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Square zero"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Perbandingan resolusi dan independensi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Augmentasi onto",
+    "B. • Composite nol",
+    "C. • Selisih degree0",
+    "D. • Lift identity",
+    "E. • Homotopy tensor",
+    "F. • Arah inklusi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Lift map pada degree0",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Augmentasi onto"
+    },
+    {
+     "huruf": "B",
+     "judul": "Induksi lift degree tinggi",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Composite nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua lift homotopic",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Selisih degree0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dua resolusi satu modul",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Lift identity"
+    },
+    {
+     "huruf": "E",
+     "judul": "Independensi setelah tensor dan Hom",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Homotopy tensor"
+    },
+    {
+     "huruf": "F",
+     "judul": "Menambah summand contractible",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Arah inklusi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Definisi Tor dan funktorialitas",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Resolusi M",
+    "B. • Cokernel d1",
+    "C. • Lift f",
+    "D. • Target map",
+    "E. • Resolusi panjang0"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Tor dari resolusi bebas",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Resolusi M"
+    },
+    {
+     "huruf": "B",
+     "judul": "Degree nol tensor biasa",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Cokernel d1"
+    },
+    {
+     "huruf": "C",
+     "judul": "Covariant pada argumen pertama",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Lift f"
+    },
+    {
+     "huruf": "D",
+     "judul": "Covariant pada argumen kedua",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Target map"
+    },
+    {
+     "huruf": "E",
+     "judul": "Free first argument",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38"
+     ],
+     "kunci_pembeda": "• Resolusi panjang0"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Tor cyclic dan resolusi yang tidak pendek",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Injectivity m",
+    "B. • Kernel m",
+    "C. • Keterbagian integer",
+    "D. • Panjang resolusi1",
+    "E. • Resolusi periodic",
+    "F. • Degree nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Resolusi Z/m atas Z",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Injectivity m"
+    },
+    {
+     "huruf": "B",
+     "judul": "Tor1 cyclic dengan target arbitrary",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kernel m"
+    },
+    {
+     "huruf": "C",
+     "judul": "Target cyclic finite",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Keterbagian integer"
+    },
+    {
+     "huruf": "D",
+     "judul": "Higher Tor vanishing untuk cyclic integer",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Panjang resolusi1"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tor dual numbers di semua degree",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Resolusi periodic"
+    },
+    {
+     "huruf": "F",
+     "judul": "Tor0 dan Tor1 dari satu map",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Degree nol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Definisi Ext dan arah panah",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Prakomposisi peta",
+    "B. • Resolusi bebas",
+    "C. • Kernel δ0",
+    "D. • Lift f",
+    "E. • Map target"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Complex Hom dari resolusi",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Prakomposisi peta"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ext sebagai cohomology",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Resolusi bebas"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ext0 sama dengan Hom",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kernel δ0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Contravariant pertama",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Lift f"
+    },
+    {
+     "huruf": "E",
+     "judul": "Covariant kedua",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Map target"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Ext cyclic dan hambatan extension",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Hom free rank1",
+    "B. • Image generated m",
+    "C. • Resolusi panjang1",
+    "D. • Pengangkatan generator",
+    "E. • Resolusi periodic"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ext1 cyclic dengan target arbitrary",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Hom free rank1"
+    },
+    {
+     "huruf": "B",
+     "judul": "Target cyclic finite untuk Ext",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Image generated m"
+    },
+    {
+     "huruf": "C",
+     "judul": "Higher Ext cyclic integer",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Resolusi panjang1"
+    },
+    {
+     "huruf": "D",
+     "judul": "Sertifikat nonsplit cyclic extension",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pengangkatan generator"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ext dual numbers",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Resolusi periodic"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Connecting homomorphism pada kompleks",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Surjection degreewise",
+    "B. • Dua lift",
+    "C. • Lift y",
+    "D. • Cycle B",
+    "E. • Connecting nol",
+    "F. • Tiga exactness"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengangkat cycle",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Surjection degreewise"
+    },
+    {
+     "huruf": "B",
+     "judul": "Bebas pilihan lift",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua lift"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bebas wakil cycle",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Lift y"
+    },
+    {
+     "huruf": "D",
+     "judul": "Exactness di H_i(B)",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Cycle B"
+    },
+    {
+     "huruf": "E",
+     "judul": "Exactness pada dua posisi lain",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Connecting nol"
+    },
+    {
+     "huruf": "F",
+     "judul": "Long exact sequence dan versi cochain",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Tiga exactness"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Long exact sequences pada argumen kedua",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Direct sum copies",
+    "B. • Product coordinates",
+    "C. • Resolusi M",
+    "D. • Resolusi M",
+    "E. • Resolusi×2"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Free tensor exact",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Direct sum copies"
+    },
+    {
+     "huruf": "B",
+     "judul": "Free Hom exact",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Product coordinates"
+    },
+    {
+     "huruf": "C",
+     "judul": "Long exact Tor pada target",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Resolusi M"
+    },
+    {
+     "huruf": "D",
+     "judul": "Long exact Ext pada target",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Resolusi M"
+    },
+    {
+     "huruf": "E",
+     "judul": "Menghitung connecting cyclic",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Resolusi×2"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Argumen pertama dan horseshoe",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Lift basis quotient",
+    "B. • Kernel quotient",
+    "C. • Iterasi kernel",
+    "D. • Hom reversal",
+    "E. • Split terms tensor"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Memilih free cover compatible",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Lift basis quotient"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel covers short exact",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Kernel quotient"
+    },
+    {
+     "huruf": "C",
+     "judul": "Horseshoe degreewise",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Iterasi kernel"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ext long exact pertama",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Hom reversal"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tor long exact pertama",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Split terms tensor"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Flat dan projective dalam batas pengantar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3d0ae2f7946daf477032a877ad19711f",
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Semua surjections",
+    "B. • Free cover",
+    "C. • Right exactness",
+    "D. • LES pertama",
+    "E. • Hom exact"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Projective melalui lifting",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Semua surjections"
+    },
+    {
+     "huruf": "B",
+     "judul": "Projective iff direct summand free",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Free cover"
+    },
+    {
+     "huruf": "C",
+     "judul": "Flat melalui tensor exact",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Right exactness"
+    },
+    {
+     "huruf": "D",
+     "judul": "Flat criterion via Tor1",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• LES pertama"
+    },
+    {
+     "huruf": "E",
+     "judul": "Projective dan vanishing Ext1",
+     "sumber": [
+      "3d0ae2f7946daf477032a877ad19711f",
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Hom exact"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Audit hitungan dan batas homologi modul",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "2be36ccd8e3d88dfc44b20365e416f38",
+    "bbfdded6995bbf81482dae0b247a937c",
+    "3d0ae2f7946daf477032a877ad19711f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Dua kernels",
+    "B. • Kernel sama nol",
+    "C. • Resolusi infinite",
+    "D. • Type first",
+    "E. • Kernel preservation",
+    "F. • Resolusi sah"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pasangan m=6,n=4",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Dua kernels"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pasangan m=2,N=Z",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Kernel sama nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Periodic law dual numbers",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Resolusi infinite"
+    },
+    {
+     "huruf": "D",
+     "judul": "Panah pada diagram functor",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Type first"
+    },
+    {
+     "huruf": "E",
+     "judul": "Uji localized exactness",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Kernel preservation"
+    },
+    {
+     "huruf": "F",
+     "judul": "Sertifikat akhir homologi algebraic",
+     "sumber": [
+      "2be36ccd8e3d88dfc44b20365e416f38",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "3d0ae2f7946daf477032a877ad19711f"
+     ],
+     "kunci_pembeda": "• Resolusi sah"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

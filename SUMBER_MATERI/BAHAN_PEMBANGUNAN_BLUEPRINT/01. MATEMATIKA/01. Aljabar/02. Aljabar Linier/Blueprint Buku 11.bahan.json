@@ -1,0 +1,1841 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/02. Aljabar Linier/Blueprint Buku 11.md",
+  "judul": "Nilai Eigen dan Diagonalisasi: Spektrum Matriks dan Bentuk Kanonik",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "02. Aljabar Linier",
+  "jumlah_bab": 23,
+  "jumlah_subbab": 120,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "3bc26e9e42cba399be70172f557dad66",
+   "judul": "Advanced Linear Algebra",
+   "tahun": 2024,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1201/9781003484561",
+   "doi": "10.1201/9781003484561",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id_rekaman": "99b451912cac4954508daadc26acc444",
+   "judul": "Eigenvalue techniques in design and graph theory",
+   "tahun": 1979,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.6100/ir41103",
+   "doi": "10.6100/ir41103",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  },
+  {
+   "id_rekaman": "a6dcaf9bf234b6f4a1f8b66420af9d39",
+   "judul": "Linear Algebra Done Right",
+   "tahun": 2014,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-319-11080-6",
+   "doi": "10.1007/978-3-319-11080-6",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Nilai eigen sebagai arah yang dipertahankan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. operator",
+    "B. ker(A−λI)",
+    "C. kernel",
+    "D. T",
+    "E. kelipatan nonnol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi nilai dan vektor eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "operator"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel bergeser sebagai ruang eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ker(A−λI)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Nol sebagai nilai eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kernel"
+    },
+    {
+     "huruf": "D",
+     "judul": "Operator dan matriks representasi",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "T"
+    },
+    {
+     "huruf": "E",
+     "judul": "Skala eigenvector dan makna arah",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kelipatan nonnol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Polinomial karakteristik dan pencarian spektrum",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. χ_A",
+    "B. singular",
+    "C. coefficient",
+    "D. triangular",
+    "E. ℝ"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Konvensi monik det(tI−A)",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "χ_A"
+    },
+    {
+     "huruf": "B",
+     "judul": "Akar karakteristik tepat nilai eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "singular"
+    },
+    {
+     "huruf": "C",
+     "judul": "Koefisien trace dan determinan",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "coefficient"
+    },
+    {
+     "huruf": "D",
+     "judul": "Matriks segitiga dan diagonal",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "triangular"
+    },
+    {
+     "huruf": "E",
+     "judul": "Medan split dan teorema dasar aljabar",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ℝ"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Menghitung basis ruang eigen",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. row reduction",
+    "B. rank penuh",
+    "C. scalar matrix",
+    "D. bases per λ",
+    "E. P₂"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Eliminasi pada A−λI",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "row reduction"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mendeteksi kandidat nilai yang salah",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "rank penuh"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ruang eigen untuk nilai berulang",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "scalar matrix"
+    },
+    {
+     "huruf": "D",
+     "judul": "Gabungan basis ruang eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "bases per λ"
+    },
+    {
+     "huruf": "E",
+     "judul": "Eigen pada ruang polinomial kecil",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "P₂"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Multiplisitas dan independensi spektral",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. m_alg",
+    "B. minimal relation",
+    "C. extend basis",
+    "D. n distinct",
+    "E. defect",
+    "F. same eigenspace"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Multiplisitas aljabar dan geometrik",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "m_alg"
+    },
+    {
+     "huruf": "B",
+     "judul": "Independensi eigenvectors untuk nilai berbeda",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "minimal relation"
+    },
+    {
+     "huruf": "C",
+     "judul": "Batas geometrik oleh aljabar",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "extend basis"
+    },
+    {
+     "huruf": "D",
+     "judul": "Nilai berbeda cukup tetapi bukan perlu",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "n distinct"
+    },
+    {
+     "huruf": "E",
+     "judul": "Defective dan kekurangan arah",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "defect"
+    },
+    {
+     "huruf": "F",
+     "judul": "Jumlah dua vektor eigen dan kapan tetap eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "same eigenspace"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Similarity dan invariant representasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. P old←new",
+    "B. conjugation",
+    "C. left multiplication",
+    "D. repeated root",
+    "E. eigenvector scaling"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Similarity berasal dari satu operator",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "P old←new"
+    },
+    {
+     "huruf": "B",
+     "judul": "Karakteristik dan ruang eigen di bawah similarity",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "conjugation"
+    },
+    {
+     "huruf": "C",
+     "judul": "Row equivalence bukan similarity",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "left multiplication"
+    },
+    {
+     "huruf": "D",
+     "judul": "Invariant sama belum berarti similar",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "repeated root"
+    },
+    {
+     "huruf": "E",
+     "judul": "Nonkeunikan basis versus keunikan struktur",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "eigenvector scaling"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Diagonalisasi dan sertifikat AP=PD",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. invertible columns",
+    "B. roots",
+    "C. direct eigenspace sum",
+    "D. scale",
+    "E. zero eigenvalue"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Teorema eigenbasis iff diagonalizable",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "invertible columns"
+    },
+    {
+     "huruf": "B",
+     "judul": "Prosedur diagonalization lengkap",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "roots"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kriteria multiplisitas pada polinomial split",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "direct eigenspace sum"
+    },
+    {
+     "huruf": "D",
+     "judul": "Permutasi dan normalisasi kolom",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "scale"
+    },
+    {
+     "huruf": "E",
+     "judul": "Invertibel dan diagonalizable adalah dua pertanyaan",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "zero eigenvalue"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Spektrum real dan kompleks",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. λ=i",
+    "B. A real",
+    "C. scalar extension",
+    "D. v=u+iw",
+    "E. split"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Eigen kompleks dari sistem homogen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "λ=i"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pasangan konjugat untuk matriks real",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "A real"
+    },
+    {
+     "huruf": "C",
+     "judul": "Diagonalizable di ℂ tetapi tidak di ℝ",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "scalar extension"
+    },
+    {
+     "huruf": "D",
+     "judul": "Blok real dari sepasang eigen kompleks",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "v=u+iw"
+    },
+    {
+     "huruf": "E",
+     "judul": "Matriks kompleks belum tentu Hermitian",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "split"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Pangkat matriks dan rekursi diskret",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. cancellation",
+    "B. offdiagonal",
+    "C. no zero λ",
+    "D. initial state",
+    "E. Jordan growth"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pangkat nonnegatif dari diagonalization",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "cancellation"
+    },
+    {
+     "huruf": "B",
+     "judul": "Rumus umum untuk matriks segitiga yang diagonalizable",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "offdiagonal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pangkat negatif ketika invertibel",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "no zero λ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rekursi diskret dua komponen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "initial state"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas dinamika dan eigenvalue satu",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "Jordan growth"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Subruang invariant dan representasi blok",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. subspace",
+    "B. extend basis",
+    "C. direct sum",
+    "D. U⊕W",
+    "E. commuting",
+    "F. Krylov span aljabar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi invariant dan restriksi operator",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "subspace"
+    },
+    {
+     "huruf": "B",
+     "judul": "Basis diawali subruang invariant",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "extend basis"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pelengkap aljabar tidak otomatis invariant",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "direct sum"
+    },
+    {
+     "huruf": "D",
+     "judul": "Jumlah langsung invariant dan blok diagonal",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "U⊕W"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kernel dan image polinomial A invariant",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "commuting"
+    },
+    {
+     "huruf": "F",
+     "judul": "Subruang siklik dari orbit satu vektor",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "Krylov span aljabar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Operator nilpoten dan ukuran kehilangan arah",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "3bc26e9e42cba399be70172f557dad66"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. N^r=0",
+    "B. inclusion",
+    "C. nested image",
+    "D. eigenvector",
+    "E. D eigenvalues all zero"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi dan indeks nilpotensi",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "N^r=0"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel pangkat yang naik",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "inclusion"
+    },
+    {
+     "huruf": "C",
+     "judul": "Image pangkat yang turun",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "nested image"
+    },
+    {
+     "huruf": "D",
+     "judul": "Nilpoten hanya memiliki eigenvalue nol",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "eigenvector"
+    },
+    {
+     "huruf": "E",
+     "judul": "Nilpoten diagonalizable tepat operator nol",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "D eigenvalues all zero"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Generalized eigenvector dan stabilisasi kernel",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. K=A−λI",
+    "B. preimage",
+    "C. n",
+    "D. commuting",
+    "E. decomposition"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Generalized eigenvector dan eigenspace biasa",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "K=A−λI"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kesamaan dua kernel berurutan memaksa stabil",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "preimage"
+    },
+    {
+     "huruf": "C",
+     "judul": "Batas stabilisasi oleh dimensi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "n"
+    },
+    {
+     "huruf": "D",
+     "judul": "Generalized space invariant dan restriksi nilpoten",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "commuting"
+    },
+    {
+     "huruf": "E",
+     "judul": "Memastikan generalized vectors bukan campuran nilai",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "decomposition"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Dekomposisi ruang menurut nilai eigen",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. field",
+    "B. coprime",
+    "C. block characteristic",
+    "D. kernel powers",
+    "E. missing nonreal values"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Teorema dekomposisi generalized eigenspaces",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "field"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengapa jumlah generalized bersifat langsung",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "coprime"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dimensi G_λ sama dengan multiplisitas aljabar",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "block characteristic"
+    },
+    {
+     "huruf": "D",
+     "judul": "Contoh primary decomposition kecil",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kernel powers"
+    },
+    {
+     "huruf": "E",
+     "judul": "Spektrum tidak split dan batas dekomposisi real",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "missing nonreal values"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Rantai Jordan dan pemilihan basis",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. K=A−λI",
+    "B. highest coefficient",
+    "C. Av₁=λv₁",
+    "D. K v₂=v₁",
+    "E. top vectors"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi rantai dengan kepala eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "K=A−λI"
+    },
+    {
+     "huruf": "B",
+     "judul": "Independensi dalam satu rantai",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "highest coefficient"
+    },
+    {
+     "huruf": "C",
+     "judul": "Matriks restriksi dalam basis rantai",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "Av₁=λv₁"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mencari satu top vector melalui preimage",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "K v₂=v₁"
+    },
+    {
+     "huruf": "E",
+     "judul": "Beberapa rantai yang bersama-sama membangun ruang",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "top vectors"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Bentuk kanonik Jordan dan sertifikat similarity",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. finite",
+    "B. chain grouping",
+    "C. columns",
+    "D. complexification",
+    "E. block sizes",
+    "F. λI"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Teorema keberadaan Jordan pada polinomial split",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "finite"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dari basis chain ke matriks gabungan",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "chain grouping"
+    },
+    {
+     "huruf": "C",
+     "judul": "Sertifikat AP=PJ dan rank penuh",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "columns"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk real saat pasangan kompleks hadir",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "complexification"
+    },
+    {
+     "huruf": "E",
+     "judul": "Keunikan blok bukan keunikan P",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "block sizes"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kasus scalar matrix dan ukuran satu",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "λI"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Membaca ukuran blok dari kernel pangkat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. shift",
+    "B. additivity",
+    "C. second differences",
+    "D. d₁",
+    "E. eigenvalues"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kontribusi satu blok pada nullitas",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "shift"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kenaikan nullitas menghitung blok panjang minimal",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "additivity"
+    },
+    {
+     "huruf": "C",
+     "judul": "Merekonstruksi multiset ukuran blok",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "second differences"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dua multiplisitas dan blok terbesar",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "d₁"
+    },
+    {
+     "huruf": "E",
+     "judul": "Klasifikasi similarity menggunakan data semua nilai",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "eigenvalues"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Cayley–Hamilton melalui struktur Jordan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. powers",
+    "B. Jordan block",
+    "C. characteristic",
+    "D. remainder",
+    "E. variable scalar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Evaluasi polinomial pada matriks",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "powers"
+    },
+    {
+     "huruf": "B",
+     "judul": "Bukti Cayley–Hamilton dari blok",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "Jordan block"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pemeriksaan CH pada matriks kecil",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "characteristic"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mengurangi pangkat tinggi",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "remainder"
+    },
+    {
+     "huruf": "E",
+     "judul": "Menolak bukti substitusi determinan yang keliru",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "variable scalar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Polinomial minimal dan kriteria diagonalization",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. nonzero polynomial",
+    "B. division algorithm",
+    "C. divisor",
+    "D. least common multiple",
+    "E. squarefree"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Keberadaan dan definisi minimal polynomial",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "nonzero polynomial"
+    },
+    {
+     "huruf": "B",
+     "judul": "Divisibilitas dan keunikan minimal polynomial",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "division algorithm"
+    },
+    {
+     "huruf": "C",
+     "judul": "Minimal polynomial versus karakteristik",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "divisor"
+    },
+    {
+     "huruf": "D",
+     "judul": "Eksponen minimal dari blok terbesar",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "least common multiple"
+    },
+    {
+     "huruf": "E",
+     "judul": "Diagonalizable iff minimal split tanpa pengulangan",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "squarefree"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Fungsi polinomial dan pangkat pada blok",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. powers",
+    "B. upper triangular",
+    "C. projectors",
+    "D. commuting",
+    "E. p(λ)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Evaluasi polinomial memelihara similarity",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "powers"
+    },
+    {
+     "huruf": "B",
+     "judul": "Spectral mapping untuk polinomial",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "upper triangular"
+    },
+    {
+     "huruf": "C",
+     "judul": "Interpolasi polinomial pada matriks diagonalizable",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "projectors"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pangkat blok Jordan dengan binomial hingga",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "commuting"
+    },
+    {
+     "huruf": "E",
+     "judul": "Reduksi polinomial melalui minimal dan saksi kegagalan",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "p(λ)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Hasil kali dalam kompleks dan adjoint",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. conjugate symmetry",
+    "B. norm",
+    "C. ⟨Au,v⟩=⟨u,A*v⟩",
+    "D. orthonormal columns",
+    "E. real entries",
+    "F. first-slot linear"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Konvensi inner product kompleks",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "conjugate symmetry"
+    },
+    {
+     "huruf": "B",
+     "judul": "Norma dan ortonormalitas kompleks",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "norm"
+    },
+    {
+     "huruf": "C",
+     "judul": "Adjoint dan conjugate transpose",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "⟨Au,v⟩=⟨u,A*v⟩"
+    },
+    {
+     "huruf": "D",
+     "judul": "Matriks unitary dan inverse",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "orthonormal columns"
+    },
+    {
+     "huruf": "E",
+     "judul": "Real orthogonal sebagai kasus khusus",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "real entries"
+    },
+    {
+     "huruf": "F",
+     "judul": "Gram–Schmidt kompleks dengan konvensi slot",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "first-slot linear"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 20,
+   "judul": "Teorema spektral matriks simetris real",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. conjugate inner product",
+    "B. symmetry",
+    "C. Q eigenvectors unit",
+    "D. separate spaces",
+    "E. orthogonal projector"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Simetri dan realitas nilai eigen",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "conjugate inner product"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ortogonalitas eigenvectors dengan nilai berbeda",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "symmetry"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pernyataan teorema dan arah QDQᵀ",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "Q eigenvectors unit"
+    },
+    {
+     "huruf": "D",
+     "judul": "Membangun Q pada eigenvalue berulang",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "separate spaces"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dekomposisi spektral sebagai jumlah proyektor",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "orthogonal projector"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 21,
+   "judul": "Hermitian dan batas teorema normal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "3bc26e9e42cba399be70172f557dad66"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. conjugate symmetry entries",
+    "B. adjoint identity",
+    "C. orthonormal basis",
+    "D. K=H−λI Hermitian",
+    "E. AA*=A*A"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi Hermitian dan contoh nonreal",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "conjugate symmetry entries"
+    },
+    {
+     "huruf": "B",
+     "judul": "Realitas dan ortogonalitas untuk Hermitian",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "adjoint identity"
+    },
+    {
+     "huruf": "C",
+     "judul": "Unitary diagonalization Hermitian",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "orthonormal basis"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mengapa Hermitian tidak memiliki rantai panjang",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "K=H−λI Hermitian"
+    },
+    {
+     "huruf": "E",
+     "judul": "Normal kompleks dan penyangkal normal real",
+     "sumber": [
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66"
+     ],
+     "kunci_pembeda": "AA*=A*A"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 22,
+   "judul": "Bentuk kuadrat dan aplikasi spektral kecil",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. quadratic form",
+    "B. &gt",
+    "C. positive/negative eigenvalues",
+    "D. nonsymmetric",
+    "E. P_j"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Perubahan koordinat bentuk kuadrat",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "quadratic form"
+    },
+    {
+     "huruf": "B",
+     "judul": "Positif definit dan semidefinit",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "&gt"
+    },
+    {
+     "huruf": "C",
+     "judul": "Indefinit dan arah saksi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "positive/negative eigenvalues"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mengapa eigen positif matriks umum belum cukup",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "nonsymmetric"
+    },
+    {
+     "huruf": "E",
+     "judul": "Penerapan polinomial melalui proyektor spektral",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444"
+     ],
+     "kunci_pembeda": "P_j"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 23,
+   "judul": "Tugas integratif dan audit klaim spektral",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "3bc26e9e42cba399be70172f557dad66",
+    "99b451912cac4954508daadc26acc444",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. I",
+    "B. P₂",
+    "C. A=[3,1",
+    "D. d₀=0",
+    "E. transpose/adjoint",
+    "F. exact algebra"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Empat kombinasi sifat dan sertifikat",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "I"
+    },
+    {
+     "huruf": "B",
+     "judul": "Peta polinomial dengan nilai eigen berbeda",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "P₂"
+    },
+    {
+     "huruf": "C",
+     "judul": "Jordan dengan pengubah basis bukan identitas",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "A=[3,1"
+    },
+    {
+     "huruf": "D",
+     "judul": "Audit data nullitas yang mungkin dan mustahil",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "d₀=0"
+    },
+    {
+     "huruf": "E",
+     "judul": "Audit spektral dan bentuk kuadrat",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "transpose/adjoint"
+    },
+    {
+     "huruf": "F",
+     "judul": "Batas pemakaian dan rujukan lintas rumpun",
+     "sumber": [
+      "3bc26e9e42cba399be70172f557dad66",
+      "99b451912cac4954508daadc26acc444",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "exact algebra"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 23
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

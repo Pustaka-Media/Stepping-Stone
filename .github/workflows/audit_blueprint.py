@@ -356,7 +356,7 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
     if rules.get("cek_larangan", True):
         cek_bentuk_html(teks, rules, err, warn)
         cek_frasa_generik(teks, rules, err, warn)
-        cek_sumber_brief(label_subbab_terkumpul, rules, err, warn)
+        cek_sumber_brief(label_subbab_terkumpul, rules, err, warn, path)
         cek_kemiripan_dalam_buku(label_subbab_terkumpul, rules, err, warn)
         cek_kemiripan_antar_buku(teks, path, h, rules, err, warn)
         cek_tumpang_tindih_sumber(path, rules, err, warn)
@@ -585,8 +585,25 @@ def cek_frasa_generik(teks: str, rules: dict, err, warn):
         warn("G8-01", f"{total} frasa generik terlarang: {contoh}.")
 
 
-def cek_sumber_brief(subbab: list, rules: dict, err, warn):
-    """Gerbang G7: setiap Brief menyebut sumbernya."""
+def _bab_terlayani(path: Path) -> set:
+    """Nomor bab yang sudah dilayani ≥1 rekaman pada berkas .bahan.json pendamping."""
+    f = _bahan_untuk(path)
+    if not f:
+        return set()
+    try:
+        data = json.loads(f.read_text(encoding="utf-8"))
+    except Exception:  # noqa: BLE001
+        return set()
+    hasil = set()
+    for b in data.get("bab", []):
+        if int(b.get("jumlah_rekaman", len(b.get("rekaman", []) or [])) or 0) >= 1:
+            hasil.add(int(b.get("bab", 0)))
+    return hasil
+
+
+def cek_sumber_brief(subbab: list, rules: dict, err, warn, path=None):
+    """Gerbang G7: setiap Brief punya sumber — ditulis di Brief, atau disiapkan
+    di BAHAN_PEMBANGUNAN_BLUEPRINT untuk bab yang memayunginya."""
     if not subbab or not rules.get("wajib_sumber_brief", True):
         return
     pola = re.compile(
@@ -594,10 +611,19 @@ def cek_sumber_brief(subbab: list, rules: dict, err, warn):
         r"|\([^)]*\b(?:19|20)\d{2}\b[^)]*\))",
         re.I,
     )
-    tanpa = [kode for kode, isi in subbab if not pola.search(" ".join(isi.values()))]
+    terlayani = _bab_terlayani(path) if path is not None else set()
+    tanpa = []
+    for kode, isi in subbab:
+        if pola.search(" ".join(isi.values())):
+            continue
+        mb = re.search(r"Bab\s+(\d+)", kode)
+        if mb and int(mb.group(1)) in terlayani:
+            continue
+        tanpa.append(kode)
     if tanpa:
         contoh = ", ".join(tanpa[:6])
-        warn("G7-01", f"{len(tanpa)} dari {len(subbab)} subbab tanpa penanda sumber "
+        ekor = " dan tanpa bahan" if terlayani else ""
+        warn("G7-01", f"{len(tanpa)} dari {len(subbab)} subbab tanpa penanda sumber{ekor} "
                       f"({contoh}{'...' if len(tanpa) > 6 else ''}).")
 
 

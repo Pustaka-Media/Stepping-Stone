@@ -1,0 +1,1427 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/06. Aljabar Khusus/Blueprint Buku 29.md",
+  "judul": "Aljabar Multilinear dan Tensor: Ruang Dual, Produk Luar, dan Ruang Tensor",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "06. Aljabar Khusus",
+  "jumlah_bab": 18,
+  "jumlah_subbab": 91,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "d69854558566486319b1173f03a4aeb1",
+   "judul": "Computational Noncommutative Algebra and Applications",
+   "tahun": 2005,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/1-4020-2307-3",
+   "doi": "10.1007/1-4020-2307-3",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "b856d1eed73da12cbca1c18106849c63",
+   "judul": "Lie Groups and Lie Algebras: A Physicist's Perspective",
+   "tahun": 2012,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1093/acprof:oso/9780199662920.001.0001",
+   "doi": "10.1093/acprof:oso/9780199662920.001.0001",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "210ad62545bd5041fa75dc4936d3377c",
+   "judul": "Quaternion Algebras",
+   "tahun": 2021,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-030-56694-4",
+   "doi": "10.1007/978-3-030-56694-4",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Multilinear bukan linear bersama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memeriksa linearitas b(v, −) dan b(−, w)",
+    "B. • membandingkan b(v+v′, w+w′)",
+    "C. • mengembangkan t(v₁+v₂, w, u)",
+    "D. • menulis semua argumen dalam basis",
+    "E. • mencari satu slot nonlinear"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua slot terpisah",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memeriksa linearitas b(v, −) dan b(−, w)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Peta universal bukan linear gabungan",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• membandingkan b(v+v′, w+w′)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tiga slot",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengembangkan t(v₁+v₂, w, u)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Nilai pada basis",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• menulis semua argumen dalam basis"
+    },
+    {
+     "huruf": "E",
+     "judul": "Sertifikat kegagalan multilinear",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mencari satu slot nonlinear"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Dual untuk evaluasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menerapkan εi pada jumlah basis",
+    "B. • membentuk ev:V*×V→k",
+    "C. • mengirim v ke evaluasi pada v",
+    "D. • mendefinisikan f*(ψ)=ψ∘f",
+    "E. • membedakan V* dengan V"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengekstrak koordinat",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• menerapkan εi pada jumlah basis"
+    },
+    {
+     "huruf": "B",
+     "judul": "Evaluasi dua arah",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• membentuk ev:V*×V→k"
+    },
+    {
+     "huruf": "C",
+     "judul": "Double dual kanonik",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengirim v ke evaluasi pada v"
+    },
+    {
+     "huruf": "D",
+     "judul": "Transposisi sebagai pullback",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mendefinisikan f*(ψ)=ψ∘f"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pairing versus inner product",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• membedakan V* dengan V"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Konstruksi tensor melalui quotient",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memberi simbol [v, w] independen di F",
+    "B. • memasukkan [v+v′, w]−[v, w]−[v′, w] ke N",
+    "C. • memaksa [av, w]−a[v, w] dan[v, aw]−a[v, w]",
+    "D. • mendefinisikan τ(v, w)=[v, w]+N",
+    "E. • mengenali kombinasi relasi dalam kernel"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Generator formal",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memberi simbol [v, w] independen di F"
+    },
+    {
+     "huruf": "B",
+     "judul": "Relasi penjumlahan",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memasukkan [v+v′, w]−[v, w]−[v′, w] ke N"
+    },
+    {
+     "huruf": "C",
+     "judul": "Balancing scalar",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memaksa [av, w]−a[v, w] dan[v, aw]−a[v, w]"
+    },
+    {
+     "huruf": "D",
+     "judul": "Peta quotient bilinear",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mendefinisikan τ(v, w)=[v, w]+N"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kelas nol versus simbol nol",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengenali kombinasi relasi dalam kernel"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Universal property dan keunikan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d69854558566486319b1173f03a4aeb1",
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memperluas b pada generator",
+    "B. • memakai pure tensors sebagai spanning set",
+    "C. • membangun j:T→T′ dan j′:T′→T",
+    "D. • memulai dengan bilinear formula",
+    "E. • memisahkan pembentukan quotient dan penentuan map"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Menurunkan map dari free space",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• memperluas b pada generator"
+    },
+    {
+     "huruf": "B",
+     "judul": "Keunikan faktor",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• memakai pure tensors sebagai spanning set"
+    },
+    {
+     "huruf": "C",
+     "judul": "Keunikan pasangan universal",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• membangun j:T→T′ dan j′:T′→T"
+    },
+    {
+     "huruf": "D",
+     "judul": "Memakai universal property untuk definisi",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• memulai dengan bilinear formula"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membedakan existence dan uniqueness",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• memisahkan pembentukan quotient dan penentuan map"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Basis tensor dan dimensi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • mengembangkan v⊗w menjadi Σij ai bj ei⊗fj",
+    "B. • membentuk bij(v, w)=εi(v)ηj(w)",
+    "C. • mengandaikanΣcij ei⊗fj=0",
+    "D. • menggabungkan span dan independence",
+    "E. • memilih functional dengan φ(v)=ψ(w)=1 untuk v, w nonzero",
+    "F. • membandingkan v⊗w=v′⊗w′ nonzero lewat functional"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ekspansi semua tensor",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengembangkan v⊗w menjadi Σij ai bj ei⊗fj"
+    },
+    {
+     "huruf": "B",
+     "judul": "Functional koefisien",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• membentuk bij(v, w)=εi(v)ηj(w)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Independence basis pasangan",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengandaikanΣcij ei⊗fj=0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dimensi dan ruang nol",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menggabungkan span dan independence"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pure tensor nonzero",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memilih functional dengan φ(v)=ψ(w)=1 untuk v, w nonzero"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pure tensor berskala",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• membandingkan v⊗w=v′⊗w′ nonzero lewat functional"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Functorialitas tensor",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memeriksa bilinear formula target",
+    "B. • menghitung pada pure tensors",
+    "C. • menghitung image ei⊗fj",
+    "D. • memperluas basis image",
+    "E. • memilih basis kernel dan complement"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Existence map tensor",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memeriksa bilinear formula target"
+    },
+    {
+     "huruf": "B",
+     "judul": "Identitas dan komposisi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menghitung pada pure tensors"
+    },
+    {
+     "huruf": "C",
+     "judul": "Matrix Kronecker",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menghitung image ei⊗fj"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tensor injeksi atas field",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memperluas basis image"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kernel tensor satu map",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memilih basis kernel dan complement"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Asosiasi, flip dan direct sum",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • mengirim (v⊗w)⊗u ke v⊗ (w⊗u)",
+    "B. • membangun s lewat bilinear interchange",
+    "C. • memetakan a⊗v ke av",
+    "D. • memetakan (v, w)⊗u ke (v⊗u, w⊗u)",
+    "E. • membandingkan dua reassociation empat faktor"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Reassociation",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengirim (v⊗w)⊗u ke v⊗ (w⊗u)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Flip involution",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• membangun s lewat bilinear interchange"
+    },
+    {
+     "huruf": "C",
+     "judul": "Unit field",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memetakan a⊗v ke av"
+    },
+    {
+     "huruf": "D",
+     "judul": "Distributivitas direct sum",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memetakan (v, w)⊗u ke (v⊗u, w⊗u)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Coherence terukur",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• membandingkan dua reassociation empat faktor"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Tensor sebagai ruang peta",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memeriksa bilinear pasangan(φ, w)",
+    "B. • mengirim A ke Σi εi⊗A(ei)",
+    "C. • menghitung image functional tunggal",
+    "D. • mendefinisikan φ⊗v↦φ(v)",
+    "E. • setiap jumlah finite φi⊗wi punya image finite-dimensional"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi kontraksi ke Hom",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memeriksa bilinear pasangan(φ, w)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Invers lewat dual basis",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengirim A ke Σi εi⊗A(ei)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Rank satu dan pure",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menghitung image functional tunggal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Trace sebagai kontraksi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mendefinisikan φ⊗v↦φ(v)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas infinite dimension",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• setiap jumlah finite φi⊗wi punya image finite-dimensional"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Bentuk bilinear dan perubahan basis",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • mengembangkan b=ΣBij εi⊗εj",
+    "B. • mengganti basis dengan matrix P",
+    "C. • mendefinisikan kernel maps ke dual",
+    "D. • menguji Bᵀ=B dan b(v, v)=0",
+    "E. • mengirim b ke bᵗ(x, y)=b(y, x)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bilinear form sebagai tensor dual",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengembangkan b=ΣBij εi⊗εj"
+    },
+    {
+     "huruf": "B",
+     "judul": "Transformasi dua slot",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengganti basis dengan matrix P"
+    },
+    {
+     "huruf": "C",
+     "judul": "Radical kiri dan kanan",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mendefinisikan kernel maps ke dual"
+    },
+    {
+     "huruf": "D",
+     "judul": "Symmetric versus alternating",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menguji Bᵀ=B dan b(v, v)=0"
+    },
+    {
+     "huruf": "E",
+     "judul": "Transposisi bentuk",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengirim b ke bᵗ(x, y)=b(y, x)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Tensor algebra bergradasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d69854558566486319b1173f03a4aeb1",
+    "b856d1eed73da12cbca1c18106849c63",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • mengenali unit1∈k dan V⊂T(V)",
+    "B. • mengecek urutan pure words",
+    "C. • memperluas f:V→A ke word products",
+    "D. • memakai basis tensor degree2",
+    "E. • memperluas f ke T(f)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Grade nol dan satu",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengenali unit1∈k dan V⊂T(V)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Asosiativitas concatenation",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengecek urutan pure words"
+    },
+    {
+     "huruf": "C",
+     "judul": "Universal algebra map",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memperluas f:V→A ke word products"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tidak commutative umum",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memakai basis tensor degree2"
+    },
+    {
+     "huruf": "E",
+     "judul": "Map bergradasi",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memperluas f ke T(f)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Symmetric algebra sebagai pembanding",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d69854558566486319b1173f03a4aeb1",
+    "b856d1eed73da12cbca1c18106849c63",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menurunkan uv=vu pada quotient",
+    "B. • mengirim ei ke Xi",
+    "C. • menghitung exponent nonnegative berjumlah r",
+    "D. • merata-ratakan permutasi r factors bila r! invertible",
+    "E. • membandingkan relasi v² pada dua quotient"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Relasi symmetric",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• menurunkan uv=vu pada quotient"
+    },
+    {
+     "huruf": "B",
+     "judul": "Model polynomial",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengirim ei ke Xi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dimensi symmetric degree",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• menghitung exponent nonnegative berjumlah r"
+    },
+    {
+     "huruf": "D",
+     "judul": "Symmetrizer terbatas",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• merata-ratakan permutasi r factors bila r! invertible"
+    },
+    {
+     "huruf": "E",
+     "judul": "Symmetric bukan exterior",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "b856d1eed73da12cbca1c18106849c63",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• membandingkan relasi v² pada dua quotient"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Alternating multilinear",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memakai definisi alternating",
+    "B. • mengevaluasi dua slot u+v yang sama",
+    "C. • menukar posisi hingga index sama berdampingan",
+    "D. • mengambil b(x, y)=xy pada F2",
+    "E. • menentukan nilai pada tuple basis meningkat"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua argumen sama",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• memakai definisi alternating"
+    },
+    {
+     "huruf": "B",
+     "judul": "Swap dari polarization",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengevaluasi dua slot u+v yang sama"
+    },
+    {
+     "huruf": "C",
+     "judul": "Repeated basis index",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• menukar posisi hingga index sama berdampingan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Char2 counterexample",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• mengambil b(x, y)=xy pada F2"
+    },
+    {
+     "huruf": "E",
+     "judul": "Faktorisasi bentuk alternating",
+     "sumber": [
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• menentukan nilai pada tuple basis meningkat"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Exterior algebra dari ideal kuadrat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d69854558566486319b1173f03a4aeb1",
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membentuk two-sided ideal generated semua v²",
+    "B. • memakai (u+v)²−u²−v²",
+    "C. • memperluas linear f:V→A dengan f(v)²=0",
+    "D. • mengirim v₁∧.∧vr ke f(v₁)∧.∧f(vr)",
+    "E. • memakai repeated index untuk r>n"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ideal diagonal",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• membentuk two-sided ideal generated semua v²"
+    },
+    {
+     "huruf": "B",
+     "judul": "Cross relation exterior",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• memakai (u+v)²−u²−v²"
+    },
+    {
+     "huruf": "C",
+     "judul": "Universal alternating algebra",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• memperluas linear f:V→A dengan f(v)²=0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Functor exterior",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• mengirim v₁∧.∧vr ke f(v₁)∧.∧f(vr)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Grade degree tinggi",
+     "sumber": [
+      "d69854558566486319b1173f03a4aeb1",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63"
+     ],
+     "kunci_pembeda": "• memakai repeated index untuk r>n"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Basis wedge dan sign model",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menyortir index",
+    "B. • menghitung inversion counts gabungan",
+    "C. • membuat algebra basis formal subsets",
+    "D. • menghitung subsets ukuran r",
+    "E. • mengalikan bilinear"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Spanning wedge terurut",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menyortir index"
+    },
+    {
+     "huruf": "B",
+     "judul": "Model subset asosiatif",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menghitung inversion counts gabungan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Independence melalui model",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• membuat algebra basis formal subsets"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dimensi grade dan total",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menghitung subsets ukuran r"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ekspansi wedge eksplisit",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengalikan bilinear"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Top wedge dan determinant",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memakai basis wedge",
+    "B. • mengembangkan f(e1)∧.∧f(en)",
+    "C. • memakai functor Λn pada composition",
+    "D. • memilih basis image rank s",
+    "E. • memperluas independent tuple ke basis"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Top degree satu dimensi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memakai basis wedge"
+    },
+    {
+     "huruf": "B",
+     "judul": "Coefficient determinant",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengembangkan f(e1)∧.∧f(en)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Multiplikativitas top action",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memakai functor Λn pada composition"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rank melalui exterior powers",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memilih basis image rank s"
+    },
+    {
+     "huruf": "E",
+     "judul": "Independence criterion",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memperluas independent tuple ke basis"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Dual wedge dan contraction",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • mendefinisikan pairing determinant φi(vj)",
+    "B. • memeriksa repeated-slot cancellation",
+    "C. • membagi sum menurut dua blocks",
+    "D. • mengurutkan penghapusan dua index",
+    "E. • mengevaluasi induced map pada dual wedge basis"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pairing exterior dual",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mendefinisikan pairing determinant φi(vj)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Contraction well-defined",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memeriksa repeated-slot cancellation"
+    },
+    {
+     "huruf": "C",
+     "judul": "Graded Leibniz contraction",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• membagi sum menurut dua blocks"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dua contractions",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengurutkan penghapusan dua index"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dual matrix minors",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengevaluasi induced map pada dual wedge basis"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Rank tensor dua faktor",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menulis v⊗w sebagai abᵀ",
+    "B. • image contracted map ada span faktor kedua",
+    "C. • memilih basis column space",
+    "D. • mentransformasi coefficients dengan invertible factors",
+    "E. • membentuk contraction flattening sebagai lower bound"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Outer product coefficients",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menulis v⊗w sebagai abᵀ"
+    },
+    {
+     "huruf": "B",
+     "judul": "Lower bound jumlah summands",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• image contracted map ada span faktor kedua"
+    },
+    {
+     "huruf": "C",
+     "judul": "Upper bound dari rank factorization",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memilih basis column space"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perubahan basis dan rank",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mentransformasi coefficients dengan invertible factors"
+    },
+    {
+     "huruf": "E",
+     "judul": "Order tiga sebagai batas",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• membentuk contraction flattening sebagai lower bound"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Dossier tensor tanpa koordinat tersembunyi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "b856d1eed73da12cbca1c18106849c63",
+    "d69854558566486319b1173f03a4aeb1"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • merancang bilinear map ke k²",
+    "B. • mengontraksi t=e1⊗f1+e2⊗f2",
+    "C. • memisahkan symmetric, skew, alternating",
+    "D. • menghitung Λ²A untuk A2×2",
+    "E. • menghubungkan algebraic tensor dengan Buku26 hanya sebagai bekal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dossier map universal",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• merancang bilinear map ke k²"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dossier tensor bukan pure",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• mengontraksi t=e1⊗f1+e2⊗f2"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dossier characteristic dua",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• memisahkan symmetric, skew, alternating"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dossier top action",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menghitung Λ²A untuk A2×2"
+    },
+    {
+     "huruf": "E",
+     "judul": "Peta pemilik materi tensor",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "b856d1eed73da12cbca1c18106849c63",
+      "d69854558566486319b1173f03a4aeb1"
+     ],
+     "kunci_pembeda": "• menghubungkan algebraic tensor dengan Buku26 hanya sebagai bekal"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 18
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

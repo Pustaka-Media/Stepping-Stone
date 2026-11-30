@@ -1,0 +1,1501 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/03. Teori Grup/Blueprint Buku 16.md",
+  "judul": "Grup Abelian dan Pengantar Klasifikasi Grup Sederhana: Teorema Dasar dan Teorema Kunci",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "03. Teori Grup",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 96,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "9c0639a9cbb2634b8d8a01e72970e352",
+   "judul": "An Introduction to the Theory of Groups",
+   "tahun": 1995,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4612-4176-8",
+   "doi": "10.1007/978-1-4612-4176-8",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "4c485abdcf512107d64ac6f448084d37",
+   "judul": "Fundamentals of the Theory of Groups",
+   "tahun": 1979,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4612-9964-6",
+   "doi": "10.1007/978-1-4612-9964-6",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "6cb0e98cbe7246496921e9d064df8407",
+   "judul": "Permutation Groups",
+   "tahun": 1996,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4612-0731-3",
+   "doi": "10.1007/978-1-4612-0731-3",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Produk langsung grup abelian",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Operasi koordinat",
+    "B. • Produk internal",
+    "C. • Orde pasangan",
+    "D. • Eksponen grup finite abelian",
+    "E. • Produk trivial dan faktor satu"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Operasi koordinat",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Operasi koordinat"
+    },
+    {
+     "huruf": "B",
+     "judul": "Produk internal",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Produk internal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Orde pasangan",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Orde pasangan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Eksponen grup finite abelian",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Eksponen grup finite abelian"
+    },
+    {
+     "huruf": "E",
+     "judul": "Produk trivial dan faktor satu",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Produk trivial dan faktor satu"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Komponen primer dan pemisahan prima",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Komponen p-primer",
+    "B. • Intersection prima berbeda",
+    "C. • Membangun komponen unsur",
+    "D. • Produk semua komponen",
+    "E. • Keunikan komponen primer"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Komponen p-primer",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Komponen p-primer"
+    },
+    {
+     "huruf": "B",
+     "judul": "Intersection prima berbeda",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Intersection prima berbeda"
+    },
+    {
+     "huruf": "C",
+     "judul": "Membangun komponen unsur",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Membangun komponen unsur"
+    },
+    {
+     "huruf": "D",
+     "judul": "Produk semua komponen",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Produk semua komponen"
+    },
+    {
+     "huruf": "E",
+     "judul": "Keunikan komponen primer",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Keunikan komponen primer"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Grup abelian pangkat prima",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi p-group finite",
+    "B. • Unsur orde maksimal",
+    "C. • Unsur di luar faktor siklik",
+    "D. • Komplemen faktor maksimal",
+    "E. • Tandingan komplemen arbitrary"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi p-group finite",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Definisi p-group finite"
+    },
+    {
+     "huruf": "B",
+     "judul": "Unsur orde maksimal",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Unsur orde maksimal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Unsur di luar faktor siklik",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Unsur di luar faktor siklik"
+    },
+    {
+     "huruf": "D",
+     "judul": "Komplemen faktor maksimal",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Komplemen faktor maksimal"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tandingan komplemen arbitrary",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Tandingan komplemen arbitrary"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Teorema dasar abelian hingga",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pernyataan existence",
+    "B. • Induksi pada ukuran p-group",
+    "C. • Gabungkan komponen berbeda prima",
+    "D. • Elementary divisors",
+    "E. • Existence berbeda dari uniqueness"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pernyataan existence",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Pernyataan existence"
+    },
+    {
+     "huruf": "B",
+     "judul": "Induksi pada ukuran p-group",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Induksi pada ukuran p-group"
+    },
+    {
+     "huruf": "C",
+     "judul": "Gabungkan komponen berbeda prima",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Gabungkan komponen berbeda prima"
+    },
+    {
+     "huruf": "D",
+     "judul": "Elementary divisors",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Elementary divisors"
+    },
+    {
+     "huruf": "E",
+     "judul": "Existence berbeda dari uniqueness",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Existence berbeda dari uniqueness"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Invariant filtrasi dan uniqueness",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Subgroup p^jA",
+    "B. • Kernel scalar p^j",
+    "C. • Selisih log ukuran",
+    "D. • Rekonstruksi partisi eksponen",
+    "E. • Keunikan elementary divisors"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Subgroup p^jA",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Subgroup p^jA"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel scalar p^j",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Kernel scalar p^j"
+    },
+    {
+     "huruf": "C",
+     "judul": "Selisih log ukuran",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Selisih log ukuran"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rekonstruksi partisi eksponen",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Rekonstruksi partisi eksponen"
+    },
+    {
+     "huruf": "E",
+     "judul": "Keunikan elementary divisors",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Keunikan elementary divisors"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Bentuk faktor invariant",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Faktor invariant",
+    "B. • Menyelaraskan eksponen tiap prima",
+    "C. • Memecah faktor invariant",
+    "D. • Menghindari duplikasi bentuk",
+    "E. • Siklik dalam bentuk invariant"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Faktor invariant",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Faktor invariant"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menyelaraskan eksponen tiap prima",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Menyelaraskan eksponen tiap prima"
+    },
+    {
+     "huruf": "C",
+     "judul": "Memecah faktor invariant",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Memecah faktor invariant"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menghindari duplikasi bentuk",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Menghindari duplikasi bentuk"
+    },
+    {
+     "huruf": "E",
+     "judul": "Siklik dalam bentuk invariant",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Siklik dalam bentuk invariant"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Menghitung tipe abelian orde tertentu",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Partisi eksponen",
+    "B. • Tiga tipe orde delapan",
+    "C. • Tipe orde tujuh puluh dua",
+    "D. • Daftar bentuk normal orde72",
+    "E. • Pemeriksaan daftar tipe"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Partisi eksponen",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Partisi eksponen"
+    },
+    {
+     "huruf": "B",
+     "judul": "Tiga tipe orde delapan",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Tiga tipe orde delapan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tipe orde tujuh puluh dua",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Tipe orde tujuh puluh dua"
+    },
+    {
+     "huruf": "D",
+     "judul": "Daftar bentuk normal orde72",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Daftar bentuk normal orde72"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pemeriksaan daftar tipe",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Pemeriksaan daftar tipe"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Generator minimal dan torsion abelian",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Generator dari faktor koordinat",
+    "B. • Batas bawah lewat A/pA",
+    "C. • Jumlah generator minimum finite",
+    "D. • Torsion subgroup umum",
+    "E. • Torsion-free tidak selalu cyclic"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Generator dari faktor koordinat",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Generator dari faktor koordinat"
+    },
+    {
+     "huruf": "B",
+     "judul": "Batas bawah lewat A/pA",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Batas bawah lewat A/pA"
+    },
+    {
+     "huruf": "C",
+     "judul": "Jumlah generator minimum finite",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Jumlah generator minimum finite"
+    },
+    {
+     "huruf": "D",
+     "judul": "Torsion subgroup umum",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Torsion subgroup umum"
+    },
+    {
+     "huruf": "E",
+     "judul": "Torsion-free tidak selalu cyclic",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Torsion-free tidak selalu cyclic"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Abelian dibangkitkan hingga dan rank",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pernyataan finite-generated",
+    "B. • Rank bebas",
+    "C. • Torsion canonically determined",
+    "D. • Mengapa Q bukan finite-generated abelian",
+    "E. • Menguji generation oleh daftar finite"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pernyataan finite-generated",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Pernyataan finite-generated"
+    },
+    {
+     "huruf": "B",
+     "judul": "Rank bebas",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Rank bebas"
+    },
+    {
+     "huruf": "C",
+     "judul": "Torsion canonically determined",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Torsion canonically determined"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mengapa Q bukan finite-generated abelian",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Mengapa Q bukan finite-generated abelian"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas pembuktian rank decomposition",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Menguji generation oleh daftar finite"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Cauchy dan unsur berorde prima",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Menyatakan hipotesis prima dan finite",
+    "B. • Tuple berproduk identitas",
+    "C. • Rotasi tuple mempertahankan X",
+    "D. • Titik tetap rotasi",
+    "E. • Subgroup dari Cauchy"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pernyataan Cauchy",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Menyatakan hipotesis prima dan finite"
+    },
+    {
+     "huruf": "B",
+     "judul": "Tuple berproduk identitas",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Tuple berproduk identitas"
+    },
+    {
+     "huruf": "C",
+     "judul": "Rotasi tuple mempertahankan X",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Rotasi tuple mempertahankan X"
+    },
+    {
+     "huruf": "D",
+     "judul": "Titik tetap rotasi",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Titik tetap rotasi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Subgroup dari Cauchy",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Subgroup dari Cauchy"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Sylow: keberadaan subgroup p maksimal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi Sylow p-subgroup",
+    "B. • Pernyataan existence Sylow",
+    "C. • Aksi pada subset berukuran p^a",
+    "D. • Batas ukuran stabilizer subset",
+    "E. • Kasus grup p seluruhnya"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi Sylow p-subgroup",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Definisi Sylow p-subgroup"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pernyataan existence Sylow",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Pernyataan existence Sylow"
+    },
+    {
+     "huruf": "C",
+     "judul": "Aksi pada subset berukuran p^a",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Aksi pada subset berukuran p^a"
+    },
+    {
+     "huruf": "D",
+     "judul": "Batas ukuran stabilizer subset",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Batas ukuran stabilizer subset"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kasus grup p seluruhnya",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Kasus grup p seluruhnya"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Sylow: containment dan konjugasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksi Q pada G/P",
+    "B. • Fixed koset memberi containment",
+    "C. • Dua Sylow conjugate",
+    "D. • Normalizer dan orbit Sylow",
+    "E. • Unik iff normal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksi Q pada G/P",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Aksi Q pada G/P"
+    },
+    {
+     "huruf": "B",
+     "judul": "Fixed koset memberi containment",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Fixed koset memberi containment"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua Sylow conjugate",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Dua Sylow conjugate"
+    },
+    {
+     "huruf": "D",
+     "judul": "Normalizer dan orbit Sylow",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Normalizer dan orbit Sylow"
+    },
+    {
+     "huruf": "E",
+     "judul": "Unik iff normal",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352"
+     ],
+     "kunci_pembeda": "• Unik iff normal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Sylow: congruence dan batas jumlah",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Divisibility jumlah Sylow",
+    "B. • Congruence jumlah Sylow",
+    "C. • Daftar kandidat angka",
+    "D. • Normalitas dari singleton kandidat",
+    "E. • Kandidat nontrivial belum simplicity"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Divisibility jumlah Sylow",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Divisibility jumlah Sylow"
+    },
+    {
+     "huruf": "B",
+     "judul": "Congruence jumlah Sylow",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Congruence jumlah Sylow"
+    },
+    {
+     "huruf": "C",
+     "judul": "Daftar kandidat angka",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Daftar kandidat angka"
+    },
+    {
+     "huruf": "D",
+     "judul": "Normalitas dari singleton kandidat",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Normalitas dari singleton kandidat"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kandidat nontrivial belum simplicity",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Kandidat nontrivial belum simplicity"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Penerapan Sylow pada orde kecil",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "6cb0e98cbe7246496921e9d064df8407",
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Grup orde pq dengan p&lt",
+    "B. • Kapan orde pq cyclic",
+    "C. • Orde dua puluh",
+    "D. • Orde lima puluh enam",
+    "E. • Orde tiga puluh"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Grup orde pq dengan p&lt;q",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Grup orde pq dengan p&lt"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kapan orde pq cyclic",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Kapan orde pq cyclic"
+    },
+    {
+     "huruf": "C",
+     "judul": "Orde dua puluh",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Orde dua puluh"
+    },
+    {
+     "huruf": "D",
+     "judul": "Orde lima puluh enam",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Orde lima puluh enam"
+    },
+    {
+     "huruf": "E",
+     "judul": "Orde tiga puluh",
+     "sumber": [
+      "6cb0e98cbe7246496921e9d064df8407",
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Orde tiga puluh"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Kesederhanaan dan normal subgroup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi sederhana",
+    "B. • Abelian simple iff orde prima",
+    "C. • Kernel peta dari simple group",
+    "D. • Normal subgroup sebagai union kelas",
+    "E. • Simplicity berbeda dari solvability"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi sederhana",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Definisi sederhana"
+    },
+    {
+     "huruf": "B",
+     "judul": "Abelian simple iff orde prima",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Abelian simple iff orde prima"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kernel peta dari simple group",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Kernel peta dari simple group"
+    },
+    {
+     "huruf": "D",
+     "judul": "Normal subgroup sebagai union kelas",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Normal subgroup sebagai union kelas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Simplicity berbeda dari solvability",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Simplicity berbeda dari solvability"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "A4 dan A5 sebagai studi kesederhanaan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Mengubah subgroup indeks dua menjadi kernel",
+    "B. • Tipe unsur A5",
+    "C. • Pemisahan kelas 5-siklus",
+    "D. • Uji normal dengan ukuran kelas",
+    "E. • Rangkuman batas alternating"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "A4 tanpa subgrup orde enam",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Mengubah subgroup indeks dua menjadi kernel"
+    },
+    {
+     "huruf": "B",
+     "judul": "Tipe unsur A5",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Tipe unsur A5"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pemisahan kelas 5-siklus",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Pemisahan kelas 5-siklus"
+    },
+    {
+     "huruf": "D",
+     "judul": "Uji normal dengan ukuran kelas",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Uji normal dengan ukuran kelas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Rangkuman batas alternating",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Rangkuman batas alternating"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Teorema An sederhana dan batas bukti",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • An dibangkitkan 3-siklus",
+    "B. • Normal subgroup berisi satu 3-siklus",
+    "C. • Memilih σ nonidentitas dalam N",
+    "D. • Theorem alternating sederhana",
+    "E. • Alternating dan klasifikasi finite simple"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "An dibangkitkan 3-siklus",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• An dibangkitkan 3-siklus"
+    },
+    {
+     "huruf": "B",
+     "judul": "Normal subgroup berisi satu 3-siklus",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Normal subgroup berisi satu 3-siklus"
+    },
+    {
+     "huruf": "C",
+     "judul": "Lemma normal nontrivial memuat 3-siklus",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Memilih σ nonidentitas dalam N"
+    },
+    {
+     "huruf": "D",
+     "judul": "Theorem alternating sederhana",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Theorem alternating sederhana"
+    },
+    {
+     "huruf": "E",
+     "judul": "Alternating dan klasifikasi finite simple",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Alternating dan klasifikasi finite simple"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Peta klasifikasi grup sederhana hingga",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Empat kelompok besar",
+    "B. • Keluarga Lie sebagai nama struktural",
+    "C. • Pengecualian dan nama ganda",
+    "D. • Dua puluh enam sporadik",
+    "E. • Status theorem versus konstruksi software"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Empat kelompok besar",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Empat kelompok besar"
+    },
+    {
+     "huruf": "B",
+     "judul": "Keluarga Lie sebagai nama struktural",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Keluarga Lie sebagai nama struktural"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pengecualian dan nama ganda",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Pengecualian dan nama ganda"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dua puluh enam sporadik",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Dua puluh enam sporadik"
+    },
+    {
+     "huruf": "E",
+     "judul": "Status theorem versus konstruksi software",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Status theorem versus konstruksi software"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Deret komposisi dan arti faktor sederhana",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9c0639a9cbb2634b8d8a01e72970e352",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6cb0e98cbe7246496921e9d064df8407"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Deret normal subnormal",
+    "B. • Deret komposisi",
+    "C. • Existence pada grup finite",
+    "D. • Pernyataan Jordan–Hölder",
+    "E. • Faktor sama belum grup sama",
+    "F. • Sertifikat klasifikasi abelian akhir"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Deret normal subnormal",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Deret normal subnormal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Deret komposisi",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Deret komposisi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Existence pada grup finite",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Existence pada grup finite"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pernyataan Jordan–Hölder",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Pernyataan Jordan–Hölder"
+    },
+    {
+     "huruf": "E",
+     "judul": "Faktor sama belum grup sama",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Faktor sama belum grup sama"
+    },
+    {
+     "huruf": "F",
+     "judul": "Sertifikat klasifikasi abelian akhir",
+     "sumber": [
+      "9c0639a9cbb2634b8d8a01e72970e352",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6cb0e98cbe7246496921e9d064df8407"
+     ],
+     "kunci_pembeda": "• Sertifikat klasifikasi abelian akhir"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

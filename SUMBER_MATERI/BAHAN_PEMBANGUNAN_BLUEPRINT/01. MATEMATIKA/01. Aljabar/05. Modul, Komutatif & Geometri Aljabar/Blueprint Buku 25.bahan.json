@@ -1,0 +1,1460 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/05. Modul, Komutatif & Geometri Aljabar/Blueprint Buku 25.md",
+  "judul": "Lokalisasi dan Spektrum Prima: Struktur Lokal Gelanggang Komutatif",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "05. Modul, Komutatif & Geometri Aljabar",
+  "jumlah_bab": 18,
+  "jumlah_subbab": 94,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "bbfdded6995bbf81482dae0b247a937c",
+   "judul": "Commutative Algebra: Noetherian and Non-Noetherian Perspectives",
+   "tahun": 2010,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4419-6990-3",
+   "doi": "10.1007/978-1-4419-6990-3",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "17644e60a87dad1e20890510764efd98",
+   "judul": "Homological Algebra (PMS-19)",
+   "tahun": 1956,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1515/9781400883844",
+   "doi": "10.1515/9781400883844",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "70bcac1b577352f2c17f1b404c8fd513",
+   "judul": "Progress in Commutative Algebra 1: Combinatorics and Homology",
+   "tahun": 2012,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1515/9783110250404",
+   "doi": "10.1515/9783110250404",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Penyebut yang akan dijadikan unit",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Unsur satuan",
+    "B. • Exponent nol",
+    "C. • Satuan di luar",
+    "D. • Annihilator nol",
+    "E. • Komplemen p"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Himpunan multiplikatif",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Unsur satuan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pangkat satu unsur",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Exponent nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Komplemen prima",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Satuan di luar"
+    },
+    {
+     "huruf": "D",
+     "judul": "Unsur regular sebagai penyebut",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Annihilator nol"
+    },
+    {
+     "huruf": "E",
+     "judul": "Mencatat data lokalisasi",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Komplemen p"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Relasi pecahan dengan witness",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Cross difference",
+    "B. • Saksi berupa satuan",
+    "C. • Dua witness",
+    "D. • Witness regular",
+    "E. • Wakil nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kesetaraan pasangan",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Cross difference"
+    },
+    {
+     "huruf": "B",
+     "judul": "Refleksif dan simetris",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Saksi berupa satuan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Transitif tanpa pembatalan",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua witness"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus domain",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Witness regular"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kesamaan dengan nol",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Wakil nol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Operasi ring pada kelas",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Numerator silang",
+    "B. • Satu wakil berubah",
+    "C. • Product numerator",
+    "D. • Unsur nol",
+    "E. • Inverse eksplisit",
+    "F. • Equality1=0"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Penjumlahan pecahan",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Numerator silang"
+    },
+    {
+     "huruf": "B",
+     "judul": "Jumlah bebas wakil",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Satu wakil berubah"
+    },
+    {
+     "huruf": "C",
+     "judul": "Product bebas wakil",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Product numerator"
+    },
+    {
+     "huruf": "D",
+     "judul": "Identitas dan hukum ring",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Unsur nol"
+    },
+    {
+     "huruf": "E",
+     "judul": "Penyebut menjadi unit",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Inverse eksplisit"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kapan hasil ring nol",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Equality1=0"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Sifat universal dan kernel map asal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Map asal",
+    "B. • Witness dikirim",
+    "C. • Dekomposisi pecahan",
+    "D. • Nol pecahan",
+    "E. • Dua multiplicative sets"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Data map yang dapat diperluas",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Map asal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Formula bebas wakil di target",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Witness dikirim"
+    },
+    {
+     "huruf": "C",
+     "judul": "Keunikan map faktor",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dekomposisi pecahan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kernel lokalisasi",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Nol pecahan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Perluasan dua kali",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua multiplicative sets"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Contoh ring pecahan yang membedakan hipotesis",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Reduksi mod3",
+    "B. • Formula inverse",
+    "C. • Domain embedding",
+    "D. • Laurent finite",
+    "E. • Embedding ring pecahan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Lokalisasi Z6 menuju field3",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Reduksi mod3"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menginvert unit saja",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Formula inverse"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pecahan dyadic",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Domain embedding"
+    },
+    {
+     "huruf": "D",
+     "judul": "Lokalisasi polynomial satu variabel",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Laurent finite"
+    },
+    {
+     "huruf": "E",
+     "judul": "Domain dan lapangan pecahan",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Embedding ring pecahan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Ideal yang diperluas dan dikontraksi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pecahan ideal",
+    "B. • Preimage ideal",
+    "C. • Dua arah",
+    "D. • Witness equality",
+    "E. • Satuan masuk",
+    "F. • Generator numerator"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Extension ideal",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Pecahan ideal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Contraction ideal",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Preimage ideal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Extension contraction target",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Dua arah"
+    },
+    {
+     "huruf": "D",
+     "judul": "Saturation contraction extension",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Witness equality"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kapan extension proper",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Satuan masuk"
+    },
+    {
+     "huruf": "F",
+     "judul": "Product dan jumlah ideal setelah localization",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Generator numerator"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Korespondensi prima",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Preimage product",
+    "B. • Ideal tetap proper",
+    "C. • Target recovery",
+    "D. • Field quotient",
+    "E. • Pelestarian inklusi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Contraction prima menghindari S",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Preimage product"
+    },
+    {
+     "huruf": "B",
+     "judul": "Extension prima disjoint",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Ideal tetap proper"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bijection dua arah",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Target recovery"
+    },
+    {
+     "huruf": "D",
+     "judul": "Maximal target tidak selalu maximal asal",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Field quotient"
+    },
+    {
+     "huruf": "E",
+     "judul": "Urutan inclusion prima",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Pelestarian inklusi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Gelanggang lokal dari satu prima",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Unique maximal",
+    "B. • Komplemen ideal prima",
+    "C. • Membership ideal",
+    "D. • Unit exclusion",
+    "E. • Komplemen ideal nol",
+    "F. • Disjoint complement"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi ring lokal",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Unique maximal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ideal pR_p",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Komplemen ideal prima"
+    },
+    {
+     "huruf": "C",
+     "judul": "Unsur di luar pR_p menjadi unit",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Membership ideal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Keunikan maximal tanpa Zorn",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Unit exclusion"
+    },
+    {
+     "huruf": "E",
+     "judul": "R_p pada minimal prime domain",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Komplemen ideal nol"
+    },
+    {
+     "huruf": "F",
+     "judul": "Spec R_p",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Disjoint complement"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Residue field bukan ring lokal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Konstruksi hasil bagi",
+    "B. • Domain quotient",
+    "C. • Denominator tidak5",
+    "D. • Ideal prima nol",
+    "E. • Evaluasi di nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi residue field",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Konstruksi hasil bagi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Map dari R/p ke residue field",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Domain quotient"
+    },
+    {
+     "huruf": "C",
+     "judul": "Residue arithmetic integer",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Denominator tidak5"
+    },
+    {
+     "huruf": "D",
+     "judul": "Titik generic dan titik tertutup",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Ideal prima nol"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kasus polynomial satu variabel",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Evaluasi di nol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Pecahan modul",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Tipe scalar",
+    "B. • Scalar numerator",
+    "C. • Kelas nol",
+    "D. • Inverse operator",
+    "E. • Ekspansi numerator"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Relasi pada M×S",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Tipe scalar"
+    },
+    {
+     "huruf": "B",
+     "judul": "Aksi scalar fraction",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Scalar numerator"
+    },
+    {
+     "huruf": "C",
+     "judul": "Criterion nol modul localized",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Kelas nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Universal property modul",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Inverse operator"
+    },
+    {
+     "huruf": "E",
+     "judul": "Generator finite turun",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Ekspansi numerator"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Map localized dan preservasi kernel",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Witness dibawa",
+    "B. • Witness di target",
+    "C. • Image numerator",
+    "D. • Map kelas",
+    "E. • Map composite"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Map pada pecahan modul",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Witness dibawa"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel setelah localization",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Witness di target"
+    },
+    {
+     "huruf": "C",
+     "judul": "Image setelah localization",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Image numerator"
+    },
+    {
+     "huruf": "D",
+     "judul": "Quotient modul localized",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Map kelas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Preservasi rangkaian kernel=image",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Map composite"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Quotient ring dan Noetherian setelah localization",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksi sebagai perkalian",
+    "B. • Map quotient",
+    "C. • Contraction J",
+    "D. • Hipotesis theorem",
+    "E. • S di luar p"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ideal dari quotient modul",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Aksi sebagai perkalian"
+    },
+    {
+     "huruf": "B",
+     "judul": "Localization dan quotient ring",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Map quotient"
+    },
+    {
+     "huruf": "C",
+     "judul": "Noetherian turun ke localization",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Contraction J"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tidak bisa membalik permanence",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Hipotesis theorem"
+    },
+    {
+     "huruf": "E",
+     "judul": "Contraction primary isolated",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• S di luar p"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Existence prima dengan ACC sebagai hipotesis",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Keluarga nonempty",
+    "B. • Dua pembesaran",
+    "C. • Konstruksi hasil bagi",
+    "D. • Inclusion pangkat",
+    "E. • Nonempty family"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ideal maksimal relatif keluarga",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Keluarga nonempty"
+    },
+    {
+     "huruf": "B",
+     "judul": "Maksimal disjoint adalah prima",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Dua pembesaran"
+    },
+    {
+     "huruf": "C",
+     "judul": "Memisahkan unsur dari radical",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Konstruksi hasil bagi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Radical sebagai intersection prima",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Inclusion pangkat"
+    },
+    {
+     "huruf": "E",
+     "judul": "Maximal ideal pada ring Noetherian nonnol",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Nonempty family"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Spec dan himpunan tertutup Zariski",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Proper prime",
+    "B. • Containment ideal",
+    "C. • Arbitrary intersection",
+    "D. • Pangkat anggota prima",
+    "E. • Arah reversal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Spec sebagai himpunan prima",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Proper prime"
+    },
+    {
+     "huruf": "B",
+     "judul": "Closed sets V(I)",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Containment ideal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Aksioma closed sets",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Arbitrary intersection"
+    },
+    {
+     "huruf": "D",
+     "judul": "Radical tidak mengubah closed set",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Pangkat anggota prima"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membaca inclusion tertutup",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Arah reversal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Standard opens dan kekompakan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Tidak memuat f",
+    "B. • Product tidak masuk",
+    "C. • Negasi universal",
+    "D. • Ideal semua f",
+    "E. • Localization Noetherian"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi D(f)",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Tidak memuat f"
+    },
+    {
+     "huruf": "B",
+     "judul": "Intersection standard opens",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Product tidak masuk"
+    },
+    {
+     "huruf": "C",
+     "judul": "Basis seluruh opens",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Negasi universal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Finite subcover Spec",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Ideal semua f"
+    },
+    {
+     "huruf": "E",
+     "judul": "Finite subcover D(f)",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Localization Noetherian"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Kontinuitas dan topologi localization",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Preimage product",
+    "B. • Containment generator",
+    "C. • Prime correspondence quotient",
+    "D. • Bijection dari B25-07C",
+    "E. • Disjoint S",
+    "F. • Closed pemuat titik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Preimage prime dan map spectrum",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Preimage product"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kontinuitas map spectrum",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Containment generator"
+    },
+    {
+     "huruf": "C",
+     "judul": "Homeomorphism quotient ke closed subset",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Prime correspondence quotient"
+    },
+    {
+     "huruf": "D",
+     "judul": "Homeomorphism R_f ke D(f)",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Bijection dari B25-07C"
+    },
+    {
+     "huruf": "E",
+     "judul": "Image localization umum",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Disjoint S"
+    },
+    {
+     "huruf": "F",
+     "judul": "Specialization dan closure titik",
+     "sumber": [
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c"
+     ],
+     "kunci_pembeda": "• Closed pemuat titik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Deteksi lokal dengan hipotesis existence terkendali",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "17644e60a87dad1e20890510764efd98",
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Ann(m) proper",
+    "B. • Dua arah",
+    "C. • Quotient pembanding",
+    "D. • Kernel peta",
+    "E. • Witness tiap generator"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Unsur nonzero terdeteksi lokal",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Ann(m) proper"
+    },
+    {
+     "huruf": "B",
+     "judul": "Vanishing modul lokal-global",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Dua arah"
+    },
+    {
+     "huruf": "C",
+     "judul": "Equality submodul lokal",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Quotient pembanding"
+    },
+    {
+     "huruf": "D",
+     "judul": "Injective dan surjective secara lokal",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Kernel peta"
+    },
+    {
+     "huruf": "E",
+     "judul": "Satu denominator untuk modul fg",
+     "sumber": [
+      "17644e60a87dad1e20890510764efd98",
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513"
+     ],
+     "kunci_pembeda": "• Witness tiap generator"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Sertifikat lokal-global dan batas pemilik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "bbfdded6995bbf81482dae0b247a937c",
+    "70bcac1b577352f2c17f1b404c8fd513",
+    "17644e60a87dad1e20890510764efd98"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Dua prima",
+    "B. • Ideal prima nol",
+    "C. • Saturation Q",
+    "D. • Unit y",
+    "E. • Exactness khusus"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Spec Z6 lengkap",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Dua prima"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ring lokal yang masih punya dua titik",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Ideal prima nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ideal primer pada lokalisasi",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Saturation Q"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menghapus embedded component dengan witness",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Unit y"
+    },
+    {
+     "huruf": "E",
+     "judul": "Jalur ke dua buku berikutnya",
+     "sumber": [
+      "bbfdded6995bbf81482dae0b247a937c",
+      "70bcac1b577352f2c17f1b404c8fd513",
+      "17644e60a87dad1e20890510764efd98"
+     ],
+     "kunci_pembeda": "• Exactness khusus"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 18
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

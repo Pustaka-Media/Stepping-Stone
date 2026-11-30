@@ -1,0 +1,1696 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 03.md",
+  "judul": "Persamaan Aljabar: Linear, Kuadrat, dan Pangkat-n",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "01. Aljabar Elementer",
+  "jumlah_bab": 20,
+  "jumlah_subbab": 112,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "d0a900d2395b49ee75885849e8857582",
+   "judul": "Elementary Algebra",
+   "tahun": 1986,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1016/c2013-0-11162-2",
+   "doi": "10.1016/c2013-0-11162-2",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id_rekaman": "88e77301e864a5a201a97e7e29f0dc9b",
+   "judul": "MATLAB Symbolic Algebra and Calculus Tools",
+   "tahun": 2014,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4842-0343-9",
+   "doi": "10.1007/978-1-4842-0343-9",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  },
+  {
+   "id_rekaman": "c1aea2f6537f275a5194309ffb3ebcc3",
+   "judul": "Progress in Commutative Algebra 2: Closures, Finiteness and Factorization",
+   "tahun": 2012,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1515/9783110278606",
+   "doi": "10.1515/9783110278606",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Dari keseimbangan ke persamaan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. persamaan = kalimat matematika dengan tanda \"=\"",
+    "B. identitas: benar untuk semua nilai (contoh: x + x = 2x)",
+    "C. substitusi sebagai uji tunggal kebenaran akar",
+    "D. tambah/kurang bilangan sama di dua sisi",
+    "E. mengkuadratkan dua sisi: −2 = 2 tidak benar tetapi keduanya berkuadrat 4 (menambah akar)",
+    "F. substitusi ke persamaan AWAL (bukan langkah tengah)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Persamaan, tanda sama dengan, dan pertanyaannya",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "persamaan = kalimat matematika dengan tanda \"=\""
+    },
+    {
+     "huruf": "B",
+     "judul": "Identitas dan persamaan kondisional",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "identitas: benar untuk semua nilai (contoh: x + x = 2x)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Akar persamaan dan himpunan penyelesaian",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "substitusi sebagai uji tunggal kebenaran akar"
+    },
+    {
+     "huruf": "D",
+     "judul": "Operasi ekuivalen: menjaga keseimbangan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "tambah/kurang bilangan sama di dua sisi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Operasi yang tidak ekuivalen: sumber akar palsu dan akar hilang",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengkuadratkan dua sisi: −2 = 2 tidak benar tetapi keduanya berkuadrat 4 (menambah akar)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pemeriksaan akar: substitusi balik sebagai penutup",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "substitusi ke persamaan AWAL (bukan langkah tengah)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Persamaan linear satu variabel: langkah baku",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ciri linear: pangkat variabel = 1, tanpa variabel berpangkat lain",
+    "B. langkah 1 kumpulkan suku sejenis per sisi",
+    "C. memilih sisi tujuan variabel",
+    "D. distributif pada a(b + c)",
+    "E. 0 = 0 → persamaan berlaku semua → identitas (Bab 1B)",
+    "F. susun → buka kurung satu lapis → kumpulkan → bagi → periksa"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk kanonik ax + b = 0 dan istilahnya",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "ciri linear: pangkat variabel = 1, tanpa variabel berpangkat lain"
+    },
+    {
+     "huruf": "B",
+     "judul": "Langkah baku: kumpulkan, pindahkan, bagi",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "langkah 1 kumpulkan suku sejenis per sisi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Variabel di dua sisi",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "memilih sisi tujuan variabel"
+    },
+    {
+     "huruf": "D",
+     "judul": "Membuka kurung dengan distributif",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "distributif pada a(b + c)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kasus koefisien nol: identitas dan penyelesaian habis",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "0 = 0 → persamaan berlaku semua → identitas (Bab 1B)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan rangkap linear dan penulisan model singkat",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "susun → buka kurung satu lapis → kumpulkan → bagi → periksa"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Linear berlapis kurung dan berpecahan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. tandai tiga lapis kurung",
+    "B. penyebut angka tetap → pengali pasti ≠ 0 (aman menurut Bab 1D)",
+    "C. cara 1: kalikan dua sisi dengan c",
+    "D. urutan baku: buka kurung → gabungkan suku sejenis → hilangkan pecahan → susun kanonik → langkah baku",
+    "E. membuka bentuk (ax + b)/c → membandingkan koefisien variabel dan konstanta",
+    "F. memetakan rintangan tiap butir lebih dulu"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Latihan bertingkat: tiga lapis kurung dan tanda ganda",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "tandai tiga lapis kurung"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pecahan dengan penyebut bilangan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "penyebut angka tetap → pengali pasti ≠ 0 (aman menurut Bab 1D)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pecahan dalam bentuk pecahan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "cara 1: kalikan dua sisi dengan c"
+    },
+    {
+     "huruf": "D",
+     "judul": "Urutan kerja yang efisien pada bentuk campuran",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "urutan baku: buka kurung → gabungkan suku sejenis → hilangkan pecahan → susun kanonik → langkah baku"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kasus tepi: persamaan yang berakhir identitas",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membuka bentuk (ax + b)/c → membandingkan koefisien variabel dan konstanta"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif linear berlapis",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "memetakan rintangan tiap butir lebih dulu"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Menerjemahkan cerita ke persamaan linear",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. \"jumlah/ditambah\" → +, \"selisih/dikurangi\" → −, \"kali\" → ·, \"hasil bagi/dibagi\" → :",
+    "B. menetapkan variabel sebagai langkah nol",
+    "C. keliling = 2(p + l) sebagai fakta yang mengikat variabel",
+    "D. syarat konteks: umur ≥ 0, panjang > 0, jumlah barang bulat bila konteks menuntut",
+    "E. rangkaian lima langkah (namakan → tulis → selesaikan → periksa → jawab)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Peta kata ke simbol",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "\"jumlah/ditambah\" → +, \"selisih/dikurangi\" → −, \"kali\" → ·, \"hasil bagi/dibagi\" → :"
+    },
+    {
+     "huruf": "B",
+     "judul": "Struktur soal: satu bilangan dicari",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menetapkan variabel sebagai langkah nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Situasi ukuran dan geometri sederhana",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "keliling = 2(p + l) sebagai fakta yang mengikat variabel"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menolak hasil yang tidak masuk akal",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "syarat konteks: umur ≥ 0, panjang > 0, jumlah barang bulat bila konteks menuntut"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan rangkap model linear",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "rangkaian lima langkah (namakan → tulis → selesaikan → periksa → jawab)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Persamaan kuadrat: pintu masuk",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ciri: pangkat tertinggi variabel = 2 dan koefisiennya tidak nol",
+    "B. x² = 9 → dua akar (3 dan −3)",
+    "C. pindahkan semua suku ke kiri",
+    "D. menebak dari konstanta (misalnya c = 16 → kandidat ±1, ±2, ±4)",
+    "E. kuadrat bilangan real ≥ 0 → x² = −k (k > 0) mustahil",
+    "F. urutan tetap: susun → klasifikasi kemungkinan → cari kandidat → uji → tulis himpunan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk kanonik ax² + bx + c = 0 dan syarat a ≠ 0",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "ciri: pangkat tertinggi variabel = 2 dan koefisiennya tidak nol"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kuadrat bisa berakhir dua, satu, atau nol akar",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "x² = 9 → dua akar (3 dan −3)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Langkah nol: susun kanonik tanpa membagi apa pun",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "pindahkan semua suku ke kiri"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menebak dan menguji kandidat akar",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menebak dari konstanta (misalnya c = 16 → kandidat ±1, ±2, ±4)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kasus tanpa akar real dan pagar bilangan kompleks",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "kuadrat bilangan real ≥ 0 → x² = −k (k > 0) mustahil"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan pintu masuk kuadrat",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "urutan tetap: susun → klasifikasi kemungkinan → cari kandidat → uji → tulis himpunan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Pemfaktoran sebagai penyelesai",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. jika A · B = 0 → A = 0 atau B = 0",
+    "B. mengeluarkan faktor x: bx² + cx = x(bx + c)",
+    "C. memfaktor x² − k menjadi (x − √k)(x + √k)",
+    "D. dari (x + p)(x + q): p + q = b dan p · q = c",
+    "E. dugaan bentuk (px + q)(rx + s)",
+    "F. alur keputusan: susun kanonik → faktor bersama → bentuk monik/non-monik → prinsip hasil kali nol → verifikasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Prinsip hasil kali nol",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "jika A · B = 0 → A = 0 atau B = 0"
+    },
+    {
+     "huruf": "B",
+     "judul": "Faktor x keluar dan akar yang sering hilang",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengeluarkan faktor x: bx² + cx = x(bx + c)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bentuk selisih kuadrat: x² − k = 0",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "memfaktor x² − k menjadi (x − √k)(x + √k)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Faktorisasi bentuk monik x² + bx + c",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "dari (x + p)(x + q): p + q = b dan p · q = c"
+    },
+    {
+     "huruf": "E",
+     "judul": "Bentuk ax² + bx + c dengan a ≠ 1",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "dugaan bentuk (px + q)(rx + s)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif faktorisasi penyelesai",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "alur keputusan: susun kanonik → faktor bersama → bentuk monik/non-monik → prinsip hasil kali nol → verifikasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Melengkapkan persegi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. mengapa (b/2)² tepat (dari identitas (x + p)² = x² + 2px + p² → p = b/2)",
+    "B. mengapa akar ± muncul (kuadrat dari dua bilangan yang sama)",
+    "C. urutan: konstanta pindah kanan → koefisien kuadrat pastikan 1 → tambah (b/2)² dua sisi → tulis persegi di kiri → susun ulang kanan",
+    "D. bagi dengan a dulu (a ≠ 0) → koefisien kuadrat 1 → (b/2a)² ditambahkan → kanan menjadi fraksi dengan penyebut 4a² → akar kuadrat dua sisi → muncul ± dan pembilang −b ± √(b² − 4ac)",
+    "E. dua bentuk latihan: selesaikan penuh vs bentuk-saja"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Menambah kuadrat setengah koefisien di dua sisi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "mengapa (b/2)² tepat (dari identitas (x + p)² = x² + 2px + p² → p = b/2)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menyelesaikan bentuk (x + p)² = k",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "mengapa akar ± muncul (kuadrat dari dua bilangan yang sama)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bentuk umum menjadi kuadrat sempurna",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "urutan: konstanta pindah kanan → koefisien kuadrat pastikan 1 → tambah (b/2)² dua sisi → tulis persegi di kiri → susun ulang kanan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Jembatan menuju rumus kuadrat",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "bagi dengan a dulu (a ≠ 0) → koefisien kuadrat 1 → (b/2a)² ditambahkan → kanan menjadi fraksi dengan penyebut 4a² → akar kuadrat dua sisi → muncul ± dan pembilang −b ± √(b² − 4ac)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan melengkapkan persegi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "dua bentuk latihan: selesaikan penuh vs bentuk-saja"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Rumus kuadrat dan diskriminan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. bentuk rumus: x = (−b ± √(b² − 4ac)) / (2a)",
+    "B. membagi seluruh persamaan dengan a (a ≠ 0)",
+    "C. definisi D = b² − 4ac",
+    "D. putus tanpa menyelesaikan",
+    "E. a ≠ 1: b dan c ikut masuk apa adanya",
+    "F. petunjuk pilih: konstanta kecil dan koefisien sederhana → coba faktor",
+    "G. lupa −b (hasil tanda terbalik)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Rumus kuadrat: bentuk dan pembacaannya",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "bentuk rumus: x = (−b ± √(b² − 4ac)) / (2a)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Asal rumus dari melengkapkan persegi",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membagi seluruh persamaan dengan a (a ≠ 0)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Diskriminan: tiga wajah akar",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "definisi D = b² − 4ac"
+    },
+    {
+     "huruf": "D",
+     "judul": "Diskriminan sebagai alat putus tanpa menyelesaikan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "putus tanpa menyelesaikan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Rumus pada bentuk a ≠ 1 dan hasil berpecahan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "a ≠ 1: b dan c ikut masuk apa adanya"
+    },
+    {
+     "huruf": "F",
+     "judul": "Rumus dan faktorisasi: memilih senjata",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "petunjuk pilih: konstanta kecil dan koefisien sederhana → coba faktor"
+    },
+    {
+     "huruf": "G",
+     "judul": "Kesalahan khas penggunaan rumus",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "lupa −b (hasil tanda terbalik)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Jumlah dan hasil kali akar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. membuka (x − p)(x − q) = x² − (p + q)x + pq",
+    "B. jumlah akar = −b/a",
+    "C. cara 1: langsung (x − r₁)(x − r₂) = 0 lalu buka",
+    "D. pola umum: Σ dan Π diberikan → −b/a dan c/a → tentukan a (biasanya dipilih 1) → b dan c",
+    "E. pindahkan semua suku sebelum membaca a, b, c",
+    "F. Σ ≠ b (harus −b/a)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengamati dari bentuk faktor",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membuka (x − p)(x − q) = x² − (p + q)x + pq"
+    },
+    {
+     "huruf": "B",
+     "judul": "Rumus Viete untuk bentuk kanonik",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "jumlah akar = −b/a"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menyusun persamaan dari dua akar",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "cara 1: langsung (x − r₁)(x − r₂) = 0 lalu buka"
+    },
+    {
+     "huruf": "D",
+     "judul": "Soal jumlah dan hasil kali: mencari koefisien",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "pola umum: Σ dan Π diberikan → −b/a dan c/a → tentukan a (biasanya dipilih 1) → b dan c"
+    },
+    {
+     "huruf": "E",
+     "judul": "Skala koefisien dan bentuk tidak kanonik",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "pindahkan semua suku sebelum membaca a, b, c"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kesalahan khas rumus Viete",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "Σ ≠ b (harus −b/a)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Konsep sistem persamaan dan substitusi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. sistem dua persamaan dua variabel",
+    "B. memilih persamaan yang paling mudah (sudah berbentuk y = … atau koefisien variabelnya 1)",
+    "C. langkah substitusi: masukkan ekspresi dari langkah B ke persamaan SATUNYA yang tersisa",
+    "D. y = f(x) langsung disubstitusikan (tanpa langkah B)",
+    "E. lolos satu persamaan ≠ solusi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Sistem, solusi berpasangan, dan uji kepatuhan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "sistem dua persamaan dua variabel"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengekspresikan satu variabel",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "memilih persamaan yang paling mudah (sudah berbentuk y = … atau koefisien variabelnya 1)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Substitusi: turun ke satu variabel",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "langkah substitusi: masukkan ekspresi dari langkah B ke persamaan SATUNYA yang tersisa"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk eksplisit dan menuliskan ulang sistem",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "y = f(x) langsung disubstitusikan (tanpa langkah B)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kesalahan khas sistem dan penutup bab",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "lolos satu persamaan ≠ solusi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Sistem linear–kuadrat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ciri tiap persamaan",
+    "B. memilih variabel yang diekspresikan (dari linear, yang mana pun yang koefisiennya 1)",
+    "C. menyelesaikan kuadrat hasil substitusi dengan teknik mana pun",
+    "D. D = 0 → satu x → satu pasangan (kasus menyinggung",
+    "E. alur tetap: ekspresikan → substitusi → selesaikan x → kembali untuk y → uji"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk sistem dan logika solusinya",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "ciri tiap persamaan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Substitusi penuh dari sisi linear",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "memilih variabel yang diekspresikan (dari linear, yang mana pun yang koefisiennya 1)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menyelesaikan sampai pasangan lengkap",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menyelesaikan kuadrat hasil substitusi dengan teknik mana pun"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus satu dan nol pasangan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "D = 0 → satu x → satu pasangan (kasus menyinggung"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan integratif linear–kuadrat",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "alur tetap: ekspresikan → substitusi → selesaikan x → kembali untuk y → uji"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Sistem bentuk simetris",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. mengapa x dan y bisa diperlakukan sebagai dua akar",
+    "B. identitas x² + y² = (x + y)² − 2xy",
+    "C. dari x/y = k menulis x = ky",
+    "D. sistem simetris: menukar variabel tidak mengubah persamaan mana pun",
+    "E. mengenali: sum–prod langsung / perlu identitas / bentuk rasio"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dari jumlah dan hasil kali ke persamaan akar",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengapa x dan y bisa diperlakukan sebagai dua akar"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menyusun ulang bentuk lanjutan dari x + y dan xy",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "identitas x² + y² = (x + y)² − 2xy"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bentuk rasio dan selisih",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "dari x/y = k menulis x = ky"
+    },
+    {
+     "huruf": "D",
+     "judul": "Simetri dan urutan pasangan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "sistem simetris: menukar variabel tidak mengubah persamaan mana pun"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan integratif sistem simetris",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengenali: sum–prod langsung / perlu identitas / bentuk rasio"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Persamaan berpecahan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ciri: variabel di penyebut",
+    "B. satu penyebut: kalikan dua sisi dengannya",
+    "C. dua lapis pemeriksaan: syarat penyebut lebih dulu, lalu persamaan awal",
+    "D. pengalian menghasilkan 0 = 0 (identitas turunan) vs kontradiksi",
+    "E. menyusun persekutuan penyebut (faktorisasi bila perlu)",
+    "F. urutan tetap: syarat → pengalian → mesin → saring → uji"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk persamaan pecahan dan syarat penyebut",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "ciri: variabel di penyebut"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengalih dengan penyebut berisi variabel",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "satu penyebut: kalikan dua sisi dengannya"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kandidat gugur: akar yang membuat penyebut nol",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "dua lapis pemeriksaan: syarat penyebut lebih dulu, lalu persamaan awal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus identitas dan habis pada persamaan pecahan",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "pengalian menghasilkan 0 = 0 (identitas turunan) vs kontradiksi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Persamaan pecahan campuran",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "menyusun persekutuan penyebut (faktorisasi bila perlu)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif persamaan pecahan",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "urutan tetap: syarat → pengalian → mesin → saring → uji"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Persamaan bertingkat akar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. bentuk √(f(x)) = g(x)",
+    "B. mengapa kuadrat menghapus akar (akar ≥ 0 dan ruas kanan ≥ 0 → kuadrat tidak kehilangan makna di bawah syarat)",
+    "C. −2 ≠ 2 padahal (−2)² = 2²",
+    "D. bentuk √(a + √(b))",
+    "E. pintu 1: syarat ruas kanan sudah mustahil → berhenti lebih dulu (tanpa mengkuadrat)",
+    "F. alur tetap: syarat → isolasi → kuadratkan → mesin → saring (syarat + uji awal) → tulis"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk √(f(x)) = g(x) dan syaratnya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "bentuk √(f(x)) = g(x)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengkuadratkan dua sisi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "mengapa kuadrat menghapus akar (akar ≥ 0 dan ruas kanan ≥ 0 → kuadrat tidak kehilangan makna di bawah syarat)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Mengapa kandidat palsu muncul dan cara menyingkirkan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "−2 ≠ 2 padahal (−2)² = 2²"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dua tingkat akar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "bentuk √(a + √(b))"
+    },
+    {
+     "huruf": "E",
+     "judul": "Persamaan berakar tanpa penyelesaian nyata",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "pintu 1: syarat ruas kanan sudah mustahil → berhenti lebih dulu (tanpa mengkuadrat)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif persamaan berakar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3"
+     ],
+     "kunci_pembeda": "alur tetap: syarat → isolasi → kuadratkan → mesin → saring (syarat + uji awal) → tulis"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Persamaan pangkat-n: pengantar dan akar sederhana",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. bentuk kanonik: aₙxⁿ + … + a₁x + a₀ = 0 dengan aₙ ≠ 0",
+    "B. A·B·C = 0 → A = 0 atau B = 0 atau C = 0",
+    "C. kandidat dari pembagian suku terakhir (positif dan negatif)",
+    "D. n ganjil: x = akar ke-n k (berlaku untuk k positif, nol, negatif",
+    "E. faktor px + q → akar −q/p",
+    "F. peta keputusan: sudah faktor? → baca"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk kanonik pangkat-n dan derajatnya",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "bentuk kanonik: aₙxⁿ + … + a₁x + a₀ = 0 dengan aₙ ≠ 0"
+    },
+    {
+     "huruf": "B",
+     "judul": "Prinsip hasil kali nol untuk banyak faktor",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "A·B·C = 0 → A = 0 atau B = 0 atau C = 0"
+    },
+    {
+     "huruf": "C",
+     "judul": "Uji kandidat akar sederhana",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "kandidat dari pembagian suku terakhir (positif dan negatif)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk xⁿ = k: ganjil dan genap",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "n ganjil: x = akar ke-n k (berlaku untuk k positif, nol, negatif"
+    },
+    {
+     "huruf": "E",
+     "judul": "Bentuk faktor langsung dan akar dari tiap faktor",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "faktor px + q → akar −q/p"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan rangkap pangkat-n sederhana",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "peta keputusan: sudah faktor? → baca"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Persamaan pangkat-n yang turun ke kuadrat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. mengenali bentuk: hanya pangkat genap 4 dan 2",
+    "B. u = x² → u ≥ 0 mutlak",
+    "C. mengenali bentuk berulang: [f(x)]² dan f(x) muncul bersama",
+    "D. membaca bahwa persamaan sudah \"terkuadratkan\"",
+    "E. urutan: buka → kumpulkan → urutkan → amati",
+    "F. alur tetap: kanonik → baca struktur → substitusi/buka → selesaikan kuadrat → saring (u ≥ 0, syarat lain) → kembali ke x → uji akhir"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bi-kuadrat: substitusi u = x²",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengenali bentuk: hanya pangkat genap 4 dan 2"
+    },
+    {
+     "huruf": "B",
+     "judul": "Syarat balikan u = x² dan kandidat u negatif",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "u = x² → u ≥ 0 mutlak"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kuadrat dari bentuk lain: u = f(x)",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengenali bentuk berulang: [f(x)]² dan f(x) muncul bersama"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk pangkat kuadrat yang langsung dibuka",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membaca bahwa persamaan sudah \"terkuadratkan\""
+    },
+    {
+     "huruf": "E",
+     "judul": "Menyusun ulang: langkah nol sebelum memilih teknik",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "urutan: buka → kumpulkan → urutkan → amati"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif reduksi ke kuadrat",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "alur tetap: kanonik → baca struktur → substitusi/buka → selesaikan kuadrat → saring (u ≥ 0, syarat lain) → kembali ke x → uji akhir"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Persamaan pangkat-n yang dibongkar dengan identitas",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. a² − b² = (a − b)(a + b)",
+    "B. mengapa a² + b² tidak terfaktor real (berbeda dengan beda)",
+    "C. membagi suku menjadi dua pasangan",
+    "D. memeriksa faktor sisa terakhir dengan D",
+    "E. peta keputusan: beda pangkat? identitas kubik? faktor bersama? kelompok? uji kandidat?"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Perbedaan pangkat: selisih kuadrat dan beda kubik",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "a² − b² = (a − b)(a + b)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Jumlah pangkat genap dan faktor bersama berlapis",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengapa a² + b² tidak terfaktor real (berbeda dengan beda)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Faktor per kelompok",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membagi suku menjadi dua pasangan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Faktor tak tersederhana: kapan berhenti",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "memeriksa faktor sisa terakhir dengan D"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan integratif identitas pangkat-n",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "peta keputusan: beda pangkat? identitas kubik? faktor bersama? kelompok? uji kandidat?"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Kesalahan umum menyeluruh",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. diagnosis akar hilang karena pembagian oleh variabel, lupa ±, atau faktor x yang diabaikan. Tentukan kelengkapan dari kasus nol, faktor, dan diskriminan",
+    "B. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "C. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "D. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "E. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kubu akar hilang",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "diagnosis akar hilang karena pembagian oleh variabel, lupa ±, atau faktor x yang diabaikan. Tentukan kelengkapan dari kasus nol, faktor, dan diskriminan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kubu akar tambahan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kubu salah baca bentuk dan koefisien",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kubu sistem setengah jadi",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pertahanan universal: uji akhir lengkap",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Peta batas buku dan tujuan lanjutan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. linear tunggal (Bab 1–4)",
+    "B. akar sebagai nilai pemenuh tanda sama dengan",
+    "C. prinsip hasil kali nol",
+    "D. pasangan terurut",
+    "E. posisi variabel"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Cakupan buku: apa yang sudah bisa diselesaikan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "linear tunggal (Bab 1–4)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Membedakan akar persamaan dan batas interval",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "akar sebagai nilai pemenuh tanda sama dengan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menilai sisa faktor setelah akar ditemukan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "prinsip hasil kali nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Memeriksa pasangan solusi sistem",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "pasangan terurut"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membedakan pangkat tetap dan eksponen variabel",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "posisi variabel"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 20,
+   "judul": "Daftar periksa akhir dan penutup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "c1aea2f6537f275a5194309ffb3ebcc3",
+    "d0a900d2395b49ee75885849e8857582",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. butir linear: kanonik? tanda pindah benar? pemeriksaan?",
+    "B. lapis 1 bentuk: kanonik, tanda, pembacaan koefisien",
+    "C. mengenali jenis tanpa tanda pengenal",
+    "D. membuat persamaan dari kalimat (Bab 4)",
+    "E. empat langkah sikap: baca → susun → pilih pintu → periksa"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Daftar periksa per jenis persamaan",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "butir linear: kanonik? tanda pindah benar? pemeriksaan?"
+    },
+    {
+     "huruf": "B",
+     "judul": "Rutinitas pemeriksaan tiga lapis",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "lapis 1 bentuk: kanonik, tanda, pembacaan koefisien"
+    },
+    {
+     "huruf": "C",
+     "judul": "Latihan rangkap penutup",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengenali jenis tanpa tanda pengenal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dari penyelesaian ke konstruksi",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "membuat persamaan dari kalimat (Bab 4)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Penutup: dua puluh bab, satu sikap",
+     "sumber": [
+      "c1aea2f6537f275a5194309ffb3ebcc3",
+      "d0a900d2395b49ee75885849e8857582",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "empat langkah sikap: baca → susun → pilih pintu → periksa"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 20
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

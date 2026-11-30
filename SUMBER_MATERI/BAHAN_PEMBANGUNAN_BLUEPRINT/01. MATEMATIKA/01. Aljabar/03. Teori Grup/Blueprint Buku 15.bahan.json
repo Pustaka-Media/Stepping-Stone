@@ -1,0 +1,1427 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/03. Teori Grup/Blueprint Buku 15.md",
+  "judul": "Aksi Grup: Orbit, Stabilizer, dan Kombinatorika Simetri",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "03. Teori Grup",
+  "jumlah_bab": 18,
+  "jumlah_subbab": 91,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "7bfda2b02afcc28e442e630bd6051e40",
+   "judul": "Quipu: Decorated Permutation Representations of Finite Groups",
+   "tahun": 2024,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1142/13827",
+   "doi": "10.1142/13827",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "ee6f20697e7b9d7cd94c1a693b31b887",
+   "judul": "Representations of General Linear Groups",
+   "tahun": 1984,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1017/cbo9780511661921",
+   "doi": "10.1017/cbo9780511661921",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "faecea770732296fc13ee38b984633f7",
+   "judul": "Visual Group Theory",
+   "tahun": 2009,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1090/clrm/032",
+   "doi": "10.1090/clrm/032",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Aksi kiri dan konsistensi operasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Dua aksioma aksi kiri",
+    "B. • Setiap unsur memberi bijeksi",
+    "C. • Aksi trivial",
+    "D. • Aksi natural permutasi",
+    "E. • Formula yang gagal sebagai aksi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua aksioma aksi kiri",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Dua aksioma aksi kiri"
+    },
+    {
+     "huruf": "B",
+     "judul": "Setiap unsur memberi bijeksi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Setiap unsur memberi bijeksi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Aksi trivial",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi trivial"
+    },
+    {
+     "huruf": "D",
+     "judul": "Aksi natural permutasi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi natural permutasi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Formula yang gagal sebagai aksi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Formula yang gagal sebagai aksi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Aksi sebagai homomorfisme ke permutasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Peta aksi ke Sym(X)",
+    "B. • Dari homomorfisme ke aksi",
+    "C. • Kernel aksi",
+    "D. • Aksi faithful",
+    "E. • Melewati quotient kernel"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Peta aksi ke Sym(X)",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Peta aksi ke Sym(X)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dari homomorfisme ke aksi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Dari homomorfisme ke aksi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kernel aksi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Kernel aksi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Aksi faithful",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi faithful"
+    },
+    {
+     "huruf": "E",
+     "judul": "Melewati quotient kernel",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Melewati quotient kernel"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Stabilizer titik dan subgroup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi stabilizer",
+    "B. • Stabilizer adalah subgroup",
+    "C. • Stabilizer titik lain",
+    "D. • Stabilizer beberapa titik",
+    "E. • Kernel versus stabilizer"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi stabilizer",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Definisi stabilizer"
+    },
+    {
+     "huruf": "B",
+     "judul": "Stabilizer adalah subgroup",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Stabilizer adalah subgroup"
+    },
+    {
+     "huruf": "C",
+     "judul": "Stabilizer titik lain",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Stabilizer titik lain"
+    },
+    {
+     "huruf": "D",
+     "judul": "Stabilizer beberapa titik",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Stabilizer beberapa titik"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kernel versus stabilizer",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Kernel versus stabilizer"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Orbit dan partisi himpunan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi orbit",
+    "B. • Relasi satu orbit",
+    "C. • Orbit disjoint atau sama",
+    "D. • Aksi transitif",
+    "E. • Penguraian menjadi aksi transitif"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi orbit",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Definisi orbit"
+    },
+    {
+     "huruf": "B",
+     "judul": "Relasi satu orbit",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Relasi satu orbit"
+    },
+    {
+     "huruf": "C",
+     "judul": "Orbit disjoint atau sama",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Orbit disjoint atau sama"
+    },
+    {
+     "huruf": "D",
+     "judul": "Aksi transitif",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi transitif"
+    },
+    {
+     "huruf": "E",
+     "judul": "Penguraian menjadi aksi transitif",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Penguraian menjadi aksi transitif"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Orbit–stabilizer sebagai bijeksi koset",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Map koset menuju orbit",
+    "B. • Map bebas wakil",
+    "C. • Onto dan injektif orbit map",
+    "D. • Rumus ukuran orbit",
+    "E. • Orbit harus membagi ukuran grup"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Map koset menuju orbit",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Map koset menuju orbit"
+    },
+    {
+     "huruf": "B",
+     "judul": "Map bebas wakil",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Map bebas wakil"
+    },
+    {
+     "huruf": "C",
+     "judul": "Onto dan injektif orbit map",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Onto dan injektif orbit map"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rumus ukuran orbit",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Rumus ukuran orbit"
+    },
+    {
+     "huruf": "E",
+     "judul": "Orbit harus membagi ukuran grup",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Orbit harus membagi ukuran grup"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Bebas, reguler dan titik tetap",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksi bebas",
+    "B. • Aksi reguler",
+    "C. • Titik tetap global",
+    "D. • Titik tetap suatu unsur",
+    "E. • Menggunakan penetapan semua label untuk kernel",
+    "F. • Orbit singleton dan stabilizer penuh"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksi bebas",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi bebas"
+    },
+    {
+     "huruf": "B",
+     "judul": "Aksi reguler",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi reguler"
+    },
+    {
+     "huruf": "C",
+     "judul": "Titik tetap global",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Titik tetap global"
+    },
+    {
+     "huruf": "D",
+     "judul": "Titik tetap suatu unsur",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Titik tetap suatu unsur"
+    },
+    {
+     "huruf": "E",
+     "judul": "Aksi faithful tetapi tidak bebas",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Menggunakan penetapan semua label untuk kernel"
+    },
+    {
+     "huruf": "F",
+     "judul": "Orbit singleton dan stabilizer penuh",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Orbit singleton dan stabilizer penuh"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Cayley dan aksi translasi grup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Translasi kiri",
+    "B. • Faithfulness translasi",
+    "C. • Teorema Cayley",
+    "D. • Cayley untuk C2×C2",
+    "E. • Batas derajat embedding"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Translasi kiri",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Translasi kiri"
+    },
+    {
+     "huruf": "B",
+     "judul": "Faithfulness translasi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Faithfulness translasi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Teorema Cayley",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Teorema Cayley"
+    },
+    {
+     "huruf": "D",
+     "judul": "Cayley untuk C2×C2",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Cayley untuk C2×C2"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas derajat embedding",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Batas derajat embedding"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Aksi pada koset dan core subgroup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7",
+    "ee6f20697e7b9d7cd94c1a693b31b887"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksi koset kiri",
+    "B. • Transitivitas aksi koset",
+    "C. • Core subgroup",
+    "D. • Kasus subgroup normal",
+    "E. • Model aksi transitif"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksi koset kiri",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Aksi koset kiri"
+    },
+    {
+     "huruf": "B",
+     "judul": "Transitivitas aksi koset",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Transitivitas aksi koset"
+    },
+    {
+     "huruf": "C",
+     "judul": "Core subgroup",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Core subgroup"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus subgroup normal",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Kasus subgroup normal"
+    },
+    {
+     "huruf": "E",
+     "judul": "Model aksi transitif",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Model aksi transitif"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Konjugasi dan centralizer unsur",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksi konjugasi",
+    "B. • Kelas konjugasi",
+    "C. • Centralizer unsur",
+    "D. • Ukuran kelas",
+    "E. • Konjugasi menjaga orde"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksi konjugasi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Aksi konjugasi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kelas konjugasi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Kelas konjugasi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Centralizer unsur",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Centralizer unsur"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ukuran kelas",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Ukuran kelas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Konjugasi menjaga orde",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Konjugasi menjaga orde"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Normalizer dan aksi pada subgrup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Konjugat subgroup",
+    "B. • Normalizer subgroup",
+    "C. • Ukuran orbit subgroup",
+    "D. • Normal iff normalizer penuh",
+    "E. • Centralizer subgroup dan normalizer"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Konjugat subgroup",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Konjugat subgroup"
+    },
+    {
+     "huruf": "B",
+     "judul": "Normalizer subgroup",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Normalizer subgroup"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ukuran orbit subgroup",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Ukuran orbit subgroup"
+    },
+    {
+     "huruf": "D",
+     "judul": "Normal iff normalizer penuh",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Normal iff normalizer penuh"
+    },
+    {
+     "huruf": "E",
+     "judul": "Centralizer subgroup dan normalizer",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Centralizer subgroup dan normalizer"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Pusat dan persamaan kelas",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pusat grup",
+    "B. • Pusat adalah subgroup normal",
+    "C. • Persamaan kelas",
+    "D. • Menyusun kelas S3",
+    "E. • Pusat trivial bukan sederhana"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pusat grup",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pusat grup"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pusat adalah subgroup normal",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pusat adalah subgroup normal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Persamaan kelas",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Persamaan kelas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menyusun kelas S3",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Menyusun kelas S3"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pusat trivial bukan sederhana",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pusat trivial bukan sederhana"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Akibat aksi bagi grup pangkat prima",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Orbit p-group",
+    "B. • Congruence titik tetap",
+    "C. • Pusat p-group nontrivial",
+    "D. • Grup orde p² abelian",
+    "E. • Aksi tidak memberi semua klasifikasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Orbit p-group",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Orbit p-group"
+    },
+    {
+     "huruf": "B",
+     "judul": "Congruence titik tetap",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Congruence titik tetap"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pusat p-group nontrivial",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pusat p-group nontrivial"
+    },
+    {
+     "huruf": "D",
+     "judul": "Grup orde p² abelian",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Grup orde p² abelian"
+    },
+    {
+     "huruf": "E",
+     "judul": "Aksi tidak memberi semua klasifikasi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi tidak memberi semua klasifikasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Burnside melalui hitung ganda",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pasangan yang dihitung",
+    "B. • Hitung menurut unsur grup",
+    "C. • Hitung menurut titik",
+    "D. • Kontribusi satu orbit",
+    "E. • Rumus Burnside"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pasangan yang dihitung",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pasangan yang dihitung"
+    },
+    {
+     "huruf": "B",
+     "judul": "Hitung menurut unsur grup",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Hitung menurut unsur grup"
+    },
+    {
+     "huruf": "C",
+     "judul": "Hitung menurut titik",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Hitung menurut titik"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kontribusi satu orbit",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Kontribusi satu orbit"
+    },
+    {
+     "huruf": "E",
+     "judul": "Rumus Burnside",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Rumus Burnside"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Aksi pada fungsi dan subset",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksi fungsi sebagai pullback",
+    "B. • Fungsi fixed oleh permutasi",
+    "C. • Rumus warna bebas",
+    "D. • Aksi pada k-subset",
+    "E. • Aksi diagonal tuple"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksi fungsi sebagai pullback",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi fungsi sebagai pullback"
+    },
+    {
+     "huruf": "B",
+     "judul": "Fungsi fixed oleh permutasi",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Fungsi fixed oleh permutasi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Rumus warna bebas",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Rumus warna bebas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Aksi pada k-subset",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi pada k-subset"
+    },
+    {
+     "huruf": "E",
+     "judul": "Aksi diagonal tuple",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi diagonal tuple"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Kata siklik dan stabilizer periode",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksi shift kata",
+    "B. • Fixed oleh shift r",
+    "C. • Burnside kata panjang enam",
+    "D. • Periode minimal suatu kata",
+    "E. • Kata dengan bobot tetap"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksi shift kata",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi shift kata"
+    },
+    {
+     "huruf": "B",
+     "judul": "Fixed oleh shift r",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Fixed oleh shift r"
+    },
+    {
+     "huruf": "C",
+     "judul": "Burnside kata panjang enam",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Burnside kata panjang enam"
+    },
+    {
+     "huruf": "D",
+     "judul": "Periode minimal suatu kata",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Periode minimal suatu kata"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kata dengan bobot tetap",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Kata dengan bobot tetap"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Orbit tuple dan pola kesamaan label",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Diagonal dan off-diagonal",
+    "B. • Dua-transitif",
+    "C. • Aksi reguler pada pasangan",
+    "D. • Stabilizer pasangan dan dua-transitivitas",
+    "E. • Tuple dengan tiga koordinat"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Diagonal dan off-diagonal",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Diagonal dan off-diagonal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dua-transitif",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Dua-transitif"
+    },
+    {
+     "huruf": "C",
+     "judul": "Aksi reguler pada pasangan",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Aksi reguler pada pasangan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Stabilizer pasangan dan dua-transitivitas",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Stabilizer pasangan dan dua-transitivitas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tuple dengan tiga koordinat",
+     "sumber": [
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Tuple dengan tiga koordinat"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Pembalikan indeks dan batas equivalence kata",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7bfda2b02afcc28e442e630bd6051e40",
+    "faecea770732296fc13ee38b984633f7",
+    "ee6f20697e7b9d7cd94c1a693b31b887"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Grup transformasi indeks dua belas",
+    "B. • Fixed words pada pembalikan genap",
+    "C. • Fixed words pada pembalikan ganjil",
+    "D. • Burnside dengan reversal tambahan",
+    "E. • Bobot tiga dan reversal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Grup transformasi indeks dua belas",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Grup transformasi indeks dua belas"
+    },
+    {
+     "huruf": "B",
+     "judul": "Fixed words pada pembalikan genap",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Fixed words pada pembalikan genap"
+    },
+    {
+     "huruf": "C",
+     "judul": "Fixed words pada pembalikan ganjil",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Fixed words pada pembalikan ganjil"
+    },
+    {
+     "huruf": "D",
+     "judul": "Burnside dengan reversal tambahan",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Burnside dengan reversal tambahan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Bobot tiga dan reversal",
+     "sumber": [
+      "7bfda2b02afcc28e442e630bd6051e40",
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887"
+     ],
+     "kunci_pembeda": "• Bobot tiga dan reversal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Pemeriksaan hitungan orbit dan batas simetri",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "ee6f20697e7b9d7cd94c1a693b31b887",
+    "7bfda2b02afcc28e442e630bd6051e40"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Enumerasi orbit binary kecil",
+    "B. • Grup berbeda memberi kelas berbeda",
+    "C. • Peta equivariant",
+    "D. • Mendeteksi naive division",
+    "E. • Sertifikat orbit akhir"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Enumerasi orbit binary kecil",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Enumerasi orbit binary kecil"
+    },
+    {
+     "huruf": "B",
+     "judul": "Grup berbeda memberi kelas berbeda",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Grup berbeda memberi kelas berbeda"
+    },
+    {
+     "huruf": "C",
+     "judul": "Peta equivariant",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Peta equivariant"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mendeteksi naive division",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Mendeteksi naive division"
+    },
+    {
+     "huruf": "E",
+     "judul": "Sertifikat orbit akhir",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "ee6f20697e7b9d7cd94c1a693b31b887",
+      "7bfda2b02afcc28e442e630bd6051e40"
+     ],
+     "kunci_pembeda": "• Sertifikat orbit akhir"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 18
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

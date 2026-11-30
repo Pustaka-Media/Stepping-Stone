@@ -1,0 +1,1748 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/02. Aljabar Linier/Blueprint Buku 09.md",
+  "judul": "Ruang Vektor dan Transformasi Linear: Basis, Kernel, dan Isomorfisme",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "02. Aljabar Linier",
+  "jumlah_bab": 21,
+  "jumlah_subbab": 115,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "a6dcaf9bf234b6f4a1f8b66420af9d39",
+   "judul": "Linear Algebra Done Right",
+   "tahun": 2014,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-319-11080-6",
+   "doi": "10.1007/978-3-319-11080-6",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id_rekaman": "7b1bf03beeda1ebe4df4df642a5b0a91",
+   "judul": "Linear Algebra II Volume 1: Vector Spaces, Linear Transformations, and Dual Spaces",
+   "tahun": 2026,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.5281/zenodo.24143740",
+   "doi": "10.5281/zenodo.24143740",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id_rekaman": "585d7a6e5fdab170ef801ba3d568cb4f",
+   "judul": "Linear Algebra Volume 03: Spectrum, Eigenvalues and Orthogonal Operators",
+   "tahun": 2026,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.5281/zenodo.21497836",
+   "doi": "10.5281/zenodo.21497836",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Medan skalar dan aksioma ruang vektor",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ℝ",
+    "B. tertutup",
+    "C. 1v=v",
+    "D. P₂",
+    "E. pembatalan aditif"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Menetapkan medan sebelum membahas vektor",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ℝ"
+    },
+    {
+     "huruf": "B",
+     "judul": "Aksioma penjumlahan vektor",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "tertutup"
+    },
+    {
+     "huruf": "C",
+     "judul": "Aksioma perkalian skalar",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "1v=v"
+    },
+    {
+     "huruf": "D",
+     "judul": "Polinomial, matriks, dan fungsi sebagai vektor",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "P₂"
+    },
+    {
+     "huruf": "E",
+     "judul": "Akibat aksioma dan contoh bukan ruang",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "pembatalan aditif"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Subruang dan kendala homogen",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. nonkosong",
+    "B. persamaan homogen",
+    "C. nol tidak lolos",
+    "D. nilai pada titik tetap",
+    "E. transpose linear",
+    "F. dua sumbu"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Uji subruang dengan kombinasi dua vektor",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "nonkosong"
+    },
+    {
+     "huruf": "B",
+     "judul": "Sistem homogen sebagai subruang",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "persamaan homogen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Himpunan afin yang bukan subruang",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "nol tidak lolos"
+    },
+    {
+     "huruf": "D",
+     "judul": "Subruang polinomial dari syarat nilai",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "nilai pada titik tetap"
+    },
+    {
+     "huruf": "E",
+     "judul": "Subruang matriks dengan kendala entri",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "transpose linear"
+    },
+    {
+     "huruf": "F",
+     "judul": "Gabungan dua subruang tidak selalu subruang",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "dua sumbu"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Kombinasi linear dan span",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. daftar hingga",
+    "B. memuat nol",
+    "C. target",
+    "D. relasi nontrivial",
+    "E. 1,t,t²,…"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kombinasi linear berhingga",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "daftar hingga"
+    },
+    {
+     "huruf": "B",
+     "judul": "Span sebagai subruang terkecil",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "memuat nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Keanggotaan span melalui sistem koefisien",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "target"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menghapus pembangkit redundan",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "relasi nontrivial"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ruang polinomial semua derajat",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "1,t,t²,…"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Kebebasan linear dan relasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. relasi trivial",
+    "B. relasi eksplisit",
+    "C. nol",
+    "D. kesamaan polinomial",
+    "E. entri pembaca koefisien",
+    "F. selisih dua ekspresi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Relasi nol dan definisi independen",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "relasi trivial"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dependensi dari satu relasi nontrivial",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "relasi eksplisit"
+    },
+    {
+     "huruf": "C",
+     "judul": "Vektor nol, pengulangan, dan daftar kosong",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Independensi polinomial dari koefisien",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kesamaan polinomial"
+    },
+    {
+     "huruf": "E",
+     "judul": "Independensi matriks melalui entri",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "entri pembaca koefisien"
+    },
+    {
+     "huruf": "F",
+     "judul": "Keunikan representasi pada span",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "selisih dua ekspresi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Basis pada beberapa jenis ruang",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. spanning",
+    "B. koefisien baku",
+    "C. unit matriks",
+    "D. domain tiga titik",
+    "E. span kosong"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua syarat basis dan ruang ambien",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "spanning"
+    },
+    {
+     "huruf": "B",
+     "judul": "Basis standar dan basis bergeser polinomial",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "koefisien baku"
+    },
+    {
+     "huruf": "C",
+     "judul": "Basis matriks umum dan simetris",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "unit matriks"
+    },
+    {
+     "huruf": "D",
+     "judul": "Basis fungsi pada himpunan hingga",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "domain tiga titik"
+    },
+    {
+     "huruf": "E",
+     "judul": "Basis ruang nol dan batas klaim daftar",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "span kosong"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Dimensi, pertukaran, dan perluasan basis",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. pertukaran satu vektor",
+    "B. daftar pembangkit hingga",
+    "C. bebas awal",
+    "D. dua arah pertukaran",
+    "E. ℂ atas ℝ/ℂ",
+    "F. derajat maksimum pembangkit hingga"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Lemma pertukaran dan ukuran daftar",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "pertukaran satu vektor"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengekstrak basis dari pembangkit",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "daftar pembangkit hingga"
+    },
+    {
+     "huruf": "C",
+     "judul": "Memperluas daftar bebas menjadi basis",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "bebas awal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dimensi tidak bergantung basis",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "dua arah pertukaran"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pengaruh medan dan kesamaan dimensi subruang",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "ℂ atas ℝ/ℂ"
+    },
+    {
+     "huruf": "F",
+     "judul": "Batas dimensi hingga dan ruang polinomial",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "derajat maksimum pembangkit hingga"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Koordinat relatif terhadap basis terurut",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. basis terurut",
+    "B. basis B di ℝⁿ",
+    "C. ekspansi identitas",
+    "D. V≤ℝ³",
+    "E. keunikan ekspansi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi vektor koordinat terurut",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis terurut"
+    },
+    {
+     "huruf": "B",
+     "judul": "Rekonstruksi vektor dari koordinat",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis B di ℝⁿ"
+    },
+    {
+     "huruf": "C",
+     "judul": "Koordinat polinomial pada basis bergeser",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "ekspansi identitas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Koordinat subruang berdimensi lebih kecil",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "V≤ℝ³"
+    },
+    {
+     "huruf": "E",
+     "judul": "Peta koordinat sebagai peta linear bijektif",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "keunikan ekspansi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Irisan, jumlah, dan rumus dimensi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. dua keanggotaan",
+    "B. kombinasi penjumlahan",
+    "C. matriks kolom U,V",
+    "D. basis irisan",
+    "E. inklusi jumlah",
+    "F. irisan tak nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Irisan subruang melalui syarat serentak",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "dua keanggotaan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Jumlah subruang dari gabungan pembangkit",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "kombinasi penjumlahan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Irisan dari persamaan dua kombinasi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "matriks kolom U,V"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pembuktian rumus dimensi jumlah",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis irisan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Perpotongan besar yang dipaksa dimensi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "inklusi jumlah"
+    },
+    {
+     "huruf": "F",
+     "judul": "Jumlah yang tidak langsung dan banyak dekomposisi",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "irisan tak nol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Jumlah langsung dan pelengkap",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. V=U+W",
+    "B. selisih dua dekomposisi",
+    "C. basis U",
+    "D. A=(A+Aᵀ)/2+(A−Aᵀ)/2",
+    "E. dekomposisi unik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi jumlah langsung internal",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "V=U+W"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ekuivalensi irisan nol dan dekomposisi unik",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "selisih dua dekomposisi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pelengkap ada tetapi tidak unik",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis U"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dekomposisi simetris dan antisimetris",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "A=(A+Aᵀ)/2+(A−Aᵀ)/2"
+    },
+    {
+     "huruf": "E",
+     "judul": "Proyeksi aljabar sepanjang pelengkap",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "dekomposisi unik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Transformasi linear dan ruang peta",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. domain",
+    "B. syarat perlu",
+    "C. p(c)",
+    "D. basis",
+    "E. operasi pada keluaran",
+    "F. konjugasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi linearitas dua skalar",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "domain"
+    },
+    {
+     "huruf": "B",
+     "judul": "Nol dipertahankan tetapi tidak cukup",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "syarat perlu"
+    },
+    {
+     "huruf": "C",
+     "judul": "Evaluasi dan pengambilan koefisien polinomial",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "p(c)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Peta ditentukan nilai pada basis",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis"
+    },
+    {
+     "huruf": "E",
+     "judul": "Ruang L(V,W) dengan operasi titik demi titik",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "operasi pada keluaran"
+    },
+    {
+     "huruf": "F",
+     "judul": "Linear atas ℝ tetapi tidak atas ℂ",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "konjugasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Kernel, ruang hasil, dan serat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. nol W",
+    "B. preimage saksi",
+    "C. nullspace",
+    "D. E:P₂→ℝ²",
+    "E. satu prapeta"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kernel sebagai subruang domain",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "nol W"
+    },
+    {
+     "huruf": "B",
+     "judul": "Image sebagai subruang kodomain",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "preimage saksi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Basis kernel dan image pada model koordinat",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "nullspace"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kernel evaluasi pada ruang polinomial",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "E:P₂→ℝ²"
+    },
+    {
+     "huruf": "E",
+     "judul": "Serat kosong atau translasi kernel",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "satu prapeta"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Teorema rank–nullity dan kriteria bijeksi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. dim kernel",
+    "B. perluasan basis",
+    "C. T(u)=T(v)",
+    "D. target semua",
+    "E. rank–nullity",
+    "F. image gabungan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Rank dan nullitas sebagai dimensi",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "dim kernel"
+    },
+    {
+     "huruf": "B",
+     "judul": "Bukti rank–nullity melalui basis kernel",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "perluasan basis"
+    },
+    {
+     "huruf": "C",
+     "judul": "Injektif tepat ketika kernel trivial",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "T(u)=T(v)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Surjektif dan basis ruang hasil",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "target semua"
+    },
+    {
+     "huruf": "E",
+     "judul": "Injektif dan surjektif pada dimensi sama",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "rank–nullity"
+    },
+    {
+     "huruf": "F",
+     "judul": "Batas rank untuk komposisi",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "image gabungan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Matriks representasi transformasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. basis B domain",
+    "B. ekspansi v",
+    "C. basis (1,t,t²)",
+    "D. koordinat linear bijektif",
+    "E. n basis domain"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kolom sebagai koordinat citra basis",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "basis B domain"
+    },
+    {
+     "huruf": "B",
+     "judul": "Identitas evaluasi koordinat",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ekspansi v"
+    },
+    {
+     "huruf": "C",
+     "judul": "Matriks evaluasi dua titik pada P₂",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "basis (1,t,t²)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rank representasi dan pilihan basis",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "koordinat linear bijektif"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dimensi ruang semua transformasi",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "n basis domain"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Pergantian basis dan diagram koordinat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. kolom [bⱼ]C",
+    "B. kembali ke basis awal",
+    "C. R mengirim koordinat domain baru ke lama",
+    "D. endomorfisme",
+    "E. ekspansi koefisien",
+    "F. rank tetap"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Matriks transisi sebagai koordinat basis lama",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kolom [bⱼ]C"
+    },
+    {
+     "huruf": "B",
+     "judul": "Invers dan komposisi matriks transisi",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "kembali ke basis awal"
+    },
+    {
+     "huruf": "C",
+     "judul": "Mengubah basis domain dan kodomain sekaligus",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "R mengirim koordinat domain baru ke lama"
+    },
+    {
+     "huruf": "D",
+     "judul": "Operator dengan basis sama di dua sisi",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "endomorfisme"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pergantian basis polinomial tanpa turunan",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "ekspansi koefisien"
+    },
+    {
+     "huruf": "F",
+     "judul": "Audit invariant dan arah transisi",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "rank tetap"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Komposisi, restriksi, dan invers linear",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. T:U→V",
+    "B. basis C yang sama di tengah",
+    "C. domain dipersempit",
+    "D. preimage unik",
+    "E. prapeta subruang"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Komposisi linear dengan ruang perantara cocok",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "T:U→V"
+    },
+    {
+     "huruf": "B",
+     "judul": "Matriks komposisi dan basis perantara yang sama",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "basis C yang sama di tengah"
+    },
+    {
+     "huruf": "C",
+     "judul": "Restriksi peta pada subruang",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "domain dipersempit"
+    },
+    {
+     "huruf": "D",
+     "judul": "Invers fungsi bijektif otomatis linear",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "preimage unik"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kernel komposisi dan relasi citra",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "prapeta subruang"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Isomorfisme dan klasifikasi dimensi hingga",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. dua ruang atas medan sama",
+    "B. koefisien baku",
+    "C. dua koefisien",
+    "D. citra basis",
+    "E. dimensi berbeda",
+    "F. linearitas"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi dan konstruksi isomorfisme dari basis",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "dua ruang atas medan sama"
+    },
+    {
+     "huruf": "B",
+     "judul": "Isomorfisme koefisien polinomial",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "koefisien baku"
+    },
+    {
+     "huruf": "C",
+     "judul": "Subruang ambien besar isomorfik ke koordinat kecil",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "dua koefisien"
+    },
+    {
+     "huruf": "D",
+     "judul": "Klasifikasi ruang hingga oleh dimensi",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "citra basis"
+    },
+    {
+     "huruf": "E",
+     "judul": "Saksi ketidakisomorfikan dan peta yang salah",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "dimensi berbeda"
+    },
+    {
+     "huruf": "F",
+     "judul": "Isomorfisme memindahkan subruang dan basis",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39"
+     ],
+     "kunci_pembeda": "linearitas"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Ruang quotient dan isomorfisme pertama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "585d7a6e5fdab170ef801ba3d568cb4f",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. U≤V",
+    "B. perubahan wakil oleh U",
+    "C. U⊆ker T",
+    "D. basis U",
+    "E. well-defined"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kelas v+U dan kesamaan kelas",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "U≤V"
+    },
+    {
+     "huruf": "B",
+     "judul": "Operasi quotient yang tidak bergantung wakil",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "perubahan wakil oleh U"
+    },
+    {
+     "huruf": "C",
+     "judul": "Peta turun melalui quotient",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "U⊆ker T"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dimensi quotient dari basis yang diperluas",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "basis U"
+    },
+    {
+     "huruf": "E",
+     "judul": "Teorema isomorfisme pertama dengan peta eksplisit",
+     "sumber": [
+      "585d7a6e5fdab170ef801ba3d568cb4f",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91"
+     ],
+     "kunci_pembeda": "well-defined"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Ruang dual, basis dual, dan annihilator",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. keluaran skalar",
+    "B. basis terurut",
+    "C. arah berbalik",
+    "D. basis U diperluas",
+    "E. V**",
+    "F. f mematikan dua bagian"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Fungsional linear dan ruang dual",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "keluaran skalar"
+    },
+    {
+     "huruf": "B",
+     "judul": "Basis dual sebagai pembaca koefisien",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis terurut"
+    },
+    {
+     "huruf": "C",
+     "judul": "Matriks dual sebagai transpose",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "arah berbalik"
+    },
+    {
+     "huruf": "D",
+     "judul": "Annihilator subruang dan dimensinya",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis U diperluas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dual ganda dan evaluasi alami",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "V**"
+    },
+    {
+     "huruf": "F",
+     "judul": "Irisan annihilator dan jumlah subruang",
+     "sumber": [
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "f mematikan dua bagian"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Bekal hasil kali dalam real dan ortogonalitas",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. dua masukan",
+    "B. norma kuadrat",
+    "C. kasus v=0",
+    "D. basis ortogonal nonnol",
+    "E. kurangi komponen terdahulu"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksioma hasil kali dalam real",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "dua masukan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Norma dan ortogonalitas dari hasil kali dalam",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "norma kuadrat"
+    },
+    {
+     "huruf": "C",
+     "judul": "Cauchy–Schwarz dan tanda positif",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "kasus v=0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Koordinat terhadap basis ortogonal",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis ortogonal nonnol"
+    },
+    {
+     "huruf": "E",
+     "judul": "Gram–Schmidt dan normalisasi yang sah",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "kurangi komponen terdahulu"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 20,
+   "judul": "Komplemen dan proyeksi ortogonal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. semua anggota U",
+    "B. keluaran dalam U",
+    "C. linear",
+    "D. v=p(v)+(v−p(v))",
+    "E. jumlah langsung",
+    "F. dot standar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Komplemen ortogonal sebagai subruang",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "semua anggota U"
+    },
+    {
+     "huruf": "B",
+     "judul": "Proyeksi dari basis ortogonal",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "keluaran dalam U"
+    },
+    {
+     "huruf": "C",
+     "judul": "Peta proyeksi ortogonal dan idempoten",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "linear"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dekomposisi V=U⊕U⊥ pada dimensi hingga",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "v=p(v)+(v−p(v))"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dimensi komplemen dan ortogonal ganda",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "jumlah langsung"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pemeriksaan ortogonalitas bergantung struktur",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "dot standar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 21,
+   "judul": "Tugas integratif ruang dan peta",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "a6dcaf9bf234b6f4a1f8b66420af9d39",
+    "7b1bf03beeda1ebe4df4df642a5b0a91",
+    "585d7a6e5fdab170ef801ba3d568cb4f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. basis",
+    "B. Φ(a+bt+ct²)=[a,b",
+    "C. L₁,L₂,L₃",
+    "D. label tengah",
+    "E. kernel nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Evaluasi, serat, dan quotient polinomial",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "basis"
+    },
+    {
+     "huruf": "B",
+     "judul": "Isomorfisme polinomial dan matriks simetris",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "Φ(a+bt+ct²)=[a,b"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tiga subruang dan jebakan irisan sepasang",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "L₁,L₂,L₃"
+    },
+    {
+     "huruf": "D",
+     "judul": "Komposisi dengan basis perantara berbeda",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "label tengah"
+    },
+    {
+     "huruf": "E",
+     "judul": "Audit klaim universal dengan bukti dan penyangkal",
+     "sumber": [
+      "a6dcaf9bf234b6f4a1f8b66420af9d39",
+      "7b1bf03beeda1ebe4df4df642a5b0a91",
+      "585d7a6e5fdab170ef801ba3d568cb4f"
+     ],
+     "kunci_pembeda": "kernel nol"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 21
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}
