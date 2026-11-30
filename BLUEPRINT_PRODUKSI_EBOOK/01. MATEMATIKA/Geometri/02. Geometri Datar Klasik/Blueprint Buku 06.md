@@ -3,303 +3,81 @@
 <h2>Daftar Bab Buku 06</h2>
 
 <details>
-<summary><h2>Bab 1: Jenis segitiga</h2></summary>
+<summary><h2>Bab 1: Unsur lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari segitiga sama sisi sampai mengklasifikasi dari ukuran, dengan penekanan pada segitiga sama kaki.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pusat lingkaran sampai busur, dengan penekanan pada jari-jari.</p>
 
 <details>
-<summary><h3>A. Segitiga sama sisi</h3></summary>
+<summary><h3>A. Pusat lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Segitiga sama kaki</h3></summary>
+<summary><h3>B. Jari-jari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Segitiga sembarang</h3></summary>
+<summary><h3>C. Diameter</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Segitiga lancip, siku-siku, tumpul</h3></summary>
+<summary><h3>D. Tali busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengklasifikasi dari ukuran</h3></summary>
+<summary><h3>E. Busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Segitiga sama sisi pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Jumlah sudut segitiga</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah sudut 180 derajat sampai membuktikan lewat garis sejajar, dengan penekanan pada sudut luar segitiga.</p>
-
-<details>
-<summary><h3>A. Jumlah sudut 180 derajat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Sudut luar segitiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menghitung sudut yang hilang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa dengan pengukuran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membuktikan lewat garis sejajar</h3></summary>
+<summary><h3>F. penerapan Pusat lingkaran pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Ketidaksamaan segitiga</h2></summary>
+<summary><h2>Bab 2: Juring dan tembereng</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari syarat tiga sisi membentuk segitiga sampai menjelaskan mengapa gagal, dengan penekanan pada sisi terpanjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti juring sampai menyoroti unsur lingkaran, dengan penekanan pada arti tembereng.</p>
 
 <details>
-<summary><h3>A. Syarat tiga sisi membentuk segitiga</h3></summary>
+<summary><h3>A. Arti juring</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sisi terpanjang</h3></summary>
+<summary><h3>B. Arti tembereng</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Memeriksa syarat</h3></summary>
+<summary><h3>C. Menggambar lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyusun segitiga dari batang</h3></summary>
+<summary><h3>D. Memeriksa gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjelaskan mengapa gagal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Syarat tiga sisi membentuk segitiga pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Syarat tiga sisi membentuk segitiga</h3></summary>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Garis istimewa segitiga</h2></summary>
+<summary><h2>Bab 3: Keliling lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari garis berat sampai titik temu garis istimewa, dengan penekanan pada garis bagi.</p>
-
-<details>
-<summary><h3>A. Garis berat</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus keliling sampai menyoroti unsur lingkaran, dengan penekanan pada nilai pi.</p>
 
 <details>
-<summary><h3>B. Garis bagi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Garis tinggi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Garis sumbu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Titik temu garis istimewa</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Sifat segi empat</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari persegi dan persegi panjang sampai hubungan antar segi empat, dengan penekanan pada jajar genjang.</p>
-
-<details>
-<summary><h3>A. Persegi dan persegi panjang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Jajar genjang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Belah ketupat dan layang-layang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Trapesium</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Hubungan antar segi empat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Persegi dan persegi panjang pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Sudut pada segi banyak</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah sudut dalam sampai memeriksa dengan rumus, dengan penekanan pada sudut luar segi banyak.</p>
-
-<details>
-<summary><h3>A. Jumlah sudut dalam</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Sudut luar segi banyak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Segi banyak beraturan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung satu sudut</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan rumus</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Diagonal dan simetri</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari banyak diagonal sampai mengenali simetri pada motif, dengan penekanan pada sumbu simetri.</p>
-
-<details>
-<summary><h3>A. Banyak diagonal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Sumbu simetri</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Simetri putar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menggambar hasil pencerminan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Mengenali simetri pada motif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Banyak diagonal pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Banyak diagonal</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Unsur lingkaran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pusat dan jari-jari sampai garis singgung, dengan penekanan pada diameter.</p>
-
-<details>
-<summary><h3>A. Pusat dan jari-jari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Diameter</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Busur dan tali busur</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Juring dan tembereng</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Garis singgung</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Pusat dan jari-jari pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Keliling lingkaran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari hubungan keliling dan diameter sampai menaksir keliling benda, dengan penekanan pada nilai pi.</p>
-
-<details>
-<summary><h3>A. Hubungan keliling dan diameter</h3></summary>
+<summary><h3>A. Rumus keliling</h3></summary>
 
 </details>
 
@@ -309,350 +87,572 @@
 </details>
 
 <details>
-<summary><h3>C. Menghitung keliling</h3></summary>
+<summary><h3>C. Menggambar lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Keliling setengah lingkaran</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menaksir keliling benda</h3></summary>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
+<details>
+<summary><h3>F. penerapan Rumus keliling pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Rumus keliling</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Luas lingkaran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus luas sampai menyoroti unsur lingkaran, dengan penekanan pada menggambar lingkaran.</p>
+
+<details>
+<summary><h3>A. Rumus luas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menggambar lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Variasi soal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Sudut pusat</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti sudut pusat sampai latihan melukis busur, dengan penekanan pada menggambar lingkaran.</p>
+
+<details>
+<summary><h3>A. Arti sudut pusat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menggambar lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa gambar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyoroti unsur lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan melukis busur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Arti sudut pusat pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Sudut keliling</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti sudut keliling sampai menyoroti unsur lingkaran, dengan penekanan pada hubungan dengan pusat.</p>
+
+<details>
+<summary><h3>A. Arti sudut keliling</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Hubungan dengan pusat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menggambar lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Garis singgung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti garis singgung sampai menyoroti unsur lingkaran, dengan penekanan pada tegak lurus jari-jari.</p>
+
+<details>
+<summary><h3>A. Arti garis singgung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Tegak lurus jari-jari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menggambar lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa gambar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Arti garis singgung pada soal sehari-hari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Arti garis singgung</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Panjang garis singgung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus sampai latihan melukis busur, dengan penekanan pada menggambar lingkaran.</p>
+
+<details>
+<summary><h3>A. Rumus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menggambar lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyoroti unsur lingkaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan melukis busur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. penerapan Rumus pada soal sehari-hari</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Dua lingkaran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari bersinggungan sampai menyoroti unsur lingkaran, dengan penekanan pada berpotongan.</p>
+
+<details>
+<summary><h3>A. Bersinggungan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Berpotongan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Terpisah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa posisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
+
+</details>
+
 </details>
 
 <details>
-<summary><h2>Bab 10: Luas lingkaran</h2></summary>
+<summary><h2>Bab 10: Sabuk dan rantai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari luas dari jari-jari sampai memeriksa kewajaran hasil, dengan penekanan pada luas dari diameter.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari panjang sabuk sampai latihan melukis busur, dengan penekanan pada menggambar lingkaran.</p>
 
 <details>
-<summary><h3>A. Luas dari jari-jari</h3></summary>
+<summary><h3>A. Panjang sabuk</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Luas dari diameter</h3></summary>
+<summary><h3>B. Menggambar lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas setengah lingkaran</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas juring</h3></summary>
+<summary><h3>D. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa kewajaran hasil</h3></summary>
+<summary><h3>E. Latihan melukis busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Luas dari jari-jari pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Panjang sabuk pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Luas dari jari-jari</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Panjang sabuk</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Luas segitiga</h2></summary>
+<summary><h2>Bab 11: Luas juring</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari luas dari alas dan tinggi sampai memilih alas yang tepat, dengan penekanan pada alas yang berbeda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus sampai latihan melukis busur, dengan penekanan pada menggambar lingkaran.</p>
 
 <details>
-<summary><h3>A. Luas dari alas dan tinggi</h3></summary>
+<summary><h3>A. Rumus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Alas yang berbeda</h3></summary>
+<summary><h3>B. Menggambar lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Segitiga siku-siku</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas segitiga sembarang</h3></summary>
+<summary><h3>D. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memilih alas yang tepat</h3></summary>
+<summary><h3>E. Latihan melukis busur</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Luas segi empat</h2></summary>
+<summary><h2>Bab 12: Panjang busur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari luas persegi dan persegi panjang sampai luas layang-layang, dengan penekanan pada luas jajar genjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus sampai latihan melukis busur, dengan penekanan pada menggambar lingkaran.</p>
 
 <details>
-<summary><h3>A. Luas persegi dan persegi panjang</h3></summary>
+<summary><h3>A. Rumus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Luas jajar genjang</h3></summary>
+<summary><h3>B. Menggambar lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas trapesium</h3></summary>
+<summary><h3>C. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas belah ketupat</h3></summary>
+<summary><h3>D. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Luas layang-layang</h3></summary>
+<summary><h3>E. Latihan melukis busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Luas persegi dan persegi panjang pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Rumus pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Luas bangun gabungan</h2></summary>
+<summary><h2>Bab 13: Lingkaran dalam dan luar segitiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memecah menjadi bangun sederhana sampai menentukan bahan yang dibutuhkan, dengan penekanan pada menjumlah luas bagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti lingkaran dalam sampai menyoroti unsur lingkaran, dengan penekanan pada arti lingkaran luar.</p>
 
 <details>
-<summary><h3>A. Memecah menjadi bangun sederhana</h3></summary>
+<summary><h3>A. Arti lingkaran dalam</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menjumlah luas bagian</h3></summary>
+<summary><h3>B. Arti lingkaran luar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengurangkan bagian kosong</h3></summary>
+<summary><h3>C. Menggambar lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan taksiran</h3></summary>
+<summary><h3>D. Memeriksa gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menentukan bahan yang dibutuhkan</h3></summary>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Keliling bangun gabungan</h2></summary>
+<summary><h2>Bab 14: Kesalahan lazim lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari panjang batas luar sampai memeriksa hasil, dengan penekanan pada menghindari hitung ganda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari salah memakai diameter sampai menyoroti unsur lingkaran, dengan penekanan pada salah nilai pi.</p>
 
 <details>
-<summary><h3>A. Panjang batas luar</h3></summary>
+<summary><h3>A. Salah memakai diameter</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghindari hitung ganda</h3></summary>
+<summary><h3>B. Salah nilai pi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Bangun dengan sisi tersembunyi</h3></summary>
+<summary><h3>C. Cara memeriksa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai garis bantu</h3></summary>
+<summary><h3>D. Latihan melukis busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Panjang batas luar pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Salah memakai diameter pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Panjang batas luar</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Salah memakai diameter</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Kekongruenan</h2></summary>
+<summary><h2>Bab 15: Soal cerita lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari syarat sisi-sisi-sisi sampai mengenali dari gambar, dengan penekanan pada syarat sisi-sudut-sisi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun langkah sampai menyusun soal serupa, dengan penekanan pada memeriksa hasil.</p>
 
 <details>
-<summary><h3>A. Syarat sisi-sisi-sisi</h3></summary>
+<summary><h3>A. Menyusun langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Syarat sisi-sudut-sisi</h3></summary>
+<summary><h3>B. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Syarat sudut-sisi-sudut</h3></summary>
+<summary><h3>C. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai kongruen untuk membuktikan</h3></summary>
+<summary><h3>D. Variasi soal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengenali dari gambar</h3></summary>
+<summary><h3>E. Menyusun soal serupa</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Syarat sisi-sisi-sisi pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menyusun langkah pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Kesebangunan</h2></summary>
+<summary><h2>Bab 16: Proyek roda dan gir</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari perbandingan sisi sampai memeriksa hasil, dengan penekanan pada sudut yang sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur roda sampai menilai hasil, dengan penekanan pada menghitung putaran.</p>
 
 <details>
-<summary><h3>A. Perbandingan sisi</h3></summary>
+<summary><h3>A. Mengukur roda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sudut yang sama</h3></summary>
+<summary><h3>B. Menghitung putaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung panjang yang hilang</h3></summary>
+<summary><h3>C. Menyajikan hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Kesebangunan pada bayangan</h3></summary>
+<summary><h3>D. Memeriksa hitungan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Menilai hasil</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Teorema Pythagoras</h2></summary>
+<summary><h2>Bab 17: Taksiran luas dan keliling</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kuadrat sisi miring sampai penerapan pada jarak, dengan penekanan pada triple Pythagoras.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir sampai variasi, dengan penekanan pada memeriksa taksiran.</p>
 
 <details>
-<summary><h3>A. Kuadrat sisi miring</h3></summary>
+<summary><h3>A. Menaksir</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Triple Pythagoras</h3></summary>
+<summary><h3>B. Memeriksa taksiran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung sisi yang hilang</h3></summary>
+<summary><h3>C. Menyoroti unsur lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Kebalikan teorema</h3></summary>
+<summary><h3>D. Latihan melukis busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada jarak</h3></summary>
+<summary><h3>E. Variasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Kuadrat sisi miring pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Menaksir pada soal sehari-hari</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Penerapan geometri datar</h2></summary>
+<summary><h2>Bab 18: Menguji lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung bahan bangunan sampai menulis kesimpulan jawaban, dengan penekanan pada menaksir luas tanah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal cepat sampai menjelaskan alasan, dengan penekanan pada soal campuran.</p>
 
 <details>
-<summary><h3>A. Menghitung bahan bangunan</h3></summary>
+<summary><h3>A. Soal cepat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menaksir luas tanah</h3></summary>
+<summary><h3>B. Soal campuran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menentukan panjang pagar</h3></summary>
+<summary><h3>C. Soal cerita</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Soal denah</h3></summary>
+<summary><h3>D. Memeriksa jawaban</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis kesimpulan jawaban</h3></summary>
+<summary><h3>E. Menjelaskan alasan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menghitung bahan bangunan pada soal sehari-hari</h3></summary>
+<summary><h3>F. penerapan Soal cepat pada soal sehari-hari</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menghitung bahan bangunan</h3></summary>
+<summary><h3>G. pemeriksaan hasil pekerjaan tentang Soal cepat</h3></summary>
 
 </details>
 
