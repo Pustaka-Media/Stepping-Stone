@@ -76,4 +76,10 @@
 
 <h2>Larangan</h2>
 
-<!-- Sengaja dikosongkan. Diisi pada ronde berikutnya sesuai perintah Operator. -->
+<ol>
+  <li><strong>Tumpang tindih.</strong> Isi satu subbab tidak boleh mengulang isi subbab, bab, atau buku lain. Setiap subbab wajib menyebut batas cakupannya, dan hal yang sudah dibahas di tempat lain diserahkan ke tempat itu — bukan dibahas ulang dengan kalimat berbeda.</li>
+  <li><strong>Duplikat.</strong> Satu gagasan, satu rumus, satu contoh, atau satu sumber tidak boleh muncul dua kali dengan kalimat berbeda. Larangan ini berlaku di dalam satu berkas, antar-berkas dalam satu rumpun, dan antar-rumpun dalam satu cabang.</li>
+  <li><strong>Generik.</strong> Kalimat yang tetap benar bila nama topiknya ditukar dengan topik lain adalah kalimat terlarang. Ciri penerapnya: tidak ada angka, tidak ada nama, tidak ada langkah kerja, dan tidak ada sumber yang disebut.</li>
+</ol>
+
+<p>Ketiga larangan ini diuji mesin, bukan dinilai perasaan: <strong>tumpang tindih</strong> lewat kemiripan himpunan sumber antar-buku (ambang 0,30) dan kemiripan teks antar-Brief (ambang 0,20 di dalam buku, 0,15 antar-buku); <strong>duplikat</strong> lewat kunci unik DOI → ISBN → sidik judul+tahun+penulis dan lewat pemeriksaan judul buku ganda seluruh repositori; <strong>generik</strong> lewat daftar frasa terlarang dan syarat setiap Brief menyebut sumbernya. Ambang dan daftar frasanya disimpan di <code>SUMBER_MATERI/00_registry/gerbang_kualitas.json</code> agar hanya ada satu sumber kebenaran.</p>
