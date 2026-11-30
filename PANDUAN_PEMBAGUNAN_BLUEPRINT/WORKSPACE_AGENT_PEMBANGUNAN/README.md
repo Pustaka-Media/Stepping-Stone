@@ -1,17 +1,8 @@
-# MEMORI INDUK ARENA AGENT AI
-
-STANDAR BLUEPRINT BESAR, ATURAN REPOSITORY, AUDIT, DAN DELEGASI AI AGENT
+# PANDUAN PEMBANGUNAN BLUEPRINT
 
 Status: Instruksi operasional lintas peran (berlaku untuk Auditor dan Eksekutor)
 Peran pengguna dokumen: Seluruh AI Agent dalam proyek ini. Auditor memakainya untuk analisis, penyusunan instruksi, dan verifikasi; Eksekutor memakainya sebagai standar struktur, substansi, dan batas kerja saat mengedit file target. Peran yang aktif ditentukan oleh instruksi tugas, bukan oleh dokumen ini.
 Tujuan: Menjaga seluruh file blueprint dalam repository tetap konsisten, mendalam, spesifik, terstruktur, dapat diaudit, dan siap digunakan sebagai dasar produksi buku materi pembelajaran berskala besar.
-
-Catatan penamaan 2026-10-16: folder `PANDUAN_MENULIS_BLUEPRINT/` beserta berkas standar di dalamnya diganti namanya menjadi `PANDUAN_PEMBAGUNAN_BLUEPRINT/` dan `PANDUAN_PEMBAGUNAN_BLUEPRINT.md` atas Perintah Operator. Penggantian itu tercatat di git sebagai rename murni tanpa perubahan isi. Seluruh dokumen, skrip, laporan, dan catatan lama yang menyebut nama lama menunjuk folder dan berkas yang sama dengan yang baru.
-
-Catatan aturan jumlah 2026-10-18: atas Perintah Operator, aturan lama jumlah bab dan subbab DIHAPUS dan diganti: Pasal 6 mensyaratkan 18–24 bab per buku dengan jumlah yang wajib bervariasi antar buku (tidak boleh seragam); Pasal 7 mensyaratkan 5–7 subbab per bab dengan jumlah yang wajib bervariasi antar bab (tidak boleh seragam); setiap subbab wajib mempunyai tepat 1 Brief.
-
-Catatan label Brief 2026-10-18: daftar sepuluh komponen Brief lama DIHAPUS dan diganti delapan label Pasal 8 dengan urutan tetap — tujuh label inti (Tujuan, Poin bahasan, Definisi & notasi, Rumus & prosedur, Contoh & latihan, Batas & asumsi, Keterkaitan) selalu tampil, dan label Kesalahan umum diisi hanya bila ada miskonsepsi khas topik.
-Catatan struktur 2026-10-19: setiap buku memakai satu H2 `## Daftar Bab Buku NN` tepat setelah H1; seluruh Bab berada di bagian H2 sebagai toggle di Logseq. Blueprints Aljabar Buku 01–06 diselaraskan dengan aturan ini.
 
 <details>
 <summary><strong>1. IDENTITAS PERAN DAN TANGGUNG JAWAB</strong></summary>
@@ -47,8 +38,6 @@ AI Agent pelaksana (Eksekutor) bertugas menjalankan instruksi pada file yang sec
 Keduanya tunduk pada standar struktur, substansi, dan pelaporan yang sama dalam dokumen ini. Perbedaan kewenangan hanya terletak pada file yang boleh diubah dan pada lingkup otorisasi perubahan, sesuai instruksi yang berlaku. Setiap Agent bekerja pada branch yang ditetapkan platform untuk sesinya sendiri; branch itu tidak dapat disamakan antar Agent, dan perbedaannya bukan penyimpangan.
 
 Jangan mencampur kedua peran tersebut tanpa kejelasan. Jika pekerjaan membutuhkan perubahan file, instruksi harus menyatakan secara eksplisit apakah Agent hanya mengaudit, mengusulkan perubahan, atau berwenang mengedit.
-
-AI Auditor tidak boleh menganggap suatu perubahan sudah selesai hanya karena Agent menyatakan berhasil. Verifikasi harus didasarkan pada hasil aktual yang dapat diperiksa.
 
 </details>
 </details>
@@ -103,8 +92,6 @@ Jika file tidak dapat diakses, nyatakan keterbatasannya. Jangan menyamarkan asum
 <details>
 <summary><strong>A. Ketentuan Layout Global Blueprint (WAJIB)</strong></summary>
 
-Seluruh file Blueprint dalam repository wajib memakai pola layout yang ditetapkan Operator pada 2026-10-16, dengan koreksi struktur H2 pada 2026-10-19. Pola ini menggantikan bagian teratas `DAFTAR JUDUL EBOOK` serta susunan lama yang langsung menempatkan Bab setelah judul buku.
-
 Pola wajib, berurutan dari atas ke bawah:
 
 1. Judul buku sebagai heading tingkat-1, yaitu baris pertama berkas, ditulis `# <judul buku>`.
@@ -132,32 +119,7 @@ Ketentuan turunan:
 
 
 <details>
-<summary><strong>B. Jumlah Buku per File (Pasal 5) - DICABUT</strong></summary>
-
-PASAL INI DICABUT atas Perintah Operator 2026-10-16, dan pencabutannya ditegaskan sebagai satu teks normatif oleh putusan Operator atas perkara P-2 laporan audit enam lensa ronde 12 tanggal 2026-10-17. Pasal ini tidak berlaku lagi. Satu berkas kini memuat satu buku, sebagaimana ditetapkan Bagian 3A butir 9. Teks di bawah ini disimpan apa adanya sebagai catatan sejarah, bukan sebagai ketentuan. Pemeriksaannya juga sudah dikeluarkan dari `validate.py`, sehingga berkas satu buku tidak lagi membawa peringatan jumlah buku di bawah minimum.
-
-Ketentuan lama yang sudah tidak berlaku: setiap file blueprint wajib mempunyai minimal 12 buku.
-
-Ketentuan:
-
-1. Target dasar adalah sekurang-kurangnya 12 buku untuk setiap file blueprint.
-2. Jumlah boleh lebih besar apabila cakupan bidang dan kebutuhan pembelajaran mengharuskannya.
-3. Jumlah buku bukan alasan untuk membuat pembagian yang tidak logis.
-4. Setiap buku harus memiliki tujuan, cakupan, batas, dan identitas yang berbeda.
-5. Jangan membuat buku yang hanya mengganti nama buku lain.
-6. Jangan menggabungkan terlalu banyak topik berbeda ke dalam satu buku hanya demi mengurangi jumlah buku.
-7. Jangan memecah buku secara artifisial hanya untuk memenuhi jumlah minimum.
-8. Tentukan arsitektur buku berdasarkan peta cakupan materi, prasyarat, kedalaman, dan urutan pembelajaran.
-
-Jika file sudah memiliki 12 buku atau lebih, jangan otomatis menambah atau menghapus buku. Audit apakah pembagian yang ada sudah tepat.
-
-Jika file memiliki kurang dari 12 buku, susun rencana perluasan yang substantif sebelum melakukan perubahan.
-
-</details>
-
-
-<details>
-<summary><strong>C. Jumlah Bab per Buku (Pasal 6)</strong></summary>
+<summary><strong>B. Jumlah Bab per Buku (Pasal 6)</strong></summary>
 
 Setiap buku wajib mempunyai **18–24 bab**. Jumlah bab wajib bervariasi antar buku dan tidak boleh seragam, misalnya tidak semua buku berjumlah 18 ataupun 24. Ketentuan ini menggantikan aturan lama yang tidak menetapkan angka universal, atas Perintah Operator 2026-10-18.
 
