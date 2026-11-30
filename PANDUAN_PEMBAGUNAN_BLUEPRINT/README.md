@@ -16,7 +16,14 @@
 
 <h2>Aturan</h2>
 
-<!-- Sengaja dikosongkan. Diisi pada ronde berikutnya sesuai perintah Operator. -->
+<ol>
+  <li>Setiap 1 Blueprint wajib mencapai <strong>18–24 bab</strong>.</li>
+  <li>Setiap bab wajib punya <strong>5–7 subbab</strong>.</li>
+  <li>Setiap subbab wajib punya <strong>1 Brief berisi 8 label</strong>, di antaranya <strong>Batas Cakupan</strong>, dan seterusnya.</li>
+  <li>Setiap bab dan setiap subbab wajib ditampilkan dalam <em>toggle</em> — dibungkus <code>&lt;details&gt;</code> dengan judul pada <code>&lt;summary&gt;</code>.</li>
+  <li>Wajib memakai tulisan <em>markup</em> HTML, walaupun ekstensi berkasnya Markdown (<code>.md</code>).</li>
+  <li>Jenjang judul: <strong>Bab = H2</strong> (<code>&lt;h2&gt;</code>), <strong>Subbab = H3</strong> (<code>&lt;h3&gt;</code>), <strong>Label Brief = H4</strong> (<code>&lt;h4&gt;</code>).</li>
+</ol>
 
 <h2>Larangan</h2>
 
