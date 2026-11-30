@@ -655,8 +655,10 @@ def cek_kemiripan_dalam_buku(subbab: list, rules: dict, err, warn):
 
 
 def cek_kemiripan_antar_buku(teks: str, path: Path, h, rules: dict, err, warn):
-    """Larangan 'Tumpang tindih': kemiripan berkas dengan buku serumpun."""
-    if h.jumlah_brief == 0:
+    """Larangan 'Tumpang tindih': kemiripan berkas dengan buku serumpun.
+    Dijalankan juga pada kerangka tanpa Brief — dua kerangka yang sama persis
+    tetap duplikat, dan itulah yang harus terlihat lebih awal."""
+    if h.jumlah_bab == 0:
         return
     ambang = float(rules.get("ambang_kemiripan_antar_buku", 0.15))
     n = int(rules.get("panjang_shingle", 5))

@@ -1,0 +1,207 @@
+{
+ "schema_version": "1.0.0",
+ "dibuat": "2026-11-30",
+ "maksud": "Peta kurikulum Geometri (7 rumpun, 30 buku) untuk membangun kerangka blueprint.",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "04. Geometri",
+ "rumpun": {
+  "01. Fondasi & Aksioma": {
+   "buku": [
+    "Titik, Garis, dan Bidang",
+    "Sudut dan Hubungannya",
+    "Aksioma dan Penalaran Geometri"
+   ],
+   "bab": [
+    ["benda geometri paling dasar", ["titik sebagai posisi", "garis sebagai himpunan titik", "bidang dan perluasannya", "menamai titik, garis, dan bidang", "benda nyata dan model geometri"]],
+    ["kedudukan titik dan garis", ["titik pada garis", "titik di luar garis", "dua garis berpotongan", "garis sejajar", "garis berimpit"]],
+    ["ruas garis dan sinar garis", ["panjang ruas garis", "sinar garis dan arahnya", "sifat antara tiga titik", "membandingkan ruas garis", "menjumlah ruas garis"]],
+    ["sudut dan ukurannya", ["kaki sudut dan titik sudut", "satuan derajat", "mengukur sudut", "menggambar sudut", "menaksir besar sudut"]],
+    ["jenis sudut", ["sudut lancip", "sudut siku-siku", "sudut tumpul", "sudut lurus dan refleks", "mengenali dari gambar"]],
+    ["hubungan antar sudut", ["sudut berpelurus", "sudut berpenyiku", "sudut bertolak belakang", "sudut sehadap pada dua garis sejajar", "menghitung sudut yang belum diketahui"]],
+    ["sudut pada dua garis sejajar", ["sudut dalam berseberangan", "sudut luar berseberangan", "sudut dalam sepihak", "memakai sifat untuk menghitung", "memeriksa dengan gambar"]],
+    ["aksioma dan postulat", ["arti aksioma", "aksioma keunikan garis", "postulat kesejajaran", "membedakan aksioma dan teorema", "mengapa aksioma tidak dibuktikan"]],
+    ["definisi dalam geometri", ["definisi yang baik", "definisi berputar", "definisi segitiga dan segi banyak", "memakai definisi dalam bukti", "menyusun definisi sendiri"]],
+    ["teorema dan pembuktian", ["arti teorema", "hipotesis dan kesimpulan", "bukti langsung", "bukti dengan kontraposisi", "menulis bukti runtut"]],
+    ["kesebangunan dan kekongruenan konsep", ["arti kongruen", "arti sebangun", "syarat cukup", "membedakan keduanya", "memakai pada bangun sederhana"]],
+    ["konstruksi dengan jangka dan penggaris", ["menyalin ruas garis", "menyalin sudut", "membagi sudut sama besar", "menggambar garis tegak lurus", "memeriksa hasil konstruksi"]],
+    ["sistem koordinat awal", ["sumbu mendatar dan tegak", "menulis pasangan koordinat", "menempatkan titik", "kuadran", "membaca posisi pada denah"]],
+    ["jarak dan satuan panjang geometri", ["jarak dua titik pada garis", "satuan panjang", "mengubah satuan panjang", "ketelitian pengukuran", "kesalahan menggambar"]],
+    ["bangun datar dan sifatnya", ["segitiga dan jenisnya", "segi empat dan jenisnya", "segi banyak beraturan", "lingkaran dan bagiannya", "mengklasifikasi bangun"]],
+    ["bangun ruang dan sifatnya", ["kubus dan balok", "prisma dan limas", "tabung dan kerucut", "bola", "menghitung sisi, rusuk, dan titik sudut"]],
+    ["pengenalan luas dan keliling", ["keliling sebagai panjang batas", "luas sebagai banyak satuan persegi", "satuan luas", "membandingkan luas", "menaksir luas bentuk tak beraturan"]],
+    ["penalaran geometri sehari-hari", ["membaca gambar denah", "menentukan arah", "mengenali bentuk pada benda", "menjelaskan alasan jawaban", "menyusun soal geometri sederhana"]]
+   ]
+  },
+  "02. Geometri Datar Klasik": {
+   "buku": [
+    "Segitiga dan Sifatnya",
+    "Segi Empat dan Segi Banyak",
+    "Lingkaran dan Bagiannya",
+    "Luas dan Keliling Bangun Datar",
+    "Kesebangunan dan Kekongruenan",
+    "Teorema Pythagoras"
+   ],
+   "bab": [
+    ["jenis segitiga", ["segitiga sama sisi", "segitiga sama kaki", "segitiga sembarang", "segitiga lancip, siku-siku, tumpul", "mengklasifikasi dari ukuran"]],
+    ["jumlah sudut segitiga", ["jumlah sudut 180 derajat", "sudut luar segitiga", "menghitung sudut yang hilang", "memeriksa dengan pengukuran", "membuktikan lewat garis sejajar"]],
+    ["ketidaksamaan segitiga", ["syarat tiga sisi membentuk segitiga", "sisi terpanjang", "memeriksa syarat", "menyusun segitiga dari batang", "menjelaskan mengapa gagal"]],
+    ["garis istimewa segitiga", ["garis berat", "garis bagi", "garis tinggi", "garis sumbu", "titik temu garis istimewa"]],
+    ["sifat segi empat", ["persegi dan persegi panjang", "jajar genjang", "belah ketupat dan layang-layang", "trapesium", "hubungan antar segi empat"]],
+    ["sudut pada segi banyak", ["jumlah sudut dalam", "sudut luar segi banyak", "segi banyak beraturan", "menghitung satu sudut", "memeriksa dengan rumus"]],
+    ["diagonal dan simetri", ["banyak diagonal", "sumbu simetri", "simetri putar", "menggambar hasil pencerminan", "mengenali simetri pada motif"]],
+    ["unsur lingkaran", ["pusat dan jari-jari", "diameter", "busur dan tali busur", "juring dan tembereng", "garis singgung"]],
+    ["keliling lingkaran", ["hubungan keliling dan diameter", "nilai pi", "menghitung keliling", "keliling setengah lingkaran", "menaksir keliling benda"]],
+    ["luas lingkaran", ["luas dari jari-jari", "luas dari diameter", "luas setengah lingkaran", "luas juring", "memeriksa kewajaran hasil"]],
+    ["luas segitiga", ["luas dari alas dan tinggi", "alas yang berbeda", "segitiga siku-siku", "luas segitiga sembarang", "memilih alas yang tepat"]],
+    ["luas segi empat", ["luas persegi dan persegi panjang", "luas jajar genjang", "luas trapesium", "luas belah ketupat", "luas layang-layang"]],
+    ["luas bangun gabungan", ["memecah menjadi bangun sederhana", "menjumlah luas bagian", "mengurangkan bagian kosong", "memeriksa dengan taksiran", "menentukan bahan yang dibutuhkan"]],
+    ["keliling bangun gabungan", ["panjang batas luar", "menghindari hitung ganda", "bangun dengan sisi tersembunyi", "memakai garis bantu", "memeriksa hasil"]],
+    ["kekongruenan", ["syarat sisi-sisi-sisi", "syarat sisi-sudut-sisi", "syarat sudut-sisi-sudut", "memakai kongruen untuk membuktikan", "mengenali dari gambar"]],
+    ["kesebangunan", ["perbandingan sisi", "sudut yang sama", "menghitung panjang yang hilang", "kesebangunan pada bayangan", "memeriksa hasil"]],
+    ["teorema Pythagoras", ["kuadrat sisi miring", "triple Pythagoras", "menghitung sisi yang hilang", "kebalikan teorema", "penerapan pada jarak"]],
+    ["penerapan geometri datar", ["menghitung bahan bangunan", "menaksir luas tanah", "menentukan panjang pagar", "soal denah", "menulis kesimpulan jawaban"]]
+   ]
+  },
+  "03. Geometri Analitik": {
+   "buku": [
+    "Titik dan Garis pada Bidang Koordinat",
+    "Persamaan Garis Lurus",
+    "Lingkaran pada Bidang Koordinat",
+    "Irisan Kerucut"
+   ],
+   "bab": [
+    ["sistem koordinat kartesius", ["sumbu x dan y", "kuadran", "menempatkan titik", "jarak mendatar dan tegak", "membaca grafik"]],
+    ["jarak dua titik", ["rumus jarak", "jarak pada sumbu yang sama", "jarak dengan Pythagoras", "memeriksa dengan gambar", "jarak pada denah"]],
+    ["titik tengah", ["rumus titik tengah", "titik tengah dari gambar", "membagi ruas dengan perbandingan", "memeriksa hasil", "penerapan pada peta"]],
+    ["kemiringan garis", ["kemiringan dari dua titik", "kemiringan positif dan negatif", "garis mendatar dan tegak", "kemiringan sebagai laju", "membaca kemiringan dari grafik"]],
+    ["persamaan garis", ["bentuk y sama dengan mx tambah c", "menentukan dari grafik", "menentukan dari dua titik", "menentukan dari satu titik dan kemiringan", "menulis persamaan rapi"]],
+    ["garis sejajar dan tegak lurus", ["kemiringan garis sejajar", "kemiringan garis tegak lurus", "mencari persamaan garis sejajar", "mencari persamaan garis tegak lurus", "memeriksa dengan gambar"]],
+    ["titik potong dua garis", ["membaca titik potong dari grafik", "menyelesaikan dengan substitusi", "menyelesaikan dengan eliminasi", "menafsirkan arti titik potong", "memeriksa hasil"]],
+    ["pertidaksamaan pada bidang", ["setengah bidang", "menggambar garis batas", "menentukan daerah penyelesaian", "menguji titik uji", "penerapan pada batasan produksi"]],
+    ["lingkaran dan persamaannya", ["pusat dan jari-jari", "persamaan lingkaran", "menentukan pusat dari persamaan", "memeriksa titik pada lingkaran", "menggambar lingkaran"]],
+    ["garis singgung lingkaran", ["garis singgung di satu titik", "tegak lurus jari-jari", "panjang garis singgung", "garis singgung dari titik luar", "penerapan pada roda"]],
+    ["konsep irisan kerucut", ["kerucut dan bidang pemotong", "jenis irisan yang muncul", "mengenali dari gambar", "membedakan parabola, elips, hiperbola", "contoh pada benda nyata"]],
+    ["parabola", ["bentuk persamaan", "titik puncak", "sumbu simetri", "menggambar grafik", "penerapan pada lintasan"]],
+    ["elips", ["pusat dan sumbu", "persamaan sederhana", "menggambar elips", "panjang sumbu mayor", "penerapan pada orbit"]],
+    ["hiperbola", ["bentuk persamaan", "asimtot", "menggambar grafik", "membedakan dari elips", "penerapan pada navigasi"]],
+    ["transformasi pada bidang koordinat", ["translasi titik", "pencerminan terhadap sumbu", "rotasi terhadap titik asal", "dilatasi", "menulis hasil transformasi"]],
+    ["luas bangun lewat koordinat", ["luas dengan rumus shoelace", "memecah menjadi segitiga", "memeriksa dengan gambar", "luas setelah transformasi", "penerapan pada peta"]],
+    ["jarak titik ke garis", ["garis mendatar dan tegak", "rumus jarak", "jarak sebagai tinggi", "memeriksa dengan gambar", "penerapan pada toleransi"]],
+    ["pemodelan dengan koordinat", ["menerjemahkan situasi ke koordinat", "memilih sumbu yang tepat", "menafsirkan hasil", "memeriksa kewajaran", "menyajikan kesimpulan"]]
+   ]
+  },
+  "04. Geometri Ruang": {
+   "buku": [
+    "Bangun Ruang Sisi Datar",
+    "Bangun Ruang Sisi Lengkung",
+    "Luas Permukaan dan Volume",
+    "Kedudukan dalam Ruang"
+   ],
+   "bab": [
+    ["unsur bangun ruang", ["sisi", "rusuk", "titik sudut", "diagonal sisi", "diagonal ruang"]],
+    ["kubus", ["sifat kubus", "jaring-jaring kubus", "luas permukaan", "volume", "diagonal ruang"]],
+    ["balok", ["sifat balok", "jaring-jaring balok", "luas permukaan", "volume", "membandingkan dengan kubus"]],
+    ["prisma", ["prisma segitiga", "prisma segi banyak", "jaring-jaring prisma", "luas permukaan", "volume prisma"]],
+    ["limas", ["limas segitiga", "limas segi empat", "jaring-jaring limas", "luas permukaan limas", "volume limas"]],
+    ["tabung", ["sifat tabung", "jaring-jaring tabung", "luas selimut", "luas permukaan", "volume tabung"]],
+    ["kerucut", ["sifat kerucut", "garis pelukis", "luas selimut", "luas permukaan", "volume kerucut"]],
+    ["bola", ["sifat bola", "luas permukaan bola", "volume bola", "membandingkan dengan tabung", "penerapan pada benda"]],
+    ["hubungan volume bangun", ["volume prisma dan limas", "volume tabung dan kerucut", "volume bola dan tabung", "memeriksa perbandingan", "menjelaskan dengan model"]],
+    ["luas permukaan gabungan", ["menjumlah luas bagian luar", "mengurangi bagian berimpit", "bangun gabungan sederhana", "memilih bagian yang terlihat", "memeriksa hasil"]],
+    ["volume gabungan", ["menjumlah volume bagian", "mengurangi rongga", "bangun berongga", "memakai satuan liter", "memeriksa kewajaran"]],
+    ["kedudukan titik, garis, bidang", ["titik pada bidang", "garis sejajar bidang", "garis menembus bidang", "dua bidang sejajar", "dua bidang ber potongan"]],
+    ["sudut dalam ruang", ["sudut antara dua garis", "sudut antara garis dan bidang", "sudut antara dua bidang", "menggambar proyeksi", "menghitung dengan trigonometri sederhana"]],
+    ["jarak dalam ruang", ["jarak titik ke titik", "jarak titik ke garis", "jarak titik ke bidang", "jarak dua garis sejajar", "memakai bantuan segitiga"]],
+    ["irisan bidang pada bangun", ["irisan pada kubus", "irisan pada limas", "bentuk irisan", "menggambar irisan", "memeriksa dengan model"]],
+    ["jaring-jaring dan pembuatan model", ["memilih jaring-jaring benar", "membuat model kertas", "menghitung bahan", "memeriksa lipatan", "menilai kesesuaian model"]],
+    ["skala dan model tiga dimensi", ["skala panjang", "skala luas", "skala volume", "menghitung ukuran model", "memeriksa kesebangunan model"]],
+    ["penerapan geometri ruang", ["volume wadah air", "bahan kemasan", "daya tampung ruangan", "menaksir kebutuhan cat", "menulis kesimpulan"]]
+   ]
+  },
+  "05. Transformasi, Inversi & Proyeksi": {
+   "buku": [
+    "Translasi dan Rotasi",
+    "Refleksi dan Simetri",
+    "Dilatasi dan Kesebangunan",
+    "Inversi dan Proyeksi"
+   ],
+   "bab": [
+    ["arti transformasi", ["memindahkan seluruh titik", "bangun asal dan bayangan", "sifat yang tetap", "menuliskan hasil transformasi", "mengenali transformasi dari gambar"]],
+    ["translasi", ["vektor geser", "translasi titik", "translasi bangun", "sifat translasi", "penerapan pada pola"]],
+    ["rotasi", ["pusat rotasi", "besar sudut putar", "arah putar", "rotasi titik", "rotasi bangun dan koordinatnya"]],
+    ["komposisi transformasi", ["dua translasi berurutan", "translasi lalu rotasi", "urutan mempengaruhi hasil", "menulis hasil akhir", "memeriksa dengan gambar"]],
+    ["refleksi", ["pencerminan terhadap sumbu x", "terhadap sumbu y", "terhadap garis y sama dengan x", "terhadap garis mendatar", "menentukan bayangan titik"]],
+    ["sifat refleksi", ["jarak tetap ke cermin", "bangun bayangan kongruen", "orientasi berubah", "sumbu simetri", "memeriksa dengan lipatan"]],
+    ["simetri bangun", ["sumbu simetri segitiga", "sumbu simetri segi banyak", "simetri putar", "pola simetri pada motif", "menentukan banyak sumbu"]],
+    ["dilatasi", ["faktor skala", "pusat dilatasi", "dilatasi titik", "dilatasi bangun", "pengaruh faktor skala pada luas"]],
+    ["kesebangunan melalui dilatasi", ["bangun sebangun", "perbandingan sisi", "menghitung panjang bayangan", "penerapan pada foto dan peta", "memeriksa hasil"]],
+    ["transformasi pada koordinat", ["matriks transformasi sederhana", "menghitung bayangan titik", "komposisi sebagai perkalian", "memeriksa dengan gambar", "menentukan jenis transformasi"]],
+    ["inversi lingkaran", ["arti inversi", "titik di dalam dan di luar", "sifat jarak terbalik", "bayangan garis dan lingkaran", "menggambar hasil inversi"]],
+    ["proyeksi orthogonal", ["proyeksi titik pada garis", "proyeksi pada bidang", "panjang proyeksi", "menggambar proyeksi", "memakai pada jarak"]],
+    ["proyeksi dan bayangan", ["bayangan oleh cahaya", "panjang bayangan", "kesebangunan segitiga bayangan", "menaksir tinggi benda", "memeriksa hasil"]],
+    ["perspektif dan gambar ruang", ["titik hilang", "garis mendatar", "menggambar kubus perspektif", "kesan kedalaman", "memeriksa kewajaran gambar"]],
+    ["transformasi pada pola dan seni", ["motif berulang", "pencerminan pada batik", "rotasi pada ornamen", "dilatasi pada logo", "menyusun motif sendiri"]],
+    ["invarian transformasi", ["panjang yang tetap", "sudut yang tetap", "luas yang berubah", "orientasi", "menentukan invarian"]],
+    ["masalah transformasi", ["mencari transformasi dari dua bangun", "menentukan pusat rotasi", "menentukan sumbu refleksi", "memeriksa dengan titik uji", "menjelaskan langkah"]],
+    ["penerapan transformasi", ["animasi sederhana", "desain pola lantai", "peta dan navigasi", "pencerminan pada cermin", "menulis kesimpulan"]]
+   ]
+  },
+  "06. Geometri Modern": {
+   "buku": [
+    "Geometri Non-Euclid Pengenalan",
+    "Geometri Projektif",
+    "Geometri Fraktal dan Topologi Awal",
+    "Geometri Transformasi Lanjut",
+    "Geometri Komputasi"
+   ],
+   "bab": [
+    ["mengapa geometri berkembang", ["aksioma kesejajaran Euclid", "usaha membuktikan postulat", "lahirnya geometri lain", "model sebagai pembuktian konsistensi", "membandingkan dua geometri"]],
+    ["geometri bola", ["garis besar sebagai garis lurus", "segitiga pada bola", "jumlah sudut lebih dari 180", "jarak terpendek pada bola", "penerapan pada navigasi"]],
+    ["geometri hiperbolik", ["model cakram", "garis melalui dua titik", "segitiga dengan sudut kecil", "banyak garis sejajar", "membandingkan dengan Euclid"]],
+    ["geometri eliptik", ["permukaan tertutup", "garis bertemu kembali", "sifat sudut", "penerapan pada globe", "memeriksa konsistensi"]],
+    ["konsep geometri projektif", ["titik di tak hingga", "garis di tak hingga", "pengertian insidensi", "mengapa perspektif butuh ini", "contoh pada gambar"]],
+    ["teorema dasar projektif", ["teorema Desargues", "teorema Pappus", "dualitas titik dan garis", "memakai dualitas", "memeriksa pada gambar"]],
+    ["koordinat homogen", ["menulis titik dengan tiga angka", "titik di tak hingga", "transformasi projektif", "menghitung bayangan", "menafsirkan hasil"]],
+    ["pengenalan fraktal", ["sifat serupa diri", "segitiga Sierpinski", "kurva Koch", "dimensi bukan bilangan bulat", "menggambar iterasi sederhana"]],
+    ["pengenalan topologi", ["bentuk yang boleh berubah", "sifat yang tetap", "permukaan dan lubang", "orientasi permukaan", "mengklasifikasi bentuk sederhana"]],
+    ["graf dan jaringan", ["titik dan sisi", "jalur dan siklus", "jembatan Königsberg", "graf pada peta jalan", "memeriksa keterhubungan"]],
+    ["transformasi lanjut", ["transformasi affine", "matriks dan determinan", "pengaruh pada luas", "komposisi transformasi", "memeriksa invarian"]],
+    ["geometri komputasi dasar", ["titik dan vektor dalam program", "perkalian silang untuk orientasi", "menentukan sisi suatu titik", "menghitung luas poligon", "memeriksa dengan gambar"]],
+    ["convex hull sederhana", ["arti selubung cembung", "memilih titik terluar", "algoritma sederhana", "menghitung keliling selubung", "memeriksa hasil"]],
+    ["triangulasi", ["memecah poligon menjadi segitiga", "jumlah segitiga", "menghitung luas lewat triangulasi", "memilih diagonal", "memeriksa hasil"]],
+    ["kurva dan parametrisasi", ["kurva sebagai lintasan titik", "persamaan parametrik garis", "lingkaran parametrik", "menggambar kurva", "menghitung panjang sederhana"]],
+    ["geometri pada grafika komputer", ["koordinat layar", "transformasi objek", "pencahayaan sederhana", "proyeksi kamera", "memeriksa hasil render"]],
+    ["masalah geometri modern", ["memilih model geometri", "menghitung jarak pada permukaan", "membandingkan hasil dua model", "menjelaskan asumsi", "menulis kesimpulan"]],
+    ["menyusun proyek geometri", ["memilih topik", "mengumpulkan gambar dan data", "menghitung dengan alat bantu", "menyajikan hasil", "menilai kekurangan proyek"]]
+   ]
+  },
+  "07. Terapan & Olimpiade": {
+   "buku": [
+    "Geometri dalam Kehidupan",
+    "Soal Olimpiade Geometri",
+    "Geometri dan Seni Bangunan",
+    "Geometri dan Pengukuran Lapangan"
+   ],
+   "bab": [
+    ["geometri pada bangunan", ["bentuk atap", "rangka segitiga yang kaku", "sudut pada rangka", "menghitung bahan", "memeriksa kemiringan"]],
+    ["geometri pada kemasan", ["jaring-jaring kemasan", "efisiensi bahan", "volume isi", "bentuk yang mudah disusun", "membandingkan dua kemasan"]],
+    ["geometri pada transportasi", ["jarak tempuh", "radius putar", "kemiringan jalan", "menaksir bahan bakar", "memeriksa kewajaran"]],
+    ["geometri pada alam", ["pola sarang lebah", "susunan daun", "bentuk kristal", "simetri pada makhluk hidup", "menjelaskan manfaat bentuk"]],
+    ["geometri pada peta dan navigasi", ["skala peta", "jarak lurus dan jarak jalan", "arah mata angin", "menghitung waktu tempuh", "memeriksa hasil"]],
+    ["soal olimpiade sudut", ["mencari sudut tersembunyi", "memakai garis bantu", "sudut pada segi banyak", "menyusun langkah", "memeriksa jawaban"]],
+    ["soal olimpiade luas", ["luas bangun tak beraturan", "memecah dan menggeser bagian", "luas dengan perbandingan", "memakai kesebangunan", "memeriksa hasil"]],
+    ["soal olimpiade kesebangunan", ["perbandingan sisi", "mencari panjang yang hilang", "garis sejajar dalam segitiga", "menyusun perbandingan", "memeriksa kewajaran"]],
+    ["soal olimpiade lingkaran", ["sudut pada lingkaran", "tali busur dan busur", "garis singgung", "memakai teorema", "memeriksa hasil"]],
+    ["soal olimpiade bangun ruang", ["irisan pada kubus", "jarak pada ruang", "volume gabungan", "menggambar bantuan", "memeriksa hasil"]],
+    ["strategi mengerjakan soal geometri", ["menggambar dengan tepat", "menandai yang diketahui", "mencari bangun bantu", "memilih teorema", "memeriksa satuan dan kewajaran"]],
+    ["pembuktian dalam geometri", ["bukti dua kolom", "bukti dengan kontradiksi", "memakai kongruen", "menulis alasan tiap langkah", "memeriksa celah bukti"]],
+    ["geometri pada desain", ["proporsi dan rasio", "pola pengubinan", "desain logo dengan transformasi", "luas bahan cetak", "menilai hasil desain"]],
+    ["geometri pada pengukuran lapangan", ["mengukur dengan pita", "mengukur sudut dengan alat", "memakai patok dan tali", "menghitung luas tanah", "memeriksa ketelitian"]],
+    ["geometri pada konstruksi", ["menentukan siku bangunan", "mengukur kemiringan atap", "menghitung kebutuhan genteng", "memeriksa kesejajaran", "menaksir biaya"]],
+    ["geometri pada teknologi", ["layar dan resolusi", "sudut pandang kamera", "jangkauan sinyal", "peta digital", "menjelaskan perhitungan"]],
+    ["proyek pengukuran", ["menyusun rencana", "mengumpulkan data", "menghitung dan menyajikan", "memeriksa ketelitian", "menulis laporan"]],
+    ["menyusun soal geometri sendiri", ["mengubah soal yang ada", "menyusun soal bertingkat", "memastikan jawaban tunggal", "menukar dengan teman", "menilai kualitas soal"]]
+   ]
+  }
+ }
+}

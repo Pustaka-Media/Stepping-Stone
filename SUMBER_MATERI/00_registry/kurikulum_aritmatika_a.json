@@ -1,0 +1,151 @@
+{
+ "schema_version": "1.0.0",
+ "dibuat": "2026-11-30",
+ "maksud": "Peta kurikulum per rumpun: 18 bab x 5 subbab per kerangka buku. Dipakai SUMBER_MATERI/alat/bangun_kerangka_blueprint.py untuk menyusun kerangka HTML sesuai Aturan 1-2 panduan (18-24 bab, 5-7 subbab).",
+ "catatan": "Subbab sengaja berupa topik nyata, bukan label generik. Buku dalam satu rumpun memakai tulang bab yang sama dengan sudut berbeda; pembeda tegas dibuat saat Brief ditulis dari bahan.",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "02. Aritmatika",
+ "rumpun": {
+  "01. Fondasi Bilangan & Operasi Dasar": {
+   "buku": [
+    "Bilangan Cacah dan Membilang",
+    "Penjumlahan dan Pengurangan Bersusun",
+    "Perkalian sebagai Penjumlahan Berulang",
+    "Pembagian dan Kebalikan Perkalian",
+    "Operasi Campuran dan Urutannya"
+   ],
+   "bab": [
+    ["membilang dan urutan bilangan", ["membilang benda sampai 100", "urutan naik dan turun", "sebelum dan sesudah suatu bilangan", "bilangan sebelum nol", "membandingkan dua kumpulan"]],
+    ["nilai tempat satuan dan puluhan", ["menukar 10 satuan jadi 1 puluhan", "menulis bilangan dua angka", "mengurai bilangan jadi puluhan dan satuan", "nilai tempat pada bilangan 0", "menyusun bilangan dari uraian"]],
+    ["garis bilangan sebagai alat", ["melompat maju pada garis bilangan", "melompat mundur", "jarak antar dua bilangan", "garis bilangan melewati puluhan", "menaksir posisi bilangan"]],
+    ["penjumlahan tanpa menyimpan", ["menjumlah satuan dengan satuan", "menjumlah puluhan dengan puluhan", "menulis hasil bersusun rapi", "menjumlah tiga bilangan", "menjumlah dengan nol"]],
+    ["penjumlahan dengan menyimpan", ["mengenali satuan yang melampaui sembilan", "menyimpan satu ke puluhan", "menjumlah bersusun dua baris", "memeriksa hasil dengan membalik urutan", "menjumlah bilangan tiga angka"]],
+    ["pengurangan tanpa meminjam", ["mengurangkan satuan dari satuan", "mengurangkan puluhan dari puluhan", "menulis pengurangan bersusun", "mengurangkan bilangan yang sama", "mengurangkan dari bilangan bulat puluhan"]],
+    ["pengurangan dengan meminjam", ["meminjam satu puluhan jadi sepuluh satuan", "mengurangkan ketika satuan lebih kecil", "meminjam berantai pada tiga angka", "memeriksa hasil dengan penjumlahan", "menyelesaikan soal cerita pengurangan"]],
+    ["arti perkalian", ["perkalian sebagai penjumlahan berulang", "faktor dan hasil kali", "perkalian pada susunan baris-kolom", "perkalian dengan 0 dan 1", "sifat tukar dalam perkalian"]],
+    ["tabel perkalian dan hafalan bermakna", ["pola perkalian dengan 2, 5, dan 10", "pola perkalian dengan 3 dan 4", "pola perkalian dengan 6 sampai 9", "mengingat lewat faktor yang sudah dikenal", "menemukan hasil yang terlupa"]],
+    ["perkalian bersusun", ["mengalikan puluhan dengan satuan", "menyimpan hasil perkalian satuan", "mengalikan dua bilangan dua angka", "menjumlah baris hasil antara", "memeriksa hasil dengan taksiran"]],
+    ["arti pembagian", ["pembagian sebagai pembagian rata", "pembagian sebagai pengurangan berulang", "hubungan bagi dengan kali", "pembagian bersisa", "pembagian oleh 1 dan dirinya sendiri"]],
+    ["pembagian panjang", ["membagi bilangan dua angka", "menulis sisa pada pembagian", "menurunkan angka berikutnya", "memeriksa hasil dengan perkalian", "pembagian pada soal sehari-hari"]],
+    ["urutan operasi campuran", ["kali dan bagi dikerjakan lebih dahulu", "tanda kurung mengubah urutan", "menyelesaikan rantai operasi", "memilih urutan yang menghasilkan bilangan bulat", "menulis langkah pengerjaan"]],
+    ["sifat pertukaran dan pengelompokan", ["pertukaran pada penjumlahan", "pertukaran pada perkalian", "pengelompokan pada penjumlahan", "pengelompokan pada perkalian", "memilih pengelompokan yang memudahkan"]],
+    ["sifat penyebaran", ["mengalikan bilangan dengan jumlah", "memecah puluhan dan satuan", "menghitung cepat dengan penyebaran", "penyebaran pada pengurangan", "memeriksa hasil dengan cara lain"]],
+    ["taksiran dan pembulatan hasil", ["membulatkan ke puluhan terdekat", "membulatkan ke ratusan terdekat", "menaksir hasil penjumlahan", "menaksir hasil perkalian", "memutuskan taksiran cukup atau tidak"]],
+    ["soal cerita satu langkah", ["mengenali kata kunci yang menyesatkan", "memilih operasi dari situasi", "menulis kalimat matematika", "memeriksa kewajaran jawaban", "menuliskan kesimpulan jawaban"]],
+    ["soal cerita dua langkah", ["memecah masalah menjadi dua langkah", "menentukan urutan langkah", "menyimpan hasil antara", "memeriksa setiap langkah", "menyusun soal serupa sendiri"]]
+   ]
+  },
+  "02. Sistem Bilangan & Penulisan": {
+   "buku": [
+    "Bilangan Bulat dan Garis Bilangan",
+    "Membaca dan Menulis Bilangan Besar",
+    "Bilangan Negatif dalam Kehidupan",
+    "Romawi, Babilonia, dan Cara Lain Menulis Bilangan"
+   ],
+   "bab": [
+    ["jenis bilangan dan hubungannya", ["bilangan cacah dan asli", "bilangan bulat dan pecahan", "letak tiap jenis pada garis bilangan", "bilangan yang termasuk dua jenis", "menyebut jenis dari contoh bilangan"]],
+    ["nilai tempat sampai jutaan", ["satuan hingga ribuan", "puluh ribuan dan ratus ribuan", "juta dan penulisannya", "membaca bilangan berpanjang banyak", "menulis bilangan dari ucapan"]],
+    ["membaca bilangan besar", ["memecah bilangan jadi kelompok tiga angka", "kata ribu dan juta", "bilangan dengan angka nol di tengah", "membaca bilangan pada dokumen resmi", "menghindari salah baca"]],
+    ["membandingkan dan mengurutkan", ["membandingkan dari angka paling kiri", "bilangan dengan banyak angka sama", "mengurutkan lima bilangan", "memakai tanda lebih besar dan lebih kecil", "membandingkan bilangan negatif"]],
+    ["pembulatan dan nilai tempat", ["membulatkan ke ribuan", "membulatkan ke jutaan", "pembulatan pada laporan keuangan", "pengaruh pembulatan pada jumlah", "menulis hasil pembulatan dengan tanda"]],
+    ["bilangan negatif", ["arti negatif sebagai lawan arah", "menulis negatif dengan tanda kurang", "suhu di bawah nol", "kedalaman di bawah permukaan", "utang sebagai bilangan negatif"]],
+    ["membandingkan bilangan bulat", ["urutan pada garis bilangan", "negatif yang lebih kecil angkanya lebih besar", "jarak ke nol", "lawan suatu bilangan", "mengurutkan campuran positif dan negatif"]],
+    ["penjumlahan bilangan bulat", ["menjumlah dua bilangan positif", "menjumlah dua bilangan negatif", "menjumlah berbeda tanda", "memakai garis bilangan", "menjumlah tiga bilangan bertanda"]],
+    ["pengurangan bilangan bulat", ["mengurangi sebagai menambah lawan", "hasil negatif dari pengurangan", "pengurangan berantai", "memeriksa dengan penjumlahan", "soal suhu dan ketinggian"]],
+    ["perkalian dan pembagian bertanda", ["aturan tanda pada perkalian", "aturan tanda pada pembagian", "perkalian banyak faktor negatif", "pembagian dengan sisa bertanda", "memeriksa konsistensi tanda"]],
+    ["urutan pada bilangan bulat", ["operasi campuran bertanda", "tanda kurung pada bilangan negatif", "menghindari salah tanda", "menyusun langkah rapi", "memeriksa dengan nilai mutlak"]],
+    ["nilai mutlak sebagai jarak", ["arti nilai mutlak", "jarak ke nol", "menulis hasil tanpa tanda", "persamaan nilai mutlak sederhana", "nilai mutlak pada selisih"]],
+    ["sistem penulisan bilangan kuno", ["angka Romawi dan aturannya", "pengurangan pada Romawi", "batas angka Romawi", "angka Maya dan basis dua puluh", "membandingkan dengan sistem kita"]],
+    ["sistem basis lain", ["basis dua dan bilangan biner", "basis delapan", "basis enam belas", "mengubah basis ke basis sepuluh", "mengapa basis sepuluh dipakai"]],
+    ["notasi ilmiah", ["menulis bilangan sangat besar", "menulis bilangan sangat kecil", "pangkat sepuluh", "mengubah ke notasi biasa", "membandingkan dua notasi ilmiah"]],
+    ["bilangan pada label dan dokumen", ["membaca nomor identitas", "kode pos dan nomor telepon", "angka pada tabel statistik", "kesalahan membaca nol di depan", "menulis angka pada formulir"]],
+    ["ketelitian dan angka penting", ["angka penting pada pengukuran", "membulatkan sesuai ketelitian", "menjumlah angka penting", "satuan pada laporan ilmiah", "menilai kewajaran hasil"]],
+    ["menyusun soal tentang bilangan", ["membuat soal nilai tempat", "membuat soal bilangan negatif", "membuat soal basis bilangan", "menukar soal dengan teman", "memeriksa soal buatan sendiri"]]
+   ]
+  },
+  "03. Pembagian, Kelipatan & Faktorisasi": {
+   "buku": [
+    "Keterbagian dan Sisa",
+    "Kelipatan dan KPK dalam Jadwal",
+    "Faktor dan Faktorisasi Prima",
+    "FPB dalam Pembagian Rata"
+   ],
+   "bab": [
+    ["pembagian bersisa", ["arti sisa", "sisa selalu lebih kecil dari pembagi", "menulis hasil bagi dan sisa", "memeriksa dengan perkalian", "sisa pada soal sehari-hari"]],
+    ["aturan keterbagian 2, 5, dan 10", ["melihat angka terakhir", "bilangan genap dan ganjil", "kelipatan lima", "kelipatan sepuluh", "membuktikan aturan dengan contoh"]],
+    ["aturan keterbagian 4 dan 8", ["dua angka terakhir untuk empat", "tiga angka terakhir untuk delapan", "mengapa aturannya begitu", "menguji bilangan besar", "menggabungkan dengan aturan lain"]],
+    ["aturan keterbagian 3 dan 9", ["jumlah angka sebagai uji", "keterbagian sembilan", "membedakan tiga dan sembilan", "menguji bilangan berdigit banyak", "memakai untuk penyederhanaan"]],
+    ["aturan keterbagian 6 dan 12", ["keterbagian enam sebagai gabungan", "keterbagian dua belas", "membagi bertahap", "menguji bilangan campuran", "menyusun aturan sendiri"]],
+    ["faktor bilangan", ["arti faktor", "mencari pasangan faktor", "faktor dari bilangan besar", "jumlah faktor", "faktor pada susunan persegi"]],
+    ["bilangan prima", ["ciri bilangan prima", "menyaring bilangan prima", "prima terbesar di bawah seratus", "mengapa satu bukan prima", "menguji keprimaan dengan pembagian"]],
+    ["faktorisasi prima", ["pohon faktor", "membagi berturut-turut", "menulis dalam bentuk pangkat", "faktorisasi bilangan besar", "menghitung ulang hasil faktorisasi"]],
+    ["kelipatan dan kelipatan persekutuan", ["kelipatan suatu bilangan", "mendaftar kelipatan dua bilangan", "kelipatan persekutuan pertama", "kelipatan pada jadwal", "menaksir kelipatan berikutnya"]],
+    ["KPK dengan daftar", ["menyusun daftar kelipatan", "menemukan yang pertama sama", "KPK tiga bilangan", "KPK pada bilangan besar", "memeriksa hasil KPK"]],
+    ["KPK dengan faktorisasi prima", ["mengambil pangkat tertinggi", "menggabungkan faktor", "KPK yang lebih cepat", "KPK dan bilangan yang saling prima", "membandingkan dua cara"]],
+    ["FPB dengan daftar faktor", ["faktor persekutuan", "memilih yang terbesar", "FPB tiga bilangan", "FPB ketika salah satu faktor dari yang lain", "memeriksa hasil FPB"]],
+    ["FPB dengan faktorisasi prima", ["mengambil pangkat terendah", "FPB bilangan besar", "FPB sama dengan satu", "hubungan KPK dan FPB", "menghitung FPB lewat KPK"]],
+    ["algoritma Euclid", ["pembagian berulang", "sisa sebagai pembagi berikutnya", "mengakhiri ketika sisa nol", "Euclid pada bilangan besar", "membandingkan dengan faktorisasi"]],
+    ["masalah KPK", ["jadwal dua kegiatan bertemu kembali", "lampu berkedip bersama", "roda gigi yang sefase", "KPK pada pecahan", "memilih KPK atau FPB"]],
+    ["masalah FPB", ["membagi rata sebanyak mungkin", "mengelompokkan barang", "memotong bahan sama panjang", "FPB pada pecahan", "menyimpulkan dari sisa"]],
+    ["keterkaitan KPK dan FPB", ["rumus hasil kali", "menguji dengan contoh", "kapan rumus berlaku", "memakai untuk soal gabungan", "memeriksa konsistensi"]],
+    ["soal cerita keterbagian", ["membaca pertanyaan dengan teliti", "memilih KPK atau FPB", "menulis langkah penyelesaian", "memeriksa kewajaran", "menyusun soal sendiri"]]
+   ]
+  },
+  "04. Pecahan": {
+   "buku": [
+    "Pecahan sebagai Bagian dari Keseluruhan",
+    "Pecahan Senilai dan Penyederhanaan",
+    "Penjumlahan dan Pengurangan Pecahan",
+    "Perkalian dan Pembagian Pecahan"
+   ],
+   "bab": [
+    ["arti pecahan", ["pembilang dan penyebut", "pecahan dari benda utuh", "pecahan pada kumpulan benda", "pecahan nol dan pecahan satu", "membaca lambang pecahan"]],
+    ["pecahan pada garis bilangan", ["membagi satuan jadi bagian sama", "menempatkan pecahan sederhana", "pecahan yang lebih dari satu", "jarak antar pecahan", "membandingkan lewat posisi"]],
+    ["pecahan senilai", ["memperbanyak pembilang dan penyebut", "mengenali pasangan senilai", "pecahan senilai pada gambar", "menentukan senilai atau tidak", "memakai senilai untuk membandingkan"]],
+    ["menyederhanakan pecahan", ["membagi dengan FPB", "menyederhanakan bertahap", "pecahan paling sederhana", "menyederhanakan pecahan besar", "memeriksa hasil penyederhanaan"]],
+    ["membandingkan pecahan", ["penyebut sama", "pembilang sama", "mencari penyebut persekutuan", "membandingkan dengan satu", "mengurutkan tiga pecahan"]],
+    ["pecahan campuran", ["mengubah campuran ke biasa", "mengubah biasa ke campuran", "menempatkan pada garis bilangan", "membandingkan campuran", "memakai pada pengukuran"]],
+    ["penjumlahan penyebut sama", ["menjumlah pembilang", "menyederhanakan hasil", "menjumlah tiga pecahan", "hasil lebih dari satu", "soal cerita penjumlahan"]],
+    ["penjumlahan penyebut berbeda", ["mencari KPK penyebut", "menyamakan penyebut", "menjumlah setelah disamakan", "menjumlah campuran", "memeriksa kewajaran hasil"]],
+    ["pengurangan pecahan", ["pengurangan penyebut sama", "pengurangan penyebut berbeda", "meminjam dari bilangan bulat", "pengurangan campuran", "memeriksa dengan penjumlahan"]],
+    ["perkalian pecahan dengan bilangan bulat", ["arti perkalian berulang", "mengalikan pembilang", "menyederhanakan sebelum mengalikan", "perkalian pada resep", "memeriksa hasil"]],
+    ["perkalian pecahan dengan pecahan", ["arti sebagian dari sebagian", "mengalikan pembilang dan penyebut", "perkalian pada luas", "menyederhanakan silang", "memeriksa kewajaran hasil"]],
+    ["pembagian pecahan", ["arti pembagian pecahan", "kebalikan dan perkalian", "membagi bilangan bulat dengan pecahan", "pembagian campuran", "memeriksa dengan perkalian"]],
+    ["pecahan dalam soal cerita", ["memilih operasi yang tepat", "menulis kalimat matematika", "menyelesaikan bertahap", "memeriksa satuan jawaban", "menulis kesimpulan"]],
+    ["pecahan pada ukuran dan resep", ["menggandakan resep", "memperkecil porsi", "menjumlah bahan", "mengubah satuan ukur", "menyajikan hasil akhir"]],
+    ["pecahan dan pembagian", ["pecahan sebagai hasil bagi", "membagi kue untuk beberapa orang", "pecahan dari sisa", "hubungan pecahan dan desimal", "memilih bentuk yang memudahkan"]],
+    ["membandingkan tiga bentuk", ["pecahan, desimal, dan persen", "mengubah pecahan ke desimal", "mengubah desimal ke persen", "mengurutkan campuran bentuk", "memilih bentuk paling rapi"]],
+    ["taksiran dengan pecahan", ["membulatkan ke setengah", "menaksir jumlah pecahan", "menaksir hasil perkalian", "memutuskan taksiran cukup", "membandingkan taksiran dan hasil"]],
+    ["soal pecahan bertingkat", ["pecahan dari pecahan", "menyusun langkah", "memeriksa tiap tahap", "menyajikan jawaban sederhana", "menyusun soal serupa"]]
+   ]
+  },
+  "05. Desimal, Persen & Ekuivalen Bentuk": {
+   "buku": [
+    "Desimal dan Nilai Tempatnya",
+    "Persen sebagai Perbandingan Seratus",
+    "Mengubah Bentuk Pecahan, Desimal, Persen",
+    "Desimal pada Uang dan Pengukuran"
+   ],
+   "bab": [
+    ["nilai tempat desimal", ["persepuluhan", "perseratusan", "perseribuan", "membaca desimal dengan benar", "menulis desimal dari ucapan"]],
+    ["desimal pada garis bilangan", ["menempatkan persepuluhan", "menempatkan perseratusan", "jarak antar desimal", "desimal di antara dua bilangan", "membandingkan lewat posisi"]],
+    ["membandingkan desimal", ["membandingkan digit per digit", "menambahkan nol di belakang", "mengurutkan lima desimal", "desimal yang tampak lebih panjang", "memeriksa dengan pecahan"]],
+    ["penjumlahan desimal", ["menyejajarkan tanda koma", "menjumlah persepuluhan", "menyimpan pada desimal", "menjumlah tiga desimal", "memeriksa dengan taksiran"]],
+    ["pengurangan desimal", ["menyejajarkan tanda koma", "meminjam pada desimal", "mengurangkan dari bilangan bulat", "pengurangan berantai", "memeriksa dengan penjumlahan"]],
+    ["perkalian desimal", ["mengalikan tanpa koma dahulu", "menempatkan koma pada hasil", "mengalikan dengan 10 dan 100", "perkalian dua desimal", "memeriksa kewajaran hasil"]],
+    ["pembagian desimal", ["membagi desimal dengan bilangan bulat", "pembagi desimal dijadikan bulat", "hasil desimal berulang", "membagi dengan 10 dan 100", "memeriksa dengan perkalian"]],
+    ["pembulatan desimal", ["membulatkan ke persepuluhan", "membulatkan ke perseratusan", "pembulatan pada uang", "pengaruh pembulatan berantai", "menulis hasil dengan tepat"]],
+    ["persen sebagai per seratus", ["arti persen", "persen dari kumpulan", "persen pada diagram", "persen lebih dari seratus", "menulis persen dari pecahan"]],
+    ["mengubah pecahan ke persen", ["menyamakan penyebut seratus", "memakai pembagian", "persen yang tidak bulat", "persen dari pecahan campuran", "memeriksa hasil"]],
+    ["mengubah desimal dan persen", ["desimal ke persen", "persen ke desimal", "dua angka di belakang koma", "mengubah bilangan bulat", "mengurutkan campuran bentuk"]],
+    ["menghitung persen dari bilangan", ["persen sepuluh dan dua puluh lima", "persen lima puluh", "persen tidak bulat", "memakai pecahan senilai", "memeriksa dengan taksiran"]],
+    ["menghitung bagian dan keseluruhan", ["mencari bagian bila persen diketahui", "mencari keseluruhan dari bagian", "mencari persen dari dua bilangan", "memeriksa dengan perkalian silang", "soal diskon"]],
+    ["diskon dan pajak", ["menghitung potongan harga", "harga setelah diskon", "pajak pertambahan nilai", "diskon berganda", "membandingkan dua penawaran"]],
+    ["bunga tunggal", ["bunga per tahun", "bunga untuk bulan tertentu", "menghitung saldo akhir", "membandingkan dua suku bunga", "memeriksa hasil dengan taksiran"]],
+    ["desimal pada uang", ["menulis rupiah dengan desimal", "menjumlah belanja", "menghitung kembalian", "membulatkan pada pembayaran", "memeriksa struk"]],
+    ["desimal pada pengukuran", ["meter dan sentimeter", "kilogram dan gram", "liter dan mililiter", "mengubah satuan desimal", "menjumlah ukuran berbeda satuan"]],
+    ["soal campuran bentuk", ["memilih bentuk paling mudah", "mengubah sebelum menghitung", "menyusun langkah", "memeriksa hasil akhir", "menyajikan jawaban rapi"]]
+   ]
+  }
+ }
+}
