@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Membilang dan urutan bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membilang benda sampai 100 sampai penerapan Membilang benda sampai 100 pada soal sehari-hari, dengan penekanan pada Urutan naik dan turun.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membilang benda sampai 100 sampai membandingkan dua kumpulan, dengan penekanan pada urutan naik dan turun.</p>
 
 <details>
 <summary><h3>A. Membilang benda sampai 100</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Nilai tempat satuan dan puluhan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menukar 10 satuan jadi 1 puluhan sampai Menyusun bilangan dari uraian, dengan penekanan pada Menulis bilangan dua angka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menukar 10 satuan jadi 1 puluhan sampai menyusun bilangan dari uraian, dengan penekanan pada menulis bilangan dua angka.</p>
 
 <details>
 <summary><h3>A. Menukar 10 satuan jadi 1 puluhan</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Garis bilangan sebagai alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Melompat maju pada garis bilangan sampai pemeriksaan hasil pekerjaan tentang Melompat maju pada garis bilangan, dengan penekanan pada Melompat mundur.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari melompat maju pada garis bilangan sampai menaksir posisi bilangan, dengan penekanan pada melompat mundur.</p>
 
 <details>
 <summary><h3>A. Melompat maju pada garis bilangan</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Penjumlahan tanpa menyimpan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menjumlah satuan dengan satuan sampai Menjumlah dengan nol, dengan penekanan pada Menjumlah puluhan dengan puluhan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah satuan dengan satuan sampai menjumlah dengan nol, dengan penekanan pada menjumlah puluhan dengan puluhan.</p>
 
 <details>
 <summary><h3>A. Menjumlah satuan dengan satuan</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Penjumlahan dengan menyimpan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengenali satuan yang melampaui sembilan sampai penerapan Mengenali satuan yang melampaui sembilan pada soal sehari-hari, dengan penekanan pada Menyimpan satu ke puluhan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali satuan yang melampaui sembilan sampai menjumlah bilangan tiga angka, dengan penekanan pada menyimpan satu ke puluhan.</p>
 
 <details>
 <summary><h3>A. Mengenali satuan yang melampaui sembilan</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Pengurangan tanpa meminjam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengurangkan satuan dari satuan sampai Mengurangkan dari bilangan bulat puluhan, dengan penekanan pada Mengurangkan puluhan dari puluhan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengurangkan satuan dari satuan sampai mengurangkan dari bilangan bulat puluhan, dengan penekanan pada mengurangkan puluhan dari puluhan.</p>
 
 <details>
 <summary><h3>A. Mengurangkan satuan dari satuan</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Pengurangan dengan meminjam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Meminjam satu puluhan jadi sepuluh satuan sampai pemeriksaan hasil pekerjaan tentang Meminjam satu puluhan jadi sepuluh satuan, dengan penekanan pada Mengurangkan ketika satuan lebih kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari meminjam satu puluhan jadi sepuluh satuan sampai menyelesaikan soal cerita pengurangan, dengan penekanan pada mengurangkan ketika satuan lebih kecil.</p>
 
 <details>
 <summary><h3>A. Meminjam satu puluhan jadi sepuluh satuan</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Arti perkalian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Perkalian sebagai penjumlahan berulang sampai penerapan Perkalian sebagai penjumlahan berulang pada soal sehari-hari, dengan penekanan pada Faktor dan hasil kali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari perkalian sebagai penjumlahan berulang sampai sifat tukar dalam perkalian, dengan penekanan pada faktor dan hasil kali.</p>
 
 <details>
 <summary><h3>A. Perkalian sebagai penjumlahan berulang</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Tabel perkalian dan hafalan bermakna</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pola perkalian dengan 2, 5, dan 10 sampai Menemukan hasil yang terlupa, dengan penekanan pada Pola perkalian dengan 3 dan 4.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pola perkalian dengan 2, 5, dan 10 sampai menemukan hasil yang terlupa, dengan penekanan pada pola perkalian dengan 3 dan 4.</p>
 
 <details>
 <summary><h3>A. Pola perkalian dengan 2, 5, dan 10</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Perkalian bersusun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengalikan puluhan dengan satuan sampai pemeriksaan hasil pekerjaan tentang Mengalikan puluhan dengan satuan, dengan penekanan pada Menyimpan hasil perkalian satuan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan puluhan dengan satuan sampai memeriksa hasil dengan taksiran, dengan penekanan pada menyimpan hasil perkalian satuan.</p>
 
 <details>
 <summary><h3>A. Mengalikan puluhan dengan satuan</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Arti pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pembagian sebagai pembagian rata sampai Pembagian oleh 1 dan dirinya sendiri, dengan penekanan pada Pembagian sebagai pengurangan berulang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pembagian sebagai pembagian rata sampai pembagian oleh 1 dan dirinya sendiri, dengan penekanan pada pembagian sebagai pengurangan berulang.</p>
 
 <details>
 <summary><h3>A. Pembagian sebagai pembagian rata</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Pembagian panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membagi bilangan dua angka sampai penerapan Membagi bilangan dua angka pada soal sehari-hari, dengan penekanan pada Menulis sisa pada pembagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi bilangan dua angka sampai pembagian pada soal sehari-hari, dengan penekanan pada menulis sisa pada pembagian.</p>
 
 <details>
 <summary><h3>A. Membagi bilangan dua angka</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Urutan operasi campuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kali dan bagi dikerjakan lebih dahulu sampai Menulis langkah pengerjaan, dengan penekanan pada Tanda kurung mengubah urutan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kali dan bagi dikerjakan lebih dahulu sampai menulis langkah pengerjaan, dengan penekanan pada tanda kurung mengubah urutan.</p>
 
 <details>
 <summary><h3>A. Kali dan bagi dikerjakan lebih dahulu</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Sifat pertukaran dan pengelompokan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pertukaran pada penjumlahan sampai pemeriksaan hasil pekerjaan tentang Pertukaran pada penjumlahan, dengan penekanan pada Pertukaran pada perkalian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pertukaran pada penjumlahan sampai memilih pengelompokan yang memudahkan, dengan penekanan pada pertukaran pada perkalian.</p>
 
 <details>
 <summary><h3>A. Pertukaran pada penjumlahan</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Sifat penyebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengalikan bilangan dengan jumlah sampai penerapan Mengalikan bilangan dengan jumlah pada soal sehari-hari, dengan penekanan pada Memecah puluhan dan satuan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan bilangan dengan jumlah sampai memeriksa hasil dengan cara lain, dengan penekanan pada memecah puluhan dan satuan.</p>
 
 <details>
 <summary><h3>A. Mengalikan bilangan dengan jumlah</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Taksiran dan pembulatan hasil</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membulatkan ke puluhan terdekat sampai Memutuskan taksiran cukup atau tidak, dengan penekanan pada Membulatkan ke ratusan terdekat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke puluhan terdekat sampai memutuskan taksiran cukup atau tidak, dengan penekanan pada membulatkan ke ratusan terdekat.</p>
 
 <details>
 <summary><h3>A. Membulatkan ke puluhan terdekat</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Soal cerita satu langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengenali kata kunci yang menyesatkan sampai penerapan Mengenali kata kunci yang menyesatkan pada soal sehari-hari, dengan penekanan pada Memilih operasi dari situasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali kata kunci yang menyesatkan sampai menuliskan kesimpulan jawaban, dengan penekanan pada memilih operasi dari situasi.</p>
 
 <details>
 <summary><h3>A. Mengenali kata kunci yang menyesatkan</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Soal cerita dua langkah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memecah masalah menjadi dua langkah sampai pemeriksaan hasil pekerjaan tentang Memecah masalah menjadi dua langkah, dengan penekanan pada Menentukan urutan langkah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah masalah menjadi dua langkah sampai menyusun soal serupa sendiri, dengan penekanan pada menentukan urutan langkah.</p>
 
 <details>
 <summary><h3>A. Memecah masalah menjadi dua langkah</h3></summary>

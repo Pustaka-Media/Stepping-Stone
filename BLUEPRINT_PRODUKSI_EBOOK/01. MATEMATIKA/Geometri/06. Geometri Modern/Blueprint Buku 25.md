@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Mengapa geometri berkembang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Aksioma kesejajaran Euclid sampai penerapan Aksioma kesejajaran Euclid pada soal sehari-hari, dengan penekanan pada Usaha membuktikan postulat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aksioma kesejajaran Euclid sampai membandingkan dua geometri, dengan penekanan pada usaha membuktikan postulat.</p>
 
 <details>
 <summary><h3>A. Aksioma kesejajaran Euclid</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Geometri bola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Garis besar sebagai garis lurus sampai Penerapan pada navigasi, dengan penekanan pada Segitiga pada bola.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis besar sebagai garis lurus sampai penerapan pada navigasi, dengan penekanan pada segitiga pada bola.</p>
 
 <details>
 <summary><h3>A. Garis besar sebagai garis lurus</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Geometri hiperbolik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Model cakram sampai pemeriksaan hasil pekerjaan tentang Model cakram, dengan penekanan pada Garis melalui dua titik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari model cakram sampai membandingkan dengan Euclid, dengan penekanan pada garis melalui dua titik.</p>
 
 <details>
 <summary><h3>A. Model cakram</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Geometri eliptik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Permukaan tertutup sampai Memeriksa konsistensi, dengan penekanan pada Garis bertemu kembali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari permukaan tertutup sampai memeriksa konsistensi, dengan penekanan pada garis bertemu kembali.</p>
 
 <details>
 <summary><h3>A. Permukaan tertutup</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Konsep geometri projektif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Titik di tak hingga sampai penerapan Titik di tak hingga pada soal sehari-hari, dengan penekanan pada Garis di tak hingga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik di tak hingga sampai contoh pada gambar, dengan penekanan pada garis di tak hingga.</p>
 
 <details>
 <summary><h3>A. Titik di tak hingga</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Teorema dasar projektif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Teorema Desargues sampai Memeriksa pada gambar, dengan penekanan pada Teorema Pappus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari teorema Desargues sampai memeriksa pada gambar, dengan penekanan pada teorema Pappus.</p>
 
 <details>
 <summary><h3>A. Teorema Desargues</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Koordinat homogen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menulis titik dengan tiga angka sampai pemeriksaan hasil pekerjaan tentang Menulis titik dengan tiga angka, dengan penekanan pada Titik di tak hingga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menulis titik dengan tiga angka sampai menafsirkan hasil, dengan penekanan pada titik di tak hingga.</p>
 
 <details>
 <summary><h3>A. Menulis titik dengan tiga angka</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Pengenalan fraktal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sifat serupa diri sampai penerapan Sifat serupa diri pada soal sehari-hari, dengan penekanan pada Segitiga Sierpinski.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sifat serupa diri sampai menggambar iterasi sederhana, dengan penekanan pada segitiga Sierpinski.</p>
 
 <details>
 <summary><h3>A. Sifat serupa diri</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Pengenalan topologi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bentuk yang boleh berubah sampai Mengklasifikasi bentuk sederhana, dengan penekanan pada Sifat yang tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk yang boleh berubah sampai mengklasifikasi bentuk sederhana, dengan penekanan pada sifat yang tetap.</p>
 
 <details>
 <summary><h3>A. Bentuk yang boleh berubah</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Graf dan jaringan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Titik dan sisi sampai pemeriksaan hasil pekerjaan tentang Titik dan sisi, dengan penekanan pada Jalur dan siklus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan sisi sampai memeriksa keterhubungan, dengan penekanan pada jalur dan siklus.</p>
 
 <details>
 <summary><h3>A. Titik dan sisi</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Transformasi lanjut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Transformasi affine sampai Memeriksa invarian, dengan penekanan pada Matriks dan determinan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari transformasi affine sampai memeriksa invarian, dengan penekanan pada matriks dan determinan.</p>
 
 <details>
 <summary><h3>A. Transformasi affine</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Geometri komputasi dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Titik dan vektor dalam program sampai penerapan Titik dan vektor dalam program pada soal sehari-hari, dengan penekanan pada Perkalian silang untuk orientasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan vektor dalam program sampai memeriksa dengan gambar, dengan penekanan pada perkalian silang untuk orientasi.</p>
 
 <details>
 <summary><h3>A. Titik dan vektor dalam program</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Convex hull sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti selubung cembung sampai Memeriksa hasil, dengan penekanan pada Memilih titik terluar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti selubung cembung sampai memeriksa hasil, dengan penekanan pada memilih titik terluar.</p>
 
 <details>
 <summary><h3>A. Arti selubung cembung</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Triangulasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memecah poligon menjadi segitiga sampai pemeriksaan hasil pekerjaan tentang Memecah poligon menjadi segitiga, dengan penekanan pada Jumlah segitiga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah poligon menjadi segitiga sampai memeriksa hasil, dengan penekanan pada jumlah segitiga.</p>
 
 <details>
 <summary><h3>A. Memecah poligon menjadi segitiga</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Kurva dan parametrisasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kurva sebagai lintasan titik sampai penerapan Kurva sebagai lintasan titik pada soal sehari-hari, dengan penekanan pada Persamaan parametrik garis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kurva sebagai lintasan titik sampai menghitung panjang sederhana, dengan penekanan pada persamaan parametrik garis.</p>
 
 <details>
 <summary><h3>A. Kurva sebagai lintasan titik</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Geometri pada grafika komputer</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Koordinat layar sampai Memeriksa hasil render, dengan penekanan pada Transformasi objek.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari koordinat layar sampai memeriksa hasil render, dengan penekanan pada transformasi objek.</p>
 
 <details>
 <summary><h3>A. Koordinat layar</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Masalah geometri modern</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memilih model geometri sampai penerapan Memilih model geometri pada soal sehari-hari, dengan penekanan pada Menghitung jarak pada permukaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih model geometri sampai menulis kesimpulan, dengan penekanan pada menghitung jarak pada permukaan.</p>
 
 <details>
 <summary><h3>A. Memilih model geometri</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Menyusun proyek geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memilih topik sampai pemeriksaan hasil pekerjaan tentang Memilih topik, dengan penekanan pada Mengumpulkan gambar dan data.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih topik sampai menilai kekurangan proyek, dengan penekanan pada mengumpulkan gambar dan data.</p>
 
 <details>
 <summary><h3>A. Memilih topik</h3></summary>

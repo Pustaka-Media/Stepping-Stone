@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Jenis bilangan dan hubungannya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bilangan cacah dan asli sampai penerapan Bilangan cacah dan asli pada soal sehari-hari, dengan penekanan pada Bilangan bulat dan pecahan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bilangan cacah dan asli sampai menyebut jenis dari contoh bilangan, dengan penekanan pada bilangan bulat dan pecahan.</p>
 
 <details>
 <summary><h3>A. Bilangan cacah dan asli</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Nilai tempat sampai jutaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Satuan hingga ribuan sampai Menulis bilangan dari ucapan, dengan penekanan pada Puluh ribuan dan ratus ribuan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari satuan hingga ribuan sampai menulis bilangan dari ucapan, dengan penekanan pada puluh ribuan dan ratus ribuan.</p>
 
 <details>
 <summary><h3>A. Satuan hingga ribuan</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Membaca bilangan besar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memecah bilangan jadi kelompok tiga angka sampai pemeriksaan hasil pekerjaan tentang Memecah bilangan jadi kelompok tiga angka, dengan penekanan pada Kata ribu dan juta.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah bilangan jadi kelompok tiga angka sampai menghindari salah baca, dengan penekanan pada kata ribu dan juta.</p>
 
 <details>
 <summary><h3>A. Memecah bilangan jadi kelompok tiga angka</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Membandingkan dan mengurutkan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membandingkan dari angka paling kiri sampai Membandingkan bilangan negatif, dengan penekanan pada Bilangan dengan banyak angka sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan dari angka paling kiri sampai membandingkan bilangan negatif, dengan penekanan pada bilangan dengan banyak angka sama.</p>
 
 <details>
 <summary><h3>A. Membandingkan dari angka paling kiri</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Pembulatan dan nilai tempat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membulatkan ke ribuan sampai penerapan Membulatkan ke ribuan pada soal sehari-hari, dengan penekanan pada Membulatkan ke jutaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke ribuan sampai menulis hasil pembulatan dengan tanda, dengan penekanan pada membulatkan ke jutaan.</p>
 
 <details>
 <summary><h3>A. Membulatkan ke ribuan</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Bilangan negatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti negatif sebagai lawan arah sampai Utang sebagai bilangan negatif, dengan penekanan pada Menulis negatif dengan tanda kurang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti negatif sebagai lawan arah sampai utang sebagai bilangan negatif, dengan penekanan pada menulis negatif dengan tanda kurang.</p>
 
 <details>
 <summary><h3>A. Arti negatif sebagai lawan arah</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Membandingkan bilangan bulat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Urutan pada garis bilangan sampai pemeriksaan hasil pekerjaan tentang Urutan pada garis bilangan, dengan penekanan pada Negatif yang lebih kecil angkanya lebih besar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari urutan pada garis bilangan sampai mengurutkan campuran positif dan negatif, dengan penekanan pada negatif yang lebih kecil angkanya lebih besar.</p>
 
 <details>
 <summary><h3>A. Urutan pada garis bilangan</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Penjumlahan bilangan bulat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menjumlah dua bilangan positif sampai penerapan Menjumlah dua bilangan positif pada soal sehari-hari, dengan penekanan pada Menjumlah dua bilangan negatif.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah dua bilangan positif sampai menjumlah tiga bilangan bertanda, dengan penekanan pada menjumlah dua bilangan negatif.</p>
 
 <details>
 <summary><h3>A. Menjumlah dua bilangan positif</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Pengurangan bilangan bulat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengurangi sebagai menambah lawan sampai Soal suhu dan ketinggian, dengan penekanan pada Hasil negatif dari pengurangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengurangi sebagai menambah lawan sampai soal suhu dan ketinggian, dengan penekanan pada hasil negatif dari pengurangan.</p>
 
 <details>
 <summary><h3>A. Mengurangi sebagai menambah lawan</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Perkalian dan pembagian bertanda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Aturan tanda pada perkalian sampai pemeriksaan hasil pekerjaan tentang Aturan tanda pada perkalian, dengan penekanan pada Aturan tanda pada pembagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan tanda pada perkalian sampai memeriksa konsistensi tanda, dengan penekanan pada aturan tanda pada pembagian.</p>
 
 <details>
 <summary><h3>A. Aturan tanda pada perkalian</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Urutan pada bilangan bulat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Operasi campuran bertanda sampai Memeriksa dengan nilai mutlak, dengan penekanan pada Tanda kurung pada bilangan negatif.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari operasi campuran bertanda sampai memeriksa dengan nilai mutlak, dengan penekanan pada tanda kurung pada bilangan negatif.</p>
 
 <details>
 <summary><h3>A. Operasi campuran bertanda</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Nilai mutlak sebagai jarak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti nilai mutlak sampai penerapan Arti nilai mutlak pada soal sehari-hari, dengan penekanan pada Jarak ke nol.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti nilai mutlak sampai nilai mutlak pada selisih, dengan penekanan pada jarak ke nol.</p>
 
 <details>
 <summary><h3>A. Arti nilai mutlak</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Sistem penulisan bilangan kuno</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Angka Romawi dan aturannya sampai Membandingkan dengan sistem kita, dengan penekanan pada Pengurangan pada Romawi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari angka Romawi dan aturannya sampai membandingkan dengan sistem kita, dengan penekanan pada pengurangan pada Romawi.</p>
 
 <details>
 <summary><h3>A. Angka Romawi dan aturannya</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Sistem basis lain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Basis dua dan bilangan biner sampai pemeriksaan hasil pekerjaan tentang Basis dua dan bilangan biner, dengan penekanan pada Basis delapan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari basis dua dan bilangan biner sampai mengapa basis sepuluh dipakai, dengan penekanan pada basis delapan.</p>
 
 <details>
 <summary><h3>A. Basis dua dan bilangan biner</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Notasi ilmiah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menulis bilangan sangat besar sampai penerapan Menulis bilangan sangat besar pada soal sehari-hari, dengan penekanan pada Menulis bilangan sangat kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menulis bilangan sangat besar sampai membandingkan dua notasi ilmiah, dengan penekanan pada menulis bilangan sangat kecil.</p>
 
 <details>
 <summary><h3>A. Menulis bilangan sangat besar</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Bilangan pada label dan dokumen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membaca nomor identitas sampai Menulis angka pada formulir, dengan penekanan pada Kode pos dan nomor telepon.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca nomor identitas sampai menulis angka pada formulir, dengan penekanan pada kode pos dan nomor telepon.</p>
 
 <details>
 <summary><h3>A. Membaca nomor identitas</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Ketelitian dan angka penting</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Angka penting pada pengukuran sampai penerapan Angka penting pada pengukuran pada soal sehari-hari, dengan penekanan pada Membulatkan sesuai ketelitian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari angka penting pada pengukuran sampai menilai kewajaran hasil, dengan penekanan pada membulatkan sesuai ketelitian.</p>
 
 <details>
 <summary><h3>A. Angka penting pada pengukuran</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Menyusun soal tentang bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membuat soal nilai tempat sampai pemeriksaan hasil pekerjaan tentang Membuat soal nilai tempat, dengan penekanan pada Membuat soal bilangan negatif.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membuat soal nilai tempat sampai memeriksa soal buatan sendiri, dengan penekanan pada membuat soal bilangan negatif.</p>
 
 <details>
 <summary><h3>A. Membuat soal nilai tempat</h3></summary>

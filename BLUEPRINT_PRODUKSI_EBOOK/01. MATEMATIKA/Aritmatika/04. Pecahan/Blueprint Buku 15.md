@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Arti pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pembilang dan penyebut sampai penerapan Pembilang dan penyebut pada soal sehari-hari, dengan penekanan pada Pecahan dari benda utuh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pembilang dan penyebut sampai membaca lambang pecahan, dengan penekanan pada pecahan dari benda utuh.</p>
 
 <details>
 <summary><h3>A. Pembilang dan penyebut</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Pecahan pada garis bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membagi satuan jadi bagian sama sampai Membandingkan lewat posisi, dengan penekanan pada Menempatkan pecahan sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi satuan jadi bagian sama sampai membandingkan lewat posisi, dengan penekanan pada menempatkan pecahan sederhana.</p>
 
 <details>
 <summary><h3>A. Membagi satuan jadi bagian sama</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Pecahan senilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memperbanyak pembilang dan penyebut sampai pemeriksaan hasil pekerjaan tentang Memperbanyak pembilang dan penyebut, dengan penekanan pada Mengenali pasangan senilai.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memperbanyak pembilang dan penyebut sampai memakai senilai untuk membandingkan, dengan penekanan pada mengenali pasangan senilai.</p>
 
 <details>
 <summary><h3>A. Memperbanyak pembilang dan penyebut</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Menyederhanakan pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membagi dengan FPB sampai Memeriksa hasil penyederhanaan, dengan penekanan pada Menyederhanakan bertahap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi dengan FPB sampai memeriksa hasil penyederhanaan, dengan penekanan pada menyederhanakan bertahap.</p>
 
 <details>
 <summary><h3>A. Membagi dengan FPB</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Membandingkan pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Penyebut sama sampai penerapan Penyebut sama pada soal sehari-hari, dengan penekanan pada Pembilang sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari penyebut sama sampai mengurutkan tiga pecahan, dengan penekanan pada pembilang sama.</p>
 
 <details>
 <summary><h3>A. Penyebut sama</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Pecahan campuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengubah campuran ke biasa sampai Memakai pada pengukuran, dengan penekanan pada Mengubah biasa ke campuran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah campuran ke biasa sampai memakai pada pengukuran, dengan penekanan pada mengubah biasa ke campuran.</p>
 
 <details>
 <summary><h3>A. Mengubah campuran ke biasa</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Penjumlahan penyebut sama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menjumlah pembilang sampai pemeriksaan hasil pekerjaan tentang Menjumlah pembilang, dengan penekanan pada Menyederhanakan hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah pembilang sampai soal cerita penjumlahan, dengan penekanan pada menyederhanakan hasil.</p>
 
 <details>
 <summary><h3>A. Menjumlah pembilang</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Penjumlahan penyebut berbeda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mencari KPK penyebut sampai penerapan Mencari KPK penyebut pada soal sehari-hari, dengan penekanan pada Menyamakan penyebut.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencari KPK penyebut sampai memeriksa kewajaran hasil, dengan penekanan pada menyamakan penyebut.</p>
 
 <details>
 <summary><h3>A. Mencari KPK penyebut</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Pengurangan pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pengurangan penyebut sama sampai Memeriksa dengan penjumlahan, dengan penekanan pada Pengurangan penyebut berbeda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pengurangan penyebut sama sampai memeriksa dengan penjumlahan, dengan penekanan pada pengurangan penyebut berbeda.</p>
 
 <details>
 <summary><h3>A. Pengurangan penyebut sama</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Perkalian pecahan dengan bilangan bulat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti perkalian berulang sampai pemeriksaan hasil pekerjaan tentang Arti perkalian berulang, dengan penekanan pada Mengalikan pembilang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti perkalian berulang sampai memeriksa hasil, dengan penekanan pada mengalikan pembilang.</p>
 
 <details>
 <summary><h3>A. Arti perkalian berulang</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Perkalian pecahan dengan pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti sebagian dari sebagian sampai Memeriksa kewajaran hasil, dengan penekanan pada Mengalikan pembilang dan penyebut.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti sebagian dari sebagian sampai memeriksa kewajaran hasil, dengan penekanan pada mengalikan pembilang dan penyebut.</p>
 
 <details>
 <summary><h3>A. Arti sebagian dari sebagian</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Pembagian pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti pembagian pecahan sampai penerapan Arti pembagian pecahan pada soal sehari-hari, dengan penekanan pada Kebalikan dan perkalian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti pembagian pecahan sampai memeriksa dengan perkalian, dengan penekanan pada kebalikan dan perkalian.</p>
 
 <details>
 <summary><h3>A. Arti pembagian pecahan</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Pecahan dalam soal cerita</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memilih operasi yang tepat sampai Menulis kesimpulan, dengan penekanan pada Menulis kalimat matematika.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih operasi yang tepat sampai menulis kesimpulan, dengan penekanan pada menulis kalimat matematika.</p>
 
 <details>
 <summary><h3>A. Memilih operasi yang tepat</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Pecahan pada ukuran dan resep</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menggandakan resep sampai pemeriksaan hasil pekerjaan tentang Menggandakan resep, dengan penekanan pada Memperkecil porsi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggandakan resep sampai menyajikan hasil akhir, dengan penekanan pada memperkecil porsi.</p>
 
 <details>
 <summary><h3>A. Menggandakan resep</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Pecahan dan pembagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pecahan sebagai hasil bagi sampai penerapan Pecahan sebagai hasil bagi pada soal sehari-hari, dengan penekanan pada Membagi kue untuk beberapa orang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pecahan sebagai hasil bagi sampai memilih bentuk yang memudahkan, dengan penekanan pada membagi kue untuk beberapa orang.</p>
 
 <details>
 <summary><h3>A. Pecahan sebagai hasil bagi</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Membandingkan tiga bentuk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pecahan, desimal, dan persen sampai Memilih bentuk paling rapi, dengan penekanan pada Mengubah pecahan ke desimal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pecahan, desimal, dan persen sampai memilih bentuk paling rapi, dengan penekanan pada mengubah pecahan ke desimal.</p>
 
 <details>
 <summary><h3>A. Pecahan, desimal, dan persen</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Taksiran dengan pecahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membulatkan ke setengah sampai penerapan Membulatkan ke setengah pada soal sehari-hari, dengan penekanan pada Menaksir jumlah pecahan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke setengah sampai membandingkan taksiran dan hasil, dengan penekanan pada menaksir jumlah pecahan.</p>
 
 <details>
 <summary><h3>A. Membulatkan ke setengah</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Soal pecahan bertingkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pecahan dari pecahan sampai pemeriksaan hasil pekerjaan tentang Pecahan dari pecahan, dengan penekanan pada Menyusun langkah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pecahan dari pecahan sampai menyusun soal serupa, dengan penekanan pada menyusun langkah.</p>
 
 <details>
 <summary><h3>A. Pecahan dari pecahan</h3></summary>

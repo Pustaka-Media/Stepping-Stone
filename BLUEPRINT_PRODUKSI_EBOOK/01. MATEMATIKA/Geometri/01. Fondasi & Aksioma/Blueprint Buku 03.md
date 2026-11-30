@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Benda geometri paling dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Titik sebagai posisi sampai penerapan Titik sebagai posisi pada soal sehari-hari, dengan penekanan pada Garis sebagai himpunan titik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik sebagai posisi sampai benda nyata dan model geometri, dengan penekanan pada garis sebagai himpunan titik.</p>
 
 <details>
 <summary><h3>A. Titik sebagai posisi</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Kedudukan titik dan garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Titik pada garis sampai Garis berimpit, dengan penekanan pada Titik di luar garis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik pada garis sampai garis berimpit, dengan penekanan pada titik di luar garis.</p>
 
 <details>
 <summary><h3>A. Titik pada garis</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Ruas garis dan sinar garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Panjang ruas garis sampai pemeriksaan hasil pekerjaan tentang Panjang ruas garis, dengan penekanan pada Sinar garis dan arahnya.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari panjang ruas garis sampai menjumlah ruas garis, dengan penekanan pada sinar garis dan arahnya.</p>
 
 <details>
 <summary><h3>A. Panjang ruas garis</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Sudut dan ukurannya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kaki sudut dan titik sudut sampai Menaksir besar sudut, dengan penekanan pada Satuan derajat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kaki sudut dan titik sudut sampai menaksir besar sudut, dengan penekanan pada satuan derajat.</p>
 
 <details>
 <summary><h3>A. Kaki sudut dan titik sudut</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Jenis sudut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sudut lancip sampai penerapan Sudut lancip pada soal sehari-hari, dengan penekanan pada Sudut siku-siku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut lancip sampai mengenali dari gambar, dengan penekanan pada sudut siku-siku.</p>
 
 <details>
 <summary><h3>A. Sudut lancip</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Hubungan antar sudut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sudut berpelurus sampai Menghitung sudut yang belum diketahui, dengan penekanan pada Sudut berpenyiku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut berpelurus sampai menghitung sudut yang belum diketahui, dengan penekanan pada sudut berpenyiku.</p>
 
 <details>
 <summary><h3>A. Sudut berpelurus</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Sudut pada dua garis sejajar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sudut dalam berseberangan sampai pemeriksaan hasil pekerjaan tentang Sudut dalam berseberangan, dengan penekanan pada Sudut luar berseberangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut dalam berseberangan sampai memeriksa dengan gambar, dengan penekanan pada sudut luar berseberangan.</p>
 
 <details>
 <summary><h3>A. Sudut dalam berseberangan</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Aksioma dan postulat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti aksioma sampai penerapan Arti aksioma pada soal sehari-hari, dengan penekanan pada Aksioma keunikan garis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti aksioma sampai mengapa aksioma tidak dibuktikan, dengan penekanan pada aksioma keunikan garis.</p>
 
 <details>
 <summary><h3>A. Arti aksioma</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Definisi dalam geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Definisi yang baik sampai Menyusun definisi sendiri, dengan penekanan pada Definisi berputar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari definisi yang baik sampai menyusun definisi sendiri, dengan penekanan pada definisi berputar.</p>
 
 <details>
 <summary><h3>A. Definisi yang baik</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Teorema dan pembuktian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti teorema sampai pemeriksaan hasil pekerjaan tentang Arti teorema, dengan penekanan pada Hipotesis dan kesimpulan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti teorema sampai menulis bukti runtut, dengan penekanan pada hipotesis dan kesimpulan.</p>
 
 <details>
 <summary><h3>A. Arti teorema</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Kesebangunan dan kekongruenan konsep</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti kongruen sampai Memakai pada bangun sederhana, dengan penekanan pada Arti sebangun.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti kongruen sampai memakai pada bangun sederhana, dengan penekanan pada arti sebangun.</p>
 
 <details>
 <summary><h3>A. Arti kongruen</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Konstruksi dengan jangka dan penggaris</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyalin ruas garis sampai penerapan Menyalin ruas garis pada soal sehari-hari, dengan penekanan pada Menyalin sudut.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyalin ruas garis sampai memeriksa hasil konstruksi, dengan penekanan pada menyalin sudut.</p>
 
 <details>
 <summary><h3>A. Menyalin ruas garis</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Sistem koordinat awal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sumbu mendatar dan tegak sampai Membaca posisi pada denah, dengan penekanan pada Menulis pasangan koordinat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sumbu mendatar dan tegak sampai membaca posisi pada denah, dengan penekanan pada menulis pasangan koordinat.</p>
 
 <details>
 <summary><h3>A. Sumbu mendatar dan tegak</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Jarak dan satuan panjang geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jarak dua titik pada garis sampai pemeriksaan hasil pekerjaan tentang Jarak dua titik pada garis, dengan penekanan pada Satuan panjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jarak dua titik pada garis sampai kesalahan menggambar, dengan penekanan pada satuan panjang.</p>
 
 <details>
 <summary><h3>A. Jarak dua titik pada garis</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Bangun datar dan sifatnya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Segitiga dan jenisnya sampai penerapan Segitiga dan jenisnya pada soal sehari-hari, dengan penekanan pada Segi empat dan jenisnya.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari segitiga dan jenisnya sampai mengklasifikasi bangun, dengan penekanan pada segi empat dan jenisnya.</p>
 
 <details>
 <summary><h3>A. Segitiga dan jenisnya</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Bangun ruang dan sifatnya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kubus dan balok sampai Menghitung sisi, rusuk, dan titik sudut, dengan penekanan pada Prisma dan limas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kubus dan balok sampai menghitung sisi, rusuk, dan titik sudut, dengan penekanan pada prisma dan limas.</p>
 
 <details>
 <summary><h3>A. Kubus dan balok</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Pengenalan luas dan keliling</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Keliling sebagai panjang batas sampai penerapan Keliling sebagai panjang batas pada soal sehari-hari, dengan penekanan pada Luas sebagai banyak satuan persegi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari keliling sebagai panjang batas sampai menaksir luas bentuk tak beraturan, dengan penekanan pada luas sebagai banyak satuan persegi.</p>
 
 <details>
 <summary><h3>A. Keliling sebagai panjang batas</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Penalaran geometri sehari-hari</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membaca gambar denah sampai pemeriksaan hasil pekerjaan tentang Membaca gambar denah, dengan penekanan pada Menentukan arah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca gambar denah sampai menyusun soal geometri sederhana, dengan penekanan pada menentukan arah.</p>
 
 <details>
 <summary><h3>A. Membaca gambar denah</h3></summary>

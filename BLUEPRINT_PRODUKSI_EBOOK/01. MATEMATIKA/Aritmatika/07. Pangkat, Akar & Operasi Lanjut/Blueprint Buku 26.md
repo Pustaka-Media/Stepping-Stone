@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Arti pangkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pangkat sebagai perkalian berulang sampai penerapan Pangkat sebagai perkalian berulang pada soal sehari-hari, dengan penekanan pada Basis dan eksponen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pangkat sebagai perkalian berulang sampai menulis hasil dalam bentuk pangkat, dengan penekanan pada basis dan eksponen.</p>
 
 <details>
 <summary><h3>A. Pangkat sebagai perkalian berulang</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Sifat perkalian pangkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Basis sama dikalikan sampai Menyederhanakan bentuk, dengan penekanan pada Menjumlahkan eksponen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari basis sama dikalikan sampai menyederhanakan bentuk, dengan penekanan pada menjumlahkan eksponen.</p>
 
 <details>
 <summary><h3>A. Basis sama dikalikan</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Sifat pembagian pangkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Basis sama dibagi sampai pemeriksaan hasil pekerjaan tentang Basis sama dibagi, dengan penekanan pada Mengurangkan eksponen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari basis sama dibagi sampai menyederhanakan pecahan berpangkat, dengan penekanan pada mengurangkan eksponen.</p>
 
 <details>
 <summary><h3>A. Basis sama dibagi</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Pangkat dari pangkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengalikan eksponen sampai Menyederhanakan bertahap, dengan penekanan pada Pangkat pada hasil kali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan eksponen sampai menyederhanakan bertahap, dengan penekanan pada pangkat pada hasil kali.</p>
 
 <details>
 <summary><h3>A. Mengalikan eksponen</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Pangkat nol dan negatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengapa pangkat nol sama dengan satu sampai penerapan Mengapa pangkat nol sama dengan satu pada soal sehari-hari, dengan penekanan pada Arti eksponen negatif.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengapa pangkat nol sama dengan satu sampai memeriksa pola, dengan penekanan pada arti eksponen negatif.</p>
 
 <details>
 <summary><h3>A. Mengapa pangkat nol sama dengan satu</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Akar kuadrat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Akar sebagai kebalikan pangkat dua sampai Memeriksa hasil dengan kuadrat, dengan penekanan pada Akar kuadrat sempurna.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari akar sebagai kebalikan pangkat dua sampai memeriksa hasil dengan kuadrat, dengan penekanan pada akar kuadrat sempurna.</p>
 
 <details>
 <summary><h3>A. Akar sebagai kebalikan pangkat dua</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Sifat akar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Akar dari hasil kali sampai pemeriksaan hasil pekerjaan tentang Akar dari hasil kali, dengan penekanan pada Akar dari hasil bagi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari akar dari hasil kali sampai membandingkan dua akar, dengan penekanan pada akar dari hasil bagi.</p>
 
 <details>
 <summary><h3>A. Akar dari hasil kali</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Akar pangkat tiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti akar pangkat tiga sampai penerapan Arti akar pangkat tiga pada soal sehari-hari, dengan penekanan pada Kubik sempurna.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti akar pangkat tiga sampai memeriksa dengan kubik, dengan penekanan pada kubik sempurna.</p>
 
 <details>
 <summary><h3>A. Arti akar pangkat tiga</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Bilangan irasional sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Akar yang bukan bilangan bulat sampai Kapan bentuk akar dibutuhkan, dengan penekanan pada Menaksir letak pada garis bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari akar yang bukan bilangan bulat sampai kapan bentuk akar dibutuhkan, dengan penekanan pada menaksir letak pada garis bilangan.</p>
 
 <details>
 <summary><h3>A. Akar yang bukan bilangan bulat</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Notasi ilmiah lanjutan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengubah bilangan besar sampai pemeriksaan hasil pekerjaan tentang Mengubah bilangan besar, dengan penekanan pada Mengubah bilangan kecil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah bilangan besar sampai menjumlah dengan eksponen sama, dengan penekanan pada mengubah bilangan kecil.</p>
 
 <details>
 <summary><h3>A. Mengubah bilangan besar</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Operasi campuran berpangkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Urutan operasi sampai Memeriksa tanda hasil, dengan penekanan pada Tanda kurung pada pangkat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari urutan operasi sampai memeriksa tanda hasil, dengan penekanan pada tanda kurung pada pangkat.</p>
 
 <details>
 <summary><h3>A. Urutan operasi</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Faktorisasi dengan pangkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Faktorisasi prima berpangkat sampai penerapan Faktorisasi prima berpangkat pada soal sehari-hari, dengan penekanan pada Menyederhanakan dengan FPB.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari faktorisasi prima berpangkat sampai memeriksa hasil, dengan penekanan pada menyederhanakan dengan FPB.</p>
 
 <details>
 <summary><h3>A. Faktorisasi prima berpangkat</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Pertumbuhan dan pelipatan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pelipatan dua berulang sampai Menaksir nilai berikutnya, dengan penekanan pada Pertumbuhan penduduk sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pelipatan dua berulang sampai menaksir nilai berikutnya, dengan penekanan pada pertumbuhan penduduk sederhana.</p>
 
 <details>
 <summary><h3>A. Pelipatan dua berulang</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Pangkat pada pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Satuan luas dan pangkat dua sampai pemeriksaan hasil pekerjaan tentang Satuan luas dan pangkat dua, dengan penekanan pada Satuan volume dan pangkat tiga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari satuan luas dan pangkat dua sampai menghitung volume kubus, dengan penekanan pada satuan volume dan pangkat tiga.</p>
 
 <details>
 <summary><h3>A. Satuan luas dan pangkat dua</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Akar pada geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sisi dari luas persegi sampai penerapan Sisi dari luas persegi pada soal sehari-hari, dengan penekanan pada Diagonal persegi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sisi dari luas persegi sampai memeriksa hasil dengan gambar, dengan penekanan pada diagonal persegi.</p>
 
 <details>
 <summary><h3>A. Sisi dari luas persegi</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Taksiran dan ketelitian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membulatkan hasil akar sampai Menulis hasil akhir rapi, dengan penekanan pada Menentukan banyak angka penting.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan hasil akar sampai menulis hasil akhir rapi, dengan penekanan pada menentukan banyak angka penting.</p>
 
 <details>
 <summary><h3>A. Membulatkan hasil akar</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Soal cerita pangkat dan akar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengenali besaran berpangkat sampai penerapan Mengenali besaran berpangkat pada soal sehari-hari, dengan penekanan pada Memilih operasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengenali besaran berpangkat sampai menulis kesimpulan, dengan penekanan pada memilih operasi.</p>
 
 <details>
 <summary><h3>A. Mengenali besaran berpangkat</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Menyusun tabel dan pola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membuat tabel pangkat sampai pemeriksaan hasil pekerjaan tentang Membuat tabel pangkat, dengan penekanan pada Menemukan pola eksponen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membuat tabel pangkat sampai menjelaskan pola yang ditemukan, dengan penekanan pada menemukan pola eksponen.</p>
 
 <details>
 <summary><h3>A. Membuat tabel pangkat</h3></summary>

@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Pembagian bersisa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti sisa sampai penerapan Arti sisa pada soal sehari-hari, dengan penekanan pada Sisa selalu lebih kecil dari pembagi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti sisa sampai sisa pada soal sehari-hari, dengan penekanan pada sisa selalu lebih kecil dari pembagi.</p>
 
 <details>
 <summary><h3>A. Arti sisa</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Aturan keterbagian 2, 5, dan 10</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Melihat angka terakhir sampai Membuktikan aturan dengan contoh, dengan penekanan pada Bilangan genap dan ganjil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari melihat angka terakhir sampai membuktikan aturan dengan contoh, dengan penekanan pada bilangan genap dan ganjil.</p>
 
 <details>
 <summary><h3>A. Melihat angka terakhir</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Aturan keterbagian 4 dan 8</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Dua angka terakhir untuk empat sampai pemeriksaan hasil pekerjaan tentang Dua angka terakhir untuk empat, dengan penekanan pada Tiga angka terakhir untuk delapan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua angka terakhir untuk empat sampai menggabungkan dengan aturan lain, dengan penekanan pada tiga angka terakhir untuk delapan.</p>
 
 <details>
 <summary><h3>A. Dua angka terakhir untuk empat</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Aturan keterbagian 3 dan 9</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jumlah angka sebagai uji sampai Memakai untuk penyederhanaan, dengan penekanan pada Keterbagian sembilan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah angka sebagai uji sampai memakai untuk penyederhanaan, dengan penekanan pada keterbagian sembilan.</p>
 
 <details>
 <summary><h3>A. Jumlah angka sebagai uji</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Aturan keterbagian 6 dan 12</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Keterbagian enam sebagai gabungan sampai penerapan Keterbagian enam sebagai gabungan pada soal sehari-hari, dengan penekanan pada Keterbagian dua belas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari keterbagian enam sebagai gabungan sampai menyusun aturan sendiri, dengan penekanan pada keterbagian dua belas.</p>
 
 <details>
 <summary><h3>A. Keterbagian enam sebagai gabungan</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Faktor bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti faktor sampai Faktor pada susunan persegi, dengan penekanan pada Mencari pasangan faktor.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti faktor sampai faktor pada susunan persegi, dengan penekanan pada mencari pasangan faktor.</p>
 
 <details>
 <summary><h3>A. Arti faktor</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Bilangan prima</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Ciri bilangan prima sampai pemeriksaan hasil pekerjaan tentang Ciri bilangan prima, dengan penekanan pada Menyaring bilangan prima.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ciri bilangan prima sampai menguji keprimaan dengan pembagian, dengan penekanan pada menyaring bilangan prima.</p>
 
 <details>
 <summary><h3>A. Ciri bilangan prima</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Faktorisasi prima</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pohon faktor sampai penerapan Pohon faktor pada soal sehari-hari, dengan penekanan pada Membagi berturut-turut.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pohon faktor sampai menghitung ulang hasil faktorisasi, dengan penekanan pada membagi berturut-turut.</p>
 
 <details>
 <summary><h3>A. Pohon faktor</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Kelipatan dan kelipatan persekutuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kelipatan suatu bilangan sampai Menaksir kelipatan berikutnya, dengan penekanan pada Mendaftar kelipatan dua bilangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kelipatan suatu bilangan sampai menaksir kelipatan berikutnya, dengan penekanan pada mendaftar kelipatan dua bilangan.</p>
 
 <details>
 <summary><h3>A. Kelipatan suatu bilangan</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: KPK dengan daftar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyusun daftar kelipatan sampai pemeriksaan hasil pekerjaan tentang Menyusun daftar kelipatan, dengan penekanan pada Menemukan yang pertama sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun daftar kelipatan sampai memeriksa hasil KPK, dengan penekanan pada menemukan yang pertama sama.</p>
 
 <details>
 <summary><h3>A. Menyusun daftar kelipatan</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: KPK dengan faktorisasi prima</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengambil pangkat tertinggi sampai Membandingkan dua cara, dengan penekanan pada Menggabungkan faktor.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengambil pangkat tertinggi sampai membandingkan dua cara, dengan penekanan pada menggabungkan faktor.</p>
 
 <details>
 <summary><h3>A. Mengambil pangkat tertinggi</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: FPB dengan daftar faktor</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Faktor persekutuan sampai penerapan Faktor persekutuan pada soal sehari-hari, dengan penekanan pada Memilih yang terbesar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari faktor persekutuan sampai memeriksa hasil FPB, dengan penekanan pada memilih yang terbesar.</p>
 
 <details>
 <summary><h3>A. Faktor persekutuan</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: FPB dengan faktorisasi prima</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengambil pangkat terendah sampai Menghitung FPB lewat KPK, dengan penekanan pada FPB bilangan besar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengambil pangkat terendah sampai menghitung FPB lewat KPK, dengan penekanan pada fPB bilangan besar.</p>
 
 <details>
 <summary><h3>A. Mengambil pangkat terendah</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Algoritma Euclid</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pembagian berulang sampai pemeriksaan hasil pekerjaan tentang Pembagian berulang, dengan penekanan pada Sisa sebagai pembagi berikutnya.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pembagian berulang sampai membandingkan dengan faktorisasi, dengan penekanan pada sisa sebagai pembagi berikutnya.</p>
 
 <details>
 <summary><h3>A. Pembagian berulang</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Masalah KPK</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jadwal dua kegiatan bertemu kembali sampai penerapan Jadwal dua kegiatan bertemu kembali pada soal sehari-hari, dengan penekanan pada Lampu berkedip bersama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jadwal dua kegiatan bertemu kembali sampai memilih KPK atau FPB, dengan penekanan pada lampu berkedip bersama.</p>
 
 <details>
 <summary><h3>A. Jadwal dua kegiatan bertemu kembali</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Masalah FPB</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membagi rata sebanyak mungkin sampai Menyimpulkan dari sisa, dengan penekanan pada Mengelompokkan barang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi rata sebanyak mungkin sampai menyimpulkan dari sisa, dengan penekanan pada mengelompokkan barang.</p>
 
 <details>
 <summary><h3>A. Membagi rata sebanyak mungkin</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Keterkaitan KPK dan FPB</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Rumus hasil kali sampai penerapan Rumus hasil kali pada soal sehari-hari, dengan penekanan pada Menguji dengan contoh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus hasil kali sampai memeriksa konsistensi, dengan penekanan pada menguji dengan contoh.</p>
 
 <details>
 <summary><h3>A. Rumus hasil kali</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Soal cerita keterbagian</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membaca pertanyaan dengan teliti sampai pemeriksaan hasil pekerjaan tentang Membaca pertanyaan dengan teliti, dengan penekanan pada Memilih KPK atau FPB.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca pertanyaan dengan teliti sampai menyusun soal sendiri, dengan penekanan pada memilih KPK atau FPB.</p>
 
 <details>
 <summary><h3>A. Membaca pertanyaan dengan teliti</h3></summary>

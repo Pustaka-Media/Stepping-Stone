@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Nilai tempat desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Persepuluhan sampai penerapan Persepuluhan pada soal sehari-hari, dengan penekanan pada Perseratusan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari persepuluhan sampai menulis desimal dari ucapan, dengan penekanan pada perseratusan.</p>
 
 <details>
 <summary><h3>A. Persepuluhan</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Desimal pada garis bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menempatkan persepuluhan sampai Membandingkan lewat posisi, dengan penekanan pada Menempatkan perseratusan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menempatkan persepuluhan sampai membandingkan lewat posisi, dengan penekanan pada menempatkan perseratusan.</p>
 
 <details>
 <summary><h3>A. Menempatkan persepuluhan</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Membandingkan desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membandingkan digit per digit sampai pemeriksaan hasil pekerjaan tentang Membandingkan digit per digit, dengan penekanan pada Menambahkan nol di belakang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan digit per digit sampai memeriksa dengan pecahan, dengan penekanan pada menambahkan nol di belakang.</p>
 
 <details>
 <summary><h3>A. Membandingkan digit per digit</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Penjumlahan desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyejajarkan tanda koma sampai Memeriksa dengan taksiran, dengan penekanan pada Menjumlah persepuluhan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyejajarkan tanda koma sampai memeriksa dengan taksiran, dengan penekanan pada menjumlah persepuluhan.</p>
 
 <details>
 <summary><h3>A. Menyejajarkan tanda koma</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Pengurangan desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyejajarkan tanda koma sampai penerapan Menyejajarkan tanda koma pada soal sehari-hari, dengan penekanan pada Meminjam pada desimal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyejajarkan tanda koma sampai memeriksa dengan penjumlahan, dengan penekanan pada meminjam pada desimal.</p>
 
 <details>
 <summary><h3>A. Menyejajarkan tanda koma</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Perkalian desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengalikan tanpa koma dahulu sampai Memeriksa kewajaran hasil, dengan penekanan pada Menempatkan koma pada hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan tanpa koma dahulu sampai memeriksa kewajaran hasil, dengan penekanan pada menempatkan koma pada hasil.</p>
 
 <details>
 <summary><h3>A. Mengalikan tanpa koma dahulu</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Pembagian desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membagi desimal dengan bilangan bulat sampai pemeriksaan hasil pekerjaan tentang Membagi desimal dengan bilangan bulat, dengan penekanan pada Pembagi desimal dijadikan bulat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi desimal dengan bilangan bulat sampai memeriksa dengan perkalian, dengan penekanan pada pembagi desimal dijadikan bulat.</p>
 
 <details>
 <summary><h3>A. Membagi desimal dengan bilangan bulat</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Pembulatan desimal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membulatkan ke persepuluhan sampai penerapan Membulatkan ke persepuluhan pada soal sehari-hari, dengan penekanan pada Membulatkan ke perseratusan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan ke persepuluhan sampai menulis hasil dengan tepat, dengan penekanan pada membulatkan ke perseratusan.</p>
 
 <details>
 <summary><h3>A. Membulatkan ke persepuluhan</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Persen sebagai per seratus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti persen sampai Menulis persen dari pecahan, dengan penekanan pada Persen dari kumpulan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti persen sampai menulis persen dari pecahan, dengan penekanan pada persen dari kumpulan.</p>
 
 <details>
 <summary><h3>A. Arti persen</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Mengubah pecahan ke persen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyamakan penyebut seratus sampai pemeriksaan hasil pekerjaan tentang Menyamakan penyebut seratus, dengan penekanan pada Memakai pembagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyamakan penyebut seratus sampai memeriksa hasil, dengan penekanan pada memakai pembagian.</p>
 
 <details>
 <summary><h3>A. Menyamakan penyebut seratus</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Mengubah desimal dan persen</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Desimal ke persen sampai Mengurutkan campuran bentuk, dengan penekanan pada Persen ke desimal.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari desimal ke persen sampai mengurutkan campuran bentuk, dengan penekanan pada persen ke desimal.</p>
 
 <details>
 <summary><h3>A. Desimal ke persen</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Menghitung persen dari bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Persen sepuluh dan dua puluh lima sampai penerapan Persen sepuluh dan dua puluh lima pada soal sehari-hari, dengan penekanan pada Persen lima puluh.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari persen sepuluh dan dua puluh lima sampai memeriksa dengan taksiran, dengan penekanan pada persen lima puluh.</p>
 
 <details>
 <summary><h3>A. Persen sepuluh dan dua puluh lima</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Menghitung bagian dan keseluruhan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mencari bagian bila persen diketahui sampai Soal diskon, dengan penekanan pada Mencari keseluruhan dari bagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencari bagian bila persen diketahui sampai soal diskon, dengan penekanan pada mencari keseluruhan dari bagian.</p>
 
 <details>
 <summary><h3>A. Mencari bagian bila persen diketahui</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Diskon dan pajak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menghitung potongan harga sampai pemeriksaan hasil pekerjaan tentang Menghitung potongan harga, dengan penekanan pada Harga setelah diskon.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung potongan harga sampai membandingkan dua penawaran, dengan penekanan pada harga setelah diskon.</p>
 
 <details>
 <summary><h3>A. Menghitung potongan harga</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Bunga tunggal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bunga per tahun sampai penerapan Bunga per tahun pada soal sehari-hari, dengan penekanan pada Bunga untuk bulan tertentu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bunga per tahun sampai memeriksa hasil dengan taksiran, dengan penekanan pada bunga untuk bulan tertentu.</p>
 
 <details>
 <summary><h3>A. Bunga per tahun</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Desimal pada uang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menulis rupiah dengan desimal sampai Memeriksa struk, dengan penekanan pada Menjumlah belanja.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menulis rupiah dengan desimal sampai memeriksa struk, dengan penekanan pada menjumlah belanja.</p>
 
 <details>
 <summary><h3>A. Menulis rupiah dengan desimal</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Desimal pada pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Meter dan sentimeter sampai penerapan Meter dan sentimeter pada soal sehari-hari, dengan penekanan pada Kilogram dan gram.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari meter dan sentimeter sampai menjumlah ukuran berbeda satuan, dengan penekanan pada kilogram dan gram.</p>
 
 <details>
 <summary><h3>A. Meter dan sentimeter</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Soal campuran bentuk</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memilih bentuk paling mudah sampai pemeriksaan hasil pekerjaan tentang Memilih bentuk paling mudah, dengan penekanan pada Mengubah sebelum menghitung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih bentuk paling mudah sampai menyajikan jawaban rapi, dengan penekanan pada mengubah sebelum menghitung.</p>
 
 <details>
 <summary><h3>A. Memilih bentuk paling mudah</h3></summary>

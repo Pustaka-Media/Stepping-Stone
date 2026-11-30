@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Jenis segitiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Segitiga sama sisi sampai penerapan Segitiga sama sisi pada soal sehari-hari, dengan penekanan pada Segitiga sama kaki.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari segitiga sama sisi sampai mengklasifikasi dari ukuran, dengan penekanan pada segitiga sama kaki.</p>
 
 <details>
 <summary><h3>A. Segitiga sama sisi</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Jumlah sudut segitiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jumlah sudut 180 derajat sampai Membuktikan lewat garis sejajar, dengan penekanan pada Sudut luar segitiga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah sudut 180 derajat sampai membuktikan lewat garis sejajar, dengan penekanan pada sudut luar segitiga.</p>
 
 <details>
 <summary><h3>A. Jumlah sudut 180 derajat</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Ketidaksamaan segitiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Syarat tiga sisi membentuk segitiga sampai pemeriksaan hasil pekerjaan tentang Syarat tiga sisi membentuk segitiga, dengan penekanan pada Sisi terpanjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari syarat tiga sisi membentuk segitiga sampai menjelaskan mengapa gagal, dengan penekanan pada sisi terpanjang.</p>
 
 <details>
 <summary><h3>A. Syarat tiga sisi membentuk segitiga</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Garis istimewa segitiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Garis berat sampai Titik temu garis istimewa, dengan penekanan pada Garis bagi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis berat sampai titik temu garis istimewa, dengan penekanan pada garis bagi.</p>
 
 <details>
 <summary><h3>A. Garis berat</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Sifat segi empat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Persegi dan persegi panjang sampai penerapan Persegi dan persegi panjang pada soal sehari-hari, dengan penekanan pada Jajar genjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari persegi dan persegi panjang sampai hubungan antar segi empat, dengan penekanan pada jajar genjang.</p>
 
 <details>
 <summary><h3>A. Persegi dan persegi panjang</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Sudut pada segi banyak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jumlah sudut dalam sampai Memeriksa dengan rumus, dengan penekanan pada Sudut luar segi banyak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah sudut dalam sampai memeriksa dengan rumus, dengan penekanan pada sudut luar segi banyak.</p>
 
 <details>
 <summary><h3>A. Jumlah sudut dalam</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Diagonal dan simetri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Banyak diagonal sampai pemeriksaan hasil pekerjaan tentang Banyak diagonal, dengan penekanan pada Sumbu simetri.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari banyak diagonal sampai mengenali simetri pada motif, dengan penekanan pada sumbu simetri.</p>
 
 <details>
 <summary><h3>A. Banyak diagonal</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Unsur lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pusat dan jari-jari sampai penerapan Pusat dan jari-jari pada soal sehari-hari, dengan penekanan pada Diameter.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pusat dan jari-jari sampai garis singgung, dengan penekanan pada diameter.</p>
 
 <details>
 <summary><h3>A. Pusat dan jari-jari</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Keliling lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Hubungan keliling dan diameter sampai Menaksir keliling benda, dengan penekanan pada Nilai pi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari hubungan keliling dan diameter sampai menaksir keliling benda, dengan penekanan pada nilai pi.</p>
 
 <details>
 <summary><h3>A. Hubungan keliling dan diameter</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Luas lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Luas dari jari-jari sampai pemeriksaan hasil pekerjaan tentang Luas dari jari-jari, dengan penekanan pada Luas dari diameter.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas dari jari-jari sampai memeriksa kewajaran hasil, dengan penekanan pada luas dari diameter.</p>
 
 <details>
 <summary><h3>A. Luas dari jari-jari</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Luas segitiga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Luas dari alas dan tinggi sampai Memilih alas yang tepat, dengan penekanan pada Alas yang berbeda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas dari alas dan tinggi sampai memilih alas yang tepat, dengan penekanan pada alas yang berbeda.</p>
 
 <details>
 <summary><h3>A. Luas dari alas dan tinggi</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Luas segi empat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Luas persegi dan persegi panjang sampai penerapan Luas persegi dan persegi panjang pada soal sehari-hari, dengan penekanan pada Luas jajar genjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas persegi dan persegi panjang sampai luas layang-layang, dengan penekanan pada luas jajar genjang.</p>
 
 <details>
 <summary><h3>A. Luas persegi dan persegi panjang</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Luas bangun gabungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memecah menjadi bangun sederhana sampai Menentukan bahan yang dibutuhkan, dengan penekanan pada Menjumlah luas bagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah menjadi bangun sederhana sampai menentukan bahan yang dibutuhkan, dengan penekanan pada menjumlah luas bagian.</p>
 
 <details>
 <summary><h3>A. Memecah menjadi bangun sederhana</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Keliling bangun gabungan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Panjang batas luar sampai pemeriksaan hasil pekerjaan tentang Panjang batas luar, dengan penekanan pada Menghindari hitung ganda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari panjang batas luar sampai memeriksa hasil, dengan penekanan pada menghindari hitung ganda.</p>
 
 <details>
 <summary><h3>A. Panjang batas luar</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Kekongruenan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Syarat sisi-sisi-sisi sampai penerapan Syarat sisi-sisi-sisi pada soal sehari-hari, dengan penekanan pada Syarat sisi-sudut-sisi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari syarat sisi-sisi-sisi sampai mengenali dari gambar, dengan penekanan pada syarat sisi-sudut-sisi.</p>
 
 <details>
 <summary><h3>A. Syarat sisi-sisi-sisi</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Kesebangunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Perbandingan sisi sampai Memeriksa hasil, dengan penekanan pada Sudut yang sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari perbandingan sisi sampai memeriksa hasil, dengan penekanan pada sudut yang sama.</p>
 
 <details>
 <summary><h3>A. Perbandingan sisi</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Teorema Pythagoras</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kuadrat sisi miring sampai penerapan Kuadrat sisi miring pada soal sehari-hari, dengan penekanan pada Triple Pythagoras.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kuadrat sisi miring sampai penerapan pada jarak, dengan penekanan pada triple Pythagoras.</p>
 
 <details>
 <summary><h3>A. Kuadrat sisi miring</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Penerapan geometri datar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menghitung bahan bangunan sampai pemeriksaan hasil pekerjaan tentang Menghitung bahan bangunan, dengan penekanan pada Menaksir luas tanah.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung bahan bangunan sampai menulis kesimpulan jawaban, dengan penekanan pada menaksir luas tanah.</p>
 
 <details>
 <summary><h3>A. Menghitung bahan bangunan</h3></summary>

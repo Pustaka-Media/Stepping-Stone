@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Mengenali pola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pola gambar berulang sampai penerapan Pola gambar berulang pada soal sehari-hari, dengan penekanan pada Pola bilangan naik tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pola gambar berulang sampai menulis aturan pola, dengan penekanan pada pola bilangan naik tetap.</p>
 
 <details>
 <summary><h3>A. Pola gambar berulang</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Barisan aritmatika sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Beda tetap sampai Memeriksa dengan tabel, dengan penekanan pada Mencari suku berikutnya.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari beda tetap sampai memeriksa dengan tabel, dengan penekanan pada mencari suku berikutnya.</p>
 
 <details>
 <summary><h3>A. Beda tetap</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Barisan geometri sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Rasio tetap sampai pemeriksaan hasil pekerjaan tentang Rasio tetap, dengan penekanan pada Melipat berulang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rasio tetap sampai penerapan pada pertumbuhan, dengan penekanan pada melipat berulang.</p>
 
 <details>
 <summary><h3>A. Rasio tetap</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Pola pada bangun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jumlah batang korek api sampai Memeriksa dengan gambar, dengan penekanan pada Pola ubin.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah batang korek api sampai memeriksa dengan gambar, dengan penekanan pada pola ubin.</p>
 
 <details>
 <summary><h3>A. Jumlah batang korek api</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Teka-teki bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menebak bilangan dari petunjuk sampai penerapan Menebak bilangan dari petunjuk pada soal sehari-hari, dengan penekanan pada Bilangan yang hilang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menebak bilangan dari petunjuk sampai memeriksa jawaban dengan semua petunjuk, dengan penekanan pada bilangan yang hilang.</p>
 
 <details>
 <summary><h3>A. Menebak bilangan dari petunjuk</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Teka-teki logika aritmatika</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pernyataan benar dan salah sampai Menyingkirkan kemungkinan, dengan penekanan pada Menyusun urutan dari petunjuk.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pernyataan benar dan salah sampai menyingkirkan kemungkinan, dengan penekanan pada menyusun urutan dari petunjuk.</p>
 
 <details>
 <summary><h3>A. Pernyataan benar dan salah</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Strategi menghitung cepat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengelompokkan yang berjumlah sepuluh sampai pemeriksaan hasil pekerjaan tentang Mengelompokkan yang berjumlah sepuluh, dengan penekanan pada Memakai sifat penyebaran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengelompokkan yang berjumlah sepuluh sampai memeriksa hasil cara biasa, dengan penekanan pada memakai sifat penyebaran.</p>
 
 <details>
 <summary><h3>A. Mengelompokkan yang berjumlah sepuluh</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Sifat bilangan untuk berhitung</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bilangan genap dan ganjil sampai penerapan Bilangan genap dan ganjil pada soal sehari-hari, dengan penekanan pada Jumlah bilangan berurutan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bilangan genap dan ganjil sampai memeriksa dengan contoh, dengan penekanan pada jumlah bilangan berurutan.</p>
 
 <details>
 <summary><h3>A. Bilangan genap dan ganjil</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Perhitungan mundur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bekerja dari hasil akhir sampai Memilih kapan cara ini dipakai, dengan penekanan pada Membalik operasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bekerja dari hasil akhir sampai memilih kapan cara ini dipakai, dengan penekanan pada membalik operasi.</p>
 
 <details>
 <summary><h3>A. Bekerja dari hasil akhir</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Masalah usia</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Usia sekarang dan beberapa tahun lagi sampai pemeriksaan hasil pekerjaan tentang Usia sekarang dan beberapa tahun lagi, dengan penekanan pada Selisih usia tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari usia sekarang dan beberapa tahun lagi sampai memeriksa jawaban, dengan penekanan pada selisih usia tetap.</p>
 
 <details>
 <summary><h3>A. Usia sekarang dan beberapa tahun lagi</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Masalah kerja bersama</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Laju kerja per hari sampai Variasi jumlah pekerja, dengan penekanan pada Bekerja bersama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari laju kerja per hari sampai variasi jumlah pekerja, dengan penekanan pada bekerja bersama.</p>
 
 <details>
 <summary><h3>A. Laju kerja per hari</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Masalah campuran dan timbangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mencampur dua bahan sampai penerapan Mencampur dua bahan pada soal sehari-hari, dengan penekanan pada Kadar campuran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencampur dua bahan sampai memeriksa total berat, dengan penekanan pada kadar campuran.</p>
 
 <details>
 <summary><h3>A. Mencampur dua bahan</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Menghitung banyak cara sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Aturan perkalian sampai Memeriksa tidak ada yang terlewat, dengan penekanan pada Menyusun bilangan dari angka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan perkalian sampai memeriksa tidak ada yang terlewat, dengan penekanan pada menyusun bilangan dari angka.</p>
 
 <details>
 <summary><h3>A. Aturan perkalian</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Prinsip kandang merpati sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membagi benda ke kotak sampai pemeriksaan hasil pekerjaan tentang Membagi benda ke kotak, dengan penekanan pada Menjamin dua benda sekotak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi benda ke kotak sampai menjelaskan alasan jaminan, dengan penekanan pada menjamin dua benda sekotak.</p>
 
 <details>
 <summary><h3>A. Membagi benda ke kotak</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Soal olimpiade bilangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membaca soal dengan teliti sampai penerapan Membaca soal dengan teliti pada soal sehari-hari, dengan penekanan pada Menulis yang diketahui.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca soal dengan teliti sampai menuliskan jawaban disertai alasan, dengan penekanan pada menulis yang diketahui.</p>
 
 <details>
 <summary><h3>A. Membaca soal dengan teliti</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Soal olimpiade kombinatorik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menghitung susunan sampai Memeriksa dengan cara lain, dengan penekanan pada Menghitung pilihan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung susunan sampai memeriksa dengan cara lain, dengan penekanan pada menghitung pilihan.</p>
 
 <details>
 <summary><h3>A. Menghitung susunan</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Pembuktian sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membuktikan dengan contoh lengkap sampai penerapan Membuktikan dengan contoh lengkap pada soal sehari-hari, dengan penekanan pada Membuktikan dengan kontradiksi sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membuktikan dengan contoh lengkap sampai memeriksa celah argumen, dengan penekanan pada membuktikan dengan kontradiksi sederhana.</p>
 
 <details>
 <summary><h3>A. Membuktikan dengan contoh lengkap</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Menyusun soal sendiri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengubah soal yang sudah ada sampai pemeriksaan hasil pekerjaan tentang Mengubah soal yang sudah ada, dengan penekanan pada Menyusun soal berpola.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah soal yang sudah ada sampai menilai kualitas soal, dengan penekanan pada menyusun soal berpola.</p>
 
 <details>
 <summary><h3>A. Mengubah soal yang sudah ada</h3></summary>

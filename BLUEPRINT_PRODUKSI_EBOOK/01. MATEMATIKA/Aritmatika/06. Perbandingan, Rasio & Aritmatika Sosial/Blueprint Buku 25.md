@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Arti perbandingan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membandingkan dua besaran sampai penerapan Membandingkan dua besaran pada soal sehari-hari, dengan penekanan pada Menulis perbandingan dengan titik dua.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membandingkan dua besaran sampai satuan yang harus disamakan, dengan penekanan pada menulis perbandingan dengan titik dua.</p>
 
 <details>
 <summary><h3>A. Membandingkan dua besaran</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Perbandingan senilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Ciri besaran senilai sampai Memeriksa kewajaran hasil, dengan penekanan pada Tabel nilai berpasangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ciri besaran senilai sampai memeriksa kewajaran hasil, dengan penekanan pada tabel nilai berpasangan.</p>
 
 <details>
 <summary><h3>A. Ciri besaran senilai</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Perbandingan berbalik nilai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Ciri berbalik nilai sampai pemeriksaan hasil pekerjaan tentang Ciri berbalik nilai, dengan penekanan pada Pekerja dan waktu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ciri berbalik nilai sampai membedakan dari senilai, dengan penekanan pada pekerja dan waktu.</p>
 
 <details>
 <summary><h3>A. Ciri berbalik nilai</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Skala pada gambar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti skala sampai Memilih skala yang masuk akal, dengan penekanan pada Jarak pada peta ke jarak nyata.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti skala sampai memilih skala yang masuk akal, dengan penekanan pada jarak pada peta ke jarak nyata.</p>
 
 <details>
 <summary><h3>A. Arti skala</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Rasio pada campuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Resep dan perbandingan bahan sampai penerapan Resep dan perbandingan bahan pada soal sehari-hari, dengan penekanan pada Menggandakan campuran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari resep dan perbandingan bahan sampai memeriksa kekentalan hasil, dengan penekanan pada menggandakan campuran.</p>
 
 <details>
 <summary><h3>A. Resep dan perbandingan bahan</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Rasio bagian dan keseluruhan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membagi jumlah menurut rasio sampai Memeriksa jumlah akhir, dengan penekanan pada Menentukan bagian terbesar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membagi jumlah menurut rasio sampai memeriksa jumlah akhir, dengan penekanan pada menentukan bagian terbesar.</p>
 
 <details>
 <summary><h3>A. Membagi jumlah menurut rasio</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Kecepatan sebagai perbandingan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jarak per satuan waktu sampai pemeriksaan hasil pekerjaan tentang Jarak per satuan waktu, dengan penekanan pada Menghitung jarak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jarak per satuan waktu sampai kecepatan rata-rata perjalanan, dengan penekanan pada menghitung jarak.</p>
 
 <details>
 <summary><h3>A. Jarak per satuan waktu</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Harga satuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Harga per kilogram sampai penerapan Harga per kilogram pada soal sehari-hari, dengan penekanan pada Harga per lembar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari harga per kilogram sampai menghitung belanja campuran, dengan penekanan pada harga per lembar.</p>
 
 <details>
 <summary><h3>A. Harga per kilogram</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Untung dan rugi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Harga beli dan harga jual sampai Menentukan persentase rugi, dengan penekanan pada Untung sebagai selisih.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari harga beli dan harga jual sampai menentukan persentase rugi, dengan penekanan pada untung sebagai selisih.</p>
 
 <details>
 <summary><h3>A. Harga beli dan harga jual</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Harga jual dari persentase</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menghitung harga jual sampai pemeriksaan hasil pekerjaan tentang Menghitung harga jual, dengan penekanan pada Menghitung harga beli dari untung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung harga jual sampai soal pedagang pasar, dengan penekanan pada menghitung harga beli dari untung.</p>
 
 <details>
 <summary><h3>A. Menghitung harga jual</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Diskon dan rabat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Diskon tunggal sampai Membandingkan dua toko, dengan penekanan pada Diskon berganda.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari diskon tunggal sampai membandingkan dua toko, dengan penekanan pada diskon berganda.</p>
 
 <details>
 <summary><h3>A. Diskon tunggal</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Bruto, netto, dan tara</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Arti bruto dan netto sampai penerapan Arti bruto dan netto pada soal sehari-hari, dengan penekanan pada Tara sebagai kemasan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari arti bruto dan netto sampai memeriksa berat pada label, dengan penekanan pada tara sebagai kemasan.</p>
 
 <details>
 <summary><h3>A. Arti bruto dan netto</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Bunga tunggal dan pajak</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bunga per tahun sampai Memilih tabungan lebih untung, dengan penekanan pada Bunga per bulan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bunga per tahun sampai memilih tabungan lebih untung, dengan penekanan pada bunga per bulan.</p>
 
 <details>
 <summary><h3>A. Bunga per tahun</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Angsuran dan sisa hutang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Angsuran tetap sampai pemeriksaan hasil pekerjaan tentang Angsuran tetap, dengan penekanan pada Sisa setelah beberapa bulan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari angsuran tetap sampai membandingkan dua penawaran, dengan penekanan pada sisa setelah beberapa bulan.</p>
 
 <details>
 <summary><h3>A. Angsuran tetap</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Grafik dan tabel perbandingan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membaca tabel nilai sampai penerapan Membaca tabel nilai pada soal sehari-hari, dengan penekanan pada Membaca grafik garis lurus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca tabel nilai sampai grafik berbalik nilai, dengan penekanan pada membaca grafik garis lurus.</p>
 
 <details>
 <summary><h3>A. Membaca tabel nilai</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Soal cerita perbandingan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memilih senilai atau berbalik sampai Menulis kesimpulan, dengan penekanan pada Menyusun tabel bantu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih senilai atau berbalik sampai menulis kesimpulan, dengan penekanan pada menyusun tabel bantu.</p>
 
 <details>
 <summary><h3>A. Memilih senilai atau berbalik</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Taksiran pada aritmatika sosial</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menaksir harga belanja sampai penerapan Menaksir harga belanja pada soal sehari-hari, dengan penekanan pada Menaksir untung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir harga belanja sampai membandingkan dengan hasil tepat, dengan penekanan pada menaksir untung.</p>
 
 <details>
 <summary><h3>A. Menaksir harga belanja</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Menyusun rencana belanja</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyusun daftar kebutuhan sampai pemeriksaan hasil pekerjaan tentang Menyusun daftar kebutuhan, dengan penekanan pada Memilih kemasan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun daftar kebutuhan sampai menulis laporan singkat, dengan penekanan pada memilih kemasan.</p>
 
 <details>
 <summary><h3>A. Menyusun daftar kebutuhan</h3></summary>

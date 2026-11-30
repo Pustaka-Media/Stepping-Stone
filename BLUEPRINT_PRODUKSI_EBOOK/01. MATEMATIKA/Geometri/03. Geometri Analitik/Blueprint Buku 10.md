@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Sistem koordinat kartesius</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sumbu x dan y sampai penerapan Sumbu x dan y pada soal sehari-hari, dengan penekanan pada Kuadran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sumbu x dan y sampai membaca grafik, dengan penekanan pada kuadran.</p>
 
 <details>
 <summary><h3>A. Sumbu x dan y</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Jarak dua titik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Rumus jarak sampai Jarak pada denah, dengan penekanan pada Jarak pada sumbu yang sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus jarak sampai jarak pada denah, dengan penekanan pada jarak pada sumbu yang sama.</p>
 
 <details>
 <summary><h3>A. Rumus jarak</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Titik tengah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Rumus titik tengah sampai pemeriksaan hasil pekerjaan tentang Rumus titik tengah, dengan penekanan pada Titik tengah dari gambar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus titik tengah sampai penerapan pada peta, dengan penekanan pada titik tengah dari gambar.</p>
 
 <details>
 <summary><h3>A. Rumus titik tengah</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Kemiringan garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kemiringan dari dua titik sampai Membaca kemiringan dari grafik, dengan penekanan pada Kemiringan positif dan negatif.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kemiringan dari dua titik sampai membaca kemiringan dari grafik, dengan penekanan pada kemiringan positif dan negatif.</p>
 
 <details>
 <summary><h3>A. Kemiringan dari dua titik</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Persamaan garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bentuk y sama dengan mx tambah c sampai penerapan Bentuk y sama dengan mx tambah c pada soal sehari-hari, dengan penekanan pada Menentukan dari grafik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk y sama dengan mx tambah c sampai menulis persamaan rapi, dengan penekanan pada menentukan dari grafik.</p>
 
 <details>
 <summary><h3>A. Bentuk y sama dengan mx tambah c</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Garis sejajar dan tegak lurus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kemiringan garis sejajar sampai Memeriksa dengan gambar, dengan penekanan pada Kemiringan garis tegak lurus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kemiringan garis sejajar sampai memeriksa dengan gambar, dengan penekanan pada kemiringan garis tegak lurus.</p>
 
 <details>
 <summary><h3>A. Kemiringan garis sejajar</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Titik potong dua garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membaca titik potong dari grafik sampai pemeriksaan hasil pekerjaan tentang Membaca titik potong dari grafik, dengan penekanan pada Menyelesaikan dengan substitusi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca titik potong dari grafik sampai memeriksa hasil, dengan penekanan pada menyelesaikan dengan substitusi.</p>
 
 <details>
 <summary><h3>A. Membaca titik potong dari grafik</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Pertidaksamaan pada bidang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Setengah bidang sampai penerapan Setengah bidang pada soal sehari-hari, dengan penekanan pada Menggambar garis batas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari setengah bidang sampai penerapan pada batasan produksi, dengan penekanan pada menggambar garis batas.</p>
 
 <details>
 <summary><h3>A. Setengah bidang</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Lingkaran dan persamaannya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pusat dan jari-jari sampai Menggambar lingkaran, dengan penekanan pada Persamaan lingkaran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pusat dan jari-jari sampai menggambar lingkaran, dengan penekanan pada persamaan lingkaran.</p>
 
 <details>
 <summary><h3>A. Pusat dan jari-jari</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Garis singgung lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Garis singgung di satu titik sampai pemeriksaan hasil pekerjaan tentang Garis singgung di satu titik, dengan penekanan pada Tegak lurus jari-jari.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis singgung di satu titik sampai penerapan pada roda, dengan penekanan pada tegak lurus jari-jari.</p>
 
 <details>
 <summary><h3>A. Garis singgung di satu titik</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Konsep irisan kerucut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kerucut dan bidang pemotong sampai Contoh pada benda nyata, dengan penekanan pada Jenis irisan yang muncul.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kerucut dan bidang pemotong sampai contoh pada benda nyata, dengan penekanan pada jenis irisan yang muncul.</p>
 
 <details>
 <summary><h3>A. Kerucut dan bidang pemotong</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Parabola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bentuk persamaan sampai penerapan Bentuk persamaan pada soal sehari-hari, dengan penekanan pada Titik puncak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk persamaan sampai penerapan pada lintasan, dengan penekanan pada titik puncak.</p>
 
 <details>
 <summary><h3>A. Bentuk persamaan</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Elips</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pusat dan sumbu sampai Penerapan pada orbit, dengan penekanan pada Persamaan sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pusat dan sumbu sampai penerapan pada orbit, dengan penekanan pada persamaan sederhana.</p>
 
 <details>
 <summary><h3>A. Pusat dan sumbu</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Hiperbola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bentuk persamaan sampai pemeriksaan hasil pekerjaan tentang Bentuk persamaan, dengan penekanan pada Asimtot.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk persamaan sampai penerapan pada navigasi, dengan penekanan pada asimtot.</p>
 
 <details>
 <summary><h3>A. Bentuk persamaan</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Transformasi pada bidang koordinat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Translasi titik sampai penerapan Translasi titik pada soal sehari-hari, dengan penekanan pada Pencerminan terhadap sumbu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari translasi titik sampai menulis hasil transformasi, dengan penekanan pada pencerminan terhadap sumbu.</p>
 
 <details>
 <summary><h3>A. Translasi titik</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Luas bangun lewat koordinat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Luas dengan rumus shoelace sampai Penerapan pada peta, dengan penekanan pada Memecah menjadi segitiga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas dengan rumus shoelace sampai penerapan pada peta, dengan penekanan pada memecah menjadi segitiga.</p>
 
 <details>
 <summary><h3>A. Luas dengan rumus shoelace</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Jarak titik ke garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Garis mendatar dan tegak sampai penerapan Garis mendatar dan tegak pada soal sehari-hari, dengan penekanan pada Rumus jarak.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis mendatar dan tegak sampai penerapan pada toleransi, dengan penekanan pada rumus jarak.</p>
 
 <details>
 <summary><h3>A. Garis mendatar dan tegak</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Pemodelan dengan koordinat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menerjemahkan situasi ke koordinat sampai pemeriksaan hasil pekerjaan tentang Menerjemahkan situasi ke koordinat, dengan penekanan pada Memilih sumbu yang tepat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menerjemahkan situasi ke koordinat sampai menyajikan kesimpulan, dengan penekanan pada memilih sumbu yang tepat.</p>
 
 <details>
 <summary><h3>A. Menerjemahkan situasi ke koordinat</h3></summary>

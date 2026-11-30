@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Geometri pada bangunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bentuk atap sampai penerapan Bentuk atap pada soal sehari-hari, dengan penekanan pada Rangka segitiga yang kaku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk atap sampai memeriksa kemiringan, dengan penekanan pada rangka segitiga yang kaku.</p>
 
 <details>
 <summary><h3>A. Bentuk atap</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Geometri pada kemasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jaring-jaring kemasan sampai Membandingkan dua kemasan, dengan penekanan pada Efisiensi bahan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jaring-jaring kemasan sampai membandingkan dua kemasan, dengan penekanan pada efisiensi bahan.</p>
 
 <details>
 <summary><h3>A. Jaring-jaring kemasan</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Geometri pada transportasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Jarak tempuh sampai pemeriksaan hasil pekerjaan tentang Jarak tempuh, dengan penekanan pada Radius putar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jarak tempuh sampai memeriksa kewajaran, dengan penekanan pada radius putar.</p>
 
 <details>
 <summary><h3>A. Jarak tempuh</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Geometri pada alam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Pola sarang lebah sampai Menjelaskan manfaat bentuk, dengan penekanan pada Susunan daun.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pola sarang lebah sampai menjelaskan manfaat bentuk, dengan penekanan pada susunan daun.</p>
 
 <details>
 <summary><h3>A. Pola sarang lebah</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Geometri pada peta dan navigasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Skala peta sampai penerapan Skala peta pada soal sehari-hari, dengan penekanan pada Jarak lurus dan jarak jalan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari skala peta sampai memeriksa hasil, dengan penekanan pada jarak lurus dan jarak jalan.</p>
 
 <details>
 <summary><h3>A. Skala peta</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Soal olimpiade sudut</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mencari sudut tersembunyi sampai Memeriksa jawaban, dengan penekanan pada Memakai garis bantu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencari sudut tersembunyi sampai memeriksa jawaban, dengan penekanan pada memakai garis bantu.</p>
 
 <details>
 <summary><h3>A. Mencari sudut tersembunyi</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Soal olimpiade luas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Luas bangun tak beraturan sampai pemeriksaan hasil pekerjaan tentang Luas bangun tak beraturan, dengan penekanan pada Memecah dan menggeser bagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas bangun tak beraturan sampai memeriksa hasil, dengan penekanan pada memecah dan menggeser bagian.</p>
 
 <details>
 <summary><h3>A. Luas bangun tak beraturan</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Soal olimpiade kesebangunan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Perbandingan sisi sampai penerapan Perbandingan sisi pada soal sehari-hari, dengan penekanan pada Mencari panjang yang hilang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari perbandingan sisi sampai memeriksa kewajaran, dengan penekanan pada mencari panjang yang hilang.</p>
 
 <details>
 <summary><h3>A. Perbandingan sisi</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Soal olimpiade lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sudut pada lingkaran sampai Memeriksa hasil, dengan penekanan pada Tali busur dan busur.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut pada lingkaran sampai memeriksa hasil, dengan penekanan pada tali busur dan busur.</p>
 
 <details>
 <summary><h3>A. Sudut pada lingkaran</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Soal olimpiade bangun ruang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Irisan pada kubus sampai pemeriksaan hasil pekerjaan tentang Irisan pada kubus, dengan penekanan pada Jarak pada ruang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari irisan pada kubus sampai memeriksa hasil, dengan penekanan pada jarak pada ruang.</p>
 
 <details>
 <summary><h3>A. Irisan pada kubus</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Strategi mengerjakan soal geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menggambar dengan tepat sampai Memeriksa satuan dan kewajaran, dengan penekanan pada Menandai yang diketahui.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggambar dengan tepat sampai memeriksa satuan dan kewajaran, dengan penekanan pada menandai yang diketahui.</p>
 
 <details>
 <summary><h3>A. Menggambar dengan tepat</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Pembuktian dalam geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Bukti dua kolom sampai penerapan Bukti dua kolom pada soal sehari-hari, dengan penekanan pada Bukti dengan kontradiksi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bukti dua kolom sampai memeriksa celah bukti, dengan penekanan pada bukti dengan kontradiksi.</p>
 
 <details>
 <summary><h3>A. Bukti dua kolom</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Geometri pada desain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Proporsi dan rasio sampai Menilai hasil desain, dengan penekanan pada Pola pengubinan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari proporsi dan rasio sampai menilai hasil desain, dengan penekanan pada pola pengubinan.</p>
 
 <details>
 <summary><h3>A. Proporsi dan rasio</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Geometri pada pengukuran lapangan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengukur dengan pita sampai pemeriksaan hasil pekerjaan tentang Mengukur dengan pita, dengan penekanan pada Mengukur sudut dengan alat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur dengan pita sampai memeriksa ketelitian, dengan penekanan pada mengukur sudut dengan alat.</p>
 
 <details>
 <summary><h3>A. Mengukur dengan pita</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Geometri pada konstruksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menentukan siku bangunan sampai penerapan Menentukan siku bangunan pada soal sehari-hari, dengan penekanan pada Mengukur kemiringan atap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan siku bangunan sampai menaksir biaya, dengan penekanan pada mengukur kemiringan atap.</p>
 
 <details>
 <summary><h3>A. Menentukan siku bangunan</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Geometri pada teknologi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Layar dan resolusi sampai Menjelaskan perhitungan, dengan penekanan pada Sudut pandang kamera.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari layar dan resolusi sampai menjelaskan perhitungan, dengan penekanan pada sudut pandang kamera.</p>
 
 <details>
 <summary><h3>A. Layar dan resolusi</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Proyek pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyusun rencana sampai penerapan Menyusun rencana pada soal sehari-hari, dengan penekanan pada Mengumpulkan data.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun rencana sampai menulis laporan, dengan penekanan pada mengumpulkan data.</p>
 
 <details>
 <summary><h3>A. Menyusun rencana</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Menyusun soal geometri sendiri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengubah soal yang ada sampai pemeriksaan hasil pekerjaan tentang Mengubah soal yang ada, dengan penekanan pada Menyusun soal bertingkat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah soal yang ada sampai menilai kualitas soal, dengan penekanan pada menyusun soal bertingkat.</p>
 
 <details>
 <summary><h3>A. Mengubah soal yang ada</h3></summary>

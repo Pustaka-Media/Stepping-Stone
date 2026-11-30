@@ -5,7 +5,7 @@
 <details>
 <summary><h2>Bab 1: Besaran dan satuan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Besaran yang diukur sampai penerapan Besaran yang diukur pada soal sehari-hari, dengan penekanan pada Satuan baku dan tidak baku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari besaran yang diukur sampai kesalahan membaca alat, dengan penekanan pada satuan baku dan tidak baku.</p>
 
 <details>
 <summary><h3>A. Besaran yang diukur</h3></summary>
@@ -42,7 +42,7 @@
 <details>
 <summary><h2>Bab 2: Satuan panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Milimeter sampai kilometer sampai Memilih satuan yang tepat, dengan penekanan pada Hubungan antar satuan panjang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari milimeter sampai kilometer sampai memilih satuan yang tepat, dengan penekanan pada hubungan antar satuan panjang.</p>
 
 <details>
 <summary><h3>A. Milimeter sampai kilometer</h3></summary>
@@ -74,7 +74,7 @@
 <details>
 <summary><h2>Bab 3: Mengukur panjang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mengukur dengan penggaris sampai pemeriksaan hasil pekerjaan tentang Mengukur dengan penggaris, dengan penekanan pada Mengukur dengan meteran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur dengan penggaris sampai menghitung selisih ukuran, dengan penekanan pada mengukur dengan meteran.</p>
 
 <details>
 <summary><h3>A. Mengukur dengan penggaris</h3></summary>
@@ -116,7 +116,7 @@
 <details>
 <summary><h2>Bab 4: Keliling dan panjang total</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Keliling bangun sederhana sampai Memeriksa hasil dengan gambar, dengan penekanan pada Panjang tali yang dibutuhkan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari keliling bangun sederhana sampai memeriksa hasil dengan gambar, dengan penekanan pada panjang tali yang dibutuhkan.</p>
 
 <details>
 <summary><h3>A. Keliling bangun sederhana</h3></summary>
@@ -148,7 +148,7 @@
 <details>
 <summary><h2>Bab 5: Satuan massa</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Gram sampai kilogram sampai penerapan Gram sampai kilogram pada soal sehari-hari, dengan penekanan pada Hubungan antar satuan massa.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari gram sampai kilogram sampai memilih satuan yang tepat, dengan penekanan pada hubungan antar satuan massa.</p>
 
 <details>
 <summary><h3>A. Gram sampai kilogram</h3></summary>
@@ -185,7 +185,7 @@
 <details>
 <summary><h2>Bab 6: Bruto, netto, tara pada kemasan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membaca label kemasan sampai Memeriksa kewajaran label, dengan penekanan pada Menghitung isi bersih.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca label kemasan sampai memeriksa kewajaran label, dengan penekanan pada menghitung isi bersih.</p>
 
 <details>
 <summary><h3>A. Membaca label kemasan</h3></summary>
@@ -217,7 +217,7 @@
 <details>
 <summary><h2>Bab 7: Satuan waktu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Detik, menit, jam sampai pemeriksaan hasil pekerjaan tentang Detik, menit, jam, dengan penekanan pada Hubungan antar satuan waktu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari detik, menit, jam sampai menjumlah waktu kegiatan, dengan penekanan pada hubungan antar satuan waktu.</p>
 
 <details>
 <summary><h3>A. Detik, menit, jam</h3></summary>
@@ -259,7 +259,7 @@
 <details>
 <summary><h2>Bab 8: Kalender dan tanggal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Nama bulan dan jumlah hari sampai penerapan Nama bulan dan jumlah hari pada soal sehari-hari, dengan penekanan pada Tahun kabisat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari nama bulan dan jumlah hari sampai menentukan hari pada tanggal, dengan penekanan pada tahun kabisat.</p>
 
 <details>
 <summary><h3>A. Nama bulan dan jumlah hari</h3></summary>
@@ -296,7 +296,7 @@
 <details>
 <summary><h2>Bab 9: Jadwal dan durasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Menyusun jadwal harian sampai Memeriksa jadwal yang mungkin, dengan penekanan pada Menghitung durasi kegiatan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun jadwal harian sampai memeriksa jadwal yang mungkin, dengan penekanan pada menghitung durasi kegiatan.</p>
 
 <details>
 <summary><h3>A. Menyusun jadwal harian</h3></summary>
@@ -328,7 +328,7 @@
 <details>
 <summary><h2>Bab 10: Satuan luas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Sentimeter persegi dan meter persegi sampai pemeriksaan hasil pekerjaan tentang Sentimeter persegi dan meter persegi, dengan penekanan pada Mengubah satuan luas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sentimeter persegi dan meter persegi sampai memilih satuan luas, dengan penekanan pada mengubah satuan luas.</p>
 
 <details>
 <summary><h3>A. Sentimeter persegi dan meter persegi</h3></summary>
@@ -370,7 +370,7 @@
 <details>
 <summary><h2>Bab 11: Satuan volume</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Kubik dan liter sampai Memilih satuan volume, dengan penekanan pada Hubungan liter dan mililiter.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kubik dan liter sampai memilih satuan volume, dengan penekanan pada hubungan liter dan mililiter.</p>
 
 <details>
 <summary><h3>A. Kubik dan liter</h3></summary>
@@ -402,7 +402,7 @@
 <details>
 <summary><h2>Bab 12: Kapasitas dan debit</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Volume per satuan waktu sampai penerapan Volume per satuan waktu pada soal sehari-hari, dengan penekanan pada Menghitung waktu pengisian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari volume per satuan waktu sampai memeriksa hasil dengan taksiran, dengan penekanan pada menghitung waktu pengisian.</p>
 
 <details>
 <summary><h3>A. Volume per satuan waktu</h3></summary>
@@ -439,7 +439,7 @@
 <details>
 <summary><h2>Bab 13: Satuan suhu</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Celcius dan reamur sampai Memeriksa titik tetap, dengan penekanan pada Fahrenheit.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari celcius dan reamur sampai memeriksa titik tetap, dengan penekanan pada fahrenheit.</p>
 
 <details>
 <summary><h3>A. Celcius dan reamur</h3></summary>
@@ -471,7 +471,7 @@
 <details>
 <summary><h2>Bab 14: Satuan lain dan kecepatan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Satuan kecepatan sampai pemeriksaan hasil pekerjaan tentang Satuan kecepatan, dengan penekanan pada Mengubah kilometer per jam ke meter per detik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari satuan kecepatan sampai memilih satuan yang lazim, dengan penekanan pada mengubah kilometer per jam ke meter per detik.</p>
 
 <details>
 <summary><h3>A. Satuan kecepatan</h3></summary>
@@ -513,7 +513,7 @@
 <details>
 <summary><h2>Bab 15: Konversi bertingkat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Dua kali mengubah satuan sampai penerapan Dua kali mengubah satuan pada soal sehari-hari, dengan penekanan pada Satuan campuran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua kali mengubah satuan sampai memeriksa hasil akhir, dengan penekanan pada satuan campuran.</p>
 
 <details>
 <summary><h3>A. Dua kali mengubah satuan</h3></summary>
@@ -550,7 +550,7 @@
 <details>
 <summary><h2>Bab 16: Taksiran hasil ukur</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Membulatkan hasil ukur sampai Membandingkan dengan hasil ukur, dengan penekanan pada Menaksir panjang tanpa alat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membulatkan hasil ukur sampai membandingkan dengan hasil ukur, dengan penekanan pada menaksir panjang tanpa alat.</p>
 
 <details>
 <summary><h3>A. Membulatkan hasil ukur</h3></summary>
@@ -582,7 +582,7 @@
 <details>
 <summary><h2>Bab 17: Soal cerita pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Memilih operasi sampai penerapan Memilih operasi pada soal sehari-hari, dengan penekanan pada Menyamakan satuan lebih dahulu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih operasi sampai menulis kesimpulan, dengan penekanan pada menyamakan satuan lebih dahulu.</p>
 
 <details>
 <summary><h3>A. Memilih operasi</h3></summary>
@@ -619,7 +619,7 @@
 <details>
 <summary><h2>Bab 18: Menyusun laporan pengukuran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari Mencatat data dalam tabel sampai pemeriksaan hasil pekerjaan tentang Mencatat data dalam tabel, dengan penekanan pada Menulis satuan pada setiap angka.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mencatat data dalam tabel sampai memeriksa konsistensi data, dengan penekanan pada menulis satuan pada setiap angka.</p>
 
 <details>
 <summary><h3>A. Mencatat data dalam tabel</h3></summary>
