@@ -52,11 +52,19 @@ DEFAULT_RULES = {
         "Definisi & notasi",
         "Rumus & prosedur",
         "Contoh & latihan",
-        "Batas & asumsi",
+        "Batas Cakupan",
         "Keterkaitan",
+        "Kesalahan umum",
     ],
-    "label_opsional": "Kesalahan umum",
-    "label_wajib_terisi": ["Tujuan", "Poin bahasan", "Batas & asumsi"],
+    "label_opsional": "",
+    "label_wajib_terisi": ["Tujuan", "Poin bahasan", "Batas Cakupan"],
+    "label_alias": {
+        "batas & asumsi": "batas cakupan",
+        "batas dan asumsi": "batas cakupan",
+        "asumsi & batas": "batas cakupan",
+        "batas & ruang lingkup": "batas cakupan",
+    },
+    "format_lama_diizinkan": True,
     "frasa_brief_terlarang": [
         "jelaskan konsep dasar",
         "bahas materi secara lengkap",
@@ -86,6 +94,21 @@ POLA_LABEL = re.compile(
 POLA_CATATAN = re.compile(r"\*\*Catatan:\*\*", re.I)
 POLA_BRIEF = re.compile(r"\*\*Brief\s*:?\*\*|^\*\*Brief:\*\*", re.I | re.M)
 POLA_NAMA_BERKAS = re.compile(r"Blueprint\s+Buku\s+(\d+)\.md$", re.I)
+
+# --- bentuk baru: markup HTML (PANDUAN_PEMBAGUNAN_BLUEPRINT, Aturan 5 & 6) -----
+POLA_H1_HTML = re.compile(r"^[ \t]*<h1[^>]*>\s*(.+?)\s*</h1>[ \t]*$", re.M | re.I)
+POLA_H2_BUKU_HTML = re.compile(r"<h2[^>]*>\s*Daftar\s+Bab\s+Buku\s+(\d+)\s*</h2>", re.I)
+POLA_BAB_HTML = re.compile(
+    r"<summary>\s*<h2[^>]*>\s*Bab\s+(\d+)\s*[:.\-]\s*(.*?)\s*</h2>\s*</summary>", re.S | re.I
+)
+POLA_SUBBAB_HTML = re.compile(
+    r"<summary>\s*<h3[^>]*>\s*([A-Z])\s*\.\s*(.*?)\s*</h3>\s*</summary>", re.S | re.I
+)
+POLA_LABEL_HTML = re.compile(r"<h4[^>]*>\s*([^<]{2,60}?)\s*</h4>(.*?)(?=<h4|\Z)", re.S | re.I)
+POLA_CATATAN_HTML = re.compile(r"<strong>\s*Catatan\s*:?\s*</strong>", re.I)
+POLA_BRIEF_MANA = re.compile(
+    r"(\*\*Brief\s*:?\s*\*\*|<strong>\s*Brief\s*:?\s*</strong>)", re.I
+)
 
 
 def normal_label(text: str) -> str:
@@ -162,6 +185,11 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
 
     # --- H1 judul buku ----------------------------------------------------
     h1 = POLA_H1.findall(teks)
+    bentuk_h1_html = False
+    if not h1:
+        h1 = POLA_H1_HTML.findall(teks)
+        if h1:
+            bentuk_h1_html = True
     if not h1:
         if re.search(r"<summary>\s*<h1>", teks, re.I):
             err("P3A-02", "Judul buku masih dibungkus <details><summary><h1> "
@@ -173,13 +201,14 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
         if len(h1) > 1:
             warn("P3A-03", f"Ada {len(h1)} H1; seharusnya hanya satu judul buku.")
         baris_berisi = [ln for ln in teks.splitlines() if ln.strip()]
-        if baris_berisi and not POLA_H1.match(baris_berisi[0]):
+        if baris_berisi and not (POLA_H1.match(baris_berisi[0]) or POLA_H1_HTML.match(baris_berisi[0])):
             warn("P3A-04", "Baris pertama bukan H1 judul buku.")
 
     # --- H2 Daftar Bab Buku NN -------------------------------------------
-    h2 = POLA_H2_BUKU.findall(teks)
+    h2 = POLA_H2_BUKU.findall(teks) or POLA_H2_BUKU_HTML.findall(teks)
     if not h2:
-        err("P3A-05", "Tidak ada H2 '## Daftar Bab Buku NN'.")
+        err("P3A-05", "Tidak ada H2 'Daftar Bab Buku NN' — boleh '## Daftar Bab Buku NN' "
+                      "atau '<h2>Daftar Bab Buku NN</h2>'.")
     else:
         h.nomor_h2 = h2[0]
         if len(h2) > 1:
@@ -199,11 +228,20 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
                     "Ini stub, bukan blueprint.")
 
     # --- daftar bab -------------------------------------------------------
-    bab = list(POLA_BAB.finditer(teks))
+    bab = sorted(
+        list(POLA_BAB.finditer(teks)) + list(POLA_BAB_HTML.finditer(teks)),
+        key=lambda m: m.start(),
+    )
     h.jumlah_bab = len(bab)
+    bentuk_baru = bool(POLA_BAB_HTML.search(teks))
     if h.jumlah_bab == 0:
-        err("P6-01", "Tidak ada bab terdeteksi (pola '<strong>Bab N: ...</strong>').")
+        err("P6-01", "Tidak ada bab terdeteksi (pola '<summary><h2>Bab N: ...</h2></summary>' "
+                     "atau bentuk lama '<summary><strong>Bab N: ...</strong></summary>').")
         return h
+    if not bentuk_baru:
+        warn("P7-05", "Berkas masih memakai bentuk lama '<summary><strong>' dan belum memakai "
+                      "<h2>/<h3>/<h4>; label ke-8 'Kesalahan umum' belum diwajibkan. "
+                      "Bentuk wajib sekarang mengikuti Aturan 5-6.")
 
     nomor_bab = [int(b.group(1)) for b in bab]
     if nomor_bab != list(range(1, len(nomor_bab) + 1)):
@@ -228,14 +266,18 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
             err("P3A-08", "Judul bab mengandung tag; toggle rusak.", label_bab)
 
         # Catatan bab
-        n_catatan = len(POLA_CATATAN.findall(blok[: blok.find("</details>")] if "</details>" in blok else blok))
+        potong = blok[: blok.find("</details>")] if "</details>" in blok else blok
+        n_catatan = len(POLA_CATATAN.findall(potong)) + len(POLA_CATATAN_HTML.findall(potong))
         if n_catatan == 0:
             err("P3A-09", "Bab tidak punya paragraf '**Catatan:**' tepat setelah judul bab.", label_bab)
         elif not _catatan_terisi(blok):
             warn("P3A-10", "Catatan bab kosong (masih '—' atau belum diisi).", label_bab)
 
         # Subbab
-        subbab = list(POLA_SUBBAB.finditer(blok))
+        subbab = sorted(
+            list(POLA_SUBBAB.finditer(blok)) + list(POLA_SUBBAB_HTML.finditer(blok)),
+            key=lambda m: m.start(),
+        )
         jumlah_subbab_list.append(len(subbab))
         h.jumlah_subbab += len(subbab)
         h.bab_detail.append(
@@ -261,7 +303,7 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
             b = subbab[j + 1].start() if j + 1 < len(subbab) else len(blok)
             blok_sb = blok[a:b]
 
-            n_brief = len(re.findall(r"\*\*Brief\s*:?\s*\*\*", blok_sb, re.I))
+            n_brief = len(POLA_BRIEF_MANA.findall(blok_sb))
             h.jumlah_brief += n_brief
             h.bab_detail[-1]["brief"] += n_brief
 
@@ -272,7 +314,7 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
                 err("P8-02", f"Subbab punya {n_brief} Brief; harus tepat 1.", kode_sb)
                 continue
 
-            audit_brief(blok_sb, rules, kode_sb, err, warn)
+            audit_brief(blok_sb, rules, kode_sb, err, warn, bentuk_lama=not bentuk_baru)
 
     # variasi subbab dalam satu buku
     if rules["wajib_variasi_subbab_dalam_buku"] and len(jumlah_subbab_list) >= 3:
@@ -289,24 +331,45 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
 def _catatan_terisi(blok_bab: str) -> bool:
     m = re.search(r"\*\*Catatan:\*\*\s*(.+)", blok_bab, re.I)
     if not m:
+        m = re.search(r"<strong>\s*Catatan\s*:?\s*</strong>\s*(.+)", blok_bab, re.I)
+    if not m:
         return False
-    isi = m.group(1).strip()
+    isi = re.sub(r"<[^>]+>", " ", m.group(1)).strip()
     return isi.lower() not in KOSONG and len(isi) > 3
 
 
-def audit_brief(blok_sb: str, rules: dict, kode_sb: str, err, warn):
+def audit_brief(blok_sb: str, rules: dict, kode_sb: str, err, warn, bentuk_lama: bool = False):
     """Periksa label Brief: jumlah, urutan, kelengkapan isi, frasa terlarang."""
-    after = blok_sb.split("**Brief", 1)[-1]
-    label = [(m.group(1).strip(), m.group(2).strip()) for m in POLA_LABEL.finditer(after)]
+    m_brief = POLA_BRIEF_MANA.search(blok_sb)
+    after = blok_sb[m_brief.end():] if m_brief else blok_sb
 
+    # bentuk lama: '- **Label:** isi'  |  bentuk baru: '<h4>Label</h4><p>isi</p>'
+    label = [(m.group(1).strip(), m.group(2).strip()) for m in POLA_LABEL.finditer(after)]
+    label_html = [
+        (m.group(1).strip(), re.sub(r"<[^>]+>", " ", m.group(2)).strip())
+        for m in POLA_LABEL_HTML.finditer(after)
+    ]
+    if label_html:
+        label = label_html
+
+    alias = {normal_label(k): normal_label(v) for k, v in (rules.get("label_alias") or {}).items()}
     wajib = [normal_label(x) for x in rules["label_wajib"]]
-    opsional = normal_label(rules["label_opsional"])
-    ditemukan = [normal_label(l) for l, _ in label]
+    opsional = normal_label(rules.get("label_opsional") or "")
+    mentah = [normal_label(l) for l, _ in label]
+    ditemukan = [alias.get(d, d) for d in mentah]
+
+    # berkas bentuk lama: label ke-8 ('Kesalahan umum') belum diwajibkan,
+    # supaya berkas yang sudah lulus tidak langsung gugur. Bentuk baru: wajib 8.
+    if bentuk_lama and normal_label("Kesalahan umum") in wajib:
+        # Berkas bentuk lama: label ke-8 belum diwajibkan. Peringatannya cukup
+        # sekali per berkas (P7-05), bukan sekali per subbab, supaya keluaran
+        # audit tidak tenggelam.
+        wajib = [w for w in wajib if w != normal_label("Kesalahan umum")]
 
     # Brief versi lama: daftar 10 komponen yang sudah DIHAPUS Pasal 8 (2026-10-18)
     lama = {"cakupan", "kedalaman", "istilah & definisi", "notasi",
-            "persamaan atau metode", "asumsi & batas", "contoh penerapan"}
-    kena_lama = [d for d in ditemukan if d in lama]
+            "persamaan atau metode", "contoh penerapan"}
+    kena_lama = [d for d in mentah if d in lama]
     if kena_lama:
         err("P8-10", "Brief masih memakai daftar 10 komponen LAMA yang sudah dihapus Pasal 8 "
                      f"(ditemukan: {', '.join(sorted(set(kena_lama)))}). Ganti ke 7 label inti baru.", kode_sb)
@@ -323,8 +386,9 @@ def audit_brief(blok_sb: str, rules: dict, kode_sb: str, err, warn):
         err("P8-04", f"Label Brief dobel: {', '.join(dup)}.", kode_sb)
 
     # label asing (bukan 7 wajib + 1 opsional)
-    asing = [l for l, d in zip([x for x in label], ditemukan)
-             if d not in wajib + [opsional]]
+    # 'Kesalahan umum' selalu dikenal walau pada berkas bentuk lama belum wajib.
+    dikenal = set(wajib) | {normal_label("Kesalahan umum"), opsional}
+    asing = [l for l, d in zip([x for x in label], ditemukan) if d not in dikenal]
     if asing:
         warn("P8-05", f"Label tak dikenal: {', '.join(a for a, _ in asing)}.", kode_sb)
 
@@ -340,7 +404,8 @@ def audit_brief(blok_sb: str, rules: dict, kode_sb: str, err, warn):
     # isi wajib nyata
     peta = {}
     for nama, isi in label:
-        peta.setdefault(normal_label(nama), isi)
+        kunci = normal_label(nama)
+        peta.setdefault(alias.get(kunci, kunci), isi)
     for nama in rules["label_wajib_terisi"]:
         k = normal_label(nama)
         isi = peta.get(k, "")

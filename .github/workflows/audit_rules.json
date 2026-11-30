@@ -1,71 +1,79 @@
 {
-  "_catatan": "Aturan resmi dari Memori Induk Arena Agent AI. Ubah angka di sini HANYA atas Perintah Operator.",
-
-  "root_blueprint": "BLUEPRINT_PRODUKSI_EBOOK",
-
-  "bab_min": 18,
-  "bab_max": 24,
-
-  "subbab_min": 5,
-  "subbab_max": 7,
-
-  "min_byte_berkas": 1000,
-
-  "label_wajib": [
-    "Tujuan",
-    "Poin bahasan",
-    "Definisi & notasi",
-    "Rumus & prosedur",
-    "Contoh & latihan",
-    "Batas & asumsi",
-    "Keterkaitan"
-  ],
-  "label_opsional": "Kesalahan umum",
-  "label_wajib_terisi": ["Tujuan", "Poin bahasan", "Batas & asumsi"],
-
-  "frasa_brief_terlarang": [
-    "jelaskan konsep dasar",
-    "bahas materi secara lengkap",
-    "berikan contoh yang relevan",
-    "jelaskan penerapan dalam kehidupan sehari-hari",
-    "uraikan teori dan rumus",
-    "bahas kelebihan dan kekurangan"
-  ],
-
-  "wajib_variasi_bab_antar_buku": true,
-  "wajib_variasi_subbab_dalam_buku": true,
-
-  "_cara_menambah_aturan": [
-    "Tambahkan objek baru di dalam array aturan_tambahan.",
-    "tipe yang tersedia: larang_regex, wajib_regex, larang_kata, wajib_kata, min_kata.",
-    "tingkat: ERROR (menolak merge) atau WARN (hanya dilaporkan).",
-    "Tidak perlu mengubah kode Python."
-  ],
-
-  "aturan_tambahan": [
-    {
-      "id": "001",
-      "nama": "Batas bingkai/buku tidak boleh disamarkan",
-      "tipe": "larang_regex",
-      "pola": "TODO|TBD|\\bLorem ipsum\\b",
-      "pesan": "Ada penanda TODO/TBD/Lorem ipsum yang tertinggal di blueprint.",
-      "tingkat": "ERROR"
-    },
-    {
-      "id": "002",
-      "nama": "Batas bingkai/buku tidak boleh disamarkan",
-      "tipe": "wajib_regex",
-      "pola": "\\*\\*Brief:\\*\\*",
-      "pesan": "Berkas ini tidak punya satu pun blok '**Brief:**'.",
-      "tingkat": "ERROR"
-    },
-    {
-      "id": "900",
-      "nama": "Blueprint tidak boleh menyuruh agent mengarang sumber",
-      "tipe": "larang_kata",
-      "kata": ["karang", "mengarang", "buat-buat"],
-      "pesan": "Ada instruksi yang membolehkan mengarang isi.",
-      "tingkat": "WARN"
-    }
-  ]
+ "_catatan": "Aturan resmi dari Memori Induk Arena Agent AI. Ubah angka di sini HANYA atas Perintah Operator.",
+ "root_blueprint": "BLUEPRINT_PRODUKSI_EBOOK",
+ "bab_min": 18,
+ "bab_max": 24,
+ "subbab_min": 5,
+ "subbab_max": 7,
+ "min_byte_berkas": 1000,
+ "label_wajib": [
+  "Tujuan",
+  "Poin bahasan",
+  "Definisi & notasi",
+  "Rumus & prosedur",
+  "Contoh & latihan",
+  "Batas Cakupan",
+  "Keterkaitan",
+  "Kesalahan umum"
+ ],
+ "label_opsional": "",
+ "label_wajib_terisi": [
+  "Tujuan",
+  "Poin bahasan",
+  "Batas Cakupan"
+ ],
+ "label_alias": {
+  "batas & asumsi": "batas cakupan",
+  "batas dan asumsi": "batas cakupan",
+  "asumsi & batas": "batas cakupan",
+  "batas & ruang lingkup": "batas cakupan"
+ },
+ "format_lama_diizinkan": true,
+ "_catatan_bentuk": "Bentuk baru (PANDUAN_PEMBAGUNAN_BLUEPRINT Aturan 5-6): Bab=<h2>, Subbab=<h3>, Label=<h4> di dalam <details>. Bentuk lama tetap diterima sampai Operator memerintahkan migrasi, tetapi diberi WARN P7-05/P8-11 dan belum diwajibkan label ke-8.",
+ "frasa_brief_terlarang": [
+  "jelaskan konsep dasar",
+  "bahas materi secara lengkap",
+  "berikan contoh yang relevan",
+  "jelaskan penerapan dalam kehidupan sehari-hari",
+  "uraikan teori dan rumus",
+  "bahas kelebihan dan kekurangan"
+ ],
+ "wajib_variasi_bab_antar_buku": true,
+ "wajib_variasi_subbab_dalam_buku": true,
+ "_cara_menambah_aturan": [
+  "Tambahkan objek baru di dalam array aturan_tambahan.",
+  "tipe yang tersedia: larang_regex, wajib_regex, larang_kata, wajib_kata, min_kata.",
+  "tingkat: ERROR (menolak merge) atau WARN (hanya dilaporkan).",
+  "Tidak perlu mengubah kode Python."
+ ],
+ "aturan_tambahan": [
+  {
+   "id": "001",
+   "nama": "Batas bingkai/buku tidak boleh disamarkan",
+   "tipe": "larang_regex",
+   "pola": "TODO|TBD|\\bLorem ipsum\\b",
+   "pesan": "Ada penanda TODO/TBD/Lorem ipsum yang tertinggal di blueprint.",
+   "tingkat": "ERROR"
+  },
+  {
+   "id": "002",
+   "nama": "Batas bingkai/buku tidak boleh disamarkan",
+   "tipe": "wajib_regex",
+   "pola": "(\\*\\*Brief:?\\*\\*|<strong>\\s*Brief:?\\s*</strong>)",
+   "pesan": "Berkas ini tidak punya satu pun blok Brief ('**Brief:**' atau '<strong>Brief:</strong>').",
+   "tingkat": "ERROR"
+  },
+  {
+   "id": "900",
+   "nama": "Blueprint tidak boleh menyuruh agent mengarang sumber",
+   "tipe": "larang_kata",
+   "kata": [
+    "karang",
+    "mengarang",
+    "buat-buat"
+   ],
+   "pesan": "Ada instruksi yang membolehkan mengarang isi.",
+   "tingkat": "WARN"
+  }
+ ]
 }

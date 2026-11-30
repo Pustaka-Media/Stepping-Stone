@@ -19,11 +19,60 @@
 <ol>
   <li>Setiap 1 Blueprint wajib mencapai <strong>18–24 bab</strong>.</li>
   <li>Setiap bab wajib punya <strong>5–7 subbab</strong>.</li>
-  <li>Setiap subbab wajib punya <strong>1 Brief berisi 8 label</strong>, di antaranya <strong>Batas Cakupan</strong>, dan seterusnya.</li>
+  <li>Setiap subbab wajib punya <strong>1 Brief berisi 8 label</strong>, dengan urutan tetap:
+    <ol type="a">
+      <li><strong>Tujuan</strong> — hasil yang dicapai pembaca pada subbab itu, bukan harapan umum.</li>
+      <li><strong>Poin bahasan</strong> — butir isi yang benar-benar dibahas pada subbab itu.</li>
+      <li><strong>Definisi &amp; notasi</strong> — istilah dan simbol baku yang dipakai.</li>
+      <li><strong>Rumus &amp; prosedur</strong> — langkah kerja berurutan, bukan sekadar sebut nama rumus.</li>
+      <li><strong>Contoh &amp; latihan</strong> — kasus terhitung dengan angka nyata dan soal untuk pembaca.</li>
+      <li><strong>Batas Cakupan</strong> — sampai mana subbab ini berlaku dan apa yang diserahkan ke subbab, bab, atau buku lain.</li>
+      <li><strong>Keterkaitan</strong> — sambungan ke subbab sebelumnya serta ke subbab/buku sesudahnya.</li>
+      <li><strong>Kesalahan umum</strong> — jebakan yang lazim terjadi, ditulis sebagai peringatan yang bisa dikenali.</li>
+    </ol>
+    Label <strong>Batas Cakupan</strong> menggantikan penamaan lama <strong>Batas &amp; asumsi</strong>; keduanya dianggap sama oleh penjaga gerbang. Tujuh label pertama wajib terisi nyata (bukan tanda “—”), dan kedelapan label wajib ada.
+  </li>
   <li>Setiap bab dan setiap subbab wajib ditampilkan dalam <em>toggle</em> — dibungkus <code>&lt;details&gt;</code> dengan judul pada <code>&lt;summary&gt;</code>.</li>
   <li>Wajib memakai tulisan <em>markup</em> HTML, walaupun ekstensi berkasnya Markdown (<code>.md</code>).</li>
   <li>Jenjang judul: <strong>Bab = H2</strong> (<code>&lt;h2&gt;</code>), <strong>Subbab = H3</strong> (<code>&lt;h3&gt;</code>), <strong>Label Brief = H4</strong> (<code>&lt;h4&gt;</code>).</li>
 </ol>
+
+<p>Bentuk wajib satu bab beserta satu subbab — perhatikan jenjang judul dan penempatan label:</p>
+
+<pre>
+&lt;details&gt;
+&lt;summary&gt;&lt;h2&gt;Bab 1: Judul bab&lt;/h2&gt;&lt;/summary&gt;
+
+&lt;p&gt;&lt;strong&gt;Catatan:&lt;/strong&gt; satu paragraf tentang batas bab ini.&lt;/p&gt;
+
+  &lt;details&gt;
+  &lt;summary&gt;&lt;h3&gt;A. Judul subbab&lt;/h3&gt;&lt;/summary&gt;
+
+  &lt;p&gt;&lt;strong&gt;Catatan:&lt;/strong&gt; satu paragraf tentang apa yang diperiksa subbab ini.&lt;/p&gt;
+
+  &lt;p&gt;&lt;strong&gt;Brief:&lt;/strong&gt;&lt;/p&gt;
+
+  &lt;h4&gt;Tujuan&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+  &lt;h4&gt;Poin bahasan&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+  &lt;h4&gt;Definisi &amp;amp; notasi&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+  &lt;h4&gt;Rumus &amp;amp; prosedur&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+  &lt;h4&gt;Contoh &amp;amp; latihan&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+  &lt;h4&gt;Batas Cakupan&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+  &lt;h4&gt;Keterkaitan&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+  &lt;h4&gt;Kesalahan umum&lt;/h4&gt;
+  &lt;p&gt;…&lt;/p&gt;
+
+  &lt;/details&gt;
+
+&lt;/details&gt;
+</pre>
 
 <h2>Larangan</h2>
 
