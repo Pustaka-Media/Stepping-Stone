@@ -19,7 +19,7 @@
 <ol>
   <li>Setiap 1 Blueprint wajib mencapai <strong>18–24 bab</strong>.</li>
   <li>Setiap bab wajib punya <strong>5–7 subbab</strong>.</li>
-  <li>Setiap subbab wajib punya <strong>1 Brief berisi 8 label</strong>, dengan urutan tetap:
+  <li>Setiap subbab wajib punya <strong>1 Brief berisi 8 label</strong> — tujuh wajib dan satu opsional — dengan urutan tetap:
     <ol type="a">
       <li><strong>Tujuan</strong> — hasil yang dicapai pembaca pada subbab itu, bukan harapan umum.</li>
       <li><strong>Poin bahasan</strong> — butir isi yang benar-benar dibahas pada subbab itu.</li>
@@ -28,9 +28,9 @@
       <li><strong>Contoh &amp; latihan</strong> — kasus terhitung dengan angka nyata dan soal untuk pembaca.</li>
       <li><strong>Batas Cakupan</strong> — sampai mana subbab ini berlaku dan apa yang diserahkan ke subbab, bab, atau buku lain.</li>
       <li><strong>Keterkaitan</strong> — sambungan ke subbab sebelumnya serta ke subbab/buku sesudahnya.</li>
-      <li><strong>Kesalahan umum</strong> — jebakan yang lazim terjadi, ditulis sebagai peringatan yang bisa dikenali.</li>
+      <li><strong>Kesalahan umum</strong> <em>(opsional)</em> — jebakan yang lazim terjadi, ditulis sebagai peringatan yang bisa dikenali.</li>
     </ol>
-    Label <strong>Batas Cakupan</strong> menggantikan penamaan lama <strong>Batas &amp; asumsi</strong>; keduanya dianggap sama oleh penjaga gerbang. Tujuh label pertama wajib terisi nyata (bukan tanda “—”), dan kedelapan label wajib ada.
+    Label <strong>Batas Cakupan</strong> menggantikan penamaan lama <strong>Batas &amp; asumsi</strong>; keduanya dianggap sama oleh penjaga gerbang. Tujuh label pertama wajib ada dan wajib terisi nyata (bukan tanda “—” atau “kosong”). Label kedelapan, <strong>Kesalahan umum</strong>, <strong>tetap opsional</strong>: boleh tidak ada, tetapi bila dipakai wajib diletakkan pada urutan terakhir.
   </li>
   <li>Setiap bab dan setiap subbab wajib ditampilkan dalam <em>toggle</em> — dibungkus <code>&lt;details&gt;</code> dengan judul pada <code>&lt;summary&gt;</code>.</li>
   <li>Wajib memakai tulisan <em>markup</em> HTML, walaupun ekstensi berkasnya Markdown (<code>.md</code>).</li>

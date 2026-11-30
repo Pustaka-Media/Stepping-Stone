@@ -54,9 +54,8 @@ DEFAULT_RULES = {
         "Contoh & latihan",
         "Batas Cakupan",
         "Keterkaitan",
-        "Kesalahan umum",
     ],
-    "label_opsional": "",
+    "label_opsional": "Kesalahan umum",
     "label_wajib_terisi": ["Tujuan", "Poin bahasan", "Batas Cakupan"],
     "label_alias": {
         "batas & asumsi": "batas cakupan",
@@ -311,7 +310,7 @@ def audit_berkas(path: Path, rules: dict) -> HasilBerkas:
                 err("P8-02", f"Subbab punya {n_brief} Brief; harus tepat 1.", kode_sb)
                 continue
 
-            audit_brief(blok_sb, rules, kode_sb, err, warn, bentuk_lama=not bentuk_baru)
+            audit_brief(blok_sb, rules, kode_sb, err, warn)
 
     # variasi subbab dalam satu buku
     if rules["wajib_variasi_subbab_dalam_buku"] and len(jumlah_subbab_list) >= 3:
@@ -335,7 +334,7 @@ def _catatan_terisi(blok_bab: str) -> bool:
     return isi.lower() not in KOSONG and len(isi) > 3
 
 
-def audit_brief(blok_sb: str, rules: dict, kode_sb: str, err, warn, bentuk_lama: bool = False):
+def audit_brief(blok_sb: str, rules: dict, kode_sb: str, err, warn):
     """Periksa label Brief: jumlah, urutan, kelengkapan isi, frasa terlarang."""
     m_brief = POLA_BRIEF_MANA.search(blok_sb)
     after = blok_sb[m_brief.end():] if m_brief else blok_sb
@@ -355,13 +354,6 @@ def audit_brief(blok_sb: str, rules: dict, kode_sb: str, err, warn, bentuk_lama:
     mentah = [normal_label(l) for l, _ in label]
     ditemukan = [alias.get(d, d) for d in mentah]
 
-    # berkas bentuk lama: label ke-8 ('Kesalahan umum') belum diwajibkan,
-    # supaya berkas yang sudah lulus tidak langsung gugur. Bentuk baru: wajib 8.
-    if bentuk_lama and normal_label("Kesalahan umum") in wajib:
-        # Berkas bentuk lama: label ke-8 belum diwajibkan. Peringatannya cukup
-        # sekali per berkas (P7-05), bukan sekali per subbab, supaya keluaran
-        # audit tidak tenggelam.
-        wajib = [w for w in wajib if w != normal_label("Kesalahan umum")]
 
     # Brief versi lama: daftar 10 komponen yang sudah DIHAPUS Pasal 8 (2026-10-18)
     lama = {"cakupan", "kedalaman", "istilah & definisi", "notasi",
