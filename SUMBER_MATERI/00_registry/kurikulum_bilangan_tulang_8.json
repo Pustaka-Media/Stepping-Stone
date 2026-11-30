@@ -1,0 +1,1156 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Teori Bilangan",
+ "rumpun": {
+  "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka": {
+   "buku": [
+    "Aplikasi Kongruensi: Kalender dan Ciri Habis-Bagi",
+    "Penjadwalan Round-Robin dan Periode melalui Kongruensi",
+    "Teknik Olimpiade Bilangan: LTE, Ordo, dan Pangkat",
+    "Teknik Olimpiade Bilangan: Faktorisasi, Modular, dan Konstruksi",
+    "Masalah Terbuka Bilangan Prima: Kembar, Goldbach, dan Jarak Prima",
+    "Terkaan Klasik: Perfect Ganjil, Mersenne, dan Hipotesis Riemann"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan kongruensi dalam kehidupan",
+      [
+       "siklus yang berulang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung siklus",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "hari dalam seminggu sebagai modulo tujuh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "menghitung selisih hari",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung siklus"
+      ]
+     ],
+     [
+      "kalender tetap dan tahun kabisat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung siklus",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "aturan kabisat sebagai kongruensi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "menentukan hari pada tanggal tertentu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung siklus"
+      ]
+     ],
+     [
+      "siklus bulan dan penanggalan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung siklus",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "ciri habis-bagi praktis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "permainan sisa dan tebak angka",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung siklus"
+      ]
+     ],
+     [
+      "tafsiran sisa pada penomoran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung siklus",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "tabel siklus dan modulo",
+      [
+       "kolom peristiwa",
+       "kolom modulus",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "kesalahan umum aplikasi kongruensi",
+      [
+       "menghitung hari tanpa memperhitungkan kabisat",
+       "salah modulus",
+       "mengabaikan titik awal",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan hari dalam seminggu",
+      [
+       "soal selisih hari",
+       "soal tanggal jauh",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung siklus",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "latihan ciri habis-bagi",
+      [
+       "soal bilangan besar",
+       "soal pemeriksaan cepat",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "soal cerita jadwal kegiatan berulang",
+      [
+       "membaca data",
+       "menyusun kongruensi",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir sisa tanpa hitung penuh",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung siklus",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "kongruensi dan penomoran kursi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisa hari"
+      ]
+     ],
+     [
+      "kajian kasus penanggalan kegiatan tahunan",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan jadwal round-robin",
+      [
+       "setiap peserta bertemu semua lain",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun pasangan",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "banyaknya pertandingan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "menyusun jadwal peserta genap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pasangan"
+      ]
+     ],
+     [
+      "menyusun jadwal peserta ganjil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pasangan",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "peran kongruensi pada putaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "menentukan lawan pada putaran tertentu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pasangan"
+      ]
+     ],
+     [
+      "memeriksa keadilan jadwal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pasangan",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "siklus periode kegiatan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "menyusun jadwal dengan batas lapangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pasangan"
+      ]
+     ],
+     [
+      "tafsiran hasil jadwal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pasangan",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "tabel putaran dan pasangan",
+      [
+       "kolom putaran",
+       "kolom pasangan bertanding",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "kesalahan umum round-robin",
+      [
+       "melewatkan satu pasangan",
+       "menyusun peserta ganjil tanpa bye",
+       "salah menghitung putaran",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan peserta genap",
+      [
+       "soal empat peserta",
+       "soal enam peserta",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun pasangan",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "latihan peserta ganjil",
+      [
+       "soal lima peserta",
+       "soal tujuh peserta",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "soal cerita jadwal liga kecil",
+      [
+       "membaca data",
+       "menyusun jadwal",
+       "memeriksa",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir jumlah putaran",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pasangan",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "round-robin dan kongruensi sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa siklus putaran"
+      ]
+     ],
+     [
+      "kajian kasus jadwal delapan peserta",
+      [
+       "membaca data",
+       "menyusun jadwal",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan teknik kenaikan pangkat",
+      [
+       "menghitung pangkat prima pada selisih pangkat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menerapkan kenaikan pangkat",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "syarat pemakaian teknik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "menerapkan pada selisih kuadrat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menerapkan kenaikan pangkat"
+      ]
+     ],
+     [
+      "menerapkan pada selisih pangkat tinggi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menerapkan kenaikan pangkat",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "teknik ordo bilangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "memakai ordo membatasi kemungkinan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menerapkan kenaikan pangkat"
+      ]
+     ],
+     [
+      "teknik eksponen menurun",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menerapkan kenaikan pangkat",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "memilih teknik yang tepat",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "soal pangkat dengan sisa tetap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menerapkan kenaikan pangkat"
+      ]
+     ],
+     [
+      "menyusun pembuktian rapi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menerapkan kenaikan pangkat",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "tabel syarat dan teknik",
+      [
+       "kolom bentuk soal",
+       "kolom teknik yang dipakai",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "kesalahan umum teknik olimpiade",
+      [
+       "memakai LTE tanpa syarat prima ganjil",
+       "salah menghitung ordo",
+       "melompati kasus kecil",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan LTE",
+      [
+       "soal selisih pangkat",
+       "soal pangkat prima besar",
+       "soal campuran",
+       "pembahasan",
+       "latihan menerapkan kenaikan pangkat",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "latihan ordo",
+      [
+       "soal pembatasan kemungkinan",
+       "soal penentuan nilai",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "soal cerita menentukan pangkat tertinggi",
+      [
+       "membaca soal",
+       "memilih teknik",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir hasil sebelum hitung penuh",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menerapkan kenaikan pangkat",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "teknik olimpiade dan struktur sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "kajian kasus dua soal olimpiade terselesaikan",
+      [
+       "membaca soal",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan faktorisasi kreatif",
+      [
+       "memecah bentuk aljabar menjadi faktor",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memfaktorkan secara kreatif",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "faktorisasi selisih pangkat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "faktorisasi bentuk simetris",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memfaktorkan secara kreatif"
+      ]
+     ],
+     [
+      "argumen modular untuk membantah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memfaktorkan secara kreatif",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "memilih modulus yang tepat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "argumen paritas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memfaktorkan secara kreatif"
+      ]
+     ],
+     [
+      "invarian pada proses berulang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memfaktorkan secara kreatif",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "konstruksi contoh penyangkal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "konstruksi solusi dengan syarat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memfaktorkan secara kreatif"
+      ]
+     ],
+     [
+      "menyusun pembuktian dua arah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memfaktorkan secara kreatif",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "tabel argumen dan pemakaian",
+      [
+       "kolom argumen",
+       "kolom keadaan pemakaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "kesalahan umum teknik konstruksi",
+      [
+       "memakai modulus yang tak memisahkan kasus",
+       "menyimpulkan dari contoh kecil saja",
+       "lupa memeriksa semua kasus",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan faktorisasi",
+      [
+       "soal selisih kuadrat",
+       "soal bentuk pangkat tiga",
+       "soal campuran",
+       "pembahasan",
+       "latihan memfaktorkan secara kreatif",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "latihan argumen modular",
+      [
+       "soal membantah solusi",
+       "soal membatasi sisa",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "soal cerita menyusun contoh dan bantahan",
+      [
+       "membaca klaim",
+       "memilih argumen",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kekuatan argumen",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memfaktorkan secara kreatif",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "invarian dan penyelesaian masalah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa argumen modular"
+      ]
+     ],
+     [
+      "kajian kasus dua klaim bilangan dibuktikan",
+      [
+       "membaca klaim",
+       "menyusun bukti",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan masalah terbuka",
+      [
+       "pernyataan belum terbukti",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa pasangan prima",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "prima kembar",
+      [
+       "definisi dan contoh",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "terkaan prima kembar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pasangan prima"
+      ]
+     ],
+     [
+      "hasil sebagian tentang jarak prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pasangan prima",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "terkaan Goldbach",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "Goldbach lemah dan hasil terkini",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pasangan prima"
+      ]
+     ],
+     [
+      "jarak prima dan celah besar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pasangan prima",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "menyusun celah prima buatan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "infinitude kelas prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pasangan prima"
+      ]
+     ],
+     [
+      "tafsiran hasil terbukti dan terkaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pasangan prima",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "tabel terkaan dan statusnya",
+      [
+       "kolom terkaan",
+       "kolom status",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "kesalahan umum membaca terkaan",
+      [
+       "menyebut terkaan sebagai teorema",
+       "menyimpulkan dari data terbatas",
+       "mencampur hasil sebagian dengan klaim penuh",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan prima kembar",
+      [
+       "soal pencarian pasangan",
+       "soal pemeriksaan jarak",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa pasangan prima",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "latihan Goldbach",
+      [
+       "soal bilangan kecil",
+       "soal bilangan sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "soal cerita memeriksa klaim prima",
+      [
+       "membaca klaim",
+       "menguji contoh",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak pasangan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pasangan prima",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "terkaan dan kerja komputasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jarak"
+      ]
+     ],
+     [
+      "kajian kasus peta terkaan prima",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan terkaan klasik",
+      [
+       "pertanyaan lama tanpa jawaban",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa sifat bilangan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "bilangan sempurna ganjil",
+      [
+       "syarat yang sudah diketahui",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "batas bawah bilangan sempurna ganjil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat bilangan"
+      ]
+     ],
+     [
+      "terkaan banyaknya prima Mersenne",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat bilangan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "prima Sophie Germain",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "uji prima Mersenne secara ringkas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat bilangan"
+      ]
+     ],
+     [
+      "pernyataan hipotesis Riemann",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat bilangan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "hubungan hipotesis Riemann dan sebaran prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "akibat bila hipotesis benar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat bilangan"
+      ]
+     ],
+     [
+      "tafsiran status terkaan hari ini",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat bilangan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "tabel terkaan dan akibatnya",
+      [
+       "kolom terkaan",
+       "kolom akibat bila benar",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "kesalahan umum terkaan klasik",
+      [
+       "menganggap perhitungan besar sebagai bukti",
+       "mencampur dua terkaan berbeda",
+       "salah menyebut status",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan sempurna ganjil",
+      [
+       "soal syarat",
+       "soal pemeriksaan",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa sifat bilangan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "latihan Mersenne",
+      [
+       "soal uji prima",
+       "soal pencarian eksponen",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "soal cerita menilai klaim bilangan",
+      [
+       "membaca klaim",
+       "memeriksa status",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kemajuan penelitian",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat bilangan",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "terkaan dan cara berpikir ilmiah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa status terkaan"
+      ]
+     ],
+     [
+      "kajian kasus peta terkaan klasik",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "kalender tetap, ciri habis-bagi praktis, serta permainan sisa berbasis kongruensi; teori kongruensi beserta ciri habis-bagi sebagai konsekuensinya menjadi milik Buku 06, penjadwalan round-robinnya menjadi milik Buku 35, permainan angka sekolahnya menjadi milik cabang Aritmatika Buku 40.",
+    "penjadwalan round-robin melalui kongruensi, siklus periode, serta konstruksi jadwal berpasangan; graf turnamen serta teori grafnya menjadi milik cabang Matematika Diskrit Buku 17-23, kongruensi dasarnya menjadi milik Buku 06-08, soal olimpiade terkaitnya menjadi milik Buku 37.",
+    "teknik kenaikan pangkat (LTE), ordo bilangan, serta eksponensial tingkat olimpiade; dasar ordo serta akar primitifnya menjadi milik Buku 13, persamaan Diophantine dasarnya menjadi milik Buku 20-23, kumpulan soal olimpiade resmi menjadi milik cabang Aritmatika Buku 42.",
+    "faktorisasi kreatif, argumen modular, invariant, serta konstruksi olimpiade; metode turun-tak-hingga lanjutannya menjadi milik Buku 23, teknik LTE serta pangkatnya menjadi milik Buku 36, logika pembuktian umumnya menjadi milik cabang Logika Matematika, kumpulan soal resmi menjadi milik cabang Aritmatika Buku 42.",
+    "terkaan prima kembar, Goldbach, jarak prima, serta infinitude kelas prima terbuka; hasil terbukti tentang sebaran serta batas jumlah prima menjadi milik Buku 04, terkaan bilangan Mersenne lanjutannya menjadi milik Buku 39, Teorema Dasar Aritmatika menjadi milik Buku 02.",
+    "bilangan sempurna ganjil, infinitude Mersenne serta prima Sophie Germain, dan pernyataan ringkas Hipotesis Riemann; teori bilangan sempurna serta Mersenne yang terbukti menjadi milik Buku 11, batas sebaran prima empirisnya menjadi milik Buku 04, pembuktian analitik tingkat lanjutnya menjadi milik jenjang lanjut."
+   ]
+  }
+ }
+}

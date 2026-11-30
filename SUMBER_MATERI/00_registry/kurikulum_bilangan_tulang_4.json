@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Teori Bilangan",
+ "rumpun": {
+  "04. Residu Kuadratik dan Resiprokusi": {
+   "buku": [
+    "Residu Kuadratik dan Kriteria Euler",
+    "Kongruensi Kuadratis dan Bikuadratis",
+    "Simbol Legendre dan Hukum Kuadrat Tambahan",
+    "Simbol Jacobi dan Karakter Kuadratik Komposit",
+    "Teorema Resiprokusi Kuadratik: Lemma Gauss dan Penerapannya"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan residu kuadratik",
+      [
+       "sisa yang muncul dari kuadrat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mencari sisa kuadrat",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "daftar residu modulo prima kecil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "banyak residu kuadratik",
+      [
+       "setengah dari sisa bukan nol",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "pasangan akar kuadrat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari sisa kuadrat",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "kriteria Euler",
+      [
+       "pangkat setengah phi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "menerapkan kriteria Euler",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari sisa kuadrat"
+      ]
+     ],
+     [
+      "kriteria Euler untuk minus satu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari sisa kuadrat",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "kriteria Euler untuk dua",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "eksponen kuadratik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari sisa kuadrat"
+      ]
+     ],
+     [
+      "residu kuadratik dan akar primitif",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari sisa kuadrat",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "tabel residu modulo prima",
+      [
+       "kolom prima",
+       "kolom residu kuadratik",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "kesalahan umum residu kuadratik",
+      [
+       "menganggap semua sisa adalah residu",
+       "salah menghitung pangkat setengah",
+       "lupa modulus ganjil",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan daftar residu",
+      [
+       "soal prima kecil",
+       "soal prima sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan mencari sisa kuadrat",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "latihan kriteria Euler",
+      [
+       "soal sisa satu",
+       "soal sisa minus satu",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "soal cerita memeriksa sisa kuadrat",
+      [
+       "membaca data",
+       "menerapkan kriteria",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak residu",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari sisa kuadrat",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "residu kuadratik dan akar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "kajian kasus tabel residu dua prima",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kongruensi kuadratis",
+      [
+       "bentuk kuadrat bersisa nol",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun kongruensi kuadrat",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "menyelesaikan kuadratis modulo prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "banyak solusi kuadratis",
+      [
+       "nol atau dua solusi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kuadratis modulo pangkat prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi kuadrat",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "mengangkat solusi dari modulo prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "kuadratis modulo komposit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi kuadrat"
+      ]
+     ],
+     [
+      "kuadratis dengan pemfaktoran sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi kuadrat",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "kongruensi bikuadratis",
+      [
+       "pangkat empat bersisa tetap",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "bikuadratis modulo prima khusus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi kuadrat"
+      ]
+     ],
+     [
+      "membandingkan kuadratis dan bikuadratis",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi kuadrat",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "tabel kasus kuadratis",
+      [
+       "kolom bentuk",
+       "kolom banyak solusi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "kesalahan umum kongruensi kuadratis",
+      [
+       "menganggap akar kuadrat selalu ada",
+       "salah mengangkat solusi",
+       "melupakan modulus komposit",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan kuadratis prima",
+      [
+       "soal solusi ada",
+       "soal solusi tidak ada",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun kongruensi kuadrat",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "latihan pangkat prima",
+      [
+       "soal modulus sembilan",
+       "soal modulus dua puluh lima",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "soal cerita mencari sisa kuadrat sempurna",
+      [
+       "membaca data",
+       "menyusun kongruensi",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak solusi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi kuadrat",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "kuadratis dan struktur sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa solusinya"
+      ]
+     ],
+     [
+      "kajian kasus penyelesaian kuadratis komposit",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan simbol Legendre",
+      [
+       "penanda residu modulo prima",
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "latihan menghitung simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "nilai simbol untuk sisa kuadratik",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "sifat multiplikatif simbol",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "latihan menghitung simbol"
+      ]
+     ],
+     [
+      "simbol untuk sisa negatif",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "latihan menghitung simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "hukum tambahan untuk minus satu",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "hukum tambahan untuk dua",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "latihan menghitung simbol"
+      ]
+     ],
+     [
+      "menghitung simbol dengan faktorisasi",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "latihan menghitung simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "menghitung simbol dengan kesebandingan",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "simbol Legendre dan kriteria Euler",
+      [
+       "contoh pembanding",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "latihan menghitung simbol"
+      ]
+     ],
+     [
+      "tafsiran simbol pada persamaan kuadratis",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "latihan menghitung simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "tabel simbol dan nilainya",
+      [
+       "kolom prima",
+       "kolom simbol",
+       "contoh pengisian",
+       "memeriksa nilai simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "kesalahan umum simbol Legendre",
+      [
+       "salah tanda pada modulus bersisa tiga modulo empat",
+       "lupa menguraikan pembilang",
+       "memakai modulus komposit",
+       "cara memperbaiki",
+       "mencatat tanda simbol"
+      ]
+     ],
+     [
+      "latihan simbol kecil",
+      [
+       "soal prima kecil",
+       "soal prima sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "latihan hukum tambahan",
+      [
+       "soal minus satu",
+       "soal dua",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "soal cerita memeriksa keterjadian sisa",
+      [
+       "membaca data",
+       "menghitung simbol",
+       "menyimpulkan keterjadian sisa",
+       "memeriksa",
+       "mencatat tanda simbol"
+      ]
+     ],
+     [
+      "menaksir tanda simbol",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "latihan menghitung simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "simbol dan barisan sisa",
+      [
+       "contoh pembilang prima",
+       "memeriksa nilai simbol",
+       "menyimpulkan keterjadian sisa",
+       "mencatat tanda simbol",
+       "memeriksa aturan tanda"
+      ]
+     ],
+     [
+      "kajian kasus tabel simbol dua modulus",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan keterjadian sisa",
+       "menyusun laporan",
+       "mencatat tanda simbol"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan simbol Jacobi",
+      [
+       "perluasan ke modulus komposit",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung simbol Jacobi",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "definisi melalui faktorisasi modulus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "sifat multiplikatif Jacobi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung simbol Jacobi"
+      ]
+     ],
+     [
+      "simbol Jacobi dan sisa kuadratik",
+      [
+       "nilai satu belum tentu residu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung simbol Jacobi",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "menghitung Jacobi dengan aturan kesebandingan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "Jacobi untuk modulus pangkat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung simbol Jacobi"
+      ]
+     ],
+     [
+      "karakter kuadratik komposit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung simbol Jacobi",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "pemakaian Jacobi menyaring calon prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "membandingkan Legendre dan Jacobi",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung simbol Jacobi"
+      ]
+     ],
+     [
+      "tafsiran hasil Jacobi secara hati-hati",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung simbol Jacobi",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "tabel Jacobi dan kesimpulannya",
+      [
+       "kolom modulus",
+       "kolom nilai simbol",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "kesalahan umum simbol Jacobi",
+      [
+       "menyimpulkan residu dari nilai satu",
+       "salah memfaktorkan modulus",
+       "keliru tanda pada pembilang",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan menghitung Jacobi",
+      [
+       "soal modulus hasil kali",
+       "soal modulus pangkat",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung simbol Jacobi",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "latihan penyaringan",
+      [
+       "soal calon prima",
+       "soal calon komposit",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "soal cerita menyaring bilangan besar",
+      [
+       "membaca data",
+       "menghitung simbol",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir efektivitas penyaringan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung simbol Jacobi",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "JacobI dan uji prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa modulus ganjil"
+      ]
+     ],
+     [
+      "kajian kasus penyaringan daftar calon prima",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan resiprokusi",
+      [
+       "menukar peran dua modulus prima",
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "latihan memakai resiprokusi",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "lemma Gauss",
+      [
+       "menghitung tanda melalui bilangan tertentu",
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "bukti lemma Gauss pada contoh",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "latihan memakai resiprokusi"
+      ]
+     ],
+     [
+      "pernyataan teorema resiprokusi",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "latihan memakai resiprokusi",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "menerapkan resiprokusi",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "rantaian penerapan berulang",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "latihan memakai resiprokusi"
+      ]
+     ],
+     [
+      "resiprokusi dengan modulus gabungan",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "latihan memakai resiprokusi",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "menentukan keterjadian akar kuadrat",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "resiprokusi dan bentuk kuadrat",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "latihan memakai resiprokusi"
+      ]
+     ],
+     [
+      "tafsiran hasil resiprokusi",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "latihan memakai resiprokusi",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "tabel langkah resiprokusi",
+      [
+       "kolom langkah",
+       "kolom simbol antara",
+       "contoh pengisian",
+       "memeriksa tanda suku",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "kesalahan umum resiprokusi",
+      [
+       "salah tanda saat kedua prima bersisa tiga modulo empat",
+       "lupa menguraikan pembilang",
+       "salah memakai hukum tambahan",
+       "cara memperbaiki",
+       "mencatat rantai simbol"
+      ]
+     ],
+     [
+      "latihan lemma Gauss",
+      [
+       "soal prima kecil",
+       "soal prima sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan memakai resiprokusi",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "latihan resiprokusi",
+      [
+       "soal dua prima",
+       "soal rantai tiga prima",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "soal cerita menentukan akar kuadrat ada",
+      [
+       "membaca data",
+       "menghitung simbol",
+       "menyimpulkan tukar peran",
+       "memeriksa",
+       "mencatat rantai simbol"
+      ]
+     ],
+     [
+      "menaksir kerja hitung resiprokusi",
+      [
+       "contoh dua tanda",
+       "memeriksa kewajaran",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "latihan memakai resiprokusi",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "resiprokusi dan jumlah kuadrat",
+      [
+       "contoh sepasang prima",
+       "memeriksa tanda suku",
+       "menyimpulkan tukar peran",
+       "mencatat rantai simbol",
+       "memeriksa tanda"
+      ]
+     ],
+     [
+      "kajian kasus penentuan sisa kuadratik besar",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan tukar peran",
+       "menyusun laporan",
+       "mencatat rantai simbol"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "akar kuadrat modulo prima, sifat residu kuadratik, Kriteria Euler, serta eksponen kuadratik; simbol Legendre beserta aturan hitungnya menjadi milik Buku 17, kongruensi kuadratis berbentuk lainnya menjadi milik Buku 16, teorema resiprokusinya menjadi milik Buku 19.",
+    "persamaan kuadratis modulo, kongruensi kuadratis atas prima ganjil, serta kongruensi bikuadratis dan kasus khususnya; kriteria Euler serta residu kuadratik dasarnya menjadi milik Buku 15, simbol Legendre dan Jacobi untuk penentuannya menjadi milik Buku 17-18, bentuk kuadrat sebagai persamaan Diophantine-nya menjadi milik Buku 21-22.",
+    "simbol Legendre, karakter kuadratik modulo prima, serta hukum kuadrat tambahan untuk -1 dan 2; simbol Jacobi atas bilangan kompositnya menjadi milik Buku 18, kriteria Euler setaranya menjadi milik Buku 15, bukti serta rantai resiprokusinya menjadi milik Buku 19.",
+    "simbol Jacobi atas bilangan ganjil komposit, sifat komposisinya, serta kriteria kuadratik berbasis Jacobi; simbol Legendre untuk modul prima menjadi milik Buku 17, residu kuadratik dasarnya menjadi milik Buku 15, uji primasitas komputasionalnya menjadi milik cabang Ilmu Komputer.",
+    "Lemma Gauss, teorema resiprokusi kuadratik beserta rantai buktinya, serta penerapan pada kongruensi bersyarat; simbol Legendre dan Jacobi perangkatnya menjadi milik Buku 17-18, jumlah dua serta empat kuadrat sebagai hasil bangunannya menjadi milik Buku 22, teknik olimpiadenya menjadi milik Buku 36-37."
+   ]
+  }
+ }
+}

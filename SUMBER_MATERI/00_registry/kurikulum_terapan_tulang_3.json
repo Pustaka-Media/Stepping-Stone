@@ -1,0 +1,1536 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Matematika Terapan",
+ "rumpun": {
+  "03. Program Linear dan Optimasi Alokasi": {
+   "buku": [
+    "Formulasi Model Program Linear",
+    "Penyelesaian Grafis dan Kasus Khusus",
+    "Metode Simplex dan Variannya",
+    "Dualitas dan Analisis Sensitivitas",
+    "Masalah Transportasi dan Distribusi",
+    "Masalah Penugasan",
+    "Pemrograman Integer dan Keputusan Biner",
+    "Optimasi Nonlinier dan Pemrograman Kuadratik"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan optimasi bersyarat",
+      [
+       "memilih nilai terbaik dengan batas",
+       "contoh dua produk",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menulis kendala",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "peubah keputusan",
+      [
+       "memilih peubah yang tepat",
+       "contoh definisi peubah",
+       "memeriksa satuan peubah",
+       "menyimpulkan",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "fungsi tujuan",
+      [
+       "bentuk memaksimalkan",
+       "bentuk meminimalkan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kendala sumber daya",
+      [
+       "batas bahan",
+       "batas waktu kerja",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menulis kendala",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "kendala permintaan",
+      [
+       "jumlah minimum",
+       "jumlah maksimum",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "kendala campuran bahan",
+      [
+       "perbandingan komposisi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "tanda ketaknegatifan",
+      [
+       "alasan peubah tak negatif",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menulis kendala",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "model maksimisasi campuran produk",
+      [
+       "contoh dua produk",
+       "contoh tiga produk",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "model minimisasi biaya pakan",
+      [
+       "contoh dua bahan",
+       "contoh tiga bahan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "model campuran dengan prioritas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menulis kendala",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "memeriksa kelayakan model",
+      [
+       "menguji titik coba",
+       "menandai kendala berlebih",
+       "contoh kasus",
+       "menyimpulkan",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "kesalahan umum formulasi",
+      [
+       "lupa satu kendala",
+       "salah tanda pertaksamaan",
+       "salah satuan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan formulasi maksimisasi",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "latihan menulis kendala",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "latihan formulasi minimisasi",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "soal cerita pabrik roti",
+      [
+       "membaca data bahan",
+       "menyusun model",
+       "memeriksa kelayakan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir batas sumber daya",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menulis kendala",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "gabungan tujuan dan kendala",
+      [
+       "membaca soal",
+       "menyusun",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa tanda kelayakan"
+      ]
+     ],
+     [
+      "kajian kasus alokasi jam kerja bengkel",
+      [
+       "membaca data",
+       "menyusun model",
+       "memeriksa",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan penyelesaian grafis",
+      [
+       "dua peubah dapat digambar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggambar daerah layak",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "menggambar garis kendala",
+      [
+       "titik potong sumbu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "menentukan daerah layak",
+      [
+       "uji titik contoh",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menemukan titik pojok",
+      [
+       "perpotongan dua garis",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggambar daerah layak",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "menilai fungsi tujuan di titik pojok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "garis selidik",
+      [
+       "menggeser garis tujuan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kasus daerah kosong",
+      [
+       "kendala saling bertentangan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggambar daerah layak",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "kasus daerah tak terbatas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "kasus banyak penyelesaian",
+      [
+       "garis tujuan sejajar kendala",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "tabel titik pojok",
+      [
+       "kolom titik",
+       "kolom nilai tujuan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menggambar daerah layak",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "kesalahan umum penyelesaian grafis",
+      [
+       "salah sisi pertidaksamaan",
+       "lupa memeriksa pojok",
+       "salah skala gambar",
+       "cara memperbaiki",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "latihan dua kendala",
+      [
+       "soal maksimisasi",
+       "soal minimisasi",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan tiga kendala",
+      [
+       "soal maksimisasi",
+       "soal minimisasi",
+       "soal campuran",
+       "pembahasan",
+       "latihan menggambar daerah layak",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "soal cerita lahan pertanian",
+      [
+       "membaca data",
+       "menggambar",
+       "menilai pojok",
+       "menyimpulkan",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "menaksir nilai optimum",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggambar daerah layak"
+      ]
+     ],
+     [
+      "grafis dan penafsiran hasil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggambar daerah layak",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "gabungan kasus khusus",
+      [
+       "membaca soal",
+       "mengenali kasus",
+       "menyelesaikan",
+       "memeriksa",
+       "memeriksa titik pojok"
+      ]
+     ],
+     [
+      "kajian kasus produksi dua jenis sepatu",
+      [
+       "membaca data",
+       "menggambar",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan metode Simplex",
+      [
+       "bergerak dari pojok ke pojok",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "bentuk baku",
+      [
+       "menambah peubah pengimbang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "tabel awal Simplex",
+      [
+       "kolom dasar",
+       "baris tujuan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "memilih kolom kunci",
+      [
+       "nilai tujuan negatif terbesar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "memilih baris kunci",
+      [
+       "nisbah terkecil",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "operasi baris pivot",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel"
+      ]
+     ],
+     [
+      "uji keoptimalan",
+      [
+       "semua nilai tujuan tak negatif",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "iterasi berulang",
+      [
+       "tabel kedua",
+       "tabel ketiga",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "membaca tabel akhir",
+      [
+       "nilai peubah dasar",
+       "nilai tujuan",
+       "contoh kasus",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "peubah buatan pada minimisasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "metode dua fase",
+      [
+       "fase pertama",
+       "fase kedua",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "metode penalti besar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel"
+      ]
+     ],
+     [
+      "kesalahan umum Simplex",
+      [
+       "salah memilih kolom kunci",
+       "salah nisbah",
+       "salah tanda baris tujuan",
+       "cara memperbaiki",
+       "latihan menyusun tabel",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "latihan dua iterasi",
+      [
+       "soal maksimisasi",
+       "soal minimisasi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "latihan tiga iterasi",
+      [
+       "soal maksimisasi",
+       "soal minimisasi",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita tiga produk",
+      [
+       "membaca data",
+       "menyusun tabel",
+       "beriterasi",
+       "menyimpulkan",
+       "latihan menyusun tabel",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "menaksir hasil tabel akhir",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kolom kunci"
+      ]
+     ],
+     [
+      "kajian kasus bauran produksi mebel",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan model dual",
+      [
+       "setiap model primal punya pasangan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun model dual",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "menyusun model dual",
+      [
+       "menukar peran baris dan kolom",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "hubungan nilai tujuan primal dan dual",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model dual"
+      ]
+     ],
+     [
+      "harga bayangan",
+      [
+       "arti nilai dual",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun model dual",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "harga bayangan kendala sumber daya",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "selang perubahan koefisien tujuan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model dual"
+      ]
+     ],
+     [
+      "selang perubahan ruas kanan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model dual",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "selang perubahan koefisien kendala",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "analisis kepekaan sederhana",
+      [
+       "menaikkan satu angka",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "tabel kepekaan",
+      [
+       "kolom parameter",
+       "kolom selang",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menyusun model dual",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "menafsirkan hasil dual bagi manajemen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "kesalahan umum dualitas",
+      [
+       "salah arah pertaksamaan",
+       "tertukar baris kolom",
+       "salah menafsirkan harga bayangan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan menyusun dual",
+      [
+       "soal maksimisasi",
+       "soal minimisasi",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun model dual",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "latihan harga bayangan",
+      [
+       "soal satu kendala",
+       "soal dua kendala",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "soal cerita menambah bahan baku",
+      [
+       "membaca data",
+       "menyelesaikan dual",
+       "menafsirkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir nilai tambahan bahan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model dual",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "kepekaan dan negosiasi harga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga bayangan"
+      ]
+     ],
+     [
+      "kajian kasus penambahan jam lembur",
+      [
+       "membaca data",
+       "menganalisis",
+       "memutuskan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan masalah transportasi",
+      [
+       "sumber dan tujuan",
+       "biaya angkut per satuan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menyusun tabel biaya",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "menyusun tabel transportasi",
+      [
+       "baris sumber",
+       "kolom tujuan",
+       "contoh pengisian",
+       "memeriksa keseimbangan",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "kasus seimbang dan tak seimbang",
+      [
+       "jumlah pasokan dan permintaan",
+       "sumber semu",
+       "tujuan semu",
+       "contoh kasus",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "solusi awal pojok barat laut",
+      [
+       "langkah pengisian",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel biaya",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "solusi awal biaya terkecil",
+      [
+       "langkah pemilihan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "solusi awal Vogel",
+      [
+       "selisih dua biaya terkecil",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "uji optimalitas dengan batu loncatan",
+      [
+       "menyusun lintasan tertutup",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel biaya",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "uji optimalitas dengan metode MODI",
+      [
+       "nilai baris dan kolom",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "perbaikan alokasi",
+      [
+       "memindahkan muatan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "membandingkan solusi awal",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel biaya",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "kesalahan umum transportasi",
+      [
+       "lupa menyeimbangkan tabel",
+       "salah lintasan tertutup",
+       "salah menghitung indeks perbaikan",
+       "cara memperbaiki",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "latihan pojok barat laut",
+      [
+       "soal tiga sumber",
+       "soal empat tujuan",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan Vogel",
+      [
+       "soal tiga sumber",
+       "soal empat tujuan",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun tabel biaya",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "soal cerita distribusi semen",
+      [
+       "membaca data",
+       "menyusun tabel",
+       "menguji",
+       "menyimpulkan",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "menaksir penghematan biaya angkut",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel biaya"
+      ]
+     ],
+     [
+      "transportasi dan keputusan gudang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel biaya",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "gabungan solusi awal dan uji",
+      [
+       "membaca soal",
+       "menyelesaikan",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa alokasi awal"
+      ]
+     ],
+     [
+      "kajian kasus pengiriman air mineral",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan masalah penugasan",
+      [
+       "satu orang satu pekerjaan",
+       "contoh tiga pekerja",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks biaya",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "matriks biaya penugasan",
+      [
+       "baris pekerja",
+       "kolom pekerjaan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "penyelesaian dengan pencacahan sederhana",
+      [
+       "mencoba semua susunan",
+       "contoh tiga pekerja",
+       "batas cara ini",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "langkah awal metode Hungarian",
+      [
+       "mengurangi nilai baris",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks biaya",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "mengurangi nilai kolom",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "menutup angka nol dengan garis",
+      [
+       "jumlah garis minimum",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "memperbaiki matriks",
+      [
+       "mengurangi dan menambah nilai",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks biaya",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "membaca penugasan akhir",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "penugasan memaksimalkan",
+      [
+       "mengubah tanda nilai",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "penugasan tak seimbang",
+      [
+       "menambah baris atau kolom semu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks biaya",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "penugasan terlarang",
+      [
+       "memberi nilai sangat besar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "kesalahan umum penugasan",
+      [
+       "lupa mengurangi kolom",
+       "salah menghitung garis penutup",
+       "salah menambah nilai",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan tiga pekerja",
+      [
+       "soal meminimalkan",
+       "soal memaksimalkan",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun matriks biaya",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "latihan empat pekerja",
+      [
+       "soal meminimalkan",
+       "soal memaksimalkan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "soal cerita penempatan teknisi",
+      [
+       "membaca data",
+       "menyusun matriks",
+       "menyelesaikan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir penghematan penugasan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks biaya",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "gabungan penugasan",
+      [
+       "membaca soal",
+       "menyelesaikan",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa penugasan"
+      ]
+     ],
+     [
+      "kajian kasus pembagian kelas mengajar",
+      [
+       "membaca data",
+       "menyusun matriks",
+       "menyelesaikan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan peubah bilangan bulat",
+      [
+       "hasil harus utuh",
+       "contoh jumlah bus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menulis kendala biner",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "relaksasi linear",
+      [
+       "menyelesaikan tanpa syarat bulat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "pembulatan biasa dan bahayanya",
+      [
+       "contoh kasus",
+       "memeriksa kelayakan",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menulis kendala biner"
+      ]
+     ],
+     [
+      "metode cabang dan batas",
+      [
+       "memecah daerah layak",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menulis kendala biner",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "pohon pencabangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "peubah biner untuk memilih",
+      [
+       "satu berarti dipilih",
+       "contoh dua pilihan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kendala saling meniadakan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menulis kendala biner",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "kendala syarat pengaktifan",
+      [
+       "peubah biner sebagai saklar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "kendala urutan pemilihan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menulis kendala biner"
+      ]
+     ],
+     [
+      "model pemilihan proyek terbatas anggaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menulis kendala biner",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "tabel cabang dan batas",
+      [
+       "kolom simpul",
+       "kolom batas",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "kesalahan umum pemrograman integer",
+      [
+       "membulatkan tanpa memeriksa kendala",
+       "salah tanda kendala biner",
+       "salah memilih simpul",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan peubah bulat",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "latihan menulis kendala biner",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "latihan peubah biner",
+      [
+       "soal dua pilihan",
+       "soal empat pilihan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "soal cerita pembelian armada",
+      [
+       "membaca data",
+       "menyusun model",
+       "menyelesaikan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir biaya pembulatan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menulis kendala biner",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "gabungan bulat dan biner",
+      [
+       "membaca soal",
+       "menyusun",
+       "menyelesaikan",
+       "memeriksa",
+       "memeriksa cabang batas"
+      ]
+     ],
+     [
+      "kajian kasus pemilihan lokasi gudang",
+      [
+       "membaca data",
+       "menyusun model biner",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan optimasi nonlinier",
+      [
+       "tujuan melengkung",
+       "contoh fungsi biaya",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa titik kritis",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "optimum tanpa kendala satu peubah",
+      [
+       "titik kritis",
+       "uji turunan kedua",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "optimum tanpa kendala dua peubah",
+      [
+       "turunan parsial nol",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "optimum dengan kendala kesamaan",
+      [
+       "penggali Lagrange",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa titik kritis",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "optimum dengan kendala pertaksamaan",
+      [
+       "syarat Kuhn-Tucker sederhana",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "pemrograman kuadratik",
+      [
+       "tujuan berbentuk kuadrat",
+       "kendala linear",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "penyelesaian kuadratik sederhana",
+      [
+       "substitusi kendala",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa titik kritis",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "fungsi cekung dan cembung",
+      [
+       "ciri hasil optimum",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "optimum lokal dan global",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa titik kritis"
+      ]
+     ],
+     [
+      "model biaya nonlinier terapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa titik kritis",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "tabel titik kritis",
+      [
+       "kolom titik",
+       "kolom nilai",
+       "kolom jenis",
+       "contoh pengisian",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "kesalahan umum optimasi nonlinier",
+      [
+       "hanya memakai turunan pertama",
+       "lupa memeriksa batas peubah",
+       "salah tanda pengali",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan tanpa kendala",
+      [
+       "soal satu peubah",
+       "soal dua peubah",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa titik kritis",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "latihan berkendala",
+      [
+       "soal satu kendala",
+       "soal dua kendala",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "soal cerita biaya produksi melengkung",
+      [
+       "membaca data",
+       "menyusun model",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir titik optimum",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa titik kritis",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "optimasi nonlinier dan keputusan harga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kendala aktif"
+      ]
+     ],
+     [
+      "kajian kasus penentuan luas gudang",
+      [
+       "membaca data",
+       "menyusun model",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "Buku 15 rumusan variabel, batasan, dan fungsi tujuan termasuk bentuk standar serta kanonik; penyelesaian grafis menjadi milik Buku 16, metode simplex menjadi milik Buku 17, optimasi melalui turunan menjadi milik cabang Calculus Buku 05 dan 18.",
+    "Buku 16 penyelesaian grafis dua peubah beserta kasus multiple-optimal, tidak-terbatas, dan tidak-layak; rumusan model menjadi milik Buku 15, iterasi tabel untuk sistem besar menjadi milik Buku 17.",
+    "Buku 17 metode simplex — tabelau, Big-M, dua fase, degenerasi; rumusan model menjadi milik Buku 15, pasangan dual serta analisis sensitivitas menjadi milik Buku 18.",
+    "Buku 18 dualitas, slackness komplementer, dan sensitivitas perubahan biaya maupun batasan; simplex sebagai mesin hitungnya menjadi milik Buku 17, optimasi nonlinier menjadi milik Buku 22.",
+    "Buku 19 transportasi, transshipment, dan distribusi beserta solusi awal alokasi; algoritma graf dasar menjadi milik cabang Matematika Diskrit Buku 24–31, penugasan murni menjadi milik Buku 20.",
+    "Buku 20 penugasan n tugas ke n pekerja beserta matriks biaya; transportasi serta distribusi menjadi milik Buku 19, rumusan LP dasar menjadi milik Buku 15.",
+    "Buku 21 pemrograman integer dan keputusan biner beserta konsep cutting plane; relaksasi LP menjadi milik Buku 15–18, topik kombinatorik serta kompleksitas menjadi milik cabang Matematika Diskrit.",
+    "Buku 22 optimasi kontinu multipeubah, kuadratik serta terpisahkan, beserta konsep KKT; turunan dan Lagrange menjadi milik cabang Calculus Buku 05 dan 18, LP integer menjadi milik Buku 15–21."
+   ]
+  }
+ }
+}

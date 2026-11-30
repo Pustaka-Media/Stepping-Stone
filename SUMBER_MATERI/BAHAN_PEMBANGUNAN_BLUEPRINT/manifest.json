@@ -1,0 +1,4612 @@
+{
+ "schema_version": "1.0.0",
+ "dibangun_oleh": "SUMBER_MATERI/alat/bangun_bahan_folder.py",
+ "cermin_dari": "BLUEPRINT_PRODUKSI_EBOOK",
+ "aturan_nomor": "Setiap CABANG diberi nomor urut di dalam bidangnya (01., 02., ...). Bidang sudah bernomor 01-12 dari aslinya, rumpun sudah bernomor di dalam cabang. Nomor global 1-95 (nomor_cabang_global) tetap disimpan agar n8n bisa mengantre dengan satu urutan lurus tanpa memandang bidang.",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_bidang": 12,
+ "jumlah_cabang": 95,
+ "jumlah_rumpun": 578,
+ "jumlah_buku": 3663,
+ "jumlah_berkas_indeks": 578,
+ "jumlah_berkas_bahan_sudah_ada": 1,
+ "bidang": [
+  {
+   "bidang": "01. MATEMATIKA",
+   "jumlah_cabang": 14,
+   "jumlah_buku": 500,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 1,
+     "cabang": "Aljabar",
+     "folder_bahan": "01. MATEMATIKA/01. Aljabar",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 38,
+     "rumpun": [
+      {
+       "rumpun": "01. Aljabar Elementer",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/01. Aljabar Elementer",
+       "jumlah_buku": 6,
+       "jumlah_brief": 664
+      },
+      {
+       "rumpun": "02. Aljabar Linier",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/02. Aljabar Linier",
+       "jumlah_buku": 5,
+       "jumlah_brief": 562
+      },
+      {
+       "rumpun": "03. Teori Grup",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/03. Teori Grup",
+       "jumlah_buku": 5,
+       "jumlah_brief": 465
+      },
+      {
+       "rumpun": "04. Gelanggang, Lapangan & Galois",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/04. Gelanggang, Lapangan & Galois",
+       "jumlah_buku": 6,
+       "jumlah_brief": 589
+      },
+      {
+       "rumpun": "05. Modul, Komutatif & Geometri Aljabar",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/05. Modul, Komutatif & Geometri Aljabar",
+       "jumlah_buku": 5,
+       "jumlah_brief": 495
+      },
+      {
+       "rumpun": "06. Aljabar Khusus",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/06. Aljabar Khusus",
+       "jumlah_buku": 6,
+       "jumlah_brief": 600
+      },
+      {
+       "rumpun": "07. Terapan & Komputasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/07. Terapan & Komputasi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 487
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 2,
+     "cabang": "Aritmatika",
+     "folder_bahan": "01. MATEMATIKA/02. Aritmatika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aritmatika",
+     "jumlah_rumpun": 9,
+     "jumlah_buku": 42,
+     "rumpun": [
+      {
+       "rumpun": "01. Fondasi Bilangan & Operasi Dasar",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/01. Fondasi Bilangan & Operasi Dasar",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Sistem Bilangan & Penulisan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/02. Sistem Bilangan & Penulisan",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Pembagian, Kelipatan & Faktorisasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/03. Pembagian, Kelipatan & Faktorisasi",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Pecahan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/04. Pecahan",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Desimal, Persen & Ekuivalen Bentuk",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/05. Desimal, Persen & Ekuivalen Bentuk",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Perbandingan, Rasio & Aritmatika Sosial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/06. Perbandingan, Rasio & Aritmatika Sosial",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "07. Pangkat, Akar & Operasi Lanjut",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/07. Pangkat, Akar & Operasi Lanjut",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "08. Pengukuran & Konversi Satuan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/08. Pengukuran & Konversi Satuan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "09. Penalaran & Olimpiade Aritmatika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/02. Aritmatika/09. Penalaran & Olimpiade Aritmatika",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 3,
+     "cabang": "Calculus",
+     "folder_bahan": "01. MATEMATIKA/03. Calculus",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 40,
+     "rumpun": [
+      {
+       "rumpun": "01. Fondasi dan Kalkulus Diferensial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/01. Fondasi dan Kalkulus Diferensial",
+       "jumlah_buku": 8,
+       "jumlah_brief": 400
+      },
+      {
+       "rumpun": "02. Kalkulus Integral",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/02. Kalkulus Integral",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Kalkulus Multivariabel",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/03. Kalkulus Multivariabel",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Kalkulus Vektor",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/04. Kalkulus Vektor",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Barisan, Deret, dan Aproksimasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/05. Barisan, Deret, dan Aproksimasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Kalkulus Terapan dan Lanjutan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/06. Kalkulus Terapan dan Lanjutan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 4,
+     "cabang": "Geometri",
+     "folder_bahan": "01. MATEMATIKA/04. Geometri",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Geometri",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 30,
+     "rumpun": [
+      {
+       "rumpun": "01. Fondasi & Aksioma",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/04. Geometri/01. Fondasi & Aksioma",
+       "jumlah_buku": 3,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Geometri Datar Klasik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/04. Geometri/02. Geometri Datar Klasik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Geometri Analitik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/04. Geometri/03. Geometri Analitik",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Geometri Ruang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/04. Geometri/04. Geometri Ruang",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Transformasi, Inversi & Proyeksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/04. Geometri/05. Transformasi, Inversi & Proyeksi",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Geometri Modern",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/04. Geometri/06. Geometri Modern",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "07. Terapan & Olimpiade",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/04. Geometri/07. Terapan & Olimpiade",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 5,
+     "cabang": "Logika Matematika",
+     "folder_bahan": "01. MATEMATIKA/05. Logika Matematika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Logika Matematika",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 34,
+     "rumpun": [
+      {
+       "rumpun": "01. Logika Proposisional",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/05. Logika Matematika/01. Logika Proposisional",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Logika Predikat dan Inferensi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/05. Logika Matematika/02. Logika Predikat dan Inferensi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Pembuktian Matematis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/05. Logika Matematika/03. Pembuktian Matematis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Teori Himpunan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/05. Logika Matematika/04. Teori Himpunan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Relasi dan Fungsi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/05. Logika Matematika/05. Relasi dan Fungsi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Penalaran dan Argumen",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/05. Logika Matematika/06. Penalaran dan Argumen",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 6,
+     "cabang": "Matematika Diskrit",
+     "folder_bahan": "01. MATEMATIKA/06. Matematika Diskrit",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Matematika Diskrit",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 35,
+     "rumpun": [
+      {
+       "rumpun": "01. Prinsip dan Pemilihan Dasar",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/06. Matematika Diskrit/01. Prinsip dan Pemilihan Dasar",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Identitas dan Penghitungan Lanjut",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/06. Matematika Diskrit/02. Identitas dan Penghitungan Lanjut",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Rekursi dan Fungsi Pembangkit",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/06. Matematika Diskrit/03. Rekursi dan Fungsi Pembangkit",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Teori Graf Dasar",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/06. Matematika Diskrit/04. Teori Graf Dasar",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Pohon, Algoritma, dan Optimasi Graf",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/06. Matematika Diskrit/05. Pohon, Algoritma, dan Optimasi Graf",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Fungsi, Kompleksitas, dan Pemodelan Diskret",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/06. Matematika Diskrit/06. Fungsi, Kompleksitas, dan Pemodelan Diskret",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 7,
+     "cabang": "Matematika Keuangan",
+     "folder_bahan": "01. MATEMATIKA/07. Matematika Keuangan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Matematika Keuangan",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 30,
+     "rumpun": [
+      {
+       "rumpun": "01. Nilai Waktu Uang dan Tingkat Bunga",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/07. Matematika Keuangan/01. Nilai Waktu Uang dan Tingkat Bunga",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Anuitas dan Arus Kas Periodik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/07. Matematika Keuangan/02. Anuitas dan Arus Kas Periodik",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Pinjaman, Amortisasi, dan Penyusutan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/07. Matematika Keuangan/03. Pinjaman, Amortisasi, dan Penyusutan",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Instrumen Pendapatan Tetap dan Pasar Modal",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/07. Matematika Keuangan/04. Instrumen Pendapatan Tetap dan Pasar Modal",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Arus Kas Umum, Portofolio, dan Imunisasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/07. Matematika Keuangan/05. Arus Kas Umum, Portofolio, dan Imunisasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Pengantar Instrumen Derivatif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/07. Matematika Keuangan/06. Pengantar Instrumen Derivatif",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 8,
+     "nomor_cabang_global": 8,
+     "cabang": "Matematika Terapan",
+     "folder_bahan": "01. MATEMATIKA/08. Matematika Terapan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Matematika Terapan",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 40,
+     "rumpun": [
+      {
+       "rumpun": "01. Fondasi dan Kerangka Pemodelan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/08. Matematika Terapan/01. Fondasi dan Kerangka Pemodelan",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Model Pertumbuhan, Populasi, dan Perubahan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/08. Matematika Terapan/02. Model Pertumbuhan, Populasi, dan Perubahan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Program Linear dan Optimasi Alokasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/08. Matematika Terapan/03. Program Linear dan Optimasi Alokasi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Jaringan, Proyek, dan Pemrograman Dinamis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/08. Matematika Terapan/04. Jaringan, Proyek, dan Pemrograman Dinamis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Model Antrean, Simulasi, dan Inventori",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/08. Matematika Terapan/05. Model Antrean, Simulasi, dan Inventori",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Analisis Keputusan dan Permainan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/08. Matematika Terapan/06. Analisis Keputusan dan Permainan",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 9,
+     "nomor_cabang_global": 9,
+     "cabang": "Persamaan Diferensial",
+     "folder_bahan": "01. MATEMATIKA/09. Persamaan Diferensial",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Persamaan Diferensial",
+     "jumlah_rumpun": 9,
+     "jumlah_buku": 41,
+     "rumpun": [
+      {
+       "rumpun": "01. Teori Keberadaan dan Metode Lanjutan Orde Satu",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/01. Teori Keberadaan dan Metode Lanjutan Orde Satu",
+       "jumlah_buku": 3,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Persamaan Linier Orde Tinggi dan Metode Solusinya",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/02. Persamaan Linier Orde Tinggi dan Metode Solusinya",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Solusi Deret dan Fungsi Spesial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/03. Solusi Deret dan Fungsi Spesial",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Transformasi Laplace",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/04. Transformasi Laplace",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Sistem Persamaan Diferensial Linier",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/05. Sistem Persamaan Diferensial Linier",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Sistem Nonlinier, Stabilitas, dan Kekacauan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/06. Sistem Nonlinier, Stabilitas, dan Kekacauan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "07. Masalah Nilai Batas dan Sturm-Liouville",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/07. Masalah Nilai Batas dan Sturm-Liouville",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "08. Pengantar Persamaan Diferensial Parsial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/08. Pengantar Persamaan Diferensial Parsial",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "09. Aplikasi Klasik Persamaan Diferensial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/09. Persamaan Diferensial/09. Aplikasi Klasik Persamaan Diferensial",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 10,
+     "nomor_cabang_global": 10,
+     "cabang": "Probabilitas",
+     "folder_bahan": "01. MATEMATIKA/10. Probabilitas",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Probabilitas",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 33,
+     "rumpun": [
+      {
+       "rumpun": "01. Fondasi dan Penghitungan Peluang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/10. Probabilitas/01. Fondasi dan Penghitungan Peluang",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Variabel Acak Diskrit",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/10. Probabilitas/02. Variabel Acak Diskrit",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Variabel Acak Kontinu dan Bersama",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/10. Probabilitas/03. Variabel Acak Kontinu dan Bersama",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/10. Probabilitas/04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Proses Stokastik Diskret",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/10. Probabilitas/05. Proses Stokastik Diskret",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Proses Kontinu dan Lanjut S1",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/10. Probabilitas/06. Proses Kontinu dan Lanjut S1",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 11,
+     "nomor_cabang_global": 11,
+     "cabang": "Statistika",
+     "folder_bahan": "01. MATEMATIKA/11. Statistika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Statistika",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 36,
+     "rumpun": [
+      {
+       "rumpun": "01. Statistika Deskriptif dan Penalaran Data",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/01. Statistika Deskriptif dan Penalaran Data",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Distribusi dan Sebaran Sampel",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/02. Distribusi dan Sebaran Sampel",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Pendugaan Parameter",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/03. Pendugaan Parameter",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Uji Hipotesis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/04. Uji Hipotesis",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Regresi dan Korelasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/05. Regresi dan Korelasi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Perancangan Eksperimen dan Pengendalian Kualitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/06. Perancangan Eksperimen dan Pengendalian Kualitas",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "07. Data Kategorik, Nonparametrik, dan Bayes",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/07. Data Kategorik, Nonparametrik, dan Bayes",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "08. Survei, Deret Waktu, Multivariat, dan Komputasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/11. Statistika/08. Survei, Deret Waktu, Multivariat, dan Komputasi",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 12,
+     "nomor_cabang_global": 12,
+     "cabang": "Teori Bilangan",
+     "folder_bahan": "01. MATEMATIKA/12. Teori Bilangan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Teori Bilangan",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 39,
+     "rumpun": [
+      {
+       "rumpun": "01. Keterbagian, Keprimaan, dan Faktorisasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/01. Keterbagian, Keprimaan, dan Faktorisasi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Kongruensi dan Teorema Sisa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/02. Kongruensi dan Teorema Sisa",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Fungsi Aritmetik dan Akar Primitif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/03. Fungsi Aritmetik dan Akar Primitif",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Residu Kuadratik dan Resiprokusi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/04. Residu Kuadratik dan Resiprokusi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Persamaan Diophantine",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/05. Persamaan Diophantine",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Pecahan Lanjut dan Aproksimasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/06. Pecahan Lanjut dan Aproksimasi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/07. Bilangan Aljabar, Geometri, dan Lapangan Hingga",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/12. Teori Bilangan/08. Aplikasi, Metode Olimpiade, dan Masalah Terbuka",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 13,
+     "nomor_cabang_global": 13,
+     "cabang": "Topologi",
+     "folder_bahan": "01. MATEMATIKA/13. Topologi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Topologi",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 38,
+     "rumpun": [
+      {
+       "rumpun": "01. Ruang Metrik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/01. Ruang Metrik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Ruang Topologi dan Konstruksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/02. Ruang Topologi dan Konstruksi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Keterhubungan dan Kekompakan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/03. Keterhubungan dan Kekompakan",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Separasi, Keterbilangan, dan Metrisasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/04. Separasi, Keterbilangan, dan Metrisasi",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Ruang Fungsi, Baire, dan Dimensi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/05. Ruang Fungsi, Baire, dan Dimensi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "06. Homotopi, Grup Pokok, dan Ruang Berkover",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/06. Homotopi, Grup Pokok, dan Ruang Berkover",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "07. Permukaan, Bidang, dan Homologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/07. Permukaan, Bidang, dan Homologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "08. Manifold Topologis dan Grup Topologis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/13. Topologi/08. Manifold Topologis dan Grup Topologis",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 14,
+     "nomor_cabang_global": 14,
+     "cabang": "Trigonometri",
+     "folder_bahan": "01. MATEMATIKA/14. Trigonometri",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Trigonometri",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 24,
+     "rumpun": [
+      {
+       "rumpun": "01. Dasar Sudut dan Nilai Trigonometri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/14. Trigonometri/01. Dasar Sudut dan Nilai Trigonometri",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "02. Fungsi dan Grafik Trigonometri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/14. Trigonometri/02. Fungsi dan Grafik Trigonometri",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "03. Identitas dan Persamaan Trigonometri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/14. Trigonometri/03. Identitas dan Persamaan Trigonometri",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "04. Segitiga dan Aplikasi Bidang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/14. Trigonometri/04. Segitiga dan Aplikasi Bidang",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "05. Trigonometri Sferis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/14. Trigonometri/05. Trigonometri Sferis",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "02. TEKNIK MESIN",
+   "jumlah_cabang": 6,
+   "jumlah_buku": 489,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 15,
+     "cabang": "Konstruksi dan Perancangan Mekanikal",
+     "folder_bahan": "02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Konstruksi dan Perancangan Mekanikal",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 81,
+     "rumpun": [
+      {
+       "rumpun": "Elemen Mesin",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal/Elemen Mesin",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Gambar Teknik, CAD, dan Simulasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal/Gambar Teknik, CAD, dan Simulasi",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Getaran Mekanik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal/Getaran Mekanik",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kekuatan Material dan Teori Kegagalan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal/Kekuatan Material dan Teori Kegagalan",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kinematika dan Dinamika Mesin",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal/Kinematika dan Dinamika Mesin",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metodologi Perancangan Produk",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal/Metodologi Perancangan Produk",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Tribologi dan Pelumasan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/01. Konstruksi dan Perancangan Mekanikal/Tribologi dan Pelumasan",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 16,
+     "cabang": "Kontrol Mekatronika dan Robotika",
+     "folder_bahan": "02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Kontrol Mekatronika dan Robotika",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 80,
+     "rumpun": [
+      {
+       "rumpun": "Hidrolik, Pneumatik, dan Daya Fluida",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/Hidrolik, Pneumatik, dan Daya Fluida",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "PLC, SCADA, dan Otomasi Pabrik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/PLC, SCADA, dan Otomasi Pabrik",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Robotika dan Sistem Robot Cerdas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/Robotika dan Sistem Robot Cerdas",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sensor dan Aktuator",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/Sensor dan Aktuator",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Mekatronika dan Integrasi Mesin Cerdas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/Sistem Mekatronika dan Integrasi Mesin Cerdas",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Tertanam dan Mikrokontroler",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/Sistem Tertanam dan Mikrokontroler",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori Sistem Kendali",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/02. Kontrol Mekatronika dan Robotika/Teori Sistem Kendali",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 17,
+     "cabang": "Konversi Energi dan Termofluida",
+     "folder_bahan": "02. TEKNIK MESIN/03. Konversi Energi dan Termofluida",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Konversi Energi dan Termofluida",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 82,
+     "rumpun": [
+      {
+       "rumpun": "Mekanika Fluida",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/03. Konversi Energi dan Termofluida/Mekanika Fluida",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Motor Bakar dan Pembakaran",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/03. Konversi Energi dan Termofluida/Motor Bakar dan Pembakaran",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pembangkit Daya Termal dan Mesin Energi Terbarukan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/03. Konversi Energi dan Termofluida/Pembangkit Daya Termal dan Mesin Energi Terbarukan",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perpindahan Kalor dan Massa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/03. Konversi Energi dan Termofluida/Perpindahan Kalor dan Massa",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Refrigerasi dan Tata Udara",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/03. Konversi Energi dan Termofluida/Refrigerasi dan Tata Udara",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Termodinamika Teknik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/03. Konversi Energi dan Termofluida/Termodinamika Teknik",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Turbin, Pompa, dan Kompresor",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/03. Konversi Energi dan Termofluida/Turbin, Pompa, dan Kompresor",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 18,
+     "cabang": "Material dan Metalurgi",
+     "folder_bahan": "02. TEKNIK MESIN/04. Material dan Metalurgi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Material dan Metalurgi",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 82,
+     "rumpun": [
+      {
+       "rumpun": "Ilmu dan Rekayasa Material",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/04. Material dan Metalurgi/Ilmu dan Rekayasa Material",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Korosi dan Proteksi Permukaan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/04. Material dan Metalurgi/Korosi dan Proteksi Permukaan",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metalurgi Fisik dan Diagram Fasa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/04. Material dan Metalurgi/Metalurgi Fisik dan Diagram Fasa",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metalurgi Serbuk dan Material Maju",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/04. Material dan Metalurgi/Metalurgi Serbuk dan Material Maju",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengujian Material dan Analisis Kegagalan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/04. Material dan Metalurgi/Pengujian Material dan Analisis Kegagalan",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perlakuan Panas dan Pengerasan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/04. Material dan Metalurgi/Perlakuan Panas dan Pengerasan",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Polimer, Keramik, dan Komposit",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/04. Material dan Metalurgi/Polimer, Keramik, dan Komposit",
+       "jumlah_buku": 12,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 19,
+     "cabang": "Rekayasa Terapan dan Keandalan",
+     "folder_bahan": "02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Rekayasa Terapan dan Keandalan",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 82,
+     "rumpun": [
+      {
+       "rumpun": "Analisis Kegagalan Mesin dan FMEA",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/Analisis Kegagalan Mesin dan FMEA",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "K3 dan Ergonomi Industri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/K3 dan Ergonomi Industri",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Aset dan Rekayasa Pabrik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/Manajemen Aset dan Rekayasa Pabrik",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Energi dan Utilitas Pabrik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/Manajemen Energi dan Utilitas Pabrik",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Perawatan dan RCM",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/Manajemen Perawatan dan RCM",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Otomotif dan Mesin Alat Berat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/Otomotif dan Mesin Alat Berat",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perawatan Prediktif dan Condition Monitoring",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/Perawatan Prediktif dan Condition Monitoring",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teknik Keandalan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/05. Rekayasa Terapan dan Keandalan/Teknik Keandalan",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 20,
+     "cabang": "Teknik Produksi dan Manufaktur",
+     "folder_bahan": "02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/02. TEKNIK MESIN/Teknik Produksi dan Manufaktur",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 82,
+     "rumpun": [
+      {
+       "rumpun": "Manajemen Operasi Manufaktur",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Manajemen Operasi Manufaktur",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manufaktur Aditif dan Pencetakan 3D",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Manufaktur Aditif dan Pencetakan 3D",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metrologi dan Inspeksi Teknik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Metrologi dan Inspeksi Teknik",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengecoran, Tempa, dan Pembentukan Logam",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Pengecoran, Tempa, dan Pembentukan Logam",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengelasan dan Penyambungan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Pengelasan dan Penyambungan",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengendalian Mutu dan Six Sigma",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Pengendalian Mutu dan Six Sigma",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Produksi dan Penanganan Material",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Sistem Produksi dan Penanganan Material",
+       "jumlah_buku": 11,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teknologi Pemesinan dan CNC",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/02. TEKNIK MESIN/06. Teknik Produksi dan Manufaktur/Teknologi Pemesinan dan CNC",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "03. FISIKA",
+   "jumlah_cabang": 9,
+   "jumlah_buku": 407,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 21,
+     "cabang": "Astrofisika, Kosmologi, dan Relativitas",
+     "folder_bahan": "03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Astrofisika, Kosmologi, dan Relativitas",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 55,
+     "rumpun": [
+      {
+       "rumpun": "Astrofisika Bintang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas/Astrofisika Bintang",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Astronomi Observasional dan Astrofotografi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas/Astronomi Observasional dan Astrofotografi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Eksoplanet dan Sistem Planet",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas/Eksoplanet dan Sistem Planet",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Galaksi dan Medium Antarbintang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas/Galaksi dan Medium Antarbintang",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kosmologi dan Alam Semesta Awal",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas/Kosmologi dan Alam Semesta Awal",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Lubang Hitam dan Bintang Neutron",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas/Lubang Hitam dan Bintang Neutron",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Relativitas Umum dan Gravitasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/01. Astrofisika, Kosmologi, dan Relativitas/Relativitas Umum dan Gravitasi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 22,
+     "cabang": "Elektromagnetisme",
+     "folder_bahan": "03. FISIKA/02. Elektromagnetisme",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Elektromagnetisme",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 47,
+     "rumpun": [
+      {
+       "rumpun": "Elektrodinamika Klasik dan Relativistik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/02. Elektromagnetisme/Elektrodinamika Klasik dan Relativistik",
+       "jumlah_buku": 9,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Elektromagnetisme dalam Bahan Dielektrik dan Magnetik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/02. Elektromagnetisme/Elektromagnetisme dalam Bahan Dielektrik dan Magnetik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Elektrostatika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/02. Elektromagnetisme/Elektrostatika",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisika Plasma",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/02. Elektromagnetisme/Fisika Plasma",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Gelombang Elektromagnetik dan Radiasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/02. Elektromagnetisme/Gelombang Elektromagnetik dan Radiasi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Magnetostatika dan Induksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/02. Elektromagnetisme/Magnetostatika dan Induksi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 23,
+     "cabang": "Fisika Atom, Molekul, dan Optik",
+     "folder_bahan": "03. FISIKA/03. Fisika Atom, Molekul, dan Optik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika Atom, Molekul, dan Optik",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 49,
+     "rumpun": [
+      {
+       "rumpun": "Fisika Atom",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/03. Fisika Atom, Molekul, dan Optik/Fisika Atom",
+       "jumlah_buku": 9,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisika Molekul",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/03. Fisika Atom, Molekul, dan Optik/Fisika Molekul",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fotonika dan Serat Optik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/03. Fisika Atom, Molekul, dan Optik/Fotonika dan Serat Optik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Laser dan Optika Kuantum",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/03. Fisika Atom, Molekul, dan Optik/Laser dan Optika Kuantum",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Optika Klasik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/03. Fisika Atom, Molekul, dan Optik/Optika Klasik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Spektroskopi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/03. Fisika Atom, Molekul, dan Optik/Spektroskopi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 24,
+     "cabang": "Fisika Kuantum",
+     "folder_bahan": "03. FISIKA/04. Fisika Kuantum",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika Kuantum",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 41,
+     "rumpun": [
+      {
+       "rumpun": "Fondasi dan Interpretasi Kuantum",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/04. Fisika Kuantum/Fondasi dan Interpretasi Kuantum",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Informasi Kuantum dan Komputasi Kuantum",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/04. Fisika Kuantum/Informasi Kuantum dan Komputasi Kuantum",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metode Hampiran dan Aplikasi Mekanika Kuantum",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/04. Fisika Kuantum/Metode Hampiran dan Aplikasi Mekanika Kuantum",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Prinsip dan Postulat Mekanika Kuantum",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/04. Fisika Kuantum/Prinsip dan Postulat Mekanika Kuantum",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori Kuantum Medan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/04. Fisika Kuantum/Teori Kuantum Medan",
+       "jumlah_buku": 10,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 25,
+     "cabang": "Fisika Nuklir dan Partikel",
+     "folder_bahan": "03. FISIKA/05. Fisika Nuklir dan Partikel",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika Nuklir dan Partikel",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 48,
+     "rumpun": [
+      {
+       "rumpun": "Akselerator dan Detektor Partikel",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/05. Fisika Nuklir dan Partikel/Akselerator dan Detektor Partikel",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Astropartikel, Neutrino, dan Sinar Kosmik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/05. Fisika Nuklir dan Partikel/Astropartikel, Neutrino, dan Sinar Kosmik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Energi Nuklir: Fisi dan Fusi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/05. Fisika Nuklir dan Partikel/Energi Nuklir: Fisi dan Fusi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisika Partikel dan Model Standar",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/05. Fisika Nuklir dan Partikel/Fisika Partikel dan Model Standar",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Radioaktivitas dan Peluruhan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/05. Fisika Nuklir dan Partikel/Radioaktivitas dan Peluruhan",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur Inti dan Model Nuklir",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/05. Fisika Nuklir dan Partikel/Struktur Inti dan Model Nuklir",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 26,
+     "cabang": "Fisika Zat Padat dan Material",
+     "folder_bahan": "03. FISIKA/06. Fisika Zat Padat dan Material",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Fisika Zat Padat dan Material",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 45,
+     "rumpun": [
+      {
+       "rumpun": "Fonon dan Sifat Termal",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/06. Fisika Zat Padat dan Material/Fonon dan Sifat Termal",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kristalografi dan Difraksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/06. Fisika Zat Padat dan Material/Kristalografi dan Difraksi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Magnetisme dan Superkonduktivitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/06. Fisika Zat Padat dan Material/Magnetisme dan Superkonduktivitas",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Nanosains dan Nanomaterial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/06. Fisika Zat Padat dan Material/Nanosains dan Nanomaterial",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pita Energi dan Elektron dalam Zat Padat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/06. Fisika Zat Padat dan Material/Pita Energi dan Elektron dalam Zat Padat",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Semikonduktor",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/06. Fisika Zat Padat dan Material/Semikonduktor",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 27,
+     "cabang": "Landasan dan Metode Fisika",
+     "folder_bahan": "03. FISIKA/07. Landasan dan Metode Fisika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Landasan dan Metode Fisika",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 37,
+     "rumpun": [
+      {
+       "rumpun": "Dinamika Nonlinear, Chaos, dan Fraktal",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/07. Landasan dan Metode Fisika/Dinamika Nonlinear, Chaos, dan Fraktal",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Eksperimen Fisika dan Analisis Ketidakpastian",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/07. Landasan dan Metode Fisika/Eksperimen Fisika dan Analisis Ketidakpastian",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisika Komputasi dan Simulasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/07. Landasan dan Metode Fisika/Fisika Komputasi dan Simulasi",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metode Matematika untuk Fisika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/07. Landasan dan Metode Fisika/Metode Matematika untuk Fisika",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sejarah dan Filsafat Fisika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/07. Landasan dan Metode Fisika/Sejarah dan Filsafat Fisika",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 8,
+     "nomor_cabang_global": 28,
+     "cabang": "Mekanika Klasik",
+     "folder_bahan": "03. FISIKA/08. Mekanika Klasik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Mekanika Klasik",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 48,
+     "rumpun": [
+      {
+       "rumpun": "Getaran, Gelombang, dan Akustika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/08. Mekanika Klasik/Getaran, Gelombang, dan Akustika",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mekanika Analitik Lagrangian-Hamiltonian",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/08. Mekanika Klasik/Mekanika Analitik Lagrangian-Hamiltonian",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mekanika Benda Tegar dan Benda Langit",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/08. Mekanika Klasik/Mekanika Benda Tegar dan Benda Langit",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mekanika Fluida",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/08. Mekanika Klasik/Mekanika Fluida",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mekanika Newton dan Dinamika Partikel",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/08. Mekanika Klasik/Mekanika Newton dan Dinamika Partikel",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Relativitas Khusus",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/08. Mekanika Klasik/Relativitas Khusus",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 9,
+     "nomor_cabang_global": 29,
+     "cabang": "Termodinamika dan Fisika Statistik",
+     "folder_bahan": "03. FISIKA/09. Termodinamika dan Fisika Statistik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/03. FISIKA/Termodinamika dan Fisika Statistik",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 37,
+     "rumpun": [
+      {
+       "rumpun": "Mekanika Statistik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/09. Termodinamika dan Fisika Statistik/Mekanika Statistik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori Kinetik Gas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/09. Termodinamika dan Fisika Statistik/Teori Kinetik Gas",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Termodinamika Klasik dan Siklus",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/09. Termodinamika dan Fisika Statistik/Termodinamika Klasik dan Siklus",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Termodinamika Tak-Reversibel",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/09. Termodinamika dan Fisika Statistik/Termodinamika Tak-Reversibel",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Transisi Fasa dan Fenomena Kritis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/03. FISIKA/09. Termodinamika dan Fisika Statistik/Transisi Fasa dan Fenomena Kritis",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "04. KELISTRIKAN",
+   "jumlah_cabang": 7,
+   "jumlah_buku": 289,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 30,
+     "cabang": "Elektronika, Semikonduktor, dan Mikroelektronika",
+     "folder_bahan": "04. KELISTRIKAN/01. Elektronika, Semikonduktor, dan Mikroelektronika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Elektronika, Semikonduktor, dan Mikroelektronika",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 47,
+     "rumpun": [
+      {
+       "rumpun": "Desain IC Digital, VLSI, dan FPGA",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/01. Elektronika, Semikonduktor, dan Mikroelektronika/Desain IC Digital, VLSI, dan FPGA",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Elektronika Analog dan Penguat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/01. Elektronika, Semikonduktor, dan Mikroelektronika/Elektronika Analog dan Penguat",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Elektronika Daya",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/01. Elektronika, Semikonduktor, dan Mikroelektronika/Elektronika Daya",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Elektronika Digital dan Sistem Logika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/01. Elektronika, Semikonduktor, dan Mikroelektronika/Elektronika Digital dan Sistem Logika",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Elektronika Praktis dan Perakitan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/01. Elektronika, Semikonduktor, dan Mikroelektronika/Elektronika Praktis dan Perakitan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perangkat Semikonduktor",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/01. Elektronika, Semikonduktor, dan Mikroelektronika/Perangkat Semikonduktor",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 31,
+     "cabang": "Instalasi, Proteksi, dan Keselamatan Listrik",
+     "folder_bahan": "04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Instalasi, Proteksi, dan Keselamatan Listrik",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 46,
+     "rumpun": [
+      {
+       "rumpun": "Instalasi Industri dan Pusat Kendali Motor",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik/Instalasi Industri dan Pusat Kendali Motor",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Instalasi Listrik Rumah dan Gedung",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik/Instalasi Listrik Rumah dan Gedung",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "K3 Kelistrikan dan Bahaya Arc Flash",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik/K3 Kelistrikan dan Bahaya Arc Flash",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kode dan Standar Instalasi Listrik: NEC dan IEC 60364",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik/Kode dan Standar Instalasi Listrik: NEC dan IEC 60364",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "PUIL dan Standar Kelistrikan Indonesia",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik/PUIL dan Standar Kelistrikan Indonesia",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pembumian dan Proteksi Petir",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik/Pembumian dan Proteksi Petir",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Proteksi dan Relai",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/02. Instalasi, Proteksi, dan Keselamatan Listrik/Sistem Proteksi dan Relai",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 32,
+     "cabang": "Mesin Listrik, Motor, dan Transformator",
+     "folder_bahan": "04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Mesin Listrik, Motor, dan Transformator",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 43,
+     "rumpun": [
+      {
+       "rumpun": "Mesin Arus Searah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator/Mesin Arus Searah",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mesin Sinkron dan Generator",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator/Mesin Sinkron dan Generator",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Motor Kecil, Stepper, dan Mesin Listrik Khusus",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator/Motor Kecil, Stepper, dan Mesin Listrik Khusus",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Motor dan Generator Induksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator/Motor dan Generator Induksi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Penggerak Elektrik dan Kontrol Motor",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator/Penggerak Elektrik dan Kontrol Motor",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Transformator",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/03. Mesin Listrik, Motor, dan Transformator/Transformator",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 33,
+     "cabang": "Rangkaian Listrik dan Elektromagnetik",
+     "folder_bahan": "04. KELISTRIKAN/04. Rangkaian Listrik dan Elektromagnetik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Rangkaian Listrik dan Elektromagnetik",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 34,
+     "rumpun": [
+      {
+       "rumpun": "Analisis Rangkaian DC dan AC",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/04. Rangkaian Listrik dan Elektromagnetik/Analisis Rangkaian DC dan AC",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Medan Elektromagnetik dan Gelombang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/04. Rangkaian Listrik dan Elektromagnetik/Medan Elektromagnetik dan Gelombang",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Saluran Transmisi dan Gelombang Mikro",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/04. Rangkaian Listrik dan Elektromagnetik/Saluran Transmisi dan Gelombang Mikro",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Simulasi Rangkaian dan Komputasi Elektromagnetik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/04. Rangkaian Listrik dan Elektromagnetik/Simulasi Rangkaian dan Komputasi Elektromagnetik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Transien, Laplace, dan Tanggapan Frekuensi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/04. Rangkaian Listrik dan Elektromagnetik/Transien, Laplace, dan Tanggapan Frekuensi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 34,
+     "cabang": "Sistem Kendali dan Instrumentasi",
+     "folder_bahan": "04. KELISTRIKAN/05. Sistem Kendali dan Instrumentasi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Sistem Kendali dan Instrumentasi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 34,
+     "rumpun": [
+      {
+       "rumpun": "Akuisisi Data dan Instrumentasi Virtual",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/05. Sistem Kendali dan Instrumentasi/Akuisisi Data dan Instrumentasi Virtual",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Instrumentasi Pengukuran Listrik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/05. Sistem Kendali dan Instrumentasi/Instrumentasi Pengukuran Listrik",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Instrumentasi Proses dan Katup Kendali",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/05. Sistem Kendali dan Instrumentasi/Instrumentasi Proses dan Katup Kendali",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kendali Digital, Estimasi, dan Filter Kalman",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/05. Sistem Kendali dan Instrumentasi/Kendali Digital, Estimasi, dan Filter Kalman",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Rekayasa Sistem Kendali",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/05. Sistem Kendali dan Instrumentasi/Rekayasa Sistem Kendali",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 35,
+     "cabang": "Sistem Tenaga, Pembangkit, dan Distribusi",
+     "folder_bahan": "04. KELISTRIKAN/06. Sistem Tenaga, Pembangkit, dan Distribusi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Sistem Tenaga, Pembangkit, dan Distribusi",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 44,
+     "rumpun": [
+      {
+       "rumpun": "Analisis Sistem Tenaga",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/06. Sistem Tenaga, Pembangkit, dan Distribusi/Analisis Sistem Tenaga",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Integrasi Energi Terbarukan dan Jaringan Cerdas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/06. Sistem Tenaga, Pembangkit, dan Distribusi/Integrasi Energi Terbarukan dan Jaringan Cerdas",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kualitas Daya dan Harmonisa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/06. Sistem Tenaga, Pembangkit, dan Distribusi/Kualitas Daya dan Harmonisa",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pembangkitan Tenaga Listrik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/06. Sistem Tenaga, Pembangkit, dan Distribusi/Pembangkitan Tenaga Listrik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Stabilitas dan Keandalan Sistem Tenaga",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/06. Sistem Tenaga, Pembangkit, dan Distribusi/Stabilitas dan Keandalan Sistem Tenaga",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Transmisi dan Distribusi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/06. Sistem Tenaga, Pembangkit, dan Distribusi/Transmisi dan Distribusi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 36,
+     "cabang": "Telekomunikasi, Jaringan, dan Pengolahan Sinyal",
+     "folder_bahan": "04. KELISTRIKAN/07. Telekomunikasi, Jaringan, dan Pengolahan Sinyal",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/04. KELISTRIKAN/Telekomunikasi, Jaringan, dan Pengolahan Sinyal",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 41,
+     "rumpun": [
+      {
+       "rumpun": "Antena, RF, dan Gelombang Radio",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/07. Telekomunikasi, Jaringan, dan Pengolahan Sinyal/Antena, RF, dan Gelombang Radio",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Jaringan Transport dan Komunikasi Serat Optik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/07. Telekomunikasi, Jaringan, dan Pengolahan Sinyal/Jaringan Transport dan Komunikasi Serat Optik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Komunikasi Nirkabel dan Seluler",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/07. Telekomunikasi, Jaringan, dan Pengolahan Sinyal/Komunikasi Nirkabel dan Seluler",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengolahan Sinyal Digital",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/07. Telekomunikasi, Jaringan, dan Pengolahan Sinyal/Pengolahan Sinyal Digital",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sinyal dan Sistem",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/07. Telekomunikasi, Jaringan, dan Pengolahan Sinyal/Sinyal dan Sistem",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Komunikasi Analog dan Digital",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/04. KELISTRIKAN/07. Telekomunikasi, Jaringan, dan Pengolahan Sinyal/Sistem Komunikasi Analog dan Digital",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "05. KEDOKTERAN DAN ILMU KESEHATAN",
+   "jumlah_cabang": 8,
+   "jumlah_buku": 420,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 37,
+     "cabang": "Bedah, Anestesi, dan Pencitraan Diagnostik",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/01. Bedah, Anestesi, dan Pencitraan Diagnostik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Bedah, Anestesi, dan Pencitraan Diagnostik",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 38,
+     "rumpun": [
+      {
+       "rumpun": "Anestesi dan Perawatan Intensif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/01. Bedah, Anestesi, dan Pencitraan Diagnostik/Anestesi dan Perawatan Intensif",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Bedah Ortopedi dan Traumatologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/01. Bedah, Anestesi, dan Pencitraan Diagnostik/Bedah Ortopedi dan Traumatologi",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Bedah Umum dan Teknik Operasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/01. Bedah, Anestesi, dan Pencitraan Diagnostik/Bedah Umum dan Teknik Operasi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kedokteran Gawat Darurat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/01. Bedah, Anestesi, dan Pencitraan Diagnostik/Kedokteran Gawat Darurat",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Radiologi dan Pencitraan Diagnostik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/01. Bedah, Anestesi, dan Pencitraan Diagnostik/Radiologi dan Pencitraan Diagnostik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 38,
+     "cabang": "Farmakologi dan Farmasi",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/02. Farmakologi dan Farmasi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Farmakologi dan Farmasi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 35,
+     "rumpun": [
+      {
+       "rumpun": "Farmakologi Dasar dan Farmakokinetik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/02. Farmakologi dan Farmasi/Farmakologi Dasar dan Farmakokinetik",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Farmakoterapi dan Terapi Obat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/02. Farmakologi dan Farmasi/Farmakoterapi dan Terapi Obat",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Farmasi Klinik dan Komunitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/02. Farmakologi dan Farmasi/Farmasi Klinik dan Komunitas",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teknologi Farmasi dan Formulasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/02. Farmakologi dan Farmasi/Teknologi Farmasi dan Formulasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Toksikologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/02. Farmakologi dan Farmasi/Toksikologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 39,
+     "cabang": "Ilmu Dasar Kedokteran",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Ilmu Dasar Kedokteran",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 54,
+     "rumpun": [
+      {
+       "rumpun": "Anatomi Manusia",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran/Anatomi Manusia",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biokimia dan Biologi Molekuler Kedokteran",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran/Biokimia dan Biologi Molekuler Kedokteran",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisiologi Manusia",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran/Fisiologi Manusia",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Genetika Medis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran/Genetika Medis",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Histologi dan Embriologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran/Histologi dan Embriologi",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mikrobiologi, Imunologi, dan Parasitologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran/Mikrobiologi, Imunologi, dan Parasitologi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Patologi dan Patofisiologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/03. Ilmu Dasar Kedokteran/Patologi dan Patofisiologi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 40,
+     "cabang": "Kedokteran Gigi",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Kedokteran Gigi",
+     "jumlah_rumpun": 9,
+     "jumlah_buku": 56,
+     "rumpun": [
+      {
+       "rumpun": "Anatomi, Histologi, dan Embriologi Gigi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Anatomi, Histologi, dan Embriologi Gigi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Bedah Mulut dan Maksilofasial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Bedah Mulut dan Maksilofasial",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Higiene Mulut dan Kedokteran Gigi Pencegahan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Higiene Mulut dan Kedokteran Gigi Pencegahan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kedokteran Gigi Anak",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Kedokteran Gigi Anak",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Konservasi Gigi: Endodontik dan Restorasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Konservasi Gigi: Endodontik dan Restorasi",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Ortodontik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Ortodontik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Periodontik dan Implan Gigi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Periodontik dan Implan Gigi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Prostodontik dan Gigi Tiruan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Prostodontik dan Gigi Tiruan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Radiologi Gigi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/04. Kedokteran Gigi/Radiologi Gigi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 41,
+     "cabang": "Kedokteran Klinis dan Penyakit Dalam",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Kedokteran Klinis dan Penyakit Dalam",
+     "jumlah_rumpun": 17,
+     "jumlah_buku": 102,
+     "rumpun": [
+      {
+       "rumpun": "Alergi dan Imunologi Klinik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Alergi dan Imunologi Klinik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Dermatologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Dermatologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Diagnosis Klinik dan Pemeriksaan Fisik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Diagnosis Klinik dan Pemeriksaan Fisik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Endokrinologi dan Metabolisme",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Endokrinologi dan Metabolisme",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Gastroenterologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Gastroenterologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kardiologi dan Pembuluh Darah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Kardiologi dan Pembuluh Darah",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Nefrologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Nefrologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Neurologi dan Kesehatan Otak",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Neurologi dan Kesehatan Otak",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Obstetri dan Ginekologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Obstetri dan Ginekologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Oftalmologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Oftalmologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Onkologi dan Hematologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Onkologi dan Hematologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Otolaringologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Otolaringologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pediatri dan Neonatologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Pediatri dan Neonatologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Penyakit Dalam Umum dan Kedokteran Hospitalis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Penyakit Dalam Umum dan Kedokteran Hospitalis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Penyakit Infeksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Penyakit Infeksi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perawatan Paliatif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Perawatan Paliatif",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pulmonologi dan Kedokteran Respirasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Pulmonologi dan Kedokteran Respirasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 42,
+     "cabang": "Keperawatan",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Keperawatan",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 53,
+     "rumpun": [
+      {
+       "rumpun": "Dasar Keperawatan dan Keterampilan Klinis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Dasar Keperawatan dan Keterampilan Klinis",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Farmakologi Keperawatan dan Panduan Obat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Farmakologi Keperawatan dan Panduan Obat",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kepemimpinan dan Manajemen Keperawatan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Kepemimpinan dan Manajemen Keperawatan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Keperawatan Anak dan Maternitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Keperawatan Anak dan Maternitas",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Keperawatan Gawat Darurat dan Kritis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Keperawatan Gawat Darurat dan Kritis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Keperawatan Jiwa dan Komunitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Keperawatan Jiwa dan Komunitas",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Keperawatan Medikal-Bedah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Keperawatan Medikal-Bedah",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Persiapan UKOM dan NCLEX",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/06. Keperawatan/Persiapan UKOM dan NCLEX",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 43,
+     "cabang": "Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 50,
+     "rumpun": [
+      {
+       "rumpun": "Administrasi Rumah Sakit dan Kebijakan Kesehatan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Administrasi Rumah Sakit dan Kebijakan Kesehatan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Epidemiologi dan Biostatistika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Epidemiologi dan Biostatistika",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisioterapi dan Rehabilitasi Medik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Fisioterapi dan Rehabilitasi Medik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Gizi dan Nutrisi Klinis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Gizi dan Nutrisi Klinis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kebidanan dan Kesehatan Ibu-Anak",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Kebidanan dan Kesehatan Ibu-Anak",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kedokteran Forensik dan Medikolegal",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Kedokteran Forensik dan Medikolegal",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kesehatan Lingkungan dan Kerja",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Kesehatan Lingkungan dan Kerja",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teknologi Laboratorium dan Profesi Penunjang Kesehatan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/07. Kesehatan Masyarakat, Administrasi, dan Profesi Kesehatan/Teknologi Laboratorium dan Profesi Penunjang Kesehatan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 8,
+     "nomor_cabang_global": 44,
+     "cabang": "Psikiatri dan Kesehatan Mental",
+     "folder_bahan": "05. KEDOKTERAN DAN ILMU KESEHATAN/08. Psikiatri dan Kesehatan Mental",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Psikiatri dan Kesehatan Mental",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 32,
+     "rumpun": [
+      {
+       "rumpun": "Adiksi, Trauma, dan Kesehatan Mental Komunitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/08. Psikiatri dan Kesehatan Mental/Adiksi, Trauma, dan Kesehatan Mental Komunitas",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikiatri Anak, Remaja, dan Geriatri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/08. Psikiatri dan Kesehatan Mental/Psikiatri Anak, Remaja, dan Geriatri",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikiatri Klinis dan DSM",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/08. Psikiatri dan Kesehatan Mental/Psikiatri Klinis dan DSM",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikofarmakologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/08. Psikiatri dan Kesehatan Mental/Psikofarmakologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Terapi Somatik dan Neuromodulasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/08. Psikiatri dan Kesehatan Mental/Terapi Somatik dan Neuromodulasi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "06. BIOLOGI",
+   "jumlah_cabang": 8,
+   "jumlah_buku": 257,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 45,
+     "cabang": "Anatomi dan Fisiologi Makhluk Hidup",
+     "folder_bahan": "06. BIOLOGI/01. Anatomi dan Fisiologi Makhluk Hidup",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Anatomi dan Fisiologi Makhluk Hidup",
+     "jumlah_rumpun": 4,
+     "jumlah_buku": 27,
+     "rumpun": [
+      {
+       "rumpun": "Anatomi Perbandingan Hewan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/01. Anatomi dan Fisiologi Makhluk Hidup/Anatomi Perbandingan Hewan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Anatomi dan Morfologi Tumbuhan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/01. Anatomi dan Fisiologi Makhluk Hidup/Anatomi dan Morfologi Tumbuhan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisiologi Hewan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/01. Anatomi dan Fisiologi Makhluk Hidup/Fisiologi Hewan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisiologi Tumbuhan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/01. Anatomi dan Fisiologi Makhluk Hidup/Fisiologi Tumbuhan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 46,
+     "cabang": "Biologi Sel dan Molekuler",
+     "folder_bahan": "06. BIOLOGI/02. Biologi Sel dan Molekuler",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Biologi Sel dan Molekuler",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 45,
+     "rumpun": [
+      {
+       "rumpun": "Biofisika Sel dan Molekuler",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/02. Biologi Sel dan Molekuler/Biofisika Sel dan Molekuler",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biologi Kanker",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/02. Biologi Sel dan Molekuler/Biologi Kanker",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biologi Molekuler dan Ekspresi Gen",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/02. Biologi Sel dan Molekuler/Biologi Molekuler dan Ekspresi Gen",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biologi Perkembangan dan Embriologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/02. Biologi Sel dan Molekuler/Biologi Perkembangan dan Embriologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biologi Sel",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/02. Biologi Sel dan Molekuler/Biologi Sel",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biologi Sel Punca",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/02. Biologi Sel dan Molekuler/Biologi Sel Punca",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mikroskopi dan Metode Laboratorium Biologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/02. Biologi Sel dan Molekuler/Mikroskopi dan Metode Laboratorium Biologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 47,
+     "cabang": "Bioteknologi dan Bioinformatika",
+     "folder_bahan": "06. BIOLOGI/03. Bioteknologi dan Bioinformatika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Bioteknologi dan Bioinformatika",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 26,
+     "rumpun": [
+      {
+       "rumpun": "Bioinformatika dan Analisis Genom",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/03. Bioteknologi dan Bioinformatika/Bioinformatika dan Analisis Genom",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biologi Sintetik dan Genomik Fungsional",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/03. Bioteknologi dan Bioinformatika/Biologi Sintetik dan Genomik Fungsional",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Bioteknologi Industri dan Fermentasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/03. Bioteknologi dan Bioinformatika/Bioteknologi Industri dan Fermentasi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kultur Sel dan Jaringan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/03. Bioteknologi dan Bioinformatika/Kultur Sel dan Jaringan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Rekayasa Genetika dan Teknologi DNA",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/03. Bioteknologi dan Bioinformatika/Rekayasa Genetika dan Teknologi DNA",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 48,
+     "cabang": "Botani dan Dunia Tumbuhan",
+     "folder_bahan": "06. BIOLOGI/04. Botani dan Dunia Tumbuhan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Botani dan Dunia Tumbuhan",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 36,
+     "rumpun": [
+      {
+       "rumpun": "Alga dan Fikologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/04. Botani dan Dunia Tumbuhan/Alga dan Fikologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Dendrologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/04. Botani dan Dunia Tumbuhan/Dendrologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Etnobotani dan Tumbuhan Ekonomi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/04. Botani dan Dunia Tumbuhan/Etnobotani dan Tumbuhan Ekonomi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Lumut dan Tumbuhan Paku",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/04. Botani dan Dunia Tumbuhan/Lumut dan Tumbuhan Paku",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mikologi: Jamur dan Liken",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/04. Botani dan Dunia Tumbuhan/Mikologi: Jamur dan Liken",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistematika dan Taksonomi Tumbuhan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/04. Botani dan Dunia Tumbuhan/Sistematika dan Taksonomi Tumbuhan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Tumbuhan Berbiji",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/04. Botani dan Dunia Tumbuhan/Tumbuhan Berbiji",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 49,
+     "cabang": "Ekologi dan Konservasi",
+     "folder_bahan": "06. BIOLOGI/05. Ekologi dan Konservasi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Ekologi dan Konservasi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 29,
+     "rumpun": [
+      {
+       "rumpun": "Biologi Konservasi dan Manajemen Satwa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/05. Ekologi dan Konservasi/Biologi Konservasi dan Manajemen Satwa",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biologi Laut dan Ekologi Perairan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/05. Ekologi dan Konservasi/Biologi Laut dan Ekologi Perairan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Ekologi Hutan dan Silvikultur",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/05. Ekologi dan Konservasi/Ekologi Hutan dan Silvikultur",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Ekologi Umum dan Ekosistem",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/05. Ekologi dan Konservasi/Ekologi Umum dan Ekosistem",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perilaku Hewan dan Etologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/05. Ekologi dan Konservasi/Perilaku Hewan dan Etologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 50,
+     "cabang": "Genetika dan Evolusi",
+     "folder_bahan": "06. BIOLOGI/06. Genetika dan Evolusi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Genetika dan Evolusi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 27,
+     "rumpun": [
+      {
+       "rumpun": "Evolusi Manusia dan Paleontologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/06. Genetika dan Evolusi/Evolusi Manusia dan Paleontologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Evolusi dan Biologi Evolusioner",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/06. Genetika dan Evolusi/Evolusi dan Biologi Evolusioner",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Genetika Klasik dan Analisis Genetik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/06. Genetika dan Evolusi/Genetika Klasik dan Analisis Genetik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Genetika Populasi dan Kuantitatif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/06. Genetika dan Evolusi/Genetika Populasi dan Kuantitatif",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Genomik dan Epigenetik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/06. Genetika dan Evolusi/Genomik dan Epigenetik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 51,
+     "cabang": "Mikrobiologi",
+     "folder_bahan": "06. BIOLOGI/07. Mikrobiologi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Mikrobiologi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 27,
+     "rumpun": [
+      {
+       "rumpun": "Bakteriologi dan Arkea",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/07. Mikrobiologi/Bakteriologi dan Arkea",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metode dan Laboratorium Mikrobiologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/07. Mikrobiologi/Metode dan Laboratorium Mikrobiologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mikrobiologi Lingkungan dan Ekologi Mikrob",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/07. Mikrobiologi/Mikrobiologi Lingkungan dan Ekologi Mikrob",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mikrobiologi Pangan dan Industri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/07. Mikrobiologi/Mikrobiologi Pangan dan Industri",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Virologi dan Prion",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/07. Mikrobiologi/Virologi dan Prion",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 8,
+     "nomor_cabang_global": 52,
+     "cabang": "Zoologi dan Dunia Hewan",
+     "folder_bahan": "06. BIOLOGI/08. Zoologi dan Dunia Hewan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/06. BIOLOGI/Zoologi dan Dunia Hewan",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 40,
+     "rumpun": [
+      {
+       "rumpun": "Biologi Perikanan dan Akuakultur",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Biologi Perikanan dan Akuakultur",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Entomologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Entomologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Iktiologi dan Herpetologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Iktiologi dan Herpetologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Invertebrata",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Invertebrata",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mamalogi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Mamalogi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Ornitologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Ornitologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Primatologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Primatologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistematika dan Taksonomi Hewan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/06. BIOLOGI/08. Zoologi dan Dunia Hewan/Sistematika dan Taksonomi Hewan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "07. KIMIA",
+   "jumlah_cabang": 7,
+   "jumlah_buku": 218,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 53,
+     "cabang": "Biokimia",
+     "folder_bahan": "07. KIMIA/01. Biokimia",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/07. KIMIA/Biokimia",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 32,
+     "rumpun": [
+      {
+       "rumpun": "Biokimia Pangan dan Nutrisi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/01. Biokimia/Biokimia Pangan dan Nutrisi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biokimia Tumbuhan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/01. Biokimia/Biokimia Tumbuhan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Biosinyal dan Regulasi Seluler",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/01. Biokimia/Biosinyal dan Regulasi Seluler",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Medisinal dan Desain Obat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/01. Biokimia/Kimia Medisinal dan Desain Obat",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metabolisme, Karbohidrat, dan Bioenergetika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/01. Biokimia/Metabolisme, Karbohidrat, dan Bioenergetika",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur Biomolekul, Protein, dan Enzim",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/01. Biokimia/Struktur Biomolekul, Protein, dan Enzim",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 54,
+     "cabang": "Kimia Analitik",
+     "folder_bahan": "07. KIMIA/02. Kimia Analitik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/07. KIMIA/Kimia Analitik",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 36,
+     "rumpun": [
+      {
+       "rumpun": "Analisis Kuantitatif dan Volumetri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/02. Kimia Analitik/Analisis Kuantitatif dan Volumetri",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Elektrokimia Analitik dan Sensor",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/02. Kimia Analitik/Elektrokimia Analitik dan Sensor",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Instrumentasi Analitik dan Kemometrika",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/02. Kimia Analitik/Instrumentasi Analitik dan Kemometrika",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kromatografi dan Spektrometri Massa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/02. Kimia Analitik/Kromatografi dan Spektrometri Massa",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Spektroskopi Analitik: UV-Vis, IR, dan NMR",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/02. Kimia Analitik/Spektroskopi Analitik: UV-Vis, IR, dan NMR",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Toksikologi Analitik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/02. Kimia Analitik/Toksikologi Analitik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 55,
+     "cabang": "Kimia Anorganik",
+     "folder_bahan": "07. KIMIA/03. Kimia Anorganik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/07. KIMIA/Kimia Anorganik",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Kimia Deskriptif Unsur",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/03. Kimia Anorganik/Kimia Deskriptif Unsur",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Koordinasi dan Senyawa Kompleks",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/03. Kimia Anorganik/Kimia Koordinasi dan Senyawa Kompleks",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Organologam",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/03. Kimia Anorganik/Kimia Organologam",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Zat Padat Anorganik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/03. Kimia Anorganik/Kimia Zat Padat Anorganik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur Atom, Ikatan, dan Periodisitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/03. Kimia Anorganik/Struktur Atom, Ikatan, dan Periodisitas",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 56,
+     "cabang": "Kimia Fisik dan Teoritis",
+     "folder_bahan": "07. KIMIA/04. Kimia Fisik dan Teoritis",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/07. KIMIA/Kimia Fisik dan Teoritis",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 35,
+     "rumpun": [
+      {
+       "rumpun": "Elektrokimia",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/04. Kimia Fisik dan Teoritis/Elektrokimia",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Komputasi dan Pemodelan Molekuler",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/04. Kimia Fisik dan Teoritis/Kimia Komputasi dan Pemodelan Molekuler",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Kuantum dan Spektroskopi Molekuler",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/04. Kimia Fisik dan Teoritis/Kimia Kuantum dan Spektroskopi Molekuler",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kinetika Kimia dan Dinamika Reaksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/04. Kimia Fisik dan Teoritis/Kinetika Kimia dan Dinamika Reaksi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Koloid dan Kimia Permukaan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/04. Kimia Fisik dan Teoritis/Koloid dan Kimia Permukaan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Termodinamika Kimia dan Kesetimbangan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/04. Kimia Fisik dan Teoritis/Termodinamika Kimia dan Kesetimbangan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 57,
+     "cabang": "Kimia Organik",
+     "folder_bahan": "07. KIMIA/05. Kimia Organik",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/07. KIMIA/Kimia Organik",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Kimia Organik Fisik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/05. Kimia Organik/Kimia Organik Fisik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Produk Alam dan Senyawa Heterosiklik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/05. Kimia Organik/Produk Alam dan Senyawa Heterosiklik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Reaksi dan Mekanisme Organik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/05. Kimia Organik/Reaksi dan Mekanisme Organik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sintesis Organik dan Retrosintesis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/05. Kimia Organik/Sintesis Organik dan Retrosintesis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur, Stereokimia, dan Gugus Fungsi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/05. Kimia Organik/Struktur, Stereokimia, dan Gugus Fungsi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 58,
+     "cabang": "Kimia Polimer dan Material",
+     "folder_bahan": "07. KIMIA/06. Kimia Polimer dan Material",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/07. KIMIA/Kimia Polimer dan Material",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 32,
+     "rumpun": [
+      {
+       "rumpun": "Biomaterial dan Polimer Fungsional",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/06. Kimia Polimer dan Material/Biomaterial dan Polimer Fungsional",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fisika Polimer dan Karakterisasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/06. Kimia Polimer dan Material/Fisika Polimer dan Karakterisasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Keramik dan Kaca",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/06. Kimia Polimer dan Material/Keramik dan Kaca",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Polimerisasi dan Sintesis Polimer",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/06. Kimia Polimer dan Material/Kimia Polimerisasi dan Sintesis Polimer",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Komposit",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/06. Kimia Polimer dan Material/Komposit",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Nanokimia dan Kimia Supramolekuler",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/06. Kimia Polimer dan Material/Nanokimia dan Kimia Supramolekuler",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 59,
+     "cabang": "Kimia Terapan, Industri, dan Lingkungan",
+     "folder_bahan": "07. KIMIA/07. Kimia Terapan, Industri, dan Lingkungan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/07. KIMIA/Kimia Terapan, Industri, dan Lingkungan",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 27,
+     "rumpun": [
+      {
+       "rumpun": "Keselamatan Kimia, Lembar Data Keselamatan, dan Manajemen Laboratorium",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/07. Kimia Terapan, Industri, dan Lingkungan/Keselamatan Kimia, Lembar Data Keselamatan, dan Manajemen Laboratorium",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Forensik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/07. Kimia Terapan, Industri, dan Lingkungan/Kimia Forensik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Hijau dan Keberlanjutan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/07. Kimia Terapan, Industri, dan Lingkungan/Kimia Hijau dan Keberlanjutan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Industri dan Petrokimia",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/07. Kimia Terapan, Industri, dan Lingkungan/Kimia Industri dan Petrokimia",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kimia Lingkungan dan Pengendalian Pencemaran",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/07. KIMIA/07. Kimia Terapan, Industri, dan Lingkungan/Kimia Lingkungan dan Pengendalian Pencemaran",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "08. ILMU KOMPUTER",
+   "jumlah_cabang": 8,
+   "jumlah_buku": 265,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 60,
+     "cabang": "Algoritma dan Struktur Data",
+     "folder_bahan": "08. ILMU KOMPUTER/01. Algoritma dan Struktur Data",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Algoritma dan Struktur Data",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 26,
+     "rumpun": [
+      {
+       "rumpun": "Desain dan Analisis Algoritma",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/01. Algoritma dan Struktur Data/Desain dan Analisis Algoritma",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Soal Wawancara Teknis dan Kompetisi Pemrograman",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/01. Algoritma dan Struktur Data/Soal Wawancara Teknis dan Kompetisi Pemrograman",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur Data",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/01. Algoritma dan Struktur Data/Struktur Data",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori Informasi dan Kompresi Data",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/01. Algoritma dan Struktur Data/Teori Informasi dan Kompresi Data",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori Komputasi dan Kompleksitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/01. Algoritma dan Struktur Data/Teori Komputasi dan Kompleksitas",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 61,
+     "cabang": "Basis Data dan Sains Data",
+     "folder_bahan": "08. ILMU KOMPUTER/02. Basis Data dan Sains Data",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Basis Data dan Sains Data",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Basis Data NoSQL",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/02. Basis Data dan Sains Data/Basis Data NoSQL",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Basis Data Relasional dan SQL",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/02. Basis Data dan Sains Data/Basis Data Relasional dan SQL",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Rekayasa Data dan Pipeline",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/02. Basis Data dan Sains Data/Rekayasa Data dan Pipeline",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sains Data dan Statistika Terapan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/02. Basis Data dan Sains Data/Sains Data dan Statistika Terapan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Visualisasi Data dan Business Intelligence",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/02. Basis Data dan Sains Data/Visualisasi Data dan Business Intelligence",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 62,
+     "cabang": "Grafika, Antarmuka, dan Multimedia",
+     "folder_bahan": "08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Grafika, Antarmuka, dan Multimedia",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 37,
+     "rumpun": [
+      {
+       "rumpun": "Animasi 3D",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia/Animasi 3D",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Grafika Komputer dan Rendering",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia/Grafika Komputer dan Rendering",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Interaksi Manusia-Komputer dan Desain UX",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia/Interaksi Manusia-Komputer dan Desain UX",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengembangan Game",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia/Pengembangan Game",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengolahan Audio",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia/Pengolahan Audio",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengolahan Citra dan Video",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia/Pengolahan Citra dan Video",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Realitas Virtual dan Tertambah (VR, AR)",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/03. Grafika, Antarmuka, dan Multimedia/Realitas Virtual dan Tertambah (VR, AR)",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 63,
+     "cabang": "Jaringan Komputer dan Keamanan Siber",
+     "folder_bahan": "08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Jaringan Komputer dan Keamanan Siber",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 40,
+     "rumpun": [
+      {
+       "rumpun": "Administrasi Jaringan dan Sertifikasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/Administrasi Jaringan dan Sertifikasi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "DevOps dan SRE",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/DevOps dan SRE",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Jaringan Komputer dan Protokol Internet",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/Jaringan Komputer dan Protokol Internet",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Keamanan Siber dan Ethical Hacking",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/Keamanan Siber dan Ethical Hacking",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Komputasi Awan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/Komputasi Awan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kriptografi Terapan dan Keamanan Data",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/Kriptografi Terapan dan Keamanan Data",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Rekayasa Balik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/04. Jaringan Komputer dan Keamanan Siber/Rekayasa Balik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 64,
+     "cabang": "Kecerdasan Artifisial dan Pembelajaran Mesin",
+     "folder_bahan": "08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Kecerdasan Artifisial dan Pembelajaran Mesin",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 40,
+     "rumpun": [
+      {
+       "rumpun": "Deep Learning dan Jaringan Saraf",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Deep Learning dan Jaringan Saraf",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Etika, Keamanan, dan Tata Kelola AI",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Etika, Keamanan, dan Tata Kelola AI",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fondasi AI: Pencarian, Logika, dan Agen",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Fondasi AI: Pencarian, Logika, dan Agen",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Model Bahasa Besar dan AI Generatif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Model Bahasa Besar dan AI Generatif",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pembelajaran Mesin Klasik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Pembelajaran Mesin Klasik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pemrosesan Bahasa Alami",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Pemrosesan Bahasa Alami",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Visi Komputer dan Sistem Otonom",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/05. Kecerdasan Artifisial dan Pembelajaran Mesin/Visi Komputer dan Sistem Otonom",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 65,
+     "cabang": "Pemrograman dan Bahasa Pemrograman",
+     "folder_bahan": "08. ILMU KOMPUTER/06. Pemrograman dan Bahasa Pemrograman",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Pemrograman dan Bahasa Pemrograman",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 25,
+     "rumpun": [
+      {
+       "rumpun": "Bahasa Sistem: C, C++, dan Rust",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/06. Pemrograman dan Bahasa Pemrograman/Bahasa Sistem: C, C++, dan Rust",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Bahasa Web dan Fungsional",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/06. Pemrograman dan Bahasa Pemrograman/Bahasa Web dan Fungsional",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Fondasi Pemrograman dengan Python",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/06. Pemrograman dan Bahasa Pemrograman/Fondasi Pemrograman dengan Python",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kompiler dan Interpreter",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/06. Pemrograman dan Bahasa Pemrograman/Kompiler dan Interpreter",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pola Desain dan Kode Bersih",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/06. Pemrograman dan Bahasa Pemrograman/Pola Desain dan Kode Bersih",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 66,
+     "cabang": "Rekayasa Perangkat Lunak",
+     "folder_bahan": "08. ILMU KOMPUTER/07. Rekayasa Perangkat Lunak",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Rekayasa Perangkat Lunak",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 34,
+     "rumpun": [
+      {
+       "rumpun": "Analisis, Desain, dan Arsitektur Perangkat Lunak",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/07. Rekayasa Perangkat Lunak/Analisis, Desain, dan Arsitektur Perangkat Lunak",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metode Agile, Scrum, dan Manajemen Proyek",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/07. Rekayasa Perangkat Lunak/Metode Agile, Scrum, dan Manajemen Proyek",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pemeliharaan dan Modernisasi Sistem Legacy",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/07. Rekayasa Perangkat Lunak/Pemeliharaan dan Modernisasi Sistem Legacy",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengembangan Aplikasi Mobile",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/07. Rekayasa Perangkat Lunak/Pengembangan Aplikasi Mobile",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengembangan Web",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/07. Rekayasa Perangkat Lunak/Pengembangan Web",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengujian Perangkat Lunak dan QA",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/07. Rekayasa Perangkat Lunak/Pengujian Perangkat Lunak dan QA",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 8,
+     "nomor_cabang_global": 67,
+     "cabang": "Sistem Operasi dan Arsitektur Komputer",
+     "folder_bahan": "08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/08. ILMU KOMPUTER/Sistem Operasi dan Arsitektur Komputer",
+     "jumlah_rumpun": 7,
+     "jumlah_buku": 35,
+     "rumpun": [
+      {
+       "rumpun": "Bahasa Assembly dan Sistem Tingkat Rendah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer/Bahasa Assembly dan Sistem Tingkat Rendah",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "IoT dan Komputasi Tepi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer/IoT dan Komputasi Tepi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Komputasi Paralel dan GPU",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer/Komputasi Paralel dan GPU",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Organisasi dan Arsitektur Komputer",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer/Organisasi dan Arsitektur Komputer",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Operasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer/Sistem Operasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Terdistribusi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer/Sistem Terdistribusi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sistem Waktu Nyata",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/08. ILMU KOMPUTER/08. Sistem Operasi dan Arsitektur Komputer/Sistem Waktu Nyata",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "09. ILMU LINGKUNGAN",
+   "jumlah_cabang": 7,
+   "jumlah_buku": 211,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 68,
+     "cabang": "Energi, Limbah, dan Daur Ulang",
+     "folder_bahan": "09. ILMU LINGKUNGAN/01. Energi, Limbah, dan Daur Ulang",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Energi, Limbah, dan Daur Ulang",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 34,
+     "rumpun": [
+      {
+       "rumpun": "Biogas dan Energi dari Limbah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/01. Energi, Limbah, dan Daur Ulang/Biogas dan Energi dari Limbah",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Daur Ulang dan Ekonomi Sirkular",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/01. Energi, Limbah, dan Daur Ulang/Daur Ulang dan Ekonomi Sirkular",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Energi Geotermal",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/01. Energi, Limbah, dan Daur Ulang/Energi Geotermal",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Energi Terbarukan: Surya, Angin, dan Bioenergi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/01. Energi, Limbah, dan Daur Ulang/Energi Terbarukan: Surya, Angin, dan Bioenergi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Limbah B3 dan Limbah Industri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/01. Energi, Limbah, dan Daur Ulang/Limbah B3 dan Limbah Industri",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengelolaan Sampah Padat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/01. Energi, Limbah, dan Daur Ulang/Pengelolaan Sampah Padat",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 69,
+     "cabang": "Hidrologi dan Sumber Daya Air",
+     "folder_bahan": "09. ILMU LINGKUNGAN/02. Hidrologi dan Sumber Daya Air",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Hidrologi dan Sumber Daya Air",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 29,
+     "rumpun": [
+      {
+       "rumpun": "Air Tanah dan Geohidrologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/02. Hidrologi dan Sumber Daya Air/Air Tanah dan Geohidrologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Hidrologi Terapan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/02. Hidrologi dan Sumber Daya Air/Hidrologi Terapan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen DAS dan Irigasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/02. Hidrologi dan Sumber Daya Air/Manajemen DAS dan Irigasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengolahan Air Limbah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/02. Hidrologi dan Sumber Daya Air/Pengolahan Air Limbah",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengolahan Air Minum dan Air Bersih",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/02. Hidrologi dan Sumber Daya Air/Pengolahan Air Minum dan Air Bersih",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 70,
+     "cabang": "Iklim, Atmosfer, dan Cuaca",
+     "folder_bahan": "09. ILMU LINGKUNGAN/03. Iklim, Atmosfer, dan Cuaca",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Iklim, Atmosfer, dan Cuaca",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 29,
+     "rumpun": [
+      {
+       "rumpun": "Cuaca Ekstrem dan Bahaya Hidrometeorologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/03. Iklim, Atmosfer, dan Cuaca/Cuaca Ekstrem dan Bahaya Hidrometeorologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Klimatologi dan Perubahan Iklim",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/03. Iklim, Atmosfer, dan Cuaca/Klimatologi dan Perubahan Iklim",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Meteorologi dan Prakiraan Cuaca",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/03. Iklim, Atmosfer, dan Cuaca/Meteorologi dan Prakiraan Cuaca",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Oseanografi Fisik dan Iklim Laut",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/03. Iklim, Atmosfer, dan Cuaca/Oseanografi Fisik dan Iklim Laut",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sains Atmosfer",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/03. Iklim, Atmosfer, dan Cuaca/Sains Atmosfer",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 71,
+     "cabang": "Ilmu Kebumian dan Mitigasi Bencana",
+     "folder_bahan": "09. ILMU LINGKUNGAN/04. Ilmu Kebumian dan Mitigasi Bencana",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Ilmu Kebumian dan Mitigasi Bencana",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Geofisika dan Seismologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/04. Ilmu Kebumian dan Mitigasi Bencana/Geofisika dan Seismologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Geologi Fisik dan Mineralogi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/04. Ilmu Kebumian dan Mitigasi Bencana/Geologi Fisik dan Mineralogi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mitigasi Bencana dan Manajemen Darurat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/04. Ilmu Kebumian dan Mitigasi Bencana/Mitigasi Bencana dan Manajemen Darurat",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Penginderaan Jauh dan Sistem Informasi Geografis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/04. Ilmu Kebumian dan Mitigasi Bencana/Penginderaan Jauh dan Sistem Informasi Geografis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Vulkanologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/04. Ilmu Kebumian dan Mitigasi Bencana/Vulkanologi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 72,
+     "cabang": "Kebijakan Lingkungan, AMDAL, dan Keberlanjutan",
+     "folder_bahan": "09. ILMU LINGKUNGAN/05. Kebijakan Lingkungan, AMDAL, dan Keberlanjutan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Kebijakan Lingkungan, AMDAL, dan Keberlanjutan",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 35,
+     "rumpun": [
+      {
+       "rumpun": "AMDAL dan Penilaian Dampak Lingkungan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/05. Kebijakan Lingkungan, AMDAL, dan Keberlanjutan/AMDAL dan Penilaian Dampak Lingkungan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Etika, Filsafat, dan Gerakan Lingkungan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/05. Kebijakan Lingkungan, AMDAL, dan Keberlanjutan/Etika, Filsafat, dan Gerakan Lingkungan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Hukum dan Kebijakan Lingkungan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/05. Kebijakan Lingkungan, AMDAL, dan Keberlanjutan/Hukum dan Kebijakan Lingkungan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Keberlanjutan dan Ekonomi Hijau",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/05. Kebijakan Lingkungan, AMDAL, dan Keberlanjutan/Keberlanjutan dan Ekonomi Hijau",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Risiko, Audit Lingkungan, dan ISO 14001",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/05. Kebijakan Lingkungan, AMDAL, dan Keberlanjutan/Manajemen Risiko, Audit Lingkungan, dan ISO 14001",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perencanaan Tata Ruang dan Kota Hijau",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/05. Kebijakan Lingkungan, AMDAL, dan Keberlanjutan/Perencanaan Tata Ruang dan Kota Hijau",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 73,
+     "cabang": "Konservasi dan Sumber Daya Alam",
+     "folder_bahan": "09. ILMU LINGKUNGAN/06. Konservasi dan Sumber Daya Alam",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Konservasi dan Sumber Daya Alam",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 33,
+     "rumpun": [
+      {
+       "rumpun": "Agroekologi dan Pertanian Berkelanjutan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/06. Konservasi dan Sumber Daya Alam/Agroekologi dan Pertanian Berkelanjutan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Ekowisata dan Ekonomi Jasa Lingkungan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/06. Konservasi dan Sumber Daya Alam/Ekowisata dan Ekonomi Jasa Lingkungan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Hutan dan Hasil Hutan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/06. Konservasi dan Sumber Daya Alam/Manajemen Hutan dan Hasil Hutan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengelolaan Sumber Daya Alam",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/06. Konservasi dan Sumber Daya Alam/Pengelolaan Sumber Daya Alam",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pertambangan dan Lingkungan Tambang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/06. Konservasi dan Sumber Daya Alam/Pertambangan dan Lingkungan Tambang",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Satwa Liar, Taman Nasional, dan Kawasan Konservasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/06. Konservasi dan Sumber Daya Alam/Satwa Liar, Taman Nasional, dan Kawasan Konservasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 74,
+     "cabang": "Sains Lingkungan dan Pengendalian Pencemaran",
+     "folder_bahan": "09. ILMU LINGKUNGAN/07. Sains Lingkungan dan Pengendalian Pencemaran",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/09. ILMU LINGKUNGAN/Sains Lingkungan dan Pengendalian Pencemaran",
+     "jumlah_rumpun": 4,
+     "jumlah_buku": 23,
+     "rumpun": [
+      {
+       "rumpun": "Kualitas Air, Pemantauan, dan Pencemaran Perairan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/07. Sains Lingkungan dan Pengendalian Pencemaran/Kualitas Air, Pemantauan, dan Pencemaran Perairan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pencemaran Tanah dan Remediasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/07. Sains Lingkungan dan Pengendalian Pencemaran/Pencemaran Tanah dan Remediasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pencemaran Udara dan Pengendaliannya",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/07. Sains Lingkungan dan Pengendalian Pencemaran/Pencemaran Udara dan Pengendaliannya",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Prinsip Sains Lingkungan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/09. ILMU LINGKUNGAN/07. Sains Lingkungan dan Pengendalian Pencemaran/Prinsip Sains Lingkungan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "10. TEKNIK SIPIL",
+   "jumlah_cabang": 7,
+   "jumlah_buku": 196,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 75,
+     "cabang": "Air Bersih, Sanitasi, dan Drainase",
+     "folder_bahan": "10. TEKNIK SIPIL/01. Air Bersih, Sanitasi, dan Drainase",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Air Bersih, Sanitasi, dan Drainase",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 26,
+     "rumpun": [
+      {
+       "rumpun": "Drainase Perkotaan dan Pengendalian Banjir",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/01. Air Bersih, Sanitasi, dan Drainase/Drainase Perkotaan dan Pengendalian Banjir",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Panen Air Hujan dan Infrastruktur Hijau",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/01. Air Bersih, Sanitasi, dan Drainase/Panen Air Hujan dan Infrastruktur Hijau",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Penyediaan Air Minum dan Jaringan Distribusi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/01. Air Bersih, Sanitasi, dan Drainase/Penyediaan Air Minum dan Jaringan Distribusi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perpipaan, Pompa, dan Stasiun Pompa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/01. Air Bersih, Sanitasi, dan Drainase/Perpipaan, Pompa, dan Stasiun Pompa",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sanitasi dan Sistem Air Limbah Domestik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/01. Air Bersih, Sanitasi, dan Drainase/Sanitasi dan Sistem Air Limbah Domestik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 76,
+     "cabang": "Geoteknik, Fondasi, dan Terowongan",
+     "folder_bahan": "10. TEKNIK SIPIL/02. Geoteknik, Fondasi, dan Terowongan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Geoteknik, Fondasi, dan Terowongan",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Mekanika Batuan dan Terowongan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/02. Geoteknik, Fondasi, dan Terowongan/Mekanika Batuan dan Terowongan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Mekanika Tanah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/02. Geoteknik, Fondasi, dan Terowongan/Mekanika Tanah",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perbaikan Tanah dan Geoteknik Kegempaan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/02. Geoteknik, Fondasi, dan Terowongan/Perbaikan Tanah dan Geoteknik Kegempaan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Rekayasa Fondasi Dangkal dan Dalam",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/02. Geoteknik, Fondasi, dan Terowongan/Rekayasa Fondasi Dangkal dan Dalam",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Stabilitas Lereng dan Dinding Penahan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/02. Geoteknik, Fondasi, dan Terowongan/Stabilitas Lereng dan Dinding Penahan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 77,
+     "cabang": "Konstruksi, Material, dan Manajemen Proyek",
+     "folder_bahan": "10. TEKNIK SIPIL/03. Konstruksi, Material, dan Manajemen Proyek",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Konstruksi, Material, dan Manajemen Proyek",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 27,
+     "rumpun": [
+      {
+       "rumpun": "K3 dan Keselamatan Konstruksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/03. Konstruksi, Material, dan Manajemen Proyek/K3 dan Keselamatan Konstruksi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Kontrak dan Klaim Konstruksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/03. Konstruksi, Material, dan Manajemen Proyek/Manajemen Kontrak dan Klaim Konstruksi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Proyek: Jadwal, Biaya, dan BIM",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/03. Konstruksi, Material, dan Manajemen Proyek/Manajemen Proyek: Jadwal, Biaya, dan BIM",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metode Konstruksi dan Alat Berat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/03. Konstruksi, Material, dan Manajemen Proyek/Metode Konstruksi dan Alat Berat",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teknologi Beton dan Material Konstruksi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/03. Konstruksi, Material, dan Manajemen Proyek/Teknologi Beton dan Material Konstruksi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 78,
+     "cabang": "Survei, Pemetaan, dan Geomatika",
+     "folder_bahan": "10. TEKNIK SIPIL/04. Survei, Pemetaan, dan Geomatika",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Survei, Pemetaan, dan Geomatika",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 25,
+     "rumpun": [
+      {
+       "rumpun": "Fotogrametri dan Pemetaan Drone",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/04. Survei, Pemetaan, dan Geomatika/Fotogrametri dan Pemetaan Drone",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "GNSS dan Survei Satelit",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/04. Survei, Pemetaan, dan Geomatika/GNSS dan Survei Satelit",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kadaster, Batas Tanah, dan Hukum Pertanahan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/04. Survei, Pemetaan, dan Geomatika/Kadaster, Batas Tanah, dan Hukum Pertanahan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Survei Hidrografi dan Batimetri",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/04. Survei, Pemetaan, dan Geomatika/Survei Hidrografi dan Batimetri",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Survei Terestris dan Pengukuran Tanah",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/04. Survei, Pemetaan, dan Geomatika/Survei Terestris dan Pengukuran Tanah",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 79,
+     "cabang": "Teknik Keairan, Bendungan, dan Irigasi",
+     "folder_bahan": "10. TEKNIK SIPIL/05. Teknik Keairan, Bendungan, dan Irigasi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Teknik Keairan, Bendungan, dan Irigasi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Bendungan dan Waduk",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/05. Teknik Keairan, Bendungan, dan Irigasi/Bendungan dan Waduk",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Hidrolika Saluran dan Bangunan Air",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/05. Teknik Keairan, Bendungan, dan Irigasi/Hidrolika Saluran dan Bangunan Air",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Irigasi dan Drainase Pertanian",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/05. Teknik Keairan, Bendungan, dan Irigasi/Irigasi dan Drainase Pertanian",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Rekayasa Sungai dan Pengendalian Banjir",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/05. Teknik Keairan, Bendungan, dan Irigasi/Rekayasa Sungai dan Pengendalian Banjir",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teknik Pantai dan Pelabuhan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/05. Teknik Keairan, Bendungan, dan Irigasi/Teknik Pantai dan Pelabuhan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 80,
+     "cabang": "Teknik Struktur dan Jembatan",
+     "folder_bahan": "10. TEKNIK SIPIL/06. Teknik Struktur dan Jembatan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Teknik Struktur dan Jembatan",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 34,
+     "rumpun": [
+      {
+       "rumpun": "Analisis Struktur",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/06. Teknik Struktur dan Jembatan/Analisis Struktur",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Dinamika Struktur, Gempa, dan Forensik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/06. Teknik Struktur dan Jembatan/Dinamika Struktur, Gempa, dan Forensik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Jembatan dan Struktur Bentang Panjang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/06. Teknik Struktur dan Jembatan/Jembatan dan Struktur Bentang Panjang",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur Baja",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/06. Teknik Struktur dan Jembatan/Struktur Baja",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur Beton Bertulang",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/06. Teknik Struktur dan Jembatan/Struktur Beton Bertulang",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Struktur Kayu",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/06. Teknik Struktur dan Jembatan/Struktur Kayu",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 81,
+     "cabang": "Transportasi, Jalan Raya, dan Lalu Lintas",
+     "folder_bahan": "10. TEKNIK SIPIL/07. Transportasi, Jalan Raya, dan Lalu Lintas",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Transportasi, Jalan Raya, dan Lalu Lintas",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Bandara, Kereta Api, dan Angkutan Umum",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/07. Transportasi, Jalan Raya, dan Lalu Lintas/Bandara, Kereta Api, dan Angkutan Umum",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Geometrik Jalan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/07. Transportasi, Jalan Raya, dan Lalu Lintas/Geometrik Jalan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perencanaan Transportasi dan Kebijakan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/07. Transportasi, Jalan Raya, dan Lalu Lintas/Perencanaan Transportasi dan Kebijakan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perkerasan Jalan dan Material Jalan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/07. Transportasi, Jalan Raya, dan Lalu Lintas/Perkerasan Jalan dan Material Jalan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Rekayasa Lalu Lintas dan Keselamatan Jalan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/07. Transportasi, Jalan Raya, dan Lalu Lintas/Rekayasa Lalu Lintas dan Keselamatan Jalan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "11. PENDIDIKAN",
+   "jumlah_cabang": 6,
+   "jumlah_buku": 162,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 82,
+     "cabang": "Evaluasi dan Asesmen Pendidikan",
+     "folder_bahan": "11. PENDIDIKAN/01. Evaluasi dan Asesmen Pendidikan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/Evaluasi dan Asesmen Pendidikan",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 26,
+     "rumpun": [
+      {
+       "rumpun": "Asesmen Kelas dan Tes Formatif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/01. Evaluasi dan Asesmen Pendidikan/Asesmen Kelas dan Tes Formatif",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Evaluasi Program dan Kebijakan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/01. Evaluasi dan Asesmen Pendidikan/Evaluasi Program dan Kebijakan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pemberian Nilai, Umpan Balik, dan Ekuitas Penilaian",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/01. Evaluasi dan Asesmen Pendidikan/Pemberian Nilai, Umpan Balik, dan Ekuitas Penilaian",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Penilaian Autentik: Portofolio dan Kinerja",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/01. Evaluasi dan Asesmen Pendidikan/Penilaian Autentik: Portofolio dan Kinerja",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Tes Terstandar dan Psikometri Pendidikan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/01. Evaluasi dan Asesmen Pendidikan/Tes Terstandar dan Psikometri Pendidikan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 83,
+     "cabang": "Kurikulum dan Pembelajaran",
+     "folder_bahan": "11. PENDIDIKAN/02. Kurikulum dan Pembelajaran",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/Kurikulum dan Pembelajaran",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 27,
+     "rumpun": [
+      {
+       "rumpun": "Desain Kurikulum",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/02. Kurikulum dan Pembelajaran/Desain Kurikulum",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Literasi, Numerasi, dan Lintas Mata Pelajaran",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/02. Kurikulum dan Pembelajaran/Literasi, Numerasi, dan Lintas Mata Pelajaran",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Manajemen Kelas dan Motivasi Belajar",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/02. Kurikulum dan Pembelajaran/Manajemen Kelas dan Motivasi Belajar",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pembelajaran Sosial-Emosional dan Perilaku",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/02. Kurikulum dan Pembelajaran/Pembelajaran Sosial-Emosional dan Perilaku",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Strategi dan Model Pembelajaran",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/02. Kurikulum dan Pembelajaran/Strategi dan Model Pembelajaran",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 84,
+     "cabang": "Pendidikan Anak Usia Dini dan Dasar",
+     "folder_bahan": "11. PENDIDIKAN/03. Pendidikan Anak Usia Dini dan Dasar",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/Pendidikan Anak Usia Dini dan Dasar",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 26,
+     "rumpun": [
+      {
+       "rumpun": "Kepemimpinan dan Administrasi PAUD",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/03. Pendidikan Anak Usia Dini dan Dasar/Kepemimpinan dan Administrasi PAUD",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Literasi Dini dan Fonik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/03. Pendidikan Anak Usia Dini dan Dasar/Literasi Dini dan Fonik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Matematika dan Sains Dasar",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/03. Pendidikan Anak Usia Dini dan Dasar/Matematika dan Sains Dasar",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Metode Montessori dan Alternatif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/03. Pendidikan Anak Usia Dini dan Dasar/Metode Montessori dan Alternatif",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perkembangan Anak dan DAP",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/03. Pendidikan Anak Usia Dini dan Dasar/Perkembangan Anak dan DAP",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 85,
+     "cabang": "Pendidikan Khusus dan Inklusif",
+     "folder_bahan": "11. PENDIDIKAN/04. Pendidikan Khusus dan Inklusif",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/Pendidikan Khusus dan Inklusif",
+     "jumlah_rumpun": 4,
+     "jumlah_buku": 22,
+     "rumpun": [
+      {
+       "rumpun": "ADHD dan Fungsi Eksekutif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/04. Pendidikan Khusus dan Inklusif/ADHD dan Fungsi Eksekutif",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Autisme dan Gangguan Perkembangan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/04. Pendidikan Khusus dan Inklusif/Autisme dan Gangguan Perkembangan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kesulitan Belajar Spesifik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/04. Pendidikan Khusus dan Inklusif/Kesulitan Belajar Spesifik",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pendidikan Inklusif dan Desain Universal",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/04. Pendidikan Khusus dan Inklusif/Pendidikan Inklusif dan Desain Universal",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 86,
+     "cabang": "Teknologi, Manajemen, dan Kebijakan Pendidikan",
+     "folder_bahan": "11. PENDIDIKAN/05. Teknologi, Manajemen, dan Kebijakan Pendidikan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/Teknologi, Manajemen, dan Kebijakan Pendidikan",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "AI dalam Pendidikan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/05. Teknologi, Manajemen, dan Kebijakan Pendidikan/AI dalam Pendidikan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "E-Learning dan Desain Instruksional",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/05. Teknologi, Manajemen, dan Kebijakan Pendidikan/E-Learning dan Desain Instruksional",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kebijakan, Pembiayaan, dan Tata Kelola",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/05. Teknologi, Manajemen, dan Kebijakan Pendidikan/Kebijakan, Pembiayaan, dan Tata Kelola",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kepemimpinan Sekolah dan Manajemen",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/05. Teknologi, Manajemen, dan Kebijakan Pendidikan/Kepemimpinan Sekolah dan Manajemen",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pendidikan Tinggi, Kejuruan, dan Sepanjang Hayat",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/05. Teknologi, Manajemen, dan Kebijakan Pendidikan/Pendidikan Tinggi, Kejuruan, dan Sepanjang Hayat",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 87,
+     "cabang": "Teori dan Filosofi Pendidikan",
+     "folder_bahan": "11. PENDIDIKAN/06. Teori dan Filosofi Pendidikan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/11. PENDIDIKAN/Teori dan Filosofi Pendidikan",
+     "jumlah_rumpun": 6,
+     "jumlah_buku": 33,
+     "rumpun": [
+      {
+       "rumpun": "Filsafat Pendidikan Klasik dan Modern",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/06. Teori dan Filosofi Pendidikan/Filsafat Pendidikan Klasik dan Modern",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kecerdasan Majemuk dan Kreativitas",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/06. Teori dan Filosofi Pendidikan/Kecerdasan Majemuk dan Kreativitas",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sains Belajar dan Memori",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/06. Teori dan Filosofi Pendidikan/Sains Belajar dan Memori",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sejarah Pendidikan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/06. Teori dan Filosofi Pendidikan/Sejarah Pendidikan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sosiologi dan Antropologi Pendidikan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/06. Teori dan Filosofi Pendidikan/Sosiologi dan Antropologi Pendidikan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori Belajar: Behaviorisme hingga Konstruktivisme",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/11. PENDIDIKAN/06. Teori dan Filosofi Pendidikan/Teori Belajar: Behaviorisme hingga Konstruktivisme",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "bidang": "12. PSIKOLOGI",
+   "jumlah_cabang": 8,
+   "jumlah_buku": 249,
+   "cabang": [
+    {
+     "nomor_cabang_dalam_bidang": 1,
+     "nomor_cabang_global": 88,
+     "cabang": "Konseling dan Psikoterapi",
+     "folder_bahan": "12. PSIKOLOGI/01. Konseling dan Psikoterapi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Konseling dan Psikoterapi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 33,
+     "rumpun": [
+      {
+       "rumpun": "Konseling Keluarga dan Perkawinan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/01. Konseling dan Psikoterapi/Konseling Keluarga dan Perkawinan",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Konseling Lintas Budaya dan Etika Profesi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/01. Konseling dan Psikoterapi/Konseling Lintas Budaya dan Etika Profesi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori dan Praktik Konseling",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/01. Konseling dan Psikoterapi/Teori dan Praktik Konseling",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Terapi Humanistik dan Eksistensial",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/01. Konseling dan Psikoterapi/Terapi Humanistik dan Eksistensial",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Terapi Kognitif-Perilaku",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/01. Konseling dan Psikoterapi/Terapi Kognitif-Perilaku",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 2,
+     "nomor_cabang_global": 89,
+     "cabang": "Psikologi Industri dan Organisasi",
+     "folder_bahan": "12. PSIKOLOGI/02. Psikologi Industri dan Organisasi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Industri dan Organisasi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 31,
+     "rumpun": [
+      {
+       "rumpun": "Kepemimpinan dan Motivasi Kerja",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/02. Psikologi Industri dan Organisasi/Kepemimpinan dan Motivasi Kerja",
+       "jumlah_buku": 7,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pelatihan, Pengembangan, dan Konseling Karier",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/02. Psikologi Industri dan Organisasi/Pelatihan, Pengembangan, dan Konseling Karier",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perilaku Organisasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/02. Psikologi Industri dan Organisasi/Perilaku Organisasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Konsumen dan Pemasaran",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/02. Psikologi Industri dan Organisasi/Psikologi Konsumen dan Pemasaran",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Seleksi, Rekrutmen, dan Penilaian Kinerja",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/02. Psikologi Industri dan Organisasi/Seleksi, Rekrutmen, dan Penilaian Kinerja",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 3,
+     "nomor_cabang_global": 90,
+     "cabang": "Psikologi Klinis dan Psikopatologi",
+     "folder_bahan": "12. PSIKOLOGI/03. Psikologi Klinis dan Psikopatologi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Klinis dan Psikopatologi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 34,
+     "rumpun": [
+      {
+       "rumpun": "Adiksi dan Gangguan Makan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/03. Psikologi Klinis dan Psikopatologi/Adiksi dan Gangguan Makan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Gangguan Berat dan Psikosis",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/03. Psikologi Klinis dan Psikopatologi/Gangguan Berat dan Psikosis",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Gangguan Kecemasan, Gangguan Suasana Hati, dan Trauma",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/03. Psikologi Klinis dan Psikopatologi/Gangguan Kecemasan, Gangguan Suasana Hati, dan Trauma",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kesehatan Mental Anak dan Remaja",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/03. Psikologi Klinis dan Psikopatologi/Kesehatan Mental Anak dan Remaja",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikopatologi dan DSM-5-TR",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/03. Psikologi Klinis dan Psikopatologi/Psikopatologi dan DSM-5-TR",
+       "jumlah_buku": 8,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 4,
+     "nomor_cabang_global": 91,
+     "cabang": "Psikologi Kognitif dan Neuropsikologi",
+     "folder_bahan": "12. PSIKOLOGI/04. Psikologi Kognitif dan Neuropsikologi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Kognitif dan Neuropsikologi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 29,
+     "rumpun": [
+      {
+       "rumpun": "Berpikir, Bahasa, dan Pengambilan Keputusan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/04. Psikologi Kognitif dan Neuropsikologi/Berpikir, Bahasa, dan Pengambilan Keputusan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kesadaran, Tidur, dan Mimpi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/04. Psikologi Kognitif dan Neuropsikologi/Kesadaran, Tidur, dan Mimpi",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Neuropsikologi Klinis dan Rehabilitasi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/04. Psikologi Kognitif dan Neuropsikologi/Neuropsikologi Klinis dan Rehabilitasi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Neurosains Kognitif dan Emosi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/04. Psikologi Kognitif dan Neuropsikologi/Neurosains Kognitif dan Emosi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Proses Kognitif: Persepsi, Atensi, Memori",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/04. Psikologi Kognitif dan Neuropsikologi/Proses Kognitif: Persepsi, Atensi, Memori",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 5,
+     "nomor_cabang_global": 92,
+     "cabang": "Psikologi Perkembangan",
+     "folder_bahan": "12. PSIKOLOGI/05. Psikologi Perkembangan",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Perkembangan",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Dewasa dan Lansia",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/05. Psikologi Perkembangan/Dewasa dan Lansia",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengasuhan dan Relasi Keluarga",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/05. Psikologi Perkembangan/Pengasuhan dan Relasi Keluarga",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perkembangan Bahasa dan Motorik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/05. Psikologi Perkembangan/Perkembangan Bahasa dan Motorik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Perkembangan Bayi dan Anak",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/05. Psikologi Perkembangan/Perkembangan Bayi dan Anak",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Remaja dan Transisi Dewasa",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/05. Psikologi Perkembangan/Remaja dan Transisi Dewasa",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 6,
+     "nomor_cabang_global": 93,
+     "cabang": "Psikologi Sosial dan Kepribadian",
+     "folder_bahan": "12. PSIKOLOGI/06. Psikologi Sosial dan Kepribadian",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Sosial dan Kepribadian",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Hubungan Interpersonal dan Cinta",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/06. Psikologi Sosial dan Kepribadian/Hubungan Interpersonal dan Cinta",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kelompok, Konformitas, dan Agresi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/06. Psikologi Sosial dan Kepribadian/Kelompok, Konformitas, dan Agresi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Kognisi Sosial dan Sikap",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/06. Psikologi Sosial dan Kepribadian/Kognisi Sosial dan Sikap",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Kepribadian: Trait dan Tipologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/06. Psikologi Sosial dan Kepribadian/Psikologi Kepribadian: Trait dan Tipologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Positif dan Kesejahteraan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/06. Psikologi Sosial dan Kepribadian/Psikologi Positif dan Kesejahteraan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 7,
+     "nomor_cabang_global": 94,
+     "cabang": "Psikologi Umum dan Eksperimental",
+     "folder_bahan": "12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Umum dan Eksperimental",
+     "jumlah_rumpun": 8,
+     "jumlah_buku": 38,
+     "rumpun": [
+      {
+       "rumpun": "Metode Penelitian dan Statistik Psikologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Metode Penelitian dan Statistik Psikologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Pengantar Psikologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Pengantar Psikologi",
+       "jumlah_buku": 3,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Eksperimental dan Laboratorium",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Psikologi Eksperimental dan Laboratorium",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Forensik",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Psikologi Forensik",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Kesehatan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Psikologi Kesehatan",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Lingkungan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Psikologi Lingkungan",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Psikologi Olahraga",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Psikologi Olahraga",
+       "jumlah_buku": 4,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Sejarah dan Aliran Psikologi",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Sejarah dan Aliran Psikologi",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    },
+    {
+     "nomor_cabang_dalam_bidang": 8,
+     "nomor_cabang_global": 95,
+     "cabang": "Psikometri dan Pengukuran Psikologi",
+     "folder_bahan": "12. PSIKOLOGI/08. Psikometri dan Pengukuran Psikologi",
+     "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikometri dan Pengukuran Psikologi",
+     "jumlah_rumpun": 5,
+     "jumlah_buku": 28,
+     "rumpun": [
+      {
+       "rumpun": "Asesmen Psikologi Terapan dan Laporan",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/08. Psikometri dan Pengukuran Psikologi/Asesmen Psikologi Terapan dan Laporan",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "IRT dan Analisis Faktor Modern",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/08. Psikometri dan Pengukuran Psikologi/IRT dan Analisis Faktor Modern",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Teori Tes Klasik dan Konstruksi Tes",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/08. Psikometri dan Pengukuran Psikologi/Teori Tes Klasik dan Konstruksi Tes",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Tes Inteligensi dan Kognitif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/08. Psikometri dan Pengukuran Psikologi/Tes Inteligensi dan Kognitif",
+       "jumlah_buku": 5,
+       "jumlah_brief": 0
+      },
+      {
+       "rumpun": "Tes Kepribadian dan Proyektif",
+       "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/08. Psikometri dan Pengukuran Psikologi/Tes Kepribadian dan Proyektif",
+       "jumlah_buku": 6,
+       "jumlah_brief": 0
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1156 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Matematika Diskrit",
+ "rumpun": {
+  "01. Prinsip dan Pemilihan Dasar": {
+   "buku": [
+    "Prinsip Dasar Penghitungan: Aturan Jumlah dan Kali",
+    "Klasifikasi Objek dan Penghindaran Hitung Ganda",
+    "Permutasi Linear: Dengan dan Tanpa Pengulangan",
+    "Permutasi Lingkaran dan Bersyarat",
+    "Kombinasi dan Pemilihan dengan Pengulangan",
+    "Prinsip Sarang Merpati"
+   ],
+   "tulang": [
+    [
+     [
+      "aturan jumlah",
+      [
+       "dua pilihan yang terpisah",
+       "kasus saling lepas",
+       "contoh menu warung",
+       "memeriksa hasil",
+       "latihan memilih aturan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "aturan kali",
+      [
+       "dua tahap berurutan",
+       "contoh padanan pakaian",
+       "menghitung pasangan",
+       "memeriksa hasil",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "aturan jumlah dan kali bergabung",
+      [
+       "memecah soal menjadi tahap",
+       "menandai bagian terpisah",
+       "contoh perjalanan",
+       "memeriksa hasil",
+       "mencatat hasil akhir"
+      ]
+     ],
+     [
+      "prinsip dasar menghitung",
+      [
+       "memasangkan objek satu ke satu",
+       "menghitung seluruh kemungkinan",
+       "contoh kecil",
+       "memeriksa hasil",
+       "latihan memilih aturan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "pohon keputusan menghitung",
+      [
+       "menggambar cabang pilihan",
+       "menghitung daun terakhir",
+       "contoh dua tahap",
+       "memeriksa hasil",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "tabel kemungkinan",
+      [
+       "baris dan kolom pilihan",
+       "mengisi sel pasangan",
+       "contoh dua daftar",
+       "memeriksa hasil",
+       "mencatat hasil akhir"
+      ]
+     ],
+     [
+      "aturan pengurangan",
+      [
+       "menghitung semua lalu mengurangi",
+       "contoh larangan sederhana",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memilih aturan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "syarat saling lepas",
+      [
+       "himpunan tanpa irisan",
+       "contoh dua kelompok",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "kesalahan menjumlah kasus beririsan",
+      [
+       "contoh dua himpunan beririsan",
+       "menghitung ulang dengan benar",
+       "memeriksa hasil",
+       "cara memperbaiki",
+       "mencatat hasil akhir"
+      ]
+     ],
+     [
+      "aturan jumlah pada penyusunan digit",
+      [
+       "menyusun bilangan puluhan",
+       "contoh tiga digit",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memilih aturan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "aturan kali pada kata sandi",
+      [
+       "memilih huruf dan angka",
+       "contoh sandi empat tanda",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "menghitung dengan pembatasan",
+      [
+       "beberapa pilihan dilarang",
+       "contoh nomor kendaraan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil akhir"
+      ]
+     ],
+     [
+      "gabungan aturan pada soal cerita",
+      [
+       "membaca soal",
+       "memilih aturan",
+       "menghitung",
+       "memeriksa",
+       "latihan memilih aturan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "kesalahan umum aturan dasar",
+      [
+       "menjumlah tahap berurutan",
+       "mengalikan pilihan terpisah",
+       "lupa pembatasan",
+       "cara memperbaiki",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "latihan aturan jumlah",
+      [
+       "soal dua kelompok",
+       "soal tiga kelompok",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil akhir"
+      ]
+     ],
+     [
+      "latihan aturan kali",
+      [
+       "soal dua tahap",
+       "soal tiga tahap",
+       "soal campuran",
+       "pembahasan",
+       "latihan memilih aturan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "soal cerita pemilihan menu",
+      [
+       "membaca daftar menu",
+       "memilih aturan",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa langkah hitung"
+      ]
+     ],
+     [
+      "kajian kasus penyusunan jadwal",
+      [
+       "membaca syarat jadwal",
+       "memilih aturan",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil akhir"
+      ]
+     ]
+    ],
+    [
+     [
+      "objek bertanda dan objek serupa",
+      [
+       "benda berbeda label",
+       "benda sejenis",
+       "contoh bola berwarna",
+       "membedakan keduanya",
+       "latihan membagi kasus",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "slot kosong",
+      [
+       "menyiapkan tempat pengisian",
+       "mengisi slot satu demi satu",
+       "contoh dua slot",
+       "memeriksa hasil",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "klasifikasi saling lepas",
+      [
+       "membagi menjadi kasus",
+       "memastikan tak beririsan",
+       "contoh bilangan",
+       "memeriksa hasil",
+       "mencatat hasil hitung"
+      ]
+     ],
+     [
+      "kasus yang tumpang tindih",
+      [
+       "dua kasus beririsan",
+       "akibatnya hitung ganda",
+       "contoh huruf awal",
+       "cara memperbaiki",
+       "latihan membagi kasus",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "menghitung dengan slot berlabel",
+      [
+       "label sebagai pembeda",
+       "contoh kursi bernomor",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "menghitung objek serupa",
+      [
+       "membagi dengan banyak susunan",
+       "contoh kata berulang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil hitung"
+      ]
+     ],
+     [
+      "prinsip pembagian",
+      [
+       "hasil bagi dari banyak susunan",
+       "contoh dua huruf sama",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membagi kasus",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "penandaan berlebih lalu pembagian",
+      [
+       "menandai semua lebih dulu",
+       "membagi dengan banyak tanda",
+       "contoh kotak",
+       "memeriksa hasil",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "menghindari hitung ganda pada kasus",
+      [
+       "memilih satu wakil tiap kasus",
+       "contoh dua kondisi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil hitung"
+      ]
+     ],
+     [
+      "klasifikasi menurut sifat",
+      [
+       "memilih sifat pembeda",
+       "memastikan daftar lengkap",
+       "contoh bilangan",
+       "memeriksa hasil",
+       "latihan membagi kasus",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "tabel klasifikasi",
+      [
+       "kolom kasus",
+       "baris hitungan",
+       "contoh dua sifat",
+       "memeriksa hasil",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "kesalahan umum klasifikasi",
+      [
+       "kasus terlewat",
+       "kasus beririsan",
+       "salah membagi kelompok",
+       "cara memperbaiki",
+       "mencatat hasil hitung"
+      ]
+     ],
+     [
+      "latihan klasifikasi",
+      [
+       "soal dua kasus",
+       "soal tiga kasus",
+       "soal campuran",
+       "pembahasan",
+       "latihan membagi kasus",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "latihan slot kosong",
+      [
+       "soal dua slot",
+       "soal tiga slot",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "soal cerita pembagian kelompok",
+      [
+       "membaca syarat",
+       "menyusun kasus",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil hitung"
+      ]
+     ],
+     [
+      "memeriksa kewajaran hasil",
+      [
+       "menaksir besar hasil",
+       "membandingkan dua cara",
+       "contoh pembanding",
+       "menyimpulkan",
+       "latihan membagi kasus",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "gabungan slot dan klasifikasi",
+      [
+       "membaca soal",
+       "memilih urutan kerja",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa irisan antarkasus"
+      ]
+     ],
+     [
+      "kajian kasus penyusunan tim",
+      [
+       "membaca syarat tim",
+       "membagi kasus",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil hitung"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan permutasi",
+      [
+       "urutan ikut dihitung",
+       "contoh tiga huruf",
+       "menuliskan semua susunan",
+       "memeriksa hasil",
+       "latihan menyusun objek",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "notasi faktorial",
+      [
+       "definisi n faktorial",
+       "nilai untuk bilangan kecil",
+       "sifat dasar faktorial",
+       "memeriksa hasil",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi seluruh objek berbeda",
+      [
+       "rumus n faktorial",
+       "contoh lima buku",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil susunan"
+      ]
+     ],
+     [
+      "permutasi sebagian",
+      [
+       "memilih r lalu menyusun",
+       "menuliskan rumusnya",
+       "contoh tiga dari lima",
+       "memeriksa hasil",
+       "latihan menyusun objek",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi dengan pengulangan",
+      [
+       "objek sejenis dianggap sama",
+       "rumus pembagian faktorial",
+       "contoh kata berulang",
+       "memeriksa hasil",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi kata berhuruf sama",
+      [
+       "contoh kata sehari-hari",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "mencatat hasil susunan"
+      ]
+     ],
+     [
+      "permutasi dengan posisi terlarang",
+      [
+       "menghitung semua lalu mengurangi",
+       "contoh dua posisi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun objek",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi bersyarat awal",
+      [
+       "syarat pada posisi tertentu",
+       "contoh huruf pertama tetap",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi pada penyusunan angka",
+      [
+       "menyusun angka berbeda",
+       "contoh angka nol di depan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil susunan"
+      ]
+     ],
+     [
+      "permutasi pada kursi berderet",
+      [
+       "menyusun orang berjajar",
+       "contoh lima orang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun objek",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi dengan dua kelompok",
+      [
+       "kelompok harus berurutan",
+       "contoh dua blok",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "kesalahan umum permutasi",
+      [
+       "lupa urutan berpengaruh",
+       "salah pembagian faktorial",
+       "lupa kasus terlarang",
+       "cara memperbaiki",
+       "mencatat hasil susunan"
+      ]
+     ],
+     [
+      "latihan permutasi sederhana",
+      [
+       "soal faktorial",
+       "soal susunan sebagian",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun objek",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "latihan permutasi pengulangan",
+      [
+       "soal kata",
+       "soal angka",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "soal cerita penyusunan objek",
+      [
+       "membaca syarat",
+       "memilih rumus",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil susunan"
+      ]
+     ],
+     [
+      "menaksir besar permutasi",
+      [
+       "membandingkan hasil hitung",
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "latihan menyusun objek",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "gabungan permutasi dan aturan kali",
+      [
+       "membaca soal",
+       "memecah tahap",
+       "menghitung",
+       "memeriksa",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "kajian kasus susunan panggung",
+      [
+       "membaca syarat tampil",
+       "menyusun",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil susunan"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan permutasi lingkaran",
+      [
+       "putaran dianggap sama",
+       "contoh tiga orang di meja",
+       "menuliskan rumusnya",
+       "memeriksa hasil",
+       "latihan menyusun melingkar",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "mengapa dibagi banyak posisi",
+      [
+       "memutar susunan yang sama",
+       "contoh empat orang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "permutasi lingkaran dengan patokan",
+      [
+       "satu tempat dipatok",
+       "contoh lima orang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "permutasi lingkaran berpasangan",
+      [
+       "dua orang harus berdampingan",
+       "blok dianggap satu",
+       "contoh",
+       "memeriksa hasil",
+       "latihan menyusun melingkar",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "permutasi dengan blok berdampingan",
+      [
+       "menyatukan blok",
+       "menyusun blok",
+       "contoh tiga blok",
+       "memeriksa hasil",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "permutasi dengan posisi terlarang",
+      [
+       "dua orang tak bersebelahan",
+       "menghitung lewat komplemen",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "permutasi dengan urutan tetap",
+      [
+       "dua orang berurutan tertentu",
+       "membagi faktorial",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun melingkar",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "permutasi kalung",
+      [
+       "putaran dan pantulan sama",
+       "rumus setengah",
+       "contoh empat manik",
+       "memeriksa hasil",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "permutasi bersyarat pada meja bundar",
+      [
+       "syarat saling berhadapan",
+       "contoh dua pasang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "permutasi dengan pemisahan jenis",
+      [
+       "pria dan wanita berselang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "latihan menyusun melingkar",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "tabel kasus permutasi bersyarat",
+      [
+       "kolom syarat",
+       "baris rumus",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "kesalahan umum permutasi bersyarat",
+      [
+       "lupa membagi putaran",
+       "salah menyatukan blok",
+       "mengabaikan larangan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan permutasi lingkaran",
+      [
+       "soal empat orang",
+       "soal enam orang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun melingkar",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "latihan permutasi blok",
+      [
+       "soal dua blok",
+       "soal tiga blok",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "soal cerita susunan meja",
+      [
+       "membaca syarat duduk",
+       "memilih rumus",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "membandingkan lingkaran dan linear",
+      [
+       "hasil lebih kecil",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun melingkar",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "gabungan syarat ganda",
+      [
+       "membaca dua syarat",
+       "memecah kasus",
+       "menghitung",
+       "memeriksa",
+       "memeriksa putaran yang sama"
+      ]
+     ],
+     [
+      "kajian kasus susunan rapat keluarga",
+      [
+       "membaca syarat",
+       "menyusun",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kombinasi",
+      [
+       "urutan tidak dihitung",
+       "contoh tiga dari lima",
+       "rumusnya",
+       "memeriksa hasil",
+       "latihan memilih objek",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "notasi kombinasi",
+      [
+       "lambang yang dipakai",
+       "sifat simetri koefisien",
+       "nilai untuk bilangan kecil",
+       "memeriksa hasil",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "kombinasi dan permutasi",
+      [
+       "membagi dengan faktorial urutan",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kombinasi dengan pengulangan",
+      [
+       "boleh memilih ulang",
+       "rumus bintang dan garis",
+       "contoh tiga rasa",
+       "memeriksa hasil",
+       "latihan memilih objek",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "teknik bintang dan garis",
+      [
+       "bintang sebagai objek",
+       "garis sebagai pemisah jenis",
+       "contoh dua jenis",
+       "memeriksa hasil",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "multiset ringkas",
+      [
+       "menghitung objek sejenis",
+       "contoh kotak buah",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kombinasi dengan pembatasan",
+      [
+       "batas maksimal per jenis",
+       "contoh tiga jenis",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memilih objek",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "kombinasi pada pemilihan tim",
+      [
+       "memilih anggota tim",
+       "contoh tim tiga orang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "kombinasi dengan syarat wajib",
+      [
+       "satu anggota harus ikut",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kombinasi dengan syarat larangan",
+      [
+       "satu anggota tak boleh ikut",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "latihan memilih objek",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "memilih dua kelompok sekaligus",
+      [
+       "membagi menjadi dua tim",
+       "contoh enam orang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "kesalahan umum kombinasi",
+      [
+       "memakai rumus permutasi",
+       "salah menerapkan pengulangan",
+       "lupa pembatasan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan kombinasi dasar",
+      [
+       "soal memilih r",
+       "soal pembanding dengan permutasi",
+       "soal campuran",
+       "pembahasan",
+       "latihan memilih objek",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "latihan bintang garis",
+      [
+       "soal dua jenis",
+       "soal tiga jenis",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "soal cerita pemilihan anggota",
+      [
+       "membaca syarat",
+       "memilih rumus",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir besar kombinasi",
+      [
+       "membandingkan dengan permutasi",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memilih objek",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "gabungan kombinasi berlapis",
+      [
+       "membaca soal",
+       "memecah tahap",
+       "menghitung",
+       "memeriksa",
+       "memeriksa urutan tak penting"
+      ]
+     ],
+     [
+      "kajian kasus pemilihan pengurus",
+      [
+       "membaca syarat jabatan",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan sarang merpati",
+      [
+       "objek lebih banyak dari sarang",
+       "contoh dua sarang",
+       "kesimpulan yang pasti",
+       "menilai kegunaan",
+       "latihan menentukan sarang",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "bentuk dasar",
+      [
+       "n tambah satu objek",
+       "contoh pasangan kaus kaki",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "generalisasi sarang merpati",
+      [
+       "batas atas tiap sarang",
+       "contoh k objek per sarang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan simpulan"
+      ]
+     ],
+     [
+      "memilih sarang yang tepat",
+      [
+       "menentukan pengelompokan",
+       "contoh bulan lahir",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menentukan sarang",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "sarang merpati pada bilangan",
+      [
+       "membagi menurut sisa",
+       "contoh bilangan bulat",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "sarang merpati pada tanggal",
+      [
+       "contoh hari dalam satu tahun",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "menuliskan simpulan"
+      ]
+     ],
+     [
+      "sarang merpati pada graf",
+      [
+       "derajat simpul sebagai sarang",
+       "contoh graf kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menentukan sarang",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "sarang merpati pada barisan",
+      [
+       "dua suku berbagi sifat",
+       "contoh barisan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "sarang merpati dengan dua syarat",
+      [
+       "gabungan dua pengelompokan",
+       "contoh dua sifat",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan simpulan"
+      ]
+     ],
+     [
+      "kebalikan sarang merpati",
+      [
+       "menjamin ada sarang kosong",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menentukan sarang",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "kesalahan umum sarang merpati",
+      [
+       "salah menghitung objek",
+       "salah menghitung sarang",
+       "menyimpulkan melebihi batas",
+       "cara memperbaiki",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "latihan bentuk dasar",
+      [
+       "soal sederhana",
+       "soal dua syarat",
+       "soal campuran",
+       "pembahasan",
+       "menuliskan simpulan"
+      ]
+     ],
+     [
+      "latihan generalisasi",
+      [
+       "soal batas k per sarang",
+       "soal pengelompokan",
+       "soal campuran",
+       "pembahasan",
+       "latihan menentukan sarang",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "soal cerita kepastian",
+      [
+       "membaca data",
+       "memilih sarang",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "sarang merpati dan pembuktian",
+      [
+       "menuliskan argumen",
+       "contoh tertulis",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan simpulan"
+      ]
+     ],
+     [
+      "menaksir jumlah minimal",
+      [
+       "menghitung rata-rata",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menentukan sarang",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "gabungan sarang dan hitung",
+      [
+       "membaca soal",
+       "menghitung dulu",
+       "memakai prinsip",
+       "menyimpulkan",
+       "memeriksa jumlah objek"
+      ]
+     ],
+     [
+      "kajian kasus lemari arsip",
+      [
+       "membaca data berkas",
+       "mengelompokkan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "menuliskan simpulan"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "aturan jumlah dan aturan kali beserta syarat klasifikasi yang saling lepas; permutasi menjadi milik Buku 03–04, kombinasi menjadi milik Buku 05, prinsip sarang merpati menjadi milik Buku 06, probabilitas dasar menjadi milik cabang Probabilitas.",
+    "membedakan objek bertanda dengan objek serupa serta menghitung tanpa hitung ganda lewat slot-slot kosong; rangka aturan dasar menjadi milik Buku 01, prinsip inklusi-eksklusi formal menjadi milik Buku 09, bijeksi sebagai pembenar menjadi milik Buku 11, peluang dasar menjadi milik cabang Probabilitas.",
+    "permutasi linear — dengan dan tanpa pengulangan — termasuk pembatasan pada posisi tertentu; permutasi lingkaran serta bersyarat menjadi milik Buku 04, kombinasi beserta pemilihan dengan pengulangan menjadi milik Buku 05.",
+    "permutasi lingkaran dan permutasi bersyarat seperti posisi terlarang serta blok yang harus berdampingan; permutasi linear menjadi milik Buku 03, kombinasi menjadi milik Buku 05, derangemen sebagai aplikasi khusus menjadi milik Buku 10.",
+    "kombinasi, pemilihan dengan pengulangan, dan multiset ringkas; permutasi menjadi milik Buku 03–04, teorema binomial menjadi milik Buku 07, peluang kombinatorial menjadi milik cabang Probabilitas Buku 02–03.",
+    "prinsip sarang merpati beserta generalisasinya sebagai alat kepastian; perhitungan banyak cara menjadi milik Buku 01–05, peluang kejadian menjadi milik cabang Probabilitas, penalaran berbasis himpunan menjadi milik cabang Logika Matematika."
+   ]
+  }
+ }
+}

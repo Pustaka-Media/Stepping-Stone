@@ -1,0 +1,1167 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Matematika Keuangan",
+ "rumpun": {
+  "06. Pengantar Instrumen Derivatif": {
+   "buku": [
+    "Forwards dan Futures: Harga Tanpa-Arbitrase",
+    "Interest Rate Swaps: Struktur dan Pembayaran Bersih",
+    "Opsi: Konsep, Payoff, dan Paritas Put-Call",
+    "Strategi Opsi dan Lindung Nilai Dasar",
+    "Model Binomial: Replikasi dan Risk-Neutral Pricing",
+    "Pengantar Black-Scholes: Rumus dan Delta Hedging"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan kontrak forward",
+      [
+       "kesepakatan beli di masa depan",
+       "harga yang disepakati",
+       "contoh komoditas",
+       "memeriksa hasil",
+       "latihan menghitung harga forward",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "gagasan kontrak futures",
+      [
+       "kontrak terstandar di bursa",
+       "margin harian",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "harga forward tanpa arbitrase",
+      [
+       "biaya simpan dan bunga",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "prinsip tanpa arbitrase",
+      [
+       "dua cara harus sama hasilnya",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung harga forward",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "imbal hasil aset dan harga forward",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "forward pada aset berdividen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung harga forward"
+      ]
+     ],
+     [
+      "nilai kontrak forward",
+      [
+       "nilai setelah harga pasar bergerak",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung harga forward",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "basis dan konvergensi harga",
+      [
+       "selisih harga spot dan futures",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "tabel harga forward",
+      [
+       "kolom jatuh tempo",
+       "kolom harga",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "lindung nilai dengan forward",
+      [
+       "mengunci harga jual",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung harga forward",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "kesalahan umum harga forward",
+      [
+       "lupa biaya simpan",
+       "salah satuan waktu",
+       "mencampur spot dan forward",
+       "cara memperbaiki",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "latihan harga forward",
+      [
+       "soal sederhana",
+       "soal berdividen",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan nilai kontrak",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung harga forward",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "soal cerita eksportir",
+      [
+       "membaca kebutuhan",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "menaksir biaya simpan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung harga forward"
+      ]
+     ],
+     [
+      "forward dan risiko kredit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung harga forward",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "gabungan harga dan lindung nilai",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa biaya simpan"
+      ]
+     ],
+     [
+      "kajian kasus penguncian harga panen",
+      [
+       "membaca data",
+       "menghitung",
+       "memutuskan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kontrak swap suku bunga",
+      [
+       "tukar pembayaran bunga",
+       "pihak tetap dan mengambang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menghitung pembayaran bersih",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "struktur pembayaran swap",
+      [
+       "jadwal pembayaran",
+       "dasar perhitungan bunga",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "pembayaran bersih",
+      [
+       "hanya selisih yang dibayar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "nilai swap",
+      [
+       "nilai sekarang selisih pembayaran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung pembayaran bersih",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "swap sebagai tukar obligasi",
+      [
+       "obligasi bunga tetap dan mengambang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "swap dan lindung nilai utang",
+      [
+       "mengubah bunga mengambang jadi tetap",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "faktor diskonto pada swap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung pembayaran bersih",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "swap pada beberapa periode",
+      [
+       "tabel pembayaran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "tabel jadwal swap",
+      [
+       "kolom periode",
+       "kolom pembayaran tetap dan mengambang",
+       "contoh pengisian",
+       "memeriksa selisih bersih",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "risiko dalam swap",
+      [
+       "risiko suku bunga",
+       "risiko kredit pihak lawan",
+       "contoh kasus",
+       "menyimpulkan",
+       "latihan menghitung pembayaran bersih",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "kesalahan umum swap",
+      [
+       "salah dasar hari",
+       "lupa pembayaran bersih",
+       "salah tingkat acuan",
+       "cara memperbaiki",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "latihan pembayaran bersih",
+      [
+       "soal sederhana",
+       "soal dua periode",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan nilai swap",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung pembayaran bersih",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "soal cerita perusahaan berutang",
+      [
+       "membaca struktur utang",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "menaksir manfaat swap",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung pembayaran bersih"
+      ]
+     ],
+     [
+      "swap dan struktur jatuh tempo",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung pembayaran bersih",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "gabungan pembayaran dan nilai",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa tingkat acuan"
+      ]
+     ],
+     [
+      "kajian kasus pengelolaan utang daerah",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan opsi",
+      [
+       "hak bukan kewajiban",
+       "opsi beli dan opsi jual",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menghitung imbal hasil opsi",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "imbal hasil opsi beli saat jatuh tempo",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "imbal hasil opsi jual saat jatuh tempo",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil opsi"
+      ]
+     ],
+     [
+      "premi opsi dan nilai intrinsik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil opsi",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "opsi di dalam dan di luar nilai",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "batas harga opsi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil opsi"
+      ]
+     ],
+     [
+      "paritas put-call",
+      [
+       "hubungan opsi beli jual dan aset dasar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung imbal hasil opsi",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "membuktikan paritas tanpa arbitrase",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "tabel imbal hasil opsi",
+      [
+       "kolom harga saham akhir",
+       "kolom imbal hasil",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "opsi dan waktu jatuh tempo",
+      [
+       "pengaruh sisa waktu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung imbal hasil opsi",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "kesalahan umum opsi",
+      [
+       "mencampur hak dan kewajiban",
+       "salah tanda imbal hasil",
+       "lupa premi",
+       "cara memperbaiki",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "latihan imbal hasil opsi beli",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan imbal hasil opsi jual",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung imbal hasil opsi",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "soal cerita membeli opsi",
+      [
+       "membaca penawaran",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "menaksir premi wajar",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil opsi"
+      ]
+     ],
+     [
+      "paritas dan peluang arbitrase",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil opsi",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "gabungan imbal hasil dan paritas",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa harga pelaksanaan"
+      ]
+     ],
+     [
+      "kajian kasus strategi opsi sederhana",
+      [
+       "membaca data pasar",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan strategi opsi",
+      [
+       "menggabungkan beberapa opsi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun strategi",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "strategi opsi beli tunggal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "strategi opsi jual tunggal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun strategi"
+      ]
+     ],
+     [
+      "strategi straddle",
+      [
+       "opsi beli dan jual sekaligus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun strategi",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "strategi spread",
+      [
+       "dua opsi beda harga pelaksanaan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "strategi lindung nilai dengan opsi jual",
+      [
+       "melindungi nilai saham",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "batas kerugian dan keuntungan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun strategi",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "titik impas strategi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "tabel imbal hasil strategi",
+      [
+       "kolom harga akhir",
+       "kolom laba rugi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "biaya strategi",
+      [
+       "total premi dibayar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun strategi",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "kesalahan umum strategi opsi",
+      [
+       "salah menjumlah premi",
+       "salah arah posisi",
+       "lupa titik impas",
+       "cara memperbaiki",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "latihan strategi tunggal",
+      [
+       "soal beli",
+       "soal jual",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan strategi gabungan",
+      [
+       "soal straddle",
+       "soal spread",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun strategi",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "soal cerita melindungi portofolio",
+      [
+       "membaca kebutuhan",
+       "menyusun strategi",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "menaksir biaya lindung nilai",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun strategi"
+      ]
+     ],
+     [
+      "strategi dan pandangan pasar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun strategi",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "gabungan strategi",
+      [
+       "membaca soal",
+       "menyusun",
+       "menghitung",
+       "memeriksa",
+       "memeriksa titik impas"
+      ]
+     ],
+     [
+      "kajian kasus lindung nilai eksportir",
+      [
+       "membaca risiko",
+       "menyusun strategi",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan model binomial",
+      [
+       "harga bergerak naik atau turun",
+       "satu periode",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menyusun pohon harga",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "pohon harga satu periode",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "replikasi portofolio",
+      [
+       "menyusun aset dan pinjaman",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "harga opsi tanpa arbitrase",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pohon harga",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "peluang netral risiko",
+      [
+       "rumus peluang tersirat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "harga opsi dengan peluang netral",
+      [
+       "nilai harapan didiskonto",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "pohon dua periode",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pohon harga",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "langkah mundur pada pohon",
+      [
+       "menghitung dari akhir ke awal",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "tabel pohon binomial",
+      [
+       "kolom simpul",
+       "kolom harga",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "delta lindung nilai",
+      [
+       "jumlah aset dasar untuk replikasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun pohon harga",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "kesalahan umum model binomial",
+      [
+       "salah peluang",
+       "salah faktor naik turun",
+       "lupa diskonto",
+       "cara memperbaiki",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "latihan pohon satu periode",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan pohon dua periode",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun pohon harga",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "soal cerita menilai opsi",
+      [
+       "membaca data",
+       "menyusun pohon",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "menaksir harga opsi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pohon harga"
+      ]
+     ],
+     [
+      "model binomial dan peluang nyata",
+      [
+       "perbedaan keduanya",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun pohon harga",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "gabungan replikasi dan netral risiko",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa peluang netral risiko"
+      ]
+     ],
+     [
+      "kajian kasus penilaian opsi saham",
+      [
+       "membaca data",
+       "menyusun pohon",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan model kontinu",
+      [
+       "harga bergerak terus menerus",
+       "asumsi model",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan memakai rumus",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "rumus harga opsi beli",
+      [
+       "masukan rumus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "rumus harga opsi jual",
+      [
+       "hubungan dengan paritas",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "peran volatilitas",
+      [
+       "naik turun harga aset",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memakai rumus",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "peran waktu jatuh tempo",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "peran tingkat bunga bebas risiko",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai rumus"
+      ]
+     ],
+     [
+      "delta opsi",
+      [
+       "kepekaan harga opsi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memakai rumus",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "lindung nilai delta",
+      [
+       "menjaga portofolio netral",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "penyesuaian lindung nilai berkala",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai rumus"
+      ]
+     ],
+     [
+      "tabel masukan dan harga",
+      [
+       "kolom masukan",
+       "kolom hasil",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan memakai rumus",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "kesalahan umum model kontinu",
+      [
+       "memakai volatilitas tahunan sebagai harian",
+       "lupa satuan waktu",
+       "salah tingkat bunga",
+       "cara memperbaiki",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "latihan harga opsi beli",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan harga opsi jual",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "latihan memakai rumus",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "soal cerita menilai kontrak opsi",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "menaksir kepekaan harga",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai rumus"
+      ]
+     ],
+     [
+      "batas model dan kenyataan",
+      [
+       "asumsi yang sering dilanggar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memakai rumus",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "gabungan harga dan delta",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa masukan"
+      ]
+     ],
+     [
+      "kajian kasus laporan lindung nilai opsi",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kepekaan selain delta secara kualitatif",
+      [
+       "gamma dan vega",
+       "contoh pergerakan harga saham",
+       "memeriksa tanda kepekaan",
+       "menyimpulkan pemakaian lindung nilai",
+       "mencatat arah kepekaan",
+       "memeriksa masukan"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "forwards dan futures — kontrak lanjut serta berjangka, penentuan harga tanpa-arbitrase, dan karakter kontrak terdaftar; interest rate swaps menjadi milik Buku 26, opsi beserta paritas menjadi milik Buku 27, valuta asing serta kurs dasar menjadi milik Buku 18, replikasi strategi lanjutan menjadi milik Buku 29.",
+    "interest rate swaps — swap rate, tenor, nilai nominal, nilai pasar, varian deferred serta amortizing dan accreting, dan pembayaran bersih periodik; harga obligasi serta duration menjadi milik Buku 14 dan Buku 22, spot serta forward rate menjadi milik Buku 23, kontrak forward-berjangka umum menjadi milik Buku 25, imunisasi menjadi milik Buku 24.",
+    "opsi — call serta put, sifat dasar, diagram payoff, dan paritas put-call; strategi opsi beserta lindung nilai menjadi milik Buku 28, model binomial menjadi milik Buku 29, rumus Black-Scholes serta Greeks menjadi milik Buku 30, perhitungan probabilitas serta nilai harap aset acuan menjadi milik cabang Probabilitas.",
+    "strategi opsi dan lindung nilai dasar — kombinasi beli-jual opsi untuk perlindungan serta spekulasi terbatas, dan pengantar lindung nilai portofolio; konsep payoff beserta paritas menjadi milik Buku 27, valuasi binomial serta Black-Scholes menjadi milik Buku 29 dan Buku 30, Greeks rinci beserta volatilitas tersirat tingkat lanjut menjadi milik Buku 30, pengukuran risiko portofolio menjadi milik Buku 21.",
+    "model binomial — one-period serta multi-period, replikasi, risk-neutral pricing, dan opsi Eropa berlawanan Amerika; rumus Black-Scholes kontinu menjadi milik Buku 30, martingale menjadi milik cabang Probabilitas Buku 29, kalkulus stokastik kontinu menjadi milik jenjang lanjut, arbitrase serta kontrak dasar menjadi milik Buku 25, strategi beserta paritas menjadi milik Buku 27, simulasi Monte Carlo menjadi milik cabang Matematika Terapan Buku 34.",
+    "pengantar Black-Scholes — rumus sebagai hasil pakai, delta hedging secara kualitatif, dan bahan input volatilitas; kalkulus stokastik serta penurunan PDE opsi menjadi milik jenjang lanjut, model binomial menjadi milik Buku 29, strategi beserta paritas menjadi milik Buku 27 dan Buku 28, metode numerik simulasi menjadi milik jenjang lanjut di luar cakupan repo ini."
+   ]
+  }
+ }
+}

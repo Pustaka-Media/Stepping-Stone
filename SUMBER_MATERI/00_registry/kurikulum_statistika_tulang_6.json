@@ -1,0 +1,787 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Statistika",
+ "rumpun": {
+  "06. Perancangan Eksperimen dan Pengendalian Kualitas": {
+   "buku": [
+    "Perancangan Percobaan: Randomisasi, Blok, dan Replikasi",
+    "ANOVA Satu Arah: Pengujian dan Tindak Lanjut",
+    "ANOVA Faktorial dan Interaksi",
+    "Pengendalian Kualitas Statistika"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan perancangan percobaan",
+      [
+       "membandingkan perlakuan secara adil",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun rancangan",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "faktor dan taraf",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "unit percobaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rancangan"
+      ]
+     ],
+     [
+      "randomisasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rancangan",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "replikasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "rancangan acak lengkap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rancangan"
+      ]
+     ],
+     [
+      "rancangan acak kelompok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rancangan",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "rancangan bujur sangkar latin ringkas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "galat percobaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rancangan"
+      ]
+     ],
+     [
+      "memilih rancangan",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rancangan",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "tabel rancangan dan pemakaian",
+      [
+       "kolom rancangan",
+       "kolom keadaan pemakaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "kesalahan umum perancangan",
+      [
+       "mengacak setelah melihat hasil",
+       "tidak mengulang",
+       "mencampur satuan percobaan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan randomisasi",
+      [
+       "soal dua perlakuan",
+       "soal empat perlakuan",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun rancangan",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "latihan memilih rancangan",
+      [
+       "soal kebun",
+       "soal kelas",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "soal cerita uji dua pupuk",
+      [
+       "membaca kebutuhan",
+       "menyusun rancangan",
+       "menganalisis",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak ulangan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rancangan",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "rancangan dan galat nyata",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa pengacakan"
+      ]
+     ],
+     [
+      "kajian kasus percobaan empat varietas padi",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan ANOVA satu arah",
+      [
+       "membandingkan beberapa rata-rata sekaligus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel ANOVA",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "keragaman antarkelompok dan dalam kelompok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "menghitung jumlah kuadrat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel ANOVA"
+      ]
+     ],
+     [
+      "derajat kebebasan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel ANOVA",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "kuadrat tengah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "statistik F",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel ANOVA"
+      ]
+     ],
+     [
+      "tabel ANOVA lengkap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel ANOVA",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "asumsi ANOVA",
+      [
+       "kenormalan",
+       "kesamaan ragam",
+       "kebebasan",
+       "contoh kasus",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "uji tindak lanjut",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel ANOVA"
+      ]
+     ],
+     [
+      "membandingkan berpasangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel ANOVA",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "tafsiran hasil ANOVA",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "kesalahan umum ANOVA",
+      [
+       "memakai ANOVA saat ragam sangat berbeda",
+       "melaporkan hanya nilai F tanpa tindak lanjut",
+       "salah derajat kebebasan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan tiga kelompok",
+      [
+       "soal sederhana",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun tabel ANOVA",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "latihan empat kelompok",
+      [
+       "soal sederhana",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "soal cerita tiga metode pengajaran",
+      [
+       "membaca data",
+       "menyusun ANOVA",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir selisih rata-rata",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel ANOVA",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "tabel ANOVA dan tafsirannya",
+      [
+       "kolom sumber",
+       "kolom kuadrat tengah dan F",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa kuadrat tengah"
+      ]
+     ],
+     [
+      "kajian kasus empat dosis pupuk",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan ANOVA dua faktor",
+      [
+       "dua faktor diuji sekaligus",
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "latihan menyusun dua faktor",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "efek utama",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "efek interaksi",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "latihan menyusun dua faktor"
+      ]
+     ],
+     [
+      "membaca interaksi pada grafik",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "latihan menyusun dua faktor",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "menghitung jumlah kuadrat dua faktor",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "derajat kebebasan faktorial",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "latihan menyusun dua faktor"
+      ]
+     ],
+     [
+      "uji F untuk tiap sumber",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "latihan menyusun dua faktor",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "tabel ANOVA dua faktor",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "tafsiran interaksi yang berarti",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "latihan menyusun dua faktor"
+      ]
+     ],
+     [
+      "tindak lanjut pada interaksi",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "latihan menyusun dua faktor",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "tabel efek dan interaksi",
+      [
+       "kolom sumber",
+       "kolom uji dan tafsiran",
+       "contoh pengisian",
+       "memeriksa efek interaksi",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "kesalahan umum faktorial",
+      [
+       "menafsirkan efek utama saat interaksi kuat",
+       "salah derajat kebebasan interaksi",
+       "melupakan ulangan",
+       "cara memperbaiki",
+       "mencatat sel rata-rata"
+      ]
+     ],
+     [
+      "latihan dua kali dua",
+      [
+       "soal sederhana",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun dua faktor",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "latihan dua kali tiga",
+      [
+       "soal sederhana",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "soal cerita dua jenis pupuk dan dua varietas",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan pola sel",
+       "memeriksa",
+       "mencatat sel rata-rata"
+      ]
+     ],
+     [
+      "menaksir efek interaksi",
+      [
+       "contoh dua susunan sel",
+       "memeriksa kewajaran",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "latihan menyusun dua faktor",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "faktorial dan keputusan budidaya",
+      [
+       "contoh dua faktor",
+       "memeriksa efek interaksi",
+       "menyimpulkan pola sel",
+       "mencatat sel rata-rata",
+       "memeriksa interaksi"
+      ]
+     ],
+     [
+      "kajian kasus dua suhu dan dua lama proses",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan pola sel",
+       "menyusun laporan",
+       "mencatat sel rata-rata"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan pengendalian kualitas",
+      [
+       "memisahkan ragam wajar dan tak wajar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun peta kendali",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "ragam sebab umum dan sebab khusus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "peta kendali rata-rata",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peta kendali"
+      ]
+     ],
+     [
+      "peta kendali rentang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peta kendali",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "peta kendali proporsi cacat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "peta kendali cacah cacat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peta kendali"
+      ]
+     ],
+     [
+      "membaca pola tak wajar pada peta",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peta kendali",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "kemampuan proses",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "menghitung indeks kemampuan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peta kendali"
+      ]
+     ],
+     [
+      "menentukan batas kendali dari data",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peta kendali",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "tabel peta kendali",
+      [
+       "kolom jenis data",
+       "kolom peta yang cocok",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "kesalahan umum pengendalian mutu",
+      [
+       "memakai batas spesifikasi sebagai batas kendali",
+       "menyetel proses karena satu titik",
+       "mengabaikan pola beruntun",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan peta rata-rata",
+      [
+       "soal data kecil",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun peta kendali",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "latihan peta proporsi",
+      [
+       "soal cacat",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "soal cerita pengendalian pengisian botol",
+      [
+       "membaca data",
+       "membuat peta",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kemampuan proses",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peta kendali",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "mutu dan biaya pemeriksaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "kajian kasus peta kendali lini pengemasan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "peta kendali jumlah kumulatif",
+      [
+       "gagasan jumlah kumulatif",
+       "contoh sinyal geseran kecil",
+       "memeriksa ambang sinyal",
+       "menyimpulkan pemakaian peta kumulatif",
+       "mencatat panjang deret",
+       "memeriksa batas"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "prinsip perancangan percobaan — randomisasi, blok, replikasi — beserta unit dan faktor percobaan. Analisis ANOVA menjadi milik Buku 25–26, penarikan contoh non-eksperimental menjadi milik Buku 33, pengendalian mutu produksi menjadi milik Buku 27.",
+    "ANOVA satu arah beserta asumsinya dan uji tindak lanjut. Rancangan percobaan menjadi milik Buku 24, ANOVA majemuk serta interaksi menjadi milik Buku 26, versi nonparametriknya menjadi milik Buku 30, uji khi-kuadrat untuk tabel menjadi milik Buku 28, uji varians menjadi milik Buku 16.",
+    "ANOVA dua faktor, efek utama, interaksi, dan rancangan ganjil-lengkap secara ringkas. ANOVA satu arah menjadi milik Buku 25, prinsip perancangan menjadi milik Buku 24, rancangan tingkat lanjut tidak dibahas di sini.",
+    "pengendalian kualitas statistika — chart kendali, kemampuan proses, dan penilaian mutu. Rancangan percobaan serta ANOVA menjadi milik Buku 24–26, data kualitas berbentuk kategorik diarahkan ke Buku 28."
+   ]
+  }
+ }
+}

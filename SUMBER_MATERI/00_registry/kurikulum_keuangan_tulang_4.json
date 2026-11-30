@@ -1,0 +1,977 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Matematika Keuangan",
+ "rumpun": {
+  "04. Instrumen Pendapatan Tetap dan Pasar Modal": {
+   "buku": [
+    "Obligasi: Struktur, Kupon, dan Harga Wajar",
+    "Amortisasi Premium dan Diskon Obligasi",
+    "Yield, Imbal Hasil, dan Pengembalian Modal",
+    "Saham, Dividen, dan Penilaian Saham",
+    "Margin, Valuta Asing, dan Bunga Silang"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan obligasi",
+      [
+       "surat utang jangka panjang",
+       "kupon berkala",
+       "nilai nominal dan jatuh tempo",
+       "memeriksa hasil",
+       "latihan menghitung harga obligasi",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "harga wajar obligasi",
+      [
+       "nilai sekarang kupon dan tebus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "obligasi di atas dan di bawah nilai par",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung harga obligasi"
+      ]
+     ],
+     [
+      "obligasi tanpa kupon",
+      [
+       "hanya pembayaran tebus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung harga obligasi",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "frekuensi pembayaran kupon",
+      [
+       "kupon semesteran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "tanggal pembayaran kupon",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung harga obligasi"
+      ]
+     ],
+     [
+      "harga bersih dan harga kotor",
+      [
+       "bunga berjalan di antara kupon",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung harga obligasi",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "obligasi dengan pelunasan bertahap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "tabel harga obligasi",
+      [
+       "kolom tingkat pasar",
+       "kolom harga",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum harga obligasi",
+      [
+       "salah menghitung banyak kupon",
+       "salah tingkat per periode",
+       "lupa nilai tebus",
+       "cara memperbaiki",
+       "latihan menghitung harga obligasi",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "latihan harga obligasi",
+      [
+       "soal kupon tahunan",
+       "soal kupon semesteran",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "latihan obligasi tanpa kupon",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita membeli obligasi",
+      [
+       "membaca data penawaran",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "latihan menghitung harga obligasi",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "menaksir harga wajar",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "obligasi dan tingkat bunga pasar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung harga obligasi"
+      ]
+     ],
+     [
+      "harga obligasi menjelang jatuh tempo",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung harga obligasi",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "gabungan kupon dan nilai tebus",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa frekuensi kupon"
+      ]
+     ],
+     [
+      "kajian kasus obligasi negara ritel",
+      [
+       "membaca prospektus",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan amortisasi premium",
+      [
+       "harga beli di atas nilai par",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyesuaikan nilai tercatat",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "gagasan akumulasi diskon",
+      [
+       "harga beli di bawah nilai par",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "metode garis lurus",
+      [
+       "penyesuaian sama tiap periode",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "metode bunga efektif",
+      [
+       "penyesuaian mengikuti nilai tercatat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyesuaikan nilai tercatat",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "nilai tercatat obligasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "tabel amortisasi premium",
+      [
+       "kolom periode",
+       "kolom penyesuaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "tabel akumulasi diskon",
+      [
+       "kolom periode",
+       "kolom penyesuaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menyesuaikan nilai tercatat",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "pengaruh terhadap laba",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "perbandingan dua metode",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyesuaikan nilai tercatat"
+      ]
+     ],
+     [
+      "amortisasi dan pajak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyesuaikan nilai tercatat",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "kesalahan umum amortisasi obligasi",
+      [
+       "salah arah penyesuaian",
+       "salah tingkat efektif",
+       "lupa waktu berjalan",
+       "cara memperbaiki",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "latihan premium",
+      [
+       "soal garis lurus",
+       "soal bunga efektif",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan diskon",
+      [
+       "soal garis lurus",
+       "soal bunga efektif",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyesuaikan nilai tercatat",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "soal cerita laporan keuangan",
+      [
+       "membaca data laporan",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "menaksir nilai tercatat",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyesuaikan nilai tercatat"
+      ]
+     ],
+     [
+      "amortisasi dan hasil investasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyesuaikan nilai tercatat",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "gabungan premium dan diskon",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa arah penyesuaian"
+      ]
+     ],
+     [
+      "kajian kasus pencatatan obligasi perusahaan",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan imbal hasil",
+      [
+       "ukuran hasil investasi obligasi",
+       "jenis ukuran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menghitung imbal hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "imbal hasil berjalan",
+      [
+       "kupon dibagi harga pasar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "imbal hasil sampai jatuh tempo",
+      [
+       "tingkat yang menyamakan harga",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir imbal hasil dengan interpolasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "imbal hasil sampai pelunasan dini",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "imbal hasil selama pemilikan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil"
+      ]
+     ],
+     [
+      "imbal hasil total obligasi",
+      [
+       "kupon dan perubahan harga",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung imbal hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "imbal hasil nominal dan real",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "tabel perbandingan ukuran imbal",
+      [
+       "kolom ukuran",
+       "kolom rumus",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "imbal hasil dan risiko reinvestasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "kesalahan umum imbal hasil",
+      [
+       "mencampur harga bersih dan kotor",
+       "salah frekuensi kupon",
+       "lupa waktu jatuh tempo",
+       "cara memperbaiki",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "latihan imbal hasil berjalan",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan imbal hasil jatuh tempo",
+      [
+       "soal kupon tahunan",
+       "soal semesteran",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung imbal hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "soal cerita memilih obligasi",
+      [
+       "membaca data",
+       "menghitung imbal hasil",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "menaksir imbal hasil",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil"
+      ]
+     ],
+     [
+      "imbal hasil dan harga berlawanan arah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung imbal hasil",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "gabungan jenis imbal hasil",
+      [
+       "membaca soal",
+       "menghitung",
+       "membandingkan",
+       "menyimpulkan",
+       "memeriksa harga yang dipakai"
+      ]
+     ],
+     [
+      "kajian kasus laporan imbal hasil reksa dana",
+      [
+       "membaca laporan",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan saham",
+      [
+       "kepemilikan atas perusahaan",
+       "dividen sebagai bagian laba",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menilai saham",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "model diskonto dividen",
+      [
+       "nilai sekarang dividen masa depan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "model pertumbuhan tetap",
+      [
+       "rumus pembagian selisih tingkat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "pertumbuhan dua tahap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menilai saham",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "rasio harga terhadap laba",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "dividen dan kebijakan perusahaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menilai saham"
+      ]
+     ],
+     [
+      "imbal hasil saham harapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menilai saham",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "saham preferen",
+      [
+       "dividen tetap",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "tabel model penilaian",
+      [
+       "kolom model",
+       "kolom rumus",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "penilaian dan asumsi pertumbuhan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menilai saham",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "kesalahan umum penilaian saham",
+      [
+       "salah tingkat pertumbuhan",
+       "lupa tahun awal",
+       "salah tingkat diskonto",
+       "cara memperbaiki",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "latihan model pertumbuhan tetap",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan pertumbuhan dua tahap",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "latihan menilai saham",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "soal cerita memilih saham",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "menaksir nilai intrinsik",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menilai saham"
+      ]
+     ],
+     [
+      "saham dan risiko",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menilai saham",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "gabungan model penilaian",
+      [
+       "membaca soal",
+       "memilih model",
+       "menghitung",
+       "memeriksa",
+       "memeriksa asumsi pertumbuhan"
+      ]
+     ],
+     [
+      "kajian kasus analisis laporan tahunan",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan transaksi margin",
+      [
+       "membeli dengan pinjaman",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung kurs",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "margin awal dan margin pemeliharaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "panggilan margin",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kurs"
+      ]
+     ],
+     [
+      "imbal hasil dengan margin",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kurs",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "gagasan valuta asing",
+      [
+       "kurs beli dan kurs jual",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "konversi mata uang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kurs"
+      ]
+     ],
+     [
+      "bunga pada dua mata uang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kurs",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "paritas suku bunga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "bunga silang",
+      [
+       "menghitung lewat mata uang perantara",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "tabel kurs dan tingkat bunga",
+      [
+       "kolom mata uang",
+       "kolom tingkat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menghitung kurs",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "kesalahan umum valuta asing",
+      [
+       "tertukar kurs beli dan jual",
+       "lupa biaya transaksi",
+       "salah arah paritas",
+       "cara memperbaiki",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "latihan margin",
+      [
+       "soal imbal hasil",
+       "soal panggilan margin",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan valuta asing",
+      [
+       "soal konversi",
+       "soal bunga silang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung kurs",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "soal cerita transaksi luar negeri",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "menaksir biaya konversi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kurs"
+      ]
+     ],
+     [
+      "margin dan risiko",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kurs",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "gabungan margin dan valuta asing",
+      [
+       "membaca soal",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa biaya transaksi"
+      ]
+     ],
+     [
+      "kajian kasus impor barang",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "selisih jual-beli dan biaya konversi",
+      [
+       "kurs jual dan kurs beli",
+       "contoh konversi dua arah",
+       "memeriksa biaya tersembunyi",
+       "menyimpulkan biaya transaksi",
+       "mencatat selisih kurs",
+       "memeriksa biaya transaksi"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "obligasi — struktur (nominal, jatuh tempo, kupon, frekuensi bayar) dan harga wajar sebagai nilai sekarang kupon serta nilai tebus pada yield; amortisasi premium serta diskon menjadi milik Buku 15, imbal hasil tunggal menjadi milik Buku 16, duration serta convexity menjadi milik Buku 22, anuitas kupon sebagai dasar harga menjadi milik Buku 06.",
+    "amortisasi premium (agio) dan akumulasi diskon (disagio) obligasi — skedul nilai buku per periode hingga jatuh tempo; amortisasi pinjaman menjadi milik Buku 10–11, yield serta perbandingan imbal hasil menjadi milik Buku 16, harga dasar obligasi menjadi milik Buku 14.",
+    "yield, imbal hasil, dan pengembalian modal — yield rate, perbandingan alternatif investasi, serta imbal hasil riil dan nominal; return tertimbang uang serta tertimbang waktu menjadi milik Buku 20, NPV serta IRR menjadi milik Buku 19, duration dan imunisasi menjadi milik Buku 22 dan Buku 24, return saham beserta dividen menjadi milik Buku 17.",
+    "saham dan dividen — saham biasa serta preferen, dividend discount model, dan penilaian berbasis dividen; teori portofolio mean-variance beserta CAPM menjadi milik Buku 21, pengukuran return menjadi milik Buku 20, harga obligasi menjadi milik Buku 14, struktur modal serta keputusan pendanaan perusahaan menjadi milik Buku 19.",
+    "margin, valuta asing, dan bunga silang — transaksi margin dasar, kurs beserta konversi valuta asing, dan penyetaraan nilai tukar antarnegara; dasar bunga untuk kurs silang menjadi milik Buku 03–04, kontrak forward valuta asing menjadi milik Buku 25, pengukuran risiko-return portofolio menjadi milik Buku 21."
+   ]
+  }
+ }
+}

@@ -1,0 +1,73 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "12. PSIKOLOGI",
+ "nomor_cabang_dalam_bidang": 7,
+ "nomor_cabang_global": 94,
+ "cabang": "Psikologi Umum dan Eksperimental",
+ "cabang_bernomor": "07. Psikologi Umum dan Eksperimental",
+ "rumpun": "Psikologi Kesehatan",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/12. PSIKOLOGI/Psikologi Umum dan Eksperimental/Psikologi Kesehatan",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/12. PSIKOLOGI/07. Psikologi Umum dan Eksperimental/Psikologi Kesehatan",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 5,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 5
+ },
+ "buku": [
+  {
+   "nomor_buku": 20,
+   "nama_blueprint": "Blueprint Buku 20.md",
+   "nama_berkas_bahan": "Blueprint Buku 20.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 21,
+   "nama_blueprint": "Blueprint Buku 21.md",
+   "nama_berkas_bahan": "Blueprint Buku 21.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 22,
+   "nama_blueprint": "Blueprint Buku 22.md",
+   "nama_berkas_bahan": "Blueprint Buku 22.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 23,
+   "nama_blueprint": "Blueprint Buku 23.md",
+   "nama_berkas_bahan": "Blueprint Buku 23.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 24,
+   "nama_blueprint": "Blueprint Buku 24.md",
+   "nama_berkas_bahan": "Blueprint Buku 24.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

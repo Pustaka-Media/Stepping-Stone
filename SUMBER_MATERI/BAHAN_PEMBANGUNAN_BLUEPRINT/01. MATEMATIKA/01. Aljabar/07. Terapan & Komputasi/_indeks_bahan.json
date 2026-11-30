@@ -1,0 +1,73 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "01. MATEMATIKA",
+ "nomor_cabang_dalam_bidang": 1,
+ "nomor_cabang_global": 1,
+ "cabang": "Aljabar",
+ "cabang_bernomor": "01. Aljabar",
+ "rumpun": "07. Terapan & Komputasi",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/01. Aljabar/07. Terapan & Komputasi",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 5,
+ "ringkasan": {
+  "bab": 96,
+  "subbab": 487,
+  "brief": 487,
+  "berbahan": 5,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 0
+ },
+ "buku": [
+  {
+   "nomor_buku": 34,
+   "nama_blueprint": "Blueprint Buku 34.md",
+   "nama_berkas_bahan": "Blueprint Buku 34.bahan.json",
+   "sudah_ada_bahan": true,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 97,
+   "jumlah_brief": 97,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 35,
+   "nama_blueprint": "Blueprint Buku 35.md",
+   "nama_berkas_bahan": "Blueprint Buku 35.bahan.json",
+   "sudah_ada_bahan": true,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 96,
+   "jumlah_brief": 96,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 36,
+   "nama_blueprint": "Blueprint Buku 36.md",
+   "nama_berkas_bahan": "Blueprint Buku 36.bahan.json",
+   "sudah_ada_bahan": true,
+   "jumlah_bab": 18,
+   "jumlah_subbab": 92,
+   "jumlah_brief": 92,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 37,
+   "nama_blueprint": "Blueprint Buku 37.md",
+   "nama_berkas_bahan": "Blueprint Buku 37.bahan.json",
+   "sudah_ada_bahan": true,
+   "jumlah_bab": 21,
+   "jumlah_subbab": 106,
+   "jumlah_brief": 106,
+   "status": "berbahan"
+  },
+  {
+   "nomor_buku": 38,
+   "nama_blueprint": "Blueprint Buku 38.md",
+   "nama_berkas_bahan": "Blueprint Buku 38.bahan.json",
+   "sudah_ada_bahan": true,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 96,
+   "jumlah_brief": 96,
+   "status": "berbahan"
+  }
+ ]
+}

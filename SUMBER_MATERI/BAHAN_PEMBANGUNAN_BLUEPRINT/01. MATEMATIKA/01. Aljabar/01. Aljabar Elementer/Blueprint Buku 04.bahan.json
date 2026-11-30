@@ -1,0 +1,1600 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 04.md",
+  "judul": "Pertidaksamaan: Nilai Mutlak, Pangkat, dan Sistem Pertidaksamaan",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "01. Aljabar Elementer",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 105,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "795b4e86045cb961f4336a2883fb46e0",
+   "judul": "A Decision Method for Elementary Algebra and Geometry",
+   "tahun": 1951,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1525/9780520348097",
+   "doi": "10.1525/9780520348097",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "7df3d46df8fecd6b76e404269132efc2",
+   "judul": "Elementary Algebra",
+   "tahun": 1981,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1016/c2013-0-11158-0",
+   "doi": "10.1016/c2013-0-11158-0",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "88e77301e864a5a201a97e7e29f0dc9b",
+   "judul": "MATLAB Symbolic Algebra and Calculus Tools",
+   "tahun": 2014,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4842-0343-9",
+   "doi": "10.1007/978-1-4842-0343-9",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Dari persamaan ke pertidaksamaan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. empat tanda: , ≤, ≥",
+    "B. substitusi: benar/salah per bilangan",
+    "C. garis bilangan dan arah positif",
+    "D. tambah/kurang bilangan sama di dua sisi: tanda tetap",
+    "E. contoh penunjuk: 3 −5",
+    "F. mengkuadratkan dua sisi: aman bila kedua sisi nonnegatif"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pertidaksamaan, tandanya, dan pertanyaannya",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "empat tanda: , ≤, ≥"
+    },
+    {
+     "huruf": "B",
+     "judul": "Solusi sebagai himpunan nilai",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "substitusi: benar/salah per bilangan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Garis bilangan: bentuk solusi yang terlihat",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "garis bilangan dan arah positif"
+    },
+    {
+     "huruf": "D",
+     "judul": "Sifat operasi: tambah, kurang, dan kalikan positif",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "tambah/kurang bilangan sama di dua sisi: tanda tetap"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kalikan dan bagi negatif: tanda wajib dibalik",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "contoh penunjuk: 3 −5"
+    },
+    {
+     "huruf": "F",
+     "judul": "Operasi yang tidak ekuivalen pada pertidaksamaan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengkuadratkan dua sisi: aman bila kedua sisi nonnegatif"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Pertidaksamaan linear satu variabel",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ciri linear: pangkat 1",
+    "B. tiga langkah baku",
+    "C. contoh pembeda: x > 3 → 3 tidak ikut, 3,0001 ikut",
+    "D. sebar tanda negatif pada kurung (−(x − 5) = −x + 5",
+    "E. tiga wujud: pertidaksamaan (x > p), kalimat (\"semua bilangan lebih besar dari p\"), dan lukisan garis bilangan",
+    "F. urutan kerja per butir: kanonik → buka → kumpulkan → bagi dengan memperhatikan tanda koefisien → tulis tiga wujud → uji titik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk kanonik dan empat wajah tanda",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "ciri linear: pangkat 1"
+    },
+    {
+     "huruf": "B",
+     "judul": "Langkah baku dan keputusan tanda koefisien",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "tiga langkah baku"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ketat dan tidak ketat: makna batas",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "contoh pembeda: x > 3 → 3 tidak ikut, 3,0001 ikut"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk dua sisi dan distributif",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "sebar tanda negatif pada kurung (−(x − 5) = −x + 5"
+    },
+    {
+     "huruf": "E",
+     "judul": "Menulis solusi sebagai rentang",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "tiga wujud: pertidaksamaan (x > p), kalimat (\"semua bilangan lebih besar dari p\"), dan lukisan garis bilangan"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan rangkap linear",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "urutan kerja per butir: kanonik → buka → kumpulkan → bagi dengan memperhatikan tanda koefisien → tulis tiga wujud → uji titik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Linear berkurung dan berpecahan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. sebaran: −(x − 5) = −x + 5 (berlaku di dalam ekspresi)",
+    "B. memilih persekutuan positif (KPK bertanda positif)",
+    "C. jalur 1: kalikan dua sisi dengan persekutuan sekali jalan",
+    "D. membaca keempat tanda ketika ruas kiri 0 dan kanan bilangan tetap: 0 0 salah",
+    "E. urutan kerja tetap: buka → persekutuan → kumpulkan → bagi (percabangan) → baca status akhir"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Sebar tanda pada kurung: dua makna yang berbeda",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "sebaran: −(x − 5) = −x + 5 (berlaku di dalam ekspresi)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pecahan konstanta: persekutuan yang pasti positif",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "memilih persekutuan positif (KPK bertanda positif)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Beberapa pecahan dalam satu pertidaksamaan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "jalur 1: kalikan dua sisi dengan persekutuan sekali jalan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus tepi: langkah yang berakhir 0 ⋛ c",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "membaca keempat tanda ketika ruas kiri 0 dan kanan bilangan tetap: 0 0 salah"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan integratif linear berlapis",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "urutan kerja tetap: buka → persekutuan → kumpulkan → bagi (percabangan) → baca status akhir"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Menerjemahkan situasi ke rentang penyelesaian",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. \"lebih besar dari\" → >",
+    "B. langkah nol: namakan variabel beserta satuan",
+    "C. \"antara a dan b\" → a < x < b (atau ≤ bila batas ikut)",
+    "D. syarat konteks tertulis vs tersirat (positif, bulat, wajar)",
+    "E. rangkaian lima langkah + saringan konteks bila ada"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Peta kata ke tanda ketidaksetaraan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "\"lebih besar dari\" → >"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dari situasi satu syarat ke pertidaksamaan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "langkah nol: namakan variabel beserta satuan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua syarat: rentang terjepit dan rantai",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "\"antara a dan b\" → a < x < b (atau ≤ bila batas ikut)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Saringan konteks: bilangan bulat, batas alami",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "syarat konteks tertulis vs tersirat (positif, bulat, wajar)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan rangkap model rentang",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "rangkaian lima langkah + saringan konteks bila ada"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Akar sebagai titik batas dan senarai tanda per selang",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. faktor linear hanya melewati nol di akarnya",
+    "B. kenapa kanan wajib nol (tanda dibaca dari hasil kali = nol)",
+    "C. memilih titik uji bulat sederhana di dalam rentang",
+    "D. >0 → rentang bertanda +",
+    "E. tanda ketat → titik akar keluar dari solusi",
+    "F. urutan tetap: kanonik → faktor → titik akar → uji → baca sesuai tanda → status titik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengapa akar menjadi titik batas wilayah",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "faktor linear hanya melewati nol di akarnya"
+    },
+    {
+     "huruf": "B",
+     "judul": "Urutan baku: kanonik, faktor, titik akar",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "kenapa kanan wajib nol (tanda dibaca dari hasil kali = nol)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Uji titik dan senarai tanda per selang",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "memilih titik uji bulat sederhana di dalam rentang"
+    },
+    {
+     "huruf": "D",
+     "judul": "Membaca solusi dari senarai sesuai tanda",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": ">0 → rentang bertanda +"
+    },
+    {
+     "huruf": "E",
+     "judul": "Status titik akar: ketat, sentuh, dan konstan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "tanda ketat → titik akar keluar dari solusi"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan bentuk siap senarai",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "urutan tetap: kanonik → faktor → titik akar → uji → baca sesuai tanda → status titik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Pertidaksamaan kuadrat lanjutan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. koefisien utama sama dapat menghilangkan suku x²",
+    "B. mengapa −x² + … merepotkan dibaca (tanda terbalik di semua rentang)",
+    "C. untuk a < 0 nilai a(x − p)² selalu ≤ 0",
+    "D. D 0 dan tanya >0 → semua nilai",
+    "E. untuk setiap butir sebutkan jenis kasus, rujukan teknik, status titik batas, dan satu pemeriksaan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Membandingkan dua fungsi kuadrat melalui selisih",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "koefisien utama sama dapat menghilangkan suku x²"
+    },
+    {
+     "huruf": "B",
+     "judul": "Koefisien negatif: positifkan lebih dulu",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengapa −x² + … merepotkan dibaca (tanda terbalik di semua rentang)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Diskriminan nol dengan koefisien negatif dan pecahan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "untuk a < 0 nilai a(x − p)² selalu ≤ 0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Diskriminan negatif: tanda konstan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "D 0 dan tanya >0 → semua nilai"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan integratif pertidaksamaan kuadrat",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "untuk setiap butir sebutkan jenis kasus, rujukan teknik, status titik batas, dan satu pemeriksaan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Pertidaksamaan pangkat-n dan analisis interval",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. titik nol tiap faktor = titik potong (generalisasi Bab 5A)",
+    "B. kanonik tetap wajib",
+    "C. memilih titik uji termudah per interval (0, lalu bulatan sederhana)",
+    "D. pangkat genap: tanda faktor sama di kiri-kanan p (positif), nol hanya di p → titik sentuh",
+    "E. langkah kanonik tetap dijalankan penuh",
+    "F. peta keputusan: kanonik → faktor (catat pangkat) → akar urut → senarai → baca"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Prinsip yang sama, rentang yang lebih banyak",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "titik nol tiap faktor = titik potong (generalisasi Bab 5A)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Urutan kerja pangkat-n",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "kanonik tetap wajib"
+    },
+    {
+     "huruf": "C",
+     "judul": "Mengisi senarai pada banyak rentang",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "memilih titik uji termudah per interval (0, lalu bulatan sederhana)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pangkat genap dan ganjil: perilaku berbeda",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "pangkat genap: tanda faktor sama di kiri-kanan p (positif), nol hanya di p → titik sentuh"
+    },
+    {
+     "huruf": "E",
+     "judul": "Bentuk sulit terfaktor: akar nyata sebagai simpulan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "langkah kanonik tetap dijalankan penuh"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif pangkat-n",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "peta keputusan: kanonik → faktor (catat pangkat) → akar urut → senarai → baca"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Pertidaksamaan pecahan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. penyebut = 0 → ungkapan tidak terdefinisi (bukan nol, bukan positif",
+    "B. aturan setara: A/B > 0 ⇔ A·B > 0 dengan syarat domain",
+    "C. titik pembilang: bernilai 0 → ikut solusi pada ≥/≤, keluar pada >/<",
+    "D. mengapa langsung ke hasil kali berbahaya pada bentuk ini (penyebut tercampur)",
+    "E. mengapa A/B ⋛ C/D tidak langsung menjadi AD ⋛ BC (penyebut bisa negatif dan tandanya tidak diketahui)",
+    "F. urutan penuh: domain → bentuk satu pecahan vs nol → aturan tanda → kumpulkan titik (pembilang + terlarang) → senarai → baca → saring → uji"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Syarat domain: penyebut tidak boleh nol",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "penyebut = 0 → ungkapan tidak terdefinisi (bukan nol, bukan positif"
+    },
+    {
+     "huruf": "B",
+     "judul": "Aturan tanda: ganti ke hasil kali",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "aturan setara: A/B > 0 ⇔ A·B > 0 dengan syarat domain"
+    },
+    {
+     "huruf": "C",
+     "judul": "Titik pembilang dan titik penyebut berbeda peran",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "titik pembilang: bernilai 0 → ikut solusi pada ≥/≤, keluar pada >/<"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk pecahan versus konstanta",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengapa langsung ke hasil kali berbahaya pada bentuk ini (penyebut tercampur)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dua pecahan dan batas warna pada pertidaksamaan pecahan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengapa A/B ⋛ C/D tidak langsung menjadi AD ⋛ BC (penyebut bisa negatif dan tandanya tidak diketahui)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif pertidaksamaan pecahan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "urutan penuh: domain → bentuk satu pecahan vs nol → aturan tanda → kumpulkan titik (pembilang + terlarang) → senarai → baca → saring → uji"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Nilai mutlak dasar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ingatkan |u| sebagai jarak nonnegatif secara singkat",
+    "B. |x| 0) → −a a (a > 0) → x a",
+    "C. memastikan sisi kanan positif lebih dulu (syarat rumus)",
+    "D. membuka ke dua kasus: x a",
+    "E. |x| = −3 → mustahil (sifat non-negatif) → tidak ada solusi",
+    "F. |x − c| = jarak x ke titik c",
+    "G. urutan keputusan: kanan ≥ 0? → bentuk (pusat nol / bergeser) → tanda (terjepit / dua ekor) → status ujung → tulis + uji"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Sifat dan makna nilai mutlak",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "ingatkan |u| sebagai jarak nonnegatif secara singkat"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dua bentuk kunci: terjepit dan dua ekor",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "|x| 0) → −a a (a > 0) → x a"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tanda lebih kecil: rentang terjepit",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "memastikan sisi kanan positif lebih dulu (syarat rumus)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tanda lebih besar: dua ekor terpisah",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "membuka ke dua kasus: x a"
+    },
+    {
+     "huruf": "E",
+     "judul": "Sisi kanan nol dan negatif: keputusan sebelum menulis",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "|x| = −3 → mustahil (sifat non-negatif) → tidak ada solusi"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pusat bergeser: |x − c| sebagai jarak ke c",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "|x − c| = jarak x ke titik c"
+    },
+    {
+     "huruf": "G",
+     "judul": "Latihan integratif nilai mutlak dasar",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "urutan keputusan: kanan ≥ 0? → bentuk (pusat nol / bergeser) → tanda (terjepit / dua ekor) → status ujung → tulis + uji"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Nilai mutlak lanjutan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. terjemahkan |x − a| ⋛ |x − b| sebagai perbandingan jarak dari a dan b",
+    "B. akar ax + b = −b/a sebagai pusat",
+    "C. definisi: |u| = u bila u ≥ 0",
+    "D. membaca struktur: lapisan luar dulu (rumus induk terhadap isi bertumpuk) → menghasilkan kasus baru berupa mutlak biasa → selesaikan masing-masing → gabungkan dengan aturan \"atau\" b",
+    "E. peta pilihan metode: dua mutlak berhadapan → jarak/kuadratkan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua nilai mutlak berhadapan: jarak dua titik",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "terjemahkan |x − a| ⋛ |x − b| sebagai perbandingan jarak dari a dan b"
+    },
+    {
+     "huruf": "B",
+     "judul": "Koefisien di dalam mutlak: akar bentuk ax + b",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "akar ax + b = −b/a sebagai pusat"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pecah definisi: jalan baku tanpa rumus",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "definisi: |u| = u bila u ≥ 0"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mutlak bertumpuk: satu lapis demi satu lapis",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "membaca struktur: lapisan luar dulu (rumus induk terhadap isi bertumpuk) → menghasilkan kasus baru berupa mutlak biasa → selesaikan masing-masing → gabungkan dengan aturan \"atau\" b"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan rangkap nilai mutlak lanjutan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "peta pilihan metode: dua mutlak berhadapan → jarak/kuadratkan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Mutlak integratif: rangkap dan situasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. mengapa langsung membuka rumus induk berbahaya (sisi kanan belum tentu positif)",
+    "B. titik belah a dan b sebagai pemotong segmen",
+    "C. \"meleset tidak lebih dari d dari nilai p\" → |x − p| ≤ d",
+    "D. perangkap: membuka rumus tanpa cek kanan",
+    "E. urutan keputusan per butir: identifikasi bentuk → pilih metode → kerjakan → irisan → daftar periksa 5 langkah → tulis + uji"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mutlak versus bentuk linear",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "mengapa langsung membuka rumus induk berbahaya (sisi kanan belum tentu positif)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Jumlah dua nilai mutlak",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "titik belah a dan b sebagai pemotong segmen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Situasi jarak dan toleransi",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "\"meleset tidak lebih dari d dari nilai p\" → |x − p| ≤ d"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perangkap yang mengumpul di akhir bagian",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "perangkap: membuka rumus tanpa cek kanan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan integratif rangkap mutlak",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "urutan keputusan per butir: identifikasi bentuk → pilih metode → kerjakan → irisan → daftar periksa 5 langkah → tulis + uji"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Perbandingan pangkat dan bentuk akar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. sifat monoton pangkat ganjil: a < b ⇔ aⁿ < bⁿ (n ganjil)",
+    "B. mengapa pangkat genap mengaburkan tanda ((−3)² = 3²)",
+    "C. mengapa (−4)² > (−5)² tidak mencerminkan −4 > −5",
+    "D. n ganjil: pemangkatan n menjaga urutan untuk semua real, tanpa syarat tanda u atau v",
+    "E. x^(1/q) terdefinisi nyata: q ganjil untuk semua x",
+    "F. peta keputusan: eksponen ganjil → terjaga"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pangkat ganjil: perbandingan terjaga",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "sifat monoton pangkat ganjil: a < b ⇔ aⁿ < bⁿ (n ganjil)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pangkat genap: tanda ikut menentukan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "mengapa pangkat genap mengaburkan tanda ((−3)² = 3²)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Mengkuadratkan dengan syarat",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "mengapa (−4)² > (−5)² tidak mencerminkan −4 > −5"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk akar: dari radikal ke pangkat",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "n ganjil: pemangkatan n menjaga urutan untuk semua real, tanpa syarat tanda u atau v"
+    },
+    {
+     "huruf": "E",
+     "judul": "Bentuk pangkat pecahan dan campuran",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "x^(1/q) terdefinisi nyata: q ganjil untuk semua x"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif pangkat dan akar",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "peta keputusan: eksponen ganjil → terjaga"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Sistem pertidaksamaan dan irisan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. sistem = kumpulan syarat yang SEMUANYa wajib terpenuhi",
+    "B. mengapa tidak mencampur langkah saat menyelesaikan (konsistensi catatan)",
+    "C. peta: anggota linear → Bab 2–3",
+    "D. irisan berantai: (S₁ ∩ S₂) ∩ S₃",
+    "E. ciri visual: dua rentang tidak pernah tumpang tindih di garis bertumpuk",
+    "F. urutan tetap: selesaikan per baris → iriskan bergiliran → tulis → uji ganda"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Irisan sebagai \"harus memenuhi dua-duanya\"",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "sistem = kumpulan syarat yang SEMUANYa wajib terpenuhi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Prosedur baku: selesaikan masing-masing, lalu iriskan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengapa tidak mencampur langkah saat menyelesaikan (konsistensi catatan)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Irisan pada bentuk campuran: linear dan mutlak",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "peta: anggota linear → Bab 2–3"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tiga syarat dan penyaringan bertahap",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "irisan berantai: (S₁ ∩ S₂) ∩ S₃"
+    },
+    {
+     "huruf": "E",
+     "judul": "Sistem hampa: ketika tidak ada yang selaras",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "ciri visual: dua rentang tidak pernah tumpang tindih di garis bertumpuk"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif sistem pertidaksamaan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "urutan tetap: selesaikan per baris → iriskan bergiliran → tulis → uji ganda"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Logika \"dan\" serta \"atau\"",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. definisi: A dan B → x harus memenuhi A dan B → irisan",
+    "B. definisi: A atau B → cukup salah satu → gabungan",
+    "C. petunjuk \"dan\": \"keduanya\", \"serentak\", \"sekaligus\", \"memenuhi semua syarat\" → irisan",
+    "D. kesalahan 1: menuliskan |x| > 5 sebagai −5 5 menjadi satu rentang tunggal yang mustahil",
+    "E. rangkaian: baca → penghubung → selesaikan anggota → satukan (∩/∪) → rapikan wujud → uji tiap segmen"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "\"Dan\" adalah irisan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "definisi: A dan B → x harus memenuhi A dan B → irisan"
+    },
+    {
+     "huruf": "B",
+     "judul": "\"Atau\" adalah gabungan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "definisi: A atau B → cukup salah satu → gabungan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Membaca penghubung dari bahasa soal",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "petunjuk \"dan\": \"keduanya\", \"serentak\", \"sekaligus\", \"memenuhi semua syarat\" → irisan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perangkap: menyambung hasil yang salah",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "kesalahan 1: menuliskan |x| > 5 sebagai −5 5 menjadi satu rentang tunggal yang mustahil"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan rangkap \"dan\"/\"atau\"",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "rangkaian: baca → penghubung → selesaikan anggota → satukan (∩/∪) → rapikan wujud → uji tiap segmen"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Menyusun sistem dari situasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. memecah kalimat menjadi dua proposisi (tiap proposisi satu pertidaksamaan)",
+    "B. mengenali alternatif: \"atau\", \"salah satu caranya\", \"setidaknya salah satu\"",
+    "C. mengenali frasa toleransi → mutlak (Bab 11C)",
+    "D. hasil rentang nyambung → satu rantai",
+    "E. rantai penuh: baca → pecah syarat → kenali penghubung → terjemahkan → selesaikan per baris → satukan (irisan/gabungan) → saring konteks → pilih wujud → uji titik ganda"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua syarat \"dan\": dari kalimat ke sistem",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "memecah kalimat menjadi dua proposisi (tiap proposisi satu pertidaksamaan)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dua alternatif \"atau\": dari kalimat ke gabungan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengenali alternatif: \"atau\", \"salah satu caranya\", \"setidaknya salah satu\""
+    },
+    {
+     "huruf": "C",
+     "judul": "Situasi campuran: mutlak dengan syarat konteks",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "mengenali frasa toleransi → mutlak (Bab 11C)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Memilih wujud jawaban akhir",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "hasil rentang nyambung → satu rantai"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan rangkap penyusunan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b"
+     ],
+     "kunci_pembeda": "rantai penuh: baca → pecah syarat → kenali penghubung → terjemahkan → selesaikan per baris → satukan (irisan/gabungan) → saring konteks → pilih wujud → uji titik ganda"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Konstruksi dan perapian rentang penyelesaian",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. rantai: −2 < x ≤ 5",
+    "B. asal titik dikecualikan (domain pecahan, syarat mutlak ketat, saringan)",
+    "C. kapan boleh disambung: bersentuhan (ujung satu = ujung lain) atau tumpang tindih",
+    "D. kapan memecah: titik dikecualikan di tengah",
+    "E. urutan pemeriksaan akhir: (1) isi benar? (2) titik larang terbuang? (3) tumpang tindih tersatukan? (4) segmen terpisah tidak disambung? (5) keempat wujud konsisten"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Empat wujud yang saling terjemah",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "rantai: −2 < x ≤ 5"
+    },
+    {
+     "huruf": "B",
+     "judul": "Titik yang dikecualikan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "asal titik dikecualikan (domain pecahan, syarat mutlak ketat, saringan)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Merapikan gabungan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "kapan boleh disambung: bersentuhan (ujung satu = ujung lain) atau tumpang tindih"
+    },
+    {
+     "huruf": "D",
+     "judul": "Memecah rentang",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "kapan memecah: titik dikecualikan di tengah"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan konstruksi rentang",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "urutan pemeriksaan akhir: (1) isi benar? (2) titik larang terbuang? (3) tumpang tindih tersatukan? (4) segmen terpisah tidak disambung? (5) keempat wujud konsisten"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Kesalahan menyeluruh lintas topik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "B. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "C. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "D. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "E. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "F. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Tanda yang tergeser di jalan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "B",
+     "judul": "Tanda pada pembagian dan pengalian",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "C",
+     "judul": "Titik batas dan status ketat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "D",
+     "judul": "Wujud jawaban yang tertukar",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "E",
+     "judul": "Konteks yang terlewat di garis akhir",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan pengecoh rangkap",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Peta batas: kapan berhenti dan ke mana melanjutkan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. ciri per bentuk: satu pangkat x maksimal (linear)",
+    "B. interval pada satu variabel",
+    "C. mutlak: rumus induk (cepat, syarat kanan ≥ 0) vs definisi dua-kasus (panjang, hampir selalu aman) → pilih rumus bila syarat jelas, definisi bila ragu",
+    "D. mengenali lapisan: pembungkus terluar (mutlak/akar/pangkat) vs isi",
+    "E. jawaban wajib dua bagian: (i) teknik dari peta Bab 18A"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Membaca bentuk: satu lembar keputusan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "ciri per bentuk: satu pangkat x maksimal (linear)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menguji apakah jawaban sesuai jenis soal",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "interval pada satu variabel"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua jalan untuk satu soal: memilih yang lebih aman",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "mutlak: rumus induk (cepat, syarat kanan ≥ 0) vs definisi dua-kasus (panjang, hampir selalu aman) → pilih rumus bila syarat jelas, definisi bila ragu"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk campuran: urutan membongkar lapisan",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "mengenali lapisan: pembungkus terluar (mutlak/akar/pangkat) vs isi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan memetakan teknik",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "jawaban wajib dua bagian: (i) teknik dari peta Bab 18A"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Daftar periksa dan penutup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "88e77301e864a5a201a97e7e29f0dc9b",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. linear: kanonik? tanda bagi koefisien? status ketat?",
+    "B. 8 langkah: (1) pertanyaan aslinya ditanyakan apa (tanda mana? rentang/diskrit?)",
+    "C. alur: baca → petakan (Bab 18A) → terjemahkan → selesaikan per baris dengan kartu bentuk (Bab 19A) → iris/gabung → saring konteks → 8 langkah universal (Bab 19B) → tulis empat wujud",
+    "D. prasyarat: Buku 02 (pangkat/akar), Buku 03 (persamaan, faktorisasi, diskriminan)",
+    "E. lintasan: (1–4) dasar–linear–berpecahan–situasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Daftar periksa per-bentuk",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "linear: kanonik? tanda bagi koefisien? status ketat?"
+    },
+    {
+     "huruf": "B",
+     "judul": "Daftar periksa universal",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "8 langkah: (1) pertanyaan aslinya ditanyakan apa (tanda mana? rentang/diskrit?)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Satu alur penuh dari kalimat sampai empat wujud",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "alur: baca → petakan (Bab 18A) → terjemahkan → selesaikan per baris dengan kartu bentuk (Bab 19A) → iris/gabung → saring konteks → 8 langkah universal (Bab 19B) → tulis empat wujud"
+    },
+    {
+     "huruf": "D",
+     "judul": "Peta hubungan ke buku lain",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "prasyarat: Buku 02 (pangkat/akar), Buku 03 (persamaan, faktorisasi, diskriminan)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Rangkuman perjalanan dan langkah penutup",
+     "sumber": [
+      "88e77301e864a5a201a97e7e29f0dc9b",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "lintasan: (1–4) dasar–linear–berpecahan–situasi"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

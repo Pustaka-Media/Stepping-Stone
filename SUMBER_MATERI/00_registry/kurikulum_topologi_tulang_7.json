@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Topologi",
+ "rumpun": {
+  "07. Permukaan, Bidang, dan Homologi": {
+   "buku": [
+    "Permukaan Terkompak: Presentasi Poligonal dan Klasifikasi",
+    "Teorema Jordan, Invarian Domain, dan Angka Lilit",
+    "Homologi Singular dan Simplicial: Konsep dan Sifat",
+    "Barisan Tepat, Eksisi, dan Deret Mayer-Vietoris",
+    "Homologi Sel, Karakteristik Euler, dan Derajat"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan permukaan",
+      [
+       "ruang yang di sekitar tiap titik mirip cakram",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa model",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "contoh permukaan",
+      [
+       "bola",
+       "torus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "permukaan dengan batas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa model"
+      ]
+     ],
+     [
+      "karakteristik Euler permukaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa model",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "jumlahan terhubung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "orientabilitas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa model"
+      ]
+     ],
+     [
+      "contoh permukaan tak terorientasi",
+      [
+       "pita Mobius",
+       "botol Klein",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan memeriksa model",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "pernyataan teorema klasifikasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "mengenali permukaan dari model poligon",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa model"
+      ]
+     ],
+     [
+      "menghitung genus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa model",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "tabel permukaan dan invariannya",
+      [
+       "kolom permukaan",
+       "kolom genus, orientabilitas, Euler",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "kesalahan umum klasifikasi",
+      [
+       "mencampur genus dan jumlah lubang pada gambar",
+       "salah menjumlah terhubung",
+       "mengabaikan orientabilitas",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan model poligon",
+      [
+       "soal empat sisi",
+       "soal enam sisi",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa model",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "latihan jumlahan terhubung",
+      [
+       "soal dua torus",
+       "soal torus dan bidang projektif",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "soal cerita mengenali permukaan dari keterangan",
+      [
+       "membaca data",
+       "menyusun model",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir genus dari ciri",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa model",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "klasifikasi dan pemodelan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa klasifikasi"
+      ]
+     ],
+     [
+      "kajian kasus model poligon segi delapan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kurva tertutup sederhana",
+      [
+       "lingkaran yang tidak memotong diri",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa pemisahan",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "teorema kurva Jordan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "bagian dalam dan luar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pemisahan"
+      ]
+     ],
+     [
+      "tafsiran teorema pada bidang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pemisahan",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "invarian domain",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "tafsiran invarian domain",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pemisahan"
+      ]
+     ],
+     [
+      "angka lilit kurva terhadap titik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pemisahan",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "menghitung angka lilit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "sifat angka lilit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pemisahan"
+      ]
+     ],
+     [
+      "pemakaian angka lilit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pemisahan",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "tabel kurva dan lilitan",
+      [
+       "kolom kurva",
+       "kolom angka lilit",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "kesalahan umum kurva Jordan",
+      [
+       "menganggap setiap kurva tertutup sederhana",
+       "salah menentukan sisi dalam",
+       "mengabaikan arah lintasan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan pemisahan bidang",
+      [
+       "soal lingkaran",
+       "soal elips",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa pemisahan",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "latihan angka lilit",
+      [
+       "soal satu lilitan",
+       "soal lilitan berlawanan arah",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "soal cerita memutuskan titik di dalam",
+      [
+       "membaca data",
+       "menghitung lilitan",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir angka lilit dari gambar",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pemisahan",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "kurva dan pemisahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa lilitan"
+      ]
+     ],
+     [
+      "kajian kasus kurva bersimpul ganda",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan homologi",
+      [
+       "menghitung lubang dengan alat aljabar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun rantai",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "simpleks dan rantai",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "operator batas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rantai"
+      ]
+     ],
+     [
+      "sifat batas berbatas nol",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rantai",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "membentuk grup homologi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "homologi ruang titik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rantai"
+      ]
+     ],
+     [
+      "homologi lingkaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rantai",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "homologi bola",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "homologi simplicial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rantai"
+      ]
+     ],
+     [
+      "kesetaraan dengan homologi singular",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rantai",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "tabel ruang dan grup homologinya",
+      [
+       "kolom ruang",
+       "kolom H0, H1, H2",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "kesalahan umum homologi",
+      [
+       "lupa memeriksa batas berbatas nol",
+       "mencampur rantai dan siklus",
+       "salah menentukan peringkat",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan operator batas",
+      [
+       "soal satu simpleks",
+       "soal dua simpleks",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun rantai",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "latihan menghitung homologi",
+      [
+       "soal lingkaran",
+       "soal torus",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "soal cerita menghitung lubang",
+      [
+       "membaca data",
+       "menyusun rantai",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak lubang",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rantai",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "homologi dan grup pokok",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa batas"
+      ]
+     ],
+     [
+      "kajian kasus homologi torus via model poligon",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan barisan tepat",
+      [
+       "gambar suatu peta sama dengan inti peta berikutnya",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun barisan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "barisan tepat pendek",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "barisan tepat pasangan ruang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun barisan"
+      ]
+     ],
+     [
+      "memakai barisan tepat untuk menghitung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun barisan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "gagasan eksisi",
+      [
+       "memotong bagian yang tidak penting",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "menerapkan eksisi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun barisan"
+      ]
+     ],
+     [
+      "gagasan barisan Mayer-Vietoris",
+      [
+       "menutup ruang dengan dua bagian",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun barisan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "menerapkan Mayer-Vietoris",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "menghitung homologi gabungan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun barisan"
+      ]
+     ],
+     [
+      "tafsiran hasil bagi ruang rumit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun barisan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "tabel alat dan kegunaannya",
+      [
+       "kolom alat",
+       "kolom kegunaan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "kesalahan umum barisan tepat",
+      [
+       "salah arah peta penghubung",
+       "lupa memeriksa syarat eksisi",
+       "menyimpulkan dari barisan tanpa menghitung",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan barisan tepat",
+      [
+       "soal pasangan cakram",
+       "soal pasangan bola",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun barisan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "latihan Mayer-Vietoris",
+      [
+       "soal dua cakram beririsan",
+       "soal dua torus beririsan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "soal cerita menghitung lewat potongan",
+      [
+       "membaca data",
+       "memotong ruang",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir hasil sebelum menghitung",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun barisan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "alat aljabar dan intuisi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "kajian kasus homologi bidang berlubang dua",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan homologi sel",
+      [
+       "menghitung lewat susunan sel",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung sel",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "struktur sel pada bola dan lingkaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "menghitung homologi dari banyak sel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sel"
+      ]
+     ],
+     [
+      "karakteristik Euler dari banyak sel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sel",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "hubungan Euler dan homologi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "contoh Euler pada bangun ruang",
+      [
+       "kubus",
+       "tetrahedron",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "gagasan derajat pemetaan",
+      [
+       "berapa kali satu ruang membungkus yang lain",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung sel",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "menghitung derajat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "sifat derajat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sel"
+      ]
+     ],
+     [
+      "pemakaian derajat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sel",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "tabel bangun dan Euler",
+      [
+       "kolom bangun",
+       "kolom titik, sisi, sisi bidang, Euler",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "kesalahan umum homologi sel",
+      [
+       "salah menyusun peta batas",
+       "lupa memeriksa syarat penempelan",
+       "salah menghitung derajat",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan banyak sel",
+      [
+       "soal lingkaran",
+       "soal bola",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung sel",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "latihan Euler",
+      [
+       "soal kubus",
+       "soal oktahedron",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "soal cerita memeriksa rumus bangun ruang",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir Euler sebelum menghitung",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sel",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "Euler dan pemodelan bangun",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa derajat"
+      ]
+     ],
+     [
+      "kajian kasus derajat peta lingkaran",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "presentasi poligonal permukaan, jumlah-hubung, orientabilitas, dan teorema klasifikasi permukaan kompak; rumus Euler pada poliedron elementer menjadi milik cabang Geometri Buku 16, dan ukuran kelengkungan permukaan menjadi milik cabang Geometri Buku 22.",
+    "pemisahan kurva sederhana-tertutup di bidang, invarian domain, dan angka lilit sebagai bilangan bulat topologis; graf planar beserta teorema Kuratowski menjadi milik cabang Matematika Diskrit Buku 22, dan formula integral Cauchy menjadi milik cabang Aljabar Buku 10.",
+    "siklus, batas, homologi singular dan simplicial, sifat homotopi-invarian, serta deret tepat pasangan; homologi atas modul seperti Tor dan Ext menjadi milik cabang Aljabar Buku 26, dan alat deret tepat serta eksisi lanjutan menjadi milik Buku 32.",
+    "rangkaian deret tepat, teorema eksisi, dan deret Mayer-Vietoris beserta perhitungannya; homologi sel beserta karakteristik Euler menjadi milik Buku 33, dan teori koherensi tingkat lanjut menjadi milik jenjang lanjut.",
+    "homologi kompleks sel, perhitungan karakteristik Euler, derajat pemetaan, serta teorema titik tetap Lefschetz; kompleks simplicial serta triangulasi menjadi milik Buku 35, dan rumus Euler pada poliedron elementer menjadi milik cabang Geometri Buku 16."
+   ]
+  }
+ }
+}

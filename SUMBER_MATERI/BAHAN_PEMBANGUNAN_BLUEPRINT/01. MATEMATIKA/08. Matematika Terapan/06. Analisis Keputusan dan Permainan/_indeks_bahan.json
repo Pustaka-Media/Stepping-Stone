@@ -1,0 +1,63 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "01. MATEMATIKA",
+ "nomor_cabang_dalam_bidang": 8,
+ "nomor_cabang_global": 8,
+ "cabang": "Matematika Terapan",
+ "cabang_bernomor": "08. Matematika Terapan",
+ "rumpun": "06. Analisis Keputusan dan Permainan",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Matematika Terapan/06. Analisis Keputusan dan Permainan",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/08. Matematika Terapan/06. Analisis Keputusan dan Permainan",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 4,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 4
+ },
+ "buku": [
+  {
+   "nomor_buku": 37,
+   "nama_blueprint": "Blueprint Buku 37.md",
+   "nama_berkas_bahan": "Blueprint Buku 37.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 38,
+   "nama_blueprint": "Blueprint Buku 38.md",
+   "nama_berkas_bahan": "Blueprint Buku 38.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 39,
+   "nama_blueprint": "Blueprint Buku 39.md",
+   "nama_berkas_bahan": "Blueprint Buku 39.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 40,
+   "nama_blueprint": "Blueprint Buku 40.md",
+   "nama_berkas_bahan": "Blueprint Buku 40.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

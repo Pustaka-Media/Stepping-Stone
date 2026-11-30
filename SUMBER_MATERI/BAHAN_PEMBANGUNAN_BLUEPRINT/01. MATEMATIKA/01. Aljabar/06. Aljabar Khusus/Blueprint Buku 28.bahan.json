@@ -1,0 +1,1471 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/06. Aljabar Khusus/Blueprint Buku 28.md",
+  "judul": "Semigrup dan Monoid: Struktur Satu Operasi Tanpa Invers",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "06. Aljabar Khusus",
+  "jumlah_bab": 18,
+  "jumlah_subbab": 95,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "314fe5f23010b78cbfca5162f001410c",
+   "judul": "Clifford (Geometric) Algebras",
+   "tahun": 1996,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4612-4104-1",
+   "doi": "10.1007/978-1-4612-4104-1",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "9fe631f0b6c6b97f3403db6b7edb3027",
+   "judul": "Quadratic Algebras, Clifford Algebras, and Arithmetic Witt Groups",
+   "tahun": 1994,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4684-6311-8",
+   "doi": "10.1007/978-1-4684-6311-8",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "210ad62545bd5041fa75dc4936d3377c",
+   "judul": "Quaternion Algebras",
+   "tahun": 2021,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-030-56694-4",
+   "doi": "10.1007/978-3-030-56694-4",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T4",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Aksioma semigrup dan contoh tanpa invers",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Domain operasi",
+    "B. • Dua pengelompokan",
+    "C. • Pembacaan tabel",
+    "D. • Hukum x²=x",
+    "E. • Penambahan aksioma"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Operasi total pada satu himpunan",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Domain operasi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Asosiativitas tanpa komutativitas",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Dua pengelompokan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tabel perkalian dan sertifikat kegagalan",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Pembacaan tabel"
+    },
+    {
+     "huruf": "D",
+     "judul": "Band idempoten paling sederhana",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Hukum x²=x"
+    },
+    {
+     "huruf": "E",
+     "judul": "Hierarki semigrup, monoid, dan grup",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Penambahan aksioma"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Identitas, nol penyerap, dan penambahan satu",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9fe631f0b6c6b97f3403db6b7edb3027",
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Identitas kiri",
+    "B. • Penyerap dua sisi",
+    "C. • Gabungan terpisah",
+    "D. • Peta f:S→M",
+    "E. • S sudah monoid"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Keunikan identitas dua sisi",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Identitas kiri"
+    },
+    {
+     "huruf": "B",
+     "judul": "Nol penyerap bukan identitas",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Penyerap dua sisi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Unitisasi paksa dengan simbol baru",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Gabungan terpisah"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perluasan peta dari unitisasi",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Peta f:S→M"
+    },
+    {
+     "huruf": "E",
+     "judul": "Konvensi S¹ untuk kelipatan",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• S sudah monoid"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Pangkat dan subsemigrup monogenik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Rekursi pangkat",
+    "B. • Nilai a⁰",
+    "C. • Seluruh pangkat",
+    "D. • Peta n↦aⁿ",
+    "E. • Kesamaan aⁱ=aʲ",
+    "F. • Kasus ab=ba"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pangkat positif tanpa identitas",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Rekursi pangkat"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pangkat nol dan empty product",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Nilai a⁰"
+    },
+    {
+     "huruf": "C",
+     "judul": "Subsemigrup yang dibangkitkan satu elemen",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Seluruh pangkat"
+    },
+    {
+     "huruf": "D",
+     "judul": "Evaluasi eksponen sebagai homomorfisme",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Peta n↦aⁿ"
+    },
+    {
+     "huruf": "E",
+     "judul": "Relasi pangkat yang merambat",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Kesamaan aⁱ=aʲ"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pangkat produk yang tidak komutatif",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Kasus ab=ba"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Pembatalan, invers sepihak, dan unit",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Peta translasi kiri",
+    "B. • Penambahan N0",
+    "C. • Persamaan ba=1",
+    "D. • Himpunan U(M)",
+    "E. • Injeksi translasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pembatalan kiri dan kanan",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Peta translasi kiri"
+    },
+    {
+     "huruf": "B",
+     "judul": "Monoid cancellative yang bukan grup",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Penambahan N0"
+    },
+    {
+     "huruf": "C",
+     "judul": "Invers kiri dan kanan yang bertemu",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Persamaan ba=1"
+    },
+    {
+     "huruf": "D",
+     "judul": "Unit membentuk bagian grup dalam monoid",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Himpunan U(M)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Monoid hingga cancellative adalah grup",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Injeksi translasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Substruktur dan pembangkitan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Ketertutupan produk",
+    "B. • Irisan keluarga",
+    "C. • Produk nonkosong",
+    "D. • Himpunan awal",
+    "E. • Penghapusan generator"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Subsemigrup dan submonoid",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Ketertutupan produk"
+    },
+    {
+     "huruf": "B",
+     "judul": "Irisan dengan syarat nonkosong",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Irisan keluarga"
+    },
+    {
+     "huruf": "C",
+     "judul": "Produk hingga sebagai pembangkit",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Produk nonkosong"
+    },
+    {
+     "huruf": "D",
+     "judul": "Closure hingga dan bukti berhenti",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Himpunan awal"
+    },
+    {
+     "huruf": "E",
+     "judul": "Generator berlebih dan generator perlu",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Penghapusan generator"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Homomorfisme dan kernel sebagai relasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Domain dan kodomain",
+    "B. • Syarat f(1)=1",
+    "C. • Citra nonkosong",
+    "D. • Urutan g∘f",
+    "E. • Pasangan bernilai sama",
+    "F. • Injektif dan surjektif"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Peta semigrup yang menjaga produk",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Domain dan kodomain"
+    },
+    {
+     "huruf": "B",
+     "judul": "Peta monoid harus menjaga satu",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Syarat f(1)=1"
+    },
+    {
+     "huruf": "C",
+     "judul": "Citra dan preimage substruktur",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Citra nonkosong"
+    },
+    {
+     "huruf": "D",
+     "judul": "Komposisi dan peta identitas",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Urutan g∘f"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kernel relasi bukan fiber identitas",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Pasangan bernilai sama"
+    },
+    {
+     "huruf": "F",
+     "judul": "Isomorfisme dan invers peta",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Injektif dan surjektif"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Produk langsung dan semigrup lawan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pasangan terurut",
+    "B. • Dua proyeksi",
+    "C. • Diagonal Δ",
+    "D. • Produk x⋆y=yx",
+    "E. • Rumus f(xy)=f(y)f(x)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Perkalian pada produk langsung",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Pasangan terurut"
+    },
+    {
+     "huruf": "B",
+     "judul": "Proyeksi dan universal property produk",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Dua proyeksi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Diagonal dan preservasi sifat",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Diagonal Δ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Operasi lawan membalik faktor",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Produk x⋆y=yx"
+    },
+    {
+     "huruf": "E",
+     "judul": "Antihomomorfisme sebagai peta ke lawan",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Rumus f(xy)=f(y)f(x)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Kongruensi dua sisi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Refleksif simetris transitif",
+    "B. • Pasangan aρa′",
+    "C. • Operasi terpotong",
+    "D. • Equality dalam target",
+    "E. • Produk memilih kiri",
+    "F. • Relasi f(a)σf(b)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ekuivalensi dan kompatibilitas dua sisi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Refleksif simetris transitif"
+    },
+    {
+     "huruf": "B",
+     "judul": "Bentuk kompatibilitas serentak",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Pasangan aρa′"
+    },
+    {
+     "huruf": "C",
+     "judul": "Partisi yang gagal menjadi kongruensi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Operasi terpotong"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kernel homomorfisme sebagai kongruensi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Equality dalam target"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kongruensi pada left-zero",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Produk memilih kiri"
+    },
+    {
+     "huruf": "F",
+     "judul": "Tarikan balik kongruensi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Relasi f(a)σf(b)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Quotient, faktorisasi, dan isomorfisme pertama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kelas [a]",
+    "B. • Proyeksi q",
+    "C. • Syarat ρ⊆kerrel f",
+    "D. • Peta kelas ke citra",
+    "E. • Hukum turun"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Perkalian kelas yang bebas wakil",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Kelas [a]"
+    },
+    {
+     "huruf": "B",
+     "judul": "Proyeksi quotient dan identitas",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Proyeksi q"
+    },
+    {
+     "huruf": "C",
+     "judul": "Peta turun melalui quotient",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Syarat ρ⊆kerrel f"
+    },
+    {
+     "huruf": "D",
+     "judul": "Isomorfisme pertama menuju citra",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Peta kelas ke citra"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kapan quotient menjadi komutatif",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Hukum turun"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Irisan dan kongruensi terbangkit",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027",
+    "210ad62545bd5041fa75dc4936d3377c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Relasi diagonal",
+    "B. • Pasangan yang diwajibkan",
+    "C. • Union pasangan",
+    "D. • Penggantian xuy↔xvy",
+    "E. • Tarikan balik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Irisan kongruensi dan dua ekstrem",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Relasi diagonal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kongruensi terkecil memuat pasangan",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Pasangan yang diwajibkan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Join bukan sekadar union",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Union pasangan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rantai langkah dalam konteks dua sisi",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Penggantian xuy↔xvy"
+    },
+    {
+     "huruf": "E",
+     "judul": "Korespondensi melalui proyeksi surjektif",
+     "sumber": [
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c"
+     ],
+     "kunci_pembeda": "• Tarikan balik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Ideal semigrup dan quotient Rees",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "9fe631f0b6c6b97f3403db6b7edb3027",
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Penyerapan kiri",
+    "B. • Ideal kiri S¹a",
+    "C. • Satu blok I",
+    "D. • Kelas nol I",
+    "E. • Preimage nonkosong"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ideal kiri, kanan, dan dua sisi",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Penyerapan kiri"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ideal utama dan kelipatan dengan satu",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Ideal kiri S¹a"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kongruensi Rees dari ideal",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Satu blok I"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perkalian dalam quotient Rees",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Kelas nol I"
+    },
+    {
+     "huruf": "E",
+     "judul": "Preimage ideal dan citra dengan surjeksi",
+     "sumber": [
+      "9fe631f0b6c6b97f3403db6b7edb3027",
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c"
+     ],
+     "kunci_pembeda": "• Preimage nonkosong"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Konstruksi bebas melalui produk hingga terurut",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Tuple hingga",
+    "B. • Fungsi panjang",
+    "C. • Penetapan α:A→M",
+    "D. • Syarat Eα∘ι=α",
+    "E. • Tuple nonkosong"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Monoid bebas dari tuple generator",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Tuple hingga"
+    },
+    {
+     "huruf": "B",
+     "judul": "Panjang dan pembatalan tuple",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Fungsi panjang"
+    },
+    {
+     "huruf": "C",
+     "judul": "Evaluasi tuple ke monoid",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Penetapan α:A→M"
+    },
+    {
+     "huruf": "D",
+     "judul": "Keunikan evaluasi dan universal property",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Syarat Eα∘ι=α"
+    },
+    {
+     "huruf": "E",
+     "judul": "Semigrup bebas dan kasus generator kosong",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Tuple nonkosong"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Presentasi monoid dan relasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Generator A",
+    "B. • Penetapan generator",
+    "C. • Reduksi pangkat positif",
+    "D. • Reduksi n↦n−2",
+    "E. • Pertukaran adjacent",
+    "F. • Rantai relasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pasangan relasi pada monoid bebas",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Generator A"
+    },
+    {
+     "huruf": "B",
+     "judul": "Peta dari presentasi melalui solusi relasi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Penetapan generator"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dua normal form untuk a²=a",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Reduksi pangkat positif"
+    },
+    {
+     "huruf": "D",
+     "judul": "Presentasi a³=a dan praperiode",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Reduksi n↦n−2"
+    },
+    {
+     "huruf": "E",
+     "judul": "Dua generator komutatif bebas",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Pertukaran adjacent"
+    },
+    {
+     "huruf": "F",
+     "judul": "Sertifikat kesamaan dan batas metode",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Rantai relasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Monoid transformasi dan representasi reguler",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Semua fungsi X→X",
+    "B. • Bijektivitas fungsi",
+    "C. • Peta Lₐ(x)=ax",
+    "D. • Domain S¹",
+    "E. • Translasi pada right-zero"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Komposisi semua transformasi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Semua fungsi X→X"
+    },
+    {
+     "huruf": "B",
+     "judul": "Unit dan konstanta dalam T(X)",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Bijektivitas fungsi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Translasi kiri sebagai representasi reguler",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Peta Lₐ(x)=ax"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pembenaman semigrup melalui S¹",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Domain S¹"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kernel dan image contoh transformasi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Translasi pada right-zero"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Semigrup hingga dan ekor pangkat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Banyaknya elemen",
+    "B. • Indeks m",
+    "C. • Pilih k≥m",
+    "D. • Larangan sebelum ekor",
+    "E. • Himpunan C ekor"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pengulangan pangkat dari finiteness",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Banyaknya elemen"
+    },
+    {
+     "huruf": "B",
+     "judul": "Indeks dan periode minimal",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Indeks m"
+    },
+    {
+     "huruf": "C",
+     "judul": "Idempoten dari kelipatan periode",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Pilih k≥m"
+    },
+    {
+     "huruf": "D",
+     "judul": "Keunikan idempoten dalam pangkat satu elemen",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Larangan sebelum ekor"
+    },
+    {
+     "huruf": "E",
+     "judul": "Siklus ekor sebagai grup lokal",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Himpunan C ekor"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Relasi Green melalui ideal utama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • S¹a⊆S¹b",
+    "B. • Equality ideal kiri",
+    "C. • Ideal dua sisi",
+    "D. • Ideal utama eksplisit",
+    "E. • Produk (i,j)(k,l)=(i,l)",
+    "F. • Ideal pada Sᵒᵖ"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Preorder kelipatan kiri dan kanan",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• S¹a⊆S¹b"
+    },
+    {
+     "huruf": "B",
+     "judul": "Relasi L dan R serta witness dua arah",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Equality ideal kiri"
+    },
+    {
+     "huruf": "C",
+     "judul": "Relasi J dan irisan H",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Ideal dua sisi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Relasi Green pada monoid terpotong",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Ideal utama eksplisit"
+    },
+    {
+     "huruf": "E",
+     "judul": "Relasi Green pada rectangular band",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Produk (i,j)(k,l)=(i,l)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Transfer kiri-kanan melalui semigrup lawan",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Ideal pada Sᵒᵖ"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Band, semilattice, dan urutan intrinsik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Semua elemen idempoten",
+    "B. • Refleksif idempoten",
+    "C. • Asosiativitas koordinat",
+    "D. • Pelestarian meet",
+    "E. • Identitas polinomial"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Band komutatif sebagai semilattice",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Semua elemen idempoten"
+    },
+    {
+     "huruf": "B",
+     "judul": "Urutan x≤y iff xy=x",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Refleksif idempoten"
+    },
+    {
+     "huruf": "C",
+     "judul": "Rectangular band sebagai counterexample terstruktur",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Asosiativitas koordinat"
+    },
+    {
+     "huruf": "D",
+     "judul": "Homomorfisme semilattice menjaga meet",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Pelestarian meet"
+    },
+    {
+     "huruf": "E",
+     "judul": "Quotient band dan semilattice",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Identitas polinomial"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Sintesis struktur satu operasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "210ad62545bd5041fa75dc4936d3377c",
+    "314fe5f23010b78cbfca5162f001410c",
+    "9fe631f0b6c6b97f3403db6b7edb3027"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Asosiativitas min",
+    "B. • Generator sebagai konstanta",
+    "C. • Cancellative tak hingga",
+    "D. • Mod6 lalu mod3",
+    "E. • Struktur tanpa invers"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dossier monoid penjumlahan terpotong",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Asosiativitas min"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dossier presentasi ke transformasi",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Generator sebagai konstanta"
+    },
+    {
+     "huruf": "C",
+     "judul": "Counterexample untuk penghapusan hipotesis",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Cancellative tak hingga"
+    },
+    {
+     "huruf": "D",
+     "judul": "Uji diagram quotient dua tahap",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Mod6 lalu mod3"
+    },
+    {
+     "huruf": "E",
+     "judul": "Peta batas cakupan dan kesiapan lanjut",
+     "sumber": [
+      "210ad62545bd5041fa75dc4936d3377c",
+      "314fe5f23010b78cbfca5162f001410c",
+      "9fe631f0b6c6b97f3403db6b7edb3027"
+     ],
+     "kunci_pembeda": "• Struktur tanpa invers"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 18
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

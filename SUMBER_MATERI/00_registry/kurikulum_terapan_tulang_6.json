@@ -1,0 +1,776 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Matematika Terapan",
+ "rumpun": {
+  "06. Analisis Keputusan dan Permainan": {
+   "buku": [
+    "Kerangka Keputusan dan Kriteria Risiko",
+    "Pohon Keputusan dan Nilai Harap Keputusan",
+    "Teori Permainan: Konsep Strategi dan Nilai Permainan",
+    "Strategi Campuran: Maximin dan Minimax"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan keputusan dalam ketakpastian",
+      [
+       "pilihan dan keadaan tak pasti",
+       "contoh membuka cabang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel keputusan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "unsur tabel keputusan",
+      [
+       "alternatif",
+       "keadaan",
+       "hasil bayaran",
+       "contoh kasus",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "aturan maksimin",
+      [
+       "memilih yang terburuk paling ringan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "aturan maksimaks",
+      [
+       "memilih hasil terbaik paling tinggi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel keputusan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "aturan Hurwicz",
+      [
+       "menimbang optimis dan pesimis",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "aturan penyesalan minimaks",
+      [
+       "menyusun tabel penyesalan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "aturan Laplace",
+      [
+       "menganggap keadaan sama mungkin",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel keputusan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "membandingkan kelima aturan",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "peluang keadaan dan nilai harapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel keputusan"
+      ]
+     ],
+     [
+      "keputusan dengan peluang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel keputusan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "sikap terhadap risiko",
+      [
+       "menolak risiko",
+       "netral",
+       "menyukai risiko",
+       "contoh kasus",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "nilai setara pasti",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel keputusan"
+      ]
+     ],
+     [
+      "tabel keputusan lengkap",
+      [
+       "kolom alternatif",
+       "kolom hasil tiap keadaan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menyusun tabel keputusan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "kesalahan umum analisis keputusan",
+      [
+       "lupa satu keadaan",
+       "salah menafsirkan hasil",
+       "mencampur aturan",
+       "cara memperbaiki",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "latihan aturan tanpa peluang",
+      [
+       "soal maksimin",
+       "soal minimaks penyesalan",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan aturan dengan peluang",
+      [
+       "soal nilai harapan",
+       "soal nilai setara pasti",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun tabel keputusan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "soal cerita memilih pemasok",
+      [
+       "membaca data",
+       "menyusun tabel",
+       "menerapkan aturan",
+       "menyimpulkan",
+       "memeriksa kriteria"
+      ]
+     ],
+     [
+      "kajian kasus pembukaan gerai baru",
+      [
+       "membaca data",
+       "menganalisis",
+       "memutuskan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan pohon keputusan",
+      [
+       "keputusan berurutan",
+       "contoh dua tahap",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggambar pohon",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "simbol pada pohon",
+      [
+       "simpul keputusan",
+       "simpul peluang",
+       "daun hasil",
+       "contoh kasus",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "menghitung nilai harap simpul peluang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggambar pohon"
+      ]
+     ],
+     [
+      "menelusuri balik pohon",
+      [
+       "dari daun ke akar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggambar pohon",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "memilih cabang terbaik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "pohon tiga tahap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggambar pohon"
+      ]
+     ],
+     [
+      "nilai informasi tambahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggambar pohon",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "nilai informasi sempurna",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "memutuskan membeli informasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggambar pohon"
+      ]
+     ],
+     [
+      "peluang hasil survei",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggambar pohon",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "pohon dengan keputusan menunggu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "tabel hasil dan peluang",
+      [
+       "kolom cabang",
+       "kolom peluang dan hasil",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum pohon keputusan",
+      [
+       "salah menempatkan simpul",
+       "lupa peluang bersyarat",
+       "salah menjumlah peluang",
+       "cara memperbaiki",
+       "latihan menggambar pohon",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "latihan pohon dua tahap",
+      [
+       "soal produksi",
+       "soal pemasaran",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "latihan nilai informasi",
+      [
+       "soal survei",
+       "soal uji mutu",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita peluncuran produk",
+      [
+       "membaca data",
+       "menggambar pohon",
+       "menghitung",
+       "menyimpulkan",
+       "latihan menggambar pohon",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "menaksir manfaat informasi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai harap"
+      ]
+     ],
+     [
+      "kajian kasus perluasan pabrik bertahap",
+      [
+       "membaca data",
+       "menggambar pohon",
+       "memutuskan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan permainan",
+      [
+       "dua pihak berkepentingan berlawanan",
+       "contoh dua penjual",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks bayaran",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "unsur permainan",
+      [
+       "pemain",
+       "strategi",
+       "bayaran",
+       "contoh kasus",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "matriks bayaran",
+      [
+       "baris pemain pertama",
+       "kolom pemain kedua",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "permainan nol-jumlah",
+      [
+       "menang satu kalah satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks bayaran",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "strategi murni",
+      [
+       "satu pilihan tetap",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "mencari titik pelana",
+      [
+       "nilai terkecil baris",
+       "nilai terbesar kolom",
+       "contoh kasus",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "nilai permainan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks bayaran",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "dominasi strategi",
+      [
+       "membuang baris kalah",
+       "membuang kolom kalah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "menyederhanakan matriks",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks bayaran"
+      ]
+     ],
+     [
+      "permainan tanpa titik pelana",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks bayaran",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "tabel dominasi",
+      [
+       "kolom strategi",
+       "kolom perbandingan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "kesalahan umum teori permainan",
+      [
+       "tertukar baris dan kolom",
+       "salah mencari pelana",
+       "tidak memeriksa dominasi",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan matriks kecil",
+      [
+       "soal dua kali dua",
+       "soal tiga kali tiga",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun matriks bayaran",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "latihan dominasi",
+      [
+       "soal baris terdominasi",
+       "soal kolom terdominasi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "soal cerita persaingan harga",
+      [
+       "membaca data",
+       "menyusun matriks",
+       "mencari pelana",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir nilai permainan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks bayaran",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "permainan dan strategi bisnis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik pelana"
+      ]
+     ],
+     [
+      "kajian kasus dua operator angkutan",
+      [
+       "membaca data",
+       "menyusun matriks",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan strategi campuran",
+      [
+       "memilih acak dengan peluang",
+       "contoh permainan tanpa pelana",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun peluang strategi",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "peluang strategi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "penyelesaian dua kali dua",
+      [
+       "rumus peluang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "memeriksa hasil penyelesaian",
+      [
+       "peluang tak negatif",
+       "jumlah peluang satu",
+       "contoh kasus",
+       "menyimpulkan",
+       "latihan menyusun peluang strategi",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "nilai permainan campuran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "penyelesaian tiga kali tiga dengan dominasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peluang strategi"
+      ]
+     ],
+     [
+      "penyelesaian tiga kali tiga dengan program linear",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peluang strategi",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "prinsip maximin",
+      [
+       "memaksimalkan hasil terburuk",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "prinsip minimax",
+      [
+       "meminimalkan kerugian terburuk",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesetaraan nilai maximin dan minimax",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun peluang strategi",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "grafik penyelesaian dua kali dua",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "tabel peluang campuran",
+      [
+       "kolom strategi",
+       "kolom peluang",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum strategi campuran",
+      [
+       "lupa memeriksa titik pelana",
+       "salah tanda bayaran",
+       "peluang tidak berjumlah satu",
+       "cara memperbaiki",
+       "latihan menyusun peluang strategi",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "latihan dua kali dua",
+      [
+       "soal tanpa pelana",
+       "soal dengan pelana",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "latihan tiga kali tiga",
+      [
+       "soal dengan dominasi",
+       "soal tanpa dominasi",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita strategi iklan",
+      [
+       "membaca data",
+       "menyusun matriks",
+       "mencari campuran",
+       "menyimpulkan",
+       "latihan menyusun peluang strategi",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "menaksir nilai permainan campuran",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilai permainan"
+      ]
+     ],
+     [
+      "kajian kasus penetapan diskon dua ritel",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "memutuskan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "Buku 37 kerangka keputusan dan kriteria risiko di bawah ketidakpastian; posterior bayes menjadi milik cabang Statistika Buku 28–32, pohon keputusan beserta nilainya menjadi milik Buku 38.",
+    "Buku 38 pohon keputusan, nilai harap, dan keputusan berurutan; kriteria risiko umum menjadi milik Buku 37, teori peluang beserta nilai harapnya menjadi milik cabang Probabilitas.",
+    "Buku 39 konsep strategi, matriks bayaran, dan nilai permainan dua orang nol-sum; strategi campuran beserta prinsip maximin-minimax menjadi milik Buku 40, pohon keputusan menjadi milik Buku 38.",
+    "Buku 40 strategi campuran beserta prinsip maximin-minimax dan solusi matriks sederhana; konsep dasar permainan menjadi milik Buku 39, keputusan di bawah risiko menjadi milik Buku 37."
+   ]
+  }
+ }
+}

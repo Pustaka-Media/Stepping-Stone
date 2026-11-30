@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Topologi",
+ "rumpun": {
+  "01. Ruang Metrik": {
+   "buku": [
+    "Pengantar Ruang Metrik: Jarak, Bola, dan Topologi Induks",
+    "Himpunan Terbuka dan Tertutup pada Ruang Metrik",
+    "Kontinuitas, Limit, dan Barisan pada Ruang Metrik",
+    "Ruang Metrik Lengkap dan Penyempurnaan",
+    "Metrik Ekuivalen, Ruang Bagian, dan Ruang Euclidean"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan jarak abstrak",
+      [
+       "ukuran kedekatan tanpa koordinat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa aksioma jarak",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "aksioma metrik",
+      [
+       "ketaknegatifan",
+       "ketaksamaan segitiga",
+       "contoh pemeriksaan",
+       "memeriksa hasil",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "contoh ruang metrik",
+      [
+       "garis bilangan",
+       "ruang Euclidean",
+       "metrik diskret",
+       "contoh kasus",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "metrik pada ruang fungsi",
+      [
+       "jarak maksimum",
+       "jarak integral",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan memeriksa aksioma jarak",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "bola terbuka",
+      [
+       "definisi",
+       "contoh pada garis",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "bola tertutup dan sfera",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa aksioma jarak"
+      ]
+     ],
+     [
+      "persekitaran titik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa aksioma jarak",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "topologi yang terinduksi metrik",
+      [
+       "himpunan terbuka dari bola",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "memeriksa aksioma topologi pada metrik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa aksioma jarak"
+      ]
+     ],
+     [
+      "metrik dan jarak antarhimpunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa aksioma jarak",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "tabel contoh ruang metrik",
+      [
+       "kolom ruang",
+       "kolom rumus jarak",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "kesalahan umum ruang metrik",
+      [
+       "menganggap setiap jarak memenuhi segitiga",
+       "lupa syarat jarak nol hanya di titik sama",
+       "salah menulis bola pada metrik diskret",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan aksioma metrik",
+      [
+       "soal metrik sah",
+       "soal metrik tak sah",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa aksioma jarak",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "latihan bola dan persekitaran",
+      [
+       "soal garis bilangan",
+       "soal bidang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "soal cerita jarak pada jaringan kota",
+      [
+       "membaca data",
+       "menyusun metrik",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir bentuk bola",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa aksioma jarak",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "metrik dan topologi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa bola"
+      ]
+     ],
+     [
+      "kajian kasus metrik kota dan bolanya",
+      [
+       "membaca data",
+       "memeriksa",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan himpunan terbuka",
+      [
+       "setiap titik punya bola di dalamnya",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa keterbukaan",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "gabungan dan irisan himpunan terbuka",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "himpunan tertutup",
+      [
+       "komplemen himpunan terbuka",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "titik batas",
+      [
+       "definisi lewat persekitaran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa keterbukaan",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "penutup himpunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "antarmuka himpunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa keterbukaan"
+      ]
+     ],
+     [
+      "titik interior",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa keterbukaan",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "himpunan padat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "sifat penutup dan interior",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa keterbukaan"
+      ]
+     ],
+     [
+      "jarak titik ke himpunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa keterbukaan",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "tabel pemeriksaan keterbukaan",
+      [
+       "kolom himpunan",
+       "kolom alasan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "kesalahan umum terbuka tertutup",
+      [
+       "menganggap tertutup berarti tak terbuka",
+       "lupa memeriksa semua titik",
+       "salah menentukan penutup",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan keterbukaan",
+      [
+       "soal pada garis",
+       "soal pada bidang",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa keterbukaan",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "latihan penutup dan batas",
+      [
+       "soal satu himpunan",
+       "soal dua himpunan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "soal cerita daerah layak pada bidang",
+      [
+       "membaca data",
+       "memeriksa",
+       "menyimpulkan",
+       "menyusun catatan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir letak titik batas",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa keterbukaan",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "terbuka tertutup dan pendekatan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa penutup"
+      ]
+     ],
+     [
+      "kajian kasus himpunan pada metrik diskret",
+      [
+       "membaca data",
+       "memeriksa",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kontinuitas metrik",
+      [
+       "peta yang menjaga kedekatan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menguji kontinuitas",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "definisi epsilon-delta abstrak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "kontinuitas melalui bola",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kontinuitas"
+      ]
+     ],
+     [
+      "kontinuitas melalui prapeta terbuka",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kontinuitas",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "konvergensi barisan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "ketunggalan limit barisan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kontinuitas"
+      ]
+     ],
+     [
+      "barisan bagian dan limit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kontinuitas",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "limit fungsi di satu titik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "komposisi fungsi kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kontinuitas"
+      ]
+     ],
+     [
+      "kontinuitas seragam",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kontinuitas",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "tabel kriteria kontinuitas",
+      [
+       "kolom kriteria",
+       "kolom pernyataan setara",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "kesalahan umum kontinuitas",
+      [
+       "menukar kontinu dan seragam kontinu",
+       "menyimpulkan dari satu barisan",
+       "salah memilih titik uji",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan epsilon-delta",
+      [
+       "soal fungsi sederhana",
+       "soal fungsi berlika-liku",
+       "soal campuran",
+       "pembahasan",
+       "latihan menguji kontinuitas",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "latihan barisan",
+      [
+       "soal konvergen",
+       "soal barisan bagian",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "soal cerita jarak pengukuran berderet",
+      [
+       "membaca data",
+       "menguji",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kedekatan nilai",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kontinuitas",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "kontinuitas dan pemetaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan"
+      ]
+     ],
+     [
+      "kajian kasus kekontinuan pada ruang fungsi",
+      [
+       "membaca data",
+       "menguji",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kelengkapan",
+      [
+       "setiap barisan Cauchy menuju titik di ruang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menguji kelengkapan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "barisan Cauchy",
+      [
+       "definisi",
+       "contoh pada garis",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "beda Cauchy dan konvergen",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kelengkapan"
+      ]
+     ],
+     [
+      "contoh ruang lengkap",
+      [
+       "garis bilangan",
+       "ruang Euclidean",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menguji kelengkapan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "contoh ruang tak lengkap",
+      [
+       "bilangan rasional",
+       "fungsi dengan jarak integral",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "teorema perpotongan tertutup mengecil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kelengkapan"
+      ]
+     ],
+     [
+      "pewarisan kelengkapan ke subruang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kelengkapan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "kelengkapan hasil kali",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "gagasan penyempurnaan ruang",
+      [
+       "menambahkan titik batas yang hilang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "membangun penyempurnaan",
+      [
+       "kelas barisan Cauchy",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menguji kelengkapan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "tabel ruang dan kelengkapannya",
+      [
+       "kolom ruang",
+       "kolom status",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "kesalahan umum kelengkapan",
+      [
+       "menyimpulkan lengkap dari beberapa barisan",
+       "mencampur tertutup dan lengkap",
+       "mengabaikan metrik yang dipakai",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan barisan Cauchy",
+      [
+       "soal konvergen",
+       "soal tak konvergen",
+       "soal campuran",
+       "pembahasan",
+       "latihan menguji kelengkapan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "latihan kelengkapan",
+      [
+       "soal garis",
+       "soal subruang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "soal cerita penaksiran titik batas",
+      [
+       "membaca data",
+       "menguji",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kelengkapan ruang",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji kelengkapan",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "kelengkapan dan penyempurnaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan Cauchy"
+      ]
+     ],
+     [
+      "kajian kasus penyempurnaan ruang fungsi",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan metrik ekuivalen",
+      [
+       "dua metrik memberi topologi sama",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membandingkan metrik",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "kesetaraan kuat dan lemah",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "membandingkan metrik pada bidang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membandingkan metrik"
+      ]
+     ],
+     [
+      "bukti kesetaraan metrik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membandingkan metrik",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "metrik hasil-batas",
+      [
+       "pembatasan metrik ke himpunan bagian",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "sifat ruang bagian metrik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membandingkan metrik"
+      ]
+     ],
+     [
+      "jarak standar Euclidean",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membandingkan metrik",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "bola pada dimensi berbeda",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "contoh berdimensi tak hingga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membandingkan metrik"
+      ]
+     ],
+     [
+      "metrik padanan pada ruang barisan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membandingkan metrik",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "tabel metrik dan topologinya",
+      [
+       "kolom metrik",
+       "kolom kesetaraan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "kesalahan umum metrik ekuivalen",
+      [
+       "menganggap nilai jarak harus sama",
+       "menyimpulkan dari satu himpunan uji",
+       "lupa memeriksa kedua arah",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan kesetaraan",
+      [
+       "soal metrik pada garis",
+       "soal metrik pada bidang",
+       "soal campuran",
+       "pembahasan",
+       "latihan membandingkan metrik",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "latihan ruang bagian",
+      [
+       "soal subruang garis",
+       "soal subruang bidang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "soal cerita pemilihan ukuran jarak kota",
+      [
+       "membaca data",
+       "membandingkan metrik",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir jarak hasil-batas",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membandingkan metrik",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "metrik dan pemodelan jarak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang bagian"
+      ]
+     ],
+     [
+      "kajian kasus tiga metrik pada bidang yang sama",
+      [
+       "membaca data",
+       "membandingkan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "definisi jarak, ruang metrik konkret, bola-terbuka, persekitaran, dan topologi yang terinduksi dari suatu metrik; aksioma himpunan serta teori fungsi dasar menjadi milik cabang Logika Matematika Buku 19–31, dan konstruksi bilangan real beserta limit epsilon-delta menjadi milik cabang Calculus Buku 39.",
+    "sifat himpunan terbuka dan tertutup dalam ruang metrik — penutup, titik batas, antarmuka, serta operasi yang mempertahankan keterbukaan; padanan sifatnya pada ruang topologi umum menjadi milik Buku 09, dan teori himpunan pendukung menjadi milik cabang Logika Matematika Buku 19–25.",
+    "kontinuitas dan limit yang didefinisikan lewat bola metrik beserta konvergensi barisan di dalamnya; sifat khusus barisan, limit, serta kekontinuan pada garis bilangan real menjadi milik cabang Calculus Buku 39, dan padanan definisi pada ruang topologi umum menjadi milik Buku 09.",
+    "kelengkapan abstrak — teorema perpotongan tertutup-mengecil, pewarisan sifat lengkap, dan pembangunan penyempurnaan suatu ruang metrik; aksioma kelengkapan serta konstruksi bilangan real menjadi milik cabang Calculus Buku 39, dan teorema titik tetap pemetaan kontraktif menjadi milik Buku 20.",
+    "kesetaraan metrik yang menghasilkan topologi sama, metrik hasil-batas pada ruang bagian, serta jarak standar ruang Euclidean beserta contoh berdimensi-tak-hingga; kalkulus serta geometri vektor pada R^n menjadi milik cabang Calculus Buku 15 dan cabang Geometri Buku 17."
+   ]
+  }
+ }
+}

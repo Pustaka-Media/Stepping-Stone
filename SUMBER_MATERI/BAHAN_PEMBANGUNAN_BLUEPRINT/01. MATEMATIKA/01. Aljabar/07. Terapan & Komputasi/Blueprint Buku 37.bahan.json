@@ -1,0 +1,1649 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 37.md",
+  "judul": "Kriptografi Pasca-Kuantum Berbasis Kisi: SIS, LWE, dan Kandidat Modern",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "07. Terapan & Komputasi",
+  "jumlah_bab": 21,
+  "jumlah_subbab": 106,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "177d214a6da538390103b1a6966ca4b3",
+   "judul": "Algebraic Geometry in Coding Theory and Cryptography",
+   "tahun": 2009,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1515/9781400831302",
+   "doi": "10.1515/9781400831302",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id_rekaman": "678c767008d56a792ea9b38229fa4656",
+   "judul": "Finite Fields and Applications",
+   "tahun": 2007,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1090/stml/041",
+   "doi": "10.1090/stml/041",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id_rekaman": "19f6eaa4d7520b2559c9acda0031e12f",
+   "judul": "Gröbner Bases in Commutative Algebra",
+   "tahun": 2011,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1090/gsm/130",
+   "doi": "10.1090/gsm/130",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Lattice Euclidean sebagai integer span",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Integer coefficients",
+    "B. • Basis matrix B",
+    "C. • Titik lattice",
+    "D. • Pembedaan span real",
+    "E. • Contoh Z^2"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Integer coefficients",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Integer coefficients"
+    },
+    {
+     "huruf": "B",
+     "judul": "Basis matrix B",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Basis matrix B"
+    },
+    {
+     "huruf": "C",
+     "judul": "Titik lattice",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Titik lattice"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pembedaan span real",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pembedaan span real"
+    },
+    {
+     "huruf": "E",
+     "judul": "Contoh Z^2",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Contoh Z^2"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Basis dan representasi lattice",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kolom basis",
+    "B. • Koordinat integer",
+    "C. • Transformasi unimodular",
+    "D. • Determinant ±1",
+    "E. • Basis buruk dan baik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kolom basis",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Kolom basis"
+    },
+    {
+     "huruf": "B",
+     "judul": "Koordinat integer",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Koordinat integer"
+    },
+    {
+     "huruf": "C",
+     "judul": "Transformasi unimodular",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Transformasi unimodular"
+    },
+    {
+     "huruf": "D",
+     "judul": "Determinant ±1",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Determinant ±1"
+    },
+    {
+     "huruf": "E",
+     "judul": "Basis buruk dan baik",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Basis buruk dan baik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Rank, determinant, dan covolume",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Rank basis",
+    "B. • Fundamental parallelepiped",
+    "C. • Nilai determinant",
+    "D. • Invariansi basis",
+    "E. • Beda volume dan shortest vector"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Rank basis",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Rank basis"
+    },
+    {
+     "huruf": "B",
+     "judul": "Fundamental parallelepiped",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Fundamental parallelepiped"
+    },
+    {
+     "huruf": "C",
+     "judul": "Nilai determinant",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Nilai determinant"
+    },
+    {
+     "huruf": "D",
+     "judul": "Invariansi basis",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Invariansi basis"
+    },
+    {
+     "huruf": "E",
+     "judul": "Beda volume dan shortest vector",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Beda volume dan shortest vector"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Norm dan vektor pendek",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Norm Euclidean",
+    "B. • Norm infinity",
+    "C. • Bound β",
+    "D. • Nonzero witness",
+    "E. • Perbandingan norm pada contoh"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Norm Euclidean",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Norm Euclidean"
+    },
+    {
+     "huruf": "B",
+     "judul": "Norm infinity",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Norm infinity"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bound β",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Bound β"
+    },
+    {
+     "huruf": "D",
+     "judul": "Nonzero witness",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Nonzero witness"
+    },
+    {
+     "huruf": "E",
+     "judul": "Perbandingan norm pada contoh",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Perbandingan norm pada contoh"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "SVP dan CVP sebagai problem geometri",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Short vector nonzero",
+    "B. • Target CVP",
+    "C. • Objective SVP",
+    "D. • Objective CVP",
+    "E. • Batas contoh dimensi kecil"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Short vector nonzero",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Short vector nonzero"
+    },
+    {
+     "huruf": "B",
+     "judul": "Target CVP",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Target CVP"
+    },
+    {
+     "huruf": "C",
+     "judul": "Objective SVP",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Objective SVP"
+    },
+    {
+     "huruf": "D",
+     "judul": "Objective CVP",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Objective CVP"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas contoh dimensi kecil",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas contoh dimensi kecil"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Lattice q-ary",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Matriks A modulo q",
+    "B. • Kernel kongruensi",
+    "C. • Integer lift x",
+    "D. • Vektor q e_i",
+    "E. • Orientasi row dan column"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Matriks A modulo q",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Matriks A modulo q"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kernel kongruensi",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Kernel kongruensi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Integer lift x",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Integer lift x"
+    },
+    {
+     "huruf": "D",
+     "judul": "Vektor q e_i",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Vektor q e_i"
+    },
+    {
+     "huruf": "E",
+     "judul": "Orientasi row dan column",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Orientasi row dan column"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Definisi SIS",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Domain matriks A",
+    "B. • Kongruensi Ax=0",
+    "C. • Nonzero x",
+    "D. • Norm bound β",
+    "E. • Parameter problem SIS"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Domain matriks A",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Domain matriks A"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kongruensi Ax=0",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Kongruensi Ax=0"
+    },
+    {
+     "huruf": "C",
+     "judul": "Nonzero x",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Nonzero x"
+    },
+    {
+     "huruf": "D",
+     "judul": "Norm bound β",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Norm bound β"
+    },
+    {
+     "huruf": "E",
+     "judul": "Parameter problem SIS",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Parameter problem SIS"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Witness SIS dan sertifikat exact",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "177d214a6da538390103b1a6966ca4b3"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Evaluasi residual modulo q",
+    "B. • Norm squared exact",
+    "C. • Kriteria nonzero",
+    "D. • Bound inclusivity",
+    "E. • Sertifikat witness"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Evaluasi residual modulo q",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Evaluasi residual modulo q"
+    },
+    {
+     "huruf": "B",
+     "judul": "Norm squared exact",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Norm squared exact"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kriteria nonzero",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Kriteria nonzero"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bound inclusivity",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Bound inclusivity"
+    },
+    {
+     "huruf": "E",
+     "judul": "Sertifikat witness",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Sertifikat witness"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Solusi trivial q-vector dan bound",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Vektor basis e_i",
+    "B. • Kongruensi q e_i",
+    "C. • Norm q-vector",
+    "D. • Kasus β≥q",
+    "E. • Arti bound yang ketat"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Vektor basis e_i",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Vektor basis e_i"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kongruensi q e_i",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Kongruensi q e_i"
+    },
+    {
+     "huruf": "C",
+     "judul": "Norm q-vector",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Norm q-vector"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus β≥q",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Kasus β≥q"
+    },
+    {
+     "huruf": "E",
+     "judul": "Arti bound yang ketat",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Arti bound yang ketat"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Model Learning With Errors",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Public sample a_i",
+    "B. • Secret vector s",
+    "C. • Error e_i",
+    "D. • Modulus q",
+    "E. • Persamaan b=As+e"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Public sample a_i",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Public sample a_i"
+    },
+    {
+     "huruf": "B",
+     "judul": "Secret vector s",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Secret vector s"
+    },
+    {
+     "huruf": "C",
+     "judul": "Error e_i",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Error e_i"
+    },
+    {
+     "huruf": "D",
+     "judul": "Modulus q",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Modulus q"
+    },
+    {
+     "huruf": "E",
+     "judul": "Persamaan b=As+e",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Persamaan b=As+e"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Error centered modulo q",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kelas residu b_i",
+    "B. • Centered representative",
+    "C. • Error negatif",
+    "D. • Pemetaan kembali modulo q",
+    "E. • Batas konvensi representasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kelas residu b_i",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Kelas residu b_i"
+    },
+    {
+     "huruf": "B",
+     "judul": "Centered representative",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Centered representative"
+    },
+    {
+     "huruf": "C",
+     "judul": "Error negatif",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Error negatif"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pemetaan kembali modulo q",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Pemetaan kembali modulo q"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas konvensi representasi",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Batas konvensi representasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Sistem exact versus noisy samples",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kasus e=0",
+    "B. • Baris untuk solve",
+    "C. • Residual baris tambahan",
+    "D. • Peran noise",
+    "E. • Batas contoh berdimensi kecil"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kasus e=0",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Kasus e=0"
+    },
+    {
+     "huruf": "B",
+     "judul": "Baris untuk solve",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Baris untuk solve"
+    },
+    {
+     "huruf": "C",
+     "judul": "Residual baris tambahan",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Residual baris tambahan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Peran noise",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Peran noise"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas contoh berdimensi kecil",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Batas contoh berdimensi kecil"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Search-LWE dan Decision-LWE",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Tujuan recovery secret",
+    "B. • Tujuan distinguish",
+    "C. • Distribusi pembanding uniform",
+    "D. • Parameter game",
+    "E. • Batas reduksi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Tujuan recovery secret",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Tujuan recovery secret"
+    },
+    {
+     "huruf": "B",
+     "judul": "Tujuan distinguish",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Tujuan distinguish"
+    },
+    {
+     "huruf": "C",
+     "judul": "Distribusi pembanding uniform",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Distribusi pembanding uniform"
+    },
+    {
+     "huruf": "D",
+     "judul": "Parameter game",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Parameter game"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas reduksi",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656"
+     ],
+     "kunci_pembeda": "• Batas reduksi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Distribusi secret dan noise",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Distribusi secret",
+    "B. • Distribusi error",
+    "C. • Independensi sample bila disyaratkan",
+    "D. • Support distribution",
+    "E. • Batas definisi yang dipakai"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Distribusi secret",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Distribusi secret"
+    },
+    {
+     "huruf": "B",
+     "judul": "Distribusi error",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Distribusi error"
+    },
+    {
+     "huruf": "C",
+     "judul": "Independensi sample bila disyaratkan",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Independensi sample bila disyaratkan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Support distribution",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Support distribution"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas definisi yang dipakai",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas definisi yang dipakai"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Worst-case dan average-case reductions",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Worst-case source problem",
+    "B. • Average-case target distribution",
+    "C. • Arah transformasi",
+    "D. • Classical versus quantum model",
+    "E. • Informasi theorem yang belum diverifikasi",
+    "F. • Checklist hipotesis sebelum menerima klaim reduksi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Worst-case source problem",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Worst-case source problem"
+    },
+    {
+     "huruf": "B",
+     "judul": "Average-case target distribution",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Average-case target distribution"
+    },
+    {
+     "huruf": "C",
+     "judul": "Arah transformasi",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Arah transformasi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Classical versus quantum model",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Classical versus quantum model"
+    },
+    {
+     "huruf": "E",
+     "judul": "Informasi theorem yang belum diverifikasi",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Informasi theorem yang belum diverifikasi"
+    },
+    {
+     "huruf": "F",
+     "judul": "Checklist hipotesis sebelum menerima klaim reduksi",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Checklist hipotesis sebelum menerima klaim reduksi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Ring-LWE dan struktur polynomial",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Quotient polynomial ring",
+    "B. • Perkalian di R_q",
+    "C. • Secret dan error polynomial",
+    "D. • Bentuk sample ring",
+    "E. • Batas transfer theorem"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Quotient polynomial ring",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Quotient polynomial ring"
+    },
+    {
+     "huruf": "B",
+     "judul": "Perkalian di R_q",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Perkalian di R_q"
+    },
+    {
+     "huruf": "C",
+     "judul": "Secret dan error polynomial",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Secret dan error polynomial"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk sample ring",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Bentuk sample ring"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas transfer theorem",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas transfer theorem"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Module-LWE sebagai struktur antara",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Module coordinate",
+    "B. • Ring action",
+    "C. • Rank k",
+    "D. • Perbedaan ring dan module",
+    "E. • Batas klaim keamanan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Module coordinate",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Module coordinate"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ring action",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Ring action"
+    },
+    {
+     "huruf": "C",
+     "judul": "Rank k",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Rank k"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perbedaan ring dan module",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Perbedaan ring dan module"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas klaim keamanan",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas klaim keamanan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "KEM sebagai antarmuka kriptografi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pasangan pk dan sk",
+    "B. • Encapsulation output ct",
+    "C. • Shared secret ss",
+    "D. • Decapsulation check",
+    "E. • Beda KEM dan signature"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pasangan pk dan sk",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pasangan pk dan sk"
+    },
+    {
+     "huruf": "B",
+     "judul": "Encapsulation output ct",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Encapsulation output ct"
+    },
+    {
+     "huruf": "C",
+     "judul": "Shared secret ss",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Shared secret ss"
+    },
+    {
+     "huruf": "D",
+     "judul": "Decapsulation check",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Decapsulation check"
+    },
+    {
+     "huruf": "E",
+     "judul": "Beda KEM dan signature",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Beda KEM dan signature"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "ML-KEM dan identitas FIPS 203",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Nama ML-KEM",
+    "B. • FIPS203 identifier",
+    "C. • Parameter-set labels",
+    "D. • Metadata versus standard text",
+    "E. • Batas klaim status"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Nama ML-KEM",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Nama ML-KEM"
+    },
+    {
+     "huruf": "B",
+     "judul": "FIPS203 identifier",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• FIPS203 identifier"
+    },
+    {
+     "huruf": "C",
+     "judul": "Parameter-set labels",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Parameter-set labels"
+    },
+    {
+     "huruf": "D",
+     "judul": "Metadata versus standard text",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Metadata versus standard text"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas klaim status",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas klaim status"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 20,
+   "judul": "Kebenaran Dekripsi dan Batas Derau",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "177d214a6da538390103b1a6966ca4b3",
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Error term dalam ciphertext",
+    "B. • Batas noise yang dibutuhkan",
+    "C. • Correctness inequality",
+    "D. • Pemisahan toy dan ML-KEM",
+    "E. • Perlunya verifikasi standar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Error term dalam ciphertext",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Error term dalam ciphertext"
+    },
+    {
+     "huruf": "B",
+     "judul": "Batas noise yang dibutuhkan",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas noise yang dibutuhkan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Correctness inequality",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Correctness inequality"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pemisahan toy dan ML-KEM",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pemisahan toy dan ML-KEM"
+    },
+    {
+     "huruf": "E",
+     "judul": "Perlunya verifikasi standar",
+     "sumber": [
+      "177d214a6da538390103b1a6966ca4b3",
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Perlunya verifikasi standar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 21,
+   "judul": "Batas keamanan dan parameter",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "678c767008d56a792ea9b38229fa4656",
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "177d214a6da538390103b1a6966ca4b3"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Input estimator",
+    "B. • Model attack",
+    "C. • Heuristic versus proof",
+    "D. • Metadata parameter set",
+    "E. • Klaim produksi yang dihindari"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Input estimator",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Input estimator"
+    },
+    {
+     "huruf": "B",
+     "judul": "Model attack",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Model attack"
+    },
+    {
+     "huruf": "C",
+     "judul": "Heuristic versus proof",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Heuristic versus proof"
+    },
+    {
+     "huruf": "D",
+     "judul": "Metadata parameter set",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Metadata parameter set"
+    },
+    {
+     "huruf": "E",
+     "judul": "Klaim produksi yang dihindari",
+     "sumber": [
+      "678c767008d56a792ea9b38229fa4656",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "177d214a6da538390103b1a6966ca4b3"
+     ],
+     "kunci_pembeda": "• Klaim produksi yang dihindari"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 21
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

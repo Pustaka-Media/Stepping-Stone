@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Pustaka-Media/Stepping-Stone/SUMBER_MATERI/00_registry/skema_rekaman.json",
+  "title": "Rekaman Bahan Materi",
+  "description": "Satu baris = satu karya (buku/artikel/bab) yang layak dipertimbangkan sebagai bahan. Disimpan di Supabase tabel sumber_materi dan dicerminkan sebagai JSONL di folder rumpun.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "id_rekaman",
+    "id_sumber",
+    "judul",
+    "tahun",
+    "bahasa",
+    "jenis",
+    "lisensi",
+    "akses",
+    "klasifikasi",
+    "skor",
+    "status_gerbang",
+    "jejak"
+  ],
+  "properties": {
+    "id_rekaman": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{16,64}$",
+      "description": "sha256 dari kunci unik (doi|isbn|judul+tahun+penulis) dipotong 32 huruf."
+    },
+    "id_sumber": {
+      "type": "string",
+      "enum": ["openalex", "crossref", "doaj", "arxiv", "openstax_github", "europe_pmc", "wikibooks_id", "wikipedia_id", "archive_org", "doab", "oapen", "garuda", "semantic_scholar"],
+      "description": "Harus cocok dengan id pada sumber_whitelist.json."
+    },
+    "id_luar": {"type": "string", "description": "Pengenal asli: OpenAlex W..., DOI, ISBN, arXiv id, nomor DOAJ."},
+    "doi": {"type": ["string", "null"]},
+    "isbn": {"type": ["string", "null"]},
+    "judul": {"type": "string", "minLength": 4},
+    "judul_alternatif": {"type": "array", "items": {"type": "string"}},
+    "penulis": {"type": "array", "items": {"type": "string"}},
+    "tahun": {"type": "integer", "minimum": 1400, "maximum": 2100},
+    "bahasa": {"type": "string", "description": "Kode ISO 639-1: id, en, ar, ..."},
+    "jenis": {"type": "string", "enum": ["buku_ajar", "monograf", "bab_buku", "artikel_jurnal", "pradraf", "laporan", "standar", "pedoman", "ensiklopedia", "catatan_kuliah"]},
+    "penerbit": {"type": ["string", "null"]},
+    "lisensi": {
+      "type": "object",
+      "required": ["tingkat"],
+      "properties": {
+        "tingkat": {"type": "string", "enum": ["T1", "T2", "T3", "T4", "T5"]},
+        "nama": {"type": ["string", "null"], "description": "Contoh: CC BY-NC-SA 4.0, arXiv non-exclusive, null"},
+        "url_teks_lisensi": {"type": ["string", "null"]},
+        "boleh_disalin": {"type": "boolean"},
+        "wajib_atribusi": {"type": "boolean"}
+      }
+    },
+    "akses": {
+      "type": "object",
+      "required": ["status"],
+      "properties": {
+        "status": {"type": "string", "enum": ["terbuka", "terbuka_dengan_daftar", "tertutup", "tidak_diketahui"]},
+        "url_halaman": {"type": ["string", "null"]},
+        "url_pdf": {"type": ["string", "null"]},
+        "sudah_diunduh": {"type": "boolean", "default": false},
+        "path_lokal": {"type": ["string", "null"], "description": "Kosong bila korpus disimpan di luar Git (Supabase Storage)."}
+      }
+    },
+    "klasifikasi": {
+      "type": "object",
+      "required": ["bidang", "cabang"],
+      "properties": {
+        "bidang": {"type": "string"},
+        "cabang": {"type": "string"},
+        "rumpun": {"type": ["string", "null"]},
+        "buku_target": {"type": "array", "items": {"type": "string"}, "description": "Contoh: Blueprint Buku 01.md"},
+        "bab_target": {"type": "array", "items": {"type": "integer"}},
+        "subjek_lcc": {"type": "array", "items": {"type": "string"}},
+        "kata_kunci": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "potongan": {
+      "type": "array",
+      "description": "Bagian yang relevan. Wajib kosong untuk T5; maksimal 25 kata per potongan untuk T4.",
+      "items": {
+        "type": "object",
+        "required": ["lokasi", "kata_kunci"],
+        "properties": {
+          "lokasi": {"type": "string", "description": "Contoh: bab 3 hal. 57, pasal 4 ayat 2, bagian 1.2"},
+          "teks_ringkas": {"type": "string", "maxLength": 2000},
+          "kata_kunci": {"type": "array", "items": {"type": "string"}},
+          "boleh_dikutip_utuh": {"type": "boolean"}
+        }
+      }
+    },
+    "skor": {
+      "type": "object",
+      "required": ["relevansi", "mutu"],
+      "properties": {
+        "relevansi": {"type": "number", "minimum": 0, "maximum": 1, "description": "Porsi kunci_pembeda cabang yang muncul."},
+        "mutu": {"type": "number", "minimum": 0, "maximum": 1, "description": "0,9 ditelaah sejawat/penerbit universitas; 0,6 lembaga resmi; 0,3 blog/repositori tanpa telaah."},
+        "kesegaran": {"type": "number", "minimum": 0, "maximum": 1},
+        "skor_akhir": {"type": "number", "minimum": 0, "maximum": 1}
+      }
+    },
+    "status_gerbang": {
+      "type": "object",
+      "required": ["lolos"],
+      "properties": {
+        "lolos": {"type": "boolean"},
+        "kode_lolos": {"type": "array", "items": {"type": "string"}},
+        "kode_gagal": {"type": "array", "items": {"type": "string"}},
+        "tindakan": {"type": "string", "enum": ["dipakai", "karantina", "tolak", "gabungkan"]}
+      }
+    },
+    "jejak": {
+      "type": "object",
+      "required": ["tanggal_panen", "pola_query", "versi_skema"],
+      "properties": {
+        "tanggal_panen": {"type": "string", "format": "date-time"},
+        "oleh": {"type": "string", "description": "Nama alur n8n atau 'agen' bila dipanen manual."},
+        "pola_query": {"type": "string", "description": "URL permintaan yang menghasilkan rekaman ini, untuk bisa diulang."},
+        "versi_skema": {"type": "string", "const": "1.0.0"},
+        "catatan": {"type": "string"}
+      }
+    }
+  }
+}

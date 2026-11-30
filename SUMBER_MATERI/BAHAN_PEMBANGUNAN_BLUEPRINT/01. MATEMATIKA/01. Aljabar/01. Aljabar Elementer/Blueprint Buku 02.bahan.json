@@ -1,0 +1,1770 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 02.md",
+  "judul": "Pangkat dan Eksponen: Aturan Pangkat, Bentuk Akar, dan Identitas Khas",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "01. Aljabar Elementer",
+  "jumlah_bab": 21,
+  "jumlah_subbab": 117,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "795b4e86045cb961f4336a2883fb46e0",
+   "judul": "A Decision Method for Elementary Algebra and Geometry",
+   "tahun": 1951,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1525/9780520348097",
+   "doi": "10.1525/9780520348097",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id_rekaman": "d0a900d2395b49ee75885849e8857582",
+   "judul": "Elementary Algebra",
+   "tahun": 1986,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1016/c2013-0-11162-2",
+   "doi": "10.1016/c2013-0-11162-2",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  },
+  {
+   "id_rekaman": "637bb9e3b0a4d710d63ff2589684b5cd",
+   "judul": "Introduction to Abstract Algebra",
+   "tahun": 1975,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1016/c2009-1-28570-4",
+   "doi": "10.1016/c2009-1-28570-4",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Dari perkalian berulang ke notasi aⁿ",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. perkalian tiga bilangan sama",
+    "B. posisi basis dan eksponen",
+    "C. menghitung banyak faktor",
+    "D. membuka pangkat lalu mengalih berurutan",
+    "E. (−a)ⁿ dengan n genap menghasilkan positif",
+    "F. membuka pecahan yang dipangkat menjadi perkalian pecahan",
+    "G. tulis-perkalian-pangkat dua arah"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Perkalian berulang yang meminta singkatan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "perkalian tiga bilangan sama"
+    },
+    {
+     "huruf": "B",
+     "judul": "Membaca aⁿ: basis dan eksponen",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "posisi basis dan eksponen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menulis ulang perkalian sebagai pangkat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menghitung banyak faktor"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menulis ulang pangkat sebagai perkalian — jalan menghitung",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membuka pangkat lalu mengalih berurutan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pangkat bilangan negatif: (−a)ⁿ dan −aⁿ",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "(−a)ⁿ dengan n genap menghasilkan positif"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pangkat pada bilangan pecahan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membuka pecahan yang dipangkat menjadi perkalian pecahan"
+    },
+    {
+     "huruf": "G",
+     "judul": "Latihan dasar membaca, menulis, dan menghitung pangkat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "tulis-perkalian-pangkat dua arah"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Pangkat 1 dan pangkat 0 — konvensi yang membuat aturan tetap utuh",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. satu faktor = bilangan itu sendiri",
+    "B. pola a³, a², a¹ yang terus dibagi basis membuat langkah berikutnya adalah 1",
+    "C. tiap langkah turun satu eksponen = membagi dengan basis",
+    "D. (−9)⁰ = 1 karena −9 ≠ 0",
+    "E. penggunaan langsung a¹ = a dan a⁰ = 1"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "a¹ = a: kenapa ulangannya berhenti di satu",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "satu faktor = bilangan itu sendiri"
+    },
+    {
+     "huruf": "B",
+     "judul": "a⁰ = 1: konvensi agar aturan pembagian tetap berlaku",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "pola a³, a², a¹ yang terus dibagi basis membuat langkah berikutnya adalah 1"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pola penurunan pangkat menuju nol",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "tiap langkah turun satu eksponen = membagi dengan basis"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus (−a)⁰ dan penulisan eksponen nol berganda",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "(−9)⁰ = 1 karena −9 ≠ 0"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan konvensi: nilai cepat tanpa menghitung penuh",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "penggunaan langsung a¹ = a dan a⁰ = 1"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Pangkat negatif — kebalikan dan alasannya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. kelanjutan deret setelah a⁰",
+    "B. deret …, a⁻², a⁻¹, a⁰ dengan tiap langkah dikalikan basis",
+    "C. 1/aⁿ ↔ a⁻ⁿ",
+    "D. (−a)⁻ⁿ: tentukan tanda pangkatnya dulu, baru ambil kebalikan",
+    "E. a⁻ⁿ tidak boleh dengan a = 0",
+    "F. campuran a⁴, a⁰, a⁻³ dalam satu latihan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "a⁻ⁿ = 1/aⁿ: konsekuensi pola pembagian",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "kelanjutan deret setelah a⁰"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pola turun ke eksponen negatif",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "deret …, a⁻², a⁻¹, a⁰ dengan tiap langkah dikalikan basis"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menulis ulang: eksponen positif ↔ negatif",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "1/aⁿ ↔ a⁻ⁿ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pangkat negatif pada basis negatif dan pecahan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "(−a)⁻ⁿ: tentukan tanda pangkatnya dulu, baru ambil kebalikan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Larangan: pangkat dengan basis nol dan pembagian nol",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "a⁻ⁿ tidak boleh dengan a = 0"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan: konvensi eksponen bulat utuh",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "campuran a⁴, a⁰, a⁻³ dalam satu latihan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Mengalikan pangkat dengan basis sama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. membuka kedua pangkat",
+    "B. menjaga basis, menjumlahkan eksponen",
+    "C. mengapa aᵐ · bⁿ tetap dua faktor berbeda",
+    "D. menjumlahkan tiga eksponen atau lebih",
+    "E. memeriksa tanda tiap faktor lebih dulu",
+    "F. 2³ · 3² ≠ 6⁵ (beda basis)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pola aᵐ · aⁿ: dibuka, digabung, disingkat kembali",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "membuka kedua pangkat"
+    },
+    {
+     "huruf": "B",
+     "judul": "Aturan aᵐ · aⁿ = aᵐ⁺ⁿ pada berbagai pasangan eksponen",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "menjaga basis, menjumlahkan eksponen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Basis berbeda tidak boleh digabung begitu saja",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "mengapa aᵐ · bⁿ tetap dua faktor berbeda"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perkalian banyak pangkat dan penulisan tanpa eksponen 1",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "menjumlahkan tiga eksponen atau lebih"
+    },
+    {
+     "huruf": "E",
+     "judul": "Perkalian pangkat bertanda negatif",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "memeriksa tanda tiap faktor lebih dulu"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kesalahan umum operasi perkalian pangkat",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "2³ · 3² ≠ 6⁵ (beda basis)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Membagi pangkat dengan basis sama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. membuka pembilang dan penyebut",
+    "B. aᵐ : aᵐ = 1 sebagai konsekuensi selisih nol",
+    "C. pembagian tiga pangkat: satu pembilang, dua penyebut atau sebaliknya",
+    "D. aᵐ : bⁿ tetap bentuk bagi biasa",
+    "E. mengurangkan eksponen dengan urutan yang salah (m dikurangi n, bukan sebaliknya)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pola pembagian: satu langkah membagi = satu eksponen turun",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "membuka pembilang dan penyebut"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kasus eksponen sama dan pembilang lebih kecil",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "aᵐ : aᵐ = 1 sebagai konsekuensi selisih nol"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pengurangan eksponen pada deret panjang dan eksponen negatif",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "pembagian tiga pangkat: satu pembilang, dua penyebut atau sebaliknya"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pembagian pangkat beda basis dan larangan menyatukannya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "aᵐ : bⁿ tetap bentuk bagi biasa"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kesalahan umum operasi pembagian pangkat",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "mengurangkan eksponen dengan urutan yang salah (m dikurangi n, bukan sebaliknya)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Pangkat dari pangkat — (aᵐ)ⁿ = aᵐⁿ",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. membuka isi kurung (m faktor) → mengulang n kali → menghitung total",
+    "B. (aᵐ)⁰ = 1 (bila a ≠ 0)",
+    "C. tanda di dalam kurung: pola ganjil-genap",
+    "D. (aᵐ)ⁿ = aᵐⁿ vs aᵐ · aⁿ = aᵐ⁺ⁿ",
+    "E. mengerjakan pangkat pangkat lebih dulu (dari dalam ke luar), lalu perkalian/pembagian"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dari (aᵐ)ⁿ: dibuka dua lapis, dihitung total faktornya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "membuka isi kurung (m faktor) → mengulang n kali → menghitung total"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengalih eksponen: kasus positif, nol, dan negatif",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "(aᵐ)⁰ = 1 (bila a ≠ 0)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pangkat negatif di dalam kurung: (−aᵐ)ⁿ",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "tanda di dalam kurung: pola ganjil-genap"
+    },
+    {
+     "huruf": "D",
+     "judul": "Salah bedakan: mengalih vs menambah eksponen",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "(aᵐ)ⁿ = aᵐⁿ vs aᵐ · aⁿ = aᵐ⁺ⁿ"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan tiga aturan pada ekspresi majemuk",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "mengerjakan pangkat pangkat lebih dulu (dari dalam ke luar), lalu perkalian/pembagian"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Pangkat hasil perkalian dan pembagian — (ab)ⁿ dan (a/b)ⁿ",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. membuka kedua faktor n kali → menyusun ulang → tiap faktor berpangkat n",
+    "B. membuka pecahan n kali → memisahkan pembilang dan penyebut",
+    "C. (−ab)ⁿ: tanda sebagai faktor terpisah",
+    "D. syarat: eksponen sama pada seluruh faktor",
+    "E. sebar eksponen ke pembilang dan penyebut sekaligus",
+    "F. (a + b)² ≠ a² + b² dengan bukti angka"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "(ab)ⁿ = aⁿbⁿ: sebar pangkat ke tiap faktor",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "membuka kedua faktor n kali → menyusun ulang → tiap faktor berpangkat n"
+    },
+    {
+     "huruf": "B",
+     "judul": "(a/b)ⁿ = aⁿ/bⁿ: pangkat pada pembilang dan penyebut",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "membuka pecahan n kali → memisahkan pembilang dan penyebut"
+    },
+    {
+     "huruf": "C",
+     "judul": "Sebar pangkat dengan tanda negatif dan eksponen luar negatif",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "(−ab)ⁿ: tanda sebagai faktor terpisah"
+    },
+    {
+     "huruf": "D",
+     "judul": "Arah balik: mengeluarkan pangkat dari faktor bersama",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "syarat: eksponen sama pada seluruh faktor"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pangkat pada ekspresi dua faktor bertanda dan berpecahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "sebar eksponen ke pembilang dan penyebut sekaligus"
+    },
+    {
+     "huruf": "F",
+     "judul": "Pagar penting: pangkat tidak sebar ke penjumlahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "(a + b)² ≠ a² + b² dengan bukti angka"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Besaran pangkat — membandingkan dan mengestimasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. basis > 1: makin besar eksponen makin besar hasil",
+    "B. menyamakan eksponen dengan memakai pangkat pangkat (menulis 4 = 2² dan 8 = 2³ lalu mengalih)",
+    "C. mengganti 9⁵ ≈ 10⁵ sebagai pagar atas",
+    "D. a > 1 → kenaikan eksponen membesarkan hasil",
+    "E. menimbang dari tanda (ganjil/genap)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pertumbuhan pangkat: basis di atas nol",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "basis > 1: makin besar eksponen makin besar hasil"
+    },
+    {
+     "huruf": "B",
+     "judul": "Membandingkan dua pangkat dengan strategi bentuk seragam",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menyamakan eksponen dengan memakai pangkat pangkat (menulis 4 = 2² dan 8 = 2³ lalu mengalih)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Estimasi kasar pangkat besar",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengganti 9⁵ ≈ 10⁵ sebagai pagar atas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pangkat 0 ≤ a ≤ 1 dan a &gt; 1: dua arah berbeda",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "a > 1 → kenaikan eksponen membesarkan hasil"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan penimbangan: menolak hasil yang tidak masuk akal",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menimbang dari tanda (ganjil/genap)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Notasi ilmiah dan aturan pangkat yang bekerja di dalamnya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. memisahkan a × 10ᵐ dan b × 10ⁿ",
+    "B. membagi bagian pendek",
+    "C. sebar pangkat ke faktor pendek dan ke 10ᵐ",
+    "D. menyelesaikan pangkat dulu (dari dalam), lalu kalikan/bagi",
+    "E. perkalian dan pembagian notasi ilmiah"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengalih pangkat sepuluh: aturan Bab 4 langsung terpakai",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "memisahkan a × 10ᵐ dan b × 10ⁿ"
+    },
+    {
+     "huruf": "B",
+     "judul": "Membagi notasi ilmiah: eksponen dikurangi",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membagi bagian pendek"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pangkat sebuah notasi ilmiah",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "sebar pangkat ke faktor pendek dan ke 10ᵐ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menyusun langkah rapi operasi notasi ilmiah",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menyelesaikan pangkat dulu (dari dalam), lalu kalikan/bagi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membedakan operasi bilangan dan pangkat variabel",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "perkalian dan pembagian notasi ilmiah"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Pengenalan akar kuadrat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. dari a² = n mencari a",
+    "B. kuadrat sempurna = kuadrat bilangan bulat nonnegatif",
+    "C. mencari kuadrat sempurna pengapit",
+    "D. hasil akar utama nonnegatif",
+    "E. (√a)² = a untuk a ≥ 0",
+    "F. kuadrat bilangan real selalu ≥ 0 sehingga akar negatif tak punya jawaban real",
+    "G. akar kuadrat sempurna"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Akar sebagai operasi kebalikan kuadrat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "dari a² = n mencari a"
+    },
+    {
+     "huruf": "B",
+     "judul": "Bilangan kuadrat sempurna dan senarai pasangan bilangan–akar",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "kuadrat sempurna = kuadrat bilangan bulat nonnegatif"
+    },
+    {
+     "huruf": "C",
+     "judul": "Akar bilangan bukan kuadrat: ditempatkan, bukan ditebak",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mencari kuadrat sempurna pengapit"
+    },
+    {
+     "huruf": "D",
+     "judul": "Sifat √(a²) = |a|, bukan sembarang a",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "hasil akar utama nonnegatif"
+    },
+    {
+     "huruf": "E",
+     "judul": "(√a)² = a dan syarat radikan nonnegatif",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "(√a)² = a untuk a ≥ 0"
+    },
+    {
+     "huruf": "F",
+     "judul": "Batas akar negatif: keluar cakupan real",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "kuadrat bilangan real selalu ≥ 0 sehingga akar negatif tak punya jawaban real"
+    },
+    {
+     "huruf": "G",
+     "judul": "Latihan dasar akar kuadrat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "akar kuadrat sempurna"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Sifat akar pada perkalian dan pembagian",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. memekatkan dua akar menjadi satu",
+    "B. memecah akar pecahan",
+    "C. syarat eksponen akar sama (setara pangkat 1/2 nanti)",
+    "D. kasus √(−4 · −9): hasil nyata √36 = 6 sedangkan √(−4)·√(−9) tidak terdefinisi real",
+    "E. √(9 + 16) ≠ 3 + 4 dengan perhitungan dua sisi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "√(ab) = √a · √b dengan syarat a, b ≥ 0",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "memekatkan dua akar menjadi satu"
+    },
+    {
+     "huruf": "B",
+     "judul": "√(a/b) = √a / √b untuk pembagian",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "memecah akar pecahan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Arah balik: memekatkan akar menjadi satu",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "syarat eksponen akar sama (setara pangkat 1/2 nanti)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mengapa syarat nonnegatif tidak boleh dilepas",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "kasus √(−4 · −9): hasil nyata √36 = 6 sedangkan √(−4)·√(−9) tidak terdefinisi real"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pagar besar: akar tidak sebar ke penjumlahan",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "√(9 + 16) ≠ 3 + 4 dengan perhitungan dua sisi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Menyederhanakan bentuk akar dengan faktor kuadrat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. memeriksa faktor kuadrat kecil (4, 9, 16, 25, 36)",
+    "B. a² sebagai faktor keluar",
+    "C. cek kuadrat sempurna lebih dulu",
+    "D. memecah dulu ke √pembilang/√penyebut lalu menyederhanakan dua sisi",
+    "E. tiga kriteria bentuk sederhana",
+    "F. √(4x) = 2√x, bukan 4√x"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Memfaktorkan radikan: mencari kuadrat tersembunyi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "memeriksa faktor kuadrat kecil (4, 9, 16, 25, 36)"
+    },
+    {
+     "huruf": "B",
+     "judul": "√(a² · b) = a√b: mengeluarkan faktor kuadrat",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "a² sebagai faktor keluar"
+    },
+    {
+     "huruf": "C",
+     "judul": "Langkah rapi menyederhanakan √n yang besar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "cek kuadrat sempurna lebih dulu"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menyederhanakan radikan pecahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "memecah dulu ke √pembilang/√penyebut lalu menyederhanakan dua sisi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kapan bentuk sudah dianggap sederhana",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "tiga kriteria bentuk sederhana"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kesalahan umum mengeluarkan faktor dari radikan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "√(4x) = 2√x, bukan 4√x"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Jumlah dan selisih bentuk akar sejenis",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. syarat: radikan identik + pangkat akar identik",
+    "B. menjaga radikan, mengoper koefisien",
+    "C. menyederhanakan tiap suku → menguji kembali kesamaan → menjumlahkan",
+    "D. √2 + √3 ≠ √5 dengan bukti angka (kuadratkan kedua sisi penjumlahan → 5 + 2√6)",
+    "E. urutan tiga tahap baku"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bentuk sejenis: syarat radikan sama dan pangkat akar sama",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "syarat: radikan identik + pangkat akar identik"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menjumlah dan mengurangkan bentuk sejenis",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "menjaga radikan, mengoper koefisien"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menyederhanakan lebih dulu sebelum menjumlah",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "menyederhanakan tiap suku → menguji kembali kesamaan → menjumlahkan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bentuk tidak sejenis: dibiarkan, tidak dipaksakan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "√2 + √3 ≠ √5 dengan bukti angka (kuadratkan kedua sisi penjumlahan → 5 + 2√6)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan rangkap: sederhanakan, uji, jumlahkan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "urutan tiga tahap baku"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Pecahan berakar — akar di penyebut dan penyederhanaannya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. rasionalisasi tidak mengubah nilai",
+    "B. kapan menyusun ulang (akar di penyebut) dan kapan memekat (akar terpisah)",
+    "C. (a + b)/c = a/c + b/c sah",
+    "D. pemecahan penyebut penjumlahan yang mengubah nilai",
+    "E. menyederhanakan radikan besar → menjumlahkan yang sejenis → menyusun ulang pecahan berakar → menilai hasil akhir dengan kriteria"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengapa akar di penyebut perlu disusun ulang",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "rasionalisasi tidak mengubah nilai"
+    },
+    {
+     "huruf": "B",
+     "judul": "Langkah baku dua arah pada pecahan berakar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "kapan menyusun ulang (akar di penyebut) dan kapan memekat (akar terpisah)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Penjumlahan pada pembilang dan penyebut: tidak boleh dibagi seenaknya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "(a + b)/c = a/c + b/c sah"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kesalahan umum pada pecahan berakar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "pemecahan penyebut penjumlahan yang mengubah nilai"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan integratif bagian akar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "menyederhanakan radikan besar → menjumlahkan yang sejenis → menyusun ulang pecahan berakar → menilai hasil akhir dengan kriteria"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Pangkat pecahan a^(m/n)",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. a^(1/n) = √a untuk n = 2 dan akar ke-n secara umum",
+    "B. penyebut n sebagai indeks akar, pembilang m sebagai pangkat",
+    "C. √a → a^(1/2)",
+    "D. mengalih basis sama: jumlah eksponen pecahan",
+    "E. a^(m/n) ≠ a^m/n (penyebut adalah indeks akar, bukan pembagi)",
+    "F. alih bentuk dua arah"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "a^(1/n) = akar ke-n, dengan syaratnya",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "a^(1/n) = √a untuk n = 2 dan akar ke-n secara umum"
+    },
+    {
+     "huruf": "B",
+     "judul": "a^(m/n): dua bacaan — akar lalu pangkat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "penyebut n sebagai indeks akar, pembilang m sebagai pangkat"
+    },
+    {
+     "huruf": "C",
+     "judul": "Alih bentuk: eksponen ↔ akar dua arah",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "√a → a^(1/2)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Sifat pangkat tetap berlaku pada eksponen pecahan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengalih basis sama: jumlah eksponen pecahan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kesalahan khas pangkat pecahan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "a^(m/n) ≠ a^m/n (penyebut adalah indeks akar, bukan pembagi)"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan integratif pangkat pecahan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "alih bentuk dua arah"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Estimasi dan perbandingan nilai akar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. apit bawah-atas dari radikan",
+    "B. bila a, b ≥ 0: a > b ⇔ a² > b²",
+    "C. jalan pertama: samakan radikan lalu bandingkan koefisien",
+    "D. mengestimasi tiap suku dengan apitan → menambahkan batas bawah dan batas atas terpisah → hasil jumlah berada di antaranya",
+    "E. memetakan butir ke teknik (apit / kuadrat-balik / samakan radikan)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Estimasi akar dengan apitan bilangan kuadrat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "apit bawah-atas dari radikan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Perbandingan dengan mengkuadratkan dua sisi",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "bila a, b ≥ 0: a > b ⇔ a² > b²"
+    },
+    {
+     "huruf": "C",
+     "judul": "Membandingkan bentuk campuran (a√n vs b√m)",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "jalan pertama: samakan radikan lalu bandingkan koefisien"
+    },
+    {
+     "huruf": "D",
+     "judul": "Estimasi penjumlahan akar dan pemagaran",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "mengestimasi tiap suku dengan apitan → menambahkan batas bawah dan batas atas terpisah → hasil jumlah berada di antaranya"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan estimasi dan perbandingan",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "memetakan butir ke teknik (apit / kuadrat-balik / samakan radikan)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Identitas khas pangkat 2",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. membuka dua faktor dengan sifat distributif",
+    "B. substitusi b → −b pada rumus jumlah",
+    "C. a² + b² = (a + b)² − 2ab",
+    "D. menulis ulang bilangan sebagai (pangkat sepuluh ± selisih)",
+    "E. syarat dua suku ujung sempurna dan suku tengah tepat dua kali akar keduanya",
+    "F. (a+b)² ≠ a²+b² (dua suku silang ab memang ada)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "(a + b)² = a² + 2ab + b² — bukti segi empat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membuka dua faktor dengan sifat distributif"
+    },
+    {
+     "huruf": "B",
+     "judul": "(a − b)² = a² − 2ab + b² — varian tandanya",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "substitusi b → −b pada rumus jumlah"
+    },
+    {
+     "huruf": "C",
+     "judul": "Hubungan (a+b)², (a−b)², dan a² + b²",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "a² + b² = (a + b)² − 2ab"
+    },
+    {
+     "huruf": "D",
+     "judul": "Hitung cepat kuadrat di sekitar bulat bilangan bulat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menulis ulang bilangan sebagai (pangkat sepuluh ± selisih)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Mengenali kuadrat sempurna: dari tiga suku balik ke satu kuadrat",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "syarat dua suku ujung sempurna dan suku tengah tepat dua kali akar keduanya"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kesalahan umum pada identitas pangkat 2",
+     "sumber": [
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "(a+b)² ≠ a²+b² (dua suku silang ab memang ada)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Identitas khas pangkat 3",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "637bb9e3b0a4d710d63ff2589684b5cd",
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. (a+b)³ = (a+b)²·(a+b)",
+    "B. substitusi b → −b pada rumus jumlah",
+    "C. mengapa (a − b) menjadi faktor (uji a = b → hasil 0)",
+    "D. substitusi pada rumus beda kubik",
+    "E. menulis 99³ sebagai (100 − 1)³ lalu menjalankan rumus",
+    "F. a³ + b³ ≠ (a+b)³ (kurang 3a²b + 3ab²)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Membuka (a + b)³: empat potongan yang teratur",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "(a+b)³ = (a+b)²·(a+b)"
+    },
+    {
+     "huruf": "B",
+     "judul": "(a − b)³: varian tanda berselang",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "substitusi b → −b pada rumus jumlah"
+    },
+    {
+     "huruf": "C",
+     "judul": "a³ − b³ = (a − b)(a² + ab + b²)",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "mengapa (a − b) menjadi faktor (uji a = b → hasil 0)"
+    },
+    {
+     "huruf": "D",
+     "judul": "a³ + b³ = (a + b)(a² − ab + b²)",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "substitusi pada rumus beda kubik"
+    },
+    {
+     "huruf": "E",
+     "judul": "Aplikasi: penghitungan cepat dan penyederhanaan",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "menulis 99³ sebagai (100 − 1)³ lalu menjalankan rumus"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kesalahan umum pada identitas pangkat 3",
+     "sumber": [
+      "637bb9e3b0a4d710d63ff2589684b5cd",
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0"
+     ],
+     "kunci_pembeda": "a³ + b³ ≠ (a+b)³ (kurang 3a²b + 3ab²)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Pemfaktoran balikan — menulis ulang sebagai perkalian",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. pembuktian dengan mengalikan balik dua faktor",
+    "B. 64 = 8², 9x² = (3x)², t⁶ = (t³)²",
+    "C. faktor bersama terbesar",
+    "D. membatalkan faktor identik pembilang-penyebut",
+    "E. peta keputusan: jumlah suku → tanda → cek pola",
+    "F. a² − b² ≠ (a − b)² (beda: ada dua faktor, tanpa 2ab)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Selisih kuadrat: a² − b² = (a − b)(a + b)",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "pembuktian dengan mengalikan balik dua faktor"
+    },
+    {
+     "huruf": "B",
+     "judul": "Mengenali kuadrat tersembunyi pada tiap suku",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "64 = 8², 9x² = (3x)², t⁶ = (t³)²"
+    },
+    {
+     "huruf": "C",
+     "judul": "Faktor bersama dulu, baru pola",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "faktor bersama terbesar"
+    },
+    {
+     "huruf": "D",
+     "judul": "Aplikasi: menyederhanakan pecahan dan uji habis bilangan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "membatalkan faktor identik pembilang-penyebut"
+    },
+    {
+     "huruf": "E",
+     "judul": "Alur keputusan memilih pemfaktoran",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "peta keputusan: jumlah suku → tanda → cek pola"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kesalahan umum pada pemfaktoran",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "a² − b² ≠ (a − b)² (beda: ada dua faktor, tanpa 2ab)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 20,
+   "judul": "Kesalahan umum menyeluruh",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "B. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "C. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "D. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit",
+    "E. gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kubu tanda: di mana tanda paling sering hilang",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kubu pangkat: aturan yang diserap ke penjumlahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kubu akar: syarat, indeks, dan pencabutan faktor",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kubu pemfaktoran dan penyusunan bentuk",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pertahanan universal: pemeriksaan balik",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "gunakan kasus konkret pada Contoh & latihan sebagai hasil kerja untuk diaudit"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 21,
+   "judul": "Peta batas buku dan daftar periksa akhir",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "795b4e86045cb961f4336a2883fb46e0",
+    "637bb9e3b0a4d710d63ff2589684b5cd"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. operasi pangkat (alih, bagi, pangkat pangkat, eksponen nol/negatif/pecahan)",
+    "B. nilai eksak versus pendekatan",
+    "C. identitas dengan domain",
+    "D. butir tanda (sudah dicek tiap tanda negatif?)",
+    "E. kebiasaan menulis simbol dari situasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Peta kemampuan akhir: apa yang kini bisa dikerjakan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "operasi pangkat (alih, bagi, pangkat pangkat, eksponen nol/negatif/pecahan)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Memilih bentuk hasil: pangkat, akar, atau faktor",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "nilai eksak versus pendekatan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menguji kesetaraan dua bentuk eksak",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "identitas dengan domain"
+    },
+    {
+     "huruf": "D",
+     "judul": "Daftar periksa akhir sebelum buku ditutup",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "butir tanda (sudah dicek tiap tanda negatif?)"
+    },
+    {
+     "huruf": "E",
+     "judul": "Penutup: dari simbol ke kebiasaan berpikir",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "795b4e86045cb961f4336a2883fb46e0",
+      "637bb9e3b0a4d710d63ff2589684b5cd"
+     ],
+     "kunci_pembeda": "kebiasaan menulis simbol dari situasi"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 21
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

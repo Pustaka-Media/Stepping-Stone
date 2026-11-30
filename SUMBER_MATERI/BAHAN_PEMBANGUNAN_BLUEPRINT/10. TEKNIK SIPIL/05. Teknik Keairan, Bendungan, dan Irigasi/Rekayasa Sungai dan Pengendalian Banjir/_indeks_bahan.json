@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "10. TEKNIK SIPIL",
+ "nomor_cabang_dalam_bidang": 5,
+ "nomor_cabang_global": 79,
+ "cabang": "Teknik Keairan, Bendungan, dan Irigasi",
+ "cabang_bernomor": "05. Teknik Keairan, Bendungan, dan Irigasi",
+ "rumpun": "Rekayasa Sungai dan Pengendalian Banjir",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Teknik Keairan, Bendungan, dan Irigasi/Rekayasa Sungai dan Pengendalian Banjir",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/05. Teknik Keairan, Bendungan, dan Irigasi/Rekayasa Sungai dan Pengendalian Banjir",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 6
+ },
+ "buku": [
+  {
+   "nomor_buku": 17,
+   "nama_blueprint": "Blueprint Buku 17.md",
+   "nama_berkas_bahan": "Blueprint Buku 17.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 18,
+   "nama_blueprint": "Blueprint Buku 18.md",
+   "nama_berkas_bahan": "Blueprint Buku 18.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 19,
+   "nama_blueprint": "Blueprint Buku 19.md",
+   "nama_berkas_bahan": "Blueprint Buku 19.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 20,
+   "nama_blueprint": "Blueprint Buku 20.md",
+   "nama_berkas_bahan": "Blueprint Buku 20.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 21,
+   "nama_blueprint": "Blueprint Buku 21.md",
+   "nama_berkas_bahan": "Blueprint Buku 21.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 22,
+   "nama_blueprint": "Blueprint Buku 22.md",
+   "nama_berkas_bahan": "Blueprint Buku 22.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

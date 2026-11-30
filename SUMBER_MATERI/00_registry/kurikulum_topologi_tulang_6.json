@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Topologi",
+ "rumpun": {
+  "06. Homotopi, Grup Pokok, dan Ruang Berkover": {
+   "buku": [
+    "Homotopi, Tipe Homotopi, dan Deformasi-Retraksi",
+    "Grup Pokok: Konstruksi dan Komputasi Dasar",
+    "Ruang Berkover: Klasifikasi dan Tindakan Deck",
+    "Teorema Seifert-van Kampen dan Presentasi Grup",
+    "Aplikasi Grup Pokok: Teorema Dasar Polinomial, Borsuk-Ulam, dan Titik Tetap"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan homotopi",
+      [
+       "dua peta dapat diubah satu ke lain secara kontinu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun homotopi",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "homotopi relatif titik ujung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "sifat homotopi sebagai kesetaraan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun homotopi"
+      ]
+     ],
+     [
+      "kesetaraan tipe homotopi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun homotopi",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "contoh ruang bertipe sama",
+      [
+       "selang dan titik",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "retraksi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun homotopi"
+      ]
+     ],
+     [
+      "deformasi retraksi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun homotopi",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "ruang yang dapat runtuh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "sifat perpanjangan homotopi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun homotopi"
+      ]
+     ],
+     [
+      "invarian homotopi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun homotopi",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "tabel pasangan ruang",
+      [
+       "kolom pasangan",
+       "kolom tipe homotopi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "kesalahan umum homotopi",
+      [
+       "mencampur homeomorfisma dan homotopi",
+       "lupa memasang syarat titik ujung",
+       "menyimpulkan dari satu deformasi",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan menyusun homotopi",
+      [
+       "soal peta pada cakram",
+       "soal peta pada lingkaran",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun homotopi",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "latihan retraksi",
+      [
+       "soal retraksi cakram",
+       "soal retraksi kerucut",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "soal cerita meruntuhkan bentuk",
+      [
+       "membaca data",
+       "menyusun deformasi",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir tipe homotopi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun homotopi",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "homotopi dan invarian",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa deformasi"
+      ]
+     ],
+     [
+      "kajian kasus tipe homotopi cincin",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan gelung dan pangkal",
+      [
+       "jalur tertutup berpangkal tetap",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun gelung",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "homotopi gelung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "operasi gabung gelung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gelung"
+      ]
+     ],
+     [
+      "membentuk grup pokok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gelung",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "unsur identitas dan invers",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "grup pokok lingkaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gelung"
+      ]
+     ],
+     [
+      "grup pokok ruang kontraktibel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gelung",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "grup pokok hasil kali",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "sifat funktorial",
+      [
+       "peta kontinu memberi homomorfisma",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kebebasan dari pilihan pangkal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gelung",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "tabel grup pokok ruang baku",
+      [
+       "kolom ruang",
+       "kolom grup pokok",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "kesalahan umum grup pokok",
+      [
+       "mencampur gelung dan jalur biasa",
+       "lupa arah gabung",
+       "menganggap semua gelung homotopik",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan kelas gelung",
+      [
+       "soal cakram",
+       "soal lingkaran",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun gelung",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "latihan komputasi dasar",
+      [
+       "soal hasil kali ruang",
+       "soal ruang kontraktibel",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "soal cerita menghitung lilitan",
+      [
+       "membaca data",
+       "menyusun gelung",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir grup pokok",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gelung",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "grup pokok dan invarian",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelas homotopi"
+      ]
+     ],
+     [
+      "kajian kasus grup pokok torus",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan ruang berkover",
+      [
+       "peta yang melipat rata di sekitar tiap titik",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa lipatan",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "contoh ruang berkover",
+      [
+       "garis di atas lingkaran",
+       "bidang di atas torus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "lipatan dan serat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa lipatan"
+      ]
+     ],
+     [
+      "sifat angkat jalur",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa lipatan",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "sifat angkat homotopi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "tindakan kelompok deck",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa lipatan"
+      ]
+     ],
+     [
+      "kuotien oleh tindakan deck",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa lipatan",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "ruang berkover universal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "hubungan dengan grup pokok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa lipatan"
+      ]
+     ],
+     [
+      "klasifikasi ruang berkover",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa lipatan",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "tabel contoh berkover",
+      [
+       "kolom ruang dasar",
+       "kolom berkover dan lipatan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "kesalahan umum ruang berkover",
+      [
+       "menganggap setiap peta berkover",
+       "salah menghitung lipatan",
+       "mengabaikan syarat keterhubungan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan angkat jalur",
+      [
+       "soal garis di atas lingkaran",
+       "soal bidang di atas torus",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa lipatan",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "latihan klasifikasi",
+      [
+       "soal lipatan dua",
+       "soal lipatan tiga",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "soal cerita melipat lingkaran",
+      [
+       "membaca data",
+       "menyusun berkover",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak berkover",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa lipatan",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "berkover dan simetri",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa tindakan deck"
+      ]
+     ],
+     [
+      "kajian kasus berkover lingkaran berlipat tiga",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan membagi ruang menjadi dua bagian",
+      [
+       "menghitung grup pokok lewat potongan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membagi ruang",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "pernyataan teorema Seifert-van Kampen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "syarat irisan terhubung jalur",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membagi ruang"
+      ]
+     ],
+     [
+      "produk bebas grup",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membagi ruang",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "presentasi grup",
+      [
+       "pembangkit dan relasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "menyusun presentasi dari penempelan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membagi ruang"
+      ]
+     ],
+     [
+      "grup pokok gabungan dua bidang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membagi ruang",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "grup pokok permukaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "menyederhanakan presentasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membagi ruang"
+      ]
+     ],
+     [
+      "tafsiran relasi pada gelung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membagi ruang",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "tabel ruang dan presentasinya",
+      [
+       "kolom ruang",
+       "kolom presentasi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "kesalahan umum van Kampen",
+      [
+       "lupa memeriksa irisan terhubung",
+       "salah menyusun relasi",
+       "mencampur produk bebas dan langsung",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan gabungan sederhana",
+      [
+       "soal dua cakram",
+       "soal lingkaran dan cakram",
+       "soal campuran",
+       "pembahasan",
+       "latihan membagi ruang",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "latihan presentasi",
+      [
+       "soal satu relasi",
+       "soal dua relasi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "soal cerita menghitung gelung gabungan",
+      [
+       "membaca data",
+       "membagi ruang",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kerumitan presentasi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membagi ruang",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "van Kampen dan klasifikasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa presentasi"
+      ]
+     ],
+     [
+      "kajian kasus grup pokok dua lingkaran bersinggungan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan menerapkan grup pokok",
+      [
+       "mengubah pertanyaan menjadi soal gelung",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memakai angka lilit",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "angka lilit sebagai bilangan bulat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "menghitung angka lilit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai angka lilit"
+      ]
+     ],
+     [
+      "teorema dasar polinomial melalui lilitan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai angka lilit",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "tafsiran bukti topologis aljabar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "teorema Borsuk-Ulam bentuk bidang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai angka lilit"
+      ]
+     ],
+     [
+      "tafsiran Borsuk-Ulam pada suhu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai angka lilit",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "titik tetap Brouwer bidang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "hubungan Brouwer dan grup pokok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai angka lilit"
+      ]
+     ],
+     [
+      "contoh penerapan pada persamaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai angka lilit",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "tabel teorema dan alatnya",
+      [
+       "kolom teorema",
+       "kolom alat topologis",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "kesalahan umum penerapan",
+      [
+       "memakai hasil di luar dimensi berlaku",
+       "salah menghitung lilitan",
+       "menyimpulkan dari kasus khusus saja",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan angka lilit",
+      [
+       "soal satu lilitan",
+       "soal dua lilitan",
+       "soal campuran",
+       "pembahasan",
+       "latihan memakai angka lilit",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "latihan teorema titik tetap",
+      [
+       "soal cakram",
+       "soal peta tanpa titik tetap",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "soal cerita dua titik bersuhu sama",
+      [
+       "membaca masalah",
+       "memakai Borsuk-Ulam",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir letak titik tetap",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai angka lilit",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "aplikasi dan keterbatasan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa akibat teorema"
+      ]
+     ],
+     [
+      "kajian kasus bukti topologis teorema aljabar",
+      [
+       "membaca data",
+       "menyusun bukti",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "homotopi antar-pemetaan, kesetaraan tipe homotopi, retraksi-runtuh, dan sifat perpanjangan homotopi; homotopi ordo tinggi beserta koherensinya menjadi milik jenjang lanjut, dan teori grup dasar yang dipakai menjadi milik cabang Aljabar Buku 12–16.",
+    "pembangunan grup pokok, sifat funktorialnya, serta perhitungannya pada lingkaran, sfera, dan ruang hasil-produk; teori grup seperti produk bebas dan presentasi menjadi milik cabang Aljabar Buku 12–16, dan teori ruang berkover menjadi milik Buku 26.",
+    "sifat lipatan, sifat angkat pemetaan, tindakan deck, serta klasifikasi ruang berkover termasuk yang universal; homotopi lanjutan menjadi milik Buku 24, dan aksi grup pada ruang secara umum menjadi milik Buku 38.",
+    "perhitungan grup pokok lewat teorema Seifert-van Kampen, produk bebas, dan presentasi grup tersambung; materi teori grup abstrak menjadi milik cabang Aljabar Buku 12–16, dan penerapan hasil hitungannya menjadi milik Buku 28.",
+    "penerapan grup pokok pada Teorema Dasar Polinomial lewat angka lilit, teorema Borsuk-Ulam, dan titik tetap Brouwer; pernyataan keberadaan akar polinomial menjadi milik cabang Aljabar Buku 05, dan analisis fungsi kompleks yang menyertainya menjadi milik cabang Aljabar Buku 10."
+   ]
+  }
+ }
+}

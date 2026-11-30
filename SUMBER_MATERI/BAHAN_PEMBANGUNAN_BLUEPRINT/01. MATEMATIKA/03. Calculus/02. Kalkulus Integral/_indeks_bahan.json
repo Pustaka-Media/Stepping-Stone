@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "01. MATEMATIKA",
+ "nomor_cabang_dalam_bidang": 3,
+ "nomor_cabang_global": 3,
+ "cabang": "Calculus",
+ "cabang_bernomor": "03. Calculus",
+ "rumpun": "02. Kalkulus Integral",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/02. Kalkulus Integral",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/02. Kalkulus Integral",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 114,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 6,
+  "kerangka_kosong": 0
+ },
+ "buku": [
+  {
+   "nomor_buku": 9,
+   "nama_blueprint": "Blueprint Buku 09.md",
+   "nama_berkas_bahan": "Blueprint Buku 09.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 10,
+   "nama_blueprint": "Blueprint Buku 10.md",
+   "nama_berkas_bahan": "Blueprint Buku 10.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 11,
+   "nama_blueprint": "Blueprint Buku 11.md",
+   "nama_berkas_bahan": "Blueprint Buku 11.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 22,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 12,
+   "nama_blueprint": "Blueprint Buku 12.md",
+   "nama_berkas_bahan": "Blueprint Buku 12.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 16,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 13,
+   "nama_blueprint": "Blueprint Buku 13.md",
+   "nama_berkas_bahan": "Blueprint Buku 13.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 18,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 14,
+   "nama_blueprint": "Blueprint Buku 14.md",
+   "nama_berkas_bahan": "Blueprint Buku 14.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 20,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  }
+ ]
+}

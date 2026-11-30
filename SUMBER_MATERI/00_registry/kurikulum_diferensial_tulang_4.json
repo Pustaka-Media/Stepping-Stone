@@ -1,0 +1,776 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Persamaan Diferensial",
+ "rumpun": {
+  "04. Transformasi Laplace": {
+   "buku": [
+    "Transformasi Laplace: Definisi, Sifat, dan Invers",
+    "Transformasi Laplace: Fungsi Step, Impuls, dan Masalah Nilai Awal",
+    "Fungsi Transfer, Respon Impuls, dan Konvolusi",
+    "Penyelesaian Sistem Linier dengan Transformasi Laplace"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan transformasi Laplace",
+      [
+       "mengubah fungsi waktu ke fungsi parameter",
+       "contoh sederhana",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung transformasi",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "transformasi fungsi asas",
+      [
+       "fungsi tetapan",
+       "fungsi pangkat",
+       "fungsi eksponen",
+       "memeriksa hasil",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "linieritas transformasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung transformasi"
+      ]
+     ],
+     [
+      "transformasi turunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung transformasi",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "transformasi integral",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "transformasi fungsi sinus dan kosinus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung transformasi"
+      ]
+     ],
+     [
+      "sifat pergeseran waktu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung transformasi",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "sifat pergeseran parameter",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "perkalian dengan peubah waktu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung transformasi"
+      ]
+     ],
+     [
+      "transformasi fungsi terbagi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung transformasi",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "invers melalui pecahan parsial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "invers dengan pergeseran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung transformasi"
+      ]
+     ],
+     [
+      "syarat keberadaan transformasi",
+      [
+       "pertumbuhan terkendali",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung transformasi",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "tabel transformasi dasar",
+      [
+       "kolom fungsi",
+       "kolom hasil transformasi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "kesalahan umum transformasi Laplace",
+      [
+       "lupa syarat awal pada turunan",
+       "salah tabel",
+       "salah pecahan parsial",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan transformasi langsung",
+      [
+       "soal polinom",
+       "soal eksponen dan sinus",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung transformasi",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "latihan invers",
+      [
+       "soal pecahan sederhana",
+       "soal pecahan berulang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa syarat berlaku"
+      ]
+     ],
+     [
+      "kajian kasus membaca tabel transformasi",
+      [
+       "membaca data",
+       "menghitung",
+       "memeriksa",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan fungsi langkah",
+      [
+       "menyala pada satu waktu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun pembebanan",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "transformasi fungsi langkah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "menyusun fungsi terbagi dengan langkah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pembebanan"
+      ]
+     ],
+     [
+      "gagasan fungsi impuls",
+      [
+       "lonjakan sesaat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun pembebanan",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "transformasi impuls satuan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "mengubah masalah nilai awal",
+      [
+       "menerapkan transformasi pada persamaan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menyelesaikan masalah orde dua",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pembebanan",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "menyelesaikan masalah orde tinggi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "pembebanan diskontinu bertahap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pembebanan"
+      ]
+     ],
+     [
+      "pembebanan impuls pada sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun pembebanan",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "menafsirkan solusi di tiap selang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "tabel pasangan langkah dan impuls",
+      [
+       "kolom bentuk",
+       "kolom transformasi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum pembebanan diskontinu",
+      [
+       "salah menulis selang aktif",
+       "lupa pergeseran waktu",
+       "salah tanda impuls",
+       "cara memperbaiki",
+       "latihan menyusun pembebanan",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "latihan fungsi langkah",
+      [
+       "soal satu loncat",
+       "soal dua loncat",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "latihan masalah nilai awal",
+      [
+       "soal orde dua",
+       "soal orde tiga",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita beban dinyalakan lalu dimatikan",
+      [
+       "membaca data",
+       "menyusun pembebanan",
+       "menghitung",
+       "memeriksa",
+       "latihan menyusun pembebanan",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "menaksir respon sesaat",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik loncat"
+      ]
+     ],
+     [
+      "kajian kasus saklar rangkaian berdenyut",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan fungsi transfer",
+      [
+       "nisbah keluaran masukan di ranah transformasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun fungsi transfer",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "menyusun fungsi transfer",
+      [
+       "dari persamaan sistem",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "respon impuls",
+      [
+       "keluaran untuk impuls satuan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "respon langkah",
+      [
+       "keluaran untuk langkah satuan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun fungsi transfer",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "hubungan keduanya",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "teorema konvolusi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi transfer"
+      ]
+     ],
+     [
+      "menghitung konvolusi langsung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi transfer",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "menghitung konvolusi lewat transformasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "respon atas masukan sembarang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi transfer"
+      ]
+     ],
+     [
+      "menafsirkan kutub fungsi transfer",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi transfer",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "sistem orde dua dan peredaman",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "tabel pasangan fungsi transfer",
+      [
+       "kolom persamaan",
+       "kolom fungsi transfer",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum fungsi transfer",
+      [
+       "lupa syarat awal nol",
+       "salah menafsirkan konvolusi",
+       "salah menentukan kutub",
+       "cara memperbaiki",
+       "latihan menyusun fungsi transfer",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "latihan fungsi transfer",
+      [
+       "soal orde satu",
+       "soal orde dua",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "latihan konvolusi",
+      [
+       "soal konvolusi langsung",
+       "soal lewat transformasi",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita respon sistem terhadap beban",
+      [
+       "membaca data",
+       "menyusun fungsi transfer",
+       "menghitung",
+       "menafsirkan",
+       "latihan menyusun fungsi transfer",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "menaksir bentuk respon",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa respon impuls"
+      ]
+     ],
+     [
+      "kajian kasus respon aktuator",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan sistem diselesaikan dengan transformasi",
+      [
+       "dua persamaan sekaligus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mentransformasi sistem",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "mentransformasi sistem dua peubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "menyelesaikan aljabar keluaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mentransformasi sistem"
+      ]
+     ],
+     [
+      "invers untuk tiap peubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mentransformasi sistem",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "sistem tiga peubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "sistem dengan pembebanan luar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mentransformasi sistem"
+      ]
+     ],
+     [
+      "sistem dengan syarat awal tidak nol",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mentransformasi sistem",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "matriks fungsi transfer sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "mengubah persamaan orde tinggi menjadi sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mentransformasi sistem"
+      ]
+     ],
+     [
+      "menafsirkan hasil di ranah waktu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mentransformasi sistem",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "tabel langkah penyelesaian sistem",
+      [
+       "kolom langkah",
+       "kolom hasil antara",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "kesalahan umum sistem dengan transformasi",
+      [
+       "lupa syarat awal tiap peubah",
+       "salah matriks koefisien",
+       "salah invers",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan sistem dua peubah",
+      [
+       "soal homogen",
+       "soal berpembebanan",
+       "soal campuran",
+       "pembahasan",
+       "latihan mentransformasi sistem",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "latihan sistem tiga peubah",
+      [
+       "soal homogen",
+       "soal berpembebanan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "soal cerita dua tangki terhubung",
+      [
+       "membaca model",
+       "mentransformasi",
+       "menghitung",
+       "menafsirkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir perilaku jangka panjang",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mentransformasi sistem",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "transformasi dan bentuk matriks",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat awal"
+      ]
+     ],
+     [
+      "kajian kasus rangkaian tergandeng",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "transformasi Laplace — transformasi, sifat linier serta diferensial, tabel, dan invers; turunan serta integral parsial dasarnya menjadi milik cabang Calculus Buku 16, penerapan pada masalah nilai awalnya menjadi milik Buku 14, transformasi deret serta Fourier menjadi milik cabang Calculus Buku 34.",
+    "fungsi langkah serta impuls, transformasi masalah nilai awal orde tinggi, dan penyelesaian pembebanan diskontinu; transformasi dasar serta inversnya menjadi milik Buku 13, sistem serta fungsi transfernya menjadi milik Buku 15–16, pembebanan analitik tanpa transformasi menjadi milik Buku 07.",
+    "fungsi transfer, respon impuls, konvolusi, serta penafsiran sifat sistem dari balasan; penyelesaian sistem matriksnya menjadi milik rumpun 05, model sirkuit serta getarannya menjadi milik rumpun 09, teori transformasi dasarnya menjadi milik Buku 13.",
+    "penyelesaian sistem linier serta persamaan orde tinggi melalui transformasi Laplace dan aljabar sistem; metode ruang fasa serta eigen waktunya menjadi milik rumpun 05, teori transformasi dasarnya menjadi milik Buku 13, model sirkuit penerapannya menjadi milik rumpun 09."
+   ]
+  }
+ }
+}

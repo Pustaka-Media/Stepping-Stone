@@ -1,0 +1,126 @@
+{
+ "schema_version": "1.0.0",
+ "dibuat": "2026-11-30",
+ "maksud": "Bagian kedua peta kurikulum Aritmatika (rumpun 06-09).",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "02. Aritmatika",
+ "rumpun": {
+  "06. Perbandingan, Rasio & Aritmatika Sosial": {
+   "buku": [
+    "Perbandingan Senilai dan Berbalik Nilai",
+    "Rasio, Skala, dan Peta",
+    "Untung, Rugi, dan Harga Beli",
+    "Aritmatika Sosial Sehari-hari"
+   ],
+   "bab": [
+    ["arti perbandingan", ["membandingkan dua besaran", "menulis perbandingan dengan titik dua", "menyederhanakan perbandingan", "perbandingan tiga besaran", "satuan yang harus disamakan"]],
+    ["perbandingan senilai", ["ciri besaran senilai", "tabel nilai berpasangan", "menghitung nilai yang hilang", "perkalian silang", "memeriksa kewajaran hasil"]],
+    ["perbandingan berbalik nilai", ["ciri berbalik nilai", "pekerja dan waktu", "kecepatan dan waktu tempuh", "menghitung nilai yang hilang", "membedakan dari senilai"]],
+    ["skala pada gambar", ["arti skala", "jarak pada peta ke jarak nyata", "jarak nyata ke gambar", "skala pada denah rumah", "memilih skala yang masuk akal"]],
+    ["rasio pada campuran", ["resep dan perbandingan bahan", "menggandakan campuran", "memperkecil campuran", "kadar dalam campuran", "memeriksa kekentalan hasil"]],
+    ["rasio bagian dan keseluruhan", ["membagi jumlah menurut rasio", "menentukan bagian terbesar", "selisih dua bagian", "rasio dengan tiga bagian", "memeriksa jumlah akhir"]],
+    ["kecepatan sebagai perbandingan", ["jarak per satuan waktu", "menghitung jarak", "menghitung waktu", "mengubah satuan kecepatan", "kecepatan rata-rata perjalanan"]],
+    ["harga satuan", ["harga per kilogram", "harga per lembar", "memilih kemasan lebih murah", "harga satuan berbeda satuan", "menghitung belanja campuran"]],
+    ["untung dan rugi", ["harga beli dan harga jual", "untung sebagai selisih", "rugi sebagai selisih", "menentukan persentase untung", "menentukan persentase rugi"]],
+    ["harga jual dari persentase", ["menghitung harga jual", "menghitung harga beli dari untung", "menghitung harga beli dari rugi", "memeriksa dengan persentase", "soal pedagang pasar"]],
+    ["diskon dan rabat", ["diskon tunggal", "diskon berganda", "harga setelah diskon", "diskon dan pajak", "membandingkan dua toko"]],
+    ["bruto, netto, dan tara", ["arti bruto dan netto", "tara sebagai kemasan", "persentase tara", "menghitung harga bersih", "memeriksa berat pada label"]],
+    ["bunga tunggal dan pajak", ["bunga per tahun", "bunga per bulan", "saldo setelah menabung", "pajak sebagai persen", "memilih tabungan lebih untung"]],
+    ["angsuran dan sisa hutang", ["angsuran tetap", "sisa setelah beberapa bulan", "bunga pada angsuran", "total pembayaran", "membandingkan dua penawaran"]],
+    ["grafik dan tabel perbandingan", ["membaca tabel nilai", "membaca grafik garis lurus", "menentukan nilai dari grafik", "menggambar grafik dari tabel", "grafik berbalik nilai"]],
+    ["soal cerita perbandingan", ["memilih senilai atau berbalik", "menyusun tabel bantu", "menulis langkah penyelesaian", "memeriksa satuan", "menulis kesimpulan"]],
+    ["taksiran pada aritmatika sosial", ["menaksir harga belanja", "menaksir untung", "menaksir diskon", "memutuskan taksiran cukup", "membandingkan dengan hasil tepat"]],
+    ["menyusun rencana belanja", ["menyusun daftar kebutuhan", "memilih kemasan", "menghitung total dan kembalian", "memeriksa sisa uang", "menulis laporan singkat"]]
+   ]
+  },
+  "07. Pangkat, Akar & Operasi Lanjut": {
+   "buku": [
+    "Pangkat dan Sifatnya",
+    "Akar Kuadrat dan Akar Pangkat Tiga",
+    "Bilangan Berpangkat Besar dan Notasi Ilmiah",
+    "Operasi Lanjut pada Bilangan",
+    "Pangkat dan Akar dalam Terapan"
+   ],
+   "bab": [
+    ["arti pangkat", ["pangkat sebagai perkalian berulang", "basis dan eksponen", "pangkat dua dan pangkat tiga", "menghitung pangkat bilangan kecil", "menulis hasil dalam bentuk pangkat"]],
+    ["sifat perkalian pangkat", ["basis sama dikalikan", "menjumlahkan eksponen", "memeriksa dengan uraian", "pangkat pada variabel", "menyederhanakan bentuk"]],
+    ["sifat pembagian pangkat", ["basis sama dibagi", "mengurangkan eksponen", "hasil eksponen nol", "eksponen negatif", "menyederhanakan pecahan berpangkat"]],
+    ["pangkat dari pangkat", ["mengalikan eksponen", "pangkat pada hasil kali", "pangkat pada pecahan", "memeriksa dengan contoh angka", "menyederhanakan bertahap"]],
+    ["pangkat nol dan negatif", ["mengapa pangkat nol sama dengan satu", "arti eksponen negatif", "menulis ulang sebagai pecahan", "menghitung nilai eksponen negatif", "memeriksa pola"]],
+    ["akar kuadrat", ["akar sebagai kebalikan pangkat dua", "akar kuadrat sempurna", "menaksir akar bukan sempurna", "akar pada pecahan", "memeriksa hasil dengan kuadrat"]],
+    ["sifat akar", ["akar dari hasil kali", "akar dari hasil bagi", "menyederhanakan akar", "menjumlah akar sejenis", "membandingkan dua akar"]],
+    ["akar pangkat tiga", ["arti akar pangkat tiga", "kubik sempurna", "tanda negatif pada akar pangkat tiga", "menaksir akar pangkat tiga", "memeriksa dengan kubik"]],
+    ["bilangan irasional sederhana", ["akar yang bukan bilangan bulat", "menaksir letak pada garis bilangan", "membandingkan dua bentuk akar", "menyederhanakan bentuk akar", "kapan bentuk akar dibutuhkan"]],
+    ["notasi ilmiah lanjutan", ["mengubah bilangan besar", "mengubah bilangan kecil", "perkalian pada notasi ilmiah", "pembagian pada notasi ilmiah", "menjumlah dengan eksponen sama"]],
+    ["operasi campuran berpangkat", ["urutan operasi", "tanda kurung pada pangkat", "pangkat pada bilangan negatif", "menyusun langkah", "memeriksa tanda hasil"]],
+    ["faktorisasi dengan pangkat", ["faktorisasi prima berpangkat", "menyederhanakan dengan FPB", "KPK dalam bentuk pangkat", "akar dari faktorisasi prima", "memeriksa hasil"]],
+    ["pertumbuhan dan pelipatan", ["pelipatan dua berulang", "pertumbuhan penduduk sederhana", "bunga berbunga sederhana", "membaca tabel pertumbuhan", "menaksir nilai berikutnya"]],
+    ["pangkat pada pengukuran", ["satuan luas dan pangkat dua", "satuan volume dan pangkat tiga", "mengubah satuan berpangkat", "menghitung luas dari sisi", "menghitung volume kubus"]],
+    ["akar pada geometri", ["sisi dari luas persegi", "diagonal persegi", "teorema Pythagoras sederhana", "menaksir panjang", "memeriksa hasil dengan gambar"]],
+    ["taksiran dan ketelitian", ["membulatkan hasil akar", "menentukan banyak angka penting", "menaksir hasil perkalian pangkat", "menilai kewajaran jawaban", "menulis hasil akhir rapi"]],
+    ["soal cerita pangkat dan akar", ["mengenali besaran berpangkat", "memilih operasi", "menyusun langkah", "memeriksa satuan", "menulis kesimpulan"]],
+    ["menyusun tabel dan pola", ["membuat tabel pangkat", "menemukan pola eksponen", "memprediksi suku berikutnya", "memeriksa prediksi dengan hitungan", "menjelaskan pola yang ditemukan"]]
+   ]
+  },
+  "08. Pengukuran & Konversi Satuan": {
+   "buku": [
+    "Panjang dan Jarak",
+    "Massa dan Berat",
+    "Waktu dan Kalender",
+    "Luas dan Volume",
+    "Suhu dan Satuan Lain",
+    "Konversi Satuan dalam Soal",
+    "Pengukuran dan Ketelitian"
+   ],
+   "bab": [
+    ["besaran dan satuan", ["besaran yang diukur", "satuan baku dan tidak baku", "menulis hasil ukur dengan satuan", "ketelitian alat ukur", "kesalahan membaca alat"]],
+    ["satuan panjang", ["milimeter sampai kilometer", "hubungan antar satuan panjang", "mengubah satuan naik", "mengubah satuan turun", "memilih satuan yang tepat"]],
+    ["mengukur panjang", ["mengukur dengan penggaris", "mengukur dengan meteran", "mengukur benda tidak lurus", "mencatat hasil ukur", "menghitung selisih ukuran"]],
+    ["keliling dan panjang total", ["keliling bangun sederhana", "panjang tali yang dibutuhkan", "jarak tempuh berkeliling", "menghitung sisa bahan", "memeriksa hasil dengan gambar"]],
+    ["satuan massa", ["gram sampai kilogram", "hubungan antar satuan massa", "mengubah satuan massa", "menimbang bahan", "memilih satuan yang tepat"]],
+    ["bruto, netto, tara pada kemasan", ["membaca label kemasan", "menghitung isi bersih", "berat kemasan", "total berat belanja", "memeriksa kewajaran label"]],
+    ["satuan waktu", ["detik, menit, jam", "hubungan antar satuan waktu", "mengubah jam ke menit", "menghitung selang waktu", "menjumlah waktu kegiatan"]],
+    ["kalender dan tanggal", ["nama bulan dan jumlah hari", "tahun kabisat", "menghitung selisih tanggal", "menghitung umur", "menentukan hari pada tanggal"]],
+    ["jadwal dan durasi", ["menyusun jadwal harian", "menghitung durasi kegiatan", "waktu mulai dan selesai", "menghitung istirahat", "memeriksa jadwal yang mungkin"]],
+    ["satuan luas", ["sentimeter persegi dan meter persegi", "mengubah satuan luas", "luas persegi dan persegi panjang", "luas bangun gabungan", "memilih satuan luas"]],
+    ["satuan volume", ["kubik dan liter", "hubungan liter dan mililiter", "volume balok", "volume bangun gabungan", "memilih satuan volume"]],
+    ["kapasitas dan debit", ["volume per satuan waktu", "menghitung waktu pengisian", "menghitung volume terisi", "mengubah satuan debit", "memeriksa hasil dengan taksiran"]],
+    ["satuan suhu", ["celcius dan reamur", "fahrenheit", "mengubah antarskala", "suhu pada soal cerita", "memeriksa titik tetap"]],
+    ["satuan lain dan kecepatan", ["satuan kecepatan", "mengubah kilometer per jam ke meter per detik", "satuan energi sederhana", "satuan pada label produk", "memilih satuan yang lazim"]],
+    ["konversi bertingkat", ["dua kali mengubah satuan", "satuan campuran", "mengubah sebelum menghitung", "kesalahan karena lupa mengubah", "memeriksa hasil akhir"]],
+    ["taksiran hasil ukur", ["membulatkan hasil ukur", "menaksir panjang tanpa alat", "menaksir berat", "menilai kewajaran taksiran", "membandingkan dengan hasil ukur"]],
+    ["soal cerita pengukuran", ["memilih operasi", "menyamakan satuan lebih dahulu", "menyusun langkah", "memeriksa satuan jawaban", "menulis kesimpulan"]],
+    ["menyusun laporan pengukuran", ["mencatat data dalam tabel", "menulis satuan pada setiap angka", "menghitung rata-rata sederhana", "menyajikan hasil", "memeriksa konsistensi data"]]
+   ]
+  },
+  "09. Penalaran & Olimpiade Aritmatika": {
+   "buku": [
+    "Pola Bilangan dan Barisan",
+    "Teka-teki Aritmatika",
+    "Strategi Menghitung Cepat",
+    "Soal Olimpiade Tingkat Dasar",
+    "Pembuktian dan Penalaran"
+   ],
+   "bab": [
+    ["mengenali pola", ["pola gambar berulang", "pola bilangan naik tetap", "pola selisih bertingkat", "pola bergantian dua aturan", "menulis aturan pola"]],
+    ["barisan aritmatika sederhana", ["beda tetap", "mencari suku berikutnya", "mencari suku ke-n", "jumlah beberapa suku", "memeriksa dengan tabel"]],
+    ["barisan geometri sederhana", ["rasio tetap", "melipat berulang", "mencari suku berikutnya", "membandingkan dengan aritmatika", "penerapan pada pertumbuhan"]],
+    ["pola pada bangun", ["jumlah batang korek api", "pola ubin", "menghitung keliling bertingkat", "memprediksi bangun berikutnya", "memeriksa dengan gambar"]],
+    ["teka-teki bilangan", ["menebak bilangan dari petunjuk", "bilangan yang hilang", "teka-teki umur", "teka-teki timbangan", "memeriksa jawaban dengan semua petunjuk"]],
+    ["teka-teki logika aritmatika", ["pernyataan benar dan salah", "menyusun urutan dari petunjuk", "menentukan siapa memiliki berapa", "tabel kemungkinan", "menyingkirkan kemungkinan"]],
+    ["strategi menghitung cepat", ["mengelompokkan yang berjumlah sepuluh", "memakai sifat penyebaran", "mengalikan dengan 5 dan 25", "mengurangkan dari bilangan bulat", "memeriksa hasil cara biasa"]],
+    ["sifat bilangan untuk berhitung", ["bilangan genap dan ganjil", "jumlah bilangan berurutan", "selisih kuadrat", "keterbagian sebagai jalan pintas", "memeriksa dengan contoh"]],
+    ["perhitungan mundur", ["bekerja dari hasil akhir", "membalik operasi", "menyusun diagram alur", "memeriksa dengan maju", "memilih kapan cara ini dipakai"]],
+    ["masalah usia", ["usia sekarang dan beberapa tahun lagi", "selisih usia tetap", "perbandingan usia", "menyusun persamaan sederhana", "memeriksa jawaban"]],
+    ["masalah kerja bersama", ["laju kerja per hari", "bekerja bersama", "waktu selesai bersama", "memeriksa dengan bagian pekerjaan", "variasi jumlah pekerja"]],
+    ["masalah campuran dan timbangan", ["mencampur dua bahan", "kadar campuran", "menimbang dengan dua anak timbangan", "mencari komposisi", "memeriksa total berat"]],
+    ["menghitung banyak cara sederhana", ["aturan perkalian", "menyusun bilangan dari angka", "memilih pasangan", "mendaftar kemungkinan", "memeriksa tidak ada yang terlewat"]],
+    ["prinsip kandang merpati sederhana", ["membagi benda ke kotak", "menjamin dua benda sekotak", "menerapkan pada tanggal lahir", "menerapkan pada warna", "menjelaskan alasan jaminan"]],
+    ["soal olimpiade bilangan", ["membaca soal dengan teliti", "menulis yang diketahui", "mencoba kasus kecil", "menemukan pola", "menuliskan jawaban disertai alasan"]],
+    ["soal olimpiade kombinatorik", ["menghitung susunan", "menghitung pilihan", "menghindari hitung ganda", "membuat daftar sistematis", "memeriksa dengan cara lain"]],
+    ["pembuktian sederhana", ["membuktikan dengan contoh lengkap", "membuktikan dengan kontradiksi sederhana", "membuktikan dengan parity", "menulis argumen runtut", "memeriksa celah argumen"]],
+    ["menyusun soal sendiri", ["mengubah soal yang sudah ada", "menyusun soal berpola", "menyusun soal bertingkat kesulitan", "menukar soal dengan teman", "menilai kualitas soal"]]
+   ]
+  }
+ }
+}

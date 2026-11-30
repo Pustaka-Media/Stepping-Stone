@@ -1,0 +1,1296 @@
+{
+ "schema_version": "1.0.0",
+ "dibuat": "2026-11-30",
+ "maksud": "Tulang bab khusus per buku untuk rumpun 08 Aritmatika (7 buku).",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "02. Aritmatika",
+ "rumpun": {
+  "08. Pengukuran & Konversi Satuan": {
+   "buku": [
+    "Panjang dan Jarak",
+    "Massa dan Berat",
+    "Waktu dan Kalender",
+    "Luas dan Volume",
+    "Suhu dan Satuan Lain",
+    "Konversi Satuan dalam Soal",
+    "Pengukuran dan Ketelitian"
+   ],
+   "tulang": [
+    [
+     [
+      "besaran panjang",
+      [
+       "arti panjang",
+       "satuan baku",
+       "alat ukur panjang",
+       "contoh benda",
+       "memeriksa hasil ukur"
+      ]
+     ],
+     [
+      "satuan panjang",
+      [
+       "milimeter sampai kilometer",
+       "hubungan antar satuan",
+       "memilih satuan tepat",
+       "contoh",
+       "mengukur ulang dengan alat lain"
+      ]
+     ],
+     [
+      "mengubah satuan ke satuan lebih kecil",
+      [
+       "aturan perkalian sepuluh",
+       "contoh",
+       "mengukur ulang dengan alat lain",
+       "membaca skala dengan teliti",
+       "menulis catatan ukur"
+      ]
+     ],
+     [
+      "mengubah satuan ke satuan lebih besar",
+      [
+       "aturan pembagian sepuluh",
+       "contoh",
+       "mengukur ulang dengan alat lain",
+       "membaca skala dengan teliti",
+       "menulis catatan ukur"
+      ]
+     ],
+     [
+      "mengukur dengan penggaris",
+      [
+       "membaca skala",
+       "ketelitian alat",
+       "contoh",
+       "kesalahan lazim",
+       "mengukur ulang dengan alat lain"
+      ]
+     ],
+     [
+      "mengukur dengan meteran",
+      [
+       "benda panjang",
+       "membaca angka",
+       "mencatat hasil",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur"
+      ]
+     ],
+     [
+      "mengukur benda tidak lurus",
+      [
+       "memakai tali",
+       "menandai titik",
+       "mengukur tali",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur"
+      ]
+     ],
+     [
+      "keliling bangun datar",
+      [
+       "persegi",
+       "persegi panjang",
+       "bangun gabungan",
+       "contoh",
+       "mengukur ulang dengan alat lain"
+      ]
+     ],
+     [
+      "panjang sambungan",
+      [
+       "menyambung potongan",
+       "contoh",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur",
+       "ukuran lain yang setara"
+      ]
+     ],
+     [
+      "selisih panjang",
+      [
+       "membandingkan dua ukuran",
+       "contoh",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur",
+       "ukuran lain yang setara"
+      ]
+     ],
+     [
+      "jarak pada peta",
+      [
+       "memakai skala",
+       "contoh",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur",
+       "membaca skala dengan teliti"
+      ]
+     ],
+     [
+      "jarak tempuh",
+      [
+       "menjumlah rute",
+       "contoh",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur",
+       "ukuran lain yang setara"
+      ]
+     ],
+     [
+      "taksiran panjang",
+      [
+       "menaksir tanpa alat",
+       "contoh",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur",
+       "membaca skala dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan lazim panjang",
+      [
+       "salah satuan",
+       "salah membaca skala",
+       "salah konversi",
+       "cara memeriksa",
+       "latihan bertingkat"
+      ]
+     ],
+     [
+      "soal cerita panjang",
+      [
+       "menyusun langkah",
+       "mengukur ulang dengan alat lain",
+       "menulis catatan ukur",
+       "ukuran lain yang setara",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek mengukur ruangan",
+      [
+       "menyiapkan alat",
+       "mengumpulkan data",
+       "menyajikan hasil",
+       "memeriksa data",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "laporan pengukuran panjang",
+      [
+       "menyusun tabel",
+       "menulis satuan",
+       "menghitung rata-rata",
+       "memeriksa data",
+       "menilai laporan"
+      ]
+     ],
+     [
+      "menguji panjang dan jarak",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan strategi"
+      ]
+     ]
+    ],
+    [
+     [
+      "arti massa",
+      [
+       "massa dan berat",
+       "satuan massa",
+       "alat ukur",
+       "contoh",
+       "menimbang ulang barang"
+      ]
+     ],
+     [
+      "satuan massa",
+      [
+       "miligram sampai ton",
+       "hubungan antar satuan",
+       "memilih satuan tepat",
+       "contoh",
+       "menimbang ulang barang"
+      ]
+     ],
+     [
+      "mengubah satuan massa",
+      [
+       "ke satuan lebih kecil",
+       "ke satuan lebih besar",
+       "contoh",
+       "menimbang ulang barang",
+       "membaca neraca dengan teliti"
+      ]
+     ],
+     [
+      "menimbang bahan",
+      [
+       "membaca timbangan",
+       "contoh",
+       "kesalahan lazim",
+       "menimbang ulang barang",
+       "menulis catatan timbang"
+      ]
+     ],
+     [
+      "bruto, netto, dan tara",
+      [
+       "membaca label",
+       "menghitung isi bersih",
+       "contoh",
+       "menimbang ulang barang",
+       "berat lain yang setara"
+      ]
+     ],
+     [
+      "menjumlah massa",
+      [
+       "menyamakan satuan",
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "berat lain yang setara"
+      ]
+     ],
+     [
+      "selisih massa",
+      [
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "berat lain yang setara",
+       "membaca neraca dengan teliti"
+      ]
+     ],
+     [
+      "massa pada resep",
+      [
+       "menakar bahan",
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "berat lain yang setara"
+      ]
+     ],
+     [
+      "massa pada pengiriman",
+      [
+       "berat paket",
+       "ongkos kirim",
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang"
+      ]
+     ],
+     [
+      "taksiran massa",
+      [
+       "menaksir",
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "membaca neraca dengan teliti"
+      ]
+     ],
+     [
+      "massa jenis pengenalan",
+      [
+       "arti massa jenis",
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "membaca neraca dengan teliti"
+      ]
+     ],
+     [
+      "massa dan volume",
+      [
+       "hubungan",
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "membaca neraca dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan lazim massa",
+      [
+       "salah satuan",
+       "lupa tara",
+       "salah membaca",
+       "cara memeriksa",
+       "latihan bertingkat"
+      ]
+     ],
+     [
+      "soal cerita massa",
+      [
+       "menyusun langkah",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "berat lain yang setara",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek menimbang belanja",
+      [
+       "mengumpulkan data",
+       "menyusun tabel",
+       "menyajikan hasil",
+       "memeriksa data",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "neraca dan anak timbangan",
+      [
+       "prinsip kerja",
+       "contoh",
+       "menimbang ulang barang",
+       "menulis catatan timbang",
+       "membaca neraca dengan teliti"
+      ]
+     ],
+     [
+      "laporan penimbangan",
+      [
+       "menyusun tabel",
+       "menulis satuan",
+       "menghitung rata-rata",
+       "memeriksa data",
+       "menilai laporan"
+      ]
+     ],
+     [
+      "menguji massa",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan strategi"
+      ]
+     ]
+    ],
+    [
+     [
+      "satuan waktu",
+      [
+       "detik, menit, jam",
+       "hubungan antar satuan",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "membaca jam",
+      [
+       "jam analog",
+       "jam digital",
+       "contoh",
+       "kesalahan lazim",
+       "memeriksa dengan jam kedua"
+      ]
+     ],
+     [
+      "mengubah jam ke menit",
+      [
+       "aturan perkalian enam puluh",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "membaca jadwal dengan teliti",
+       "menulis catatan waktu"
+      ]
+     ],
+     [
+      "menghitung selang waktu",
+      [
+       "waktu mulai",
+       "waktu selesai",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu"
+      ]
+     ],
+     [
+      "menjumlah waktu",
+      [
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "waktu lain yang setara",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "hari dan minggu",
+      [
+       "nama hari",
+       "hubungan hari dan minggu",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "bulan dan tahun",
+      [
+       "jumlah hari tiap bulan",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "tahun kabisat",
+      [
+       "aturan kabisat",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "selisih tanggal",
+      [
+       "menghitung hari",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "waktu lain yang setara"
+      ]
+     ],
+     [
+      "menghitung umur",
+      [
+       "tahun, bulan, hari",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "waktu lain yang setara"
+      ]
+     ],
+     [
+      "menentukan hari pada tanggal",
+      [
+       "mengamati pola",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "menyusun jadwal harian",
+      [
+       "menentukan kegiatan",
+       "membagi waktu",
+       "contoh",
+       "memeriksa jadwal",
+       "menulis catatan waktu"
+      ]
+     ],
+     [
+      "durasi kegiatan",
+      [
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "waktu lain yang setara",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "pengenalan zona waktu",
+      [
+       "arti zona waktu",
+       "contoh",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "membaca jadwal dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan lazim waktu",
+      [
+       "salah konversi",
+       "salah selang",
+       "salah menghitung hari",
+       "cara memeriksa",
+       "latihan bertingkat"
+      ]
+     ],
+     [
+      "soal cerita waktu",
+      [
+       "menyusun langkah",
+       "memeriksa dengan jam kedua",
+       "menulis catatan waktu",
+       "waktu lain yang setara",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek jadwal mingguan",
+      [
+       "menyusun jadwal",
+       "menyajikan hasil",
+       "memeriksa jadwal",
+       "menilai jadwal",
+       "menulis refleksi"
+      ]
+     ],
+     [
+      "menguji waktu",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan strategi"
+      ]
+     ]
+    ],
+    [
+     [
+      "arti luas",
+      [
+       "satuan persegi",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "menggambar sketsa dengan teliti"
+      ]
+     ],
+     [
+      "luas persegi dan persegi panjang",
+      [
+       "rumus",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "luas segitiga",
+      [
+       "rumus",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "luas jajar genjang dan trapesium",
+      [
+       "rumus",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "pengenalan luas lingkaran",
+      [
+       "rumus",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "luas bangun gabungan",
+      [
+       "memecah bangun",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "satuan luas dan konversi",
+      [
+       "sentimeter persegi",
+       "meter persegi",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menggambar sketsa dengan teliti"
+      ]
+     ],
+     [
+      "arti volume",
+      [
+       "satuan kubik",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "menggambar sketsa dengan teliti"
+      ]
+     ],
+     [
+      "volume balok dan kubus",
+      [
+       "rumus",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "pengenalan volume prisma dan tabung",
+      [
+       "rumus",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "liter dan mililiter",
+      [
+       "hubungan",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "volume gabungan",
+      [
+       "menjumlah bagian",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "bentuk lain yang setara"
+      ]
+     ],
+     [
+      "debit sederhana",
+      [
+       "arti debit",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "menggambar sketsa dengan teliti"
+      ]
+     ],
+     [
+      "pengenalan luas permukaan",
+      [
+       "arti luas permukaan",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "menggambar sketsa dengan teliti"
+      ]
+     ],
+     [
+      "taksiran luas dan volume",
+      [
+       "menaksir",
+       "contoh",
+       "menghitung ulang dengan rumus lain",
+       "menulis catatan hitungan",
+       "menggambar sketsa dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan lazim luas dan volume",
+      [
+       "salah satuan",
+       "salah rumus",
+       "lupa memangkatkan",
+       "cara memeriksa",
+       "latihan bertingkat"
+      ]
+     ],
+     [
+      "proyek mengukur wadah",
+      [
+       "mengukur",
+       "menghitung",
+       "menyajikan hasil",
+       "memeriksa hitungan",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "menguji luas dan volume",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan strategi"
+      ]
+     ]
+    ],
+    [
+     [
+      "arti suhu",
+      [
+       "derajat sebagai satuan",
+       "alat ukur suhu",
+       "contoh",
+       "mengukur ulang suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "skala Celcius",
+      [
+       "titik beku dan didih",
+       "contoh",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "skala Reamur",
+      [
+       "hubungan dengan Celcius",
+       "contoh",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "skala Fahrenheit",
+      [
+       "hubungan dengan Celcius",
+       "contoh",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "mengubah Celcius ke Reamur",
+      [
+       "rumus",
+       "contoh",
+       "mengukur ulang suhu",
+       "membaca termometer dengan teliti",
+       "menulis catatan suhu"
+      ]
+     ],
+     [
+      "mengubah Celcius ke Fahrenheit",
+      [
+       "rumus",
+       "contoh",
+       "mengukur ulang suhu",
+       "membaca termometer dengan teliti",
+       "menulis catatan suhu"
+      ]
+     ],
+     [
+      "mengubah Reamur ke Fahrenheit",
+      [
+       "rumus",
+       "contoh",
+       "mengukur ulang suhu",
+       "membaca termometer dengan teliti",
+       "menulis catatan suhu"
+      ]
+     ],
+     [
+      "suhu pada soal cerita",
+      [
+       "contoh",
+       "menyusun langkah",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "skala lain yang setara"
+      ]
+     ],
+     [
+      "satuan sudut",
+      [
+       "derajat",
+       "menit busur",
+       "contoh",
+       "mengukur ulang suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "satuan kuat arus",
+      [
+       "ampere",
+       "contoh",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "satuan pada label produk",
+      [
+       "membaca label",
+       "contoh",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "satuan energi sederhana",
+      [
+       "kalori",
+       "joule",
+       "contoh",
+       "mengukur ulang suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "satuan data digital",
+      [
+       "bita dan kilobita",
+       "megabita",
+       "contoh",
+       "mengukur ulang suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "taksiran satuan",
+      [
+       "menaksir",
+       "contoh",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "membaca termometer dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan lazim satuan lain",
+      [
+       "salah rumus",
+       "salah tanda",
+       "salah skala",
+       "cara memeriksa",
+       "latihan bertingkat"
+      ]
+     ],
+     [
+      "soal cerita suhu",
+      [
+       "menyusun langkah",
+       "mengukur ulang suhu",
+       "menulis catatan suhu",
+       "skala lain yang setara",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek catatan suhu harian",
+      [
+       "mengumpulkan data",
+       "menyusun tabel",
+       "menggambar grafik",
+       "menyajikan hasil",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "menguji suhu dan satuan lain",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan strategi"
+      ]
+     ]
+    ],
+    [
+     [
+      "mengapa satuan harus sama",
+      [
+       "contoh jawaban salah",
+       "aturan menyamakan",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi bertingkat",
+      [
+       "dua langkah konversi",
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "satuan campuran dalam satu soal",
+      [
+       "contoh",
+       "menyamakan",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada penjumlahan",
+      [
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada pengurangan",
+      [
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada perkalian",
+      [
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada pembagian",
+      [
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada laju",
+      [
+       "kilometer per jam ke meter per detik",
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada resep",
+      [
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada belanja",
+      [
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "konversi pada pengiriman",
+      [
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "memilih satuan jawaban",
+      [
+       "aturan",
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "taksiran setelah konversi",
+      [
+       "menaksir",
+       "contoh",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan lazim konversi",
+      [
+       "arah konversi salah",
+       "faktor salah",
+       "lupa menulis satuan",
+       "cara memeriksa",
+       "latihan bertingkat"
+      ]
+     ],
+     [
+      "soal cerita konversi",
+      [
+       "menyusun langkah",
+       "mengubah lewat jalur lain",
+       "menulis catatan konversi",
+       "satuan lain yang setara",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "menyusun tabel konversi",
+      [
+       "menentukan isi tabel",
+       "memakai tabel",
+       "memeriksa isi",
+       "menulis catatan konversi",
+       "memilih faktor dengan teliti"
+      ]
+     ],
+     [
+      "proyek kartu konversi",
+      [
+       "membuat kartu",
+       "menguji kartu",
+       "menyajikan hasil",
+       "memeriksa isi",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "menguji konversi",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan strategi"
+      ]
+     ]
+    ],
+    [
+     [
+      "mengukur dan menaksir",
+      [
+       "beda keduanya",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "alat ukur dan fungsinya",
+      [
+       "penggaris",
+       "meteran",
+       "timbangan",
+       "gelas ukur",
+       "termometer"
+      ]
+     ],
+     [
+      "skala terkecil alat",
+      [
+       "membaca skala",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "ketelitian dan ketepatan",
+      [
+       "arti ketelitian",
+       "arti ketepatan",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "angka penting",
+      [
+       "aturan",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "pembulatan hasil ukur",
+      [
+       "aturan",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan sistematis",
+      [
+       "arti",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan acak",
+      [
+       "arti",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "mengulang pengukuran",
+      [
+       "menghitung rata-rata",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "mencatat data pengukuran",
+      [
+       "menyusun tabel",
+       "menulis satuan",
+       "contoh",
+       "memeriksa data",
+       "menulis catatan ketelitian"
+      ]
+     ],
+     [
+      "menyajikan data pengukuran",
+      [
+       "tabel",
+       "grafik sederhana",
+       "contoh",
+       "memeriksa data",
+       "menulis catatan ketelitian"
+      ]
+     ],
+     [
+      "menilai kewajaran hasil",
+      [
+       "contoh",
+       "mengulang dengan alat presisi",
+       "memutuskan",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "toleransi pengukuran",
+      [
+       "arti toleransi",
+       "contoh",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "membaca alat dengan teliti"
+      ]
+     ],
+     [
+      "kesalahan lazim pengukuran",
+      [
+       "salah membaca",
+       "salah satuan",
+       "salah memilih alat",
+       "cara memeriksa",
+       "latihan bertingkat"
+      ]
+     ],
+     [
+      "soal cerita ketelitian",
+      [
+       "menyusun langkah",
+       "mengulang dengan alat presisi",
+       "menulis catatan ketelitian",
+       "pengukuran lain yang setara",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek pengukuran berulang",
+      [
+       "menyusun rencana",
+       "mengumpulkan data",
+       "menganalisis",
+       "menyajikan hasil",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "laporan ilmiah sederhana",
+      [
+       "struktur laporan",
+       "menyajikan data",
+       "menulis catatan ketelitian",
+       "memeriksa isi",
+       "menilai laporan"
+      ]
+     ],
+     [
+      "menguji pengukuran",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan strategi"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

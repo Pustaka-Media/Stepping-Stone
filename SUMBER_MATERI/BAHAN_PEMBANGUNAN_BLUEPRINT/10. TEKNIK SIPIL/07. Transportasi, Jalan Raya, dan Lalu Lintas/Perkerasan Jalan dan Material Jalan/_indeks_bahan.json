@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "10. TEKNIK SIPIL",
+ "nomor_cabang_dalam_bidang": 7,
+ "nomor_cabang_global": 81,
+ "cabang": "Transportasi, Jalan Raya, dan Lalu Lintas",
+ "cabang_bernomor": "07. Transportasi, Jalan Raya, dan Lalu Lintas",
+ "rumpun": "Perkerasan Jalan dan Material Jalan",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/10. TEKNIK SIPIL/Transportasi, Jalan Raya, dan Lalu Lintas/Perkerasan Jalan dan Material Jalan",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/10. TEKNIK SIPIL/07. Transportasi, Jalan Raya, dan Lalu Lintas/Perkerasan Jalan dan Material Jalan",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 6
+ },
+ "buku": [
+  {
+   "nomor_buku": 6,
+   "nama_blueprint": "Blueprint Buku 06.md",
+   "nama_berkas_bahan": "Blueprint Buku 06.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 7,
+   "nama_blueprint": "Blueprint Buku 07.md",
+   "nama_berkas_bahan": "Blueprint Buku 07.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 8,
+   "nama_blueprint": "Blueprint Buku 08.md",
+   "nama_berkas_bahan": "Blueprint Buku 08.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 9,
+   "nama_blueprint": "Blueprint Buku 09.md",
+   "nama_berkas_bahan": "Blueprint Buku 09.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 10,
+   "nama_blueprint": "Blueprint Buku 10.md",
+   "nama_berkas_bahan": "Blueprint Buku 10.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 11,
+   "nama_blueprint": "Blueprint Buku 11.md",
+   "nama_berkas_bahan": "Blueprint Buku 11.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

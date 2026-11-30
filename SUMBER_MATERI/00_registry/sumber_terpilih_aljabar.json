@@ -1,0 +1,439 @@
+{
+ "schema_version": "1.0.0",
+ "dibuat": "2026-11-30",
+ "sumber_api": "https://api.openalex.org/works (filter=type:book,has_doi:true, urut relevansi)",
+ "cara_pakai": "Daftar karya nyata per rumpun. Generator hanya MENGUTIP (sitasi), tidak menyalin teks; lisensi T4/T5 berarti boleh_disalin=false.",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "01. Aljabar",
+ "catatan_lisensi": "T4 = akses terbuka tanpa lisensi tegas (boleh dikutip, tidak boleh disalin). T5 = tertutup/hak cipta penuh (boleh dikutip).",
+ "rumpun": {
+  "01. Aljabar Elementer": [
+   {
+    "doi": "10.1016/c2013-0-11162-2",
+    "judul": "Elementary Algebra",
+    "tahun": 1986,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1016/c2013-0-11158-0",
+    "judul": "Elementary Algebra",
+    "tahun": 1981,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1093/oso/9780198569138.001.0001",
+    "judul": "Introduction to Algebra",
+    "tahun": 1997,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1525/9780520348097",
+    "judul": "A Decision Method for Elementary Algebra and Geometry",
+    "tahun": 1951,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1016/c2009-1-28570-4",
+    "judul": "Introduction to Abstract Algebra",
+    "tahun": 1975,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4842-0343-9",
+    "judul": "MATLAB Symbolic Algebra and Calculus Tools",
+    "tahun": 2014,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9783110278606",
+    "judul": "Progress in Commutative Algebra 2: Closures, Finiteness and Factorization",
+    "tahun": 2012,
+    "is_oa": true
+   }
+  ],
+  "02. Aljabar Linier": [
+   {
+    "doi": "10.1007/978-3-319-11080-6",
+    "judul": "Linear Algebra Done Right",
+    "tahun": 2014,
+    "is_oa": true
+   },
+   {
+    "doi": "10.59319/tqvq9889",
+    "judul": "Linear Transformations on Vector Spaces: An Introduction to Linear Algebra",
+    "tahun": 2023,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1007/978-0-387-79428-0",
+    "judul": "Groups, Matrices, and Vector Spaces: A Group Theoretic Approach to Linear Algebra",
+    "tahun": 2017,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1137/1.9781611977400",
+    "judul": "The Less Is More Linear Algebra of Vector Spaces and Matrices",
+    "tahun": 2022,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9783111516035",
+    "judul": "Linear Algebra: Vector and Inner Product Spaces",
+    "tahun": 2024,
+    "is_oa": false
+   },
+   {
+    "doi": "10.5281/zenodo.24143740",
+    "judul": "Linear Algebra II Volume 1: Vector Spaces, Linear Transformations, and Dual Spaces",
+    "tahun": 2026,
+    "is_oa": true
+   },
+   {
+    "doi": "10.5281/zenodo.21497836",
+    "judul": "Linear Algebra Volume 03: Spectrum, Eigenvalues and Orthogonal Operators",
+    "tahun": 2026,
+    "is_oa": true
+   },
+   {
+    "doi": "10.5281/zenodo.23655025",
+    "judul": "Linear Algebra I Volume 2: Vector Spaces and Geometry of Euclidean Space",
+    "tahun": 2026,
+    "is_oa": true
+   },
+   {
+    "doi": "10.5281/zenodo.20281837",
+    "judul": "Linear Algebra: A Comprehensive Treatise on the Foundations of Vector Spaces and Linear Transformations",
+    "tahun": 2026,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1201/9781003484561",
+    "judul": "Advanced Linear Algebra",
+    "tahun": 2024,
+    "is_oa": true
+   },
+   {
+    "doi": "10.6100/ir41103",
+    "judul": "Eigenvalue techniques in design and graph theory",
+    "tahun": 1979,
+    "is_oa": true
+   }
+  ],
+  "03. Teori Grup": [
+   {
+    "doi": "10.1090/clrm/032",
+    "judul": "Visual Group Theory",
+    "tahun": 2009,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4612-4176-8",
+    "judul": "An Introduction to the Theory of Groups",
+    "tahun": 1995,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-031-21307-6",
+    "judul": "Group Theory",
+    "tahun": 2023,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4612-9964-6",
+    "judul": "Fundamentals of the Theory of Groups",
+    "tahun": 1979,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-662-69365-0",
+    "judul": "Visual Group Theory: A Computer-Oriented Geometric Introduction",
+    "tahun": 2024,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4612-0731-3",
+    "judul": "Permutation Groups",
+    "tahun": 1996,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9783110809237",
+    "judul": "Character Theory of Finite Groups",
+    "tahun": 1998,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1017/cbo9780511661921",
+    "judul": "Representations of General Linear Groups",
+    "tahun": 1984,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1142/13827",
+    "judul": "Quipu: Decorated Permutation Representations of Finite Groups",
+    "tahun": 2024,
+    "is_oa": false
+   }
+  ],
+  "04. Gelanggang, Lapangan & Galois": [
+   {
+    "doi": "10.1007/978-1-4612-4040-2",
+    "judul": "Field and Galois Theory",
+    "tahun": 1996,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4612-1792-3",
+    "judul": "Introduction to the Galois Correspondence",
+    "tahun": 1998,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-031-66182-2",
+    "judul": "Introduction to Galois Theory",
+    "tahun": 2024,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1201/9781315275598",
+    "judul": "Algebra: Groups, Rings, and Fields",
+    "tahun": 2018,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1017/cbo9780511661938",
+    "judul": "Localization in Noetherian Rings",
+    "tahun": 1986,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-031-75326-8",
+    "judul": "Recent Progress in Ring and Factorization Theory",
+    "tahun": 2025,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1201/9781420057119",
+    "judul": "A First Course in Abstract Algebra: Rings, Groups and Fields",
+    "tahun": 2005,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1090/gsm/073",
+    "judul": "Graduate Algebra: Commutative View",
+    "tahun": 2006,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1142/12539",
+    "judul": "An Introduction to Abstract Algebra: Sets, Groups, Rings, and Fields",
+    "tahun": 2021,
+    "is_oa": false
+   }
+  ],
+  "05. Modul, Komutatif & Geometri Aljabar": [
+   {
+    "doi": "10.1007/978-1-4419-6990-3",
+    "judul": "Commutative Algebra: Noetherian and Non-Noetherian Perspectives",
+    "tahun": 2010,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1017/cbo9780511623684",
+    "judul": "Steps in Commutative Algebra",
+    "tahun": 2001,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1090/gsm/073",
+    "judul": "Graduate Algebra: Commutative View",
+    "tahun": 2006,
+    "is_oa": false
+   },
+   {
+    "doi": "10.13140/rg.2.2.31866.62400",
+    "judul": "A Term of Commutative Algebra",
+    "tahun": 2021,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1007/978-981-97-5284-3",
+    "judul": "Foundations of Commutative Rings and Their Modules",
+    "tahun": 2024,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9783110250404",
+    "judul": "Progress in Commutative Algebra 1: Combinatorics and Homology",
+    "tahun": 2012,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1515/9781400883844",
+    "judul": "Homological Algebra (PMS-19)",
+    "tahun": 1956,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-0346-0436-9",
+    "judul": "Homological Algebra of Semimodules and Semicontramodules",
+    "tahun": 2010,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1201/9781420010763",
+    "judul": "Abelian Groups, Rings, Modules, and Homological Algebra",
+    "tahun": 2016,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-642-57911-0",
+    "judul": "Homological Algebra",
+    "tahun": 1994,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9783110278606",
+    "judul": "Progress in Commutative Algebra 2: Closures, Finiteness and Factorization",
+    "tahun": 2012,
+    "is_oa": true
+   }
+  ],
+  "06. Aljabar Khusus": [
+   {
+    "doi": "10.1007/978-3-030-56694-4",
+    "judul": "Quaternion Algebras",
+    "tahun": 2021,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1007/978-1-4612-4104-1",
+    "judul": "Clifford (Geometric) Algebras",
+    "tahun": 1996,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4684-6311-8",
+    "judul": "Quadratic Algebras, Clifford Algebras, and Arithmetic Witt Groups",
+    "tahun": 1994,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1093/acprof:oso/9780199662920.001.0001",
+    "judul": "Lie Groups and Lie Algebras: A Physicist's Perspective",
+    "tahun": 2012,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/1-4020-2307-3",
+    "judul": "Computational Noncommutative Algebra and Applications",
+    "tahun": 2005,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1017/9781009426862",
+    "judul": "Albert Algebras over Commutative Rings: The Last Frontier of Jordan Systems",
+    "tahun": 2024,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4899-6661-2",
+    "judul": "Malcev-Admissible Algebras",
+    "tahun": 1986,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-94-009-5460-1",
+    "judul": "Rings and Geometry",
+    "tahun": 1985,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-032-09159-8",
+    "judul": "Generalizations of Complex Analysis: Quaternions, Octonions, Clifford Algebras",
+    "tahun": 2026,
+    "is_oa": true
+   }
+  ],
+  "07. Terapan & Komputasi": [
+   {
+    "doi": "10.1090/gsm/130",
+    "judul": "Gröbner Bases in Commutative Algebra",
+    "tahun": 2011,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-1-4612-0913-3",
+    "judul": "Gröbner Bases",
+    "tahun": 1993,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1090/ulect/008",
+    "judul": "Gröbner Bases and Convex Polytopes",
+    "tahun": 1995,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-030-41153-4",
+    "judul": "A Course in Algebraic Error-Correcting Codes",
+    "tahun": 2020,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1002/0470847824",
+    "judul": "The Art of Error Correcting Coding",
+    "tahun": 2002,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1017/cbo9781107340954",
+    "judul": "Solving Polynomial Equation Systems II: Macaulay's Paradigm and Gröbner Technology",
+    "tahun": 2005,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9783110317916",
+    "judul": "Algebraic Curves and Finite Fields: Cryptography and Other Applications",
+    "tahun": 2014,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9781400831302",
+    "judul": "Algebraic Geometry in Coding Theory and Cryptography",
+    "tahun": 2009,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1090/stml/041",
+    "judul": "Finite Fields and Applications",
+    "tahun": 2007,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1515/9783110621730",
+    "judul": "Finite Fields and their Applications",
+    "tahun": 2020,
+    "is_oa": false
+   },
+   {
+    "doi": "10.1007/978-3-031-91841-4",
+    "judul": "Ideals, Varieties, and Algorithms",
+    "tahun": 2025,
+    "is_oa": false
+   },
+   {
+    "doi": "10.3390/books978-3-03921-731-1",
+    "judul": "Computer Algebra in Scientific Computing",
+    "tahun": 2019,
+    "is_oa": true
+   },
+   {
+    "doi": "10.1016/c2013-0-10754-4",
+    "judul": "Table of Integrals, Series, and Products",
+    "tahun": 1980,
+    "is_oa": false
+   }
+  ]
+ }
+}

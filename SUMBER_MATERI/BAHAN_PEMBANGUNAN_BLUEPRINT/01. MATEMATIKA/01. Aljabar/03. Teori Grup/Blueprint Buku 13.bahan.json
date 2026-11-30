@@ -1,0 +1,1501 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/03. Teori Grup/Blueprint Buku 13.md",
+  "judul": "Grup Siklik dan Grup Permutasi: Orde, Dekomposisi Siklus, dan Tanda Permutasi",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "03. Teori Grup",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 96,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "4c485abdcf512107d64ac6f448084d37",
+   "judul": "Fundamentals of the Theory of Groups",
+   "tahun": 1979,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4612-9964-6",
+   "doi": "10.1007/978-1-4612-9964-6",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "faecea770732296fc13ee38b984633f7",
+   "judul": "Visual Group Theory",
+   "tahun": 2009,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1090/clrm/032",
+   "doi": "10.1090/clrm/032",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "6fc85feca2dd09fc4c62eed342290adb",
+   "judul": "Visual Group Theory: A Computer-Oriented Geometric Introduction",
+   "tahun": 2024,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-3-662-69365-0",
+   "doi": "10.1007/978-3-662-69365-0",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Satu generator dan seluruh grup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi siklik",
+    "B. • Notasi aditif generator",
+    "C. • Siklik mengimplikasikan abelian",
+    "D. • Abelian belum siklik",
+    "E. • Membuktikan grup dibangkitkan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi siklik",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Definisi siklik"
+    },
+    {
+     "huruf": "B",
+     "judul": "Notasi aditif generator",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Notasi aditif generator"
+    },
+    {
+     "huruf": "C",
+     "judul": "Siklik mengimplikasikan abelian",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Siklik mengimplikasikan abelian"
+    },
+    {
+     "huruf": "D",
+     "judul": "Abelian belum siklik",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Abelian belum siklik"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membuktikan grup dibangkitkan",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Membuktikan grup dibangkitkan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Siklik hingga dan tak hingga",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pangkat pada generator tak hingga",
+    "B. • Pangkat pada generator berorde n",
+    "C. • Bentuk baku anggota hingga",
+    "D. • Generator Z",
+    "E. • Urutan pangkat dan periode"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pangkat pada generator tak hingga",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pangkat pada generator tak hingga"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pangkat pada generator berorde n",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pangkat pada generator berorde n"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bentuk baku anggota hingga",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Bentuk baku anggota hingga"
+    },
+    {
+     "huruf": "D",
+     "judul": "Generator Z",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Generator Z"
+    },
+    {
+     "huruf": "E",
+     "judul": "Urutan pangkat dan periode",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Urutan pangkat dan periode"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Orde pangkat melalui pembagi bersama",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Persamaan identitas pangkat",
+    "B. • Reduksi dengan gcd",
+    "C. • Eksponen negatif dan nol",
+    "D. • Orde pangkat bertingkat",
+    "E. • Orde pada siklik tak hingga"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Persamaan identitas pangkat",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Persamaan identitas pangkat"
+    },
+    {
+     "huruf": "B",
+     "judul": "Reduksi dengan gcd",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Reduksi dengan gcd"
+    },
+    {
+     "huruf": "C",
+     "judul": "Eksponen negatif dan nol",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Eksponen negatif dan nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Orde pangkat bertingkat",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Orde pangkat bertingkat"
+    },
+    {
+     "huruf": "E",
+     "judul": "Orde pada siklik tak hingga",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Orde pada siklik tak hingga"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Generator dan fungsi Euler",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kriteria generator",
+    "B. • Daftar unit eksponen",
+    "C. • Jumlah generator",
+    "D. • Generator dari generator lain",
+    "E. • Kesalahan pembagian orde"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kriteria generator",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Kriteria generator"
+    },
+    {
+     "huruf": "B",
+     "judul": "Daftar unit eksponen",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Daftar unit eksponen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Jumlah generator",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Jumlah generator"
+    },
+    {
+     "huruf": "D",
+     "judul": "Generator dari generator lain",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Generator dari generator lain"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kesalahan pembagian orde",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Kesalahan pembagian orde"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Semua subgrup grup siklik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Subgrup trivial siklik",
+    "B. • Eksponen positif minimum",
+    "C. • Subgrup siklik tak hingga",
+    "D. • Subgrup orde pembagi",
+    "E. • Keunikan subgrup tiap orde"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Subgrup trivial siklik",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Subgrup trivial siklik"
+    },
+    {
+     "huruf": "B",
+     "judul": "Eksponen positif minimum",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Eksponen positif minimum"
+    },
+    {
+     "huruf": "C",
+     "judul": "Subgrup siklik tak hingga",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Subgrup siklik tak hingga"
+    },
+    {
+     "huruf": "D",
+     "judul": "Subgrup orde pembagi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Subgrup orde pembagi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Keunikan subgrup tiap orde",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Keunikan subgrup tiap orde"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Inklusi, irisan dan pembangkitan siklik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kapan dua generator memberi subgrup sama",
+    "B. • Inklusi pada Z",
+    "C. • Irisan subgrup integer",
+    "D. • Pembangkitan gabungan integer",
+    "E. • Irisan pada Cn"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kapan dua generator memberi subgrup sama",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Kapan dua generator memberi subgrup sama"
+    },
+    {
+     "huruf": "B",
+     "judul": "Inklusi pada Z",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Inklusi pada Z"
+    },
+    {
+     "huruf": "C",
+     "judul": "Irisan subgrup integer",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Irisan subgrup integer"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pembangkitan gabungan integer",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Pembangkitan gabungan integer"
+    },
+    {
+     "huruf": "E",
+     "judul": "Irisan pada Cn",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Irisan pada Cn"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Produk koordinat dan uji siklik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Orde pasangan finite",
+    "B. • Produk coprime",
+    "C. • Produk tidak coprime",
+    "D. • Koordinat dengan identitas",
+    "E. • Pencarian generator produk"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Orde pasangan finite",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Orde pasangan finite"
+    },
+    {
+     "huruf": "B",
+     "judul": "Produk coprime",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Produk coprime"
+    },
+    {
+     "huruf": "C",
+     "judul": "Produk tidak coprime",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Produk tidak coprime"
+    },
+    {
+     "huruf": "D",
+     "judul": "Koordinat dengan identitas",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Koordinat dengan identitas"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pencarian generator produk",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Pencarian generator produk"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Permutasi sebagai bijeksi himpunan finite",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi permutasi",
+    "B. • Notasi dua baris sebagai senarai",
+    "C. • Identitas permutasi",
+    "D. • Banyak permutasi",
+    "E. • Permutasi pada subset label"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi permutasi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Definisi permutasi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Notasi dua baris sebagai senarai",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Notasi dua baris sebagai senarai"
+    },
+    {
+     "huruf": "C",
+     "judul": "Identitas permutasi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Identitas permutasi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Banyak permutasi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Banyak permutasi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Permutasi pada subset label",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Permutasi pada subset label"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Komposisi dan invers permutasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Komposisi kanan dahulu",
+    "B. • Komposisi tidak komutatif",
+    "C. • Invers dari daftar citra",
+    "D. • Invers sebuah siklus",
+    "E. • Invers produk permutasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Komposisi kanan dahulu",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Komposisi kanan dahulu"
+    },
+    {
+     "huruf": "B",
+     "judul": "Komposisi tidak komutatif",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Komposisi tidak komutatif"
+    },
+    {
+     "huruf": "C",
+     "judul": "Invers dari daftar citra",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Invers dari daftar citra"
+    },
+    {
+     "huruf": "D",
+     "judul": "Invers sebuah siklus",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Invers sebuah siklus"
+    },
+    {
+     "huruf": "E",
+     "judul": "Invers produk permutasi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Invers produk permutasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Siklus dari iterasi satu permutasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Lintasan mulai satu titik",
+    "B. • Titik tetap",
+    "C. • Rotasi notasi siklus",
+    "D. • Panjang siklus",
+    "E. • Siklus berbeda berbagi titik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Lintasan mulai satu titik",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Lintasan mulai satu titik"
+    },
+    {
+     "huruf": "B",
+     "judul": "Titik tetap",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Titik tetap"
+    },
+    {
+     "huruf": "C",
+     "judul": "Rotasi notasi siklus",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Rotasi notasi siklus"
+    },
+    {
+     "huruf": "D",
+     "judul": "Panjang siklus",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Panjang siklus"
+    },
+    {
+     "huruf": "E",
+     "judul": "Siklus berbeda berbagi titik",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Siklus berbeda berbagi titik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Dekomposisi siklus disjoint",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Algoritma titik belum terpakai",
+    "B. • Siklus disjoint commute",
+    "C. • Keunikan dekomposisi",
+    "D. • Rekonstruksi dari siklus",
+    "E. • Komposisi siklus bertumpang tindih"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Algoritma titik belum terpakai",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Algoritma titik belum terpakai"
+    },
+    {
+     "huruf": "B",
+     "judul": "Siklus disjoint commute",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Siklus disjoint commute"
+    },
+    {
+     "huruf": "C",
+     "judul": "Keunikan dekomposisi",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Keunikan dekomposisi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rekonstruksi dari siklus",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Rekonstruksi dari siklus"
+    },
+    {
+     "huruf": "E",
+     "judul": "Komposisi siklus bertumpang tindih",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Komposisi siklus bertumpang tindih"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Orde dan pangkat permutasi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Rumus KPK panjang siklus",
+    "B. • Pangkat satu siklus",
+    "C. • Banyak siklus setelah dipangkatkan",
+    "D. • Pangkat produk disjoint",
+    "E. • Orde mungkin dan mustahil"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Rumus KPK panjang siklus",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Rumus KPK panjang siklus"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pangkat satu siklus",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pangkat satu siklus"
+    },
+    {
+     "huruf": "C",
+     "judul": "Banyak siklus setelah dipangkatkan",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Banyak siklus setelah dipangkatkan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pangkat produk disjoint",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pangkat produk disjoint"
+    },
+    {
+     "huruf": "E",
+     "judul": "Orde mungkin dan mustahil",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Orde mungkin dan mustahil"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Transposisi sebagai pembangkit",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi transposisi",
+    "B. • Siklus menjadi transposisi",
+    "C. • Semua Sn dibangkitkan transposisi",
+    "D. • Pertukaran bersebelahan",
+    "E. • Panjang ekspansi tidak unik"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi transposisi",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Definisi transposisi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Siklus menjadi transposisi",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Siklus menjadi transposisi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Semua Sn dibangkitkan transposisi",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Semua Sn dibangkitkan transposisi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pertukaran bersebelahan",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Pertukaran bersebelahan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Panjang ekspansi tidak unik",
+     "sumber": [
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37"
+     ],
+     "kunci_pembeda": "• Panjang ekspansi tidak unik"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Paritas yang bebas ekspresi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Inversi pada daftar citra",
+    "B. • Transposisi mengubah paritas inversi",
+    "C. • Tanda dari inversi",
+    "D. • Tanda siklus",
+    "E. • Tanda produk",
+    "F. • Kasus σ²"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Inversi pada daftar citra",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Inversi pada daftar citra"
+    },
+    {
+     "huruf": "B",
+     "judul": "Transposisi mengubah paritas inversi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Transposisi mengubah paritas inversi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tanda dari inversi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Tanda dari inversi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Tanda siklus",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Tanda siklus"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tanda produk",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Tanda produk"
+    },
+    {
+     "huruf": "F",
+     "judul": "Kasus σ²",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Kasus σ²"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Grup alternating dan batas sederhana",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Definisi An",
+    "B. • Ketertutupan dan invers An",
+    "C. • Separuh permutasi genap",
+    "D. • Unsur A4 menurut bentuk siklus",
+    "E. • Simplicity bukan akibat definisi An"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi An",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Definisi An"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ketertutupan dan invers An",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Ketertutupan dan invers An"
+    },
+    {
+     "huruf": "C",
+     "judul": "Separuh permutasi genap",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Separuh permutasi genap"
+    },
+    {
+     "huruf": "D",
+     "judul": "Unsur A4 menurut bentuk siklus",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Unsur A4 menurut bentuk siklus"
+    },
+    {
+     "huruf": "E",
+     "judul": "Simplicity bukan akibat definisi An",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Simplicity bukan akibat definisi An"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Tipe siklus dan pencacahan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Partisi sebagai cycle type",
+    "B. • Menghitung k-siklus",
+    "C. • Menghitung siklus sama panjang",
+    "D. • Rumus jumlah suatu tipe",
+    "E. • Konsistensi seluruh tipe"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Partisi sebagai cycle type",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Partisi sebagai cycle type"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menghitung k-siklus",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Menghitung k-siklus"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menghitung siklus sama panjang",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Menghitung siklus sama panjang"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rumus jumlah suatu tipe",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Rumus jumlah suatu tipe"
+    },
+    {
+     "huruf": "E",
+     "judul": "Konsistensi seluruh tipe",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Konsistensi seluruh tipe"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Pelabelan ulang dan konjugasi konkret",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Mengganti label siklus",
+    "B. • Cycle type terpelihara",
+    "C. • Tipe sama memberi relabeling",
+    "D. • Invers memiliki tipe sama",
+    "E. • Tipe dalam subgroup alternating"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Mengganti label siklus",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Mengganti label siklus"
+    },
+    {
+     "huruf": "B",
+     "judul": "Cycle type terpelihara",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Cycle type terpelihara"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tipe sama memberi relabeling",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Tipe sama memberi relabeling"
+    },
+    {
+     "huruf": "D",
+     "judul": "Invers memiliki tipe sama",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Invers memiliki tipe sama"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tipe dalam subgroup alternating",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Tipe dalam subgroup alternating"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Invariant orde dan tanda sebagai alat keputusan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "faecea770732296fc13ee38b984633f7",
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Sama orde berbeda tipe",
+    "B. • Sama tanda berbeda orde",
+    "C. • Mencari tipe dari orde target",
+    "D. • Menggabungkan syarat paritas dan dukungan",
+    "E. • Sertifikat akhir permutasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Sama orde berbeda tipe",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Sama orde berbeda tipe"
+    },
+    {
+     "huruf": "B",
+     "judul": "Sama tanda berbeda orde",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Sama tanda berbeda orde"
+    },
+    {
+     "huruf": "C",
+     "judul": "Mencari tipe dari orde target",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Mencari tipe dari orde target"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menggabungkan syarat paritas dan dukungan",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Menggabungkan syarat paritas dan dukungan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Sertifikat akhir permutasi",
+     "sumber": [
+      "faecea770732296fc13ee38b984633f7",
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb"
+     ],
+     "kunci_pembeda": "• Sertifikat akhir permutasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Pemecahan masalah siklik dan permutasi terpadu",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "4c485abdcf512107d64ac6f448084d37",
+    "6fc85feca2dd09fc4c62eed342290adb",
+    "faecea770732296fc13ee38b984633f7"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Subgrup dari satu permutasi",
+    "B. • Generator pangkat suatu permutasi",
+    "C. • Pangkat sama melalui residu",
+    "D. • Subgrup pangkat dan orde",
+    "E. • Menguji jawaban dengan label"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Subgrup dari satu permutasi",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Subgrup dari satu permutasi"
+    },
+    {
+     "huruf": "B",
+     "judul": "Generator pangkat suatu permutasi",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Generator pangkat suatu permutasi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pangkat sama melalui residu",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Pangkat sama melalui residu"
+    },
+    {
+     "huruf": "D",
+     "judul": "Subgrup pangkat dan orde",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Subgrup pangkat dan orde"
+    },
+    {
+     "huruf": "E",
+     "judul": "Menguji jawaban dengan label",
+     "sumber": [
+      "4c485abdcf512107d64ac6f448084d37",
+      "6fc85feca2dd09fc4c62eed342290adb",
+      "faecea770732296fc13ee38b984633f7"
+     ],
+     "kunci_pembeda": "• Menguji jawaban dengan label"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

@@ -1,0 +1,1536 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Matematika Diskrit",
+ "rumpun": {
+  "05. Pohon, Algoritma, dan Optimasi Graf": {
+   "buku": [
+    "Pohon: Sifat, Pohon Berakar, dan Pohon Biner",
+    "Pohon Perentang dan Penelusuran Pohon",
+    "Pohon Perentang Minimum",
+    "Lintasan Terpendek: Dijkstra dan Jarak Graf",
+    "Penelusuran Graf: BFS dan DFS",
+    "Masalah Klasik: Tukang Pos dan Pedagang Keliling",
+    "Graf Dua Sisi dan Kecocokan",
+    "Aliran Jaringan dan Optimasi Graf"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan pohon",
+      [
+       "terhubung tanpa siklus",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa siklus",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "sifat dasar pohon",
+      [
+       "n simpul punya n kurang satu sisi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "pohon dan keterhubungan",
+      [
+       "menghapus satu sisi memutus pohon",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat sifat pohon"
+      ]
+     ],
+     [
+      "daun dan simpul dalam",
+      [
+       "daun berderajat satu",
+       "simpul dalam berderajat lebih",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan memeriksa siklus",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "pohon berakar",
+      [
+       "akar dan tingkat",
+       "anak dan orang tua",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "kedalaman dan tinggi",
+      [
+       "kedalaman simpul tertentu",
+       "tinggi seluruh pohon",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat sifat pohon"
+      ]
+     ],
+     [
+      "pohon biner",
+      [
+       "paling banyak dua anak per simpul",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa siklus",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "pohon biner penuh",
+      [
+       "setiap simpul dalam punya dua anak",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "banyak pohon berbeda",
+      [
+       "menghitung bentuk pohon kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "mencatat sifat pohon"
+      ]
+     ],
+     [
+      "pohon pada data berjenjang",
+      [
+       "contoh silsilah keluarga",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa siklus",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "tabel sifat pohon",
+      [
+       "kolom sifat",
+       "kolom nilai",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "kesalahan umum pohon",
+      [
+       "lupa memeriksa siklus",
+       "salah menghitung sisi",
+       "tertukar akar dan daun",
+       "cara memperbaiki",
+       "mencatat sifat pohon"
+      ]
+     ],
+     [
+      "latihan memeriksa pohon",
+      [
+       "soal graf kecil",
+       "soal graf sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa siklus",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "latihan pohon berakar",
+      [
+       "soal tingkat",
+       "soal tinggi",
+       "soal campuran",
+       "pembahasan",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "soal cerita struktur organisasi",
+      [
+       "membaca bagan jabatan",
+       "memeriksa pohon",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat sifat pohon"
+      ]
+     ],
+     [
+      "menaksir jumlah daun",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa siklus",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "gabungan sifat pohon",
+      [
+       "membaca graf",
+       "memeriksa",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "menghitung sisi"
+      ]
+     ],
+     [
+      "kajian kasus bagan klasifikasi",
+      [
+       "membaca data jenis",
+       "menyusun pohon",
+       "memeriksa",
+       "menyimpulkan",
+       "mencatat sifat pohon"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan pohon perentang",
+      [
+       "semua simpul terjangkau",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menelusuri urutan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "pohon perentang dari graf",
+      [
+       "memilih sisi berbentuk pohon",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "banyaknya pohon perentang",
+      [
+       "menghitung untuk graf kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "membandingkan dua graf",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "penelusuran praorder",
+      [
+       "akar lebih dulu",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menelusuri urutan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "penelusuran in-order",
+      [
+       "kiri akar kanan",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "penelusuran pascaorder",
+      [
+       "anak dulu lalu akar",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "merekonstruksi pohon",
+      [
+       "dari dua hasil penelusuran",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menelusuri urutan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "penelusuran pada pohon ekspresi",
+      [
+       "susunan operasi aritmetika",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "pohon perentang dan siklus",
+      [
+       "memutus siklus satu per satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "pohon perentang berakar",
+      [
+       "memilih akar perentang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menelusuri urutan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "tabel penelusuran",
+      [
+       "kolom jenis penelusuran",
+       "kolom urutan kunjungan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "kesalahan umum penelusuran",
+      [
+       "tertukar urutan kiri kanan",
+       "lupa mengunjungi akar",
+       "salah membaca tingkat",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan praorder",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menelusuri urutan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "latihan pohon perentang",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "soal cerita jaringan pipa",
+      [
+       "membaca data pipa",
+       "menyusun perentang",
+       "memeriksa",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "membandingkan banyak perentang",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menelusuri urutan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "gabungan perentang dan penelusuran",
+      [
+       "membaca graf",
+       "menyusun",
+       "menelusuri",
+       "menyimpulkan",
+       "memeriksa akar dan anak"
+      ]
+     ],
+     [
+      "kajian kasus struktur menu aplikasi",
+      [
+       "membaca menu bertingkat",
+       "menyusun pohon",
+       "menelusuri",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan bobot minimum",
+      [
+       "jumlah bobot terkecil",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mengurutkan sisi",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "bobot pada graf",
+      [
+       "membaca bobot tiap sisi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "algoritme Kruskal",
+      [
+       "mengurutkan sisi dari murah",
+       "memilih yang tak membentuk siklus",
+       "contoh kecil",
+       "memeriksa hasil",
+       "mencatat bobot"
+      ]
+     ],
+     [
+      "algoritme Prim",
+      [
+       "mulai dari satu simpul",
+       "menambah sisi termurah",
+       "contoh kecil",
+       "memeriksa hasil",
+       "latihan mengurutkan sisi",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "membandingkan Kruskal dan Prim",
+      [
+       "bobot akhir sama",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "memeriksa hasil perentang minimum",
+      [
+       "tanpa siklus",
+       "semua simpul masuk",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat bobot"
+      ]
+     ],
+     [
+      "perentang minimum jaringan kabel",
+      [
+       "contoh antar desa",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengurutkan sisi",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "perentang minimum dengan bobot sama",
+      [
+       "banyak solusi sama baik",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "tabel langkah Kruskal",
+      [
+       "kolom langkah",
+       "kolom sisi terpilih",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat bobot"
+      ]
+     ],
+     [
+      "kesalahan umum perentang minimum",
+      [
+       "memilih sisi bersiklus",
+       "berhenti sebelum lengkap",
+       "salah mengurutkan bobot",
+       "cara memperbaiki",
+       "latihan mengurutkan sisi",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "latihan Kruskal",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "latihan Prim",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "mencatat bobot"
+      ]
+     ],
+     [
+      "soal cerita jaringan listrik",
+      [
+       "membaca data jarak",
+       "menyusun perentang minimum",
+       "menghitung bobot",
+       "menyimpulkan",
+       "latihan mengurutkan sisi",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "menaksir penghematan",
+      [
+       "membandingkan dengan semua sisi",
+       "contoh pembanding",
+       "memeriksa",
+       "menyimpulkan",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "perentang minimum dan keterhubungan",
+      [
+       "memastikan semua terjangkau",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat bobot"
+      ]
+     ],
+     [
+      "perentang minimum pada graf besar",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengurutkan sisi",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "gabungan perentang minimum",
+      [
+       "membaca graf",
+       "menyusun bertahap",
+       "menghitung bobot",
+       "menyimpulkan",
+       "memeriksa siklus"
+      ]
+     ],
+     [
+      "kajian kasus jaringan pipa air desa",
+      [
+       "membaca data jarak",
+       "menyusun perentang minimum",
+       "menghitung biaya",
+       "menyimpulkan",
+       "mencatat bobot"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan jarak terpendek",
+      [
+       "jumlah bobot terkecil",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membarui jarak",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "jarak pada graf tak berbobot",
+      [
+       "banyak sisi pada jalur",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "algoritme Dijkstra",
+      [
+       "menandai jarak sementara",
+       "memilih yang terkecil",
+       "membarui tetangga",
+       "memeriksa hasil",
+       "mencatat jalur"
+      ]
+     ],
+     [
+      "tabel Dijkstra",
+      [
+       "kolom simpul",
+       "kolom jarak",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan membarui jarak",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "merekonstruksi jalur",
+      [
+       "mencatat simpul pendahulu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "Dijkstra pada graf berarah",
+      [
+       "arah sisi menentukan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat jalur"
+      ]
+     ],
+     [
+      "batas Dijkstra",
+      [
+       "bobot negatif tidak cocok",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membarui jarak",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "jarak ke semua simpul",
+      [
+       "hasil satu kali penelusuran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "Dijkstra untuk rute kendaraan",
+      [
+       "contoh peta jalan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "mencatat jalur"
+      ]
+     ],
+     [
+      "membandingkan dua rute",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membarui jarak",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "tabel langkah Dijkstra",
+      [
+       "kolom langkah",
+       "kolom jarak terbaru",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "kesalahan umum Dijkstra",
+      [
+       "memilih jarak terbesar",
+       "tidak membarui tetangga",
+       "lupa menandai simpul tetap",
+       "cara memperbaiki",
+       "mencatat jalur"
+      ]
+     ],
+     [
+      "latihan jarak tak berbobot",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan membarui jarak",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "latihan Dijkstra",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "soal cerita rute termurah",
+      [
+       "membaca data tarif",
+       "menjalankan Dijkstra",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat jalur"
+      ]
+     ],
+     [
+      "menaksir penghematan rute",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membarui jarak",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "gabungan jarak dan jalur",
+      [
+       "membaca peta",
+       "menghitung",
+       "menyusun rute",
+       "menyimpulkan",
+       "memeriksa simpul tetap"
+      ]
+     ],
+     [
+      "kajian kasus rute pengiriman",
+      [
+       "membaca data jarak",
+       "menjalankan Dijkstra",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat jalur"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan penelusuran graf",
+      [
+       "mengunjungi semua simpul",
+       "perbedaan urutan",
+       "contoh kecil",
+       "memeriksa hasil",
+       "latihan menandai kunjungan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "BFS langkah demi langkah",
+      [
+       "memakai antrean",
+       "mengunjungi tetangga",
+       "contoh kecil",
+       "memeriksa hasil",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "DFS langkah demi langkah",
+      [
+       "memakai tumpukan",
+       "masuk sedalam mungkin",
+       "contoh kecil",
+       "memeriksa hasil",
+       "mencatat urutan"
+      ]
+     ],
+     [
+      "pohon penelusuran",
+      [
+       "mencatat simpul pendahulu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menandai kunjungan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "BFS dan jarak tak berbobot",
+      [
+       "tingkat simpul tercatat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "DFS dan deteksi siklus",
+      [
+       "kembali ke simpul dikunjungi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat urutan"
+      ]
+     ],
+     [
+      "BFS pada graf terputus",
+      [
+       "mengulang dari simpul baru",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menandai kunjungan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "DFS pada graf berarah",
+      [
+       "arah penelusuran menentukan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "tabel langkah penelusuran",
+      [
+       "kolom langkah",
+       "kolom isi antrean atau tumpukan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat urutan"
+      ]
+     ],
+     [
+      "penelusuran dan komponen",
+      [
+       "menghitung komponen terhubung",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menandai kunjungan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "membandingkan BFS dan DFS",
+      [
+       "urutan kunjungan berbeda",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "kesalahan umum penelusuran",
+      [
+       "lupa menandai dikunjungi",
+       "salah mengelola antrean",
+       "berhenti terlalu awal",
+       "cara memperbaiki",
+       "mencatat urutan"
+      ]
+     ],
+     [
+      "latihan BFS",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menandai kunjungan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "latihan DFS",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "soal cerita penelusuran jaringan",
+      [
+       "membaca data sambungan",
+       "memilih cara",
+       "menelusuri",
+       "menyimpulkan",
+       "mencatat urutan"
+      ]
+     ],
+     [
+      "menaksir banyak langkah",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menandai kunjungan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "gabungan BFS dan DFS",
+      [
+       "membaca graf",
+       "menelusuri dua cara",
+       "membandingkan",
+       "menyimpulkan",
+       "memeriksa antrean tumpukan"
+      ]
+     ],
+     [
+      "kajian kasus penyebaran informasi",
+      [
+       "membaca jaringan",
+       "menelusuri",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat urutan"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan tukang pos",
+      [
+       "melewati semua sisi",
+       "contoh blok kota",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun rute",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "syarat rute tukang pos",
+      [
+       "peran simpul berderajat ganjil",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "penggandaan sisi",
+      [
+       "menambah sisi agar menjadi Euler",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat jarak"
+      ]
+     ],
+     [
+      "gagasan pedagang keliling",
+      [
+       "semua kota dikunjungi sekali",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun rute",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "menghitung rute keliling kecil",
+      [
+       "mencoba semua urutan",
+       "contoh empat kota",
+       "memeriksa hasil",
+       "mencatat hasil",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "batas pencarian rute",
+      [
+       "banyak kemungkinan bertambah cepat",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat jarak"
+      ]
+     ],
+     [
+      "pendekatan rute terdekat",
+      [
+       "memilih kota terdekat dulu",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun rute",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "membandingkan rute",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "tukang pos pada peta nyata",
+      [
+       "contoh satu kelurahan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "mencatat jarak"
+      ]
+     ],
+     [
+      "tabel kasus masalah klasik",
+      [
+       "kolom masalah",
+       "kolom syarat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menyusun rute",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "kesalahan umum masalah klasik",
+      [
+       "tertukar Euler dan Hamilton",
+       "lupa memperhatikan bobot",
+       "melewatkan sisi",
+       "cara memperbaiki",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "latihan tukang pos",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "mencatat jarak"
+      ]
+     ],
+     [
+      "latihan pedagang keliling",
+      [
+       "soal empat kota",
+       "soal lima kota",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun rute",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "soal cerita rute sampah",
+      [
+       "membaca data blok",
+       "memilih masalah",
+       "menyusun rute",
+       "menyimpulkan",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "menaksir biaya rute",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "mencatat jarak"
+      ]
+     ],
+     [
+      "masalah klasik dan algoritme",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun rute",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "gabungan dua masalah",
+      [
+       "membaca data",
+       "memilih masalah",
+       "menyusun rute",
+       "menyimpulkan",
+       "memeriksa sisi terlewati"
+      ]
+     ],
+     [
+      "kajian kasus rute kurir",
+      [
+       "membaca data alamat",
+       "memilih masalah",
+       "menyusun rute",
+       "menyimpulkan",
+       "mencatat jarak"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan graf dua sisi",
+      [
+       "simpul terbagi dua kelompok",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memasangkan simpul",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "ciri graf dua sisi",
+      [
+       "tanpa siklus berpanjang ganjil",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "memeriksa dengan pewarnaan",
+      [
+       "dua warna cukup",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kecocokan",
+      [
+       "pasangan sisi tanpa simpul sama",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memasangkan simpul",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "kecocokan maksimum",
+      [
+       "banyak pasangan terbesar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "kecocokan sempurna",
+      [
+       "semua simpul terpasang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "jalur penambah kecocokan",
+      [
+       "menambah pasangan satu per satu",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memasangkan simpul",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "teorema Hall pengenalan",
+      [
+       "syarat kecocokan sempurna",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "kecocokan dan penugasan",
+      [
+       "contoh pembagian tugas",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasangkan simpul"
+      ]
+     ],
+     [
+      "tabel kasus kecocokan",
+      [
+       "kolom graf",
+       "kolom hasil",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan memasangkan simpul",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "kesalahan umum kecocokan",
+      [
+       "menghitung sisi bukan pasangan",
+       "lupa simpul terpakai",
+       "salah memeriksa syarat Hall",
+       "cara memperbaiki",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "latihan memeriksa dua sisi",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan kecocokan",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan memasangkan simpul",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "soal cerita pembagian tugas",
+      [
+       "membaca syarat",
+       "menyusun graf",
+       "mencari kecocokan",
+       "menyimpulkan",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "menaksir kecocokan maksimum",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasangkan simpul"
+      ]
+     ],
+     [
+      "kecocokan dan pewarnaan sisi",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasangkan simpul",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "gabungan dua sisi dan kecocokan",
+      [
+       "membaca data",
+       "memeriksa",
+       "mencari kecocokan",
+       "menyimpulkan",
+       "memeriksa simpul terpakai"
+      ]
+     ],
+     [
+      "kajian kasus penempatan siswa magang",
+      [
+       "membaca data",
+       "menyusun graf",
+       "mencari kecocokan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan aliran jaringan",
+      [
+       "sumber dan tujuan",
+       "kapasitas tiap sisi",
+       "contoh kecil",
+       "memeriksa hasil",
+       "latihan menambah aliran",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "syarat aliran sah",
+      [
+       "tak melebihi kapasitas",
+       "kekekalan di simpul tengah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "nilai aliran",
+      [
+       "jumlah yang keluar dari sumber",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat nilai aliran"
+      ]
+     ],
+     [
+      "aliran maksimum",
+      [
+       "nilai terbesar yang mungkin",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menambah aliran",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "potongan jaringan",
+      [
+       "membagi simpul dua bagian",
+       "kapasitas potongan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "hubungan aliran dan potongan",
+      [
+       "aliran maksimum sama potongan minimum",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat nilai aliran"
+      ]
+     ],
+     [
+      "mencari aliran maksimum bertahap",
+      [
+       "menambah aliran per jalur",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menambah aliran",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "jalur penambah aliran",
+      [
+       "mencari jalur sisa",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "jaringan pipa air",
+      [
+       "contoh antar desa",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "mencatat nilai aliran"
+      ]
+     ],
+     [
+      "jaringan lalu lintas",
+      [
+       "contoh jalan raya",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menambah aliran",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "tabel langkah aliran",
+      [
+       "kolom langkah",
+       "kolom nilai aliran",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "kesalahan umum aliran",
+      [
+       "melebihi kapasitas sisi",
+       "melupakan kekekalan",
+       "salah menghitung potongan",
+       "cara memperbaiki",
+       "mencatat nilai aliran"
+      ]
+     ],
+     [
+      "latihan aliran sah",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menambah aliran",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "latihan potongan",
+      [
+       "soal kecil",
+       "soal sedang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "soal cerita distribusi barang",
+      [
+       "membaca data jalur",
+       "menyusun jaringan",
+       "mencari aliran",
+       "menyimpulkan",
+       "mencatat nilai aliran"
+      ]
+     ],
+     [
+      "menaksir aliran maksimum",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menambah aliran",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "gabungan aliran dan potongan",
+      [
+       "membaca jaringan",
+       "menghitung",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "memeriksa kapasitas"
+      ]
+     ],
+     [
+      "kajian kasus jaringan distribusi air",
+      [
+       "membaca data pipa",
+       "menyusun jaringan",
+       "menghitung aliran",
+       "menyimpulkan",
+       "mencatat nilai aliran"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "sifat pohon, pohon berakar, dan pohon biner sebagai struktur; pohon perentang beserta penelusurannya menjadi milik Buku 25, pohon perentang minimum menjadi milik Buku 26, struktur data pohon sebagai implementasi menjadi milik cabang Ilmu Komputer.",
+    "pohon perentang dan penelusuran pohon — praorder, in-order, dan pascaorder; sifat dasar pohon menjadi milik Buku 24, penelusuran graf umum BFS serta DFS menjadi milik Buku 28, pemilihan pohon minimum menjadi milik Buku 26.",
+    "pohon perentang minimum — konsep bobot total minimum dan algoritma Kruskal; definisi pohon perentang menjadi milik Buku 25, lintasan terpendek menjadi milik Buku 27, algoritma sebagai program menjadi milik cabang Ilmu Komputer.",
+    "jarak terpendek antarsimpul dan algoritma Dijkstra; pohon perentang minimum menjadi milik Buku 26, penelusuran BFS serta DFS menjadi milik Buku 28, masalah klasik tukang pos dan pedagang keliling menjadi milik Buku 29.",
+    "penelusuran graf lewat BFS dan DFS beserta kegunaannya pada jalur serta keterhubungan; penelusuran pohon khusus menjadi milik Buku 25, Dijkstra menjadi milik Buku 27, implementasi program penelusuran menjadi milik cabang Ilmu Komputer.",
+    "masalah tukang pos dan pedagang keliling sebagai studi kasus graf; algoritma Dijkstra serta Kruskal menjadi milik Buku 26–27, aliran jaringan menjadi milik Buku 31, penyelesaian komputasi berat menjadi milik cabang Ilmu Komputer.",
+    "graf dua sisi, kecocokan maksimum, dan teorema Hall; pewarnaan graf menjadi milik Buku 23, pohon serta pohon perentang menjadi milik Buku 24–26, penugasan optimal terapan menjadi milik cabang Matematika Terapan.",
+    "aliran jaringan — sumber, sink, dan masalah aliran maksimum sebagai konsep; masalah klasik graf menjadi milik Buku 29, optimasi rute menjadi milik Buku 27, teori jaringan serta model operasional lanjut menjadi milik cabang Matematika Terapan, formulasi serta penyelesaian model aliran maksimum dan biaya minimum menjadi milik cabang Matematika Terapan Buku 24."
+   ]
+  }
+ }
+}

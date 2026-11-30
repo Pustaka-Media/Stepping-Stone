@@ -1,0 +1,1501 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/04. Gelanggang, Lapangan & Galois/Blueprint Buku 20.md",
+  "judul": "Ekstensi Lapangan: Konstruksi, Kedalaman, dan Normalitas",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "04. Gelanggang, Lapangan & Galois",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 96,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "375395c475955030f772abdc5d8dab4b",
+   "judul": "An Introduction to Abstract Algebra: Sets, Groups, Rings, and Fields",
+   "tahun": 2021,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1142/12539",
+   "doi": "10.1142/12539",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "38a3bee82b0ea3f9cc44a9181aba6a9f",
+   "judul": "Field and Galois Theory",
+   "tahun": 1996,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1007/978-1-4612-4040-2",
+   "doi": "10.1007/978-1-4612-4040-2",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "775f3ac3c70ee6fb9415217554011389",
+   "judul": "Graduate Algebra: Commutative View",
+   "tahun": 2006,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1090/gsm/073",
+   "doi": "10.1090/gsm/073",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Lapangan dasar dan embedding",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan kernel peta field unital nol",
+    "B. • menentukan identitas subfield",
+    "C. • membuktikan characteristic0 atau prime",
+    "D. • mendefinisikan F(A) sebagai irisan subfield",
+    "E. • membedakan salinan isomorfik dan subset"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Embedding otomatis injektif",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan kernel peta field unital nol"
+    },
+    {
+     "huruf": "B",
+     "judul": "Identitas yang dibagi",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menentukan identitas subfield"
+    },
+    {
+     "huruf": "C",
+     "judul": "Karakteristik dan prime field",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan characteristic0 atau prime"
+    },
+    {
+     "huruf": "D",
+     "judul": "Field yang dibangkitkan himpunan",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• mendefinisikan F(A) sebagai irisan subfield"
+    },
+    {
+     "huruf": "E",
+     "judul": "Embedding bukan equality",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membedakan salinan isomorfik dan subset"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Dimensi ekstensi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memeriksa spanning dan independence",
+    "B. • membuktikan [E:F]=1 iff E=F",
+    "C. • menghitung produk lewat struktur konstan",
+    "D. • membatasi banyak elemen independen pada derajat n",
+    "E. • membedakan dimensi dan kardinalitas"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Basis ekstensi",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• memeriksa spanning dan independence"
+    },
+    {
+     "huruf": "B",
+     "judul": "Derajat satu",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan [E:F]=1 iff E=F"
+    },
+    {
+     "huruf": "C",
+     "judul": "Basis sebagai koordinat",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menghitung produk lewat struktur konstan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Batas himpunan bebas",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membatasi banyak elemen independen pada derajat n"
+    },
+    {
+     "huruf": "E",
+     "judul": "Derajat bukan ukuran himpunan",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membedakan dimensi dan kardinalitas"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Elemen aljabar dan transenden",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menentukan saksi α algebraic",
+    "B. • membuktikan 1,t,…,tⁿ independen",
+    "C. • menurunkan persamaan dari n+1 pangkat",
+    "D. • membedakan α algebraic atas F dan E",
+    "E. • menunda closure hingga tower tersedia"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Saksi polynomial",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menentukan saksi α algebraic"
+    },
+    {
+     "huruf": "B",
+     "judul": "Independensi pangkat transenden",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan 1,t,…,tⁿ independen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Finite mengakibatkan algebraic",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menurunkan persamaan dari n+1 pangkat"
+    },
+    {
+     "huruf": "D",
+     "judul": "Algebraic relatif terhadap dasar",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membedakan α algebraic atas F dan E"
+    },
+    {
+     "huruf": "E",
+     "judul": "Gabungan elemen algebraic",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menunda closure hingga tower tersedia"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Polynomial minimal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan kernel nonnol proper",
+    "B. • membuktikan mα irreducible",
+    "C. • membuktikan f(α)=0 iff mα∣f",
+    "D. • membuktikan dua kandidat minimal sama",
+    "E. • menghitung minimal setelah memperbesar dasar",
+    "F. • memeriksa akar dan irreducibility terpisah"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Generator kernel",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan kernel nonnol proper"
+    },
+    {
+     "huruf": "B",
+     "judul": "Irreducibility minimal",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan mα irreducible"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kriteria semua persamaan",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan f(α)=0 iff mα∣f"
+    },
+    {
+     "huruf": "D",
+     "judul": "Keunikan monik",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan dua kandidat minimal sama"
+    },
+    {
+     "huruf": "E",
+     "judul": "Degree versus dasar",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menghitung minimal setelah memperbesar dasar"
+    },
+    {
+     "huruf": "F",
+     "judul": "Sertifikat minimal yang sah",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• memeriksa akar dan irreducibility terpisah"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Ekstensi sederhana algebraic",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan F[x]/(mα)≅F[α]",
+    "B. • membuktikan F[α] field",
+    "C. • membuktikan basis1,α,…,αⁿ⁻¹",
+    "D. • memperoleh [F(α):F]=deg mα",
+    "E. • membedakan F[t] dari F(t)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Model quotient",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan F[x]/(mα)≅F[α]"
+    },
+    {
+     "huruf": "B",
+     "judul": "Equality ring dan field",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan F[α] field"
+    },
+    {
+     "huruf": "C",
+     "judul": "Basis pangkat",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan basis1,α,…,αⁿ⁻¹"
+    },
+    {
+     "huruf": "D",
+     "judul": "Derajat sederhana",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• memperoleh [F(α):F]=deg mα"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kasus transenden",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membedakan F[t] dari F(t)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Aritmetika pada quotient irreducible",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menjumlahkan representasi degree&lt",
+    "B. • mengalikan lalu mereduksi p",
+    "C. • mencari ug+vp=1",
+    "D. • membuktikan modulus reducible memberi pembagi nol",
+    "E. • mengevaluasi kelas pada pilihan akar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Penjumlahan koordinat",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menjumlahkan representasi degree&lt"
+    },
+    {
+     "huruf": "B",
+     "judul": "Perkalian dan reduksi",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• mengalikan lalu mereduksi p"
+    },
+    {
+     "huruf": "C",
+     "judul": "Invers dengan Bézout",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• mencari ug+vp=1"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pemeriksaan field gagal",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan modulus reducible memberi pembagi nol"
+    },
+    {
+     "huruf": "E",
+     "judul": "Peta ke akar konkret",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• mengevaluasi kelas pada pilihan akar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Tower dan transitivity algebraic",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan setiap e kombinasi uᵢvⱼ",
+    "B. • membuktikan ∑aᵢⱼuᵢvⱼ=0",
+    "C. • menyimpulkan [E:F]=[E:K][K:F]",
+    "D. • membatasi koefisien polynomial ke subekstensi finite",
+    "E. • membuktikan α±β,αβ,α/β algebraic"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Spanning basis produk",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan setiap e kombinasi uᵢvⱼ"
+    },
+    {
+     "huruf": "B",
+     "judul": "Independensi basis produk",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan ∑aᵢⱼuᵢvⱼ=0"
+    },
+    {
+     "huruf": "C",
+     "judul": "Hukum tower",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menyimpulkan [E:F]=[E:K][K:F]"
+    },
+    {
+     "huruf": "D",
+     "judul": "Transitivity algebraic",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membatasi koefisien polynomial ke subekstensi finite"
+    },
+    {
+     "huruf": "E",
+     "judul": "Closure elemen algebraic",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan α±β,αβ,α/β algebraic"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Dua generator kuadrat",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "775f3ac3c70ee6fb9415217554011389"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan Q(√2,√8)=Q(√2)",
+    "B. • membuktikan √3∉Q(√2)",
+    "C. • memperoleh basis1,√2,√3,√6",
+    "D. • membuktikan θ=√2+√3 membangkitkan kedua akar",
+    "E. • membedakan polynomial penghilang dan minimal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Generator dependen",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• membuktikan Q(√2,√8)=Q(√2)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Generator independen",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• membuktikan √3∉Q(√2)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Basis biquadratic",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• memperoleh basis1,√2,√3,√6"
+    },
+    {
+     "huruf": "D",
+     "judul": "Generator tunggal eksplisit",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• membuktikan θ=√2+√3 membangkitkan kedua akar"
+    },
+    {
+     "huruf": "E",
+     "judul": "Saksi lower bound degree",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• membedakan polynomial penghilang dan minimal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Memperluas embedding satu akar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan φ membawa irreducible ke irreducible",
+    "B. • membangun F[x]/(p)→F′(β)",
+    "C. • memperluasφ ke F(α)",
+    "D. • membuktikan nilai padaα menentukan peta",
+    "E. • menemukan hambatan bila target tak punya akar"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Transport koefisien",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membuktikan φ membawa irreducible ke irreducible"
+    },
+    {
+     "huruf": "B",
+     "judul": "Peta kelas ke akar",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membangun F[x]/(p)→F′(β)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Embedding terentang",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• memperluasφ ke F(α)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Keunikan dengan akar tetap",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membuktikan nilai padaα menentukan peta"
+    },
+    {
+     "huruf": "E",
+     "judul": "Target tidak cukup besar",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• menemukan hambatan bila target tak punya akar"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Keberadaan splitting field",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • memilih faktor irreducible p",
+    "B. • memfaktorkan f=(x−α)g di field baru",
+    "C. • mendefinisikan E=F(α₁,…,αᵣ)",
+    "D. • membatasi setiap langkah dengan degree faktor",
+    "E. • membangun splitting field x³−2"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Akar pertama",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• memilih faktor irreducible p"
+    },
+    {
+     "huruf": "B",
+     "judul": "Sisa berderajat turun",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• memfaktorkan f=(x−α)g di field baru"
+    },
+    {
+     "huruf": "C",
+     "judul": "Minimalitas field akar",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• mendefinisikan E=F(α₁,…,αᵣ)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Derajat hingga",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membatasi setiap langkah dengan degree faktor"
+    },
+    {
+     "huruf": "E",
+     "judul": "Contoh kubik",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membangun splitting field x³−2"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Keunikan splitting field",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • mencocokkanα denganβ",
+    "B. • membuktikan citra memuat seluruh akar target",
+    "C. • memisahkan akar berbeda dari multiplicity",
+    "D. • membedakan existence dan uniqueness relatif pilihan",
+    "E. • menerapkan induksi pada seluruh f"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Induksi pada akar tersisa",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• mencocokkanα denganβ"
+    },
+    {
+     "huruf": "B",
+     "judul": "Surjektivitas peta akhir",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membuktikan citra memuat seluruh akar target"
+    },
+    {
+     "huruf": "C",
+     "judul": "Akar berulang",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• memisahkan akar berbeda dari multiplicity"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ketidakkanonikan isomorfisme",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membedakan existence dan uniqueness relatif pilihan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Transport polynomial reducible",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• menerapkan induksi pada seluruh f"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Separability dan turunan formal",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan α akar ganda iff f(α)=f′(α)=0",
+    "B. • membuktikan f squarefree iff gcd(f,f′)=1",
+    "C. • membuktikan f′≠0 dan degree lebih kecil",
+    "D. • menyatakan f′=0 iff hanya eksponen kelipatan p",
+    "E. • membedakan polynomial reducible squarefree dari elemen separable"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kriteria akar berulang",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan α akar ganda iff f(α)=f′(α)=0"
+    },
+    {
+     "huruf": "B",
+     "judul": "Gcd turunan",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan f squarefree iff gcd(f,f′)=1"
+    },
+    {
+     "huruf": "C",
+     "judul": "Irreducible characteristic nol",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan f′≠0 dan degree lebih kecil"
+    },
+    {
+     "huruf": "D",
+     "judul": "Turunan nol characteristic p",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menyatakan f′=0 iff hanya eksponen kelipatan p"
+    },
+    {
+     "huruf": "E",
+     "judul": "Separability relatif",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membedakan polynomial reducible squarefree dari elemen separable"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Ekstensi inseparable konkret",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan t bukan uᵖ di Fp(t)",
+    "B. • menerapkan Eisenstein t pada Fp[t][x]",
+    "C. • membuktikan xᵖ−t=(x−β)ᵖ",
+    "D. • memaksa setiap F-embedding mengirimβ keβ",
+    "E. • mencontohkan degree p² dariβᵖ²=t"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Parameter bukan pangkat p",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan t bukan uᵖ di Fp(t)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Irreducibility xᵖ−t",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menerapkan Eisenstein t pada Fp[t][x]"
+    },
+    {
+     "huruf": "C",
+     "judul": "Satu akar berbeda",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan xᵖ−t=(x−β)ᵖ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Embedding gagal berjumlah degree",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• memaksa setiap F-embedding mengirimβ keβ"
+    },
+    {
+     "huruf": "E",
+     "judul": "Tower inseparable",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• mencontohkan degree p² dariβᵖ²=t"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Lapangan perfect",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menghubungkan elemen algebraic dan polynomial minimal",
+    "B. • membuktikan Frobenius onto⇒perfect",
+    "C. • membuktikan perfect⇒F=Fᵖ",
+    "D. • membuktikan Frobenius injektif",
+    "E. • membedakan perfect dan algebraically closed"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi perfect",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• menghubungkan elemen algebraic dan polynomial minimal"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kriteria characteristic p",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan Frobenius onto⇒perfect"
+    },
+    {
+     "huruf": "C",
+     "judul": "Converse Frobenius",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan perfect⇒F=Fᵖ"
+    },
+    {
+     "huruf": "D",
+     "judul": "Finite berarti perfect",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan Frobenius injektif"
+    },
+    {
+     "huruf": "E",
+     "judul": "Perfect bukan closed",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membedakan perfect dan algebraically closed"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Keberadaan klosur aljabar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • membuktikan setiap polynomial nonkonstan punya akar setara split seluruhnya",
+    "B. • bentuk A=F[Xf] untuk semua f nonkonstan",
+    "C. • memakai Zorn untuk maximal M⊇I",
+    "D. • membuktikan semua generator Xf algebraic",
+    "E. • membangun F₀⊆F₁⊆… dengan akar semua polynomial tahap lama"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi closed",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan setiap polynomial nonkonstan punya akar setara split seluruhnya"
+    },
+    {
+     "huruf": "B",
+     "judul": "Ideal akar serentak",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• bentuk A=F[Xf] untuk semua f nonkonstan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Quotient dari maximal ideal",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• memakai Zorn untuk maximal M⊇I"
+    },
+    {
+     "huruf": "D",
+     "judul": "Algebraicity satu tahap",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan semua generator Xf algebraic"
+    },
+    {
+     "huruf": "E",
+     "judul": "Iterasi dan union",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membangun F₀⊆F₁⊆… dengan akar semua polynomial tahap lama"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Keunikan klosur dan penutupan relatif",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • poset embedding subekstensiΩ→Ω′",
+    "B. • citraΩ closed karena isomorfikΩ",
+    "C. • memilih conjugate berbeda diΩ′",
+    "D. • closure operasi dari tower finite",
+    "E. • membuktikan Qbar countable"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Memperluas embedding maksimal",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• poset embedding subekstensiΩ→Ω′"
+    },
+    {
+     "huruf": "B",
+     "judul": "Surjektivitas embedding closure",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• citraΩ closed karena isomorfikΩ"
+    },
+    {
+     "huruf": "C",
+     "judul": "Peta tidak unik",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• memilih conjugate berbeda diΩ′"
+    },
+    {
+     "huruf": "D",
+     "judul": "Penutupan relatif adalah field",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• closure operasi dari tower finite"
+    },
+    {
+     "huruf": "E",
+     "judul": "Klosur Q bukan C",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• membuktikan Qbar countable"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Normalitas relatif",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "775f3ac3c70ee6fb9415217554011389"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • menguji quantifier semua irreducible",
+    "B. • memperluas embedding akar ke splitting field",
+    "C. • menguji x³−2 irreducible",
+    "D. • mengambil minimal polynomial tiap generator",
+    "E. • Q(√2)/Q normal"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Definisi normal",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• menguji quantifier semua irreducible"
+    },
+    {
+     "huruf": "B",
+     "judul": "Splitting field normal",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• memperluas embedding akar ke splitting field"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kubik real tidak normal",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• menguji x³−2 irreducible"
+    },
+    {
+     "huruf": "D",
+     "judul": "Normal finite dari generator",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• mengambil minimal polynomial tiap generator"
+    },
+    {
+     "huruf": "E",
+     "judul": "Normal tidak transitive",
+     "sumber": [
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389"
+     ],
+     "kunci_pembeda": "• Q(√2)/Q normal"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Penutupan normal dan compositum",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "38a3bee82b0ea3f9cc44a9181aba6a9f",
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • mengambil produk minimal polynomial generator",
+    "B. • membuktikan setiap ekstensi normal memuat E harus memuat semua conjugate",
+    "C. • mendefinisikan EK sebagai subfield generated E∪K",
+    "D. • membuktikan [EK:F]≤[E:F][K:F]",
+    "E. • membuktikan compositum finite normal fields splitting field produk"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Konstruksi normal closure",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• mengambil produk minimal polynomial generator"
+    },
+    {
+     "huruf": "B",
+     "judul": "Minimalitas normal closure",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membuktikan setiap ekstensi normal memuat E harus memuat semua conjugate"
+    },
+    {
+     "huruf": "C",
+     "judul": "Compositum dua field",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• mendefinisikan EK sebagai subfield generated E∪K"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bound degree compositum",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membuktikan [EK:F]≤[E:F][K:F]"
+    },
+    {
+     "huruf": "E",
+     "judul": "Normal compositum",
+     "sumber": [
+      "38a3bee82b0ea3f9cc44a9181aba6a9f",
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b"
+     ],
+     "kunci_pembeda": "• membuktikan compositum finite normal fields splitting field produk"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Sintesis konstruksi ekstensi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "775f3ac3c70ee6fb9415217554011389",
+    "375395c475955030f772abdc5d8dab4b",
+    "38a3bee82b0ea3f9cc44a9181aba6a9f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • buktikan quotient field",
+    "B. • periksa√3 di luar Q(√2)",
+    "C. • bandingkan satu real root dan semua roots",
+    "D. • tunjuk t bukan pangkat p",
+    "E. • pisahkan generated field,normal closure,algebraic closure"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dossier quadratic",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• buktikan quotient field"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dossier biquadratic",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• periksa√3 di luar Q(√2)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Dossier normalitas",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• bandingkan satu real root dan semua roots"
+    },
+    {
+     "huruf": "D",
+     "judul": "Dossier inseparable",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• tunjuk t bukan pangkat p"
+    },
+    {
+     "huruf": "E",
+     "judul": "Audit istilah closure",
+     "sumber": [
+      "775f3ac3c70ee6fb9415217554011389",
+      "375395c475955030f772abdc5d8dab4b",
+      "38a3bee82b0ea3f9cc44a9181aba6a9f"
+     ],
+     "kunci_pembeda": "• pisahkan generated field,normal closure,algebraic closure"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

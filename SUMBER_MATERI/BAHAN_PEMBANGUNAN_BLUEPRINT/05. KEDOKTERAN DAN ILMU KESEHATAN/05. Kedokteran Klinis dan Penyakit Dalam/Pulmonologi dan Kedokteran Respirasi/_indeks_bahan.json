@@ -1,0 +1,83 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "05. KEDOKTERAN DAN ILMU KESEHATAN",
+ "nomor_cabang_dalam_bidang": 5,
+ "nomor_cabang_global": 41,
+ "cabang": "Kedokteran Klinis dan Penyakit Dalam",
+ "cabang_bernomor": "05. Kedokteran Klinis dan Penyakit Dalam",
+ "rumpun": "Pulmonologi dan Kedokteran Respirasi",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/05. KEDOKTERAN DAN ILMU KESEHATAN/Kedokteran Klinis dan Penyakit Dalam/Pulmonologi dan Kedokteran Respirasi",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/05. KEDOKTERAN DAN ILMU KESEHATAN/05. Kedokteran Klinis dan Penyakit Dalam/Pulmonologi dan Kedokteran Respirasi",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 6,
+ "ringkasan": {
+  "bab": 0,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 0,
+  "kerangka_kosong": 6
+ },
+ "buku": [
+  {
+   "nomor_buku": 100,
+   "nama_blueprint": "Blueprint Buku 100.md",
+   "nama_berkas_bahan": "Blueprint Buku 100.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 101,
+   "nama_blueprint": "Blueprint Buku 101.md",
+   "nama_berkas_bahan": "Blueprint Buku 101.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 102,
+   "nama_blueprint": "Blueprint Buku 102.md",
+   "nama_berkas_bahan": "Blueprint Buku 102.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 97,
+   "nama_blueprint": "Blueprint Buku 97.md",
+   "nama_berkas_bahan": "Blueprint Buku 97.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 98,
+   "nama_blueprint": "Blueprint Buku 98.md",
+   "nama_berkas_bahan": "Blueprint Buku 98.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  },
+  {
+   "nomor_buku": 99,
+   "nama_blueprint": "Blueprint Buku 99.md",
+   "nama_berkas_bahan": "Blueprint Buku 99.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 0,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_kosong"
+  }
+ ]
+}

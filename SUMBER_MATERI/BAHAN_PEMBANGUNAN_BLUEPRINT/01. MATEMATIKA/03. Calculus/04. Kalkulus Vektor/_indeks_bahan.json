@@ -1,0 +1,93 @@
+{
+ "schema_version": "1.0.0",
+ "bidang": "01. MATEMATIKA",
+ "nomor_cabang_dalam_bidang": 3,
+ "nomor_cabang_global": 3,
+ "cabang": "Calculus",
+ "cabang_bernomor": "03. Calculus",
+ "rumpun": "04. Kalkulus Vektor",
+ "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Calculus/04. Kalkulus Vektor",
+ "path_bahan": "SUMBER_MATERI/BAHAN_PEMBANGUNAN_BLUEPRINT/01. MATEMATIKA/03. Calculus/04. Kalkulus Vektor",
+ "pola_berkas_bahan": "Blueprint Buku {nn:02d}.bahan.json",
+ "jumlah_buku": 7,
+ "ringkasan": {
+  "bab": 133,
+  "subbab": 0,
+  "brief": 0,
+  "berbahan": 0,
+  "kerangka_bab": 7,
+  "kerangka_kosong": 0
+ },
+ "buku": [
+  {
+   "nomor_buku": 22,
+   "nama_blueprint": "Blueprint Buku 22.md",
+   "nama_berkas_bahan": "Blueprint Buku 22.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 20,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 23,
+   "nama_blueprint": "Blueprint Buku 23.md",
+   "nama_berkas_bahan": "Blueprint Buku 23.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 19,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 24,
+   "nama_blueprint": "Blueprint Buku 24.md",
+   "nama_berkas_bahan": "Blueprint Buku 24.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 21,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 25,
+   "nama_blueprint": "Blueprint Buku 25.md",
+   "nama_berkas_bahan": "Blueprint Buku 25.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 18,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 26,
+   "nama_blueprint": "Blueprint Buku 26.md",
+   "nama_berkas_bahan": "Blueprint Buku 26.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 20,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 27,
+   "nama_blueprint": "Blueprint Buku 27.md",
+   "nama_berkas_bahan": "Blueprint Buku 27.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 18,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  },
+  {
+   "nomor_buku": 28,
+   "nama_blueprint": "Blueprint Buku 28.md",
+   "nama_berkas_bahan": "Blueprint Buku 28.bahan.json",
+   "sudah_ada_bahan": false,
+   "jumlah_bab": 17,
+   "jumlah_subbab": 0,
+   "jumlah_brief": 0,
+   "status": "kerangka_bab"
+  }
+ ]
+}

@@ -1,0 +1,1438 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/07. Terapan & Komputasi/Blueprint Buku 36.md",
+  "judul": "Kriptografi Kurva Elips: Grup Titik Kurva dan Protokol Modern",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "07. Terapan & Komputasi",
+  "jumlah_bab": 18,
+  "jumlah_subbab": 92,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "33fd472c26cd235aae5807e0b1fa850e",
+   "judul": "Algebraic Curves and Finite Fields: Cryptography and Other Applications",
+   "tahun": 2014,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1515/9783110317916",
+   "doi": "10.1515/9783110317916",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "19f6eaa4d7520b2559c9acda0031e12f",
+   "judul": "Gröbner Bases in Commutative Algebra",
+   "tahun": 2011,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1090/gsm/130",
+   "doi": "10.1090/gsm/130",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  },
+  {
+   "id_rekaman": "fc59cefd28eba944edb99f78dbd0242b",
+   "judul": "Solving Polynomial Equation Systems II: Macaulay's Paradigm and Gröbner Technology",
+   "tahun": 2005,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1017/cbo9781107340954",
+   "doi": "10.1017/cbo9781107340954",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Medan hingga dan bentuk Weierstrass pendek",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Koordinat di F_p",
+    "B. • Uji persamaan affine",
+    "C. • Titik infinity O",
+    "D. • Karakteristik medan",
+    "E. • Batas short Weierstrass"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Koordinat di F_p",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Koordinat di F_p"
+    },
+    {
+     "huruf": "B",
+     "judul": "Uji persamaan affine",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Uji persamaan affine"
+    },
+    {
+     "huruf": "C",
+     "judul": "Titik infinity O",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Titik infinity O"
+    },
+    {
+     "huruf": "D",
+     "judul": "Karakteristik medan",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Karakteristik medan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas short Weierstrass",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas short Weierstrass"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Nonsingularitas dan discriminant",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Nilai discriminant",
+    "B. • Syarat nonsingular",
+    "C. • Peran characteristic",
+    "D. • Contoh singular yang dilarang",
+    "E. • Batas formula discriminant"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Nilai discriminant",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Nilai discriminant"
+    },
+    {
+     "huruf": "B",
+     "judul": "Syarat nonsingular",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Syarat nonsingular"
+    },
+    {
+     "huruf": "C",
+     "judul": "Peran characteristic",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Peran characteristic"
+    },
+    {
+     "huruf": "D",
+     "judul": "Contoh singular yang dilarang",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Contoh singular yang dilarang"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas formula discriminant",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas formula discriminant"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Identitas dan invers titik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Peran O",
+    "B. • Negasi koordinat y",
+    "C. • Pasangan titik invers",
+    "D. • Titik berorde dua dengan y=0",
+    "E. • Identitas bukan koordinat affine"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Peran O",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Peran O"
+    },
+    {
+     "huruf": "B",
+     "judul": "Negasi koordinat y",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Negasi koordinat y"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pasangan titik invers",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pasangan titik invers"
+    },
+    {
+     "huruf": "D",
+     "judul": "Titik berorde dua dengan y=0",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Titik berorde dua dengan y=0"
+    },
+    {
+     "huruf": "E",
+     "judul": "Identitas bukan koordinat affine",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Identitas bukan koordinat affine"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Penjumlahan dua titik berbeda",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Slope chord",
+    "B. • Koordinat x jumlah",
+    "C. • Koordinat y jumlah",
+    "D. • Pemeriksaan hasil di kurva",
+    "E. • Kasus penyebut nol"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Slope chord",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Slope chord"
+    },
+    {
+     "huruf": "B",
+     "judul": "Koordinat x jumlah",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Koordinat x jumlah"
+    },
+    {
+     "huruf": "C",
+     "judul": "Koordinat y jumlah",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Koordinat y jumlah"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pemeriksaan hasil di kurva",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pemeriksaan hasil di kurva"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kasus penyebut nol",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Kasus penyebut nol"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Doubling titik",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Tangent slope",
+    "B. • Koordinat 2P",
+    "C. • Doubling y=0 langsung ke O",
+    "D. • Substitusi modular",
+    "E. • Pemeriksaan doubling"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Tangent slope",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Tangent slope"
+    },
+    {
+     "huruf": "B",
+     "judul": "Koordinat 2P",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Koordinat 2P"
+    },
+    {
+     "huruf": "C",
+     "judul": "Doubling y=0 langsung ke O",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Doubling y=0 langsung ke O"
+    },
+    {
+     "huruf": "D",
+     "judul": "Substitusi modular",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Substitusi modular"
+    },
+    {
+     "huruf": "E",
+     "judul": "Pemeriksaan doubling",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pemeriksaan doubling"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Hukum grup dan associativity",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Aksioma grup",
+    "B. • Associativity sebagai theorem",
+    "C. • Closure pada contoh finite",
+    "D. • Identitas dan invers",
+    "E. • Batas enumerasi toy"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Aksioma grup",
+     "sumber": [
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b"
+     ],
+     "kunci_pembeda": "• Aksioma grup"
+    },
+    {
+     "huruf": "B",
+     "judul": "Associativity sebagai theorem",
+     "sumber": [
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b"
+     ],
+     "kunci_pembeda": "• Associativity sebagai theorem"
+    },
+    {
+     "huruf": "C",
+     "judul": "Closure pada contoh finite",
+     "sumber": [
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b"
+     ],
+     "kunci_pembeda": "• Closure pada contoh finite"
+    },
+    {
+     "huruf": "D",
+     "judul": "Identitas dan invers",
+     "sumber": [
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b"
+     ],
+     "kunci_pembeda": "• Identitas dan invers"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas enumerasi toy",
+     "sumber": [
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b"
+     ],
+     "kunci_pembeda": "• Batas enumerasi toy"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Scalar multiplication",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Penjumlahan berulang",
+    "B. • Negatif scalar",
+    "C. • Double-and-add trace",
+    "D. • Distributivitas skalar",
+    "E. • Beda skalar dan koordinat"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Penjumlahan berulang",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Penjumlahan berulang"
+    },
+    {
+     "huruf": "B",
+     "judul": "Negatif scalar",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Negatif scalar"
+    },
+    {
+     "huruf": "C",
+     "judul": "Double-and-add trace",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Double-and-add trace"
+    },
+    {
+     "huruf": "D",
+     "judul": "Distributivitas skalar",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Distributivitas skalar"
+    },
+    {
+     "huruf": "E",
+     "judul": "Beda skalar dan koordinat",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Beda skalar dan koordinat"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Order titik dan subgroup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pemeriksaan rP=O",
+    "B. • Kelipatan sebagai subgroup",
+    "C. • Order generator",
+    "D. • Cofactor sebagai istilah",
+    "E. • Batas on-curve check"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pemeriksaan rP=O",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Pemeriksaan rP=O"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kelipatan sebagai subgroup",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Kelipatan sebagai subgroup"
+    },
+    {
+     "huruf": "C",
+     "judul": "Order generator",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Order generator"
+    },
+    {
+     "huruf": "D",
+     "judul": "Cofactor sebagai istilah",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Cofactor sebagai istilah"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas on-curve check",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Batas on-curve check"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Elliptic-curve discrete logarithm",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Input generator dan target",
+    "B. • Keunikan modulo order",
+    "C. • Pemeriksaan kandidat k",
+    "D. • Toy discrete log",
+    "E. • Batas klaim hardness"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Input generator dan target",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Input generator dan target"
+    },
+    {
+     "huruf": "B",
+     "judul": "Keunikan modulo order",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Keunikan modulo order"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pemeriksaan kandidat k",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Pemeriksaan kandidat k"
+    },
+    {
+     "huruf": "D",
+     "judul": "Toy discrete log",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Toy discrete log"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas klaim hardness",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Batas klaim hardness"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Pertukaran kunci ECDH",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Kunci publik A",
+    "B. • Kunci publik B",
+    "C. • Kesamaan shared point",
+    "D. • Fresh scalar sebagai syarat protokol",
+    "E. • Batas autentikasi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kunci publik A",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Kunci publik A"
+    },
+    {
+     "huruf": "B",
+     "judul": "Kunci publik B",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Kunci publik B"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kesamaan shared point",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Kesamaan shared point"
+    },
+    {
+     "huruf": "D",
+     "judul": "Fresh scalar sebagai syarat protokol",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Fresh scalar sebagai syarat protokol"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas autentikasi",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Batas autentikasi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Shared secret dan KDF",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Operand skalar a,b dan titik basis G",
+    "B. • Masukan KDF adalah hasil pertukaran dan konteks",
+    "C. • Titik bersama dari pertukaran",
+    "D. • ECDH menghasilkan titik bersama",
+    "E. • Operand dan hasil grup pada kurva toy"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Output exchange",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Operand skalar a,b dan titik basis G"
+    },
+    {
+     "huruf": "B",
+     "judul": "Peran KDF",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Masukan KDF adalah hasil pertukaran dan konteks"
+    },
+    {
+     "huruf": "C",
+     "judul": "Context separation",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Titik bersama dari pertukaran"
+    },
+    {
+     "huruf": "D",
+     "judul": "Pemisahan key agreement dan encryption",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• ECDH menghasilkan titik bersama"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas panduan engineering",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Operand dan hasil grup pada kurva toy"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Autentikasi dan batas ECDH",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Pihak yang memiliki scalar",
+    "B. • Binding identitas dan public point",
+    "C. • MITM sebagai batas model",
+    "D. • Ephemeral versus static key",
+    "E. • Syarat forward-secrecy claim"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pihak yang memiliki scalar",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Pihak yang memiliki scalar"
+    },
+    {
+     "huruf": "B",
+     "judul": "Binding identitas dan public point",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Binding identitas dan public point"
+    },
+    {
+     "huruf": "C",
+     "judul": "MITM sebagai batas model",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• MITM sebagai batas model"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ephemeral versus static key",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Ephemeral versus static key"
+    },
+    {
+     "huruf": "E",
+     "judul": "Syarat forward-secrecy claim",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Syarat forward-secrecy claim"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "ECDSA sebagai model signature",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "19f6eaa4d7520b2559c9acda0031e12f",
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Public point Q",
+    "B. • Representative z",
+    "C. • Nonce point kG",
+    "D. • Komponen r dan s",
+    "E. • Batas model tanda tangan",
+    "F. • Rentang dan nilai nol r,s pada model ECDSA"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Public point Q",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Public point Q"
+    },
+    {
+     "huruf": "B",
+     "judul": "Representative z",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Representative z"
+    },
+    {
+     "huruf": "C",
+     "judul": "Nonce point kG",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Nonce point kG"
+    },
+    {
+     "huruf": "D",
+     "judul": "Komponen r dan s",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Komponen r dan s"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas model tanda tangan",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Batas model tanda tangan"
+    },
+    {
+     "huruf": "F",
+     "judul": "Rentang dan nilai nol r,s pada model ECDSA",
+     "sumber": [
+      "19f6eaa4d7520b2559c9acda0031e12f",
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e"
+     ],
+     "kunci_pembeda": "• Rentang dan nilai nol r,s pada model ECDSA"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Pemeriksaan tanda tangan ECDSA",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Invers s",
+    "B. • Dua scalar pada verification",
+    "C. • Titik X hasil verifikasi",
+    "D. • Perbandingan modulo n",
+    "E. • Batas equation-only test"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Invers s",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Invers s"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dua scalar pada verification",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Dua scalar pada verification"
+    },
+    {
+     "huruf": "C",
+     "judul": "Titik X hasil verifikasi",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Titik X hasil verifikasi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Perbandingan modulo n",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Perbandingan modulo n"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas equation-only test",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas equation-only test"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Nonce reuse dan pemulihan scalar toy",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Dua persamaan signature",
+    "B. • Eliminasi private scalar",
+    "C. • Syarat invers",
+    "D. • Rekonstruksi toy",
+    "E. • Batas generalisasi",
+    "F. • Substitusi ulang untuk memeriksa pemulihan nonce"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Dua persamaan signature",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Dua persamaan signature"
+    },
+    {
+     "huruf": "B",
+     "judul": "Eliminasi private scalar",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Eliminasi private scalar"
+    },
+    {
+     "huruf": "C",
+     "judul": "Syarat invers",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Syarat invers"
+    },
+    {
+     "huruf": "D",
+     "judul": "Rekonstruksi toy",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Rekonstruksi toy"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas generalisasi",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas generalisasi"
+    },
+    {
+     "huruf": "F",
+     "judul": "Substitusi ulang untuk memeriksa pemulihan nonce",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Substitusi ulang untuk memeriksa pemulihan nonce"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Nonce deterministic dan pemisahan tujuan key",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Deterministic input-dependent nonce",
+    "B. • Fixed nonce counterexample",
+    "C. • Pemisahan signing dan ECDH key",
+    "D. • Scope dokumentasi",
+    "E. • Batas rekomendasi produksi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Deterministic input-dependent nonce",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Deterministic input-dependent nonce"
+    },
+    {
+     "huruf": "B",
+     "judul": "Fixed nonce counterexample",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Fixed nonce counterexample"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pemisahan signing dan ECDH key",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pemisahan signing dan ECDH key"
+    },
+    {
+     "huruf": "D",
+     "judul": "Scope dokumentasi",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Scope dokumentasi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas rekomendasi produksi",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas rekomendasi produksi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Validasi titik dan subgroup",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Substitusi titik pada kurva",
+    "B. • Pemeriksaan identity point",
+    "C. • Uji subgroup yang relevan",
+    "D. • Input encoding boundary",
+    "E. • Batas scope standard"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Substitusi titik pada kurva",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Substitusi titik pada kurva"
+    },
+    {
+     "huruf": "B",
+     "judul": "Pemeriksaan identity point",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Pemeriksaan identity point"
+    },
+    {
+     "huruf": "C",
+     "judul": "Uji subgroup yang relevan",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Uji subgroup yang relevan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Input encoding boundary",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Input encoding boundary"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas scope standard",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Batas scope standard"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Parameter toy dan klaim keamanan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "fc59cefd28eba944edb99f78dbd0242b",
+    "33fd472c26cd235aae5807e0b1fa850e",
+    "19f6eaa4d7520b2559c9acda0031e12f"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. • Input kurva toy",
+    "B. • Enumerasi titik terbatas",
+    "C. • Perbandingan order toy",
+    "D. • Label non-production",
+    "E. • Daftar klaim keamanan yang tidak dibuat"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Input kurva toy",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Input kurva toy"
+    },
+    {
+     "huruf": "B",
+     "judul": "Enumerasi titik terbatas",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Enumerasi titik terbatas"
+    },
+    {
+     "huruf": "C",
+     "judul": "Perbandingan order toy",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Perbandingan order toy"
+    },
+    {
+     "huruf": "D",
+     "judul": "Label non-production",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Label non-production"
+    },
+    {
+     "huruf": "E",
+     "judul": "Daftar klaim keamanan yang tidak dibuat",
+     "sumber": [
+      "fc59cefd28eba944edb99f78dbd0242b",
+      "33fd472c26cd235aae5807e0b1fa850e",
+      "19f6eaa4d7520b2559c9acda0031e12f"
+     ],
+     "kunci_pembeda": "• Daftar klaim keamanan yang tidak dibuat"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 18
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

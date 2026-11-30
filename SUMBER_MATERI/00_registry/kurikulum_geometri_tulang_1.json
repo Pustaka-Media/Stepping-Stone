@@ -1,0 +1,1668 @@
+{
+ "schema_version": "1.0.0",
+ "dibuat": "2026-11-30",
+ "maksud": "Tulang bab khusus per buku untuk rumpun 01 dan 02 Geometri (9 buku).",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "04. Geometri",
+ "rumpun": {
+  "01. Fondasi & Aksioma": {
+   "buku": [
+    "Titik, Garis, dan Bidang",
+    "Sudut dan Hubungannya",
+    "Aksioma dan Penalaran Geometri"
+   ],
+   "tulang": [
+    [
+     [
+      "titik dan kedudukannya",
+      [
+       "titik sebagai posisi",
+       "menamai titik",
+       "titik pada garis",
+       "titik di luar garis",
+       "titik sudut"
+      ]
+     ],
+     [
+      "garis dan bagiannya",
+      [
+       "garis lurus",
+       "menamai garis",
+       "sinar garis",
+       "ruas garis",
+       "garis berpotongan"
+      ]
+     ],
+     [
+      "kedudukan dua garis",
+      [
+       "garis sejajar",
+       "garis berpotongan",
+       "garis berimpit",
+       "garis bersilangan",
+       "contoh pada benda"
+      ]
+     ],
+     [
+      "bidang datar",
+      [
+       "arti bidang",
+       "menamai bidang",
+       "bidang lewat tiga titik",
+       "dua bidang berpotongan",
+       "bidang sejajar"
+      ]
+     ],
+     [
+      "ukuran ruas garis",
+      [
+       "mengukur panjang",
+       "membandingkan ruas",
+       "menjumlah ruas",
+       "membagi ruas",
+       "menentukan titik tengah"
+      ]
+     ],
+     [
+      "sinar dan arah",
+      [
+       "arah sinar",
+       "sudut antar sinar",
+       "arah mata angin",
+       "menggambar arah",
+       "memeriksa gambar"
+      ]
+     ],
+     [
+      "bangun dari titik dan garis",
+      [
+       "membentuk segitiga",
+       "membentuk segi empat",
+       "membentuk segi banyak",
+       "menggambar dari titik",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut paling dasar",
+      [
+       "kaki sudut",
+       "titik sudut",
+       "menamai sudut",
+       "mengukur sudut",
+       "menggambar sudut"
+      ]
+     ],
+     [
+      "jenis sudut",
+      [
+       "sudut lancip",
+       "sudut siku-siku",
+       "sudut tumpul",
+       "sudut lurus",
+       "sudut refleks"
+      ]
+     ],
+     [
+      "sudut berpelurus dan berpenyiku",
+      [
+       "sudut berpelurus",
+       "sudut berpenyiku",
+       "menghitung pasangan",
+       "menandai titik pada gambar",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut bertolak belakang",
+      [
+       "sifat sama besar",
+       "menghitung",
+       "menandai titik pada gambar",
+       "memeriksa hasil",
+       "menyoroti kedudukan"
+      ]
+     ],
+     [
+      "letak pada bidang koordinat",
+      [
+       "sumbu mendatar",
+       "sumbu tegak",
+       "menulis koordinat",
+       "kuadran",
+       "membaca posisi"
+      ]
+     ],
+     [
+      "jarak dalam gambar",
+      [
+       "jarak dua titik",
+       "jarak titik ke garis",
+       "satuan panjang",
+       "mengukur",
+       "menaksir"
+      ]
+     ],
+     [
+      "simetri lipat sederhana",
+      [
+       "sumbu simetri",
+       "melipat kertas",
+       "contoh benda",
+       "memeriksa hasil",
+       "menyoroti kedudukan"
+      ]
+     ],
+     [
+      "menggambar dengan alat",
+      [
+       "penggaris",
+       "jangka",
+       "pensil dan penghapus",
+       "ketelitian menggambar",
+       "memeriksa gambar"
+      ]
+     ],
+     [
+      "kesalahan lazim menggambar",
+      [
+       "garis tidak lurus",
+       "salah menamai",
+       "salah mengukur",
+       "salah meletakkan titik",
+       "cara memeriksa"
+      ]
+     ],
+     [
+      "proyek denah ruang kelas",
+      [
+       "mengukur ruangan",
+       "menempatkan titik",
+       "menyajikan denah",
+       "memeriksa skala",
+       "menilai denah"
+      ]
+     ],
+     [
+      "menguji dasar geometri",
+      [
+       "soal cepat",
+       "soal bergambar",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ],
+    [
+     [
+      "ukuran sudut",
+      [
+       "satuan derajat",
+       "busur derajat",
+       "membaca skala",
+       "menggambar sudut",
+       "menaksir besar sudut"
+      ]
+     ],
+     [
+      "sudut siku-siku",
+      [
+       "ciri siku-siku",
+       "mengukur dengan siku",
+       "contoh pada benda",
+       "menggambar",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut lancip",
+      [
+       "ciri lancip",
+       "mengukur dengan busur",
+       "mengurutkan sudut",
+       "menggambar",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut tumpul",
+      [
+       "ciri tumpul",
+       "mengukur dengan busur",
+       "membandingkan dengan siku",
+       "menggambar",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut lurus dan refleks",
+      [
+       "arti sudut lurus",
+       "arti sudut refleks",
+       "menghitung",
+       "menggambar",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "pasangan berpelurus",
+      [
+       "jumlah seratus delapan puluh",
+       "menghitung pasangan",
+       "mengukur dengan busur",
+       "memeriksa hasil",
+       "menyoroti jenis sudut"
+      ]
+     ],
+     [
+      "pasangan berpenyiku",
+      [
+       "jumlah sembilan puluh",
+       "menghitung pasangan",
+       "mengukur dengan busur",
+       "memeriksa hasil",
+       "menyoroti jenis sudut"
+      ]
+     ],
+     [
+      "sudut bertolak belakang",
+      [
+       "sifat sama besar",
+       "alasan sederhana",
+       "menghitung",
+       "mengukur dengan busur",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "dua garis sejajar dipotong garis lain",
+      [
+       "sudut sehadap",
+       "sudut dalam berseberangan",
+       "sudut dalam sepihak",
+       "menghitung",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut dalam segitiga",
+      [
+       "jumlah seratus delapan puluh",
+       "menghitung sudut hilang",
+       "sudut luar",
+       "mengukur dengan busur",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut pada segi banyak",
+      [
+       "jumlah sudut dalam",
+       "segi banyak beraturan",
+       "menghitung satu sudut",
+       "mengukur dengan busur",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut pada jarum jam",
+      [
+       "jarum pendek",
+       "jarum panjang",
+       "menghitung sudut",
+       "contoh waktu",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "sudut elevasi dan depresi",
+      [
+       "arti elevasi",
+       "arti depresi",
+       "menaksir sudut",
+       "mengukur dengan busur",
+       "menyoroti jenis sudut"
+      ]
+     ],
+     [
+      "sudut pada bangun ruang",
+      [
+       "sudut garis dan bidang",
+       "sudut dua bidang",
+       "contoh sederhana",
+       "memeriksa hasil",
+       "menyoroti jenis sudut"
+      ]
+     ],
+     [
+      "menyalin sudut dengan jangka",
+      [
+       "langkah menyalin",
+       "membagi dua sudut",
+       "memeriksa salinan",
+       "mengukur dengan busur",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "kesalahan lazim sudut",
+      [
+       "salah membaca skala",
+       "salah menjumlah",
+       "salah jenis sudut",
+       "cara memeriksa",
+       "latihan melukis sudut"
+      ]
+     ],
+     [
+      "proyek sudut di sekitar kita",
+      [
+       "mengukur benda",
+       "mencatat sudut",
+       "menyajikan data",
+       "memeriksa data",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "menguji sudut",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ],
+    [
+     [
+      "arti aksioma",
+      [
+       "pernyataan dasar",
+       "tidak dibuktikan",
+       "contoh aksioma",
+       "peran dalam geometri",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "postulat kesejajaran",
+      [
+       "bunyi postulat",
+       "akibatnya",
+       "contoh pemakaian",
+       "memeriksa hasil",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "definisi dalam geometri",
+      [
+       "definisi yang baik",
+       "definisi berputar",
+       "contoh definisi",
+       "memakai definisi",
+       "menyusun definisi"
+      ]
+     ],
+     [
+      "teorema dan bagiannya",
+      [
+       "arti teorema",
+       "hipotesis",
+       "kesimpulan",
+       "contoh teorema",
+       "memeriksa pernyataan"
+      ]
+     ],
+     [
+      "bukti langsung",
+      [
+       "menyusun langkah",
+       "contoh bukti",
+       "menulis bukti",
+       "memeriksa bukti",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "bukti dengan kontradiksi",
+      [
+       "mengandaikan ingkaran",
+       "contoh bukti",
+       "menulis bukti",
+       "memeriksa bukti",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "bukti dengan kontraposisi",
+      [
+       "membalik pernyataan",
+       "contoh bukti",
+       "menulis bukti",
+       "memeriksa bukti",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "akibat dari aksioma",
+      [
+       "menurunkan akibat",
+       "menuliskan langkah bukti",
+       "memeriksa hasil",
+       "menyoroti peran aksioma",
+       "latihan menyusun bukti"
+      ]
+     ],
+     [
+      "kekongruenan sebagai dasar",
+      [
+       "syarat kongruen",
+       "menuliskan langkah bukti",
+       "memakai dalam bukti",
+       "memeriksa hasil",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "kesebangunan sebagai dasar",
+      [
+       "syarat sebangun",
+       "menuliskan langkah bukti",
+       "memakai dalam bukti",
+       "memeriksa hasil",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "konstruksi dengan jangka",
+      [
+       "menyalin ruas garis",
+       "menyalin sudut",
+       "membuat garis tegak lurus",
+       "memeriksa konstruksi",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "konsistensi model",
+      [
+       "arti model",
+       "contoh model",
+       "memeriksa konsistensi",
+       "menyoroti peran aksioma",
+       "latihan menyusun bukti"
+      ]
+     ],
+     [
+      "geometri Euclid dan sesudahnya",
+      [
+       "lima postulat",
+       "bandingkan geometri lain",
+       "menuliskan langkah bukti",
+       "menyoroti peran aksioma",
+       "latihan menyusun bukti"
+      ]
+     ],
+     [
+      "kesalahan lazim penalaran",
+      [
+       "membalik implikasi",
+       "generalisasi terlalu cepat",
+       "memeriksa argumen",
+       "latihan menyusun bukti",
+       "menyoroti peran aksioma"
+      ]
+     ],
+     [
+      "menulis bukti yang rapi",
+      [
+       "struktur bukti",
+       "alasan tiap langkah",
+       "menuliskan langkah bukti",
+       "memeriksa bukti",
+       "menilai bukti"
+      ]
+     ],
+     [
+      "soal cerita penalaran geometri",
+      [
+       "menyusun langkah",
+       "memberi alasan",
+       "memeriksa jawaban",
+       "menyoroti peran aksioma",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek poster aksioma",
+      [
+       "memilih aksioma",
+       "menyusun penjelasan",
+       "menyajikan poster",
+       "memeriksa isi",
+       "menilai poster"
+      ]
+     ],
+     [
+      "menguji penalaran geometri",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ]
+   ]
+  },
+  "02. Geometri Datar Klasik": {
+   "buku": [
+    "Segitiga dan Sifatnya",
+    "Segi Empat dan Segi Banyak",
+    "Lingkaran dan Bagiannya",
+    "Luas dan Keliling Bangun Datar",
+    "Kesebangunan dan Kekongruenan",
+    "Teorema Pythagoras"
+   ],
+   "tulang": [
+    [
+     [
+      "jenis segitiga menurut sisi",
+      [
+       "segitiga sama sisi",
+       "segitiga sama kaki",
+       "segitiga sembarang",
+       "menggambar segitiga",
+       "memeriksa jenis"
+      ]
+     ],
+     [
+      "jenis segitiga menurut sudut",
+      [
+       "segitiga lancip",
+       "segitiga siku-siku",
+       "segitiga tumpul",
+       "menggambar segitiga",
+       "memeriksa jenis"
+      ]
+     ],
+     [
+      "jumlah sudut segitiga",
+      [
+       "seratus delapan puluh derajat",
+       "menghitung sudut hilang",
+       "menggambar segitiga",
+       "memeriksa hasil",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "sudut luar segitiga",
+      [
+       "arti sudut luar",
+       "hubungan dengan sudut dalam",
+       "menghitung",
+       "menggambar segitiga",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "ketidaksamaan segitiga",
+      [
+       "syarat tiga sisi",
+       "memeriksa syarat",
+       "contoh gagal",
+       "menyoroti sifat sisi",
+       "latihan melukis segitiga"
+      ]
+     ],
+     [
+      "garis berat",
+      [
+       "arti garis berat",
+       "titik berat",
+       "menggambar segitiga",
+       "memeriksa gambar",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "garis bagi",
+      [
+       "arti garis bagi",
+       "titik bagi",
+       "menggambar segitiga",
+       "memeriksa gambar",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "garis tinggi",
+      [
+       "arti garis tinggi",
+       "titik tinggi",
+       "menggambar segitiga",
+       "memeriksa gambar",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "garis sumbu",
+      [
+       "arti garis sumbu",
+       "titik sumbu",
+       "menggambar segitiga",
+       "memeriksa gambar",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "luas segitiga",
+      [
+       "alas dan tinggi",
+       "contoh hitungan",
+       "memeriksa hasil",
+       "variasi alas",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "keliling segitiga",
+      [
+       "menjumlah sisi",
+       "menggambar segitiga",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "segitiga sama kaki",
+      [
+       "sifat sudut",
+       "sumbu simetri",
+       "menggambar segitiga",
+       "memeriksa hasil",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "segitiga sama sisi",
+      [
+       "sifat sudut",
+       "simetri putar",
+       "menggambar segitiga",
+       "memeriksa hasil",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "Pythagoras pada segitiga",
+      [
+       "sisi miring",
+       "triple Pythagoras",
+       "menggambar segitiga",
+       "memeriksa hasil",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "kesalahan lazim segitiga",
+      [
+       "salah menjumlah sudut",
+       "salah memilih alas",
+       "cara memeriksa",
+       "latihan melukis segitiga",
+       "menyoroti sifat sisi"
+      ]
+     ],
+     [
+      "soal cerita segitiga",
+      [
+       "menyusun langkah",
+       "memeriksa hasil",
+       "menyoroti sifat sisi",
+       "variasi soal",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek konstruksi segitiga",
+      [
+       "menyiapkan alat",
+       "menggambar",
+       "menyajikan hasil",
+       "memeriksa gambar",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "menguji segitiga",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ],
+    [
+     [
+      "persegi",
+      [
+       "sifat sisi",
+       "diagonal",
+       "simetri",
+       "menggambar segi empat",
+       "memeriksa sifat"
+      ]
+     ],
+     [
+      "persegi panjang",
+      [
+       "sifat sisi",
+       "diagonal",
+       "menggambar segi empat",
+       "memeriksa sifat",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "jajar genjang",
+      [
+       "sifat sisi",
+       "sifat sudut",
+       "menggambar segi empat",
+       "memeriksa sifat",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "belah ketupat",
+      [
+       "sifat sisi",
+       "diagonal",
+       "menggambar segi empat",
+       "memeriksa sifat",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "layang-layang",
+      [
+       "sifat sisi",
+       "diagonal",
+       "menggambar segi empat",
+       "memeriksa sifat",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "trapesium",
+      [
+       "jenis trapesium",
+       "sifat sudut",
+       "menggambar segi empat",
+       "memeriksa sifat",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "hubungan antar segi empat",
+      [
+       "hierarki bangun",
+       "menggambar segi empat",
+       "memeriksa hubungan",
+       "menyoroti sifat sudut",
+       "latihan melukis segi empat"
+      ]
+     ],
+     [
+      "jumlah sudut segi banyak",
+      [
+       "rumus",
+       "menggambar segi empat",
+       "memeriksa hasil",
+       "menyoroti sifat sudut",
+       "latihan melukis segi empat"
+      ]
+     ],
+     [
+      "sudut luar segi banyak",
+      [
+       "rumus",
+       "menggambar segi empat",
+       "memeriksa hasil",
+       "menyoroti sifat sudut",
+       "latihan melukis segi empat"
+      ]
+     ],
+     [
+      "banyak diagonal",
+      [
+       "rumus",
+       "menggambar segi empat",
+       "memeriksa hasil",
+       "menyoroti sifat sudut",
+       "latihan melukis segi empat"
+      ]
+     ],
+     [
+      "segi banyak beraturan",
+      [
+       "sifat sudut",
+       "simetri",
+       "menggambar segi empat",
+       "memeriksa hasil",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "simetri lipat",
+      [
+       "banyak sumbu",
+       "menggambar segi empat",
+       "memeriksa dengan lipatan",
+       "menyoroti sifat sudut",
+       "latihan melukis segi empat"
+      ]
+     ],
+     [
+      "simetri putar",
+      [
+       "orde putar",
+       "menggambar segi empat",
+       "memeriksa dengan putaran",
+       "menyoroti sifat sudut",
+       "latihan melukis segi empat"
+      ]
+     ],
+     [
+      "keliling segi banyak",
+      [
+       "menjumlah sisi",
+       "menggambar segi empat",
+       "memeriksa hasil",
+       "variasi",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "luas segi banyak",
+      [
+       "memecah bangun",
+       "menggambar segi empat",
+       "memeriksa hasil",
+       "variasi",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "kesalahan lazim segi empat",
+      [
+       "salah menyebut sifat",
+       "salah memakai rumus",
+       "cara memeriksa",
+       "latihan melukis segi empat",
+       "menyoroti sifat sudut"
+      ]
+     ],
+     [
+      "proyek mosaik segi banyak",
+      [
+       "merancang pola",
+       "menyusun ubin",
+       "menyajikan hasil",
+       "memeriksa pola",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "menguji segi empat",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ],
+    [
+     [
+      "unsur lingkaran",
+      [
+       "pusat lingkaran",
+       "jari-jari",
+       "diameter",
+       "tali busur",
+       "busur"
+      ]
+     ],
+     [
+      "juring dan tembereng",
+      [
+       "arti juring",
+       "arti tembereng",
+       "menggambar lingkaran",
+       "memeriksa gambar",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "keliling lingkaran",
+      [
+       "rumus keliling",
+       "nilai pi",
+       "menggambar lingkaran",
+       "memeriksa hasil",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "luas lingkaran",
+      [
+       "rumus luas",
+       "menggambar lingkaran",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "sudut pusat",
+      [
+       "arti sudut pusat",
+       "menggambar lingkaran",
+       "memeriksa gambar",
+       "menyoroti unsur lingkaran",
+       "latihan melukis busur"
+      ]
+     ],
+     [
+      "sudut keliling",
+      [
+       "arti sudut keliling",
+       "hubungan dengan pusat",
+       "menggambar lingkaran",
+       "memeriksa hasil",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "garis singgung",
+      [
+       "arti garis singgung",
+       "tegak lurus jari-jari",
+       "menggambar lingkaran",
+       "memeriksa gambar",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "panjang garis singgung",
+      [
+       "rumus",
+       "menggambar lingkaran",
+       "memeriksa hasil",
+       "menyoroti unsur lingkaran",
+       "latihan melukis busur"
+      ]
+     ],
+     [
+      "dua lingkaran",
+      [
+       "bersinggungan",
+       "berpotongan",
+       "terpisah",
+       "memeriksa posisi",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "sabuk dan rantai",
+      [
+       "panjang sabuk",
+       "menggambar lingkaran",
+       "memeriksa hasil",
+       "menyoroti unsur lingkaran",
+       "latihan melukis busur"
+      ]
+     ],
+     [
+      "luas juring",
+      [
+       "rumus",
+       "menggambar lingkaran",
+       "memeriksa hasil",
+       "menyoroti unsur lingkaran",
+       "latihan melukis busur"
+      ]
+     ],
+     [
+      "panjang busur",
+      [
+       "rumus",
+       "menggambar lingkaran",
+       "memeriksa hasil",
+       "menyoroti unsur lingkaran",
+       "latihan melukis busur"
+      ]
+     ],
+     [
+      "lingkaran dalam dan luar segitiga",
+      [
+       "arti lingkaran dalam",
+       "arti lingkaran luar",
+       "menggambar lingkaran",
+       "memeriksa gambar",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "kesalahan lazim lingkaran",
+      [
+       "salah memakai diameter",
+       "salah nilai pi",
+       "cara memeriksa",
+       "latihan melukis busur",
+       "menyoroti unsur lingkaran"
+      ]
+     ],
+     [
+      "soal cerita lingkaran",
+      [
+       "menyusun langkah",
+       "memeriksa hasil",
+       "menyoroti unsur lingkaran",
+       "variasi soal",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek roda dan gir",
+      [
+       "mengukur roda",
+       "menghitung putaran",
+       "menyajikan hasil",
+       "memeriksa hitungan",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "taksiran luas dan keliling",
+      [
+       "menaksir",
+       "memeriksa taksiran",
+       "menyoroti unsur lingkaran",
+       "latihan melukis busur",
+       "variasi"
+      ]
+     ],
+     [
+      "menguji lingkaran",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ],
+    [
+     [
+      "satuan luas",
+      [
+       "sentimeter persegi",
+       "meter persegi",
+       "konversi satuan",
+       "menghitung ulang luas",
+       "memeriksa hasil"
+      ]
+     ],
+     [
+      "luas persegi",
+      [
+       "rumus sisi kali sisi",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas persegi panjang",
+      [
+       "rumus panjang kali lebar",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas segitiga",
+      [
+       "rumus setengah alas tinggi",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas jajar genjang",
+      [
+       "rumus alas kali tinggi",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas trapesium",
+      [
+       "rumus",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas belah ketupat",
+      [
+       "rumus diagonal",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas layang-layang",
+      [
+       "rumus diagonal",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas lingkaran",
+      [
+       "rumus",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas bangun gabungan",
+      [
+       "memecah bangun",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "luas daerah diarsir",
+      [
+       "mengurangi bagian",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "keliling bangun datar",
+      [
+       "menjumlah sisi",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "keliling bangun gabungan",
+      [
+       "panjang batas luar",
+       "menghitung ulang luas",
+       "memeriksa hasil",
+       "variasi soal",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "beda luas dan keliling",
+      [
+       "arti masing-masing",
+       "satuan berbeda",
+       "menghitung ulang luas",
+       "menyoroti pilihan rumus",
+       "latihan berhitung luas"
+      ]
+     ],
+     [
+      "taksiran luas",
+      [
+       "menaksir",
+       "menghitung ulang luas",
+       "memeriksa taksiran",
+       "menyoroti pilihan rumus",
+       "latihan berhitung luas"
+      ]
+     ],
+     [
+      "kesalahan lazim luas dan keliling",
+      [
+       "salah satuan",
+       "salah rumus",
+       "cara memeriksa",
+       "latihan berhitung luas",
+       "menyoroti pilihan rumus"
+      ]
+     ],
+     [
+      "proyek taman sekolah",
+      [
+       "mengukur",
+       "menghitung",
+       "menyajikan hasil",
+       "memeriksa hitungan",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "menguji luas dan keliling",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ],
+    [
+     [
+      "arti kongruen",
+      [
+       "sama bentuk dan ukuran",
+       "syarat",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala"
+      ]
+     ],
+     [
+      "kongruen sisi-sisi-sisi",
+      [
+       "syarat",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "kongruen sisi-sudut-sisi",
+      [
+       "syarat",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "kongruen sudut-sisi-sudut",
+      [
+       "syarat",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "arti sebangun",
+      [
+       "bentuk sama ukuran beda",
+       "syarat",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala"
+      ]
+     ],
+     [
+      "perbandingan sisi sebangun",
+      [
+       "mencari panjang",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "sudut sama pada sebangun",
+      [
+       "syarat sudut",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "kesebangunan segitiga",
+      [
+       "syarat",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "garis sejajar dalam segitiga",
+      [
+       "perbandingan",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "bayangan dan tinggi benda",
+      [
+       "menaksir tinggi",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "foto dan peta",
+      [
+       "skala foto",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "perbandingan luas sebangun",
+      [
+       "kuadrat skala",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "perbandingan volume sebangun",
+      [
+       "kubik skala",
+       "mengukur pasangan sisi",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi"
+      ]
+     ],
+     [
+      "kesalahan lazim sebangun",
+      [
+       "salah pasangan sisi",
+       "salah skala",
+       "cara memeriksa",
+       "latihan membandingkan sisi",
+       "menyoroti faktor skala"
+      ]
+     ],
+     [
+      "soal cerita sebangun",
+      [
+       "menyusun langkah",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "variasi soal",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek mengukur tinggi tiang",
+      [
+       "menyiapkan alat",
+       "mengukur bayangan",
+       "menyajikan hasil",
+       "memeriksa hitungan",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "taksiran dengan sebangun",
+      [
+       "menaksir",
+       "memeriksa perbandingan",
+       "menyoroti faktor skala",
+       "latihan membandingkan sisi",
+       "variasi"
+      ]
+     ],
+     [
+      "menguji kesebangunan",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ],
+    [
+     [
+      "bunyi teorema Pythagoras",
+      [
+       "sisi miring",
+       "jumlah kuadrat",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi"
+      ]
+     ],
+     [
+      "triple Pythagoras",
+      [
+       "daftar triple",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "mencari sisi miring",
+      [
+       "langkah",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "mencari sisi tegak",
+      [
+       "langkah",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "kebalikan teorema",
+      [
+       "menguji siku-siku",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "bukti dengan luas",
+      [
+       "menyusun persegi",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "diagonal persegi",
+      [
+       "rumus",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "diagonal ruang balok",
+      [
+       "rumus",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "jarak pada koordinat",
+      [
+       "rumus jarak",
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi"
+      ]
+     ],
+     [
+      "tinggi segitiga sama kaki",
+      [
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi",
+       "variasi"
+      ]
+     ],
+     [
+      "tangga dan tembok",
+      [
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi",
+       "variasi"
+      ]
+     ],
+     [
+      "tali layang-layang",
+      [
+       "menguji dengan triple",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi",
+       "variasi"
+      ]
+     ],
+     [
+      "jenis segitiga lewat kuadrat",
+      [
+       "lancip",
+       "tumpul",
+       "siku-siku",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi"
+      ]
+     ],
+     [
+      "kesalahan lazim Pythagoras",
+      [
+       "salah memilih sisi miring",
+       "salah menguadratkan",
+       "cara memeriksa",
+       "latihan berhitung sisi",
+       "menyoroti kuadrat sisi"
+      ]
+     ],
+     [
+      "soal cerita Pythagoras",
+      [
+       "menyusun langkah",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "variasi soal",
+       "menyusun soal serupa"
+      ]
+     ],
+     [
+      "proyek memeriksa sudut siku",
+      [
+       "menyiapkan alat",
+       "mengukur sisi",
+       "menyajikan hasil",
+       "memeriksa hitungan",
+       "menilai hasil"
+      ]
+     ],
+     [
+      "taksiran akar pada Pythagoras",
+      [
+       "menaksir",
+       "memeriksa sisi miring",
+       "menyoroti kuadrat sisi",
+       "latihan berhitung sisi",
+       "variasi"
+      ]
+     ],
+     [
+      "menguji Pythagoras",
+      [
+       "soal cepat",
+       "soal campuran",
+       "soal cerita",
+       "memeriksa jawaban",
+       "menjelaskan alasan"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}

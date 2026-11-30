@@ -1,0 +1,1666 @@
+{
+ "schema_version": "1.0.0",
+ "contoh": false,
+ "buku": {
+  "path_blueprint": "BLUEPRINT_PRODUKSI_EBOOK/01. MATEMATIKA/Aljabar/01. Aljabar Elementer/Blueprint Buku 01.md",
+  "judul": "Bahasa Aljabar: Bilangan, Notasi, dan Manipulasi Ekspresi Simbolik",
+  "bidang": "01. MATEMATIKA",
+  "cabang": "01. Aljabar",
+  "rumpun": "01. Aljabar Elementer",
+  "jumlah_bab": 19,
+  "jumlah_subbab": 111,
+  "status_audit_struktur": "lulus"
+ },
+ "sumber_tersedia": [
+  {
+   "id_rekaman": "7df3d46df8fecd6b76e404269132efc2",
+   "judul": "Elementary Algebra",
+   "tahun": 1981,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1016/c2013-0-11158-0",
+   "doi": "10.1016/c2013-0-11158-0",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "d0a900d2395b49ee75885849e8857582",
+   "judul": "Elementary Algebra",
+   "tahun": 1986,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1016/c2013-0-11162-2",
+   "doi": "10.1016/c2013-0-11162-2",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  {
+   "id_rekaman": "ecc709b5905cb19122109cf06d4e1f01",
+   "judul": "Introduction to Algebra",
+   "tahun": 1997,
+   "id_sumber": "openalex",
+   "id_luar": "https://doi.org/10.1093/oso/9780198569138.001.0001",
+   "doi": "10.1093/oso/9780198569138.001.0001",
+   "jenis": "buku_ajar",
+   "tingkat_lisensi": "T5",
+   "boleh_disalin": false,
+   "status_gerbang": "lolos",
+   "bab_dilayani": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  }
+ ],
+ "bab": [
+  {
+   "bab": 1,
+   "judul": "Dari kalimat ke simbol — peran bahasa aljabar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. kalimat ambigu seperti \"tambah dua lalu kali tiga\" yang bisa dibaca dua cara",
+    "B. kesepakatan di balik simbol (+, −, =, ≥)",
+    "C. huruf berperan sebagai wadah yang boleh berganti isi",
+    "D. pengertian ekspresi",
+    "E. membaca ekspresi menjadi kalimat berurutan",
+    "F. cakupan buku ini: notasi, sifat operasi, manipulasi ekspresi"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ketepatan bahasa sehari-hari yang hilang saat dihitung",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "kalimat ambigu seperti \"tambah dua lalu kali tiga\" yang bisa dibaca dua cara"
+    },
+    {
+     "huruf": "B",
+     "judul": "Simbol sebagai jalan pintas yang disepakati bersama",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "kesepakatan di balik simbol (+, −, =, ≥)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Variabel sebagai wadah nilai",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "huruf berperan sebagai wadah yang boleh berganti isi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ekspresi sebagai kesatuan yang dibaca utuh",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "pengertian ekspresi"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membaca dan menulis ulang ekspresi ke dalam kalimat",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "membaca ekspresi menjadi kalimat berurutan"
+    },
+    {
+     "huruf": "F",
+     "judul": "Peta penggunaan bahasa aljabar di seluruh seri Aljabar",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "cakupan buku ini: notasi, sifat operasi, manipulasi ekspresi"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 2,
+   "judul": "Himpunan bilangan — ℕ, ℤ, ℚ, dan ℝ",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ecc709b5905cb19122109cf06d4e1f01",
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. himpunan sebagai kumpulan objek dengan syarat jelas",
+    "B. bilangan cacah sebagai bilangan hitungan",
+    "C. syarat penyebut tidak nol",
+    "D. rantai ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ",
+    "E. diagnosis nol sebagai bilangan cacah dan bulat"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Himpunan: kumpulan dengan keanggotaan yang jelas",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "himpunan sebagai kumpulan objek dengan syarat jelas"
+    },
+    {
+     "huruf": "B",
+     "judul": "Bilangan cacah dan bilangan bulat (ℕ dan ℤ)",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "bilangan cacah sebagai bilangan hitungan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Bilangan rasional ℚ sebagai hasil bagi",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "syarat penyebut tidak nol"
+    },
+    {
+     "huruf": "D",
+     "judul": "Bilangan real ℝ dan rantai keanggotaan",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "rantai ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan diagnosis keanggotaan bilangan",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "diagnosis nol sebagai bilangan cacah dan bulat"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 3,
+   "judul": "Notasi himpunan dan simbol-simbol pembacanya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. bentuk pernyataan a ∈ A dan a ∉ A",
+    "B. notasi daftar {a, b, c}",
+    "C. himpunan kosong sebagai hasil ketika tidak ada bilangan yang memenuhi syarat",
+    "D. setiap anggota A juga anggota B sebagai arti A ⊂ B",
+    "E. ∪ sebagai penggabungan seluruh anggota",
+    "F. elemen A yang bukan anggota B",
+    "G. memilih antara daftar dan pembentukan sesuai ketentuan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Simbol ∈ dan cara menetapkan anggota sebuah himpunan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "bentuk pernyataan a ∈ A dan a ∉ A"
+    },
+    {
+     "huruf": "B",
+     "judul": "Dua cara menulis himpunan: daftar dan pembentukan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "notasi daftar {a, b, c}"
+    },
+    {
+     "huruf": "C",
+     "judul": "Himpunan kosong dan himpunan semesta yang disepakati",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "himpunan kosong sebagai hasil ketika tidak ada bilangan yang memenuhi syarat"
+    },
+    {
+     "huruf": "D",
+     "judul": "Himpunan bagian ⊂ dan hubungannya dengan ∈",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "setiap anggota A juga anggota B sebagai arti A ⊂ B"
+    },
+    {
+     "huruf": "E",
+     "judul": "Gabungan ∪ dan irisan ∩ di atas himpunan bilangan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "∪ sebagai penggabungan seluruh anggota"
+    },
+    {
+     "huruf": "F",
+     "judul": "Selisih A \\ B dan pelengkap relatif",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "elemen A yang bukan anggota B"
+    },
+    {
+     "huruf": "G",
+     "judul": "Latihan: menulis himpunan dari ketentuan tertulis",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "memilih antara daftar dan pembentukan sesuai ketentuan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 4,
+   "judul": "Garis bilangan dan urutan bilangan real",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. setiap titik = satu bilangan real dan sebaliknya",
+    "B. makna a < b sebagai \"a di kiri b pada garis bilangan\"",
+    "C. menyamakan bentuk (penyebut sama atau koma sejajar) sebagai cara pertama",
+    "D. bilangan acuan mudah (0, 1, 1/2, −1) sebagai pagar",
+    "E. membaca skala bersatuan pecahan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Garis bilangan: memetakan tiap bilangan real",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "setiap titik = satu bilangan real dan sebaliknya"
+    },
+    {
+     "huruf": "B",
+     "judul": "Membaca urutan &lt;, &gt;, ≤, ≥",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "makna a < b sebagai \"a di kiri b pada garis bilangan\""
+    },
+    {
+     "huruf": "C",
+     "judul": "Membandingkan pecahan dan desimal dengan tepat",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "menyamakan bentuk (penyebut sama atau koma sejajar) sebagai cara pertama"
+    },
+    {
+     "huruf": "D",
+     "judul": "Menempatkan kasar sebelum menghitung",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "bilangan acuan mudah (0, 1, 1/2, −1) sebagai pagar"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan membaca skala dan membandingkan posisi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "membaca skala bersatuan pecahan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 5,
+   "judul": "Sifat-sifat operasi di atas bilangan real",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. a + b = b + a dan a·b = b·a",
+    "B. (a + b) + c = a + (b + c)",
+    "C. a(b + c) = ab + ac",
+    "D. a + 0 = a dan a · 1 = a",
+    "E. menguji dengan bilangan positif, negatif, nol, dan pecahan",
+    "F. 5 − 3 ≠ 3 − 5"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Komutatif: urutan tak mengubah hasil",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "a + b = b + a dan a·b = b·a"
+    },
+    {
+     "huruf": "B",
+     "judul": "Asosiatif: pengelompokan tak mengubah hasil",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "(a + b) + c = a + (b + c)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Distributif: jembatan antara perkalian dan penjumlahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "a(b + c) = ab + ac"
+    },
+    {
+     "huruf": "D",
+     "judul": "Unsur netral dan invers: peran 0 dan 1",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "a + 0 = a dan a · 1 = a"
+    },
+    {
+     "huruf": "E",
+     "judul": "Menguji sifat pada contoh bilangan konkret",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "menguji dengan bilangan positif, negatif, nol, dan pecahan"
+    },
+    {
+     "huruf": "F",
+     "judul": "Batas sifat: di mana sifat tidak berlaku",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "5 − 3 ≠ 3 − 5"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 6,
+   "judul": "Bilangan bulat dan operasi bertanda",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. bilangan bulat terdiri atas bilangan negatif, nol, dan positif",
+    "B. penjumlahan sebagai langkah pada garis bilangan",
+    "C. a − b = a + (−b)",
+    "D. urutan kiri ke kanan untuk penjumlahan dan pengurangan sejajar",
+    "E. salah baca − a − b"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bilangan bulat: tanda sebagai bagian data",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "bilangan bulat terdiri atas bilangan negatif, nol, dan positif"
+    },
+    {
+     "huruf": "B",
+     "judul": "Penjumlahan bertanda pada garis bilangan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "penjumlahan sebagai langkah pada garis bilangan"
+    },
+    {
+     "huruf": "C",
+     "judul": "Pengurangan sebagai penjumlahan lawan bilangan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "a − b = a + (−b)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ekspresi bertanda dan urutan operasinya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "urutan kiri ke kanan untuk penjumlahan dan pengurangan sejajar"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kesalahan tanda yang paling sering muncul",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "salah baca − a − b"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 7,
+   "judul": "Bilangan rasional — operasi pecahan dan bentuk desimalnya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. dua arah definisi: setiap rasional punya bentuk hasil bagi, dan setiap hasil bagi dengan penyebut tidak nol adalah rasional",
+    "B. penyebut sama: jumlahkan pembilangnya",
+    "C. pembilang × pembilang dan penyebut × penyebut",
+    "D. (a/b)(c + d) disebarkan ke tiap suku",
+    "E. pembagian sebagai sumber desimal",
+    "F. a·k/(b·k) = a/b untuk k ≠ 0"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Bilangan rasional sebagai hasil bagi p/q (q ≠ 0)",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "dua arah definisi: setiap rasional punya bentuk hasil bagi, dan setiap hasil bagi dengan penyebut tidak nol adalah rasional"
+    },
+    {
+     "huruf": "B",
+     "judul": "Penjumlahan dan pengurangan pecahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "penyebut sama: jumlahkan pembilangnya"
+    },
+    {
+     "huruf": "C",
+     "judul": "Perkalian dan pembagian pecahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "pembilang × pembilang dan penyebut × penyebut"
+    },
+    {
+     "huruf": "D",
+     "judul": "Sifat distributif di atas operasi pecahan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "(a/b)(c + d) disebarkan ke tiap suku"
+    },
+    {
+     "huruf": "E",
+     "judul": "Bentuk desimal: sempurna dan berulang",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "pembagian sebagai sumber desimal"
+    },
+    {
+     "huruf": "F",
+     "judul": "Menyederhanakan pecahan dengan identitas (a·k)/(b·k)",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "a·k/(b·k) = a/b untuk k ≠ 0"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 8,
+   "judul": "Bilangan irasional — mengenal, menempatkan, membandingkan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. irasional = bilangan real yang bukan anggota ℚ",
+    "B. rasional ⇔ desimal berakhir atau berulang",
+    "C. akar antara dua bilangan bulat berturut-turut",
+    "D. perkalian dua akar identik bisa menghasilkan bilangan bulat",
+    "E. desimal panjang ≠ irasional"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Ciri bilangan irasional dan contoh utamanya",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "irasional = bilangan real yang bukan anggota ℚ"
+    },
+    {
+     "huruf": "B",
+     "judul": "Desimal tak hingga yang tidak berulang",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "rasional ⇔ desimal berakhir atau berulang"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menempatkan irasional di antara dua rasional",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "akar antara dua bilangan bulat berturut-turut"
+    },
+    {
+     "huruf": "D",
+     "judul": "Operasi campuran: hasil tidak selalu irasional",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "perkalian dua akar identik bisa menghasilkan bilangan bulat"
+    },
+    {
+     "huruf": "E",
+     "judul": "Larangan menebak sifat bilangan dari bentuk tulisan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "desimal panjang ≠ irasional"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 9,
+   "judul": "Pembulatan dan estimasi — menjaga ketepatan hitungan",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ecc709b5905cb19122109cf06d4e1f01",
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. tempat pembulatan (satuan, desimal pertama)",
+    "B. membulatkan setiap bilangan ke bilangan mudah lebih dulu",
+    "C. ketepatan mengikuti ketelitian bahan awal",
+    "D. menulis estimasi sebelum langkah pertama",
+    "E. kesalahan pembulatan menumpuk antarlangkah"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pembulatan dan konsekuensi kehilangan ketepatan",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "tempat pembulatan (satuan, desimal pertama)"
+    },
+    {
+     "huruf": "B",
+     "judul": "Estimasi sebelum menghitung sebagai pemeriksa",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "membulatkan setiap bilangan ke bilangan mudah lebih dulu"
+    },
+    {
+     "huruf": "C",
+     "judul": "Membaca ulang hasil dari ketepatan yang dipilih",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "ketepatan mengikuti ketelitian bahan awal"
+    },
+    {
+     "huruf": "D",
+     "judul": "Latihan: hitung lalu cocokkan dengan estimasi",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "menulis estimasi sebelum langkah pertama"
+    },
+    {
+     "huruf": "E",
+     "judul": "Batas penggunaan pembulatan dalam hitungan berantai",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "kesalahan pembulatan menumpuk antarlangkah"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 10,
+   "judul": "Nilai mutlak sebagai notasi jarak",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. jarak dari 0 selalu nonnegatif",
+    "B. |a| ≥ 0 untuk semua a",
+    "C. −|a| selalu nonpositif",
+    "D. memeriksa tanda bilangan di dalam tanda mutlak",
+    "E. jarak tidak peduli arah sehingga |a − b| = |b − a|",
+    "F. evaluasi isi ekspresi lebih dulu",
+    "G. urutan operasi di dalam mutlak"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Nilai mutlak sebagai jarak dari titik nol",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "jarak dari 0 selalu nonnegatif"
+    },
+    {
+     "huruf": "B",
+     "judul": "Sifat dasar |a| ≥ 0, |ab| = |a|·|b|, dan |a|² = a²",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "|a| ≥ 0 untuk semua a"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menyederhanakan −|a| dan −(−|a|)",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "−|a| selalu nonpositif"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kasus a ≥ 0 dan a &lt; 0 dalam satu aturan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "memeriksa tanda bilangan di dalam tanda mutlak"
+    },
+    {
+     "huruf": "E",
+     "judul": "|a − b| sebagai jarak antara dua titik",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "jarak tidak peduli arah sehingga |a − b| = |b − a|"
+    },
+    {
+     "huruf": "F",
+     "judul": "Mengevaluasi |a| ketika a berupa ekspresi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "evaluasi isi ekspresi lebih dulu"
+    },
+    {
+     "huruf": "G",
+     "judul": "Latihan campuran nilai mutlak dan jarak",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "urutan operasi di dalam mutlak"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 11,
+   "judul": "Anatomi ekspresi aljabar — suku, koefisien, variabel",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. konstanta: nilai sudah menetap",
+    "B. koefisien = faktor bilangan di depan variabel",
+    "C. pemisah suku: tanda + atau − di antaranya",
+    "D. aⁿ = a dikalikan n kali",
+    "E. tanda = sebagai penanda persamaan",
+    "F. membaca kurung lebih dulu"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Variabel dan konstanta sebagai dua jenis bagian",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "konstanta: nilai sudah menetap"
+    },
+    {
+     "huruf": "B",
+     "judul": "Koefisien: bilangan di depan variabel",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "koefisien = faktor bilangan di depan variabel"
+    },
+    {
+     "huruf": "C",
+     "judul": "Suku dan penyusunan ekspresi majemuk",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "pemisah suku: tanda + atau − di antaranya"
+    },
+    {
+     "huruf": "D",
+     "judul": "Eksponen sebagai notasi singkat (aturan → Buku 02)",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "aⁿ = a dikalikan n kali"
+    },
+    {
+     "huruf": "E",
+     "judul": "Persamaan ≠ ekspresi: penanda pernyataan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "tanda = sebagai penanda persamaan"
+    },
+    {
+     "huruf": "F",
+     "judul": "Membaca ekspresi majemuk dengan urutan yang benar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "membaca kurung lebih dulu"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 12,
+   "judul": "Menerjemahkan bahasa sehari-hari menjadi ekspresi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. jumlah/lebih/ditambah → +",
+    "B. membaca frasa tanpa kurung mengikuti prioritas operasi",
+    "C. \"masing-masing n dari dua kelompok\" → n + n = 2n, satu suku setelah disederhanakan",
+    "D. memilih variabel untuk besaran yang belum diketahui",
+    "E. dua operasi berurutan memerlukan keputusan pengelompokan",
+    "F. membuat situasi dengan arti yang sama",
+    "G. empat situasi campuran (satu langkah, berlapis, masing-masing, pembanding)"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Kata jumlah, selisih, hasil kali, hasil bagi → simbol",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "jumlah/lebih/ditambah → +"
+    },
+    {
+     "huruf": "B",
+     "judul": "Frasa \"dua kali tiga ditambah empat\" dan pentingnya kurung",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "membaca frasa tanpa kurung mengikuti prioritas operasi"
+    },
+    {
+     "huruf": "C",
+     "judul": "\"Masing-masing\" dan \"bersama-sama\" sebagai faktor",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "\"masing-masing n dari dua kelompok\" → n + n = 2n, satu suku setelah disederhanakan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Situasi satu langkah: menulis ekspresinya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "memilih variabel untuk besaran yang belum diketahui"
+    },
+    {
+     "huruf": "E",
+     "judul": "Situasi berlapis: dua kegiatan dalam satu ekspresi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "dua operasi berurutan memerlukan keputusan pengelompokan"
+    },
+    {
+     "huruf": "F",
+     "judul": "Dari ekspresi ke kalimat yang jelas",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "membuat situasi dengan arti yang sama"
+    },
+    {
+     "huruf": "G",
+     "judul": "Latihan: menerjemahkan situasi tanpa langsung menyelesaikan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "empat situasi campuran (satu langkah, berlapis, masing-masing, pembanding)"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 13,
+   "judul": "Urutan operasi dalam ekspresi aljabar",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. penjumlahan dan pengurangan sejajar dikerjakan kiri ke kanan",
+    "B. isi kurung dihitung lebih dulu",
+    "C. tulisan bertumpuk tanda tanpa konvensi yang jelas",
+    "D. satu langkah per baris",
+    "E. estimasi ditulis sebelum menghitung"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Konvensi urutan operasi yang disepakati",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "penjumlahan dan pengurangan sejajar dikerjakan kiri ke kanan"
+    },
+    {
+     "huruf": "B",
+     "judul": "Peran tanda kurung mengubah urutan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "isi kurung dihitung lebih dulu"
+    },
+    {
+     "huruf": "C",
+     "judul": "Ekspresi ambigu yang butuh penulisan ulang",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "tulisan bertumpuk tanda tanpa konvensi yang jelas"
+    },
+    {
+     "huruf": "D",
+     "judul": "Mengevaluasi bertahap dan mencatat tiap langkah",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "satu langkah per baris"
+    },
+    {
+     "huruf": "E",
+     "judul": "Memeriksa hasil dengan estimasi kasar",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "estimasi ditulis sebelum menghitung"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 14,
+   "judul": "Tanda kurung dan aturan membukanya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. kurung menjaga isinya tetap satu blok",
+    "B. faktor dikalikan ke setiap suku di dalam",
+    "C. −(a + b) = −a − b",
+    "D. urutan dalam ke luar",
+    "E. faktor pecahan menyebar ke tiap suku",
+    "F. tanda di suku terakhir yang lupa disebarkan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Tanda kurung sebagai pengelompok ekspresi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "kurung menjaga isinya tetap satu blok"
+    },
+    {
+     "huruf": "B",
+     "judul": "Distributif untuk membuka kurung",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "faktor dikalikan ke setiap suku di dalam"
+    },
+    {
+     "huruf": "C",
+     "judul": "Tanda minus di depan kurung",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "−(a + b) = −a − b"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kurung berlapis: buka satu lapis demi satu lapis",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "urutan dalam ke luar"
+    },
+    {
+     "huruf": "E",
+     "judul": "Kurung di atas pecahan bertanda",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "faktor pecahan menyebar ke tiap suku"
+    },
+    {
+     "huruf": "F",
+     "judul": "Latihan audit tanda pada pembukaan kurung",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "tanda di suku terakhir yang lupa disebarkan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 15,
+   "judul": "Gabung suku sejenis dan penyederhanaan ekspresi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01",
+    "d0a900d2395b49ee75885849e8857582"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. penanda sejenis: variabel sama dan eksponen sama",
+    "B. menjaga variabel, mengoper koefisien",
+    "C. ubah pengurangan menjadi penjumlahan lawan",
+    "D. 3x + 3x² tidak sejenis",
+    "E. hasil penggabungan berupa satu suku berkoefisien gabungan",
+    "F. urutan: buka kurung → kelompokkan sejenis → gabungkan → susun hasil rapi (suku turun menurut pangkat bila diinginkan)",
+    "G. beberapa kurung dibuka berurutan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Suku sejenis: variabel dan pangkatnya sama",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "penanda sejenis: variabel sama dan eksponen sama"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menambah dan mengurangkan suku sejenis",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "menjaga variabel, mengoper koefisien"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menyusun ulang suku dengan sifat komutatif",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "ubah pengurangan menjadi penjumlahan lawan"
+    },
+    {
+     "huruf": "D",
+     "judul": "Ekspresi yang tidak boleh digabungkan",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "3x + 3x² tidak sejenis"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membaca koefisien hasil penjumlahan suku",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "hasil penggabungan berupa satu suku berkoefisien gabungan"
+    },
+    {
+     "huruf": "F",
+     "judul": "Langkah rapi menyederhanakan ekspresi campuran",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "urutan: buka kurung → kelompokkan sejenis → gabungkan → susun hasil rapi (suku turun menurut pangkat bila diinginkan)"
+    },
+    {
+     "huruf": "G",
+     "judul": "Ekspresi dengan kurung dan suku sejenis sekaligus",
+     "sumber": [
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582"
+     ],
+     "kunci_pembeda": "beberapa kurung dibuka berurutan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 16,
+   "judul": "Pecahan aljabar dan larangan penyebut nol",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "ecc709b5905cb19122109cf06d4e1f01",
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. penyebut tidak boleh nol bahkan saat memuat variabel",
+    "B. −(a/b) = (−a)/b = a/(−b)",
+    "C. garis fraksi sebagai pemisah utuh",
+    "D. pembatalan antara faktor perkalian",
+    "E. faktor bukan suku"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Pecahan aljabar a/b dengan penyebut tidak nol",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "penyebut tidak boleh nol bahkan saat memuat variabel"
+    },
+    {
+     "huruf": "B",
+     "judul": "Tanda pada pembilang, penyebut, dan fraksi utuh",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "−(a/b) = (−a)/b = a/(−b)"
+    },
+    {
+     "huruf": "C",
+     "judul": "Menulis pecahan berlapis tanpa ambigu",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "garis fraksi sebagai pemisah utuh"
+    },
+    {
+     "huruf": "D",
+     "judul": "Identitas (a·k)/(b·k) dengan k ≠ 0",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "pembatalan antara faktor perkalian"
+    },
+    {
+     "huruf": "E",
+     "judul": "Latihan pecahan aljabar dengan syarat penyebut",
+     "sumber": [
+      "ecc709b5905cb19122109cf06d4e1f01",
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2"
+     ],
+     "kunci_pembeda": "faktor bukan suku"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 17,
+   "judul": "Notasi ilmiah untuk bilangan besar dan kecil",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. syarat 1 ≤ |a| < 10",
+    "B. memindahkan koma dan menyesuaikan tanda eksponen",
+    "C. eksponen berbeda: yang eksponennya lebih besar lebih besar (untuk a positif)",
+    "D. 10⁻⁴ ≠ 10⁴ dengan tanda minus",
+    "E. normalisasi 1 ≤ a < 10"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Notasi ilmiah a × 10ⁿ dan cara membacanya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "syarat 1 ≤ |a| < 10"
+    },
+    {
+     "huruf": "B",
+     "judul": "Menulis ulang: bentuk standar ↔ notasi ilmiah",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "memindahkan koma dan menyesuaikan tanda eksponen"
+    },
+    {
+     "huruf": "C",
+     "judul": "Membandingkan dua besaran dari eksponennya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "eksponen berbeda: yang eksponennya lebih besar lebih besar (untuk a positif)"
+    },
+    {
+     "huruf": "D",
+     "judul": "Kesalahan eksponen negatif dan tanda kurung",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "10⁻⁴ ≠ 10⁴ dengan tanda minus"
+    },
+    {
+     "huruf": "E",
+     "judul": "Membandingkan notasi ilmiah dan bentuk desimal",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "normalisasi 1 ≤ a < 10"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 18,
+   "judul": "Substitusi nilai dan evaluasi ekspresi",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. mengganti SEMUA kemunculan variabel yang sama",
+    "B. prioritas operasi tetap berlaku setelah substitusi",
+    "C. −x untuk x = −3 menjadi −(−3) = 3",
+    "D. memeriksa penyebut ≠ 0 sebelum menghitung pecahan",
+    "E. satu ekspresi melayani banyak nilai",
+    "F. pasangan nilai berurutan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Substitusi: memasukkan nilai ke tempat variabel",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "mengganti SEMUA kemunculan variabel yang sama"
+    },
+    {
+     "huruf": "B",
+     "judul": "Evaluasi bertahap setelah substitusi",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "prioritas operasi tetap berlaku setelah substitusi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Substitusi nilai negatif: tanda kurung wajib",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "−x untuk x = −3 menjadi −(−3) = 3"
+    },
+    {
+     "huruf": "D",
+     "judul": "Substitusi ke dalam pecahan dan nilai mutlak",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "memeriksa penyebut ≠ 0 sebelum menghitung pecahan"
+    },
+    {
+     "huruf": "E",
+     "judul": "Satu ekspresi, beberapa nilai percobaan",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "satu ekspresi melayani banyak nilai"
+    },
+    {
+     "huruf": "F",
+     "judul": "Evaluasi ekspresi dua variabel",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "pasangan nilai berurutan"
+    }
+   ],
+   "status": "cukup"
+  },
+  {
+   "bab": 19,
+   "judul": "Disiplin notasi, kesalahan umum, dan jembatan ke buku berikutnya",
+   "kebutuhan_bahan": "definisi+contoh",
+   "rekaman": [
+    "d0a900d2395b49ee75885849e8857582",
+    "7df3d46df8fecd6b76e404269132efc2",
+    "ecc709b5905cb19122109cf06d4e1f01"
+   ],
+   "jumlah_rekaman": 3,
+   "kunci_pembeda": [
+    "A. membedakan tanda − dan kurung",
+    "B. membaca per bagian sesuai konvensi",
+    "C. lima kategori: salah tanda, salah buka kurung, salah urutan operasi, salah gabung suku, salah substitusi",
+    "D. pilihan konsisten: pecahan aljabar (bukan berganti-ganti pecahan aljabar), nilai mutlak (bukan berganti absolut), kebalikan bilangan untuk 1/a dan invers fungsi untuk f⁻¹",
+    "E. Buku 02 pangkat, akar, identitas khas",
+    "F. posisi 1: baca-tulis simbol dan himpunan",
+    "G. menulis beberapa ekspresi dari satu ketentuan"
+   ],
+   "subbab": [
+    {
+     "huruf": "A",
+     "judul": "Menulis simbol rapi: tanda, kurung, dan garis miring",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "membedakan tanda − dan kurung"
+    },
+    {
+     "huruf": "B",
+     "judul": "Membaca ulang tulisan orang lain tanpa salah tafsir",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "membaca per bagian sesuai konvensi"
+    },
+    {
+     "huruf": "C",
+     "judul": "Kesalahan penulisan paling umum dan cara menghindarinya",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "lima kategori: salah tanda, salah buka kurung, salah urutan operasi, salah gabung suku, salah substitusi"
+    },
+    {
+     "huruf": "D",
+     "judul": "Konsistensi istilah baku sepanjang seri",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "pilihan konsisten: pecahan aljabar (bukan berganti-ganti pecahan aljabar), nilai mutlak (bukan berganti absolut), kebalikan bilangan untuk 1/a dan invers fungsi untuk f⁻¹"
+    },
+    {
+     "huruf": "E",
+     "judul": "Peta batas: apa yang diambil Buku 02 sampai 06",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "Buku 02 pangkat, akar, identitas khas"
+    },
+    {
+     "huruf": "F",
+     "judul": "Daftar periksa kecil sebelum lanjut ke Buku 02",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "posisi 1: baca-tulis simbol dan himpunan"
+    },
+    {
+     "huruf": "G",
+     "judul": "Latihan akhir: satu situasi, banyak simbol",
+     "sumber": [
+      "d0a900d2395b49ee75885849e8857582",
+      "7df3d46df8fecd6b76e404269132efc2",
+      "ecc709b5905cb19122109cf06d4e1f01"
+     ],
+     "kunci_pembeda": "menulis beberapa ekspresi dari satu ketentuan"
+    }
+   ],
+   "status": "cukup"
+  }
+ ],
+ "gerbang": {
+  "G2_kunci_pembeda": {
+   "lulus": true,
+   "catatan": "kunci pembeda diambil dari Poin bahasan tiap subbab"
+  },
+  "G10_cakupan_per_bab": {
+   "lulus": true,
+   "bab_gagal": [],
+   "jumlah_bab_gagal": 0,
+   "dari_total_bab": 19
+  }
+ },
+ "keputusan": "siap_n8n",
+ "alasan_keputusan": "Semua bab punya ≥2 rekaman dan ≥2 kunci pembeda; siap dipakai n8n untuk menulis Brief.",
+ "langkah_berikutnya": [
+  "n8n memakai sumber_tersedia bab ini sebagai rujukan wajib saat menulis Brief.",
+  "Bila Brief sudah ditulis, jalankan lagi audit_blueprint.py --gerbang."
+ ],
+ "jejak": {
+  "dibuat": "2026-11-30",
+  "alat": "SUMBER_MATERI/alat/isi_bahan_blueprint.py",
+  "sumber_api": "OpenAlex (type:book, has_doi:true)",
+  "catatan": "Karya hanya boleh DIKUTIP; T4/T5 tidak boleh disalin. Bila jumlah karya dalam rumpun kurang dari 2, karya diulang antar-bab."
+ }
+}

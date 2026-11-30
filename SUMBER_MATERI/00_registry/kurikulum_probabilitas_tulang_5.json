@@ -1,0 +1,977 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Probabilitas",
+ "rumpun": {
+  "05. Proses Stokastik Diskret": {
+   "buku": [
+    "Proses Stokastik dan Rantai Markov: Pengantar",
+    "Rantai Markov: Klasifikasi Keadaan dan Sebaran Stasioner",
+    "Random Walk Diskret dan Masalah Penghancuran",
+    "Proses Poisson dan Proses Perpanjangan",
+    "Proses Percabangan dan Konvergensi Kepunahan"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan proses stokastik",
+      [
+       "barisan peubah acak berindeks waktu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks transisi",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "ruang keadaan",
+      [
+       "daftar keadaan mungkin",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "sifat Markov",
+      [
+       "masa lalu tak menambah informasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "matriks transisi satu langkah",
+      [
+       "baris berjumlah satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks transisi",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "diagram transisi",
+      [
+       "simpul dan panah berbobot",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "peluang transisi dua langkah",
+      [
+       "perkalian matriks",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "persamaan Chapman-Kolmogorov",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks transisi",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "sebaran awal dan sebaran setelah n langkah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "menghitung sebaran beberapa langkah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks transisi"
+      ]
+     ],
+     [
+      "contoh penerapan sederhana",
+      [
+       "contoh cuaca",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks transisi",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "tabel transisi",
+      [
+       "kolom keadaan asal",
+       "kolom peluang ke tiap keadaan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "kesalahan umum rantai Markov",
+      [
+       "baris tak berjumlah satu",
+       "salah mengalikan matriks",
+       "lupa sebaran awal",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan matriks transisi",
+      [
+       "soal dua keadaan",
+       "soal tiga keadaan",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun matriks transisi",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "latihan dua langkah rantai Markov",
+      [
+       "soal dua keadaan",
+       "soal tiga keadaan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "soal cerita perpindahan pelanggan",
+      [
+       "membaca data",
+       "menyusun matriks",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir pangsa setelah beberapa bulan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks transisi",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "rantai Markov dan peramalan jangka pendek",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jumlah baris"
+      ]
+     ],
+     [
+      "kajian kasus perpindahan merek",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan klasifikasi keadaan",
+      [
+       "keadaan saling terjangkau",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mengelompokkan keadaan",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "keadaan berulang dan sementara",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "keadaan terminal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengelompokkan keadaan"
+      ]
+     ],
+     [
+      "kelas komunikasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengelompokkan keadaan",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "rantai tak tereduksi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "periodisitas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengelompokkan keadaan"
+      ]
+     ],
+     [
+      "sebaran stasioner",
+      [
+       "menyelesaikan sistem keseimbangan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mengelompokkan keadaan",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "menghitung sebaran stasioner",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "keberadaan dan ketunggalan stasioner",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengelompokkan keadaan"
+      ]
+     ],
+     [
+      "peluang penyerapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengelompokkan keadaan",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "rantai berbalik waktu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "kesalahan umum klasifikasi",
+      [
+       "menganggap semua keadaan berulang",
+       "salah menentukan periodisitas",
+       "lupa menormalkan stasioner",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan klasifikasi",
+      [
+       "soal dua kelas",
+       "soal tiga kelas",
+       "soal campuran",
+       "pembahasan",
+       "latihan mengelompokkan keadaan",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "latihan stasioner",
+      [
+       "soal dua keadaan",
+       "soal tiga keadaan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "soal cerita pangsa pasar jangka panjang",
+      [
+       "membaca data",
+       "menghitung stasioner",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir pangsa mantap",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengelompokkan keadaan",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "tabel klasifikasi keadaan",
+      [
+       "kolom keadaan",
+       "kolom sifat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa stasioner"
+      ]
+     ],
+     [
+      "kajian kasus perpindahan pekerja antar divisi",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan jalan acak",
+      [
+       "langkah naik atau turun",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan melangkah acak",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "jalan acak simetris",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "posisi setelah n langkah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan melangkah acak"
+      ]
+     ],
+     [
+      "harapan dan varian posisi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan melangkah acak",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "peluang kembali ke titik awal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "masalah penghancuran penjudi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan melangkah acak"
+      ]
+     ],
+     [
+      "peluang mencapai batas atas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan melangkah acak",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "waktu serapan rata-rata",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "jalan acak dengan batas menyerap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan melangkah acak"
+      ]
+     ],
+     [
+      "jalan acak dengan batas memantul",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan melangkah acak",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "fungsi pembangkit pada jalan acak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "kesalahan umum jalan acak",
+      [
+       "salah memasang syarat batas",
+       "lupa peluang tidak simetris",
+       "salah menghitung waktu serapan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan posisi setelah n langkah",
+      [
+       "soal simetris",
+       "soal tak simetris",
+       "soal campuran",
+       "pembahasan",
+       "latihan melangkah acak",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "latihan penghancuran",
+      [
+       "soal dua batas",
+       "soal tiga batas",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "soal cerita modal pedagang kecil",
+      [
+       "membaca aturan",
+       "menyusun jalan acak",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang bangkrut",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan melangkah acak",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "jalan acak dan model terapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang serapan"
+      ]
+     ],
+     [
+      "kajian kasus permainan lempar koin berhadiah",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan proses Poisson",
+      [
+       "kejadian acak sepanjang waktu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung kedatangan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "sifat penambahan bebas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "sebaran banyak kejadian dalam selang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kedatangan"
+      ]
+     ],
+     [
+      "sebaran selang antar kedatangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kedatangan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "waktu sampai kejadian ke-k",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "percampuran proses Poisson",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kedatangan"
+      ]
+     ],
+     [
+      "penapisan proses Poisson",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kedatangan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "gagasan proses perpanjangan",
+      [
+       "selang antar kejadian saling bebas sebaran sama",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "fungsi perpanjangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kedatangan"
+      ]
+     ],
+     [
+      "proses perpanjangan dengan sebaran tertentu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kedatangan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "membandingkan Poisson dan perpanjangan",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "kesalahan umum proses Poisson",
+      [
+       "tertukar laju dan selang rata-rata",
+       "lupa satuan waktu",
+       "menganggap perpanjangan sama dengan Poisson",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan banyak kejadian",
+      [
+       "soal satu jam",
+       "soal dua jam",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung kedatangan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "latihan selang antar kedatangan",
+      [
+       "soal eksponensial",
+       "soal kejadian ke-k",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "soal cerita kedatangan kendaraan",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir laju kedatangan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung kedatangan",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "proses Poisson dan perencanaan kapasitas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa selang antar kejadian"
+      ]
+     ],
+     [
+      "kajian kasus kedatangan surat di kantor pos",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan proses percabangan",
+      [
+       "individu menghasilkan keturunan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun keturunan",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "sebaran banyak keturunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "harapan banyak keturunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun keturunan"
+      ]
+     ],
+     [
+      "harapan banyak individu generasi ke-n",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun keturunan",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "peluang kepunahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "menyelesaikan persamaan kepunahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun keturunan"
+      ]
+     ],
+     [
+      "ambang kepunahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun keturunan",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "proses dengan keturunan maksimum dua",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "fungsi pembangkit keturunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun keturunan"
+      ]
+     ],
+     [
+      "konvergensi banyak individu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun keturunan",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "tabel sebaran keturunan",
+      [
+       "kolom banyak keturunan",
+       "kolom peluang",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "kesalahan umum percabangan",
+      [
+       "salah menafsirkan harapan sebagai peluang",
+       "lupa akar persamaan kepunahan",
+       "salah memakai fungsi pembangkit",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan harapan generasi",
+      [
+       "soal dua keturunan",
+       "soal tiga keturunan",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun keturunan",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "latihan kepunahan",
+      [
+       "soal sederhana",
+       "soal dengan keturunan maksimum dua",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "soal cerita penyebaran populasi serangga",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang punah",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun keturunan",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "percabangan dan pengendalian populasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa peluang punah"
+      ]
+     ],
+     [
+      "kajian kasus penyebaran berita berantai",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "percabangan dengan dua jenis individu",
+      [
+       "dua jenis individu",
+       "contoh matriks harapan keturunan",
+       "memeriksa ambang kepunahan",
+       "menyimpulkan pengaruh jenis",
+       "mencatat akar ambang",
+       "memeriksa peluang punah"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "definisi proses stokastik dan rantai Markov diskrit — ruang keadaan, matriks transisi, persamaan Chapman-Kolmogorov. Klasifikasi dan stasioner menjadi milik Buku 24, proses waktu kontinu menjadi milik Buku 30–31, teori matriks sebagai struktur menjadi milik cabang Aljabar.",
+    "klasifikasi keadaan rantai Markov — terminal dan transient, probabilitas penyerapan, sebaran stasioner, serta kebalikan waktu. Pengantar dasar menjadi milik Buku 23, random walk menjadi milik Buku 25, proses stasioner umum menjadi milik Buku 33.",
+    "random walk diskret, masalah penghancuran, dan waktu serapan. Rantai Markov umum menjadi milik Buku 23–24, fungsi pembangkit sebagai alatnya menjadi milik Buku 16, proses percabangan menjadi milik Buku 27.",
+    "proses Poisson dan proses pembaharuan tingkat pengantar. Proses Poisson kompaun menjadi milik Buku 32, laju kelahiran-mati menjadi milik Buku 31, teori antrean lanjutan menjadi milik cabang Matematika Terapan.",
+    "proses percabangan — momen rantai, probabilitas kepunahan, dan hasil konvergensi. Rantai Markov menjadi milik Buku 23–24, fungsi pembangkit sebagai alatnya menjadi milik Buku 16, aplikasi kependudukan lanjut dirujuk ke cabang Matematika Terapan."
+   ]
+  }
+ }
+}
