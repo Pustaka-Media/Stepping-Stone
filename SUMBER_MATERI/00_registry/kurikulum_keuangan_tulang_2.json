@@ -1,0 +1,776 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Matematika Keuangan",
+ "rumpun": {
+  "02. Anuitas dan Arus Kas Periodik": {
+   "buku": [
+    "Anuitas Biasa: Nilai Sekarang dan Nilai Akhir",
+    "Anuitas di Muka dan Anuitas Ditunda",
+    "Anuitas Bertumbuh, Anuitas Variabel, dan Perpetuitas",
+    "Arus Kas Umum dan Persamaan Nilai"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan anuitas",
+      [
+       "pembayaran berkala sama besar",
+       "contoh cicilan tetap",
+       "menandai arus kas",
+       "memeriksa hasil",
+       "latihan memakai faktor anuitas",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "nilai akhir anuitas biasa",
+      [
+       "rumus jumlah akumulasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "nilai sekarang anuitas biasa",
+      [
+       "rumus jumlah diskonto",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "hubungan kedua faktor",
+      [
+       "rumus penghubung",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memakai faktor anuitas",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "pembayaran dari nilai akhir",
+      [
+       "mencari besar setoran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "pembayaran dari nilai sekarang",
+      [
+       "mencari besar angsuran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menghitung jumlah periode",
+      [
+       "lama menabung dari target",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memakai faktor anuitas",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "tingkat bunga tersirat",
+      [
+       "menaksir tingkat dari data",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "anuitas dengan setoran tambahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "tabel faktor anuitas",
+      [
+       "kolom periode",
+       "kolom faktor",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan memakai faktor anuitas",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "kesalahan umum anuitas",
+      [
+       "salah menghitung banyak pembayaran",
+       "salah titik waktu",
+       "lupa konversi tingkat",
+       "cara memperbaiki",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "latihan nilai akhir",
+      [
+       "soal faktor akumulasi",
+       "soal besar setoran",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan nilai sekarang",
+      [
+       "soal faktor diskonto",
+       "soal besar angsuran",
+       "soal campuran",
+       "pembahasan",
+       "latihan memakai faktor anuitas",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "soal cerita menabung rutin",
+      [
+       "membaca rencana",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "menaksir hasil anuitas",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai faktor anuitas"
+      ]
+     ],
+     [
+      "anuitas untuk dana pendidikan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai faktor anuitas",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "gabungan nilai sekarang dan akhir",
+      [
+       "membaca soal",
+       "memilih rumus",
+       "menghitung",
+       "memeriksa",
+       "memeriksa jumlah pembayaran"
+      ]
+     ],
+     [
+      "kajian kasus simpanan bulanan",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "anuitas di muka",
+      [
+       "pembayaran di awal periode",
+       "rumus yang dipakai",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menggeser periode",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "nilai akhir anuitas di muka",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "hubungan dengan anuitas biasa",
+      [
+       "satu kali pemajemukan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "anuitas ditunda",
+      [
+       "pembayaran mulai setelah masa tunggu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggeser periode",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "nilai sekarang anuitas ditunda",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "masa tunggu bukan bilangan bulat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggeser periode"
+      ]
+     ],
+     [
+      "anuitas di muka yang ditunda",
+      [
+       "dua penyesuaian sekaligus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggeser periode",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "pembayaran pertama hari ini",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "membandingkan tiga jenis anuitas",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggeser periode"
+      ]
+     ],
+     [
+      "tabel penyesuaian faktor",
+      [
+       "kolom jenis",
+       "kolom faktor penyesuaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menggeser periode",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "kesalahan umum anuitas di muka",
+      [
+       "lupa menggeser satu periode",
+       "salah menunda",
+       "salah tingkat per periode",
+       "cara memperbaiki",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "latihan anuitas di muka",
+      [
+       "soal nilai sekarang",
+       "soal nilai akhir",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan anuitas ditunda",
+      [
+       "soal nilai sekarang tunda",
+       "soal masa tunggu",
+       "soal campuran",
+       "pembahasan",
+       "latihan menggeser periode",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "soal cerita sewa dibayar awal",
+      [
+       "membaca kontrak sewa",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "menaksir selisih antar jenis",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggeser periode"
+      ]
+     ],
+     [
+      "anuitas di muka pada cicilan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggeser periode",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "gabungan di muka dan ditunda",
+      [
+       "membaca soal",
+       "menyesuaikan",
+       "menghitung",
+       "memeriksa",
+       "memeriksa titik mulai"
+      ]
+     ],
+     [
+      "kajian kasus kontrak sewa ruko",
+      [
+       "membaca kontrak",
+       "menghitung",
+       "membandingkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "anuitas bertumbuh",
+      [
+       "pembayaran naik dengan laju tetap",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun arus bertumbuh",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "nilai sekarang anuitas bertumbuh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "nilai akhir anuitas bertumbuh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun arus bertumbuh"
+      ]
+     ],
+     [
+      "perpetuitas tetap",
+      [
+       "pembayaran berlangsung tanpa batas",
+       "rumus nilai sekarang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menyusun arus bertumbuh",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "perpetuitas bertumbuh",
+      [
+       "rumus pembagian selisih tingkat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "anuitas variabel umum",
+      [
+       "pembayaran tak seragam",
+       "contoh dua nilai berbeda",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "anuitas dengan tingkat berubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun arus bertumbuh",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "anuitas naik tetap nominal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "anuitas dengan pertumbuhan geometri",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun arus bertumbuh"
+      ]
+     ],
+     [
+      "pembayaran lebih dari sekali setahun",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun arus bertumbuh",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "tabel jenis anuitas",
+      [
+       "kolom jenis",
+       "kolom rumus",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "kesalahan umum anuitas bertumbuh",
+      [
+       "salah tingkat pertumbuhan",
+       "lupa jumlah periode",
+       "salah rumus perpetuitas",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan anuitas bertumbuh",
+      [
+       "soal nilai sekarang",
+       "soal nilai akhir",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun arus bertumbuh",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "latihan perpetuitas",
+      [
+       "soal tetap",
+       "soal bertumbuh",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "soal cerita sewa naik tiap tahun",
+      [
+       "membaca kontrak",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir nilai perpetuitas",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun arus bertumbuh",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "gabungan jenis anuitas",
+      [
+       "membaca soal",
+       "memilih rumus",
+       "menghitung",
+       "memeriksa",
+       "memeriksa tingkat pertumbuhan"
+      ]
+     ],
+     [
+      "kajian kasus dividen bertumbuh",
+      [
+       "membaca data",
+       "menghitung",
+       "membandingkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan arus kas umum",
+      [
+       "waktu dan besar tak seragam",
+       "contoh kasus",
+       "menandai diagram",
+       "memeriksa hasil",
+       "latihan menyusun persamaan nilai",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "persamaan nilai",
+      [
+       "menyamakan dua sisi pada satu titik",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "memilih titik fokus",
+      [
+       "titik awal",
+       "titik akhir",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "arus kas pada beberapa titik",
+      [
+       "tiga arus berbeda",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun persamaan nilai",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "nilai sekarang arus campuran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "arus masuk dan arus keluar",
+      [
+       "saldo bersih tiap titik",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "waktu ekivalen tunggal",
+      [
+       "satu waktu setara untuk banyak arus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun persamaan nilai",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "tingkat pengembalian dari persamaan nilai",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "persamaan nilai dengan dua variabel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun persamaan nilai"
+      ]
+     ],
+     [
+      "tabel arus kas",
+      [
+       "kolom waktu",
+       "kolom nilai",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "latihan menyusun persamaan nilai",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "kesalahan umum persamaan nilai",
+      [
+       "melupakan arus di satu titik",
+       "salah tanda",
+       "salah memilih titik fokus",
+       "cara memperbaiki",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "latihan persamaan nilai",
+      [
+       "soal dua arus",
+       "soal tiga arus",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan titik fokus",
+      [
+       "soal titik awal",
+       "soal titik akhir",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun persamaan nilai",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "soal cerita pembayaran bertahap",
+      [
+       "membaca jadwal",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "menaksir saldo",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun persamaan nilai"
+      ]
+     ],
+     [
+      "arus kas dan keputusan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun persamaan nilai",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "gabungan persamaan nilai",
+      [
+       "membaca soal",
+       "menyusun",
+       "menghitung",
+       "memeriksa",
+       "memeriksa titik fokus"
+      ]
+     ],
+     [
+      "kajian kasus restrukturisasi utang",
+      [
+       "membaca tawaran",
+       "menyusun persamaan",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "anuitas biasa (annuity-immediate) — faktor anuitas, nilai sekarang, nilai akhir, termasuk pembayaran berkali-kali dan kontinu; anuitas di muka serta ditunda menjadi milik Buku 07, anuitas bertumbuh serta perpetuitas menjadi milik Buku 08, konversi tingkat menjadi milik Buku 03, nilai sekarang-akhir uang tunggal menjadi milik Buku 01.",
+    "anuitas di muka (annuity-due) dan anuitas ditunda — penempatan pembayaran pertama pada k+1 periode setelah akhir penundaan serta konversi antar jenis anuitas; anuitas level biasa menjadi milik Buku 06, anuitas bertumbuh menjadi milik Buku 08, penyeimbangan arus kas bertanggal menjadi milik Buku 09.",
+    "anuitas bertumbuh dan variabel — peningkatan aritmetika serta geometrika, dan perpetuitas (anuitas kekal); anuitas level menjadi milik Buku 06, penurunan formula perpetuitas melalui limit menjadi milik cabang Calculus Buku 29–34, anuitas kekal pada polis asuransi menjadi milik Buku 13.",
+    "arus kas tidak seragam dan penyeimbangan persamaan nilai pada tanggal setara; arus kas level menjadi milik Buku 06–08, perhitungan yield berbagai alternatif menjadi milik Buku 16, NPV serta IRR proyek investasi menjadi milik Buku 19, imunisasi serta pencocokan arus kas menjadi milik Buku 24."
+   ]
+  }
+ }
+}
