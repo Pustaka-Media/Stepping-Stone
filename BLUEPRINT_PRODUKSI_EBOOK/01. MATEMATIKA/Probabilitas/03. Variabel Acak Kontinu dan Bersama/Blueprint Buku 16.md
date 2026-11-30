@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Kumulan sebagai pelengkap momen</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: kumulan sebagai pelengkap momen. Subbab A-F menyusun dari kumulan orde rendah sampai memeriksa turunan di nol.</p>
+
+<details>
+<summary><h3>A. Kumulan orde rendah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh kumulan sebaran normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa sifat menambah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan pemakaian kumulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat nilai kumulan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>

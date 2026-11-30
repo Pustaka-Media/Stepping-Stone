@@ -1140,6 +1140,17 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "kepekaan selain delta secara kualitatif",
+      [
+       "gamma dan vega",
+       "contoh pergerakan harga saham",
+       "memeriksa tanda kepekaan",
+       "menyimpulkan pemakaian lindung nilai",
+       "mencatat arah kepekaan",
+       "memeriksa masukan"
+      ]
      ]
     ]
    ],
@@ -1148,8 +1159,8 @@
     "interest rate swaps — swap rate, tenor, nilai nominal, nilai pasar, varian deferred serta amortizing dan accreting, dan pembayaran bersih periodik; harga obligasi serta duration menjadi milik Buku 14 dan Buku 22, spot serta forward rate menjadi milik Buku 23, kontrak forward-berjangka umum menjadi milik Buku 25, imunisasi menjadi milik Buku 24.",
     "opsi — call serta put, sifat dasar, diagram payoff, dan paritas put-call; strategi opsi beserta lindung nilai menjadi milik Buku 28, model binomial menjadi milik Buku 29, rumus Black-Scholes serta Greeks menjadi milik Buku 30, perhitungan probabilitas serta nilai harap aset acuan menjadi milik cabang Probabilitas.",
     "strategi opsi dan lindung nilai dasar — kombinasi beli-jual opsi untuk perlindungan serta spekulasi terbatas, dan pengantar lindung nilai portofolio; konsep payoff beserta paritas menjadi milik Buku 27, valuasi binomial serta Black-Scholes menjadi milik Buku 29 dan Buku 30, Greeks rinci beserta volatilitas tersirat tingkat lanjut menjadi milik Buku 30, pengukuran risiko portofolio menjadi milik Buku 21.",
-    "model binomial — one-period serta multi-period, replikasi, risk-neutral pricing, dan opsi Eropa berlawanan Amerika; rumus Black-Scholes kontinu menjadi milik Buku 30, martingale menjadi milik cabang Probabilitas Buku 29, kalkulus stokastik kontinu menjadi milik jenjang lanjut, arbitrase serta kontrak dasar menjadi milik Buku 25, strategi beserta paritas menjadi milik Buku 27, simulasi Monte Carlo menjadi milik cabang Ilmu Komputer.",
-    "pengantar Black-Scholes — rumus sebagai hasil pakai, delta hedging secara kualitatif, dan bahan input volatilitas; kalkulus stokastik serta penurunan PDE opsi menjadi milik jenjang lanjut, model binomial menjadi milik Buku 29, strategi beserta paritas menjadi milik Buku 27 dan Buku 28, metode numerik simulasi menjadi milik cabang Ilmu Komputer."
+    "model binomial — one-period serta multi-period, replikasi, risk-neutral pricing, dan opsi Eropa berlawanan Amerika; rumus Black-Scholes kontinu menjadi milik Buku 30, martingale menjadi milik cabang Probabilitas Buku 29, kalkulus stokastik kontinu menjadi milik jenjang lanjut, arbitrase serta kontrak dasar menjadi milik Buku 25, strategi beserta paritas menjadi milik Buku 27, simulasi Monte Carlo menjadi milik cabang Matematika Terapan Buku 34.",
+    "pengantar Black-Scholes — rumus sebagai hasil pakai, delta hedging secara kualitatif, dan bahan input volatilitas; kalkulus stokastik serta penurunan PDE opsi menjadi milik jenjang lanjut, model binomial menjadi milik Buku 29, strategi beserta paritas menjadi milik Buku 27 dan Buku 28, metode numerik simulasi menjadi milik jenjang lanjut di luar cakupan repo ini."
    ]
   }
  }

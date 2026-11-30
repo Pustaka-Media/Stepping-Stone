@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 30</h2>
 
-<p><strong>Batas Cakupan:</strong> pengantar Black-Scholes — rumus sebagai hasil pakai, delta hedging secara kualitatif, dan bahan input volatilitas; kalkulus stokastik serta penurunan PDE opsi menjadi milik jenjang lanjut, model binomial menjadi milik Buku 29, strategi beserta paritas menjadi milik Buku 27 dan Buku 28, metode numerik simulasi menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Batas Cakupan:</strong> pengantar Black-Scholes — rumus sebagai hasil pakai, delta hedging secara kualitatif, dan bahan input volatilitas; kalkulus stokastik serta penurunan PDE opsi menjadi milik jenjang lanjut, model binomial menjadi milik Buku 29, strategi beserta paritas menjadi milik Buku 27 dan Buku 28, metode numerik simulasi menjadi milik jenjang lanjut di luar cakupan repo ini.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan model kontinu</h2></summary>
@@ -605,6 +605,43 @@
 
 <details>
 <summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Kepekaan selain delta secara kualitatif</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: kepekaan selain delta secara kualitatif. Subbab A-F menyusun dari gamma dan vega sampai memeriksa masukan.</p>
+
+<details>
+<summary><h3>A. Gamma dan vega</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh pergerakan harga saham</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa tanda kepekaan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan pemakaian lindung nilai</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat arah kepekaan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa masukan</h3></summary>
 
 </details>
 

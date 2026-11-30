@@ -1,8 +1,8 @@
-<h1>Distribusi Uji: t, Khi-Kuadrat, dan F</h1>
+<h1>Sebaran Uji: t, Khi-Kuadrat, dan F</h1>
 
 <h2>Daftar Bab Buku 09</h2>
 
-<p><strong>Batas Cakupan:</strong> distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25.</p>
+<p><strong>Batas Cakupan:</strong> sebaran t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan sebaran uji</h2></summary>
@@ -605,6 +605,43 @@
 
 <details>
 <summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Ketepatan hampiran nilai kritis</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: ketepatan hampiran nilai kritis. Subbab A-F menyusun dari hampiran normal untuk t sampai memeriksa derajat kebebasan.</p>
+
+<details>
+<summary><h3>A. Hampiran normal untuk t</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh banding tabel dan hampiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa selisih kritis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan batas hampiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat galat hampiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa derajat kebebasan</h3></summary>
 
 </details>
 

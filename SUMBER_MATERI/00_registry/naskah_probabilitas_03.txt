@@ -4,13 +4,13 @@ CABANG=Probabilitas
 
 RUMPUN=03. Variabel Acak Kontinu dan Bersama
 
-BUKU=Variabel Acak Kontinu: Densitas, Distribusi, dan Sifatnya
-BATAS=variabel acak kontinu — densitas, fungsi distribusi kumulatif, harapan, dan varian — pada satu peubah. Dua peubah dan multivariat menjadi milik Buku 13, transformasi menjadi milik Buku 15, statistik urutan menjadi milik Buku 14, kalkulus penyusun densitas menjadi milik cabang Calculus.
+BUKU=Variabel Acak Kontinu: Densitas, Sebaran, dan Sifatnya
+BATAS=variabel acak kontinu — densitas, fungsi sebaran kumulatif, harapan, dan varian — pada satu peubah. Dua peubah dan multivariat menjadi milik Buku 13, transformasi menjadi milik Buku 15, statistik urutan menjadi milik Buku 14, kalkulus penyusun densitas menjadi milik cabang Calculus.
 TPL=latihan menyusun densitas ~ memeriksa luas satu ~ mencatat hasil
 BAB=gagasan variabel acak kontinu | nilai pada selang ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=fungsi densitas peluang | syarat tak negatif dan luas satu ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=peluang sebagai luas | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
-BAB=fungsi distribusi kumulatif kontinu | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
+BAB=fungsi sebaran kumulatif kontinu | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=hubungan densitas dan kumulatif | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=nilai harapan kontinu | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=varian kontinu | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
@@ -49,7 +49,7 @@ BAB=tabel marjinal dan bersyarat | kolom peubah ~ kolom densitas marjinal ~ cont
 BAB=kajian kasus ketahanan dua bagian alat | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Statistik Urutan: Min, Maks, dan Sebarannya
-BATAS=statistik urutan — sebaran minimum, maksimum, dan urutan. Teori distribusi umum menjadi milik Buku 12–13, transformasi min-maks menjadi milik Buku 15, kuantil pada data serta pemakaiannya menjadi milik cabang Statistika.
+BATAS=statistik urutan — sebaran minimum, maksimum, dan urutan. Teori sebaran umum menjadi milik Buku 12–13, transformasi min-maks menjadi milik Buku 15, kuantil pada data serta pemakaiannya menjadi milik cabang Statistika.
 TPL=latihan menyusun sebaran urutan ~ memeriksa kumulatif ~ mencatat hasil
 BAB=gagasan statistik urutan | data terurut dari contoh acak ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=sebaran nilai minimum | pendekatan lewat kumulatif ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -71,7 +71,7 @@ BAB=tabel sebaran urutan | kolom urutan ~ kolom bentuk sebaran ~ contoh pengisia
 BAB=kajian kasus waktu tunggu terakhir layanan | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Transformasi Variabel Acak Kontinu
-BATAS=transformasi variabel acak kontinu satu dan dua peubah beserta Jacobian-nya. Distribusi dasar menjadi milik Buku 12–13, fungsi pembangkit momen menjadi milik Buku 16, teori matriks sebagai struktur menjadi milik cabang Aljabar.
+BATAS=transformasi variabel acak kontinu satu dan dua peubah beserta Jacobian-nya. Sebaran dasar menjadi milik Buku 12–13, fungsi pembangkit momen menjadi milik Buku 16, teori matriks sebagai struktur menjadi milik cabang Aljabar.
 TPL=latihan memetakan peubah ~ memeriksa Jacobian ~ mencatat hasil
 BAB=gagasan transformasi peubah | peubah baru dari peubah lama ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=metode fungsi kumulatif | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
@@ -113,3 +113,4 @@ BAB=soal cerita jumlah klaim | membaca data ~ menyusun fungsi pembangkit ~ mengh
 BAB=menaksir sebaran jumlah | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=fungsi pembangkit dan teorema batas | contoh pembanding ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus jumlah kerusakan harian | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=kumulan sebagai pelengkap momen | kumulan orde rendah ~ contoh kumulan sebaran normal ~ memeriksa sifat menambah ~ menyimpulkan pemakaian kumulan ~ mencatat nilai kumulan

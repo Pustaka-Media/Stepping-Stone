@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 15</h2>
 
-<p><strong>Batas Cakupan:</strong> transformasi variabel acak kontinu satu dan dua peubah beserta Jacobian-nya. Distribusi dasar menjadi milik Buku 12–13, fungsi pembangkit momen menjadi milik Buku 16, teori matriks sebagai struktur menjadi milik cabang Aljabar.</p>
+<p><strong>Batas Cakupan:</strong> transformasi variabel acak kontinu satu dan dua peubah beserta Jacobian-nya. Sebaran dasar menjadi milik Buku 12–13, fungsi pembangkit momen menjadi milik Buku 16, teori matriks sebagai struktur menjadi milik cabang Aljabar.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan transformasi peubah</h2></summary>

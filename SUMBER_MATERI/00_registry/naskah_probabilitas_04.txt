@@ -27,7 +27,7 @@ BAB=ketidaksetaraan dan rancangan | contoh kasus ~ memeriksa hasil ~ menyimpulka
 BAB=kajian kasus batas penyimpangan pengukuran | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Mode Konvergensi dan Teorema Penghubung
-BATAS=mode konvergensi (distribusi, probabilitas, hampir pasti) dan teorema penghubung berbasis fungsi pembangkit. Hukum bilangan besar menjadi milik Buku 19, teorema batas pusat menjadi milik Buku 20, fungsi pembangkit sebagai alatnya menjadi milik Buku 16.
+BATAS=mode konvergensi (sebaran, probabilitas, hampir pasti) dan teorema penghubung berbasis fungsi pembangkit. Hukum bilangan besar menjadi milik Buku 19, teorema batas pusat menjadi milik Buku 20, fungsi pembangkit sebagai alatnya menjadi milik Buku 16.
 TPL=latihan memeriksa jenis konvergensi ~ memeriksa barisan sebaran ~ mencatat hasil
 BAB=gagasan barisan peubah acak | sebaran berubah dengan indeks ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=konvergensi dalam sebaran | fungsi kumulatif menuju ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -135,3 +135,4 @@ BAB=soal cerita waktu tunggu bus | membaca aturan ~ menyusun daerah ~ menghitung
 BAB=menaksir peluang bertemu | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=geometris dan simulasi | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus jarak dua titik acak | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=peluang geometris pada ruang tiga dimensi | volume sebagai nisbah peluang ~ contoh titik di dalam bola ~ memeriksa nisbah volume ~ menyimpulkan peluang ruang ~ mencatat batas daerah

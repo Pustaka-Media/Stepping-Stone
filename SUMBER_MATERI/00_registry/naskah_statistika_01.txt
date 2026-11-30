@@ -49,7 +49,7 @@ BAB=tabel ukuran dan pemakaiannya | kolom ukuran ~ kolom kepekaan pada pencilan 
 BAB=kajian kasus gaji karyawan satu divisi | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Analisis Data Eksploratif dan Visualisasi Data
-BATAS=eksplorasi dan visualisasi data — histogram, boxplot, diagram sebar, deteksi pencilan — sebagai tahap sebelum pengujian. Penyajian dasar menjadi milik Buku 01–02, seluruh metode pengujian dan model menjadi milik rumpun 04 dan 05, grafis berbasis pemrograman menjadi milik cabang Ilmu Komputer.
+BATAS=eksplorasi dan visualisasi data — histogram, boxplot, diagram sebar, deteksi pencilan — sebagai tahap sebelum pengujian. Penyajian dasar menjadi milik Buku 01–02, seluruh metode pengujian dan model menjadi milik rumpun 04 dan 05, grafis berbasis pemrograman menjadi milik bidang Ilmu Komputer.
 TPL=latihan membaca grafik ~ memeriksa pola ~ mencatat hasil
 BAB=gagasan eksplorasi data | mengenali pola sebelum menguji ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=histogram dan bentuk sebaran | simetris ~ menceng ~ berekor panjang ~ contoh kasus
@@ -91,3 +91,5 @@ BAB=soal cerita kepuasan pelanggan kantin | membaca pertanyaan ~ merancang data 
 BAB=menaksir kekuatan kesimpulan | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=tabel tahap investigasi | kolom tahap ~ kolom keluaran tahap ~ contoh pengisian ~ memeriksa hasil
 BAB=kajian kasus evaluasi program belajar | membaca data ~ menganalisis ~ menyimpulkan ~ menyusun laporan
+BAB=menyusun laporan investigasi singkat | kerangka laporan ~ contoh laporan satu halaman ~ memeriksa kejelasan bahasa ~ menyimpulkan isi laporan ~ mencatat bahan bukti
+BAB=etika data dan keterbukaan cara | izin dan kerahasiaan ~ contoh pelanggaran kecil ~ memeriksa keterbukaan cara ~ menyimpulkan aturan pakai ~ mencatat batas izin

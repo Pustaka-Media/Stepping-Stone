@@ -1,8 +1,8 @@
-<h1>Variabel Acak Diskrit: Distribusi, Harapan, dan Varian</h1>
+<h1>Variabel Acak Diskrit: Sebaran, Harapan, dan Varian</h1>
 
 <h2>Daftar Bab Buku 07</h2>
 
-<p><strong>Batas Cakupan:</strong> definisi variabel acak diskrit — fungsi massa, fungsi distribusi kumulatif, harapan, varian, dan momen dasar — pada satu peubah. Dua peubah menjadi milik Buku 08, bersyarat menjadi milik Buku 09, keluarga distribusi khusus menjadi milik Buku 10–11.</p>
+<p><strong>Batas Cakupan:</strong> definisi variabel acak diskrit — fungsi massa, fungsi sebaran kumulatif, harapan, varian, dan momen dasar — pada satu peubah. Dua peubah menjadi milik Buku 08, bersyarat menjadi milik Buku 09, keluarga sebaran khusus menjadi milik Buku 10–11.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan variabel acak</h2></summary>
@@ -74,9 +74,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 3: Fungsi distribusi kumulatif diskrit</h2></summary>
+<summary><h2>Bab 3: Fungsi sebaran kumulatif diskrit</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: fungsi distribusi kumulatif diskrit. Subbab A-E menyusun dari bentuk tangga sampai mencatat hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: fungsi sebaran kumulatif diskrit. Subbab A-E menyusun dari bentuk tangga sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Bentuk tangga</h3></summary>

@@ -1,8 +1,8 @@
-<h1>Variabel Acak Kontinu: Densitas, Distribusi, dan Sifatnya</h1>
+<h1>Variabel Acak Kontinu: Densitas, Sebaran, dan Sifatnya</h1>
 
 <h2>Daftar Bab Buku 12</h2>
 
-<p><strong>Batas Cakupan:</strong> variabel acak kontinu — densitas, fungsi distribusi kumulatif, harapan, dan varian — pada satu peubah. Dua peubah dan multivariat menjadi milik Buku 13, transformasi menjadi milik Buku 15, statistik urutan menjadi milik Buku 14, kalkulus penyusun densitas menjadi milik cabang Calculus.</p>
+<p><strong>Batas Cakupan:</strong> variabel acak kontinu — densitas, fungsi sebaran kumulatif, harapan, dan varian — pada satu peubah. Dua peubah dan multivariat menjadi milik Buku 13, transformasi menjadi milik Buku 15, statistik urutan menjadi milik Buku 14, kalkulus penyusun densitas menjadi milik cabang Calculus.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan variabel acak kontinu</h2></summary>
@@ -106,9 +106,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 4: Fungsi distribusi kumulatif kontinu</h2></summary>
+<summary><h2>Bab 4: Fungsi sebaran kumulatif kontinu</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: fungsi distribusi kumulatif kontinu. Subbab A-F menyusun dari contoh kasus sampai memeriksa luas satu.</p>
+<p><strong>Catatan:</strong> Inti bab ini: fungsi sebaran kumulatif kontinu. Subbab A-F menyusun dari contoh kasus sampai memeriksa luas satu.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>

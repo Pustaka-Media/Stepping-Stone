@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 30</h2>
 
-<p><strong>Batas Cakupan:</strong> proses Markov waktu kontinu — persamaan Kolmogorov maju dan mundur serta laju transisi. Rantai Markov diskret menjadi milik rumpun 05, laju kelahiran-mati dan keadaan seimbangnya menjadi milik Buku 31, proses Poisson dasar menjadi milik Buku 26.</p>
+<p><strong>Batas Cakupan:</strong> proses Markov waktu kontinu — persamaan Kolmogorov maju dan mundur serta laju transisi. Rantai Markov diskret menjadi milik rumpun 05, laju kelahiran-mati dan keadaan seimbangnya menjadi milik Buku 31, proses Poisson dasar menjadi milik Buku 26, penurunan berbasis martingale kontinu-waktu menjadi milik jenjang lanjut S2.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan proses Markov waktu kontinu</h2></summary>

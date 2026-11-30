@@ -49,7 +49,7 @@ BAB=daya uji dan rancangan penelitian | contoh kasus ~ memeriksa hasil ~ menyimp
 BAB=kajian kasus rencana uji obat | membaca data ~ menghitung daya ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Uji Hipotesis untuk Rata-rata dan Varians
-BATAS=uji Z, t, dan khi-kuadrat untuk rerata serta varians — satu sampel, dua sampel termasuk beda dua rerata, satu sisi dan dua sisi. Konsep uji umum menjadi milik Buku 14, asal distribusi uji menjadi milik Buku 09, uji proporsi serta beda dua proporsi menjadi milik Buku 17.
+BATAS=uji Z, t, dan khi-kuadrat untuk rerata serta varians — satu sampel, dua sampel termasuk beda dua rerata, satu sisi dan dua sisi. Konsep uji umum menjadi milik Buku 14, asal sebaran uji menjadi milik Buku 09, uji proporsi serta beda dua proporsi menjadi milik Buku 17.
 TPL=latihan memilih uji ~ memeriksa asumsi ~ mencatat hasil
 BAB=gagasan uji rata-rata | membandingkan dugaan dengan contoh ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=uji Z satu sampel | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
@@ -113,3 +113,4 @@ BAB=soal cerita hasil uji yang dilaporkan | membaca laporan ~ menilai tafsiran ~
 BAB=menaksir kekuatan bukti | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=nilai p dan pelaporan jujur | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus membaca artikel hasil uji | membaca laporan ~ menganalisis ~ menyimpulkan ~ menyusun laporan
+BAB=rencana uji yang ditetapkan sebelum data | menulis rencana sebelum data ~ contoh rencana satu halaman ~ memeriksa penyimpangan rencana ~ menyimpulkan disiplin pengujian ~ mencatat alasan penyimpangan

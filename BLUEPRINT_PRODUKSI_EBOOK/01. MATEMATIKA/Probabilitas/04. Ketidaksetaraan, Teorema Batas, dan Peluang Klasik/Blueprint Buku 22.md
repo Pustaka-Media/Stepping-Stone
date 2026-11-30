@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Peluang geometris pada ruang tiga dimensi</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: peluang geometris pada ruang tiga dimensi. Subbab A-F menyusun dari volume sebagai nisbah peluang sampai memeriksa ruang sampel.</p>
+
+<details>
+<summary><h3>A. Volume sebagai nisbah peluang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh titik di dalam bola</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa nisbah volume</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan peluang ruang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat batas daerah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa ruang sampel</h3></summary>
+
+</details>
+
+</details>

@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Rencana uji yang ditetapkan sebelum data</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: rencana uji yang ditetapkan sebelum data. Subbab A-F menyusun dari menulis rencana sebelum data sampai memilih uji yang sesuai.</p>
+
+<details>
+<summary><h3>A. Menulis rencana sebelum data</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh rencana satu halaman</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa penyimpangan rencana</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan disiplin pengujian</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat alasan penyimpangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memilih uji yang sesuai</h3></summary>
+
+</details>
+
+</details>

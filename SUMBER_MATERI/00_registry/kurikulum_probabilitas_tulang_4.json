@@ -1140,12 +1140,23 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "peluang geometris pada ruang tiga dimensi",
+      [
+       "volume sebagai nisbah peluang",
+       "contoh titik di dalam bola",
+       "memeriksa nisbah volume",
+       "menyimpulkan peluang ruang",
+       "mencatat batas daerah",
+       "memeriksa ruang sampel"
+      ]
      ]
     ]
    ],
    "batas": [
     "ketidaksetaraan Markov, Chebyshev, dan Jensen beserta kegunaan membatasi sebaran. Mode konvergensi serta hukum bilangan besar menjadi milik Buku 18–19, teorema batas pusat dan Poisson menjadi milik Buku 20–21, ketidaksetaraan untuk data menjadi milik cabang Statistika.",
-    "mode konvergensi (distribusi, probabilitas, hampir pasti) dan teorema penghubung berbasis fungsi pembangkit. Hukum bilangan besar menjadi milik Buku 19, teorema batas pusat menjadi milik Buku 20, fungsi pembangkit sebagai alatnya menjadi milik Buku 16.",
+    "mode konvergensi (sebaran, probabilitas, hampir pasti) dan teorema penghubung berbasis fungsi pembangkit. Hukum bilangan besar menjadi milik Buku 19, teorema batas pusat menjadi milik Buku 20, fungsi pembangkit sebagai alatnya menjadi milik Buku 16.",
     "hukum bilangan besar lemah dan kuat beserta konsekuensinya. Mode konvergensi menjadi milik Buku 18, teorema batas pusat menjadi milik Buku 20, penerapan pendugaan simulasi menjadi milik cabang Statistika Buku 36.",
     "teorema batas pusat, aproksimasi normal, dan de Moivre-Laplace. Ketidaksetaraan penyertainya menjadi milik Buku 17, hukum bilangan besar menjadi milik Buku 19, batas Poisson menjadi milik Buku 21, pemakaian aproksimasi pada inferensi menjadi milik cabang Statistika Buku 06.",
     "teorema batas Poisson, konvolusi, dan sebaran hasil jumlah peubah. Aproksimasi normal menjadi milik Buku 20, transformasi serta fungsi pembangkit menjadi milik rumpun 03, pemakaian batas Poisson pada data menjadi milik cabang Statistika.",

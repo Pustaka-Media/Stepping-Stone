@@ -609,3 +609,72 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Paradoks Simpson pada tabel gabungan</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: paradoks Simpson pada tabel gabungan. Subbab A-F menyusun dari tabel dua kelompok sampai memeriksa asumsi tersembunyi.</p>
+
+<details>
+<summary><h3>A. Tabel dua kelompok</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh arah yang berbalik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa bobot kelompok</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan jebakan gabungan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat arah tiap kelompok</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa asumsi tersembunyi</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Harapan bukan jaminan</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: harapan bukan jaminan. Subbab A-E menyusun dari harapan jangka panjang sampai mencatat nilai harapan.</p>
+
+<details>
+<summary><h3>A. Harapan jangka panjang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh undian berhadiah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa harapan satu kali main</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan batas tafsiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat nilai harapan</h3></summary>
+
+</details>
+
+</details>

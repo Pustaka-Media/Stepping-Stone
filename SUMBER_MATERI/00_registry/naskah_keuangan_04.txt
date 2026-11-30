@@ -113,3 +113,4 @@ BAB=menaksir biaya konversi | contoh pembanding ~ memeriksa kewajaran ~ menyimpu
 BAB=margin dan risiko | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=gabungan margin dan valuta asing | membaca soal ~ menghitung ~ memeriksa ~ menyimpulkan
 BAB=kajian kasus impor barang | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=selisih jual-beli dan biaya konversi | kurs jual dan kurs beli ~ contoh konversi dua arah ~ memeriksa biaya tersembunyi ~ menyimpulkan biaya transaksi ~ mencatat selisih kurs

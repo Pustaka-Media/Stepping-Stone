@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 09</h2>
 
-<p><strong>Batas Cakupan:</strong> distribusi bersyarat peubah, harapan bersyarat, dan hukum total harapan-varian pada konteks diskrit. Definisi dasar menjadi milik Buku 07–08, versi kontinu menjadi milik Buku 13, pendugaan berbasis harapan bersyarat menjadi milik cabang Statistika.</p>
+<p><strong>Batas Cakupan:</strong> sebaran bersyarat peubah, harapan bersyarat, dan hukum total harapan-varian pada konteks diskrit. Definisi dasar menjadi milik Buku 07–08, versi kontinu menjadi milik Buku 13, pendugaan berbasis harapan bersyarat menjadi milik cabang Statistika.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan bersyarat pada tingkat peubah</h2></summary>

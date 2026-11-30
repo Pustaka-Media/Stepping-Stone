@@ -5,7 +5,7 @@ CABANG=Probabilitas
 RUMPUN=06. Proses Kontinu dan Lanjut S1
 
 BUKU=Proses Brownian (Wiener): Pengantar
-BATAS=proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar dan konstruksi ringkas. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05.
+BATAS=proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar dan konstruksi ringkas. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05, persamaan Kolmogorov tingkat hitung menjadi milik Buku 30.
 TPL=latihan menelusuri lintasan ~ memeriksa kenaikan ~ mencatat hasil
 BAB=gagasan gerak Brown | partikel tertumbuk molekul ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=ciri khas proses Wiener | kenaikan bebas dan stasioner ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -49,7 +49,7 @@ BAB=martingale dan strategi taruhan | contoh kasus ~ memeriksa hasil ~ menyimpul
 BAB=kajian kasus pemeriksaan keadilan undian | membaca data ~ menguji ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Proses Markov Waktu Kontinu: Persamaan Kolmogorov Maju dan Mundur
-BATAS=proses Markov waktu kontinu — persamaan Kolmogorov maju dan mundur serta laju transisi. Rantai Markov diskret menjadi milik rumpun 05, laju kelahiran-mati dan keadaan seimbangnya menjadi milik Buku 31, proses Poisson dasar menjadi milik Buku 26.
+BATAS=proses Markov waktu kontinu — persamaan Kolmogorov maju dan mundur serta laju transisi. Rantai Markov diskret menjadi milik rumpun 05, laju kelahiran-mati dan keadaan seimbangnya menjadi milik Buku 31, proses Poisson dasar menjadi milik Buku 26, penurunan berbasis martingale kontinu-waktu menjadi milik jenjang lanjut S2.
 TPL=latihan menyusun laju transisi ~ memeriksa persamaan ~ mencatat hasil
 BAB=gagasan proses Markov waktu kontinu | keadaan berubah kapan saja ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=laju transisi antar keadaan | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
@@ -114,7 +114,7 @@ BAB=menaksir total harian | contoh pembanding ~ memeriksa kewajaran ~ menyimpulk
 BAB=Poisson kompaun dan cadangan | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus total klaim per hari | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
-BUKU=Proses Stasioner dan Ergodik: Pengantar
+BUKU=Proses Stasioner: Autokorelasi dan Ergodik Tingkat Pengantar
 BATAS=proses stasioner, autokorelasi ringkas, dan teorema ergodik pengantar. Klasifikasi stasioner rantai Markov menjadi milik Buku 24, analisis deret waktu pada data menjadi milik cabang Statistika Buku 34.
 TPL=latihan memeriksa stasioner ~ memeriksa autokorelasi ~ mencatat hasil
 BAB=gagasan proses stasioner | sifat tak berubah oleh pergeseran waktu ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -135,3 +135,4 @@ BAB=soal cerita pengukuran getaran mesin | membaca data ~ menguji stasioner ~ me
 BAB=menaksir rata-rata dari satu lintasan | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=stasioner dan pemakaian praktis | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus derau pada sinyal alat ukur | membaca data ~ menganalisis ~ menyimpulkan ~ menyusun laporan
+BAB=derau putih dan penyaringan rata-rata | derau putih ~ contoh saringan rata-rata bergerak ~ memeriksa autokorelasi hasil saringan ~ menyimpulkan sifat derau ~ mencatat lebar saringan

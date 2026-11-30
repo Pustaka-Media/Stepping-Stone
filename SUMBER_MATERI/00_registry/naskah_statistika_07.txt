@@ -27,7 +27,7 @@ BAB=asosiasi dan kebijakan | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ men
 BAB=kajian kasus tabel silang kepuasan layanan | membaca data ~ menganalisis ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Regresi Logistik dan Model Linier Terumumkan
-BATAS=regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik cabang Ilmu Komputer.
+BATAS=regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik bidang Ilmu Komputer.
 TPL=latihan menyusun model peluang ~ memeriksa kelayakan ~ mencatat hasil
 BAB=gagasan regresi untuk respon biner | hasil dua kategori ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=hubungan peluang dan logaritma odds | odds dan logit ~ contoh mengubah peluang ke logit ~ memeriksa rentang logit ~ menyimpulkan tafsiran logit
@@ -113,3 +113,4 @@ BAB=soal cerita pembaruan keyakinan mutu | membaca data ~ menghitung posterior ~
 BAB=menaksir pengaruh prior | contoh banding dua prior ~ memeriksa kewajaran pengaruh prior ~ menyimpulkan besar pengaruh prior ~ mencatat hasil banding
 BAB=Bayes dan keputusan bertahap | keputusan dengan posterior berurutan ~ contoh dua tahap pembaruan ~ memeriksa keputusan tiap tahap ~ menyimpulkan aturan keputusan
 BAB=kajian kasus pembaruan peluang cacat lini | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=Bayes untuk beda dua proporsi | beda dua proporsi ~ contoh posterior beda ~ memeriksa selang beda ~ menyimpulkan perbandingan ~ mencatat ringkasan beda

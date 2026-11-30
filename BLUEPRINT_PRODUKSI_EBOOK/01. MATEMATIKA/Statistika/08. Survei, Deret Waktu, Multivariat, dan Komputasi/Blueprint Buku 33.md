@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 33</h2>
 
-<p><strong>Batas Cakupan:</strong> desain penarikan contoh dan survei — acak sederhana, stratifikasi, klaster, sistematis — beserta estimasi rasio-regresi dan penanganan nonrespons. Teori distribusi penarikan menjadi milik Buku 05–06, peramalan waktu menjadi milik Buku 34.</p>
+<p><strong>Batas Cakupan:</strong> desain penarikan contoh dan survei — acak sederhana, stratifikasi, klaster, sistematis — beserta estimasi rasio-regresi dan penanganan nonrespons. Teori sebaran penarikan menjadi milik Buku 05–06, peramalan waktu menjadi milik Buku 34.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan penarikan contoh</h2></summary>

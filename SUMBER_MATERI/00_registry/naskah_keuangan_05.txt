@@ -5,7 +5,7 @@ CABANG=Matematika Keuangan
 RUMPUN=05. Arus Kas Umum, Portofolio, dan Imunisasi
 
 BUKU=NPV, IRR, dan Anggaran Modal
-BATAS=NPV, IRR, anggaran modal, dan struktur modal — nilai bersih kini, tarif pengembalian internal, perbandingan proyek, konflik NPV terhadap IRR, serta kebijakan dividen; arus kas umum serta penyeimbangannya menjadi milik Buku 09, pengukuran return menjadi milik Buku 20, fungsi nonlinier beserta pangkatnya menjadi milik cabang Aljabar Buku 01–06, sistem serta operasi matriks menjadi milik cabang Aljabar Buku 07–11, pemecahan akar persamaan secara numerik menjadi milik cabang Ilmu Komputer
+BATAS=NPV, IRR, anggaran modal, dan struktur modal — nilai bersih kini, tarif pengembalian internal, perbandingan proyek, konflik NPV terhadap IRR, serta kebijakan dividen; arus kas umum serta penyeimbangannya menjadi milik Buku 09, pengukuran return menjadi milik Buku 20, fungsi nonlinier beserta pangkatnya menjadi milik cabang Aljabar Buku 01–06, sistem serta operasi matriks menjadi milik cabang Aljabar Buku 07–11, pemecahan akar persamaan secara numerik menjadi milik jenjang lanjut di luar cakupan repo ini
 TPL=latihan menilai proyek ~ memeriksa tingkat diskonto ~ mencatat hasil
 BAB=gagasan nilai sekarang bersih | arus bersih proyek ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=menghitung nilai sekarang bersih | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
@@ -49,7 +49,7 @@ BAB=gabungan ukuran hasil | membaca soal ~ menghitung ~ membandingkan ~ memeriks
 BAB=kajian kasus laporan kinerja reksa dana | membaca laporan ~ menghitung ~ menyimpulkan kinerja dana ~ menyusun laporan
 
 BUKU=Teori Portofolio Dasar: Mean-Variance dan CAPM
-BATAS=teori portofolio dasar — pasangan risiko-return dua aset, frontier efisien, dan CAPM secara rumus siap pakai serta kualitatif; estimasi kovarian serta korelasi menjadi milik cabang Statistika Buku 19–23, distribusi return serta nilai harap menjadi milik cabang Probabilitas Buku 07–09, pengukuran return menjadi milik Buku 20.
+BATAS=teori portofolio dasar — pasangan risiko-return dua aset, frontier efisien, dan CAPM secara rumus siap pakai serta kualitatif; estimasi kovarian serta korelasi menjadi milik cabang Statistika Buku 19–23, sebaran return serta nilai harap menjadi milik cabang Probabilitas Buku 07–09, pengukuran return menjadi milik Buku 20.
 TPL=latihan menghitung return harapan ~ memeriksa bobot aset ~ mencatat hasil
 BAB=gagasan portofolio | gabungan beberapa aset ~ manfaat penyebaran ~ contoh dua aset ~ memeriksa hasil
 BAB=hasil harapan portofolio | rata-rata berbobot ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -115,7 +115,7 @@ BAB=gabungan spot dan forward | membaca soal ~ menghitung ~ memeriksa ~ menyimpu
 BAB=kajian kasus analisis obligasi pemerintah | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Imunisasi dan Pencocokan Arus Kas
-BATAS=imunisasi dan pencocokan arus kas — imunisasi Redington, imunisasi penuh, cash flow matching, serta pengantar manajemen aset-liabilitas dana pensiun dan asuransi; duration serta convexity menjadi milik Buku 22, arus kas beserta persamaan nilai menjadi milik Buku 09, kewajiban berbasis mortalitas serta premi menjadi milik disiplin matematika aktuaria, lindung nilai melalui swap menjadi milik Buku 26.
+BATAS=imunisasi dan pencocokan arus kas — imunisasi Redington, imunisasi penuh, cash flow matching, serta pengantar manajemen aset-liabilitas dana pensiun dan asuransi; duration serta convexity menjadi milik Buku 22, arus kas beserta persamaan nilai menjadi milik Buku 09, kewajiban berbasis mortalitas serta premi menjadi milik jenjang aktuaria di luar cakupan repo ini, lindung nilai melalui swap menjadi milik Buku 26.
 TPL=latihan menyusun kewajiban ~ memeriksa durasi aset ~ mencatat hasil
 BAB=gagasan imunisasi | melindungi dana dari perubahan tingkat ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=syarat durasi imunisasi | durasi aset sama durasi kewajiban ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -135,3 +135,4 @@ BAB=menaksir kebutuhan aset | contoh pembanding ~ memeriksa kewajaran ~ menyimpu
 BAB=imunisasi dan inflasi | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=gabungan imunisasi | membaca soal ~ menghitung ~ memeriksa ~ menyimpulkan
 BAB=kajian kasus pengelolaan dana beasiswa | membaca kewajiban ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=imunisasi saat bentuk kurva berubah | geser dan puntir kurva ~ contoh dua skenario kurva ~ memeriksa selisih nilai portofolio ~ menyimpulkan batas imunisasi ~ mencatat selisih nilai

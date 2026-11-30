@@ -93,7 +93,7 @@ BAB=gabungan strategi | membaca soal ~ menyusun ~ menghitung ~ memeriksa
 BAB=kajian kasus lindung nilai eksportir | membaca risiko ~ menyusun strategi ~ menghitung ~ menyimpulkan
 
 BUKU=Model Binomial: Replikasi dan Risk-Neutral Pricing
-BATAS=model binomial — one-period serta multi-period, replikasi, risk-neutral pricing, dan opsi Eropa berlawanan Amerika; rumus Black-Scholes kontinu menjadi milik Buku 30, martingale menjadi milik cabang Probabilitas Buku 29, kalkulus stokastik kontinu menjadi milik jenjang lanjut, arbitrase serta kontrak dasar menjadi milik Buku 25, strategi beserta paritas menjadi milik Buku 27, simulasi Monte Carlo menjadi milik cabang Ilmu Komputer.
+BATAS=model binomial — one-period serta multi-period, replikasi, risk-neutral pricing, dan opsi Eropa berlawanan Amerika; rumus Black-Scholes kontinu menjadi milik Buku 30, martingale menjadi milik cabang Probabilitas Buku 29, kalkulus stokastik kontinu menjadi milik jenjang lanjut, arbitrase serta kontrak dasar menjadi milik Buku 25, strategi beserta paritas menjadi milik Buku 27, simulasi Monte Carlo menjadi milik cabang Matematika Terapan Buku 34.
 TPL=latihan menyusun pohon harga ~ memeriksa peluang netral risiko ~ mencatat hasil
 BAB=gagasan model binomial | harga bergerak naik atau turun ~ satu periode ~ contoh kasus ~ memeriksa hasil
 BAB=pohon harga satu periode | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
@@ -115,7 +115,7 @@ BAB=gabungan replikasi dan netral risiko | membaca soal ~ menghitung ~ memeriksa
 BAB=kajian kasus penilaian opsi saham | membaca data ~ menyusun pohon ~ menghitung ~ menyimpulkan
 
 BUKU=Pengantar Black-Scholes: Rumus dan Delta Hedging
-BATAS=pengantar Black-Scholes — rumus sebagai hasil pakai, delta hedging secara kualitatif, dan bahan input volatilitas; kalkulus stokastik serta penurunan PDE opsi menjadi milik jenjang lanjut, model binomial menjadi milik Buku 29, strategi beserta paritas menjadi milik Buku 27 dan Buku 28, metode numerik simulasi menjadi milik cabang Ilmu Komputer.
+BATAS=pengantar Black-Scholes — rumus sebagai hasil pakai, delta hedging secara kualitatif, dan bahan input volatilitas; kalkulus stokastik serta penurunan PDE opsi menjadi milik jenjang lanjut, model binomial menjadi milik Buku 29, strategi beserta paritas menjadi milik Buku 27 dan Buku 28, metode numerik simulasi menjadi milik jenjang lanjut di luar cakupan repo ini.
 TPL=latihan memakai rumus ~ memeriksa masukan ~ mencatat hasil
 BAB=gagasan model kontinu | harga bergerak terus menerus ~ asumsi model ~ contoh kasus ~ memeriksa hasil
 BAB=rumus harga opsi beli | masukan rumus ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -135,3 +135,4 @@ BAB=menaksir kepekaan harga | contoh pembanding ~ memeriksa kewajaran ~ menyimpu
 BAB=batas model dan kenyataan | asumsi yang sering dilanggar ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=gabungan harga dan delta | membaca soal ~ menghitung ~ memeriksa ~ menyimpulkan
 BAB=kajian kasus laporan lindung nilai opsi | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=kepekaan selain delta secara kualitatif | gamma dan vega ~ contoh pergerakan harga saham ~ memeriksa tanda kepekaan ~ menyimpulkan pemakaian lindung nilai ~ mencatat arah kepekaan

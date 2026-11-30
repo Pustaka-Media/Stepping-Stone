@@ -1,8 +1,8 @@
-<h1>Sebaran Sampel dan Distribusi Penarikan Contoh</h1>
+<h1>Sebaran Sampel dan Sebaran Turunan Penarikan Contoh</h1>
 
 <h2>Daftar Bab Buku 05</h2>
 
-<p><strong>Batas Cakupan:</strong> konsep distribusi penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi distribusi menjadi milik Buku 06.</p>
+<p><strong>Batas Cakupan:</strong> konsep sebaran penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi sebaran menjadi milik Buku 06.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan sebaran sampel</h2></summary>

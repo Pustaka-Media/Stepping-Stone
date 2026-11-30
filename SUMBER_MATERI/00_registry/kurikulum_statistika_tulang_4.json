@@ -951,13 +951,24 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "rencana uji yang ditetapkan sebelum data",
+      [
+       "menulis rencana sebelum data",
+       "contoh rencana satu halaman",
+       "memeriksa penyimpangan rencana",
+       "menyimpulkan disiplin pengujian",
+       "mencatat alasan penyimpangan",
+       "memilih uji yang sesuai"
+      ]
      ]
     ]
    ],
    "batas": [
     "merumuskan hipotesis nol dan alternatif, memilih statistik uji, dan menentukan wilayah kritis. Kesalahan tipe I serta daya uji menjadi milik Buku 15, uji khusus menjadi milik Buku 16–17, interpretasi nilai p menjadi milik Buku 18.",
     "kesalahan tipe I dan tipe II, taraf nyata, daya uji, serta hubungannya dengan besar sampel. Langkah pengujian dasar menjadi milik Buku 14, penerapan uji menjadi milik Buku 16–17.",
-    "uji Z, t, dan khi-kuadrat untuk rerata serta varians — satu sampel, dua sampel termasuk beda dua rerata, satu sisi dan dua sisi. Konsep uji umum menjadi milik Buku 14, asal distribusi uji menjadi milik Buku 09, uji proporsi serta beda dua proporsi menjadi milik Buku 17.",
+    "uji Z, t, dan khi-kuadrat untuk rerata serta varians — satu sampel, dua sampel termasuk beda dua rerata, satu sisi dan dua sisi. Konsep uji umum menjadi milik Buku 14, asal sebaran uji menjadi milik Buku 09, uji proporsi serta beda dua proporsi menjadi milik Buku 17.",
     "uji untuk proporsi, beda dua proporsi, dan uji gabung proporsi; beda dua rerata serta uji varian dua sampel menjadi milik Buku 16. Metode tak berdistribusi baku menjadi milik rumpun 07, regresi berpasangan menjadi milik rumpun 05.",
     "makna nilai p, signifikansi statistis versus kepentingan praktis, pengujian ganda, dan peta pemilihan uji. Pembangunan konsep uji menjadi milik Buku 14–15, teori probabilitas di baliknya menjadi milik cabang Probabilitas."
    ]

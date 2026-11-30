@@ -762,13 +762,34 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "menyusun laporan investigasi singkat",
+      [
+       "kerangka laporan",
+       "contoh laporan satu halaman",
+       "memeriksa kejelasan bahasa",
+       "menyimpulkan isi laporan",
+       "mencatat bahan bukti",
+       "memeriksa rencana data"
+      ]
+     ],
+     [
+      "etika data dan keterbukaan cara",
+      [
+       "izin dan kerahasiaan",
+       "contoh pelanggaran kecil",
+       "memeriksa keterbukaan cara",
+       "menyimpulkan aturan pakai",
+       "mencatat batas izin"
+      ]
      ]
     ]
    ],
    "batas": [
     "pengantar data — populasi dan sampel, jenis variabel, penyajian tabel serta diagram — tanpa analisis inferensial. Ukuran pemusatan dan penyebaran menjadi milik Buku 02, penalaran serta kesimpulan menjadi milik Buku 04, teori peluang dasar menjadi milik cabang Probabilitas.",
     "ukuran pemusatan (mean, median, modus), kuartil, dan penyebaran (rentang, variasi, simpangan baku) beserta cara membacanya. Pendugaan parameter populasi menjadi milik rumpun 03, teori variabel acak penyusunnya menjadi milik cabang Probabilitas.",
-    "eksplorasi dan visualisasi data — histogram, boxplot, diagram sebar, deteksi pencilan — sebagai tahap sebelum pengujian. Penyajian dasar menjadi milik Buku 01–02, seluruh metode pengujian dan model menjadi milik rumpun 04 dan 05, grafis berbasis pemrograman menjadi milik cabang Ilmu Komputer.",
+    "eksplorasi dan visualisasi data — histogram, boxplot, diagram sebar, deteksi pencilan — sebagai tahap sebelum pengujian. Penyajian dasar menjadi milik Buku 01–02, seluruh metode pengujian dan model menjadi milik rumpun 04 dan 05, grafis berbasis pemrograman menjadi milik bidang Ilmu Komputer.",
     "siklus investigasi statistika sebagai kerangka berpikir — dari pertanyaan hingga kesimpulan, termasuk cara mengumpulkan dan membaca data. Perancangan eksperimen formal menjadi milik Buku 24, teknik pendugaan serta pengujian menjadi milik rumpun 03 dan 04."
    ]
   }

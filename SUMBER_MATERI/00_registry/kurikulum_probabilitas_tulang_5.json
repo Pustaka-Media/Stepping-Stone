@@ -7,7 +7,7 @@
   "05. Proses Stokastik Diskret": {
    "buku": [
     "Proses Stokastik dan Rantai Markov: Pengantar",
-    "Rantai Markov: Klasifikasi Keadaan dan Distribusi Stasioner",
+    "Rantai Markov: Klasifikasi Keadaan dan Sebaran Stasioner",
     "Random Walk Diskret dan Masalah Penghancuran",
     "Proses Poisson dan Proses Perpanjangan",
     "Proses Percabangan dan Konvergensi Kepunahan"
@@ -265,7 +265,7 @@
       ]
      ],
      [
-      "distribusi stasioner",
+      "sebaran stasioner",
       [
        "menyelesaikan sistem keseimbangan",
        "contoh kasus",
@@ -276,7 +276,7 @@
       ]
      ],
      [
-      "menghitung distribusi stasioner",
+      "menghitung sebaran stasioner",
       [
        "contoh kasus",
        "memeriksa hasil",
@@ -951,12 +951,23 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "percabangan dengan dua jenis individu",
+      [
+       "dua jenis individu",
+       "contoh matriks harapan keturunan",
+       "memeriksa ambang kepunahan",
+       "menyimpulkan pengaruh jenis",
+       "mencatat akar ambang",
+       "memeriksa peluang punah"
+      ]
      ]
     ]
    ],
    "batas": [
     "definisi proses stokastik dan rantai Markov diskrit — ruang keadaan, matriks transisi, persamaan Chapman-Kolmogorov. Klasifikasi dan stasioner menjadi milik Buku 24, proses waktu kontinu menjadi milik Buku 30–31, teori matriks sebagai struktur menjadi milik cabang Aljabar.",
-    "klasifikasi keadaan rantai Markov — terminal dan transient, probabilitas penyerapan, distribusi stasioner, serta kebalikan waktu. Pengantar dasar menjadi milik Buku 23, random walk menjadi milik Buku 25, proses stasioner umum menjadi milik Buku 33.",
+    "klasifikasi keadaan rantai Markov — terminal dan transient, probabilitas penyerapan, sebaran stasioner, serta kebalikan waktu. Pengantar dasar menjadi milik Buku 23, random walk menjadi milik Buku 25, proses stasioner umum menjadi milik Buku 33.",
     "random walk diskret, masalah penghancuran, dan waktu serapan. Rantai Markov umum menjadi milik Buku 23–24, fungsi pembangkit sebagai alatnya menjadi milik Buku 16, proses percabangan menjadi milik Buku 27.",
     "proses Poisson dan proses pembaharuan tingkat pengantar. Proses Poisson kompaun menjadi milik Buku 32, laju kelahiran-mati menjadi milik Buku 31, teori antrean lanjutan menjadi milik cabang Matematika Terapan.",
     "proses percabangan — momen rantai, probabilitas kepunahan, dan hasil konvergensi. Rantai Markov menjadi milik Buku 23–24, fungsi pembangkit sebagai alatnya menjadi milik Buku 16, aplikasi kependudukan lanjut dirujuk ke cabang Matematika Terapan."

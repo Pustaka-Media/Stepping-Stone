@@ -6,11 +6,11 @@
  "rumpun": {
   "02. Variabel Acak Diskrit": {
    "buku": [
-    "Variabel Acak Diskrit: Distribusi, Harapan, dan Varian",
+    "Variabel Acak Diskrit: Sebaran, Harapan, dan Varian",
     "Dua Variabel Acak Diskrit: Bersama, Marjinal, dan Ketergantungan",
     "Peluang dan Harapan Bersyarat pada Variabel Acak Diskrit",
-    "Distribusi Diskrit Klasik: Bernoulli, Binomial, Poisson, dan Geometrik",
-    "Distribusi Diskrit Lanjutan: Hipergeometrik, Multinomial, dan Negatif Binomial"
+    "Sebaran Diskrit Klasik: Bernoulli, Binomial, Poisson, dan Geometrik",
+    "Sebaran Diskrit Lanjutan: Hipergeometrik, Multinomial, dan Negatif Binomial"
    ],
    "tulang": [
     [
@@ -36,7 +36,7 @@
       ]
      ],
      [
-      "fungsi distribusi kumulatif diskrit",
+      "fungsi sebaran kumulatif diskrit",
       [
        "bentuk tangga",
        "contoh kasus",
@@ -224,7 +224,7 @@
       ]
      ],
      [
-      "distribusi marjinal",
+      "sebaran marjinal",
       [
        "menjumlah baris dan kolom",
        "contoh kasus",
@@ -234,7 +234,7 @@
       ]
      ],
      [
-      "distribusi bersyarat dari tabel",
+      "sebaran bersyarat dari tabel",
       [
        "membagi dengan marjinal",
        "contoh kasus",
@@ -579,18 +579,18 @@
     ],
     [
      [
-      "gagasan keluarga distribusi klasik",
+      "gagasan keluarga sebaran klasik",
       [
        "model ulangan dan kejadian langka",
        "contoh kasus",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan memilih distribusi",
+       "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
      ],
      [
-      "distribusi Bernoulli",
+      "sebaran Bernoulli",
       [
        "satu percobaan dua hasil",
        "contoh kasus",
@@ -606,17 +606,17 @@
        "memeriksa hasil",
        "menyimpulkan",
        "mencatat hasil",
-       "latihan memilih distribusi"
+       "latihan memilih sebaran"
       ]
      ],
      [
-      "distribusi binomial",
+      "sebaran binomial",
       [
        "banyak percobaan bebas",
        "contoh kasus",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan memilih distribusi",
+       "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
      ],
@@ -637,17 +637,17 @@
        "memeriksa hasil",
        "menyimpulkan",
        "mencatat hasil",
-       "latihan memilih distribusi"
+       "latihan memilih sebaran"
       ]
      ],
      [
-      "distribusi Poisson",
+      "sebaran Poisson",
       [
        "kejadian langka per selang",
        "contoh kasus",
        "memeriksa hasil",
        "menyimpulkan",
-       "latihan memilih distribusi",
+       "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
      ],
@@ -662,7 +662,7 @@
       ]
      ],
      [
-      "distribusi geometrik",
+      "sebaran geometrik",
       [
        "menunggu keberhasilan pertama",
        "contoh kasus",
@@ -678,7 +678,7 @@
        "memeriksa hasil",
        "menyimpulkan",
        "mencatat hasil",
-       "latihan memilih distribusi",
+       "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
      ],
@@ -693,7 +693,7 @@
       ]
      ],
      [
-      "kesalahan umum distribusi klasik",
+      "kesalahan umum sebaran klasik",
       [
        "salah memasang parameter",
        "memakai binomial saat pengambilan tanpa pengembalian",
@@ -709,7 +709,7 @@
        "soal uji mutu",
        "soal campuran",
        "pembahasan",
-       "latihan memilih distribusi",
+       "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
      ],
@@ -727,7 +727,7 @@
       "soal cerita cacat produk per hari",
       [
        "membaca data",
-       "memilih distribusi",
+       "memilih sebaran",
        "menghitung",
        "menyimpulkan",
        "mencatat hasil"
@@ -740,17 +740,17 @@
        "memeriksa kewajaran",
        "menyimpulkan",
        "mencatat hasil",
-       "latihan memilih distribusi",
+       "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
      ],
      [
-      "tabel perbandingan empat distribusi",
+      "tabel perbandingan empat sebaran",
       [
-       "kolom distribusi",
+       "kolom sebaran",
        "kolom parameter dan penggunaan",
        "contoh pengisian",
-       "memeriksa pemilihan distribusi",
+       "memeriksa pemilihan sebaran",
        "memeriksa parameternya"
       ]
      ],
@@ -767,7 +767,7 @@
     ],
     [
      [
-      "gagasan distribusi diskrit lanjutan",
+      "gagasan sebaran diskrit lanjutan",
       [
        "pengambilan tanpa pengembalian dan hasil berkategori",
        "contoh kasus",
@@ -778,7 +778,7 @@
       ]
      ],
      [
-      "distribusi hipergeometrik",
+      "sebaran hipergeometrik",
       [
        "contoh pengambilan dari populasi kecil",
        "memeriksa hasil",
@@ -809,7 +809,7 @@
       ]
      ],
      [
-      "distribusi multinomial",
+      "sebaran multinomial",
       [
        "banyak kategori hasil",
        "contoh kasus",
@@ -829,7 +829,7 @@
       ]
      ],
      [
-      "distribusi binomial negatif",
+      "sebaran binomial negatif",
       [
        "menunggu sejumlah keberhasilan",
        "contoh kasus",
@@ -873,7 +873,7 @@
      [
       "tabel keluarga lanjutan",
       [
-       "kolom distribusi",
+       "kolom sebaran",
        "kolom parameter dan syarat",
        "contoh pengisian",
        "memeriksa hasil",
@@ -933,7 +933,7 @@
       ]
      ],
      [
-      "distribusi lanjutan dan perencanaan",
+      "sebaran lanjutan dan perencanaan",
       [
        "contoh kasus",
        "memeriksa hasil",
@@ -951,15 +951,26 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "menaksir parameter keluarga lanjutan",
+      [
+       "momen sebagai bahan taksiran",
+       "contoh taksiran hipergeometrik",
+       "memeriksa kecocokan taksiran",
+       "menyimpulkan parameter terpilih",
+       "mencatat nilai taksiran",
+       "memeriksa parameter"
+      ]
      ]
     ]
    ],
    "batas": [
-    "definisi variabel acak diskrit — fungsi massa, fungsi distribusi kumulatif, harapan, varian, dan momen dasar — pada satu peubah. Dua peubah menjadi milik Buku 08, bersyarat menjadi milik Buku 09, keluarga distribusi khusus menjadi milik Buku 10–11.",
-    "dua peubah diskrit — distribusi bersama, marjinal, kovariansi, dan korelasi sebagai teori. Peluang serta harapan bersyarat menjadi milik Buku 09, korelasi pada data menjadi milik cabang Statistika Buku 22, distribusi normal multivariat menjadi milik Buku 13.",
-    "distribusi bersyarat peubah, harapan bersyarat, dan hukum total harapan-varian pada konteks diskrit. Definisi dasar menjadi milik Buku 07–08, versi kontinu menjadi milik Buku 13, pendugaan berbasis harapan bersyarat menjadi milik cabang Statistika.",
-    "distribusi Bernoulli, binomial, Poisson, dan geometrik beserta sifat serta momennya. Distribusi lanjutan menjadi milik Buku 11, batas Poisson sebagai teorema menjadi milik Buku 21, pemakaian sebagai alat inferensi menjadi milik cabang Statistika Buku 07.",
-    "hipergeometrik, multinomial, dan negatif binomial beserta sifatnya. Distribusi klasik menjadi milik Buku 10, pemakaian inferensial menjadi milik cabang Statistika Buku 07, dasar peluangnya menjadi milik rumpun 01."
+    "definisi variabel acak diskrit — fungsi massa, fungsi sebaran kumulatif, harapan, varian, dan momen dasar — pada satu peubah. Dua peubah menjadi milik Buku 08, bersyarat menjadi milik Buku 09, keluarga sebaran khusus menjadi milik Buku 10–11.",
+    "dua peubah diskrit — sebaran bersama, marjinal, kovariansi, dan korelasi sebagai teori. Peluang serta harapan bersyarat menjadi milik Buku 09, korelasi pada data menjadi milik cabang Statistika Buku 22, sebaran normal multivariat menjadi milik Buku 13.",
+    "sebaran bersyarat peubah, harapan bersyarat, dan hukum total harapan-varian pada konteks diskrit. Definisi dasar menjadi milik Buku 07–08, versi kontinu menjadi milik Buku 13, pendugaan berbasis harapan bersyarat menjadi milik cabang Statistika.",
+    "sebaran Bernoulli, binomial, Poisson, dan geometrik beserta sifat serta momennya. Sebaran lanjutan menjadi milik Buku 11, batas Poisson sebagai teorema menjadi milik Buku 21, pemakaian sebagai alat inferensi menjadi milik cabang Statistika Buku 07.",
+    "hipergeometrik, multinomial, dan negatif binomial beserta sifatnya. Sebaran klasik menjadi milik Buku 10, pemakaian inferensial menjadi milik cabang Statistika Buku 07, dasar peluangnya menjadi milik rumpun 01."
    ]
   }
  }

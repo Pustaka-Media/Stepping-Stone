@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 08</h2>
 
-<p><strong>Batas Cakupan:</strong> dua peubah diskrit — distribusi bersama, marjinal, kovariansi, dan korelasi sebagai teori. Peluang serta harapan bersyarat menjadi milik Buku 09, korelasi pada data menjadi milik cabang Statistika Buku 22, distribusi normal multivariat menjadi milik Buku 13.</p>
+<p><strong>Batas Cakupan:</strong> dua peubah diskrit — sebaran bersama, marjinal, kovariansi, dan korelasi sebagai teori. Peluang serta harapan bersyarat menjadi milik Buku 09, korelasi pada data menjadi milik cabang Statistika Buku 22, sebaran normal multivariat menjadi milik Buku 13.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan dua peubah diskrit</h2></summary>
@@ -74,9 +74,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 3: Distribusi marjinal</h2></summary>
+<summary><h2>Bab 3: Sebaran marjinal</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi marjinal. Subbab A-E menyusun dari menjumlah baris dan kolom sampai mencatat hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran marjinal. Subbab A-E menyusun dari menjumlah baris dan kolom sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menjumlah baris dan kolom</h3></summary>
@@ -106,9 +106,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 4: Distribusi bersyarat dari tabel</h2></summary>
+<summary><h2>Bab 4: Sebaran bersyarat dari tabel</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi bersyarat dari tabel. Subbab A-F menyusun dari membagi dengan marjinal sampai memeriksa marjinal.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran bersyarat dari tabel. Subbab A-F menyusun dari membagi dengan marjinal sampai memeriksa marjinal.</p>
 
 <details>
 <summary><h3>A. Membagi dengan marjinal</h3></summary>

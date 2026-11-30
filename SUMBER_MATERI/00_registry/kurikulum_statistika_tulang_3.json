@@ -762,13 +762,24 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "menyusun selang dari keluaran perangkat",
+      [
+       "membaca keluaran selang",
+       "contoh keluaran satu uji",
+       "memeriksa satuan dan arah",
+       "menyimpulkan selang yang dilaporkan",
+       "mencatat asumsi perangkat",
+       "memeriksa syarat"
+      ]
      ]
     ]
    ],
    "batas": [
     "pendugaan titik dengan metode momen dan maksimum likelihood untuk rerata, proporsi, dan varians. Kualitas serta sifat penduga menjadi milik Buku 11, selang kepercayaan menjadi milik Buku 12–13.",
     "sifat penduga — ketidakberpihakan, efisiensi, konsistensi, keberpihakan, dan galat rata-rata kuadrat. Metode pendugaan dasar menjadi milik Buku 10, keputusan berbasis pendugaan menjadi milik rumpun 04.",
-    "konsep selang kepercayaan, konstruksinya, dan interpretasi yang benar beserta salah-tafsirnya. Varian khusus proporsi, selisih, dan varians menjadi milik Buku 13, pendugaan titik menjadi milik Buku 10, dasar distribusinya menjadi milik Buku 05–09.",
+    "konsep selang kepercayaan, konstruksinya, dan interpretasi yang benar beserta salah-tafsirnya. Varian khusus proporsi, selisih, dan varians menjadi milik Buku 13, pendugaan titik menjadi milik Buku 10, dasar sebarannya menjadi milik Buku 05–09.",
     "selang kepercayaan untuk proporsi, selisih dua rerata, beda dua proporsi, dan varians. Konsep umum serta interpretasi menjadi milik Buku 12, pengujian hipotesis yang berpasangan menjadi milik rumpun 04."
    ]
   }

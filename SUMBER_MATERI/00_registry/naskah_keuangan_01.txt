@@ -113,3 +113,5 @@ BAB=soal cerita kenaikan harga | membaca data harga ~ menghitung ~ menyimpulkan 
 BAB=menaksir dampak inflasi | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=gabungan inflasi dan nilai waktu | membaca soal ~ menyesuaikan ~ menghitung ~ memeriksa
 BAB=kajian kasus target dana pensiun | membaca target ~ menyesuaikan inflasi ~ menghitung ~ menyimpulkan
+BAB=bunga kena pajak dan hasil bersih | pajak atas bunga ~ contoh potongan pajak ~ memeriksa hasil bersih ~ menyimpulkan tingkat setelah pajak ~ mencatat tarif pajak
+BAB=menyusun indeks harga sendiri | keranjang barang ~ contoh dua tahun ~ memeriksa bobot keranjang ~ menyimpulkan indeks ~ mencatat perubahan indeks

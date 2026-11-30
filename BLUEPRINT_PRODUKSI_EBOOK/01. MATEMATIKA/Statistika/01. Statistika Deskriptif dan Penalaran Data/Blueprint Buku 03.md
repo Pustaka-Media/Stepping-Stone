@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 03</h2>
 
-<p><strong>Batas Cakupan:</strong> eksplorasi dan visualisasi data — histogram, boxplot, diagram sebar, deteksi pencilan — sebagai tahap sebelum pengujian. Penyajian dasar menjadi milik Buku 01–02, seluruh metode pengujian dan model menjadi milik rumpun 04 dan 05, grafis berbasis pemrograman menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Batas Cakupan:</strong> eksplorasi dan visualisasi data — histogram, boxplot, diagram sebar, deteksi pencilan — sebagai tahap sebelum pengujian. Penyajian dasar menjadi milik Buku 01–02, seluruh metode pengujian dan model menjadi milik rumpun 04 dan 05, grafis berbasis pemrograman menjadi milik bidang Ilmu Komputer.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan eksplorasi data</h2></summary>

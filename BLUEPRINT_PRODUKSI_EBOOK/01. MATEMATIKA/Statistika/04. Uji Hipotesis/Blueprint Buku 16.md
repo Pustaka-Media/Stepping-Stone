@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 16</h2>
 
-<p><strong>Batas Cakupan:</strong> uji Z, t, dan khi-kuadrat untuk rerata serta varians — satu sampel, dua sampel termasuk beda dua rerata, satu sisi dan dua sisi. Konsep uji umum menjadi milik Buku 14, asal distribusi uji menjadi milik Buku 09, uji proporsi serta beda dua proporsi menjadi milik Buku 17.</p>
+<p><strong>Batas Cakupan:</strong> uji Z, t, dan khi-kuadrat untuk rerata serta varians — satu sampel, dua sampel termasuk beda dua rerata, satu sisi dan dua sisi. Konsep uji umum menjadi milik Buku 14, asal sebaran uji menjadi milik Buku 09, uji proporsi serta beda dua proporsi menjadi milik Buku 17.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan uji rata-rata</h2></summary>

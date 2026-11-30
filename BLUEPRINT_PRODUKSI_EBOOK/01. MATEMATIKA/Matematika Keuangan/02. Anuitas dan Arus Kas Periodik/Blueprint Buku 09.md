@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Kepekaan persamaan nilai pada satu arus</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: kepekaan persamaan nilai pada satu arus. Subbab A-F menyusun dari mengganti satu arus sampai memeriksa titik fokus.</p>
+
+<details>
+<summary><h3>A. Mengganti satu arus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh selisih satu pembayaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa nilai sekarang baru</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan kepekaan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat selisih nilai</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa titik fokus</h3></summary>
+
+</details>
+
+</details>

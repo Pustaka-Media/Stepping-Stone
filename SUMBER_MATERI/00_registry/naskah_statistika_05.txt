@@ -113,3 +113,4 @@ BAB=soal cerita pertumbuhan hasil panen | membaca data ~ memilih bentuk ~ menghi
 BAB=menaksir nilai jenuh | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=model nonlinier dan ramalan | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus kurva serapan pupuk | membaca data ~ mencocokkan ~ menyimpulkan ~ menyusun laporan
+BAB=menimbang bentuk model lewat sisa | pola sisa melengkung ~ contoh sisa dua model ~ memeriksa pola sisa ~ menyimpulkan bentuk terpilih ~ mencatat sisa terbesar

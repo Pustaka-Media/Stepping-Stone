@@ -91,3 +91,4 @@ BAB=soal cerita pengendalian pengisian botol | membaca data ~ membuat peta ~ men
 BAB=menaksir kemampuan proses | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=mutu dan biaya pemeriksaan | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus peta kendali lini pengemasan | membaca data ~ menganalisis ~ menyimpulkan ~ menyusun laporan
+BAB=peta kendali jumlah kumulatif | gagasan jumlah kumulatif ~ contoh sinyal geseran kecil ~ memeriksa ambang sinyal ~ menyimpulkan pemakaian peta kumulatif ~ mencatat panjang deret

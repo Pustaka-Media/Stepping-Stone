@@ -951,12 +951,23 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "Bayes untuk beda dua proporsi",
+      [
+       "beda dua proporsi",
+       "contoh posterior beda",
+       "memeriksa selang beda",
+       "menyimpulkan perbandingan",
+       "mencatat ringkasan beda",
+       "memeriksa posterior"
+      ]
      ]
     ]
    ],
    "batas": [
     "tabel kontingensi dan uji khi-kuadrat untuk kebebasan, ketepatan, serta asosiasi. Regresi respon biner menjadi milik Buku 29, dasar probabilitas tabelnya menjadi milik cabang Probabilitas, data kuantitatif-terus menjadi milik rumpun 05.",
-    "regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik cabang Ilmu Komputer.",
+    "regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik bidang Ilmu Komputer.",
     "metode nonparametrik — uji tanda, Wilcoxon, Mann-Whitney, Kruskal-Wallis — untuk data berperingkat atau berukuran kecil. Asumsi parametrik yang dilonggarkan menjadi milik rumpun 04, teknik pengambilan ulang sampel menjadi milik Buku 31.",
     "bootstrap dan uji permutasi — ide, prosedur, serta perkiraan galatnya. Teori peluang ulangnya menjadi milik cabang Probabilitas, pemakaian uji parametrik menjadi milik rumpun 04, komputasi perulangannya menjadi milik Buku 36.",
     "inferensi Bayes tingkat pengantar — pembaruan prior menjadi posterior pada kasus proporsi dan rata-rata, ringkasan posterior, selang kredibel, prediksi Bayes, dan keputusan berbasis posterior. Aturan peluang Bayes, sifat prior, serta penurunan posterior menjadi milik cabang Probabilitas Buku 05, pendugaan klasik menjadi milik Buku 10–13."

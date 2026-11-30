@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Peta kendali jumlah kumulatif</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: peta kendali jumlah kumulatif. Subbab A-F menyusun dari gagasan jumlah kumulatif sampai memeriksa batas.</p>
+
+<details>
+<summary><h3>A. Gagasan jumlah kumulatif</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh sinyal geseran kecil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa ambang sinyal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan pemakaian peta kumulatif</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat panjang deret</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa batas</h3></summary>
+
+</details>
+
+</details>

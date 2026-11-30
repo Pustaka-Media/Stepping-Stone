@@ -1,13 +1,13 @@
-<h1>Aproksimasi Distribusi: Pemakaian Teorema Batas</h1>
+<h1>Aproksimasi Sebaran: Pemakaian Teorema Batas</h1>
 
 <h2>Daftar Bab Buku 06</h2>
 
-<p><strong>Batas Cakupan:</strong> aproksimasi distribusi sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.</p>
+<p><strong>Batas Cakupan:</strong> aproksimasi sebaran sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan aproksimasi distribusi</h2></summary>
+<summary><h2>Bab 1: Gagasan aproksimasi sebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: gagasan aproksimasi distribusi. Subbab A-F menyusun dari alasan bentuk rumit didekati bentuk baku sampai memeriksa ketepatan.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan aproksimasi sebaran. Subbab A-F menyusun dari alasan bentuk rumit didekati bentuk baku sampai memeriksa ketepatan.</p>
 
 <details>
 <summary><h3>A. Alasan bentuk rumit didekati bentuk baku</h3></summary>

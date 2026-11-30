@@ -1,13 +1,13 @@
-<h1>Distribusi Diskrit Lanjutan: Hipergeometrik, Multinomial, dan Negatif Binomial</h1>
+<h1>Sebaran Diskrit Lanjutan: Hipergeometrik, Multinomial, dan Negatif Binomial</h1>
 
 <h2>Daftar Bab Buku 11</h2>
 
-<p><strong>Batas Cakupan:</strong> hipergeometrik, multinomial, dan negatif binomial beserta sifatnya. Distribusi klasik menjadi milik Buku 10, pemakaian inferensial menjadi milik cabang Statistika Buku 07, dasar peluangnya menjadi milik rumpun 01.</p>
+<p><strong>Batas Cakupan:</strong> hipergeometrik, multinomial, dan negatif binomial beserta sifatnya. Sebaran klasik menjadi milik Buku 10, pemakaian inferensial menjadi milik cabang Statistika Buku 07, dasar peluangnya menjadi milik rumpun 01.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan distribusi diskrit lanjutan</h2></summary>
+<summary><h2>Bab 1: Gagasan sebaran diskrit lanjutan</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: gagasan distribusi diskrit lanjutan. Subbab A-F menyusun dari pengambilan tanpa pengembalian dan hasil berkategori sampai memeriksa parameter.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan sebaran diskrit lanjutan. Subbab A-F menyusun dari pengambilan tanpa pengembalian dan hasil berkategori sampai memeriksa parameter.</p>
 
 <details>
 <summary><h3>A. Pengambilan tanpa pengembalian dan hasil berkategori</h3></summary>
@@ -42,9 +42,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 2: Distribusi hipergeometrik</h2></summary>
+<summary><h2>Bab 2: Sebaran hipergeometrik</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi hipergeometrik. Subbab A-E menyusun dari contoh pengambilan dari populasi kecil sampai memeriksa parameter.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran hipergeometrik. Subbab A-E menyusun dari contoh pengambilan dari populasi kecil sampai memeriksa parameter.</p>
 
 <details>
 <summary><h3>A. Contoh pengambilan dari populasi kecil</h3></summary>
@@ -143,9 +143,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 5: Distribusi multinomial</h2></summary>
+<summary><h2>Bab 5: Sebaran multinomial</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi multinomial. Subbab A-E menyusun dari banyak kategori hasil sampai memeriksa parameter.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran multinomial. Subbab A-E menyusun dari banyak kategori hasil sampai memeriksa parameter.</p>
 
 <details>
 <summary><h3>A. Banyak kategori hasil</h3></summary>
@@ -207,9 +207,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 7: Distribusi binomial negatif</h2></summary>
+<summary><h2>Bab 7: Sebaran binomial negatif</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi binomial negatif. Subbab A-F menyusun dari menunggu sejumlah keberhasilan sampai memeriksa parameter.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran binomial negatif. Subbab A-F menyusun dari menunggu sejumlah keberhasilan sampai memeriksa parameter.</p>
 
 <details>
 <summary><h3>A. Menunggu sejumlah keberhasilan</h3></summary>
@@ -347,10 +347,10 @@
 <details>
 <summary><h2>Bab 11: Tabel keluarga lanjutan</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: tabel keluarga lanjutan. Subbab A-E menyusun dari kolom distribusi sampai memeriksa parameter.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel keluarga lanjutan. Subbab A-E menyusun dari kolom sebaran sampai memeriksa parameter.</p>
 
 <details>
-<summary><h3>A. Kolom distribusi</h3></summary>
+<summary><h3>A. Kolom sebaran</h3></summary>
 
 </details>
 
@@ -547,9 +547,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 17: Distribusi lanjutan dan perencanaan</h2></summary>
+<summary><h2>Bab 17: Sebaran lanjutan dan perencanaan</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi lanjutan dan perencanaan. Subbab A-E menyusun dari contoh kasus sampai memeriksa parameter.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran lanjutan dan perencanaan. Subbab A-E menyusun dari contoh kasus sampai memeriksa parameter.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -605,6 +605,43 @@
 
 <details>
 <summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Menaksir parameter keluarga lanjutan</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: menaksir parameter keluarga lanjutan. Subbab A-F menyusun dari momen sebagai bahan taksiran sampai memeriksa parameter.</p>
+
+<details>
+<summary><h3>A. Momen sebagai bahan taksiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh taksiran hipergeometrik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa kecocokan taksiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan parameter terpilih</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat nilai taksiran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa parameter</h3></summary>
 
 </details>
 

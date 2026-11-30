@@ -49,7 +49,7 @@ BAB=sifat penduga dan rancangan | contoh kasus ~ memeriksa hasil ~ menyimpulkan 
 BAB=kajian kasus memilih penduga cacat produk | membaca data ~ membandingkan ~ menyimpulkan ~ menyusun laporan
 
 BUKU=Selang Kepercayaan: Konsep, Konstruksi, dan Interpretasi
-BATAS=konsep selang kepercayaan, konstruksinya, dan interpretasi yang benar beserta salah-tafsirnya. Varian khusus proporsi, selisih, dan varians menjadi milik Buku 13, pendugaan titik menjadi milik Buku 10, dasar distribusinya menjadi milik Buku 05–09.
+BATAS=konsep selang kepercayaan, konstruksinya, dan interpretasi yang benar beserta salah-tafsirnya. Varian khusus proporsi, selisih, dan varians menjadi milik Buku 13, pendugaan titik menjadi milik Buku 10, dasar sebarannya menjadi milik Buku 05–09.
 TPL=latihan menyusun selang ~ memeriksa taraf ~ mencatat hasil
 BAB=gagasan selang kepercayaan | rentang nilai yang masuk akal ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=tafsiran taraf kepercayaan | arti jangka panjang ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -91,3 +91,4 @@ BAB=soal cerita perbandingan dua kelas | membaca data ~ menyusun selang ~ menafs
 BAB=menaksir selisih nyata | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=selang dan keputusan anggaran | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus selang beda dua mesin | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=menyusun selang dari keluaran perangkat | membaca keluaran selang ~ contoh keluaran satu uji ~ memeriksa satuan dan arah ~ menyimpulkan selang yang dilaporkan ~ mencatat asumsi perangkat

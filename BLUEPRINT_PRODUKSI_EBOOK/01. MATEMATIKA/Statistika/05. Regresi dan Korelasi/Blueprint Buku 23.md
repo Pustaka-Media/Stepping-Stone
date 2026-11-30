@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Menimbang bentuk model lewat sisa</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: menimbang bentuk model lewat sisa. Subbab A-F menyusun dari pola sisa melengkung sampai memeriksa sisaan.</p>
+
+<details>
+<summary><h3>A. Pola sisa melengkung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh sisa dua model</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa pola sisa</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan bentuk terpilih</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat sisa terbesar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa sisaan</h3></summary>
+
+</details>
+
+</details>

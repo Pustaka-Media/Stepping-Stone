@@ -4,8 +4,8 @@ CABANG=Statistika
 
 RUMPUN=02. Distribusi dan Sebaran Sampel
 
-BUKU=Sebaran Sampel dan Distribusi Penarikan Contoh
-BATAS=konsep distribusi penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi distribusi menjadi milik Buku 06.
+BUKU=Sebaran Sampel dan Sebaran Turunan Penarikan Contoh
+BATAS=konsep sebaran penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi sebaran menjadi milik Buku 06.
 TPL=latihan menurunkan sebaran contoh ~ memeriksa galat baku ~ mencatat hasil
 BAB=gagasan sebaran sampel | statistik berubah antar contoh ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=statistik sebagai peubah acak | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
@@ -26,10 +26,10 @@ BAB=menaksir ketelitian penarikan | contoh pembanding ~ memeriksa kewajaran ~ me
 BAB=sebaran sampel dan rancangan survei | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus pengendalian mutu contoh barang | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
-BUKU=Aproksimasi Distribusi: Pemakaian Teorema Batas
-BATAS=aproksimasi distribusi sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.
+BUKU=Aproksimasi Sebaran: Pemakaian Teorema Batas
+BATAS=aproksimasi sebaran sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.
 TPL=latihan menghampiri sebaran ~ memeriksa ketepatan ~ mencatat hasil
-BAB=gagasan aproksimasi distribusi | alasan bentuk rumit didekati bentuk baku ~ syarat bentuk baku yang dipakai ~ contoh hampiran peluang ekor ~ memeriksa ketepatan hampiran ~ menyimpulkan batas keberlakuan
+BAB=gagasan aproksimasi sebaran | alasan bentuk rumit didekati bentuk baku ~ syarat bentuk baku yang dipakai ~ contoh hampiran peluang ekor ~ memeriksa ketepatan hampiran ~ menyimpulkan batas keberlakuan
 BAB=teorema batas pusat sebagai alat | pernyataan teorema batas pusat ~ syarat ukuran contoh ~ contoh bentuk baku rata-rata contoh ~ memeriksa galat baku rata-rata ~ menyimpulkan syarat pemakaian
 BAB=menghampiri sebaran rata-rata contoh | bentuk baku rata-rata contoh ~ contoh hitung peluang rata-rata ~ memeriksa ketepatan hampiran ~ menyimpulkan selang keberlakuan ~ mencatat nilai z rata-rata
 BAB=menghampiri sebaran jumlah | bentuk baku jumlah peubah ~ contoh hitung peluang jumlah ~ memeriksa ketepatan hampiran jumlah ~ menyimpulkan syarat jumlah peubah ~ mencatat nilai z jumlah
@@ -48,8 +48,8 @@ BAB=menaksir galat hampiran | contoh pembanding ~ memeriksa kewajaran ~ menyimpu
 BAB=aproksimasi dan rancangan contoh | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus peluang antrean melebihi kapasitas | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
-BUKU=Distribusi Diskrit sebagai Alat Inferensi
-BATAS=distribusi diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.
+BUKU=Sebaran Diskrit sebagai Alat Inferensi
+BATAS=sebaran diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.
 TPL=latihan memilih sebaran ~ memeriksa parameternya ~ mencatat hasil
 BAB=gagasan sebaran diskrit sebagai alat | model data cacah dan kejadian langka ~ contoh data cacah nyata ~ memeriksa hasil ~ menyimpulkan
 BAB=sebaran binomial untuk cacah keberhasilan | cacah keberhasilan dalam n percobaan ~ contoh hitung cacat per lot ~ memeriksa hasil ~ menyimpulkan
@@ -70,8 +70,8 @@ BAB=menaksir peluang kejadian langka | contoh banding peluang langka ~ memeriksa
 BAB=sebaran diskrit dan keputusan mutu | contoh keputusan mutu cacat ~ memeriksa dasar keputusan mutu ~ menyimpulkan keputusan mutu ~ mencatat hasil
 BAB=kajian kasus cacah klaim harian | membaca data ~ menghitung ~ menyimpulkan ~ menyusun laporan
 
-BUKU=Distribusi Kontinu sebagai Alat Inferensi
-BATAS=distribusi kontinu — normal, eksponensial, gamma, dan beta — beserta sifat serta pemakaiannya pada data. Kalkulus penyusun densitas menjadi milik cabang Calculus, teori densitas umum menjadi milik cabang Probabilitas, distribusi uji sampel menjadi milik Buku 09.
+BUKU=Sebaran Kontinu sebagai Alat Inferensi
+BATAS=sebaran kontinu — normal, eksponensial, gamma, dan beta — beserta sifat serta pemakaiannya pada data. Kalkulus penyusun densitas menjadi milik cabang Calculus, teori densitas umum menjadi milik cabang Probabilitas, sebaran uji sampel menjadi milik Buku 09.
 TPL=latihan memakai tabel sebaran ~ memeriksa parameternya ~ mencatat nilai tabel
 BAB=gagasan sebaran kontinu sebagai alat | model data ukur ~ contoh data ukur ~ memeriksa luas daerah ~ menyimpulkan bentuk sebaran
 BAB=sebaran normal dan baku | bentuk lonceng dan parameternya ~ contoh data ukur normal ~ memeriksa luas daerah normal ~ menyimpulkan bentuk sebaran normal ~ mencatat nilai tabel z
@@ -92,8 +92,8 @@ BAB=menaksir peluang melewati batas | contoh dua lengkung ~ memeriksa kewajaran 
 BAB=sebaran kontinu dan batas mutu | contoh data ukur ~ memeriksa luas daerah ~ menyimpulkan bentuk sebaran ~ mencatat nilai tabel
 BAB=kajian kasus ketepatan pengisian botol | membaca data ~ menghitung ~ menyimpulkan bentuk sebaran ~ menyusun laporan
 
-BUKU=Distribusi Uji: t, Khi-Kuadrat, dan F
-BATAS=distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25.
+BUKU=Sebaran Uji: t, Khi-Kuadrat, dan F
+BATAS=sebaran t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25.
 TPL=latihan membaca tabel ~ memeriksa derajat kebebasan ~ mencatat hasil
 BAB=gagasan sebaran uji | sebaran yang lahir dari contoh ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
 BAB=asal sebaran t | nisbah normal dan akar khi-kuadrat ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -113,3 +113,4 @@ BAB=soal cerita memilih sebaran uji | membaca data ~ memilih sebaran ~ membaca t
 BAB=menaksir nilai kritis | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=sebaran uji dan ukuran contoh | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus pembacaan tabel untuk dua kasus | membaca data ~ memilih sebaran ~ menyimpulkan ~ menyusun laporan
+BAB=ketepatan hampiran nilai kritis | hampiran normal untuk t ~ contoh banding tabel dan hampiran ~ memeriksa selisih kritis ~ menyimpulkan batas hampiran ~ mencatat galat hampiran

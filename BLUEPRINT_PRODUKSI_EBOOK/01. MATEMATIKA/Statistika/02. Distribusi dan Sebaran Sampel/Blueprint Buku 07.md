@@ -1,8 +1,8 @@
-<h1>Distribusi Diskrit sebagai Alat Inferensi</h1>
+<h1>Sebaran Diskrit sebagai Alat Inferensi</h1>
 
 <h2>Daftar Bab Buku 07</h2>
 
-<p><strong>Batas Cakupan:</strong> distribusi diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.</p>
+<p><strong>Batas Cakupan:</strong> sebaran diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan sebaran diskrit sebagai alat</h2></summary>

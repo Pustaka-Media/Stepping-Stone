@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Bayes untuk beda dua proporsi</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: bayes untuk beda dua proporsi. Subbab A-F menyusun dari beda dua proporsi sampai memeriksa posterior.</p>
+
+<details>
+<summary><h3>A. Beda dua proporsi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh posterior beda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa selang beda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan perbandingan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat ringkasan beda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa posterior</h3></summary>
+
+</details>
+
+</details>

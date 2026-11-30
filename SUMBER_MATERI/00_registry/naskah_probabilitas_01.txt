@@ -135,3 +135,5 @@ BAB=soal cerita hasil tes positif | membaca data ~ menelusuri penalaran ~ menyim
 BAB=menaksir peluang yang menipu intuisi | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ mencatat hasil
 BAB=paradoks dan pengajaran peluang | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=kajian kasus salah tafsir berita peluang | membaca berita ~ menganalisis ~ menyimpulkan ~ menyusun laporan
+BAB=paradoks Simpson pada tabel gabungan | tabel dua kelompok ~ contoh arah yang berbalik ~ memeriksa bobot kelompok ~ menyimpulkan jebakan gabungan ~ mencatat arah tiap kelompok
+BAB=harapan bukan jaminan | harapan jangka panjang ~ contoh undian berhadiah ~ memeriksa harapan satu kali main ~ menyimpulkan batas tafsiran ~ mencatat nilai harapan

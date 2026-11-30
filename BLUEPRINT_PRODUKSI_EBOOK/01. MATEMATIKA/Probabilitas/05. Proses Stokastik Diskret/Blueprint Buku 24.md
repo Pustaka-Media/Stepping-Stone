@@ -1,8 +1,8 @@
-<h1>Rantai Markov: Klasifikasi Keadaan dan Distribusi Stasioner</h1>
+<h1>Rantai Markov: Klasifikasi Keadaan dan Sebaran Stasioner</h1>
 
 <h2>Daftar Bab Buku 24</h2>
 
-<p><strong>Batas Cakupan:</strong> klasifikasi keadaan rantai Markov — terminal dan transient, probabilitas penyerapan, distribusi stasioner, serta kebalikan waktu. Pengantar dasar menjadi milik Buku 23, random walk menjadi milik Buku 25, proses stasioner umum menjadi milik Buku 33.</p>
+<p><strong>Batas Cakupan:</strong> klasifikasi keadaan rantai Markov — terminal dan transient, probabilitas penyerapan, sebaran stasioner, serta kebalikan waktu. Pengantar dasar menjadi milik Buku 23, random walk menjadi milik Buku 25, proses stasioner umum menjadi milik Buku 33.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan klasifikasi keadaan</h2></summary>
@@ -207,9 +207,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 7: Distribusi stasioner</h2></summary>
+<summary><h2>Bab 7: Sebaran stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi stasioner. Subbab A-F menyusun dari menyelesaikan sistem keseimbangan sampai memeriksa stasioner.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran stasioner. Subbab A-F menyusun dari menyelesaikan sistem keseimbangan sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Menyelesaikan sistem keseimbangan</h3></summary>
@@ -244,9 +244,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 8: Menghitung distribusi stasioner</h2></summary>
+<summary><h2>Bab 8: Menghitung sebaran stasioner</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: menghitung distribusi stasioner. Subbab A-E menyusun dari contoh kasus sampai memeriksa stasioner.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung sebaran stasioner. Subbab A-E menyusun dari contoh kasus sampai memeriksa stasioner.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>

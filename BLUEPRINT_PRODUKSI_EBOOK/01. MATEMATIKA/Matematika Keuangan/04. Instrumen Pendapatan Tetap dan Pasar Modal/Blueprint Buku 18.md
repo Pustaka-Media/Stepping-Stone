@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Selisih jual-beli dan biaya konversi</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: selisih jual-beli dan biaya konversi. Subbab A-F menyusun dari kurs jual dan kurs beli sampai memeriksa biaya transaksi.</p>
+
+<details>
+<summary><h3>A. Kurs jual dan kurs beli</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh konversi dua arah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa biaya tersembunyi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan biaya transaksi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat selisih kurs</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa biaya transaksi</h3></summary>
+
+</details>
+
+</details>

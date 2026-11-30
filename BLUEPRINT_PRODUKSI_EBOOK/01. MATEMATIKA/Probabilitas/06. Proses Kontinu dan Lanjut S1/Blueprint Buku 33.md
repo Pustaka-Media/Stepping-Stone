@@ -1,4 +1,4 @@
-<h1>Proses Stasioner dan Ergodik: Pengantar</h1>
+<h1>Proses Stasioner: Autokorelasi dan Ergodik Tingkat Pengantar</h1>
 
 <h2>Daftar Bab Buku 33</h2>
 
@@ -605,6 +605,43 @@
 
 <details>
 <summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Derau putih dan penyaringan rata-rata</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: derau putih dan penyaringan rata-rata. Subbab A-F menyusun dari derau putih sampai memeriksa autokorelasi.</p>
+
+<details>
+<summary><h3>A. Derau putih</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh saringan rata-rata bergerak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa autokorelasi hasil saringan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan sifat derau</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat lebar saringan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa autokorelasi</h3></summary>
 
 </details>
 

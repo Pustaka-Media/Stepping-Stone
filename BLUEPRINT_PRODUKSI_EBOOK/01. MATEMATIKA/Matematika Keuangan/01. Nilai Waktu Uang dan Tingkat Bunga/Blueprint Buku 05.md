@@ -609,3 +609,72 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Bunga kena pajak dan hasil bersih</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: bunga kena pajak dan hasil bersih. Subbab A-F menyusun dari pajak atas bunga sampai memeriksa daya beli.</p>
+
+<details>
+<summary><h3>A. Pajak atas bunga</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh potongan pajak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil bersih</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan tingkat setelah pajak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat tarif pajak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa daya beli</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Menyusun indeks harga sendiri</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: menyusun indeks harga sendiri. Subbab A-E menyusun dari keranjang barang sampai mencatat perubahan indeks.</p>
+
+<details>
+<summary><h3>A. Keranjang barang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh dua tahun</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa bobot keranjang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan indeks</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat perubahan indeks</h3></summary>
+
+</details>
+
+</details>

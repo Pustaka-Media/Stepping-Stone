@@ -6,11 +6,11 @@
  "rumpun": {
   "02. Distribusi dan Sebaran Sampel": {
    "buku": [
-    "Sebaran Sampel dan Distribusi Penarikan Contoh",
-    "Aproksimasi Distribusi: Pemakaian Teorema Batas",
-    "Distribusi Diskrit sebagai Alat Inferensi",
-    "Distribusi Kontinu sebagai Alat Inferensi",
-    "Distribusi Uji: t, Khi-Kuadrat, dan F"
+    "Sebaran Sampel dan Sebaran Turunan Penarikan Contoh",
+    "Aproksimasi Sebaran: Pemakaian Teorema Batas",
+    "Sebaran Diskrit sebagai Alat Inferensi",
+    "Sebaran Kontinu sebagai Alat Inferensi",
+    "Sebaran Uji: t, Khi-Kuadrat, dan F"
    ],
    "tulang": [
     [
@@ -203,7 +203,7 @@
     ],
     [
      [
-      "gagasan aproksimasi distribusi",
+      "gagasan aproksimasi sebaran",
       [
        "alasan bentuk rumit didekati bentuk baku",
        "syarat bentuk baku yang dipakai",
@@ -951,15 +951,26 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "ketepatan hampiran nilai kritis",
+      [
+       "hampiran normal untuk t",
+       "contoh banding tabel dan hampiran",
+       "memeriksa selisih kritis",
+       "menyimpulkan batas hampiran",
+       "mencatat galat hampiran",
+       "memeriksa derajat kebebasan"
+      ]
      ]
     ]
    ],
    "batas": [
-    "konsep distribusi penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi distribusi menjadi milik Buku 06.",
-    "aproksimasi distribusi sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.",
-    "distribusi diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.",
-    "distribusi kontinu — normal, eksponensial, gamma, dan beta — beserta sifat serta pemakaiannya pada data. Kalkulus penyusun densitas menjadi milik cabang Calculus, teori densitas umum menjadi milik cabang Probabilitas, distribusi uji sampel menjadi milik Buku 09.",
-    "distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25."
+    "konsep sebaran penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi sebaran menjadi milik Buku 06.",
+    "aproksimasi sebaran sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.",
+    "sebaran diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.",
+    "sebaran kontinu — normal, eksponensial, gamma, dan beta — beserta sifat serta pemakaiannya pada data. Kalkulus penyusun densitas menjadi milik cabang Calculus, teori densitas umum menjadi milik cabang Probabilitas, sebaran uji sampel menjadi milik Buku 09.",
+    "sebaran t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pemakaian t dan F untuk rata-rata menjadi milik Buku 16, pemakaian khi-kuadrat untuk tabel menjadi milik Buku 28, pemakaian F untuk ANOVA menjadi milik Buku 25."
    ]
   }
  }

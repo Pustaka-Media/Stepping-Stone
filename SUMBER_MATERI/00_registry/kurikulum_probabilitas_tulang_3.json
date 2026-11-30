@@ -6,7 +6,7 @@
  "rumpun": {
   "03. Variabel Acak Kontinu dan Bersama": {
    "buku": [
-    "Variabel Acak Kontinu: Densitas, Distribusi, dan Sifatnya",
+    "Variabel Acak Kontinu: Densitas, Sebaran, dan Sifatnya",
     "Dua Variabel Acak Kontinu: Bersama, Bersyarat, dan Multivariat",
     "Statistik Urutan: Min, Maks, dan Sebarannya",
     "Transformasi Variabel Acak Kontinu",
@@ -46,7 +46,7 @@
       ]
      ],
      [
-      "fungsi distribusi kumulatif kontinu",
+      "fungsi sebaran kumulatif kontinu",
       [
        "contoh kasus",
        "memeriksa hasil",
@@ -951,14 +951,25 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "kumulan sebagai pelengkap momen",
+      [
+       "kumulan orde rendah",
+       "contoh kumulan sebaran normal",
+       "memeriksa sifat menambah",
+       "menyimpulkan pemakaian kumulan",
+       "mencatat nilai kumulan",
+       "memeriksa turunan di nol"
+      ]
      ]
     ]
    ],
    "batas": [
-    "variabel acak kontinu — densitas, fungsi distribusi kumulatif, harapan, dan varian — pada satu peubah. Dua peubah dan multivariat menjadi milik Buku 13, transformasi menjadi milik Buku 15, statistik urutan menjadi milik Buku 14, kalkulus penyusun densitas menjadi milik cabang Calculus.",
+    "variabel acak kontinu — densitas, fungsi sebaran kumulatif, harapan, dan varian — pada satu peubah. Dua peubah dan multivariat menjadi milik Buku 13, transformasi menjadi milik Buku 15, statistik urutan menjadi milik Buku 14, kalkulus penyusun densitas menjadi milik cabang Calculus.",
     "dua peubah kontinu — densitas bersama, marjinal, bersyarat, harapan bersyarat kontinu, korelasi teori, serta pengantar normal multivariat. Statistik urutan menjadi milik Buku 14, transformasi menjadi milik Buku 15, inferensi multivariat lanjut menjadi milik cabang Statistika.",
-    "statistik urutan — sebaran minimum, maksimum, dan urutan. Teori distribusi umum menjadi milik Buku 12–13, transformasi min-maks menjadi milik Buku 15, kuantil pada data serta pemakaiannya menjadi milik cabang Statistika.",
-    "transformasi variabel acak kontinu satu dan dua peubah beserta Jacobian-nya. Distribusi dasar menjadi milik Buku 12–13, fungsi pembangkit momen menjadi milik Buku 16, teori matriks sebagai struktur menjadi milik cabang Aljabar.",
+    "statistik urutan — sebaran minimum, maksimum, dan urutan. Teori sebaran umum menjadi milik Buku 12–13, transformasi min-maks menjadi milik Buku 15, kuantil pada data serta pemakaiannya menjadi milik cabang Statistika.",
+    "transformasi variabel acak kontinu satu dan dua peubah beserta Jacobian-nya. Sebaran dasar menjadi milik Buku 12–13, fungsi pembangkit momen menjadi milik Buku 16, teori matriks sebagai struktur menjadi milik cabang Aljabar.",
     "fungsi pembangkit momen — sifat, keunikan, kesinambungan, dan penghitungan jumlah peubah. Transformasi sebaran menjadi milik Buku 15, teorema batas yang dibangunnya menjadi milik rumpun 04, pemakaian pada random walk menjadi milik Buku 25."
    ]
   }

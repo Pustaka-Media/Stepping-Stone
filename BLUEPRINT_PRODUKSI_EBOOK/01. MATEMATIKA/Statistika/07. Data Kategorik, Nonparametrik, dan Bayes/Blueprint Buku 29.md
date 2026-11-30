@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 29</h2>
 
-<p><strong>Batas Cakupan:</strong> regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik cabang Ilmu Komputer.</p>
+<p><strong>Batas Cakupan:</strong> regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik bidang Ilmu Komputer.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan regresi untuk respon biner</h2></summary>

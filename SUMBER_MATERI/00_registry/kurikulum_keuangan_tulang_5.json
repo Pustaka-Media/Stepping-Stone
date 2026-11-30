@@ -1140,16 +1140,27 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "imunisasi saat bentuk kurva berubah",
+      [
+       "geser dan puntir kurva",
+       "contoh dua skenario kurva",
+       "memeriksa selisih nilai portofolio",
+       "menyimpulkan batas imunisasi",
+       "mencatat selisih nilai",
+       "memeriksa durasi aset"
+      ]
      ]
     ]
    ],
    "batas": [
-    "NPV, IRR, anggaran modal, dan struktur modal — nilai bersih kini, tarif pengembalian internal, perbandingan proyek, konflik NPV terhadap IRR, serta kebijakan dividen; arus kas umum serta penyeimbangannya menjadi milik Buku 09, pengukuran return menjadi milik Buku 20, fungsi nonlinier beserta pangkatnya menjadi milik cabang Aljabar Buku 01–06, sistem serta operasi matriks menjadi milik cabang Aljabar Buku 07–11, pemecahan akar persamaan secara numerik menjadi milik cabang Ilmu Komputer",
+    "NPV, IRR, anggaran modal, dan struktur modal — nilai bersih kini, tarif pengembalian internal, perbandingan proyek, konflik NPV terhadap IRR, serta kebijakan dividen; arus kas umum serta penyeimbangannya menjadi milik Buku 09, pengukuran return menjadi milik Buku 20, fungsi nonlinier beserta pangkatnya menjadi milik cabang Aljabar Buku 01–06, sistem serta operasi matriks menjadi milik cabang Aljabar Buku 07–11, pemecahan akar persamaan secara numerik menjadi milik jenjang lanjut di luar cakupan repo ini",
     "pengukuran return — money-weighted terhadap time-weighted, return aritmetika terhadap geometrik, serta metode hitung indeks pasar; estimasi rata-rata, varians, dan korelasi dari data menjadi milik cabang Statistika Buku 01–04 dan cabang Statistika Buku 19–23, teori portofolio menjadi milik Buku 21, yield instrumen tunggal menjadi milik Buku 16, VaR beserta ukuran risiko lanjutan menjadi milik cabang Statistika.",
-    "teori portofolio dasar — pasangan risiko-return dua aset, frontier efisien, dan CAPM secara rumus siap pakai serta kualitatif; estimasi kovarian serta korelasi menjadi milik cabang Statistika Buku 19–23, distribusi return serta nilai harap menjadi milik cabang Probabilitas Buku 07–09, pengukuran return menjadi milik Buku 20.",
+    "teori portofolio dasar — pasangan risiko-return dua aset, frontier efisien, dan CAPM secara rumus siap pakai serta kualitatif; estimasi kovarian serta korelasi menjadi milik cabang Statistika Buku 19–23, sebaran return serta nilai harap menjadi milik cabang Probabilitas Buku 07–09, pengukuran return menjadi milik Buku 20.",
     "duration dan convexity — Macaulay serta termodifikasi, kelengkungan, dan aproksimasi perubahan harga obligasi akibat perubahan suku bunga; harga obligasi dasar menjadi milik Buku 14 dan Buku 15, kurva yield beserta spot-forward menjadi milik Buku 23, imunisasi yang memakai ukuran ini menjadi milik Buku 24, penurunan turunan fungsi harga secara analitik menjadi milik cabang Calculus Buku 01–08.",
     "yield curve, spot rate, dan forward rate — pembangunan kurva dari titik spot serta laju maju, pembacaannya, dan penyetaraan harga antartanggal; determinan kualitatif tingkat menjadi milik Buku 05, yield tunggal instrumen menjadi milik Buku 16, swap berbasis kurva menjadi milik Buku 26, imunisasi berbasis durasi menjadi milik Buku 24.",
-    "imunisasi dan pencocokan arus kas — imunisasi Redington, imunisasi penuh, cash flow matching, serta pengantar manajemen aset-liabilitas dana pensiun dan asuransi; duration serta convexity menjadi milik Buku 22, arus kas beserta persamaan nilai menjadi milik Buku 09, kewajiban berbasis mortalitas serta premi menjadi milik disiplin matematika aktuaria, lindung nilai melalui swap menjadi milik Buku 26."
+    "imunisasi dan pencocokan arus kas — imunisasi Redington, imunisasi penuh, cash flow matching, serta pengantar manajemen aset-liabilitas dana pensiun dan asuransi; duration serta convexity menjadi milik Buku 22, arus kas beserta persamaan nilai menjadi milik Buku 09, kewajiban berbasis mortalitas serta premi menjadi milik jenjang aktuaria di luar cakupan repo ini, lindung nilai melalui swap menjadi milik Buku 26."
    ]
   }
  }

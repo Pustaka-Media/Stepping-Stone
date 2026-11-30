@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 13</h2>
 
-<p><strong>Batas Cakupan:</strong> asuransi berbasis pertumbuhan dan anuitas — nilai tunai, manfaat pasti, dan anuitas kekal pada polis; nilai harap beserta distribusi acak yang mendasarinya menjadi milik cabang Probabilitas, premi serta manfaat berbasis tabel mortalitas menjadi milik disiplin matematika aktuaria, perhitungan anuitas dasarnya mengikuti Buku 06–08.</p>
+<p><strong>Batas Cakupan:</strong> asuransi berbasis pertumbuhan dan anuitas — nilai tunai, manfaat pasti, dan anuitas kekal pada polis; nilai harap beserta sebaran acak yang mendasarinya menjadi milik cabang Probabilitas, premi serta manfaat berbasis tabel mortalitas menjadi milik jenjang aktuaria di luar cakupan repo ini, perhitungan anuitas dasarnya mengikuti Buku 06–08.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan asuransi</h2></summary>
@@ -605,6 +605,43 @@
 
 <details>
 <summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Nilai serah dan pengembalian premi</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: nilai serah dan pengembalian premi. Subbab A-F menyusun dari nilai serah polis sampai memeriksa peluang hidup.</p>
+
+<details>
+<summary><h3>A. Nilai serah polis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh polis berjalan lima tahun</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa nilai serah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan manfaat berhenti</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat selisih premi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa peluang hidup</h3></summary>
 
 </details>
 

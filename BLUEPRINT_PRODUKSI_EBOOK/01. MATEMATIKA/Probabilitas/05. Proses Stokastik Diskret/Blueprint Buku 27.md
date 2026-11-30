@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Percabangan dengan dua jenis individu</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: percabangan dengan dua jenis individu. Subbab A-F menyusun dari dua jenis individu sampai memeriksa peluang punah.</p>
+
+<details>
+<summary><h3>A. Dua jenis individu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh matriks harapan keturunan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa ambang kepunahan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan pengaruh jenis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat akar ambang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa peluang punah</h3></summary>
+
+</details>
+
+</details>

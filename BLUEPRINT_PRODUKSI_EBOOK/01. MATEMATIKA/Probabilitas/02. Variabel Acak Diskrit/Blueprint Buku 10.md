@@ -1,13 +1,13 @@
-<h1>Distribusi Diskrit Klasik: Bernoulli, Binomial, Poisson, dan Geometrik</h1>
+<h1>Sebaran Diskrit Klasik: Bernoulli, Binomial, Poisson, dan Geometrik</h1>
 
 <h2>Daftar Bab Buku 10</h2>
 
-<p><strong>Batas Cakupan:</strong> distribusi Bernoulli, binomial, Poisson, dan geometrik beserta sifat serta momennya. Distribusi lanjutan menjadi milik Buku 11, batas Poisson sebagai teorema menjadi milik Buku 21, pemakaian sebagai alat inferensi menjadi milik cabang Statistika Buku 07.</p>
+<p><strong>Batas Cakupan:</strong> sebaran Bernoulli, binomial, Poisson, dan geometrik beserta sifat serta momennya. Sebaran lanjutan menjadi milik Buku 11, batas Poisson sebagai teorema menjadi milik Buku 21, pemakaian sebagai alat inferensi menjadi milik cabang Statistika Buku 07.</p>
 
 <details>
-<summary><h2>Bab 1: Gagasan keluarga distribusi klasik</h2></summary>
+<summary><h2>Bab 1: Gagasan keluarga sebaran klasik</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: gagasan keluarga distribusi klasik. Subbab A-F menyusun dari model ulangan dan kejadian langka sampai memeriksa parameternya.</p>
+<p><strong>Catatan:</strong> Inti bab ini: gagasan keluarga sebaran klasik. Subbab A-F menyusun dari model ulangan dan kejadian langka sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Model ulangan dan kejadian langka</h3></summary>
@@ -30,7 +30,7 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
@@ -42,9 +42,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 2: Distribusi Bernoulli</h2></summary>
+<summary><h2>Bab 2: Sebaran Bernoulli</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi Bernoulli. Subbab A-E menyusun dari satu percobaan dua hasil sampai memeriksa parameternya.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran Bernoulli. Subbab A-E menyusun dari satu percobaan dua hasil sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Satu percobaan dua hasil</h3></summary>
@@ -76,7 +76,7 @@
 <details>
 <summary><h2>Bab 3: Harapan dan varian Bernoulli</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: harapan dan varian Bernoulli. Subbab A-E menyusun dari contoh kasus sampai latihan memilih distribusi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: harapan dan varian Bernoulli. Subbab A-E menyusun dari contoh kasus sampai latihan memilih sebaran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -99,16 +99,16 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Distribusi binomial</h2></summary>
+<summary><h2>Bab 4: Sebaran binomial</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi binomial. Subbab A-F menyusun dari banyak percobaan bebas sampai memeriksa parameternya.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran binomial. Subbab A-F menyusun dari banyak percobaan bebas sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Banyak percobaan bebas</h3></summary>
@@ -131,7 +131,7 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
@@ -177,7 +177,7 @@
 <details>
 <summary><h2>Bab 6: Menghitung peluang binomial</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: menghitung peluang binomial. Subbab A-E menyusun dari contoh kasus sampai latihan memilih distribusi.</p>
+<p><strong>Catatan:</strong> Inti bab ini: menghitung peluang binomial. Subbab A-E menyusun dari contoh kasus sampai latihan memilih sebaran.</p>
 
 <details>
 <summary><h3>A. Contoh kasus</h3></summary>
@@ -200,16 +200,16 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Distribusi Poisson</h2></summary>
+<summary><h2>Bab 7: Sebaran Poisson</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi Poisson. Subbab A-F menyusun dari kejadian langka per selang sampai memeriksa parameternya.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran Poisson. Subbab A-F menyusun dari kejadian langka per selang sampai memeriksa parameternya.</p>
 
 <details>
 <summary><h3>A. Kejadian langka per selang</h3></summary>
@@ -232,7 +232,7 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
@@ -276,9 +276,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 9: Distribusi geometrik</h2></summary>
+<summary><h2>Bab 9: Sebaran geometrik</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: distribusi geometrik. Subbab A-E menyusun dari menunggu keberhasilan pertama sampai mencatat hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: sebaran geometrik. Subbab A-E menyusun dari menunggu keberhasilan pertama sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Menunggu keberhasilan pertama</h3></summary>
@@ -333,7 +333,7 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
@@ -377,9 +377,9 @@
 </details>
 
 <details>
-<summary><h2>Bab 12: Kesalahan umum distribusi klasik</h2></summary>
+<summary><h2>Bab 12: Kesalahan umum sebaran klasik</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum distribusi klasik. Subbab A-E menyusun dari salah memasang parameter sampai mencatat hasil.</p>
+<p><strong>Catatan:</strong> Inti bab ini: kesalahan umum sebaran klasik. Subbab A-E menyusun dari salah memasang parameter sampai mencatat hasil.</p>
 
 <details>
 <summary><h3>A. Salah memasang parameter</h3></summary>
@@ -434,7 +434,7 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
@@ -488,7 +488,7 @@
 </details>
 
 <details>
-<summary><h3>B. Memilih distribusi</h3></summary>
+<summary><h3>B. Memilih sebaran</h3></summary>
 
 </details>
 
@@ -535,7 +535,7 @@
 </details>
 
 <details>
-<summary><h3>E. Latihan memilih distribusi</h3></summary>
+<summary><h3>E. Latihan memilih sebaran</h3></summary>
 
 </details>
 
@@ -547,12 +547,12 @@
 </details>
 
 <details>
-<summary><h2>Bab 17: Tabel perbandingan empat distribusi</h2></summary>
+<summary><h2>Bab 17: Tabel perbandingan empat sebaran</h2></summary>
 
-<p><strong>Catatan:</strong> Inti bab ini: tabel perbandingan empat distribusi. Subbab A-E menyusun dari kolom distribusi sampai memeriksa parameternya.</p>
+<p><strong>Catatan:</strong> Inti bab ini: tabel perbandingan empat sebaran. Subbab A-E menyusun dari kolom sebaran sampai memeriksa parameternya.</p>
 
 <details>
-<summary><h3>A. Kolom distribusi</h3></summary>
+<summary><h3>A. Kolom sebaran</h3></summary>
 
 </details>
 
@@ -567,7 +567,7 @@
 </details>
 
 <details>
-<summary><h3>D. Memeriksa pemilihan distribusi</h3></summary>
+<summary><h3>D. Memeriksa pemilihan sebaran</h3></summary>
 
 </details>
 

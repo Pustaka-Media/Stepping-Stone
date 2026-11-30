@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 28</h2>
 
-<p><strong>Batas Cakupan:</strong> proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar dan konstruksi ringkas. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05.</p>
+<p><strong>Batas Cakupan:</strong> proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar dan konstruksi ringkas. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05, persamaan Kolmogorov tingkat hitung menjadi milik Buku 30.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan gerak Brown</h2></summary>

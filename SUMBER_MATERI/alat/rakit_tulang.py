@@ -114,8 +114,8 @@ def main() -> int:
 
     for nama, isi in peta["rumpun"].items():
         for i, b in enumerate(isi["buku"]):
-            if len(b["bab"]) != 18:
-                raise SystemExit(f"{nama} / {b['judul']}: bab {len(b['bab'])}, harus 18")
+            if not 18 <= len(b["bab"]) <= 24:
+                raise SystemExit(f"{nama} / {b['judul']}: bab {len(b['bab'])}, harus 18-24 (Pasal 6)")
             tulang = []
             for j, bab in enumerate(b["bab"]):
                 if isinstance(bab, list):       # sudah ditulis tangan
@@ -141,7 +141,7 @@ def main() -> int:
                     continue
                 if len(b["templat"]) < 7:
                     raise SystemExit(f"{nama} / {b['judul']}: templat {len(b['templat'])}, minimal 7")
-                tulang.append([bab, subbab_bab(bab, b["templat"], POLA_SUBBAB[j], j)])
+                tulang.append([bab, subbab_bab(bab, b["templat"], POLA_SUBBAB[j % len(POLA_SUBBAB)], j)])
             isi["tulang"].append(tulang)
         isi.pop("templat", None)
         isi["batas"] = [b["batas"] for b in isi["buku"]]

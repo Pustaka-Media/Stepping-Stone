@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 24</h2>
 
-<p><strong>Batas Cakupan:</strong> imunisasi dan pencocokan arus kas — imunisasi Redington, imunisasi penuh, cash flow matching, serta pengantar manajemen aset-liabilitas dana pensiun dan asuransi; duration serta convexity menjadi milik Buku 22, arus kas beserta persamaan nilai menjadi milik Buku 09, kewajiban berbasis mortalitas serta premi menjadi milik disiplin matematika aktuaria, lindung nilai melalui swap menjadi milik Buku 26.</p>
+<p><strong>Batas Cakupan:</strong> imunisasi dan pencocokan arus kas — imunisasi Redington, imunisasi penuh, cash flow matching, serta pengantar manajemen aset-liabilitas dana pensiun dan asuransi; duration serta convexity menjadi milik Buku 22, arus kas beserta persamaan nilai menjadi milik Buku 09, kewajiban berbasis mortalitas serta premi menjadi milik jenjang aktuaria di luar cakupan repo ini, lindung nilai melalui swap menjadi milik Buku 26.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan imunisasi</h2></summary>
@@ -605,6 +605,43 @@
 
 <details>
 <summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Imunisasi saat bentuk kurva berubah</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: imunisasi saat bentuk kurva berubah. Subbab A-F menyusun dari geser dan puntir kurva sampai memeriksa durasi aset.</p>
+
+<details>
+<summary><h3>A. Geser dan puntir kurva</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh dua skenario kurva</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa selisih nilai portofolio</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan batas imunisasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat selisih nilai</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa durasi aset</h3></summary>
 
 </details>
 

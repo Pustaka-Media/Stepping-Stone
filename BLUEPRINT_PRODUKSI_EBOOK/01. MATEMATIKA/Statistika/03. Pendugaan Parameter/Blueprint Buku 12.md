@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 12</h2>
 
-<p><strong>Batas Cakupan:</strong> konsep selang kepercayaan, konstruksinya, dan interpretasi yang benar beserta salah-tafsirnya. Varian khusus proporsi, selisih, dan varians menjadi milik Buku 13, pendugaan titik menjadi milik Buku 10, dasar distribusinya menjadi milik Buku 05–09.</p>
+<p><strong>Batas Cakupan:</strong> konsep selang kepercayaan, konstruksinya, dan interpretasi yang benar beserta salah-tafsirnya. Varian khusus proporsi, selisih, dan varians menjadi milik Buku 13, pendugaan titik menjadi milik Buku 10, dasar sebarannya menjadi milik Buku 05–09.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan selang kepercayaan</h2></summary>

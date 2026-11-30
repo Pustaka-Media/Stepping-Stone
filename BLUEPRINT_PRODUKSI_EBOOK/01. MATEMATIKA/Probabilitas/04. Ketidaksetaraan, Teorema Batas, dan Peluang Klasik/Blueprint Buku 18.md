@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 18</h2>
 
-<p><strong>Batas Cakupan:</strong> mode konvergensi (distribusi, probabilitas, hampir pasti) dan teorema penghubung berbasis fungsi pembangkit. Hukum bilangan besar menjadi milik Buku 19, teorema batas pusat menjadi milik Buku 20, fungsi pembangkit sebagai alatnya menjadi milik Buku 16.</p>
+<p><strong>Batas Cakupan:</strong> mode konvergensi (sebaran, probabilitas, hampir pasti) dan teorema penghubung berbasis fungsi pembangkit. Hukum bilangan besar menjadi milik Buku 19, teorema batas pusat menjadi milik Buku 20, fungsi pembangkit sebagai alatnya menjadi milik Buku 16.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan barisan peubah acak</h2></summary>

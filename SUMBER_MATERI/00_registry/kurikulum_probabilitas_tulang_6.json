@@ -11,7 +11,7 @@
     "Proses Markov Waktu Kontinu: Persamaan Kolmogorov Maju dan Mundur",
     "Laju Kelahiran-Mati dan Keadaan Seimbang Proses",
     "Proses Poisson Kompaun dan Superposisi",
-    "Proses Stasioner dan Ergodik: Pengantar"
+    "Proses Stasioner: Autokorelasi dan Ergodik Tingkat Pengantar"
    ],
    "tulang": [
     [
@@ -1140,13 +1140,24 @@
        "menyusun laporan",
        "mencatat hasil"
       ]
+     ],
+     [
+      "derau putih dan penyaringan rata-rata",
+      [
+       "derau putih",
+       "contoh saringan rata-rata bergerak",
+       "memeriksa autokorelasi hasil saringan",
+       "menyimpulkan sifat derau",
+       "mencatat lebar saringan",
+       "memeriksa autokorelasi"
+      ]
      ]
     ]
    ],
    "batas": [
-    "proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar dan konstruksi ringkas. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05.",
+    "proses Brownian (Wiener) tingkat pengantar S1 — sifat dasar dan konstruksi ringkas. Kalkulus stokastik formal menjadi milik jenjang lanjut S2, martingale kontinu-waktu mengikuti jenjang lanjut, proses diskret menjadi milik rumpun 05, persamaan Kolmogorov tingkat hitung menjadi milik Buku 30.",
     "martingale diskret — definisi, ekspektasi bersyarat, dan contoh klasik termasuk jalan acak. Martingale kontinu-waktu menjadi milik jenjang lanjut S2, random walk serta rantai Markov menjadi milik rumpun 05, hukum bilangan besar menjadi milik Buku 19.",
-    "proses Markov waktu kontinu — persamaan Kolmogorov maju dan mundur serta laju transisi. Rantai Markov diskret menjadi milik rumpun 05, laju kelahiran-mati dan keadaan seimbangnya menjadi milik Buku 31, proses Poisson dasar menjadi milik Buku 26.",
+    "proses Markov waktu kontinu — persamaan Kolmogorov maju dan mundur serta laju transisi. Rantai Markov diskret menjadi milik rumpun 05, laju kelahiran-mati dan keadaan seimbangnya menjadi milik Buku 31, proses Poisson dasar menjadi milik Buku 26, penurunan berbasis martingale kontinu-waktu menjadi milik jenjang lanjut S2.",
     "laju kelahiran-mati, keadaan seimbang, dan model laju sederhana. Persamaan Kolmogorov umum menjadi milik Buku 30, proses Poisson sebagai kasus khususnya menjadi milik Buku 26, teori antrean lanjutan menjadi milik cabang Matematika Terapan.",
     "proses Poisson kompaun dan superposisi. Proses Poisson dasar menjadi milik Buku 26, proses Markov waktu kontinu menjadi milik Buku 30, penerapan asuransi dan kejadian majemuk tingkat lanjut menjadi milik cabang Matematika Keuangan.",
     "proses stasioner, autokorelasi ringkas, dan teorema ergodik pengantar. Klasifikasi stasioner rantai Markov menjadi milik Buku 24, analisis deret waktu pada data menjadi milik cabang Statistika Buku 34."

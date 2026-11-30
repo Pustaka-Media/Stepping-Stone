@@ -91,3 +91,4 @@ BAB=menaksir saldo | contoh pembanding ~ memeriksa kewajaran ~ menyimpulkan ~ me
 BAB=arus kas dan keputusan | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=gabungan persamaan nilai | membaca soal ~ menyusun ~ menghitung ~ memeriksa
 BAB=kajian kasus restrukturisasi utang | membaca tawaran ~ menyusun persamaan ~ menghitung ~ menyimpulkan
+BAB=kepekaan persamaan nilai pada satu arus | mengganti satu arus ~ contoh selisih satu pembayaran ~ memeriksa nilai sekarang baru ~ menyimpulkan kepekaan ~ mencatat selisih nilai

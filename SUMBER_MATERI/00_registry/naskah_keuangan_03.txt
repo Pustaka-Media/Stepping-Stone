@@ -71,7 +71,7 @@ BAB=gabungan dana dan penyusutan | membaca soal ~ menghitung ~ memeriksa ~ menyi
 BAB=kajian kasus penggantian alat produksi | membaca data ~ menghitung ~ memutuskan ~ menyimpulkan
 
 BUKU=Asuransi dan Penerapan Anuitas dalam Asuransi
-BATAS=asuransi berbasis pertumbuhan dan anuitas — nilai tunai, manfaat pasti, dan anuitas kekal pada polis; nilai harap beserta distribusi acak yang mendasarinya menjadi milik cabang Probabilitas, premi serta manfaat berbasis tabel mortalitas menjadi milik disiplin matematika aktuaria, perhitungan anuitas dasarnya mengikuti Buku 06–08.
+BATAS=asuransi berbasis pertumbuhan dan anuitas — nilai tunai, manfaat pasti, dan anuitas kekal pada polis; nilai harap beserta sebaran acak yang mendasarinya menjadi milik cabang Probabilitas, premi serta manfaat berbasis tabel mortalitas menjadi milik jenjang aktuaria di luar cakupan repo ini, perhitungan anuitas dasarnya mengikuti Buku 06–08.
 TPL=latihan menghitung premi ~ memeriksa peluang hidup ~ mencatat hasil
 BAB=gagasan asuransi | risiko dibagi bersama ~ premi sebagai biaya ~ contoh asuransi sederhana ~ memeriksa hasil
 BAB=premi bersih tunggal | nilai sekarang manfaat ~ contoh kasus ~ memeriksa hasil ~ menyimpulkan
@@ -91,3 +91,4 @@ BAB=menaksir beban premi | contoh pembanding ~ memeriksa kewajaran ~ menyimpulka
 BAB=asuransi untuk dana pendidikan | contoh kasus ~ memeriksa hasil ~ menyimpulkan ~ mencatat hasil
 BAB=gabungan premi dan cadangan | membaca soal ~ menghitung ~ memeriksa ~ menyimpulkan
 BAB=kajian kasus perencanaan proteksi keluarga | membaca kebutuhan ~ menghitung ~ menyimpulkan ~ menyusun laporan
+BAB=nilai serah dan pengembalian premi | nilai serah polis ~ contoh polis berjalan lima tahun ~ memeriksa nilai serah ~ menyimpulkan manfaat berhenti ~ mencatat selisih premi

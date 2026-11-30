@@ -609,3 +609,40 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Menyusun selang dari keluaran perangkat</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: menyusun selang dari keluaran perangkat. Subbab A-F menyusun dari membaca keluaran selang sampai memeriksa syarat.</p>
+
+<details>
+<summary><h3>A. Membaca keluaran selang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh keluaran satu uji</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa satuan dan arah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan selang yang dilaporkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat asumsi perangkat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa syarat</h3></summary>
+
+</details>
+
+</details>

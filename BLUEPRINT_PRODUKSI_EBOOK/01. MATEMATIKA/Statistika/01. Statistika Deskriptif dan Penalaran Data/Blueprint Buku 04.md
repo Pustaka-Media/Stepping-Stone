@@ -609,3 +609,72 @@
 </details>
 
 </details>
+
+<details>
+<summary><h2>Bab 19: Menyusun laporan investigasi singkat</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: menyusun laporan investigasi singkat. Subbab A-F menyusun dari kerangka laporan sampai memeriksa rencana data.</p>
+
+<details>
+<summary><h3>A. Kerangka laporan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh laporan satu halaman</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa kejelasan bahasa</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan isi laporan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat bahan bukti</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa rencana data</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Etika data dan keterbukaan cara</h2></summary>
+
+<p><strong>Catatan:</strong> Inti bab ini: etika data dan keterbukaan cara. Subbab A-E menyusun dari izin dan kerahasiaan sampai mencatat batas izin.</p>
+
+<details>
+<summary><h3>A. Izin dan kerahasiaan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh pelanggaran kecil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa keterbukaan cara</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan aturan pakai</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat batas izin</h3></summary>
+
+</details>
+
+</details>

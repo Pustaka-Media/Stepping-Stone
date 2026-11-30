@@ -2,7 +2,7 @@
 
 <h2>Daftar Bab Buku 14</h2>
 
-<p><strong>Batas Cakupan:</strong> statistik urutan — sebaran minimum, maksimum, dan urutan. Teori distribusi umum menjadi milik Buku 12–13, transformasi min-maks menjadi milik Buku 15, kuantil pada data serta pemakaiannya menjadi milik cabang Statistika.</p>
+<p><strong>Batas Cakupan:</strong> statistik urutan — sebaran minimum, maksimum, dan urutan. Teori sebaran umum menjadi milik Buku 12–13, transformasi min-maks menjadi milik Buku 15, kuantil pada data serta pemakaiannya menjadi milik cabang Statistika.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan statistik urutan</h2></summary>
