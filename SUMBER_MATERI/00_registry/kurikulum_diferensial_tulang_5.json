@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Persamaan Diferensial",
+ "rumpun": {
+  "05. Sistem Persamaan Diferensial Linier": {
+   "buku": [
+    "Formulasi Matriks dan Fungsi Fundamental Sistem Linier",
+    "Metode Eigen dan Bentuk Kanonik Sistem",
+    "Sistem Tak Homogen dan Metode Variasi Parameter",
+    "Eigen Kompleks: Klasifikasi Geometrik Titik Keseimbangan",
+    "Stabilitas Sistem Linier dan Perilaku Asimptotik"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan sistem linier",
+      [
+       "banyak peubah saling terkait",
+       "contoh dua tangki",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun bentuk matriks",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "bentuk matriks sistem",
+      [
+       "vektor peubah dan matriks koefisien",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "sistem homogen dan syarat awal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun bentuk matriks"
+      ]
+     ],
+     [
+      "ruang solusi sistem",
+      [
+       "dimensi sebesar jumlah peubah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun bentuk matriks",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "matriks fundamental",
+      [
+       "kolom solusi bebas",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "membangun matriks fundamental",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun bentuk matriks"
+      ]
+     ],
+     [
+      "determinan matriks fundamental",
+      [
+       "uji kebebasan solusi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun bentuk matriks",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "rumus solusi masalah nilai awal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "sistem dengan koefisien berubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun bentuk matriks"
+      ]
+     ],
+     [
+      "menafsirkan solusi sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun bentuk matriks",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "tabel fungsi fundamental",
+      [
+       "kolom solusi",
+       "kolom nilai awal",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "kesalahan umum formulasi matriks",
+      [
+       "salah menyusun urutan peubah",
+       "lupa syarat awal",
+       "salah tanda koefisien",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan sistem dua peubah",
+      [
+       "soal homogen",
+       "soal dengan syarat awal",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun bentuk matriks",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "latihan sistem tiga peubah",
+      [
+       "soal homogen",
+       "soal dengan syarat awal",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "soal cerita dua kolam terhubung",
+      [
+       "membaca model",
+       "menyusun matriks",
+       "menghitung",
+       "menafsirkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir perilaku solusi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun bentuk matriks",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "sistem linier dan model terapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa matriks fundamental"
+      ]
+     ],
+     [
+      "kajian kasus aliran antar ruang",
+      [
+       "membaca data",
+       "menyusun sistem",
+       "menyelesaikan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan metode eigen",
+      [
+       "solusi berbentuk eksponen",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mencari eigen",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "nilai eigen dan persamaan ciri",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "vektor eigen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari eigen"
+      ]
+     ],
+     [
+      "solusi untuk eigen nyata berbeda",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari eigen",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "diagonalisasi matriks koefisien",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "menyelesaikan pada koordinat baru",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari eigen"
+      ]
+     ],
+     [
+      "bentuk kanonik sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari eigen",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "eigen kembar dengan dua vektor bebas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "eigen kembar dengan satu vektor",
+      [
+       "vektor eigen tergeneralisasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "solusi berbentuk polinom kali eksponen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari eigen",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "menyusun matriks fundamental dari eigen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "tabel eigen dan bentuk solusi",
+      [
+       "kolom jenis eigen",
+       "kolom bentuk solusi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum metode eigen",
+      [
+       "salah mencari vektor eigen",
+       "lupa kasus degenerat",
+       "salah tanda solusi",
+       "cara memperbaiki",
+       "latihan mencari eigen",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "latihan eigen berbeda",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "latihan eigen kembar",
+      [
+       "soal dua vektor bebas",
+       "soal satu vektor",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita sistem tiga reaktor",
+      [
+       "membaca model",
+       "mencari eigen",
+       "menyusun solusi",
+       "menafsirkan",
+       "latihan mencari eigen",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "menaksir arah solusi dominan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang eigen"
+      ]
+     ],
+     [
+      "kajian kasus sistem dengan koefisien simetris",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan sistem tak homogen",
+      [
+       "suku pemaksa vektor",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks fundamental",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "variasi parameter matriks",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "menginvers matriks fundamental",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks fundamental"
+      ]
+     ],
+     [
+      "menghitung integral suku pemaksa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks fundamental",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "suku pemaksa tetapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "suku pemaksa harmonik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks fundamental"
+      ]
+     ],
+     [
+      "matriks eksponensial",
+      [
+       "definisi deret",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun matriks fundamental",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "menghitung matriks eksponensial dari eigen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "matriks eksponensial untuk eigen kembar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks fundamental"
+      ]
+     ],
+     [
+      "solusi tak homogen dengan matriks eksponensial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun matriks fundamental",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "respon keadaan mantap dan peralihan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "tabel langkah variasi matriks",
+      [
+       "kolom langkah",
+       "kolom hasil antara",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum sistem tak homogen",
+      [
+       "lupa solusi homogen",
+       "salah menginvers matriks",
+       "salah batas integral",
+       "cara memperbaiki",
+       "latihan menyusun matriks fundamental",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "latihan pemaksa tetapan",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "latihan pemaksa harmonik",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita beban luar pada sistem",
+      [
+       "membaca model",
+       "menyelesaikan",
+       "menafsirkan",
+       "memeriksa",
+       "latihan menyusun matriks fundamental",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "menaksir respon mantap",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa suku pemaksa"
+      ]
+     ],
+     [
+      "kajian kasus sistem dua tangki berpengaduk",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan eigen kompleks",
+      [
+       "pasangan konjugat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memisahkan bagian real",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "solusi berbentuk sinus dan kosinus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "bagian real dan bagian imajiner",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan bagian real"
+      ]
+     ],
+     [
+      "jenis titik seimbang",
+      [
+       "simpul stabil",
+       "pelana",
+       "pusat",
+       "contoh kasus",
+       "latihan memisahkan bagian real",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "spiral menuju dan menjauh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "arah putaran lintasan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan bagian real"
+      ]
+     ],
+     [
+      "menentukan arah dari matriks",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan bagian real",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "sumbu utama sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "menggambar lintasan bidang fase",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan bagian real"
+      ]
+     ],
+     [
+      "membandingkan jenis titik",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memisahkan bagian real",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "klasifikasi dari jejak dan determinan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "tabel klasifikasi titik",
+      [
+       "kolom tanda ukuran",
+       "kolom jenis titik",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kesalahan umum eigen kompleks",
+      [
+       "lupa memakai pasangan konjugat",
+       "salah arah putaran",
+       "salah membaca jejak",
+       "cara memperbaiki",
+       "latihan memisahkan bagian real",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "latihan pusat",
+      [
+       "soal sederhana",
+       "soal dengan pergeseran",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "latihan spiral",
+      [
+       "soal menuju",
+       "soal menjauh",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "soal cerita osilasi tergandeng",
+      [
+       "membaca model",
+       "mencari eigen",
+       "menggambar",
+       "menyimpulkan",
+       "latihan memisahkan bagian real",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "menaksir perilaku putaran",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa arah putaran"
+      ]
+     ],
+     [
+      "kajian kasus bidang fase sistem dua peubah",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan kestabilan sistem linier",
+      [
+       "solusi tetap terbatas",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa tanda bagian real",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "kestabilan dari nilai eigen",
+      [
+       "bagian real negatif",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "kestabilan asimptotik",
+      [
+       "solusi menuju nol",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kestabilan tidak asimptotik",
+      [
+       "pusat dengan lintasan tertutup",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa tanda bagian real",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "ketidakstabilan",
+      [
+       "ada bagian real positif",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "ukuran jejak dan determinan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa tanda bagian real"
+      ]
+     ],
+     [
+      "kriteria Routh-Hurwitz sederhana",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa tanda bagian real",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "laju peluruhan solusi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "respon jangka panjang sistem berpemaksa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa tanda bagian real"
+      ]
+     ],
+     [
+      "perbandingan dua sistem",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa tanda bagian real",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "tabel uji kestabilan",
+      [
+       "kolom sistem",
+       "kolom tanda eigen",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "kesalahan umum kestabilan linier",
+      [
+       "hanya melihat determinan",
+       "tertukar stabil dan asimptotik",
+       "lupa kasus eigen nol",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan kestabilan sederhana",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa tanda bagian real",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "latihan kriteria jejak determinan",
+      [
+       "soal stabil",
+       "soal tak stabil",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "soal cerita sistem kendali sederhana",
+      [
+       "membaca model",
+       "menguji",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir waktu redam",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa tanda bagian real",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "kestabilan dan rancangan parameter",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa perilaku jauh"
+      ]
+     ],
+     [
+      "kajian kasus penyetelan parameter sistem",
+      [
+       "membaca data",
+       "menganalisis",
+       "memutuskan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "bentuk matriks sistem linier, matriks fundamental, serta penyelesaian masalah nilai awal sistem; pengantar sistem serta model multivariabelnya menjadi milik cabang Calculus Buku 37, aljabar matriks serta operasinya menjadi milik cabang Aljabar Buku 07–11, sistem tak homogen menjadi milik Buku 19.",
+    "metode eigen untuk sistem persamaan diferensial — nilai eigen, ruang eigen, diagonalisasi, bentuk kanonik, serta kasus degenerat; dasar spektrum serta diagonalisasi matriksnya menjadi milik cabang Aljabar, kasus kompleks serta klasifikasi titik seimbangnya menjadi milik Buku 20, sistem tak homogennya menjadi milik Buku 19.",
+    "sistem tak homogen — variasi parameter matriks, matriks eksponensial, serta respon atas pembebanan luar; sistem homogen dan fungsi fundamentalnya menjadi milik Buku 17, penyelesaian melalui transformasi Laplace menjadi milik Buku 16, stabilitas asimptotiknya menjadi milik Buku 21.",
+    "pasangan eigen kompleks, matriks rotasi, spiral, titik pusat serta pelana, dan klasifikasi geometrik titik seimbang; linearisasi sistem nonlinier menjadi milik Buku 22, stabilitas eigen serta kecenderungan asimptotiknya menjadi milik Buku 21, model populasi serta dinamik terapannya menjadi milik cabang Matematika Terapan Buku 10–11.",
+    "stabilitas sistem linier kekonstanan — kecenderungan eigen, stabilitas asimptotik, serta respon jangka panjang; klasifikasi geometriknya menjadi milik Buku 20, stabilitas nonlinier serta kriteria Lyapunovnya menjadi milik Buku 23, interpretasi model populasi serta keseimbangannya menjadi milik cabang Matematika Terapan Buku 10."
+   ]
+  }
+ }
+}
