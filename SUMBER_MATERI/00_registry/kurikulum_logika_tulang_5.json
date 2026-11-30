@@ -1,0 +1,929 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Logika Matematika",
+ "rumpun": {
+  "05. Relasi dan Fungsi": {
+   "buku": [
+    "Relasi dan Sifat-Sifatnya",
+    "Representasi Relasi: Matriks dan Diagram Panah",
+    "Relasi Ekuivalen, Partisi, dan Urutan Parsial",
+    "Fungsi: Injektif, Surjektif, dan Bijektif",
+    "Komposisi dan Invers Fungsi"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan relasi",
+      [
+       "hubungan antar anggota",
+       "contoh lebih dari",
+       "contoh bersaudara",
+       "manfaat relasi",
+       "latihan memeriksa sifat relasi"
+      ]
+     ],
+     [
+      "relasi sebagai himpunan pasangan",
+      [
+       "pasangan berurutan",
+       "contoh relasi kecil",
+       "membaca daftar pasangan",
+       "memeriksa hasil",
+       "mencatat pasangan yang diuji"
+      ]
+     ],
+     [
+      "domain dan range",
+      [
+       "daerah asal",
+       "daerah hasil",
+       "contoh relasi kecil",
+       "memeriksa hasil",
+       "memberi contoh penyangkal"
+      ]
+     ],
+     [
+      "relasi pada satu himpunan",
+      [
+       "anggota dari himpunan yang sama",
+       "contoh bilangan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa sifat relasi"
+      ]
+     ],
+     [
+      "sifat refleksif",
+      [
+       "setiap anggota berhubungan dengan dirinya",
+       "contoh sama dengan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat pasangan yang diuji"
+      ]
+     ],
+     [
+      "sifat simetris",
+      [
+       "arah bolak-balik",
+       "contoh bersahabat",
+       "contoh tidak simetris",
+       "menyimpulkan",
+       "memberi contoh penyangkal"
+      ]
+     ],
+     [
+      "sifat transitif",
+      [
+       "rantai hubungan",
+       "contoh lebih besar",
+       "contoh tidak transitif",
+       "menyimpulkan",
+       "latihan memeriksa sifat relasi"
+      ]
+     ],
+     [
+      "relasi ekuivalen awal",
+      [
+       "ketiga sifat sekaligus",
+       "contoh kesamaan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat pasangan yang diuji"
+      ]
+     ],
+     [
+      "relasi antisimetris",
+      [
+       "arah balik hanya bila sama",
+       "contoh kurang dari atau sama dengan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memberi contoh penyangkal"
+      ]
+     ],
+     [
+      "relasi urutan parsial awal",
+      [
+       "refleksif antisimetris transitif",
+       "contoh pembagian",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa sifat relasi"
+      ]
+     ],
+     [
+      "relasi invers",
+      [
+       "membalik pasangan",
+       "contoh relasi kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat pasangan yang diuji"
+      ]
+     ],
+     [
+      "relasi komposisi awal",
+      [
+       "dua relasi dirangkai",
+       "contoh sederhana",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memberi contoh penyangkal"
+      ]
+     ],
+     [
+      "kesalahan umum sifat relasi",
+      [
+       "memeriksa satu contoh saja",
+       "lupa domain",
+       "tertukar simetris dan antisimetris",
+       "cara memperbaiki",
+       "latihan memeriksa sifat relasi"
+      ]
+     ],
+     [
+      "latihan memeriksa sifat",
+      [
+       "soal refleksif",
+       "soal simetris",
+       "soal transitif",
+       "pembahasan",
+       "mencatat pasangan yang diuji"
+      ]
+     ],
+     [
+      "relasi dalam kehidupan",
+      [
+       "relasi keluarga",
+       "relasi teman sekelas",
+       "contoh data",
+       "menilai kegunaan",
+       "memberi contoh penyangkal"
+      ]
+     ],
+     [
+      "relasi pada bilangan",
+      [
+       "habis membagi",
+       "lebih kecil",
+       "contoh pemeriksaan",
+       "menyimpulkan",
+       "latihan memeriksa sifat relasi"
+      ]
+     ],
+     [
+      "soal cerita relasi",
+      [
+       "membaca data",
+       "menyusun pasangan",
+       "memeriksa sifat",
+       "menyimpulkan",
+       "mencatat pasangan yang diuji"
+      ]
+     ],
+     [
+      "kajian kasus peta pertemanan kelas",
+      [
+       "mendata pertemanan",
+       "memeriksa sifat",
+       "menyimpulkan",
+       "menyusun laporan",
+       "memberi contoh penyangkal"
+      ]
+     ]
+    ],
+    [
+     [
+      "cara merepresentasikan relasi",
+      [
+       "daftar pasangan",
+       "matriks",
+       "diagram panah",
+       "memilih cara yang sesuai",
+       "latihan menggambar diagram panah"
+      ]
+     ],
+     [
+      "diagram panah",
+      [
+       "titik domain dan range",
+       "anak panah",
+       "contoh relasi kecil",
+       "memeriksa gambar",
+       "memeriksa isi matriks"
+      ]
+     ],
+     [
+      "membaca diagram panah",
+      [
+       "melacak arah panah",
+       "mencatat pasangan",
+       "contoh dua panah",
+       "memeriksa hasil",
+       "mencatat hasil bacaan"
+      ]
+     ],
+     [
+      "matriks relasi",
+      [
+       "baris untuk domain",
+       "kolom untuk range",
+       "angka nol dan satu",
+       "contoh matriks kecil",
+       "latihan menggambar diagram panah"
+      ]
+     ],
+     [
+      "menyusun matriks dari pasangan",
+      [
+       "menentukan urutan anggota",
+       "mengisi angka satu",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa isi matriks"
+      ]
+     ],
+     [
+      "matriks relasi refleksif",
+      [
+       "diagonal utama terisi",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil bacaan"
+      ]
+     ],
+     [
+      "matriks relasi simetris",
+      [
+       "matriks sama dengan transposnya",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggambar diagram panah"
+      ]
+     ],
+     [
+      "matriks relasi transitif",
+      [
+       "memeriksa rantai",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa isi matriks"
+      ]
+     ],
+     [
+      "diagram panah dan sifat",
+      [
+       "panah balik untuk simetris",
+       "panah diri untuk refleksif",
+       "contoh pembanding",
+       "menyimpulkan",
+       "mencatat hasil bacaan"
+      ]
+     ],
+     [
+      "relasi invers dalam matriks",
+      [
+       "transpos matriks",
+       "contoh hitungan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggambar diagram panah"
+      ]
+     ],
+     [
+      "komposisi relasi dalam matriks",
+      [
+       "perkalian matriks logika",
+       "contoh kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa isi matriks"
+      ]
+     ],
+     [
+      "representasi relasi di komputer",
+      [
+       "tabel basis data",
+       "contoh dua tabel",
+       "memeriksa hasil",
+       "menilai kegunaan",
+       "mencatat hasil bacaan"
+      ]
+     ],
+     [
+      "kesalahan umum representasi",
+      [
+       "urutan anggota tak konsisten",
+       "salah membaca baris kolom",
+       "panah terbalik",
+       "cara memperbaiki",
+       "latihan menggambar diagram panah"
+      ]
+     ],
+     [
+      "latihan diagram panah",
+      [
+       "soal relasi kecil",
+       "soal sifat",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa isi matriks"
+      ]
+     ],
+     [
+      "latihan matriks relasi",
+      [
+       "soal menyusun",
+       "soal memeriksa sifat",
+       "soal transpos",
+       "pembahasan",
+       "mencatat hasil bacaan"
+      ]
+     ],
+     [
+      "membandingkan tiga representasi",
+      [
+       "kelebihan daftar",
+       "kelebihan matriks",
+       "kelebihan diagram",
+       "menyimpulkan",
+       "latihan menggambar diagram panah"
+      ]
+     ],
+     [
+      "soal cerita representasi",
+      [
+       "membaca data",
+       "memilih representasi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa isi matriks"
+      ]
+     ],
+     [
+      "kajian kasus jadwal pelajaran",
+      [
+       "menyusun relasi guru dan kelas",
+       "memilih representasi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil bacaan"
+      ]
+     ]
+    ],
+    [
+     [
+      "relasi ekuivalen",
+      [
+       "refleksif simetris transitif",
+       "contoh kesamaan",
+       "contoh kongruensi",
+       "memeriksa hasil",
+       "latihan membentuk kelas"
+      ]
+     ],
+     [
+      "kelas ekuivalen",
+      [
+       "kumpulan anggota setara",
+       "contoh kelas sisa",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa tiga sifat"
+      ]
+     ],
+     [
+      "kelas ekuivalen saling lepas",
+      [
+       "irisan kelas kosong",
+       "contoh dua kelas",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil pembagian"
+      ]
+     ],
+     [
+      "relasi ekuivalen membentuk partisi",
+      [
+       "setiap anggota di satu kelas",
+       "contoh pembagian",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membentuk kelas"
+      ]
+     ],
+     [
+      "partisi memberi relasi ekuivalen",
+      [
+       "dari bagian ke hubungan",
+       "contoh pembagian",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa tiga sifat"
+      ]
+     ],
+     [
+      "relasi kongruensi modulo",
+      [
+       "definisi sisa sama",
+       "contoh modulo tiga",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil pembagian"
+      ]
+     ],
+     [
+      "kelas kongruensi",
+      [
+       "kelas sisa nol",
+       "kelas sisa satu",
+       "contoh himpunan sisa",
+       "memeriksa hasil",
+       "latihan membentuk kelas"
+      ]
+     ],
+     [
+      "urutan parsial",
+      [
+       "refleksif antisimetris transitif",
+       "contoh himpunan bagian",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa tiga sifat"
+      ]
+     ],
+     [
+      "diagram Hasse",
+      [
+       "menggambar tanpa panah diri",
+       "contoh himpunan kuasa kecil",
+       "memeriksa gambar",
+       "menyimpulkan",
+       "mencatat hasil pembagian"
+      ]
+     ],
+     [
+      "unsur minimal dan maksimal",
+      [
+       "definisi kedua istilah",
+       "contoh pembagi bilangan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membentuk kelas"
+      ]
+     ],
+     [
+      "batas atas dan bawah",
+      [
+       "batas atas",
+       "batas bawah",
+       "contoh bilangan",
+       "memeriksa hasil",
+       "memeriksa tiga sifat"
+      ]
+     ],
+     [
+      "urutan total dan parsial",
+      [
+       "semua pasangan sebanding",
+       "contoh garis bilangan",
+       "membandingkan",
+       "menyimpulkan",
+       "mencatat hasil pembagian"
+      ]
+     ],
+     [
+      "kesalahan umum relasi ekuivalen",
+      [
+       "melewatkan sifat refleksif",
+       "salah menyusun kelas",
+       "tertukar urutan parsial",
+       "cara memperbaiki",
+       "latihan membentuk kelas"
+      ]
+     ],
+     [
+      "latihan relasi ekuivalen",
+      [
+       "soal memeriksa sifat",
+       "soal menyusun kelas",
+       "soal modulo",
+       "pembahasan",
+       "memeriksa tiga sifat"
+      ]
+     ],
+     [
+      "latihan urutan parsial",
+      [
+       "soal diagram Hasse",
+       "soal unsur ekstrem",
+       "soal campuran",
+       "pembahasan",
+       "mencatat hasil pembagian"
+      ]
+     ],
+     [
+      "relasi ekuivalen dalam pengelompokan",
+      [
+       "contoh pembagian kelas",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rapi",
+       "latihan membentuk kelas"
+      ]
+     ],
+     [
+      "soal cerita pengelompokan siswa",
+      [
+       "membaca aturan",
+       "membentuk kelas",
+       "memeriksa syarat",
+       "menyimpulkan",
+       "memeriksa tiga sifat"
+      ]
+     ],
+     [
+      "kajian kasus pengelompokan barang",
+      [
+       "membaca kriteria",
+       "membentuk kelas",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil pembagian"
+      ]
+     ]
+    ],
+    [
+     [
+      "pengertian fungsi",
+      [
+       "aturan pemasangan",
+       "satu masukan satu keluaran",
+       "contoh dua bukan fungsi",
+       "memeriksa hasil",
+       "latihan menguji sifat fungsi"
+      ]
+     ],
+     [
+      "notasi fungsi",
+      [
+       "lambang fungsi",
+       "menuliskan nilai fungsi",
+       "contoh dua fungsi",
+       "memeriksa hasil",
+       "memeriksa pasangan masukan keluaran"
+      ]
+     ],
+     [
+      "domain kodomain dan range",
+      [
+       "daerah asal",
+       "daerah kawan",
+       "daerah hasil",
+       "memeriksa hasil",
+       "mencatat kesimpulan"
+      ]
+     ],
+     [
+      "menyajikan fungsi",
+      [
+       "rumus",
+       "tabel",
+       "grafik",
+       "contoh tiga cara",
+       "latihan menguji sifat fungsi"
+      ]
+     ],
+     [
+      "fungsi injektif",
+      [
+       "masukan berbeda keluaran berbeda",
+       "contoh garis lurus",
+       "contoh bukan injektif",
+       "memeriksa hasil",
+       "memeriksa pasangan masukan keluaran"
+      ]
+     ],
+     [
+      "fungsi surjektif",
+      [
+       "setiap kodomain terpakai",
+       "contoh fungsi kuadrat terbatas",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat kesimpulan"
+      ]
+     ],
+     [
+      "fungsi bijektif",
+      [
+       "injektif sekaligus surjektif",
+       "contoh fungsi linear",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menguji sifat fungsi"
+      ]
+     ],
+     [
+      "uji injektif dengan grafik",
+      [
+       "garis mendatar",
+       "contoh grafik parabola",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa pasangan masukan keluaran"
+      ]
+     ],
+     [
+      "fungsi pada himpunan berhingga",
+      [
+       "domain kecil",
+       "menghitung kemungkinan",
+       "contoh dua himpunan",
+       "memeriksa hasil",
+       "mencatat kesimpulan"
+      ]
+     ],
+     [
+      "banyaknya fungsi",
+      [
+       "aturan perkalian",
+       "contoh domain tiga kodomain dua",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menguji sifat fungsi"
+      ]
+     ],
+     [
+      "fungsi khusus",
+      [
+       "fungsi identitas",
+       "fungsi konstan",
+       "fungsi nilai mutlak",
+       "contoh grafik",
+       "memeriksa pasangan masukan keluaran"
+      ]
+     ],
+     [
+      "fungsi dan relasi",
+      [
+       "fungsi sebagai relasi khusus",
+       "syarat keunikan keluaran",
+       "contoh relasi bukan fungsi",
+       "memeriksa hasil",
+       "mencatat kesimpulan"
+      ]
+     ],
+     [
+      "kesalahan umum fungsi",
+      [
+       "satu masukan dua keluaran",
+       "tertukar domain dan kodomain",
+       "salah menguji injektif",
+       "cara memperbaiki",
+       "latihan menguji sifat fungsi"
+      ]
+     ],
+     [
+      "latihan menentukan sifat fungsi",
+      [
+       "soal injektif",
+       "soal surjektif",
+       "soal bijektif",
+       "pembahasan",
+       "memeriksa pasangan masukan keluaran"
+      ]
+     ],
+     [
+      "latihan menghitung banyak fungsi",
+      [
+       "soal domain kecil",
+       "soal fungsi bijektif",
+       "soal campuran",
+       "pembahasan",
+       "mencatat kesimpulan"
+      ]
+     ],
+     [
+      "fungsi dalam kehidupan",
+      [
+       "harga barang",
+       "suhu harian",
+       "contoh data",
+       "menilai kegunaan",
+       "latihan menguji sifat fungsi"
+      ]
+     ],
+     [
+      "soal cerita fungsi",
+      [
+       "membaca aturan pemasangan",
+       "menentukan sifat",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa pasangan masukan keluaran"
+      ]
+     ],
+     [
+      "kajian kasus konversi satuan",
+      [
+       "menghubungkan dua satuan",
+       "memeriksa bijektif",
+       "menyimpulkan",
+       "menuliskan laporan",
+       "mencatat kesimpulan"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan komposisi fungsi",
+      [
+       "dua fungsi berurutan",
+       "urutan berpengaruh",
+       "contoh dua rumus",
+       "memeriksa hasil",
+       "latihan menghitung komposisi"
+      ]
+     ],
+     [
+      "notasi komposisi",
+      [
+       "lambang komposisi",
+       "membaca arah pengerjaan",
+       "contoh hitung",
+       "memeriksa hasil",
+       "memeriksa urutan pengerjaan"
+      ]
+     ],
+     [
+      "menghitung nilai komposisi",
+      [
+       "substitusi bertahap",
+       "contoh bilangan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rumus akhir"
+      ]
+     ],
+     [
+      "sifat komposisi tidak komutatif",
+      [
+       "contoh dua urutan",
+       "membandingkan hasil",
+       "memeriksa",
+       "menyimpulkan",
+       "latihan menghitung komposisi"
+      ]
+     ],
+     [
+      "sifat asosiatif komposisi",
+      [
+       "tiga fungsi",
+       "contoh hitung",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan pengerjaan"
+      ]
+     ],
+     [
+      "domain komposisi",
+      [
+       "syarat keluaran masuk domain kedua",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rumus akhir"
+      ]
+     ],
+     [
+      "fungsi identitas pada komposisi",
+      [
+       "tidak mengubah hasil",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung komposisi"
+      ]
+     ],
+     [
+      "invers fungsi",
+      [
+       "membalik pasangan",
+       "syarat bijektif",
+       "contoh fungsi linear",
+       "memeriksa hasil",
+       "memeriksa urutan pengerjaan"
+      ]
+     ],
+     [
+      "menentukan rumus invers",
+      [
+       "menukar lalu menyelesaikan",
+       "contoh fungsi linear",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rumus akhir"
+      ]
+     ],
+     [
+      "invers dan grafik",
+      [
+       "pencerminan terhadap garis diagonal",
+       "contoh grafik",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung komposisi"
+      ]
+     ],
+     [
+      "komposisi dengan invers",
+      [
+       "hasil fungsi identitas",
+       "contoh dua arah",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan pengerjaan"
+      ]
+     ],
+     [
+      "invers dari komposisi",
+      [
+       "urutan dibalik",
+       "contoh dua fungsi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rumus akhir"
+      ]
+     ],
+     [
+      "kesalahan umum komposisi",
+      [
+       "salah urutan",
+       "lupa domain",
+       "menganggap selalu komutatif",
+       "cara memperbaiki",
+       "latihan menghitung komposisi"
+      ]
+     ],
+     [
+      "latihan komposisi",
+      [
+       "soal dua fungsi",
+       "soal tiga fungsi",
+       "soal nilai komposisi",
+       "pembahasan",
+       "memeriksa urutan pengerjaan"
+      ]
+     ],
+     [
+      "latihan invers",
+      [
+       "soal fungsi linear",
+       "soal komposisi invers",
+       "soal campuran",
+       "pembahasan",
+       "menuliskan rumus akhir"
+      ]
+     ],
+     [
+      "komposisi dalam pemrograman",
+      [
+       "fungsi bertingkat",
+       "contoh dua langkah",
+       "memeriksa hasil",
+       "menilai kegunaan",
+       "latihan menghitung komposisi"
+      ]
+     ],
+     [
+      "soal cerita konversi ganda",
+      [
+       "membaca dua aturan konversi",
+       "menyusun komposisi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan pengerjaan"
+      ]
+     ],
+     [
+      "kajian kasus konversi suhu dan mata uang",
+      [
+       "menyusun dua fungsi",
+       "menyusun komposisi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "menuliskan rumus akhir"
+      ]
+     ]
+    ]
+   ]
+  }
+ }
+}
