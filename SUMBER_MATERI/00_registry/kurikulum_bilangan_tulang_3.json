@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Teori Bilangan",
+ "rumpun": {
+  "03. Fungsi Aritmetik dan Akar Primitif": {
+   "buku": [
+    "Fungsi Euler Phi dan Fungsi Aritmetik Multiplikatif",
+    "Pembagi dan Jumlah Pembagi: Bilangan Sempurna hingga Mersenne",
+    "Inversi Mobius dan Fungsi Aritmetik Lanjutan",
+    "Akar Primitif, Ordo Bilangan, dan Teori Indeks",
+    "Pecahan Desimal Periodik dan Periode Primitif"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan fungsi aritmetik",
+      [
+       "memetakan bilangan ke bilangan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung phi",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "definisi fungsi Euler phi",
+      [
+       "banyak bilangan saling prima",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "menghitung phi dari faktorisasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung phi"
+      ]
+     ],
+     [
+      "sifat multiplikatif phi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung phi",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "fungsi multiplikatif penuh dan tidak penuh",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "phi untuk pangkat prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung phi"
+      ]
+     ],
+     [
+      "identitas jumlah phi atas pembagi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung phi",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "contoh fungsi aritmetik lain",
+      [
+       "fungsi satuan",
+       "fungsi banyak pembagi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "phi dan banyaknya elemen terbalikkan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung phi"
+      ]
+     ],
+     [
+      "menaksir phi bilangan besar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung phi",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "tabel nilai phi",
+      [
+       "kolom bilangan",
+       "kolom phi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "kesalahan umum fungsi phi",
+      [
+       "menganggap phi selalu genap tanpa syarat",
+       "lupa sifat multiplikatif",
+       "salah faktorisasi",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan menghitung phi",
+      [
+       "soal pangkat prima",
+       "soal hasil kali prima",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung phi",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "latihan sifat multiplikatif",
+      [
+       "soal dua faktor",
+       "soal tiga faktor",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "soal cerita banyak bilangan saling prima",
+      [
+       "membaca data",
+       "menghitung phi",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir perbandingan phi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung phi",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "phi dan teorema Euler",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sifat multiplikatif"
+      ]
+     ],
+     [
+      "kajian kasus penyusunan tabel phi",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan fungsi pembagi",
+      [
+       "banyak dan jumlah pembagi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung banyak pembagi",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "rumus banyak pembagi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "rumus jumlah pembagi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung banyak pembagi"
+      ]
+     ],
+     [
+      "sifat multiplikatif kedua fungsi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung banyak pembagi",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "jumlah pembagi sejati",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "bilangan sempurna",
+      [
+       "definisi",
+       "contoh enam dan dua puluh delapan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "bentuk bilangan sempurna genap",
+      [
+       "kaitan dengan prima Mersenne",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung banyak pembagi",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "bilangan Mersenne",
+      [
+       "bentuk dua pangkat dikurangi satu",
+       "contoh prima Mersenne",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "bilangan sahabat dan sejenis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung banyak pembagi"
+      ]
+     ],
+     [
+      "bilangan berlimpah dan berkurang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung banyak pembagi",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "tabel bilangan dan jumlah pembagi",
+      [
+       "kolom bilangan",
+       "kolom jumlah pembagi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "kesalahan umum fungsi pembagi",
+      [
+       "lupa menambahkan satu pada pangkat",
+       "salah menghitung hasil kali suku",
+       "menyamakan sempurna dan prima",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan banyak pembagi",
+      [
+       "soal pangkat prima",
+       "soal dua prima",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung banyak pembagi",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "latihan jumlah pembagi",
+      [
+       "soal pangkat prima",
+       "soal dua prima",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "soal cerita memeriksa bilangan sempurna",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir jumlah pembagi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung banyak pembagi",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "Mersenne dan uji prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa jumlahnya"
+      ]
+     ],
+     [
+      "kajian kasus penelusuran bilangan sempurna kecil",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan fungsi Mobius",
+      [
+       "nilai bergantung faktor prima",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun jumlah atas pembagi",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "menghitung nilai Mobius",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "sifat multiplikatif Mobius",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun jumlah atas pembagi"
+      ]
+     ],
+     [
+      "jumlah Mobius atas pembagi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun jumlah atas pembagi",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "teorema inversi Mobius",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "menerapkan inversi pada phi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun jumlah atas pembagi"
+      ]
+     ],
+     [
+      "menerapkan inversi pada fungsi pembagi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun jumlah atas pembagi",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "identitas aritmetik turunan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "fungsi aritmetik lanjutan lain",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun jumlah atas pembagi"
+      ]
+     ],
+     [
+      "menaksir nilai rata-rata fungsi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun jumlah atas pembagi",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "tabel fungsi dan inversinya",
+      [
+       "kolom fungsi",
+       "kolom hasil inversi",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "kesalahan umum inversi",
+      [
+       "salah menentukan pembagi",
+       "lupa syarat kuadrat",
+       "salah tanda Mobius",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan nilai Mobius",
+      [
+       "soal bilangan kecil",
+       "soal bilangan sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun jumlah atas pembagi",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "latihan inversi",
+      [
+       "soal phi",
+       "soal fungsi pembagi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "soal cerita menghitung jumlah bersyarat",
+      [
+       "membaca data",
+       "menyusun jumlah atas pembagi",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir hasil inversi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun jumlah atas pembagi",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "inversi dan struktur pembagi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa inversi"
+      ]
+     ],
+     [
+      "kajian kasus penyusunan tabel Mobius",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan ordo bilangan",
+      [
+       "pangkat terkecil yang bersisa satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mencari ordo",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "menghitung ordo",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "sifat ordo",
+      [
+       "pembagi phi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "gagasan akar primitif",
+      [
+       "pembangkit seluruh kelas terbalikkan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mencari ordo",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "keberadaan akar primitif",
+      [
+       "modulus prima",
+       "modulus pangkat prima",
+       "contoh kasus",
+       "memeriksa hasil",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "mencari akar primitif",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari ordo"
+      ]
+     ],
+     [
+      "teori indeks",
+      [
+       "logaritma diskret modulo prima",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mencari ordo",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "menyelesaikan dengan indeks",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "jumlah akar primitif",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari ordo"
+      ]
+     ],
+     [
+      "ordo dan sisa kuadratik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari ordo",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "tabel ordo dan akar",
+      [
+       "kolom modulus",
+       "kolom akar primitif",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "kesalahan umum ordo",
+      [
+       "menganggap ordo selalu phi",
+       "lupa memeriksa pembagi phi",
+       "salah memilih kandidat akar",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan menghitung ordo",
+      [
+       "soal modulus prima kecil",
+       "soal modulus prima besar",
+       "soal campuran",
+       "pembahasan",
+       "latihan mencari ordo",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "latihan akar primitif",
+      [
+       "soal modulus prima",
+       "soal modulus pangkat",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "soal cerita mencari pembangkit sisa",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak akar primitif",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencari ordo",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "indeks dan tabel logaritma",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa akar primitif"
+      ]
+     ],
+     [
+      "kajian kasus tabel indeks modulo prima kecil",
+      [
+       "membaca data",
+       "menyusun tabel",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan desimal berulang",
+      [
+       "sisa pembagian berulang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mengubah pecahan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "desimal berhenti dan berulang",
+      [
+       "syarat penyebut",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "panjang periode pecahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengubah pecahan"
+      ]
+     ],
+     [
+      "hubungan periode dan ordo sepuluh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengubah pecahan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "periode maksimum",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "periode primitif",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengubah pecahan"
+      ]
+     ],
+     [
+      "mengubah desimal berulang menjadi pecahan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengubah pecahan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "desimal dengan awalan tak berulang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "periode pada penyebut gabungan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengubah pecahan"
+      ]
+     ],
+     [
+      "menaksir panjang periode",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengubah pecahan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "tabel pecahan dan periode",
+      [
+       "kolom pecahan",
+       "kolom panjang periode",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "kesalahan umum desimal periodik",
+      [
+       "salah menandai bagian berulang",
+       "menganggap semua pecahan berhenti",
+       "salah menghitung ordo",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan pecahan berhenti",
+      [
+       "soal penyebut dua dan lima",
+       "soal penyebut gabungan",
+       "soal campuran",
+       "pembahasan",
+       "latihan mengubah pecahan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "latihan periode",
+      [
+       "soal penyebut prima",
+       "soal penyebut gabungan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "soal cerita siklus angka desimal",
+      [
+       "membaca data",
+       "menghitung ordo",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir panjang periode",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mengubah pecahan",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "periode dan struktur sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa panjang periode"
+      ]
+     ],
+     [
+      "kajian kasus tabel periode penyebut prima",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "fungsi Euler phi, sifat multiplikatif, identitas jumlah atas pembagi, serta hubungan phi dengan sistem residu; fungsi pembagi dan jumlahnya menjadi milik Buku 11, inversi Mobius beserta identitas turunannya menjadi milik Buku 12, teorema Euler terkaitnya menjadi milik Buku 09.",
+    "fungsi pembagi, bilangan sempurna, bilangan persahabatan, serta bilangan Mersenne beserta keterkaitan faktorisasinya; terkaan perfect ganjil serta infinitude Mersenne menjadi milik Buku 39, fungsi phi menjadi milik Buku 10, faktorisasi komputasional bilangan besar menjadi milik cabang Ilmu Komputer.",
+    "fungsi Mobius, teorema inversi Mobius, serta identitas aritmetik turunan; fungsi pembagi serta phi-nya menjadi milik Buku 10-11, tinjauan deret serta konvergensinya menjadi milik cabang Calculus, hubungan dengan Hipotesis Riemann menjadi milik Buku 39.",
+    "ordo bilangan, eksponen minimum, akar primitif, serta teori indeks; periode pecahan desimalnya menjadi milik Buku 14, residu kuadratik serta karakternya menjadi milik rumpun 04, eksponen Euler serta teoremanya menjadi milik Buku 09, penerapan pseudorandom komputasionalnya menjadi milik cabang Ilmu Komputer.",
+    "representasi desimal bilangan, periode pecahan desimal, serta hubungannya dengan ordo dan akar primitif; pecahan lanjut beserta konvergennya menjadi milik Buku 24, fungsi phi serta teorema Euler-nya menjadi milik Buku 09-10, penerapan hashing komputasionalnya menjadi milik cabang Ilmu Komputer."
+   ]
+  }
+ }
+}

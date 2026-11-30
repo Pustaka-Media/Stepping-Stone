@@ -1,0 +1,776 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Teori Bilangan",
+ "rumpun": {
+  "02. Kongruensi dan Teorema Sisa": {
+   "buku": [
+    "Kongruensi: Sifat, Sistem Residu, dan Ciri Habis-Bagi",
+    "Persamaan Kongruensi Linier dan Penyelesaiannya",
+    "Teorema Sisa Cina dan Sistem Kongruensi Simultan",
+    "Teorema Fermat Kecil, Wilson, dan Euler"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan kongruensi",
+      [
+       "dua bilangan bersisa sama",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung sisa",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "sifat kongruensi",
+      [
+       "penjumlahan",
+       "perkalian",
+       "pangkat",
+       "contoh kasus",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "kelas residu",
+      [
+       "himpunan bersisa sama",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "sistem residu lengkap",
+      [
+       "wakil tiap kelas",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung sisa",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "sistem residu tereduksi",
+      [
+       "hanya yang saling prima",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "aritmetika modulo",
+      [
+       "penjumlahan dan perkalian pada sisa",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "ciri habis dibagi dua dan lima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sisa",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "ciri habis dibagi tiga dan sembilan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "ciri habis dibagi sebelas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sisa"
+      ]
+     ],
+     [
+      "menyusun ciri habis-bagi baru",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sisa",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "tabel ciri habis-bagi",
+      [
+       "kolom pembagi",
+       "kolom aturan sisa",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "kesalahan umum kongruensi",
+      [
+       "membagi kedua ruas tanpa syarat",
+       "salah memakai sisa negatif",
+       "mencampur modulo berbeda",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan sifat kongruensi",
+      [
+       "soal penjumlahan",
+       "soal pangkat",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung sisa",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "latihan ciri habis-bagi",
+      [
+       "soal tiga dan sembilan",
+       "soal sebelas",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "soal cerita sisa pembagian barang",
+      [
+       "membaca data",
+       "memakai modulo",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir sisa besar",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung sisa",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "kongruensi dan penomoran berulang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelas residu"
+      ]
+     ],
+     [
+      "kajian kasus pola angka terakhir suatu pangkat",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan persamaan kongruensi linier",
+      [
+       "ax sama dengan b modulo m",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun kongruensi",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "syarat solusi ada",
+      [
+       "FPB a dan m membagi b",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "banyak solusi",
+      [
+       "sejumlah FPB solusi berbeda",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menyelesaikan dengan invers",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "menyelesaikan dengan Euclid",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "menyelesaikan dengan penyerdehanaan modulus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi"
+      ]
+     ],
+     [
+      "sistem dua kongruensi sederhana",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "tafsiran solusi pada rentang sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "kongruensi linier dan Diophantine",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi"
+      ]
+     ],
+     [
+      "penerapan pada sisa pembagian berulang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "tabel langkah penyelesaian",
+      [
+       "kolom langkah",
+       "kolom hasil antara",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "kesalahan umum kongruensi linier",
+      [
+       "membagi tanpa memeriksa FPB",
+       "melupakan solusi tambahan",
+       "salah memilih invers",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan FPB satu",
+      [
+       "soal sederhana",
+       "soal modulus besar",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun kongruensi",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "latihan FPB lebih dari satu",
+      [
+       "soal dua solusi",
+       "soal tiga solusi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "soal cerita pembagian bersisa tetap",
+      [
+       "membaca masalah",
+       "menyusun kongruensi",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak solusi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kongruensi",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "kongruensi dan pengulangan sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa banyak solusi"
+      ]
+     ],
+     [
+      "kajian kasus sisa pembagian jadwal berkala",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan sistem kongruensi simultan",
+      [
+       "beberapa syarat sisa sekaligus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menggabungkan dua kongruensi",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "teorema sisa cina",
+      [
+       "syarat modulus saling prima",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "konstruksi solusi langsung",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggabungkan dua kongruensi"
+      ]
+     ],
+     [
+      "solusi tunggal modulo hasil kali",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggabungkan dua kongruensi",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "sistem tiga kongruensi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "sistem dengan modulus tidak saling prima",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggabungkan dua kongruensi"
+      ]
+     ],
+     [
+      "memeriksa keselarasan sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggabungkan dua kongruensi",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "penerapan pada sisa berantai",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "menyusun soal sisa menjadi sistem",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggabungkan dua kongruensi"
+      ]
+     ],
+     [
+      "tafsiran solusi terbesar di bawah batas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggabungkan dua kongruensi",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "tabel langkah sisa cina",
+      [
+       "kolom kongruensi",
+       "kolom hasil gabung",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "kesalahan umum sisa cina",
+      [
+       "memakai modulus tidak saling prima tanpa syarat",
+       "salah menghitung hasil kali",
+       "melupakan ketunggalan modulo",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan dua modulus",
+      [
+       "soal saling prima",
+       "soal tidak saling prima",
+       "soal campuran",
+       "pembahasan",
+       "latihan menggabungkan dua kongruensi",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "latihan tiga modulus",
+      [
+       "soal sederhana",
+       "soal modulus besar",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "soal cerita jumlah barang bersisa",
+      [
+       "membaca data",
+       "menyusun sistem",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir solusi terkecil",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menggabungkan dua kongruensi",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "tabel sistem dan solusi",
+      [
+       "kolom modulus",
+       "kolom sisa",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ketunggalan"
+      ]
+     ],
+     [
+      "kajian kasus penentuan tanggal berulang",
+      [
+       "membaca data",
+       "menyelesaikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan teorema Fermat kecil",
+      [
+       "pangkat modulo prima",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memakai teorema kecil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "pemakaian teorema Fermat kecil",
+      [
+       "menurunkan pangkat besar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "bentuk ekuivalen teorema",
+      [
+       "perkalian dengan basis",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "teorema Wilson",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai teorema kecil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "tafsiran balik teorema Wilson",
+      [
+       "sebagai uji keprimaan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "teorema Euler",
+      [
+       "pangkat fungsi phi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "pemakaian teorema Euler",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai teorema kecil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "hubungan ketiga teorema",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "pangkat negatif modulo",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai teorema kecil"
+      ]
+     ],
+     [
+      "jumlah sisa berpangkat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai teorema kecil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "tabel teorema dan syaratnya",
+      [
+       "kolom teorema",
+       "kolom syarat pemakaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "kesalahan umum teorema sisa",
+      [
+       "memakai Fermat dengan modulus komposit",
+       "lupa memeriksa kesalingan prima",
+       "salah menghitung phi",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan Fermat kecil",
+      [
+       "soal pangkat besar",
+       "soal sisa pembagian",
+       "soal campuran",
+       "pembahasan",
+       "latihan memakai teorema kecil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "latihan Euler dan Wilson",
+      [
+       "soal modulus komposit",
+       "soal Wilson",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "soal cerita sisa pangkat raksasa",
+      [
+       "membaca data",
+       "memakai teorema",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kerja hitung yang dihemat",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memakai teorema kecil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "teorema dan struktur sisa",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "kajian kasus penerapan pada sisa berulang",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "kongruensi dan sifatnya, sistem residu lengkap serta sederhana, serta ciri habis-bagi sebagai konsekuensi kongruensi; penerapan kalender serta penjadwalannya menjadi milik Buku 34-35, kongruensi kuadratisnya menjadi milik rumpun 04, indeks serta akar primitifnya menjadi milik Buku 13.",
+    "persamaan linier modulo m, invers modular, serta teorema solvabilitasnya; sistem kongruensi luas melalui Teorema Sisa Cina menjadi milik Buku 08, persamaan Diophantine linear setaranya menjadi milik Buku 20, algoritma invers modular komputasionalnya menjadi milik cabang Ilmu Komputer.",
+    "Teorema Sisa Cina, sistem kongruensi simultan, serta konstruksi solusi unik modulo hasil kali; kongruensi tunggalnya menjadi milik Buku 06-07, penerapan kalender serta penjadwalannya menjadi milik Buku 34-35, aplikasi kriptografinya menjadi milik cabang Aljabar Buku 35.",
+    "Teorema Kecil Fermat, Teorema Wilson, Teorema Euler, serta konsekuensi kelasnya; fungsi Euler phi beserta sifatnya menjadi milik Buku 10, kriteria Euler kuadratiknya menjadi milik rumpun 04, bukti lanjutannya melalui akar primitif menjadi milik Buku 13."
+   ]
+  }
+ }
+}
