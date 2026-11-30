@@ -276,32 +276,32 @@
 </details>
 
 <details>
-<summary><h2>Bab 9: Korrelasi sebagai ukuran teori</h2></summary>
+<summary><h2>Bab 9: Korelasi sebagai ukuran teori</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun tabel bersama, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari korelasi dua peubah diskrit sampai mencatat hasil, dengan penekanan pada contoh hitung korelasi.</p>
 
 <details>
-<summary><h3>A. Contoh kasus</h3></summary>
+<summary><h3>A. Korelasi dua peubah diskrit</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memeriksa hasil</h3></summary>
+<summary><h3>B. Contoh hitung korelasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyimpulkan</h3></summary>
+<summary><h3>C. Memeriksa tanda korelasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mencatat hasil</h3></summary>
+<summary><h3>D. Menyimpulkan arah hubungan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Latihan menyusun tabel bersama</h3></summary>
+<summary><h3>E. Mencatat hasil</h3></summary>
 
 </details>
 

@@ -205,53 +205,53 @@
      [
       "gagasan aproksimasi distribusi",
       [
-       "bentuk rumit didekati bentuk baku",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "latihan menghampiri sebaran",
+       "alasan bentuk rumit didekati bentuk baku",
+       "syarat bentuk baku yang dipakai",
+       "contoh hampiran peluang ekor",
+       "memeriksa ketepatan hampiran",
+       "menyimpulkan batas keberlakuan",
        "memeriksa ketepatan"
       ]
      ],
      [
       "teorema batas pusat sebagai alat",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "memeriksa ketepatan"
+       "pernyataan teorema batas pusat",
+       "syarat ukuran contoh",
+       "contoh bentuk baku rata-rata contoh",
+       "memeriksa galat baku rata-rata",
+       "menyimpulkan syarat pemakaian"
       ]
      ],
      [
       "menghampiri sebaran rata-rata contoh",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menghampiri sebaran"
+       "bentuk baku rata-rata contoh",
+       "contoh hitung peluang rata-rata",
+       "memeriksa ketepatan hampiran",
+       "menyimpulkan selang keberlakuan",
+       "mencatat nilai z rata-rata"
       ]
      ],
      [
       "menghampiri sebaran jumlah",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menghampiri sebaran",
+       "bentuk baku jumlah peubah",
+       "contoh hitung peluang jumlah",
+       "memeriksa ketepatan hampiran jumlah",
+       "menyimpulkan syarat jumlah peubah",
+       "mencatat nilai z jumlah",
        "memeriksa ketepatan"
       ]
      ],
      [
       "menghampiri binomial dengan normal",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "memeriksa ketepatan"
+       "syarat hamparan sebaran binomial",
+       "contoh hitung peluang binomial",
+       "memeriksa galat hamparan binomial",
+       "menyimpulkan batas pemakaian binomial",
+       "mencatat nilai z binomial"
       ]
      ],
      [
@@ -394,7 +394,7 @@
       "gagasan sebaran diskrit sebagai alat",
       [
        "model data cacah dan kejadian langka",
-       "contoh kasus",
+       "contoh data cacah nyata",
        "memeriksa hasil",
        "menyimpulkan",
        "latihan memilih sebaran",
@@ -404,30 +404,30 @@
      [
       "sebaran binomial untuk cacah keberhasilan",
       [
-       "contoh kasus",
+       "cacah keberhasilan dalam n percobaan",
+       "contoh hitung cacat per lot",
        "memeriksa hasil",
        "menyimpulkan",
-       "mencatat hasil",
        "memeriksa parameternya"
       ]
      ],
      [
       "sebaran geometrik untuk waktu tunggu",
       [
-       "contoh kasus",
+       "menunggu keberhasilan pertama",
+       "contoh hitung antrean inspeksi",
        "memeriksa hasil",
        "menyimpulkan",
-       "mencatat hasil",
-       "latihan memilih sebaran"
+       "mencatat hasil"
       ]
      ],
      [
       "sebaran Poisson untuk kejadian langka",
       [
-       "contoh kasus",
+       "laju kejadian per satuan waktu",
+       "contoh hitung klaim harian",
        "memeriksa hasil",
        "menyimpulkan",
-       "mencatat hasil",
        "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
@@ -435,10 +435,10 @@
      [
       "sebaran hipergeometrik untuk populasi kecil",
       [
-       "contoh kasus",
+       "pengambilan tanpa pengembalian dari populasi kecil",
+       "contoh hitung uji petik gudang",
        "memeriksa hasil",
        "menyimpulkan",
-       "mencatat hasil",
        "memeriksa parameternya"
       ]
      ],
@@ -455,10 +455,10 @@
      [
       "menaksir peluang dan harapan",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "peluang cacat satu shift",
+       "contoh hitung peluang cacat",
+       "memeriksa peluang per sebaran",
+       "menyimpulkan peluang terpilih",
        "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
@@ -466,30 +466,30 @@
      [
       "menaksir varian dan simpangan",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "ragam cacat harian",
+       "contoh hitung ragam cacat",
+       "memeriksa ragam per sebaran",
+       "menyimpulkan simpangan terpilih",
        "memeriksa parameternya"
       ]
      ],
      [
       "memilih sebaran untuk data nyata",
       [
-       "contoh pembanding",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan memilih sebaran"
+       "kriteria memilih sebaran cacah",
+       "contoh memilih sebaran klaim",
+       "memeriksa kesesuaian pilihan",
+       "menyimpulkan pilihan sebaran",
+       "mencatat hasil"
       ]
      ],
      [
       "uji kesesuaian cepat dengan sebaran",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "langkah uji kesesuaian cacah",
+       "contoh uji kesesuaian cacat",
+       "memeriksa nilai uji kesesuaian",
+       "menyimpulkan keputusan kesesuaian",
        "latihan memilih sebaran",
        "memeriksa parameternya"
       ]
@@ -497,10 +497,10 @@
      [
       "tabel sebaran dan pemakaian",
       [
-       "kolom sebaran",
-       "kolom pemakaian pada data",
-       "contoh pengisian",
-       "memeriksa hasil",
+       "kolom sebaran cacah",
+       "kolom pemakaian pada data cacah",
+       "contoh pengisian tabel sebaran",
+       "memeriksa kelengkapan tabel",
        "memeriksa parameternya"
       ]
      ],
@@ -538,19 +538,19 @@
      [
       "soal cerita cacat produk per shift",
       [
-       "membaca data",
-       "memilih sebaran",
-       "menghitung",
-       "menyimpulkan",
+       "membaca data cacat per shift",
+       "memilih sebaran cacat",
+       "menghitung peluang cacat",
+       "menyimpulkan mutu shift",
        "mencatat hasil"
       ]
      ],
      [
       "menaksir peluang kejadian langka",
       [
-       "contoh pembanding",
-       "memeriksa kewajaran",
-       "menyimpulkan",
+       "contoh banding peluang langka",
+       "memeriksa kewajaran peluang langka",
+       "menyimpulkan peluang langka",
        "mencatat hasil",
        "latihan memilih sebaran",
        "memeriksa parameternya"
@@ -559,9 +559,9 @@
      [
       "sebaran diskrit dan keputusan mutu",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
+       "contoh keputusan mutu cacat",
+       "memeriksa dasar keputusan mutu",
+       "menyimpulkan keputusan mutu",
        "mencatat hasil",
        "memeriksa parameternya"
       ]
@@ -956,8 +956,8 @@
    ],
    "batas": [
     "konsep distribusi penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi distribusi menjadi milik Buku 06.",
-    "teorema nilai rata-rata besar-kecilan dan teorema batas pusat sebagai alat, termasuk aproksimasi normal untuk dekat-binomial dan dekat-Poisson. Bukti formal teorema menjadi milik cabang Probabilitas, pemakaiannya pada pendugaan dan pengujian menjadi milik rumpun 03 dan 04.",
-    "distribusi diskrit — binomial, Poisson, geometrik, hipergeometrik, dan negatif binomial — sebagai alat perhitungan harapan, varian, dan peluang sebaran. Teori kelima distribusi tersebut beserta pembangkitnya menjadi milik cabang Probabilitas Buku 10–11, distribusi uji t-khi-F menjadi milik Buku 09.",
+    "aproksimasi distribusi sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.",
+    "distribusi diskrit sebagai alat pemilihan untuk data cacah Statistika — mengenali pola cacah dan kejadian langka, memilih sebaran, menaksir peluang dan harapan, serta uji kesesuaian cepat. Penurunan serta sifat kelima sebaran menjadi milik cabang Probabilitas Buku 10–11, sebaran sampel menjadi milik Buku 05.",
     "distribusi kontinu — normal, eksponensial, gamma, dan beta — beserta sifat serta pemakaiannya pada data. Kalkulus penyusun densitas menjadi milik cabang Calculus, teori densitas umum menjadi milik cabang Probabilitas, distribusi uji sampel menjadi milik Buku 09.",
     "distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pengujian yang memakainya menjadi milik rumpun 04."
    ]

@@ -2,35 +2,35 @@
 
 <h2>Daftar Bab Buku 06</h2>
 
-<p><strong>Batas Cakupan:</strong> teorema nilai rata-rata besar-kecilan dan teorema batas pusat sebagai alat, termasuk aproksimasi normal untuk dekat-binomial dan dekat-Poisson. Bukti formal teorema menjadi milik cabang Probabilitas, pemakaiannya pada pendugaan dan pengujian menjadi milik rumpun 03 dan 04.</p>
+<p><strong>Batas Cakupan:</strong> aproksimasi distribusi sebagai alat Statistika — pemakaian hampiran normal untuk rata-rata contoh, jumlah, dan sebaran cacah, koreksi kesinambungan, serta syarat kecukupan. Pernyataan dan bukti teorema batas pusat menjadi milik cabang Probabilitas Buku 20, teori sebaran sampel menjadi milik Buku 05.</p>
 
 <details>
 <summary><h2>Bab 1: Gagasan aproksimasi distribusi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk rumit didekati bentuk baku sampai memeriksa ketepatan, dengan penekanan pada contoh kasus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari alasan bentuk rumit didekati bentuk baku sampai memeriksa ketepatan, dengan penekanan pada syarat bentuk baku yang dipakai.</p>
 
 <details>
-<summary><h3>A. Bentuk rumit didekati bentuk baku</h3></summary>
+<summary><h3>A. Alasan bentuk rumit didekati bentuk baku</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Contoh kasus</h3></summary>
+<summary><h3>B. Syarat bentuk baku yang dipakai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Memeriksa hasil</h3></summary>
+<summary><h3>C. Contoh hampiran peluang ekor</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyimpulkan</h3></summary>
+<summary><h3>D. Memeriksa ketepatan hampiran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Latihan menghampiri sebaran</h3></summary>
+<summary><h3>E. Menyimpulkan batas keberlakuan</h3></summary>
 
 </details>
 
@@ -44,30 +44,30 @@
 <details>
 <summary><h2>Bab 2: Teorema batas pusat sebagai alat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pernyataan teorema batas pusat sampai menyimpulkan syarat pemakaian, dengan penekanan pada syarat ukuran contoh.</p>
 
 <details>
-<summary><h3>A. Contoh kasus</h3></summary>
+<summary><h3>A. Pernyataan teorema batas pusat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memeriksa hasil</h3></summary>
+<summary><h3>B. Syarat ukuran contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyimpulkan</h3></summary>
+<summary><h3>C. Contoh bentuk baku rata-rata contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mencatat hasil</h3></summary>
+<summary><h3>D. Memeriksa galat baku rata-rata</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa ketepatan</h3></summary>
+<summary><h3>E. Menyimpulkan syarat pemakaian</h3></summary>
 
 </details>
 
@@ -76,30 +76,30 @@
 <details>
 <summary><h2>Bab 3: Menghampiri sebaran rata-rata contoh</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menghampiri sebaran, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk baku rata-rata contoh sampai mencatat nilai z rata-rata, dengan penekanan pada contoh hitung peluang rata-rata.</p>
 
 <details>
-<summary><h3>A. Contoh kasus</h3></summary>
+<summary><h3>A. Bentuk baku rata-rata contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memeriksa hasil</h3></summary>
+<summary><h3>B. Contoh hitung peluang rata-rata</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyimpulkan</h3></summary>
+<summary><h3>C. Memeriksa ketepatan hampiran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mencatat hasil</h3></summary>
+<summary><h3>D. Menyimpulkan selang keberlakuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Latihan menghampiri sebaran</h3></summary>
+<summary><h3>E. Mencatat nilai z rata-rata</h3></summary>
 
 </details>
 
@@ -108,30 +108,30 @@
 <details>
 <summary><h2>Bab 4: Menghampiri sebaran jumlah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk baku jumlah peubah sampai memeriksa ketepatan, dengan penekanan pada contoh hitung peluang jumlah.</p>
 
 <details>
-<summary><h3>A. Contoh kasus</h3></summary>
+<summary><h3>A. Bentuk baku jumlah peubah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memeriksa hasil</h3></summary>
+<summary><h3>B. Contoh hitung peluang jumlah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyimpulkan</h3></summary>
+<summary><h3>C. Memeriksa ketepatan hampiran jumlah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mencatat hasil</h3></summary>
+<summary><h3>D. Menyimpulkan syarat jumlah peubah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Latihan menghampiri sebaran</h3></summary>
+<summary><h3>E. Mencatat nilai z jumlah</h3></summary>
 
 </details>
 
@@ -145,30 +145,30 @@
 <details>
 <summary><h2>Bab 5: Menghampiri binomial dengan normal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa ketepatan, dengan penekanan pada memeriksa hasil.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari syarat hamparan sebaran binomial sampai mencatat nilai z binomial, dengan penekanan pada contoh hitung peluang binomial.</p>
 
 <details>
-<summary><h3>A. Contoh kasus</h3></summary>
+<summary><h3>A. Syarat hamparan sebaran binomial</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memeriksa hasil</h3></summary>
+<summary><h3>B. Contoh hitung peluang binomial</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menyimpulkan</h3></summary>
+<summary><h3>C. Memeriksa galat hamparan binomial</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mencatat hasil</h3></summary>
+<summary><h3>D. Menyimpulkan batas pemakaian binomial</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa ketepatan</h3></summary>
+<summary><h3>E. Mencatat nilai z binomial</h3></summary>
 
 </details>
 

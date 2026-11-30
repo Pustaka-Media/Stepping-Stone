@@ -216,30 +216,30 @@
      [
       "hubungan peluang dan logaritma odds",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "odds dan logit",
+       "contoh mengubah peluang ke logit",
+       "memeriksa rentang logit",
+       "menyimpulkan tafsiran logit",
        "memeriksa kelayakan"
       ]
      ],
      [
       "bentuk model logistik",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun model peluang"
+       "bentuk linear pada skala logit",
+       "contoh kurva logistik",
+       "memeriksa bentuk kurva",
+       "menyimpulkan bentuk model",
+       "mencatat hasil"
       ]
      ],
      [
       "pendugaan koefisien logistik",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "kemungkinan maksimum untuk respon biner",
+       "contoh taksiran satu peubah",
+       "memeriksa hasil taksiran logistik",
+       "menyimpulkan sifat taksiran",
        "latihan menyusun model peluang",
        "memeriksa kelayakan"
       ]
@@ -247,30 +247,30 @@
      [
       "tafsiran rasio odds",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "rasio odds dari koefisien",
+       "contoh tafsir rasio odds",
+       "memeriksa arah rasio odds",
+       "menyimpulkan tafsiran",
        "memeriksa kelayakan"
       ]
      ],
      [
       "uji keberartian koefisien",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun model peluang"
+       "uji Wald koefisien logistik",
+       "contoh uji satu koefisien",
+       "memeriksa nilai Wald",
+       "menyimpulkan keberartian",
+       "mencatat hasil"
       ]
      ],
      [
       "menilai kelayakan model logistik",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "ukuran kelayakan model logistik",
+       "contoh penilaian kelayakan",
+       "memeriksa kecocokan model",
+       "menyimpulkan kelayakan",
        "latihan menyusun model peluang",
        "memeriksa kelayakan"
       ]
@@ -350,10 +350,10 @@
      [
       "soal cerita model kelulusan siswa",
       [
-       "membaca data",
-       "menyusun model",
-       "menafsirkan",
-       "menyimpulkan",
+       "membaca data kelulusan",
+       "menyusun model logistik kelulusan",
+       "menafsirkan rasio odds kelulusan",
+       "menyimpulkan peluang lulus",
        "mencatat hasil"
       ]
      ],
@@ -381,9 +381,9 @@
      [
       "kajian kasus model kejadian gagal mesin",
       [
-       "membaca data",
-       "menganalisis",
-       "menyimpulkan",
+       "membaca data kegagalan mesin",
+       "menganalisis model kegagalan",
+       "menyimpulkan laju kegagalan",
        "menyusun laporan",
        "mencatat hasil"
       ]
@@ -769,10 +769,10 @@
      [
       "gagasan inferensi Bayes",
       [
-       "keyakinan diperbarui dengan data",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
+       "keyakinan awal diperbarui oleh data",
+       "contoh pembaruan posterior",
+       "memeriksa ringkasan posterior",
+       "menyimpulkan tafsiran posterior",
        "latihan menyusun prior",
        "memeriksa posterior"
       ]
@@ -780,30 +780,30 @@
      [
       "prior dan pemilihannya",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "prior informatif dan prior lemah",
+       "contoh memilih prior",
+       "memeriksa kepekaan terhadap prior",
+       "menyimpulkan alasan pemilihan",
        "memeriksa posterior"
       ]
      ],
      [
       "fungsi kemungkinan",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun prior"
+       "kemungkinan sebagai fungsi parameter",
+       "contoh kemungkinan binomial",
+       "memeriksa puncak kemungkinan",
+       "menyimpulkan bentuk kemungkinan",
+       "mencatat hasil"
       ]
      ],
      [
       "posterior",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "posterior sebagai hasil pembaruan",
+       "contoh posterior proporsi",
+       "memeriksa sebaran posterior",
+       "menyimpulkan ringkasan posterior",
        "latihan menyusun prior",
        "memeriksa posterior"
       ]
@@ -811,30 +811,30 @@
      [
       "prior sekawan",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "pasangan sebaran sekawan",
+       "contoh prior beta untuk proporsi",
+       "memeriksa bentuk sekawan",
+       "menyimpulkan keuntungan sekawan",
        "memeriksa posterior"
       ]
      ],
      [
       "posterior beta-binomial",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun prior"
+       "pembaruan dengan pasangan beta-binomial",
+       "contoh hitung posterior beta-binomial",
+       "memeriksa parameter posterior",
+       "menyimpulkan bentuk posterior",
+       "mencatat hasil"
       ]
      ],
      [
       "posterior normal dengan ragam diketahui",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "pembaruan rata-rata beragam diketahui",
+       "contoh hitung posterior normal",
+       "memeriksa pengaruh ragam",
+       "menyimpulkan bentuk posterior normal",
        "latihan menyusun prior",
        "memeriksa posterior"
       ]
@@ -842,30 +842,30 @@
      [
       "ringkasan posterior",
       [
-       "rata-rata dan selang",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
+       "rata-rata dan selang posterior",
+       "contoh ringkasan posterior",
+       "memeriksa sebaran posterior",
+       "menyimpulkan ukuran ringkasan",
        "memeriksa posterior"
       ]
      ],
      [
       "selang kredibel dan bedanya dengan selang kepercayaan",
       [
-       "contoh pembanding",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun prior"
+       "tafsiran selang kredibel",
+       "contoh banding selang kredibel dan kepercayaan",
+       "memeriksa lebar selang kredibel",
+       "menyimpulkan beda tafsiran",
+       "mencatat hasil"
       ]
      ],
      [
       "prediksi Bayes",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "sebaran prediktif",
+       "contoh prediksi satu pengamatan",
+       "memeriksa sebaran prediktif",
+       "menyimpulkan ramalan Bayes",
        "latihan menyusun prior",
        "memeriksa posterior"
       ]
@@ -873,10 +873,10 @@
      [
       "tafsiran hasil Bayes",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "makna peluang subjektif",
+       "contoh tafsir posterior",
+       "memeriksa kepekaan tafsiran",
+       "menyimpulkan batas tafsiran",
        "memeriksa posterior"
       ]
      ],
@@ -905,9 +905,9 @@
       "latihan posterior rata-rata",
       [
        "soal ragam diketahui",
-       "soal pembanding",
-       "soal campuran",
-       "pembahasan",
+       "soal ragam tak diketahui",
+       "soal banding prior",
+       "pembahasan posterior rata-rata",
        "memeriksa posterior"
       ]
      ],
@@ -924,10 +924,10 @@
      [
       "menaksir pengaruh prior",
       [
-       "contoh pembanding",
-       "memeriksa kewajaran",
-       "menyimpulkan",
-       "mencatat hasil",
+       "contoh banding dua prior",
+       "memeriksa kewajaran pengaruh prior",
+       "menyimpulkan besar pengaruh prior",
+       "mencatat hasil banding",
        "latihan menyusun prior",
        "memeriksa posterior"
       ]
@@ -935,10 +935,10 @@
      [
       "Bayes dan keputusan bertahap",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "keputusan dengan posterior berurutan",
+       "contoh dua tahap pembaruan",
+       "memeriksa keputusan tiap tahap",
+       "menyimpulkan aturan keputusan",
        "memeriksa posterior"
       ]
      ],
@@ -959,7 +959,7 @@
     "regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik cabang Ilmu Komputer.",
     "metode nonparametrik — uji tanda, Wilcoxon, Mann-Whitney, Kruskal-Wallis — untuk data berperingkat atau berukuran kecil. Asumsi parametrik yang dilonggarkan menjadi milik rumpun 04, teknik pengambilan ulang sampel menjadi milik Buku 31.",
     "bootstrap dan uji permutasi — ide, prosedur, serta perkiraan galatnya. Teori peluang ulangnya menjadi milik cabang Probabilitas, pemakaian uji parametrik menjadi milik rumpun 04, komputasi perulangannya menjadi milik Buku 36.",
-    "inferensi Bayes tingkat pengantar — prior, fungsi kemungkinan, dan posterior pada kasus sederhana. Teori Bayes serta probabilitas bersyarat sebagai teori menjadi milik cabang Probabilitas, keputusan bayes-rugi tingkat lanjut tidak dibahas di sini."
+    "inferensi Bayes tingkat pengantar — pembaruan prior menjadi posterior pada kasus proporsi dan rata-rata, ringkasan posterior, selang kredibel, prediksi Bayes, dan keputusan berbasis posterior. Aturan peluang Bayes, sifat prior, serta penurunan posterior menjadi milik cabang Probabilitas Buku 05, pendugaan klasik menjadi milik Buku 10–13."
    ]
   }
  }

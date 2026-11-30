@@ -217,30 +217,30 @@
       "densitas bersama",
       [
        "luas total satu",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "memeriksa marjinal"
+       "contoh hitung luas daerah",
+       "mengintegralkan pada daerah",
+       "memeriksa luas total",
+       "menyimpulkan syarat densitas"
       ]
      ],
      [
       "densitas marjinal",
       [
        "mengintegralkan satu peubah",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil"
+       "contoh integralkan arah tegak",
+       "menakar hasil marjinal",
+       "memeriksa bentuk marjinal",
+       "menyimpulkan marjinal"
       ]
      ],
      [
       "peubah saling bebas",
       [
        "hasil kali densitas marjinal",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "latihan menyusun densitas bersama",
+       "contoh uji bebas dua peubah",
+       "memeriksa hasil kali densitas",
+       "menakar daerah bebas",
+       "menyimpulkan kebebasan",
        "memeriksa marjinal"
       ]
      ],
@@ -248,72 +248,72 @@
       "densitas bersyarat",
       [
        "rumus pembagian",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "memeriksa marjinal"
+       "contoh rapat bersyarat",
+       "memeriksa daerah bersyarat",
+       "menakar hasil bagi",
+       "menyimpulkan bentuk bersyarat"
       ]
      ],
      [
       "harapan bersyarat kontinu",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun densitas bersama"
+       "definisi lewat integral",
+       "contoh harapan bersyarat garis",
+       "mengintegralkan bersyarat",
+       "memeriksa nilai harapan",
+       "menyimpulkan harapan"
       ]
      ],
      [
       "harapan dan varian bersama",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun densitas bersama",
+       "jumlah dan selisih peubah",
+       "contoh hitung ragam jumlah",
+       "memeriksa keragaman gabungan",
+       "menakar kovariansi",
+       "menyimpulkan ragam",
        "memeriksa marjinal"
       ]
      ],
      [
-      "kovariansi dan korrelasi teori",
+      "kovariansi dan korelasi teori",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
+       "kovariansi dua peubah kontinu",
+       "contoh hitung korelasi teori",
+       "memeriksa tanda korelasi",
+       "menyimpulkan arah hubungan",
        "memeriksa marjinal"
       ]
      ],
      [
       "daerah integrasi bersama",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun densitas bersama"
+       "batas daerah pada bidang",
+       "contoh daerah segitiga",
+       "memeriksa urutan integrasi",
+       "menakar hasil integral",
+       "menyimpulkan batas benar"
       ]
      ],
      [
       "pengantar normal bivariat",
       [
        "bentuk densitas",
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "latihan menyusun densitas bersama",
+       "contoh kurva normal dua peubah",
+       "memeriksa bentuk lonceng",
+       "menakar simpangan",
+       "menyimpulkan rupa densitas",
        "memeriksa marjinal"
       ]
      ],
      [
       "normal multivariat dan matriks kovariansi",
       [
-       "contoh kasus",
-       "memeriksa hasil",
-       "menyimpulkan",
-       "mencatat hasil",
-       "memeriksa marjinal"
+       "matriks kovariansi",
+       "contoh dua peubah normal",
+       "memeriksa bentuk matriks",
+       "menakar ketergantungan",
+       "menyimpulkan matriks kovariansi"
       ]
      ],
      [
@@ -360,11 +360,11 @@
      [
       "menaksir peluang bersama",
       [
-       "contoh pembanding",
-       "memeriksa kewajaran",
-       "menyimpulkan",
-       "mencatat hasil",
-       "latihan menyusun densitas bersama",
+       "contoh banding dua daerah",
+       "menakar luas peluang",
+       "memeriksa kewajaran taksiran",
+       "menyimpulkan peluang bersama",
+       "mencatat taksiran",
        "memeriksa marjinal"
       ]
      ],
