@@ -3,374 +3,425 @@
 <h2>Daftar Bab Buku 16</h2>
 
 <details>
-<summary><h2>Bab 1: Unsur bangun ruang</h2></summary>
+<summary><h2>Bab 1: Luas permukaan kubus dan balok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sisi sampai diagonal ruang, dengan penekanan pada rusuk.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari enam sisi persegi sama sampai contoh kardus tanpa tutup, dengan penekanan pada rumus luas kubus.</p>
 
 <details>
-<summary><h3>A. Sisi</h3></summary>
+<summary><h3>A. Enam sisi persegi sama</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Rusuk</h3></summary>
+<summary><h3>B. Rumus luas kubus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Titik sudut</h3></summary>
+<summary><h3>C. Enam sisi persegi panjang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Diagonal sisi</h3></summary>
+<summary><h3>D. Rumus luas balok</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Diagonal ruang</h3></summary>
+<summary><h3>E. Contoh kardus tanpa tutup</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Sisi pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Kubus</h2></summary>
+<summary><h2>Bab 2: Luas permukaan prisma</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat kubus sampai diagonal ruang, dengan penekanan pada jaring-jaring kubus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua alas berbentuk segitiga sampai contoh prisma segi enam, dengan penekanan pada keliling alas kali tinggi.</p>
 
 <details>
-<summary><h3>A. Sifat kubus</h3></summary>
+<summary><h3>A. Dua alas berbentuk segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Jaring-jaring kubus</h3></summary>
+<summary><h3>B. Keliling alas kali tinggi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas permukaan</h3></summary>
+<summary><h3>C. Contoh prisma segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Volume</h3></summary>
+<summary><h3>D. Memeriksa satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Diagonal ruang</h3></summary>
+<summary><h3>E. Contoh prisma segi enam</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Balok</h2></summary>
+<summary><h2>Bab 3: Luas permukaan limas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat balok sampai membandingkan dengan kubus, dengan penekanan pada jaring-jaring balok.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas alas limas sampai contoh atap berbentuk limas, dengan penekanan pada empat sisi tegak segitiga.</p>
 
 <details>
-<summary><h3>A. Sifat balok</h3></summary>
+<summary><h3>A. Luas alas limas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Jaring-jaring balok</h3></summary>
+<summary><h3>B. Empat sisi tegak segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas permukaan</h3></summary>
+<summary><h3>C. Apotema sebagai tinggi sisi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Volume</h3></summary>
+<summary><h3>D. Contoh limas persegi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dengan kubus</h3></summary>
+<summary><h3>E. Contoh atap berbentuk limas</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Sifat balok pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 4: Luas permukaan tabung</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua luas lingkaran sampai contoh drum minyak, dengan penekanan pada selimut keliling kali tinggi.</p>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Sifat balok</h3></summary>
+<summary><h3>A. Dua luas lingkaran</h3></summary>
 
 </details>
+
+<details>
+<summary><h3>B. Selimut keliling kali tinggi</h3></summary>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Prisma</h2></summary>
+<summary><h3>C. Rumus gabungan</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari prisma segitiga sampai volume prisma, dengan penekanan pada prisma segi banyak.</p>
+</details>
 
 <details>
-<summary><h3>A. Prisma segitiga</h3></summary>
+<summary><h3>D. Contoh kaleng</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Prisma segi banyak</h3></summary>
+<summary><h3>E. Contoh drum minyak</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>C. Jaring-jaring prisma</h3></summary>
+<summary><h2>Bab 5: Luas permukaan kerucut</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas alas lingkaran sampai contoh corong dapur, dengan penekanan pada selimut phi kali jari-jari kali pelukis.</p>
 
 <details>
-<summary><h3>D. Luas permukaan</h3></summary>
+<summary><h3>A. Luas alas lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Volume prisma</h3></summary>
+<summary><h3>B. Selimut phi kali jari-jari kali pelukis</h3></summary>
 
 </details>
+
+<details>
+<summary><h3>C. Contoh topi kerucut</h3></summary>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Limas</h2></summary>
+<summary><h3>D. Memeriksa panjang pelukis</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari limas segitiga sampai volume limas, dengan penekanan pada limas segi empat.</p>
+</details>
 
 <details>
-<summary><h3>A. Limas segitiga</h3></summary>
+<summary><h3>E. Contoh corong dapur</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>B. Limas segi empat</h3></summary>
+<summary><h2>Bab 6: Luas permukaan bola</h2></summary>
 
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus empat phi jari-jari kuadrat sampai contoh globe kelas, dengan penekanan pada perbandingan dengan lingkaran besar.</p>
+
+<details>
+<summary><h3>A. Rumus empat phi jari-jari kuadrat</h3></summary>
+
 </details>
 
 <details>
-<summary><h3>C. Jaring-jaring limas</h3></summary>
+<summary><h3>B. Perbandingan dengan lingkaran besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas permukaan limas</h3></summary>
+<summary><h3>C. Contoh bola sepak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Volume limas</h3></summary>
+<summary><h3>D. Menaksir bahan kulit</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Limas segitiga pada soal sehari-hari</h3></summary>
+<summary><h3>E. Contoh globe kelas</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Tabung</h2></summary>
+<summary><h2>Bab 7: Volume kubus dan balok</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat tabung sampai volume tabung, dengan penekanan pada jaring-jaring tabung.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rusuk pangkat tiga sampai contoh tangki berbentuk kubus, dengan penekanan pada panjang kali lebar kali tinggi.</p>
 
 <details>
-<summary><h3>A. Sifat tabung</h3></summary>
+<summary><h3>A. Rusuk pangkat tiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Jaring-jaring tabung</h3></summary>
+<summary><h3>B. Panjang kali lebar kali tinggi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas selimut</h3></summary>
+<summary><h3>C. Satuan kubik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas permukaan</h3></summary>
+<summary><h3>D. Contoh bak air</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Volume tabung</h3></summary>
+<summary><h3>E. Contoh tangki berbentuk kubus</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Kerucut</h2></summary>
+<summary><h2>Bab 8: Volume prisma dan limas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat kerucut sampai volume kerucut, dengan penekanan pada garis pelukis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari luas alas kali tinggi prisma sampai contoh wadah berbentuk limas, dengan penekanan pada sepertiga luas alas kali tinggi limas.</p>
 
 <details>
-<summary><h3>A. Sifat kerucut</h3></summary>
+<summary><h3>A. Luas alas kali tinggi prisma</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Garis pelukis</h3></summary>
+<summary><h3>B. Sepertiga luas alas kali tinggi limas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas selimut</h3></summary>
+<summary><h3>C. Perbandingan keduanya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas permukaan</h3></summary>
+<summary><h3>D. Contoh wadah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Volume kerucut</h3></summary>
+<summary><h3>E. Contoh wadah berbentuk limas</h3></summary>
 
 </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Volume tabung dan kerucut</h2></summary>
 
+<p><strong>Catatan:</strong> Bab ini bergerak dari phi jari-jari kuadrat kali tinggi sampai contoh takaran air minum, dengan penekanan pada sepertiga volume tabung.</p>
+
 <details>
-<summary><h3>F. penerapan Sifat kerucut pada soal sehari-hari</h3></summary>
+<summary><h3>A. Phi jari-jari kuadrat kali tinggi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Sifat kerucut</h3></summary>
+<summary><h3>B. Sepertiga volume tabung</h3></summary>
 
 </details>
+
+<details>
+<summary><h3>C. Contoh gelas dan corong</h3></summary>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Bola</h2></summary>
+<summary><h3>D. Memeriksa satuan liter</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat bola sampai penerapan pada benda, dengan penekanan pada luas permukaan bola.</p>
+</details>
 
 <details>
-<summary><h3>A. Sifat bola</h3></summary>
+<summary><h3>E. Contoh takaran air minum</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>B. Luas permukaan bola</h3></summary>
+<summary><h2>Bab 10: Volume bola</h2></summary>
 
+<p><strong>Catatan:</strong> Bab ini bergerak dari empat per tiga phi jari-jari pangkat tiga sampai contoh kelereng, dengan penekanan pada hubungan dengan tabung.</p>
+
+<details>
+<summary><h3>A. Empat per tiga phi jari-jari pangkat tiga</h3></summary>
+
 </details>
 
 <details>
-<summary><h3>C. Volume bola</h3></summary>
+<summary><h3>B. Hubungan dengan tabung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membandingkan dengan tabung</h3></summary>
+<summary><h3>C. Contoh bola besi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada benda</h3></summary>
+<summary><h3>D. Menaksir berat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Sifat bola pada soal sehari-hari</h3></summary>
+<summary><h3>E. Contoh kelereng</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Hubungan volume bangun</h2></summary>
+<summary><h2>Bab 11: Perbandingan luas bangun sebangun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari volume prisma dan limas sampai menjelaskan dengan model, dengan penekanan pada volume tabung dan kerucut.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari perbandingan panjang sisi sampai contoh dua layar berbeda ukuran, dengan penekanan pada perbandingan luas berbanding kuadrat.</p>
+
+<details>
+<summary><h3>A. Perbandingan panjang sisi</h3></summary>
+
+</details>
 
 <details>
-<summary><h3>A. Volume prisma dan limas</h3></summary>
+<summary><h3>B. Perbandingan luas berbanding kuadrat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Volume tabung dan kerucut</h3></summary>
+<summary><h3>C. Contoh dua foto</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Volume bola dan tabung</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa perbandingan</h3></summary>
+<summary><h3>E. Contoh dua layar berbeda ukuran</h3></summary>
 
 </details>
 
+</details>
+
+<details>
+<summary><h2>Bab 12: Faktor skala pada luas dan volume</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari faktor skala sisi sampai contoh peta dan lahan, dengan penekanan pada faktor kuadrat pada luas.</p>
+
 <details>
-<summary><h3>E. Menjelaskan dengan model</h3></summary>
+<summary><h3>A. Faktor skala sisi</h3></summary>
 
 </details>
+
+<details>
+<summary><h3>B. Faktor kuadrat pada luas</h3></summary>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Luas permukaan gabungan</h2></summary>
+<summary><h3>C. Faktor pangkat tiga pada volume</h3></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah luas bagian luar sampai memeriksa hasil, dengan penekanan pada mengurangi bagian berimpit.</p>
+</details>
 
 <details>
-<summary><h3>A. Menjumlah luas bagian luar</h3></summary>
+<summary><h3>D. Contoh maket</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengurangi bagian berimpit</h3></summary>
+<summary><h3>E. Contoh peta dan lahan</h3></summary>
+
+</details>
 
 </details>
+
+<details>
+<summary><h2>Bab 13: Luas permukaan gabungan bangun</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghindari sisi tertutup sampai contoh rumah beratap limas, dengan penekanan pada menjumlah sisi tampak.</p>
 
 <details>
-<summary><h3>C. Bangun gabungan sederhana</h3></summary>
+<summary><h3>A. Menghindari sisi tertutup</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memilih bagian yang terlihat</h3></summary>
+<summary><h3>B. Menjumlah sisi tampak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>C. Contoh kubus dan limas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menjumlah luas bagian luar pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memeriksa duplikasi sisi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menjumlah luas bagian luar</h3></summary>
+<summary><h3>E. Contoh rumah beratap limas</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Volume gabungan</h2></summary>
+<summary><h2>Bab 14: Volume gabungan bangun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah volume bagian sampai memeriksa kewajaran, dengan penekanan pada mengurangi rongga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah volume bagian sampai contoh kolam bertingkat, dengan penekanan pada mengurangi bagian berongga.</p>
 
 <details>
 <summary><h3>A. Menjumlah volume bagian</h3></summary>
@@ -378,281 +429,150 @@
 </details>
 
 <details>
-<summary><h3>B. Mengurangi rongga</h3></summary>
+<summary><h3>B. Mengurangi bagian berongga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Bangun berongga</h3></summary>
+<summary><h3>C. Contoh tangki bertingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai satuan liter</h3></summary>
+<summary><h3>D. Memeriksa satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa kewajaran</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Kedudukan titik, garis, bidang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik pada bidang sampai dua bidang ber potongan, dengan penekanan pada garis sejajar bidang.</p>
-
-<details>
-<summary><h3>A. Titik pada bidang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Garis sejajar bidang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Garis menembus bidang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Dua bidang sejajar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Dua bidang ber potongan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Titik pada bidang pada soal sehari-hari</h3></summary>
+<summary><h3>E. Contoh kolam bertingkat</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Sudut dalam ruang</h2></summary>
+<summary><h2>Bab 15: Soal cerita isi wadah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sudut antara dua garis sampai menghitung dengan trigonometri sederhana, dengan penekanan pada sudut antara garis dan bidang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data wadah sampai memeriksa kewajaran hasil, dengan penekanan pada memilih rumus tepat.</p>
 
 <details>
-<summary><h3>A. Sudut antara dua garis</h3></summary>
+<summary><h3>A. Membaca data wadah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sudut antara garis dan bidang</h3></summary>
+<summary><h3>B. Memilih rumus tepat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sudut antara dua bidang</h3></summary>
+<summary><h3>C. Mengubah satuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menggambar proyeksi</h3></summary>
+<summary><h3>D. Menafsirkan jawaban</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghitung dengan trigonometri sederhana</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Jarak dalam ruang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari jarak titik ke titik sampai memakai bantuan segitiga, dengan penekanan pada jarak titik ke garis.</p>
-
-<details>
-<summary><h3>A. Jarak titik ke titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Jarak titik ke garis</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Jarak titik ke bidang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Jarak dua garis sejajar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memakai bantuan segitiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Jarak titik ke titik pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Jarak titik ke titik</h3></summary>
+<summary><h3>E. Memeriksa kewajaran hasil</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Irisan bidang pada bangun</h2></summary>
+<summary><h2>Bab 16: Satuan liter dan konversinya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari irisan pada kubus sampai memeriksa dengan model, dengan penekanan pada irisan pada limas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari liter ke desimeter kubik sampai contoh botol satu liter, dengan penekanan pada mililiter ke sentimeter kubik.</p>
 
 <details>
-<summary><h3>A. Irisan pada kubus</h3></summary>
+<summary><h3>A. Liter ke desimeter kubik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Irisan pada limas</h3></summary>
+<summary><h3>B. Mililiter ke sentimeter kubik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Bentuk irisan</h3></summary>
+<summary><h3>C. Meter kubik ke liter</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menggambar irisan</h3></summary>
+<summary><h3>D. Contoh label kemasan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan model</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Irisan pada kubus pada soal sehari-hari</h3></summary>
+<summary><h3>E. Contoh botol satu liter</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Jaring-jaring dan pembuatan model</h2></summary>
+<summary><h2>Bab 17: Kajian kasus pengisian kolam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih jaring-jaring benar sampai menilai kesesuaian model, dengan penekanan pada membuat model kertas.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur kolam sampai menaksir biaya air, dengan penekanan pada menghitung volume air.</p>
 
 <details>
-<summary><h3>A. Memilih jaring-jaring benar</h3></summary>
+<summary><h3>A. Mengukur kolam</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Membuat model kertas</h3></summary>
+<summary><h3>B. Menghitung volume air</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung bahan</h3></summary>
+<summary><h3>C. Menaksir waktu pengisian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa lipatan</h3></summary>
+<summary><h3>D. Memeriksa debit keran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai kesesuaian model</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Skala dan model tiga dimensi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari skala panjang sampai memeriksa kesebangunan model, dengan penekanan pada skala luas.</p>
-
-<details>
-<summary><h3>A. Skala panjang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Skala luas</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Skala volume</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung ukuran model</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kesebangunan model</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Skala panjang pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menaksir biaya air</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Penerapan geometri ruang</h2></summary>
+<summary><h2>Bab 18: Proyek mini menghitung cat dinding</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari volume wadah air sampai menulis kesimpulan, dengan penekanan pada bahan kemasan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur dinding ruang sampai memilih kemasan cat, dengan penekanan pada mengurangi luas pintu dan jendela.</p>
 
 <details>
-<summary><h3>A. Volume wadah air</h3></summary>
+<summary><h3>A. Mengukur dinding ruang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bahan kemasan</h3></summary>
+<summary><h3>B. Mengurangi luas pintu dan jendela</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Daya tampung ruangan</h3></summary>
+<summary><h3>C. Menghitung kebutuhan cat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menaksir kebutuhan cat</h3></summary>
+<summary><h3>D. Menaksir biaya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis kesimpulan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Volume wadah air pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Volume wadah air</h3></summary>
+<summary><h3>E. Memilih kemasan cat</h3></summary>
 
 </details>
 

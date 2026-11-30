@@ -3,332 +3,361 @@
 <h2>Daftar Bab Buku 26</h2>
 
 <details>
-<summary><h2>Bab 1: Mengapa geometri berkembang</h2></summary>
+<summary><h2>Bab 1: Titik dan vektor dalam program</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aksioma kesejajaran Euclid sampai membandingkan dua geometri, dengan penekanan pada usaha membuktikan postulat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyimpan titik sebagai pasangan sampai latihan menuliskan langkah algoritme, dengan penekanan pada vektor sebagai selisih titik.</p>
 
 <details>
-<summary><h3>A. Aksioma kesejajaran Euclid</h3></summary>
+<summary><h3>A. Menyimpan titik sebagai pasangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Usaha membuktikan postulat</h3></summary>
+<summary><h3>B. Vektor sebagai selisih titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Lahirnya geometri lain</h3></summary>
+<summary><h3>C. Operasi dasar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Model sebagai pembuktian konsistensi</h3></summary>
+<summary><h3>D. Contoh program kecil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dua geometri</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Aksioma kesejajaran Euclid pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan menuliskan langkah algoritme</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Geometri bola</h2></summary>
+<summary><h2>Bab 2: Operasi vektor untuk geometri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari garis besar sebagai garis lurus sampai penerapan pada navigasi, dengan penekanan pada segitiga pada bola.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari penjumlahan vektor sampai memeriksa hasil dengan gambar, dengan penekanan pada perkalian skalar.</p>
 
 <details>
-<summary><h3>A. Garis besar sebagai garis lurus</h3></summary>
+<summary><h3>A. Penjumlahan vektor</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Segitiga pada bola</h3></summary>
+<summary><h3>B. Perkalian skalar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jumlah sudut lebih dari 180</h3></summary>
+<summary><h3>C. Panjang vektor</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Jarak terpendek pada bola</h3></summary>
+<summary><h3>D. Contoh hitungan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada navigasi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Geometri hiperbolik</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari model cakram sampai membandingkan dengan Euclid, dengan penekanan pada garis melalui dua titik.</p>
-
-<details>
-<summary><h3>A. Model cakram</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Garis melalui dua titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Segitiga dengan sudut kecil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Banyak garis sejajar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membandingkan dengan Euclid</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Model cakram pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Model cakram</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Geometri eliptik</h2></summary>
+<summary><h2>Bab 3: Hasil kali silang dan orientasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari permukaan tertutup sampai memeriksa konsistensi, dengan penekanan pada garis bertemu kembali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari nilai silang dua dimensi sampai menaksir waktu proses, dengan penekanan pada tanda menentukan arah.</p>
 
 <details>
-<summary><h3>A. Permukaan tertutup</h3></summary>
+<summary><h3>A. Nilai silang dua dimensi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Garis bertemu kembali</h3></summary>
+<summary><h3>B. Tanda menentukan arah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sifat sudut</h3></summary>
+<summary><h3>C. Contoh tiga titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Penerapan pada globe</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa konsistensi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Konsep geometri projektif</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik di tak hingga sampai contoh pada gambar, dengan penekanan pada garis di tak hingga.</p>
-
-<details>
-<summary><h3>A. Titik di tak hingga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Garis di tak hingga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Pengertian insidensi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Mengapa perspektif butuh ini</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Contoh pada gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Titik di tak hingga pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menaksir waktu proses</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Teorema dasar projektif</h2></summary>
+<summary><h2>Bab 4: Luas poligon lewat rumus shoelace</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari teorema Desargues sampai memeriksa pada gambar, dengan penekanan pada teorema Pappus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menjumlah silang koordinat sampai latihan menuliskan langkah algoritme, dengan penekanan pada membagi dua hasil.</p>
 
 <details>
-<summary><h3>A. Teorema Desargues</h3></summary>
+<summary><h3>A. Menjumlah silang koordinat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Teorema Pappus</h3></summary>
+<summary><h3>B. Membagi dua hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Dualitas titik dan garis</h3></summary>
+<summary><h3>C. Contoh segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai dualitas</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa pada gambar</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Koordinat homogen</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menulis titik dengan tiga angka sampai menafsirkan hasil, dengan penekanan pada titik di tak hingga.</p>
-
-<details>
-<summary><h3>A. Menulis titik dengan tiga angka</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Titik di tak hingga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Transformasi projektif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung bayangan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menafsirkan hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Menulis titik dengan tiga angka pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menulis titik dengan tiga angka</h3></summary>
+<summary><h3>E. Latihan menuliskan langkah algoritme</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Pengenalan fraktal</h2></summary>
+<summary><h2>Bab 5: Uji titik di dalam poligon</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat serupa diri sampai menggambar iterasi sederhana, dengan penekanan pada segitiga Sierpinski.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari aturan sinar mendatar sampai memeriksa hasil dengan gambar, dengan penekanan pada menghitung perpotongan.</p>
 
 <details>
-<summary><h3>A. Sifat serupa diri</h3></summary>
+<summary><h3>A. Aturan sinar mendatar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Segitiga Sierpinski</h3></summary>
+<summary><h3>B. Menghitung perpotongan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kurva Koch</h3></summary>
+<summary><h3>C. Contoh titik di dalam</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dimensi bukan bilangan bulat</h3></summary>
+<summary><h3>D. Memeriksa kasus tepi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menggambar iterasi sederhana</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Sifat serupa diri pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Pengenalan topologi</h2></summary>
+<summary><h2>Bab 6: Convex hull secara sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk yang boleh berubah sampai mengklasifikasi bentuk sederhana, dengan penekanan pada sifat yang tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari selubung terluar titik sampai menaksir waktu proses, dengan penekanan pada memilih titik pembentuk.</p>
 
 <details>
-<summary><h3>A. Bentuk yang boleh berubah</h3></summary>
+<summary><h3>A. Selubung terluar titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sifat yang tetap</h3></summary>
+<summary><h3>B. Memilih titik pembentuk</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Permukaan dan lubang</h3></summary>
+<summary><h3>C. Contoh lima titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Orientasi permukaan</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengklasifikasi bentuk sederhana</h3></summary>
+<summary><h3>E. Menaksir waktu proses</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Graf dan jaringan</h2></summary>
+<summary><h2>Bab 7: Algoritma sapuan garis</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan sisi sampai memeriksa keterhubungan, dengan penekanan pada jalur dan siklus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengurutkan kejadian sampai latihan menuliskan langkah algoritme, dengan penekanan pada menyapu dari kiri ke kanan.</p>
+
+<details>
+<summary><h3>A. Mengurutkan kejadian</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyapu dari kiri ke kanan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh kejadian sederhana</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menuliskan langkah algoritme</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Jarak titik ke segmen garis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari proyeksi pada segmen sampai memeriksa hasil dengan gambar, dengan penekanan pada memeriksa letak proyeksi.</p>
+
+<details>
+<summary><h3>A. Proyeksi pada segmen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa letak proyeksi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh titik di luar segmen</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Perpotongan dua segmen</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari uji orientasi empat titik sampai menaksir waktu proses, dengan penekanan pada kasus bersilangan.</p>
+
+<details>
+<summary><h3>A. Uji orientasi empat titik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Kasus bersilangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Kasus bersinggungan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh gambar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menaksir waktu proses</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Pembagian dan pemotongan poligon</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memotong poligon dengan garis sampai latihan menuliskan langkah algoritme, dengan penekanan pada menghitung titik potong.</p>
+
+<details>
+<summary><h3>A. Memotong poligon dengan garis</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menghitung titik potong</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh segi empat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menuliskan langkah algoritme</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Triangulasi poligon sederhana</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memecah menjadi segitiga sampai memeriksa hasil dengan gambar, dengan penekanan pada memilih diagonal layak.</p>
+
+<details>
+<summary><h3>A. Memecah menjadi segitiga</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memilih diagonal layak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh poligon cembung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Grafik dan mesh dua dimensi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan sisi sampai menaksir waktu proses, dengan penekanan pada segitiga sebagai sel.</p>
 
 <details>
 <summary><h3>A. Titik dan sisi</h3></summary>
@@ -336,323 +365,214 @@
 </details>
 
 <details>
-<summary><h3>B. Jalur dan siklus</h3></summary>
+<summary><h3>B. Segitiga sebagai sel</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jembatan Königsberg</h3></summary>
+<summary><h3>C. Contoh mesh sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Graf pada peta jalan</h3></summary>
+<summary><h3>D. Memeriksa keterhubungan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa keterhubungan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Titik dan sisi pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Titik dan sisi</h3></summary>
+<summary><h3>E. Menaksir waktu proses</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Transformasi lanjut</h2></summary>
+<summary><h2>Bab 13: Transformasi pada grafik komputer</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari transformasi affine sampai memeriksa invarian, dengan penekanan pada matriks dan determinan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari matriks transformasi sampai latihan menuliskan langkah algoritme, dengan penekanan pada urutan pengerjaan.</p>
 
 <details>
-<summary><h3>A. Transformasi affine</h3></summary>
+<summary><h3>A. Matriks transformasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Matriks dan determinan</h3></summary>
+<summary><h3>B. Urutan pengerjaan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pengaruh pada luas</h3></summary>
+<summary><h3>C. Contoh geser dan putar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Komposisi transformasi</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa invarian</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Geometri komputasi dasar</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan vektor dalam program sampai memeriksa dengan gambar, dengan penekanan pada perkalian silang untuk orientasi.</p>
-
-<details>
-<summary><h3>A. Titik dan vektor dalam program</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Perkalian silang untuk orientasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menentukan sisi suatu titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menghitung luas poligon</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Titik dan vektor dalam program pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan menuliskan langkah algoritme</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Convex hull sederhana</h2></summary>
+<summary><h2>Bab 14: Tampilan tiga dimensi dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti selubung cembung sampai memeriksa hasil, dengan penekanan pada memilih titik terluar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik tiga koordinat sampai memeriksa hasil dengan gambar, dengan penekanan pada proyeksi ke layar.</p>
 
 <details>
-<summary><h3>A. Arti selubung cembung</h3></summary>
+<summary><h3>A. Titik tiga koordinat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memilih titik terluar</h3></summary>
+<summary><h3>B. Proyeksi ke layar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Algoritma sederhana</h3></summary>
+<summary><h3>C. Kedalaman tampak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung keliling selubung</h3></summary>
+<summary><h3>D. Contoh kubus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Triangulasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari memecah poligon menjadi segitiga sampai memeriksa hasil, dengan penekanan pada jumlah segitiga.</p>
-
-<details>
-<summary><h3>A. Memecah poligon menjadi segitiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Jumlah segitiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menghitung luas lewat triangulasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memilih diagonal</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Memecah poligon menjadi segitiga pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memecah poligon menjadi segitiga</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Kurva dan parametrisasi</h2></summary>
+<summary><h2>Bab 15: Kurva Bezier sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kurva sebagai lintasan titik sampai menghitung panjang sederhana, dengan penekanan pada persamaan parametrik garis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik kendali sampai menaksir waktu proses, dengan penekanan pada rumus interpolasi.</p>
 
 <details>
-<summary><h3>A. Kurva sebagai lintasan titik</h3></summary>
+<summary><h3>A. Titik kendali</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Persamaan parametrik garis</h3></summary>
+<summary><h3>B. Rumus interpolasi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Lingkaran parametrik</h3></summary>
+<summary><h3>C. Contoh kurva dua titik kendali</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menggambar kurva</h3></summary>
+<summary><h3>D. Memeriksa bentuk</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghitung panjang sederhana</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Kurva sebagai lintasan titik pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menaksir waktu proses</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Geometri pada grafika komputer</h2></summary>
+<summary><h2>Bab 16: Pengujian tabrakan benda</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari koordinat layar sampai memeriksa hasil render, dengan penekanan pada transformasi objek.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kotak pembatas sampai latihan menuliskan langkah algoritme, dengan penekanan pada uji tumpang tindih.</p>
 
 <details>
-<summary><h3>A. Koordinat layar</h3></summary>
+<summary><h3>A. Kotak pembatas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Transformasi objek</h3></summary>
+<summary><h3>B. Uji tumpang tindih</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pencahayaan sederhana</h3></summary>
+<summary><h3>C. Contoh dua kotak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Proyeksi kamera</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil render</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Masalah geometri modern</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih model geometri sampai menulis kesimpulan, dengan penekanan pada menghitung jarak pada permukaan.</p>
-
-<details>
-<summary><h3>A. Memilih model geometri</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menghitung jarak pada permukaan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Membandingkan hasil dua model</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menjelaskan asumsi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis kesimpulan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Memilih model geometri pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan menuliskan langkah algoritme</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun proyek geometri</h2></summary>
+<summary><h2>Bab 17: Kajian kasus tata letak peta digital</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih topik sampai menilai kekurangan proyek, dengan penekanan pada mengumpulkan gambar dan data.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan posisi objek sampai memeriksa hasil dengan gambar, dengan penekanan pada menghindari tumpang tindih label.</p>
 
 <details>
-<summary><h3>A. Memilih topik</h3></summary>
+<summary><h3>A. Menentukan posisi objek</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengumpulkan gambar dan data</h3></summary>
+<summary><h3>B. Menghindari tumpang tindih label</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung dengan alat bantu</h3></summary>
+<summary><h3>C. Contoh peta kota</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyajikan hasil</h3></summary>
+<summary><h3>D. Menilai hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai kekurangan proyek</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan gambar</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memilih topik pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 18: Proyek mini program gambar pola</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih pola sederhana sampai menaksir waktu proses, dengan penekanan pada menyusun langkah program.</p>
+
+<details>
+<summary><h3>A. Memilih pola sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memilih topik</h3></summary>
+<summary><h3>B. Menyusun langkah program</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menggambar pola</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menaksir waktu proses</h3></summary>
 
 </details>
 

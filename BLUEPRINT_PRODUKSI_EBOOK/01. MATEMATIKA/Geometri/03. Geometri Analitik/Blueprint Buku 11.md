@@ -3,91 +3,310 @@
 <h2>Daftar Bab Buku 11</h2>
 
 <details>
-<summary><h2>Bab 1: Sistem koordinat kartesius</h2></summary>
+<summary><h2>Bab 1: Bentuk y sama dengan mx tambah c</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sumbu x dan y sampai membaca grafik, dengan penekanan pada kuadran.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari peran m sebagai kemiringan sampai kecocokan dengan tabel nilai, dengan penekanan pada peran c sebagai titik potong.</p>
 
 <details>
-<summary><h3>A. Sumbu x dan y</h3></summary>
+<summary><h3>A. Peran m sebagai kemiringan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Kuadran</h3></summary>
+<summary><h3>B. Peran c sebagai titik potong</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menempatkan titik</h3></summary>
+<summary><h3>C. Membaca persamaan sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Jarak mendatar dan tegak</h3></summary>
+<summary><h3>D. Menuliskan persamaan dari grafik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membaca grafik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Sumbu x dan y pada soal sehari-hari</h3></summary>
+<summary><h3>E. Kecocokan dengan tabel nilai</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Jarak dua titik</h2></summary>
+<summary><h2>Bab 2: Menentukan gradien dari persamaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus jarak sampai jarak pada denah, dengan penekanan pada jarak pada sumbu yang sama.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah ke bentuk kemiringan potong sampai contoh persamaan tersusun, dengan penekanan pada membandingkan dua persamaan.</p>
 
 <details>
-<summary><h3>A. Rumus jarak</h3></summary>
+<summary><h3>A. Mengubah ke bentuk kemiringan potong</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Jarak pada sumbu yang sama</h3></summary>
+<summary><h3>B. Membandingkan dua persamaan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jarak dengan Pythagoras</h3></summary>
+<summary><h3>C. Gradien garis mendatar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan gambar</h3></summary>
+<summary><h3>D. Gradien garis tegak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Jarak pada denah</h3></summary>
+<summary><h3>E. Contoh persamaan tersusun</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 3: Titik tengah</h2></summary>
+<summary><h2>Bab 3: Menggambar garis dari persamaannya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari rumus titik tengah sampai penerapan pada peta, dengan penekanan pada titik tengah dari gambar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membuat tabel dua titik sampai menentukan arah garis, dengan penekanan pada memilih titik potong sumbu.</p>
 
 <details>
-<summary><h3>A. Rumus titik tengah</h3></summary>
+<summary><h3>A. Membuat tabel dua titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Titik tengah dari gambar</h3></summary>
+<summary><h3>B. Memilih titik potong sumbu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membagi ruas dengan perbandingan</h3></summary>
+<summary><h3>C. Menarik garis lurus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa garis lewat titik ketiga</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menentukan arah garis</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Persamaan garis lewat satu titik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus titik dan kemiringan sampai contoh garis naik, dengan penekanan pada substitusi titik yang diketahui.</p>
+
+<details>
+<summary><h3>A. Rumus titik dan kemiringan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Substitusi titik yang diketahui</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menuliskan bentuk akhir</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh garis menurun</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Contoh garis naik</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Persamaan garis lewat dua titik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan kemiringan dulu sampai contoh titik berkoordinat nol, dengan penekanan pada memakai satu titik sebagai acuan.</p>
+
+<details>
+<summary><h3>A. Menentukan kemiringan dulu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memakai satu titik sebagai acuan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyusun persamaan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa dengan titik kedua</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Contoh titik berkoordinat nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Syarat dua garis sejajar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari kemiringan sama sampai memeriksa kesejajaran dengan grafik, dengan penekanan pada titik potong tidak ada.</p>
+
+<details>
+<summary><h3>A. Kemiringan sama</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Titik potong tidak ada</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyusun garis sejajar lewat titik lain</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh jalan sejajar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa kesejajaran dengan grafik</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Syarat dua garis tegak lurus</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari hasil kali kemiringan negatif satu sampai sudut siku pada gambar, dengan penekanan pada menentukan kemiringan pasangan.</p>
+
+<details>
+<summary><h3>A. Hasil kali kemiringan negatif satu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menentukan kemiringan pasangan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyusun garis tegak lurus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh rangka siku</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Sudut siku pada gambar</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Titik potong dua garis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menyamakan dua persamaan sampai memeriksa titik potong dengan grafik, dengan penekanan pada cara substitusi.</p>
+
+<details>
+<summary><h3>A. Menyamakan dua persamaan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Cara substitusi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Cara eliminasi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Tafsir titik potong pada grafik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa titik potong dengan grafik</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Bentuk umum persamaan garis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk ax tambah by tambah c sampai membaca nilai a dan b, dengan penekanan pada membaca koefisien.</p>
+
+<details>
+<summary><h3>A. Bentuk ax tambah by tambah c</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Membaca koefisien</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Syarat a dan b tidak nol bersama</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh persamaan berkebalikan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Membaca nilai a dan b</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Mengubah bentuk umum ke bentuk gradien</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memindah ruas sampai contoh koefisien negatif, dengan penekanan pada membagi dengan koefisien y.</p>
+
+<details>
+<summary><h3>A. Memindah ruas</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Membagi dengan koefisien y</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh berkoefisien pecahan</h3></summary>
 
 </details>
 
@@ -97,562 +316,263 @@
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada peta</h3></summary>
+<summary><h3>E. Contoh koefisien negatif</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Rumus titik tengah pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Rumus titik tengah</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 4: Kemiringan garis</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari kemiringan dari dua titik sampai membaca kemiringan dari grafik, dengan penekanan pada kemiringan positif dan negatif.</p>
-
-<details>
-<summary><h3>A. Kemiringan dari dua titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Kemiringan positif dan negatif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Garis mendatar dan tegak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Kemiringan sebagai laju</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Membaca kemiringan dari grafik</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Persamaan garis</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk y sama dengan mx tambah c sampai menulis persamaan rapi, dengan penekanan pada menentukan dari grafik.</p>
-
-<details>
-<summary><h3>A. Bentuk y sama dengan mx tambah c</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menentukan dari grafik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menentukan dari dua titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menentukan dari satu titik dan kemiringan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menulis persamaan rapi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Bentuk y sama dengan mx tambah c pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 6: Garis sejajar dan tegak lurus</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari kemiringan garis sejajar sampai memeriksa dengan gambar, dengan penekanan pada kemiringan garis tegak lurus.</p>
-
-<details>
-<summary><h3>A. Kemiringan garis sejajar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Kemiringan garis tegak lurus</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Mencari persamaan garis sejajar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Mencari persamaan garis tegak lurus</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa dengan gambar</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Titik potong dua garis</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari membaca titik potong dari grafik sampai memeriksa hasil, dengan penekanan pada menyelesaikan dengan substitusi.</p>
-
-<details>
-<summary><h3>A. Membaca titik potong dari grafik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menyelesaikan dengan substitusi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menyelesaikan dengan eliminasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menafsirkan arti titik potong</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Membaca titik potong dari grafik pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Membaca titik potong dari grafik</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 8: Pertidaksamaan pada bidang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari setengah bidang sampai penerapan pada batasan produksi, dengan penekanan pada menggambar garis batas.</p>
-
-<details>
-<summary><h3>A. Setengah bidang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menggambar garis batas</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menentukan daerah penyelesaian</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menguji titik uji</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Penerapan pada batasan produksi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Setengah bidang pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 9: Lingkaran dan persamaannya</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pusat dan jari-jari sampai menggambar lingkaran, dengan penekanan pada persamaan lingkaran.</p>
-
-<details>
-<summary><h3>A. Pusat dan jari-jari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Persamaan lingkaran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menentukan pusat dari persamaan</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa titik pada lingkaran</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menggambar lingkaran</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Garis singgung lingkaran</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari garis singgung di satu titik sampai penerapan pada roda, dengan penekanan pada tegak lurus jari-jari.</p>
-
-<details>
-<summary><h3>A. Garis singgung di satu titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Tegak lurus jari-jari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Panjang garis singgung</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Garis singgung dari titik luar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Penerapan pada roda</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Garis singgung di satu titik pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Garis singgung di satu titik</h3></summary>
-
 </details>
 
-</details>
-
 <details>
-<summary><h2>Bab 11: Konsep irisan kerucut</h2></summary>
+<summary><h2>Bab 11: Jarak titik ke garis lurus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kerucut dan bidang pemotong sampai contoh pada benda nyata, dengan penekanan pada jenis irisan yang muncul.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rumus jarak titik ke garis sampai contoh jarak ke sumbu, dengan penekanan pada tanda mutlak pada hasil.</p>
 
 <details>
-<summary><h3>A. Kerucut dan bidang pemotong</h3></summary>
+<summary><h3>A. Rumus jarak titik ke garis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Jenis irisan yang muncul</h3></summary>
+<summary><h3>B. Tanda mutlak pada hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mengenali dari gambar</h3></summary>
+<summary><h3>C. Contoh garis miring</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membedakan parabola, elips, hiperbola</h3></summary>
+<summary><h3>D. Jarak dari titik asal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Contoh pada benda nyata</h3></summary>
+<summary><h3>E. Contoh jarak ke sumbu</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 12: Parabola</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk persamaan sampai penerapan pada lintasan, dengan penekanan pada titik puncak.</p>
 
 <details>
-<summary><h3>A. Bentuk persamaan</h3></summary>
+<summary><h2>Bab 12: Sudut antara dua garis</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari tangen sudut dari kemiringan sampai sudut siku sebagai kasus khusus, dengan penekanan pada sudut lancip dan tumpul.</p>
 
 <details>
-<summary><h3>B. Titik puncak</h3></summary>
+<summary><h3>A. Tangen sudut dari kemiringan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sumbu simetri</h3></summary>
+<summary><h3>B. Sudut lancip dan tumpul</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menggambar grafik</h3></summary>
+<summary><h3>C. Dua garis bersudut khusus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada lintasan</h3></summary>
+<summary><h3>D. Contoh dua jalan berpotongan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Bentuk persamaan pada soal sehari-hari</h3></summary>
+<summary><h3>E. Sudut siku sebagai kasus khusus</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Elips</h2></summary>
+<summary><h2>Bab 13: Pertidaksamaan linear dua variabel</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pusat dan sumbu sampai penerapan pada orbit, dengan penekanan pada persamaan sederhana.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari tanda lebih besar dan lebih kecil sampai contoh tanda lebih besar sama dengan, dengan penekanan pada daerah di satu sisi garis.</p>
 
 <details>
-<summary><h3>A. Pusat dan sumbu</h3></summary>
+<summary><h3>A. Tanda lebih besar dan lebih kecil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Persamaan sederhana</h3></summary>
+<summary><h3>B. Daerah di satu sisi garis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menggambar elips</h3></summary>
+<summary><h3>C. Uji titik percobaan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Panjang sumbu mayor</h3></summary>
+<summary><h3>D. Menggambar daerah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada orbit</h3></summary>
-
-</details>
+<summary><h3>E. Contoh tanda lebih besar sama dengan</h3></summary>
 
 </details>
-
-<details>
-<summary><h2>Bab 14: Hiperbola</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk persamaan sampai penerapan pada navigasi, dengan penekanan pada asimtot.</p>
 
-<details>
-<summary><h3>A. Bentuk persamaan</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Asimtot</h3></summary>
+<summary><h2>Bab 14: Daerah penyelesaian pertidaksamaan</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis batas putus dan utuh sampai menentukan titik uji, dengan penekanan pada irisan dua daerah.</p>
 
 <details>
-<summary><h3>C. Menggambar grafik</h3></summary>
+<summary><h3>A. Garis batas putus dan utuh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Membedakan dari elips</h3></summary>
+<summary><h3>B. Irisan dua daerah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada navigasi</h3></summary>
+<summary><h3>C. Titik pojok daerah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Bentuk persamaan pada soal sehari-hari</h3></summary>
+<summary><h3>D. Contoh pembatasan lahan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Bentuk persamaan</h3></summary>
+<summary><h3>E. Menentukan titik uji</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 15: Transformasi pada bidang koordinat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari translasi titik sampai menulis hasil transformasi, dengan penekanan pada pencerminan terhadap sumbu.</p>
-
 <details>
-<summary><h3>A. Translasi titik</h3></summary>
+<summary><h2>Bab 15: Garis sebagai model laju tetap</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kemiringan sebagai laju sampai membaca grafik biaya, dengan penekanan pada titik potong sebagai nilai awal.</p>
 
 <details>
-<summary><h3>B. Pencerminan terhadap sumbu</h3></summary>
+<summary><h3>A. Kemiringan sebagai laju</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Rotasi terhadap titik asal</h3></summary>
+<summary><h3>B. Titik potong sebagai nilai awal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dilatasi</h3></summary>
+<summary><h3>C. Menaksir nilai di masa depan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis hasil transformasi</h3></summary>
+<summary><h3>D. Contoh tarif parkir</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Translasi titik pada soal sehari-hari</h3></summary>
+<summary><h3>E. Membaca grafik biaya</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Luas bangun lewat koordinat</h2></summary>
+<summary><h2>Bab 16: Tafsir gradien pada soal cerita</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari luas dengan rumus shoelace sampai penerapan pada peta, dengan penekanan pada memecah menjadi segitiga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari makna angka kemiringan sampai contoh kemiringan kurva permintaan, dengan penekanan pada satuan kemiringan.</p>
 
 <details>
-<summary><h3>A. Luas dengan rumus shoelace</h3></summary>
+<summary><h3>A. Makna angka kemiringan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memecah menjadi segitiga</h3></summary>
+<summary><h3>B. Satuan kemiringan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Memeriksa dengan gambar</h3></summary>
+<summary><h3>C. Kemiringan negatif pada penyusutan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas setelah transformasi</h3></summary>
+<summary><h3>D. Contoh ongkos kirim</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada peta</h3></summary>
+<summary><h3>E. Contoh kemiringan kurva permintaan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Jarak titik ke garis</h2></summary>
+<summary><h2>Bab 17: Sistem dua garis dan penyelesaiannya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari garis mendatar dan tegak sampai penerapan pada toleransi, dengan penekanan pada rumus jarak.</p>
-
-<details>
-<summary><h3>A. Garis mendatar dan tegak</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis berpotongan satu solusi sampai memeriksa dengan substitusi, dengan penekanan pada garis sejajar tanpa solusi.</p>
 
 <details>
-<summary><h3>B. Rumus jarak</h3></summary>
+<summary><h3>A. Garis berpotongan satu solusi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jarak sebagai tinggi</h3></summary>
+<summary><h3>B. Garis sejajar tanpa solusi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa dengan gambar</h3></summary>
+<summary><h3>C. Garis berimpit solusi tak hingga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada toleransi</h3></summary>
+<summary><h3>D. Tafsir pada grafik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Garis mendatar dan tegak pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa dengan substitusi</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Pemodelan dengan koordinat</h2></summary>
+<summary><h2>Bab 18: Kajian kasus tarif dan biaya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menerjemahkan situasi ke koordinat sampai menyajikan kesimpulan, dengan penekanan pada memilih sumbu yang tepat.</p>
-
-<details>
-<summary><h3>A. Menerjemahkan situasi ke koordinat</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Memilih sumbu yang tepat</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih dua paket tarif sampai menyimpulkan pilihan termurah, dengan penekanan pada menyusun dua persamaan.</p>
 
 <details>
-<summary><h3>C. Menafsirkan hasil</h3></summary>
+<summary><h3>A. Memilih dua paket tarif</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa kewajaran</h3></summary>
+<summary><h3>B. Menyusun dua persamaan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyajikan kesimpulan</h3></summary>
+<summary><h3>C. Mencari titik seimbang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menerjemahkan situasi ke koordinat pada soal sehari-hari</h3></summary>
+<summary><h3>D. Menafsirkan hasil bagi pengguna</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menerjemahkan situasi ke koordinat</h3></summary>
+<summary><h3>E. Menyimpulkan pilihan termurah</h3></summary>
 
 </details>
 

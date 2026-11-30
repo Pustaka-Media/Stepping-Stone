@@ -3,17 +3,49 @@
 <h2>Daftar Bab Buku 22</h2>
 
 <details>
-<summary><h2>Bab 1: Mengapa geometri berkembang</h2></summary>
+<summary><h2>Bab 1: Postulat sejajar Euclid</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aksioma kesejajaran Euclid sampai membandingkan dua geometri, dengan penekanan pada usaha membuktikan postulat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari lima postulat Euclid sampai latihan menggambar pada model, dengan penekanan pada bunyi postulat kelima.</p>
 
 <details>
-<summary><h3>A. Aksioma kesejajaran Euclid</h3></summary>
+<summary><h3>A. Lima postulat Euclid</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Usaha membuktikan postulat</h3></summary>
+<summary><h3>B. Bunyi postulat kelima</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Garis sejajar yang unik</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh dua garis sejajar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menggambar pada model</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Upaya membuktikan postulat kelima</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari usaha para ahli terdahulu sampai membandingkan dengan kasus Euclid, dengan penekanan pada penemuan pertentangan.</p>
+
+<details>
+<summary><h3>A. Usaha para ahli terdahulu</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Penemuan pertentangan</h3></summary>
 
 </details>
 
@@ -23,636 +55,524 @@
 </details>
 
 <details>
-<summary><h3>D. Model sebagai pembuktian konsistensi</h3></summary>
+<summary><h3>D. Contoh akibat pengingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dua geometri</h3></summary>
+<summary><h3>E. Membandingkan dengan kasus Euclid</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Aksioma kesejajaran Euclid pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 2: Geometri bola</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari garis besar sebagai garis lurus sampai penerapan pada navigasi, dengan penekanan pada segitiga pada bola.</p>
-
-<details>
-<summary><h3>A. Garis besar sebagai garis lurus</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Segitiga pada bola</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Jumlah sudut lebih dari 180</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Jarak terpendek pada bola</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Penerapan pada navigasi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Geometri hiperbolik</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari model cakram sampai membandingkan dengan Euclid, dengan penekanan pada garis melalui dua titik.</p>
-
-<details>
-<summary><h3>A. Model cakram</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Garis melalui dua titik</h3></summary>
+<summary><h2>Bab 3: Lahirnya geometri hiperbolik</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari lobachevsky dan Bolyai sampai menuliskan temuan, dengan penekanan pada banyak garis sejajar lewat satu titik.</p>
 
 <details>
-<summary><h3>C. Segitiga dengan sudut kecil</h3></summary>
+<summary><h3>A. Lobachevsky dan Bolyai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Banyak garis sejajar</h3></summary>
+<summary><h3>B. Banyak garis sejajar lewat satu titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dengan Euclid</h3></summary>
+<summary><h3>C. Jumlah sudut segitiga berkurang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Model cakram pada soal sehari-hari</h3></summary>
+<summary><h3>D. Contoh model sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Model cakram</h3></summary>
+<summary><h3>E. Menuliskan temuan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Geometri eliptik</h2></summary>
+<summary><h2>Bab 4: Garis dan sudut pada bidang hiperbolik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari permukaan tertutup sampai memeriksa konsistensi, dengan penekanan pada garis bertemu kembali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis geodesik sampai latihan menggambar pada model, dengan penekanan pada sudut pada segitiga.</p>
 
 <details>
-<summary><h3>A. Permukaan tertutup</h3></summary>
+<summary><h3>A. Garis geodesik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Garis bertemu kembali</h3></summary>
+<summary><h3>B. Sudut pada segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sifat sudut</h3></summary>
+<summary><h3>C. Sifat garis sejajar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Penerapan pada globe</h3></summary>
+<summary><h3>D. Contoh gambar pada cakram</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa konsistensi</h3></summary>
+<summary><h3>E. Latihan menggambar pada model</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 5: Konsep geometri projektif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik di tak hingga sampai contoh pada gambar, dengan penekanan pada garis di tak hingga.</p>
-
 <details>
-<summary><h3>A. Titik di tak hingga</h3></summary>
+<summary><h2>Bab 5: Segitiga hiperbolik dan jumlah sudutnya</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah sudut kurang dari seratus delapan puluh sampai membandingkan dengan kasus Euclid, dengan penekanan pada luas bergantung defisit sudut.</p>
 
 <details>
-<summary><h3>B. Garis di tak hingga</h3></summary>
+<summary><h3>A. Jumlah sudut kurang dari seratus delapan puluh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pengertian insidensi</h3></summary>
+<summary><h3>B. Luas bergantung defisit sudut</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengapa perspektif butuh ini</h3></summary>
+<summary><h3>C. Contoh segitiga kecil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Contoh pada gambar</h3></summary>
+<summary><h3>D. Membandingkan dengan Euclid</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Titik di tak hingga pada soal sehari-hari</h3></summary>
+<summary><h3>E. Membandingkan dengan kasus Euclid</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Teorema dasar projektif</h2></summary>
+<summary><h2>Bab 6: Model cakram Poincare</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari teorema Desargues sampai memeriksa pada gambar, dengan penekanan pada teorema Pappus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari cakram sebagai bidang sampai menuliskan temuan, dengan penekanan pada garis sebagai busur tegak lurus tepi.</p>
 
 <details>
-<summary><h3>A. Teorema Desargues</h3></summary>
+<summary><h3>A. Cakram sebagai bidang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Teorema Pappus</h3></summary>
+<summary><h3>B. Garis sebagai busur tegak lurus tepi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Dualitas titik dan garis</h3></summary>
+<summary><h3>C. Jarak makin besar di tepi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai dualitas</h3></summary>
+<summary><h3>D. Contoh menggambar segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa pada gambar</h3></summary>
+<summary><h3>E. Menuliskan temuan</h3></summary>
 
 </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Koordinat homogen</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari menulis titik dengan tiga angka sampai menafsirkan hasil, dengan penekanan pada titik di tak hingga.</p>
 
-<details>
-<summary><h3>A. Menulis titik dengan tiga angka</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Titik di tak hingga</h3></summary>
+<summary><h2>Bab 7: Model setengah bidang atas</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari setengah bidang sebagai bidang sampai latihan menggambar pada model, dengan penekanan pada garis sebagai setengah lingkaran.</p>
 
 <details>
-<summary><h3>C. Transformasi projektif</h3></summary>
+<summary><h3>A. Setengah bidang sebagai bidang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung bayangan</h3></summary>
+<summary><h3>B. Garis sebagai setengah lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menafsirkan hasil</h3></summary>
+<summary><h3>C. Sudut pada model</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menulis titik dengan tiga angka pada soal sehari-hari</h3></summary>
+<summary><h3>D. Contoh titik dan garis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menulis titik dengan tiga angka</h3></summary>
+<summary><h3>E. Latihan menggambar pada model</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Pengenalan fraktal</h2></summary>
+<summary><h2>Bab 8: Geodesik sebagai garis terpendek</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat serupa diri sampai menggambar iterasi sederhana, dengan penekanan pada segitiga Sierpinski.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari lintasan terpendek pada permukaan sampai membandingkan dengan kasus Euclid, dengan penekanan pada geodesik pada bola.</p>
 
 <details>
-<summary><h3>A. Sifat serupa diri</h3></summary>
+<summary><h3>A. Lintasan terpendek pada permukaan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Segitiga Sierpinski</h3></summary>
+<summary><h3>B. Geodesik pada bola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kurva Koch</h3></summary>
+<summary><h3>C. Geodesik pada cakram</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dimensi bukan bilangan bulat</h3></summary>
+<summary><h3>D. Contoh jalur penerbangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menggambar iterasi sederhana</h3></summary>
+<summary><h3>E. Membandingkan dengan kasus Euclid</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Sifat serupa diri pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Pengenalan topologi</h2></summary>
+<summary><h2>Bab 9: Geometri eliptik dan bola</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk yang boleh berubah sampai mengklasifikasi bentuk sederhana, dengan penekanan pada sifat yang tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis berupa lingkaran besar sampai menuliskan temuan, dengan penekanan pada dua garis selalu berpotongan.</p>
 
 <details>
-<summary><h3>A. Bentuk yang boleh berubah</h3></summary>
+<summary><h3>A. Garis berupa lingkaran besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sifat yang tetap</h3></summary>
+<summary><h3>B. Dua garis selalu berpotongan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Permukaan dan lubang</h3></summary>
+<summary><h3>C. Tidak ada garis sejajar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Orientasi permukaan</h3></summary>
+<summary><h3>D. Contoh permukaan bola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengklasifikasi bentuk sederhana</h3></summary>
-
-</details>
+<summary><h3>E. Menuliskan temuan</h3></summary>
 
 </details>
 
-<details>
-<summary><h2>Bab 10: Graf dan jaringan</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan sisi sampai memeriksa keterhubungan, dengan penekanan pada jalur dan siklus.</p>
-
-<details>
-<summary><h3>A. Titik dan sisi</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Jalur dan siklus</h3></summary>
+<summary><h2>Bab 10: Segitiga pada permukaan bola</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah sudut lebih dari seratus delapan puluh sampai latihan menggambar pada model, dengan penekanan pada luas sebanding kelebihan sudut.</p>
 
 <details>
-<summary><h3>C. Jembatan Königsberg</h3></summary>
+<summary><h3>A. Jumlah sudut lebih dari seratus delapan puluh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Graf pada peta jalan</h3></summary>
+<summary><h3>B. Luas sebanding kelebihan sudut</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa keterhubungan</h3></summary>
+<summary><h3>C. Contoh segitiga kutub</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Titik dan sisi pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memeriksa dengan globe</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Titik dan sisi</h3></summary>
+<summary><h3>E. Latihan menggambar pada model</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Transformasi lanjut</h2></summary>
+<summary><h2>Bab 11: Jarak pada bola bumi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari transformasi affine sampai memeriksa invarian, dengan penekanan pada matriks dan determinan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jarak busur lingkaran besar sampai membandingkan dengan kasus Euclid, dengan penekanan pada rumus dengan lintang dan bujur.</p>
 
 <details>
-<summary><h3>A. Transformasi affine</h3></summary>
+<summary><h3>A. Jarak busur lingkaran besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Matriks dan determinan</h3></summary>
+<summary><h3>B. Rumus dengan lintang dan bujur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pengaruh pada luas</h3></summary>
+<summary><h3>C. Contoh jarak dua kota</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Komposisi transformasi</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa invarian</h3></summary>
+<summary><h3>E. Membandingkan dengan kasus Euclid</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 12: Geometri komputasi dasar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan vektor dalam program sampai memeriksa dengan gambar, dengan penekanan pada perkalian silang untuk orientasi.</p>
-
 <details>
-<summary><h3>A. Titik dan vektor dalam program</h3></summary>
+<summary><h2>Bab 12: Perbandingan tiga geometri</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah sudut segitiga sampai menuliskan temuan, dengan penekanan pada banyak garis sejajar lewat satu titik.</p>
 
 <details>
-<summary><h3>B. Perkalian silang untuk orientasi</h3></summary>
+<summary><h3>A. Jumlah sudut segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menentukan sisi suatu titik</h3></summary>
+<summary><h3>B. Banyak garis sejajar lewat satu titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung luas poligon</h3></summary>
+<summary><h3>C. Kelengkungan bidang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan gambar</h3></summary>
+<summary><h3>D. Contoh tabel perbandingan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Titik dan vektor dalam program pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menuliskan temuan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Convex hull sederhana</h2></summary>
+<summary><h2>Bab 13: Kelengkungan permukaan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti selubung cembung sampai memeriksa hasil, dengan penekanan pada memilih titik terluar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari permukaan datar berkelengkungan nol sampai latihan menggambar pada model, dengan penekanan pada bola berkelengkungan positif.</p>
 
 <details>
-<summary><h3>A. Arti selubung cembung</h3></summary>
+<summary><h3>A. Permukaan datar berkelengkungan nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memilih titik terluar</h3></summary>
+<summary><h3>B. Bola berkelengkungan positif</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Algoritma sederhana</h3></summary>
+<summary><h3>C. Pelana berkelengkungan negatif</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung keliling selubung</h3></summary>
+<summary><h3>D. Contoh benda sekitar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
-
-</details>
+<summary><h3>E. Latihan menggambar pada model</h3></summary>
 
 </details>
-
-<details>
-<summary><h2>Bab 14: Triangulasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari memecah poligon menjadi segitiga sampai memeriksa hasil, dengan penekanan pada jumlah segitiga.</p>
-
-<details>
-<summary><h3>A. Memecah poligon menjadi segitiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Jumlah segitiga</h3></summary>
+<summary><h2>Bab 14: Peta bumi dan distorsinya</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memetakan bola ke kertas sampai membandingkan dengan kasus Euclid, dengan penekanan pada distorsi bentuk dan luas.</p>
 
 <details>
-<summary><h3>C. Menghitung luas lewat triangulasi</h3></summary>
+<summary><h3>A. Memetakan bola ke kertas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memilih diagonal</h3></summary>
+<summary><h3>B. Distorsi bentuk dan luas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>C. Contoh peta Mercator</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memecah poligon menjadi segitiga pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memilih peta sesuai keperluan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memecah poligon menjadi segitiga</h3></summary>
+<summary><h3>E. Membandingkan dengan kasus Euclid</h3></summary>
 
 </details>
 
 </details>
-
-<details>
-<summary><h2>Bab 15: Kurva dan parametrisasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kurva sebagai lintasan titik sampai menghitung panjang sederhana, dengan penekanan pada persamaan parametrik garis.</p>
-
 <details>
-<summary><h3>A. Kurva sebagai lintasan titik</h3></summary>
+<summary><h2>Bab 15: Navigasi penerbangan besar</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari rute terpendek di bola sampai menuliskan temuan, dengan penekanan pada arah kompas yang berubah.</p>
 
 <details>
-<summary><h3>B. Persamaan parametrik garis</h3></summary>
+<summary><h3>A. Rute terpendek di bola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Lingkaran parametrik</h3></summary>
+<summary><h3>B. Arah kompas yang berubah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menggambar kurva</h3></summary>
+<summary><h3>C. Contoh rute Medan ke Jeddah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghitung panjang sederhana</h3></summary>
+<summary><h3>D. Memeriksa pada peta</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Kurva sebagai lintasan titik pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menuliskan temuan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Geometri pada grafika komputer</h2></summary>
+<summary><h2>Bab 16: Non-Euclid dalam seni Escher</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari koordinat layar sampai memeriksa hasil render, dengan penekanan pada transformasi objek.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pola tak berhingga sampai latihan menggambar pada model, dengan penekanan pada cakram Poincare dalam lukisan.</p>
 
 <details>
-<summary><h3>A. Koordinat layar</h3></summary>
+<summary><h3>A. Pola tak berhingga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Transformasi objek</h3></summary>
+<summary><h3>B. Cakram Poincare dalam lukisan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pencahayaan sederhana</h3></summary>
+<summary><h3>C. Simetri pada gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Proyeksi kamera</h3></summary>
+<summary><h3>D. Menilai kesan ruang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil render</h3></summary>
+<summary><h3>E. Latihan menggambar pada model</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Masalah geometri modern</h2></summary>
+<summary><h2>Bab 17: Kajian kasus rute pesawat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih model geometri sampai menulis kesimpulan, dengan penekanan pada menghitung jarak pada permukaan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan dua kota sampai membandingkan dengan kasus Euclid, dengan penekanan pada menghitung jarak busur.</p>
 
 <details>
-<summary><h3>A. Memilih model geometri</h3></summary>
+<summary><h3>A. Menentukan dua kota</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghitung jarak pada permukaan</h3></summary>
+<summary><h3>B. Menghitung jarak busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membandingkan hasil dua model</h3></summary>
+<summary><h3>C. Membandingkan dengan peta datar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menjelaskan asumsi</h3></summary>
+<summary><h3>D. Menafsirkan hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis kesimpulan</h3></summary>
+<summary><h3>E. Membandingkan dengan kasus Euclid</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Memilih model geometri pada soal sehari-hari</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 18: Menyusun proyek geometri</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih topik sampai menilai kekurangan proyek, dengan penekanan pada mengumpulkan gambar dan data.</p>
-
-<details>
-<summary><h3>A. Memilih topik</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Mengumpulkan gambar dan data</h3></summary>
+<summary><h2>Bab 18: Proyek mini peta geodesik</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih tiga kota sampai menuliskan temuan, dengan penekanan pada menggambar busur besar.</p>
 
 <details>
-<summary><h3>C. Menghitung dengan alat bantu</h3></summary>
+<summary><h3>A. Memilih tiga kota</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyajikan hasil</h3></summary>
+<summary><h3>B. Menggambar busur besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai kekurangan proyek</h3></summary>
+<summary><h3>C. Menghitung jarak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memilih topik pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memilih topik</h3></summary>
+<summary><h3>E. Menuliskan temuan</h3></summary>
 
 </details>
 

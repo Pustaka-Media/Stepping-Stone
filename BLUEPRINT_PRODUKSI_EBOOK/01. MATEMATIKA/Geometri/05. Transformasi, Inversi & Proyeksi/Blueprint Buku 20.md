@@ -3,345 +3,374 @@
 <h2>Daftar Bab Buku 20</h2>
 
 <details>
-<summary><h2>Bab 1: Arti transformasi</h2></summary>
+<summary><h2>Bab 1: Pengertian dilatasi dan faktor skala</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memindahkan seluruh titik sampai mengenali transformasi dari gambar, dengan penekanan pada bangun asal dan bayangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik tetap sebagai pusat sampai latihan menghitung perbandingan, dengan penekanan pada faktor skala lebih dari satu.</p>
 
 <details>
-<summary><h3>A. Memindahkan seluruh titik</h3></summary>
+<summary><h3>A. Titik tetap sebagai pusat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bangun asal dan bayangan</h3></summary>
+<summary><h3>B. Faktor skala lebih dari satu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sifat yang tetap</h3></summary>
+<summary><h3>C. Faktor skala antara nol dan satu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menuliskan hasil transformasi</h3></summary>
+<summary><h3>D. Bentuk tetap sama</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengenali transformasi dari gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Memindahkan seluruh titik pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan menghitung perbandingan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Translasi</h2></summary>
+<summary><h2>Bab 2: Pusat dilatasi di titik asal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari vektor geser sampai penerapan pada pola, dengan penekanan pada translasi titik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengalikan koordinat dengan faktor sampai memeriksa hasil dengan penggaris, dengan penekanan pada contoh faktor dua.</p>
 
 <details>
-<summary><h3>A. Vektor geser</h3></summary>
+<summary><h3>A. Mengalikan koordinat dengan faktor</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Translasi titik</h3></summary>
+<summary><h3>B. Contoh faktor dua</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Translasi bangun</h3></summary>
+<summary><h3>C. Contoh faktor setengah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Sifat translasi</h3></summary>
+<summary><h3>D. Memeriksa arah bayangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada pola</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Rotasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pusat rotasi sampai rotasi bangun dan koordinatnya, dengan penekanan pada besar sudut putar.</p>
-
-<details>
-<summary><h3>A. Pusat rotasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Besar sudut putar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Arah putar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Rotasi titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Rotasi bangun dan koordinatnya</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Pusat rotasi pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Pusat rotasi</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Komposisi transformasi</h2></summary>
+<summary><h2>Bab 3: Pusat dilatasi sembarang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua translasi berurutan sampai memeriksa dengan gambar, dengan penekanan pada translasi lalu rotasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggeser pusat ke titik lain sampai menuliskan kesimpulan hitungan, dengan penekanan pada menghitung selisih ke pusat.</p>
 
 <details>
-<summary><h3>A. Dua translasi berurutan</h3></summary>
+<summary><h3>A. Menggeser pusat ke titik lain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Translasi lalu rotasi</h3></summary>
+<summary><h3>B. Menghitung selisih ke pusat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Urutan mempengaruhi hasil</h3></summary>
+<summary><h3>C. Mengalikan lalu menggeser balik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menulis hasil akhir</h3></summary>
+<summary><h3>D. Contoh pusat di kuadran dua</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan gambar</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Refleksi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pencerminan terhadap sumbu x sampai menentukan bayangan titik, dengan penekanan pada terhadap sumbu y.</p>
-
-<details>
-<summary><h3>A. Pencerminan terhadap sumbu x</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Terhadap sumbu y</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Terhadap garis y sama dengan x</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Terhadap garis mendatar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menentukan bayangan titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Pencerminan terhadap sumbu x pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Sifat refleksi</h2></summary>
+<summary><h2>Bab 4: Koordinat bayangan hasil dilatasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jarak tetap ke cermin sampai memeriksa dengan lipatan, dengan penekanan pada bangun bayangan kongruen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menuliskan hasil hitung sampai latihan menghitung perbandingan, dengan penekanan pada memeriksa dengan gambar.</p>
 
 <details>
-<summary><h3>A. Jarak tetap ke cermin</h3></summary>
+<summary><h3>A. Menuliskan hasil hitung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bangun bayangan kongruen</h3></summary>
+<summary><h3>B. Memeriksa dengan gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Orientasi berubah</h3></summary>
+<summary><h3>C. Contoh faktor tiga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Sumbu simetri</h3></summary>
+<summary><h3>D. Bayangan di luar bangun awal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan lipatan</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Simetri bangun</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari sumbu simetri segitiga sampai menentukan banyak sumbu, dengan penekanan pada sumbu simetri segi banyak.</p>
-
-<details>
-<summary><h3>A. Sumbu simetri segitiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Sumbu simetri segi banyak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Simetri putar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pola simetri pada motif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menentukan banyak sumbu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Sumbu simetri segitiga pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Sumbu simetri segitiga</h3></summary>
+<summary><h3>E. Latihan menghitung perbandingan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Dilatasi</h2></summary>
+<summary><h2>Bab 5: Matriks dilatasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari faktor skala sampai pengaruh faktor skala pada luas, dengan penekanan pada pusat dilatasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari matriks faktor skala sampai memeriksa hasil dengan penggaris, dengan penekanan pada menerapkan pada titik.</p>
 
 <details>
-<summary><h3>A. Faktor skala</h3></summary>
+<summary><h3>A. Matriks faktor skala</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pusat dilatasi</h3></summary>
+<summary><h3>B. Menerapkan pada titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Dilatasi titik</h3></summary>
+<summary><h3>C. Contoh pusat di titik asal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dilatasi bangun</h3></summary>
+<summary><h3>D. Memeriksa hasil hitung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Pengaruh faktor skala pada luas</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Faktor skala pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Kesebangunan melalui dilatasi</h2></summary>
+<summary><h2>Bab 6: Dilatasi dengan faktor negatif</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bangun sebangun sampai memeriksa hasil, dengan penekanan pada perbandingan sisi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bayangan di sisi berlawanan sampai menuliskan kesimpulan hitungan, dengan penekanan pada contoh faktor minus dua.</p>
 
 <details>
-<summary><h3>A. Bangun sebangun</h3></summary>
+<summary><h3>A. Bayangan di sisi berlawanan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Perbandingan sisi</h3></summary>
+<summary><h3>B. Contoh faktor minus dua</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung panjang bayangan</h3></summary>
+<summary><h3>C. Contoh titik di titik asal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Penerapan pada foto dan peta</h3></summary>
+<summary><h3>D. Menafsirkan hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Transformasi pada koordinat</h2></summary>
+<summary><h2>Bab 7: Sifat kesebangunan pada bangun</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari matriks transformasi sederhana sampai menentukan jenis transformasi, dengan penekanan pada menghitung bayangan titik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut sama besar sampai latihan menghitung perbandingan, dengan penekanan pada sisi sebanding.</p>
 
 <details>
-<summary><h3>A. Matriks transformasi sederhana</h3></summary>
+<summary><h3>A. Sudut sama besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghitung bayangan titik</h3></summary>
+<summary><h3>B. Sisi sebanding</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Komposisi sebagai perkalian</h3></summary>
+<summary><h3>C. Bentuk sama</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh dua segitiga sebangun</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menghitung perbandingan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Perbandingan sisi bangun sebangun</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan pasangan sisi sampai memeriksa hasil dengan penggaris, dengan penekanan pada menyusun perbandingan.</p>
+
+<details>
+<summary><h3>A. Menentukan pasangan sisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyusun perbandingan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Mencari sisi yang belum diketahui</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Perbandingan luas dan volume</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari kuadrat perbandingan sisi sampai menuliskan kesimpulan hitungan, dengan penekanan pada pangkat tiga perbandingan sisi.</p>
+
+<details>
+<summary><h3>A. Kuadrat perbandingan sisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Pangkat tiga perbandingan sisi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh dua kubus berbeda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menafsirkan hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Dilatasi pada peta dan skala</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari skala sebagai faktor sampai latihan menghitung perbandingan, dengan penekanan pada menghitung jarak nyata.</p>
+
+<details>
+<summary><h3>A. Skala sebagai faktor</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menghitung jarak nyata</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh peta kota</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa satuan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menghitung perbandingan</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Komposisi dilatasi</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua dilatasi sepusat sampai memeriksa hasil dengan penggaris, dengan penekanan pada hasil faktor skala dikalikan.</p>
+
+<details>
+<summary><h3>A. Dua dilatasi sepusat</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Hasil faktor skala dikalikan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh faktor dua lalu dua</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Dilatasi dan translasi bergabung</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari urutan pengerjaan sampai menuliskan kesimpulan hitungan, dengan penekanan pada bayangan berbeda bila urutan berbeda.</p>
+
+<details>
+<summary><h3>A. Urutan pengerjaan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Bayangan berbeda bila urutan berbeda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh titik sederhana</h3></summary>
 
 </details>
 
@@ -351,308 +380,199 @@
 </details>
 
 <details>
-<summary><h3>E. Menentukan jenis transformasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Matriks transformasi sederhana pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Matriks transformasi sederhana</h3></summary>
+<summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Inversi lingkaran</h2></summary>
+<summary><h2>Bab 13: Kesebangunan segitiga bersyarat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti inversi sampai menggambar hasil inversi, dengan penekanan pada titik di dalam dan di luar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut sama besar sampai latihan menghitung perbandingan, dengan penekanan pada sisi sebanding.</p>
 
 <details>
-<summary><h3>A. Arti inversi</h3></summary>
+<summary><h3>A. Sudut sama besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Titik di dalam dan di luar</h3></summary>
+<summary><h3>B. Sisi sebanding</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sifat jarak terbalik</h3></summary>
+<summary><h3>C. Dua sisi dan sudut apit</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Bayangan garis dan lingkaran</h3></summary>
+<summary><h3>D. Contoh segitiga bersusun</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menggambar hasil inversi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Proyeksi orthogonal</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari proyeksi titik pada garis sampai memakai pada jarak, dengan penekanan pada proyeksi pada bidang.</p>
-
-<details>
-<summary><h3>A. Proyeksi titik pada garis</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Proyeksi pada bidang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Panjang proyeksi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menggambar proyeksi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memakai pada jarak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Proyeksi titik pada garis pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan menghitung perbandingan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Proyeksi dan bayangan</h2></summary>
+<summary><h2>Bab 14: Penerapan dilatasi pada fotografi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bayangan oleh cahaya sampai memeriksa hasil, dengan penekanan pada panjang bayangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pembesaran gambar sampai memeriksa hasil dengan penggaris, dengan penekanan pada mempertahankan perbandingan sisi.</p>
 
 <details>
-<summary><h3>A. Bayangan oleh cahaya</h3></summary>
+<summary><h3>A. Pembesaran gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Panjang bayangan</h3></summary>
+<summary><h3>B. Mempertahankan perbandingan sisi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kesebangunan segitiga bayangan</h3></summary>
+<summary><h3>C. Contoh cetak foto</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menaksir tinggi benda</h3></summary>
+<summary><h3>D. Memeriksa ketajaman</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Perspektif dan gambar ruang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik hilang sampai memeriksa kewajaran gambar, dengan penekanan pada garis mendatar.</p>
-
-<details>
-<summary><h3>A. Titik hilang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Garis mendatar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menggambar kubus perspektif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Kesan kedalaman</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kewajaran gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Titik hilang pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Titik hilang</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Transformasi pada pola dan seni</h2></summary>
+<summary><h2>Bab 15: Pembesaran gambar digital</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari motif berulang sampai menyusun motif sendiri, dengan penekanan pada pencerminan pada batik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari piksel dan perbandingan sampai menuliskan kesimpulan hitungan, dengan penekanan pada memperbesar ikon.</p>
 
 <details>
-<summary><h3>A. Motif berulang</h3></summary>
+<summary><h3>A. Piksel dan perbandingan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pencerminan pada batik</h3></summary>
+<summary><h3>B. Memperbesar ikon</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Rotasi pada ornamen</h3></summary>
+<summary><h3>C. Menjaga proporsi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dilatasi pada logo</h3></summary>
+<summary><h3>D. Menilai hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyusun motif sendiri</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Motif berulang pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Invarian transformasi</h2></summary>
+<summary><h2>Bab 16: Model skala maket</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari panjang yang tetap sampai menentukan invarian, dengan penekanan pada sudut yang tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari skala satu banding seratus sampai latihan menghitung perbandingan, dengan penekanan pada menghitung ukuran maket.</p>
 
 <details>
-<summary><h3>A. Panjang yang tetap</h3></summary>
+<summary><h3>A. Skala satu banding seratus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sudut yang tetap</h3></summary>
+<summary><h3>B. Menghitung ukuran maket</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas yang berubah</h3></summary>
+<summary><h3>C. Contoh maket rumah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Orientasi</h3></summary>
+<summary><h3>D. Memeriksa ketepatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menentukan invarian</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Masalah transformasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari transformasi dari dua bangun sampai menjelaskan langkah, dengan penekanan pada menentukan pusat rotasi.</p>
-
-<details>
-<summary><h3>A. Mencari transformasi dari dua bangun</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menentukan pusat rotasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menentukan sumbu refleksi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa dengan titik uji</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menjelaskan langkah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Mencari transformasi dari dua bangun pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan menghitung perbandingan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Penerapan transformasi</h2></summary>
+<summary><h2>Bab 17: Kajian kasus maket rumah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari animasi sederhana sampai menulis kesimpulan, dengan penekanan pada desain pola lantai.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur rumah asli sampai memeriksa hasil dengan penggaris, dengan penekanan pada memilih skala.</p>
 
 <details>
-<summary><h3>A. Animasi sederhana</h3></summary>
+<summary><h3>A. Mengukur rumah asli</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Desain pola lantai</h3></summary>
+<summary><h3>B. Memilih skala</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Peta dan navigasi</h3></summary>
+<summary><h3>C. Menghitung ukuran bagian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Pencerminan pada cermin</h3></summary>
+<summary><h3>D. Memeriksa hasil maket</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis kesimpulan</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan penggaris</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Animasi sederhana pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 18: Proyek mini skala peta kelas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur ruang kelas sampai menuliskan kesimpulan hitungan, dengan penekanan pada memilih skala kecil.</p>
+
+<details>
+<summary><h3>A. Mengukur ruang kelas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Animasi sederhana</h3></summary>
+<summary><h3>B. Memilih skala kecil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menggambar denah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil ukur</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menuliskan kesimpulan hitungan</h3></summary>
 
 </details>
 

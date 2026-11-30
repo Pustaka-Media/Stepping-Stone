@@ -63,7 +63,8 @@ def bangun(dasar: Path, nomor: int, judul: str, bab: list, pola: list[int]) -> s
     for i, (judul_bab, subbab) in enumerate(bab):
         judul_bab = rapi(judul_bab)
         subbab = [rapi(x) for x in subbab]
-        sub = lengkapi_subbab(subbab, pola[i], judul_bab)
+        target = len(subbab) if 5 <= len(subbab) <= 7 else pola[i]
+        sub = lengkapi_subbab(subbab, target, judul_bab)
         asli = [rapi(x) for x in subbab]
         kecil = lambda x: (x[:1].lower() + x[1:]) if x else x
         catatan = (

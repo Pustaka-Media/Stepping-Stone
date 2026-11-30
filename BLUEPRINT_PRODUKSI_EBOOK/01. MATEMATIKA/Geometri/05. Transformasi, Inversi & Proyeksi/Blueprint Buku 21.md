@@ -3,345 +3,310 @@
 <h2>Daftar Bab Buku 21</h2>
 
 <details>
-<summary><h2>Bab 1: Arti transformasi</h2></summary>
+<summary><h2>Bab 1: Pengertian inversi terhadap lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memindahkan seluruh titik sampai mengenali transformasi dari gambar, dengan penekanan pada bangun asal dan bayangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari lingkaran acuan sampai latihan konstruksi gambar, dengan penekanan pada titik pusat inversi.</p>
 
 <details>
-<summary><h3>A. Memindahkan seluruh titik</h3></summary>
+<summary><h3>A. Lingkaran acuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bangun asal dan bayangan</h3></summary>
+<summary><h3>B. Titik pusat inversi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sifat yang tetap</h3></summary>
+<summary><h3>C. Hasil kali jarak tetap</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menuliskan hasil transformasi</h3></summary>
+<summary><h3>D. Titik di dalam dan di luar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengenali transformasi dari gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Memindahkan seluruh titik pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan konstruksi gambar</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 2: Translasi</h2></summary>
+<summary><h2>Bab 2: Sifat dasar inversi titik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari vektor geser sampai penerapan pada pola, dengan penekanan pada translasi titik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik pada lingkaran tetap sampai memeriksa hasil dengan jangka, dengan penekanan pada pusat tidak berpasangan.</p>
 
 <details>
-<summary><h3>A. Vektor geser</h3></summary>
+<summary><h3>A. Titik pada lingkaran tetap</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Translasi titik</h3></summary>
+<summary><h3>B. Pusat tidak berpasangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Translasi bangun</h3></summary>
+<summary><h3>C. Dua kali inversi kembali</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Sifat translasi</h3></summary>
+<summary><h3>D. Contoh menghitung bayangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada pola</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Rotasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pusat rotasi sampai rotasi bangun dan koordinatnya, dengan penekanan pada besar sudut putar.</p>
-
-<details>
-<summary><h3>A. Pusat rotasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Besar sudut putar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Arah putar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Rotasi titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Rotasi bangun dan koordinatnya</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Pusat rotasi pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Pusat rotasi</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan jangka</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Komposisi transformasi</h2></summary>
+<summary><h2>Bab 3: Inversi garis menjadi lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari dua translasi berurutan sampai memeriksa dengan gambar, dengan penekanan pada translasi lalu rotasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari garis lewat pusat menjadi garis sampai menuliskan langkah bukti, dengan penekanan pada garis tak lewat pusat menjadi lingkaran.</p>
 
 <details>
-<summary><h3>A. Dua translasi berurutan</h3></summary>
+<summary><h3>A. Garis lewat pusat menjadi garis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Translasi lalu rotasi</h3></summary>
+<summary><h3>B. Garis tak lewat pusat menjadi lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Urutan mempengaruhi hasil</h3></summary>
+<summary><h3>C. Menentukan lingkaran bayangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menulis hasil akhir</h3></summary>
+<summary><h3>D. Contoh garis datar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan gambar</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 5: Refleksi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari pencerminan terhadap sumbu x sampai menentukan bayangan titik, dengan penekanan pada terhadap sumbu y.</p>
-
-<details>
-<summary><h3>A. Pencerminan terhadap sumbu x</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Terhadap sumbu y</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Terhadap garis y sama dengan x</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Terhadap garis mendatar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menentukan bayangan titik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Pencerminan terhadap sumbu x pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menuliskan langkah bukti</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Sifat refleksi</h2></summary>
+<summary><h2>Bab 4: Inversi lingkaran menjadi lingkaran</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jarak tetap ke cermin sampai memeriksa dengan lipatan, dengan penekanan pada bangun bayangan kongruen.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari lingkaran lewat pusat menjadi garis sampai latihan konstruksi gambar, dengan penekanan pada lingkaran lain menjadi lingkaran.</p>
 
 <details>
-<summary><h3>A. Jarak tetap ke cermin</h3></summary>
+<summary><h3>A. Lingkaran lewat pusat menjadi garis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Bangun bayangan kongruen</h3></summary>
+<summary><h3>B. Lingkaran lain menjadi lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Orientasi berubah</h3></summary>
+<summary><h3>C. Rumus jari-jari bayangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Sumbu simetri</h3></summary>
+<summary><h3>D. Contoh dua lingkaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan lipatan</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 7: Simetri bangun</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari sumbu simetri segitiga sampai menentukan banyak sumbu, dengan penekanan pada sumbu simetri segi banyak.</p>
-
-<details>
-<summary><h3>A. Sumbu simetri segitiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Sumbu simetri segi banyak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Simetri putar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Pola simetri pada motif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menentukan banyak sumbu</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Sumbu simetri segitiga pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Sumbu simetri segitiga</h3></summary>
+<summary><h3>E. Latihan konstruksi gambar</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 8: Dilatasi</h2></summary>
+<summary><h2>Bab 5: Kuasa titik dalam inversi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari faktor skala sampai pengaruh faktor skala pada luas, dengan penekanan pada pusat dilatasi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari hubungan dengan kuasa titik sampai memeriksa hasil dengan jangka, dengan penekanan pada jari-jari lingkaran acuan.</p>
 
 <details>
-<summary><h3>A. Faktor skala</h3></summary>
+<summary><h3>A. Hubungan dengan kuasa titik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pusat dilatasi</h3></summary>
+<summary><h3>B. Jari-jari lingkaran acuan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Dilatasi titik</h3></summary>
+<summary><h3>C. Menentukan jarak bayangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dilatasi bangun</h3></summary>
+<summary><h3>D. Contoh hitungan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Pengaruh faktor skala pada luas</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Faktor skala pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan jangka</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 9: Kesebangunan melalui dilatasi</h2></summary>
+<summary><h2>Bab 6: Konstruksi bayangan hasil inversi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bangun sebangun sampai memeriksa hasil, dengan penekanan pada perbandingan sisi.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memakai garis bantu sampai menuliskan langkah bukti, dengan penekanan pada menentukan titik potong.</p>
 
 <details>
-<summary><h3>A. Bangun sebangun</h3></summary>
+<summary><h3>A. Memakai garis bantu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Perbandingan sisi</h3></summary>
+<summary><h3>B. Menentukan titik potong</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung panjang bayangan</h3></summary>
+<summary><h3>C. Menggambar busur</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Penerapan pada foto dan peta</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Menuliskan langkah bukti</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 10: Transformasi pada koordinat</h2></summary>
+<summary><h2>Bab 7: Inversi dan sudut yang diawetkan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari matriks transformasi sederhana sampai menentukan jenis transformasi, dengan penekanan pada menghitung bayangan titik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut tetap sama besar sampai latihan konstruksi gambar, dengan penekanan pada kegunaan dalam pembuktian.</p>
 
 <details>
-<summary><h3>A. Matriks transformasi sederhana</h3></summary>
+<summary><h3>A. Sudut tetap sama besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menghitung bayangan titik</h3></summary>
+<summary><h3>B. Kegunaan dalam pembuktian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Komposisi sebagai perkalian</h3></summary>
+<summary><h3>C. Contoh dua kurva bersinggungan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan konstruksi gambar</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Pengertian proyeksi sejajar</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari arah sinar sejajar sampai memeriksa hasil dengan jangka, dengan penekanan pada bidang proyeksi.</p>
+
+<details>
+<summary><h3>A. Arah sinar sejajar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Bidang proyeksi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Bayangan berskala tetap</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Contoh bayangan matahari</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil dengan jangka</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Proyeksi tegak lurus</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari sinar tegak lurus bidang sampai menuliskan langkah bukti, dengan penekanan pada panjang bayangan terpendek.</p>
+
+<details>
+<summary><h3>A. Sinar tegak lurus bidang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Panjang bayangan terpendek</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh bayangan tiang</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menuliskan langkah bukti</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Proyeksi titik pada garis</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari titik kaki proyeksi sampai latihan konstruksi gambar, dengan penekanan pada panjang proyeksi.</p>
+
+<details>
+<summary><h3>A. Titik kaki proyeksi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Panjang proyeksi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh titik di luar garis</h3></summary>
 
 </details>
 
@@ -351,308 +316,263 @@
 </details>
 
 <details>
-<summary><h3>E. Menentukan jenis transformasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Matriks transformasi sederhana pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Matriks transformasi sederhana</h3></summary>
+<summary><h3>E. Latihan konstruksi gambar</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Inversi lingkaran</h2></summary>
+<summary><h2>Bab 11: Proyeksi pada bidang datar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti inversi sampai menggambar hasil inversi, dengan penekanan pada titik di dalam dan di luar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari proyeksi ruas garis sampai memeriksa hasil dengan jangka, dengan penekanan pada panjang bayangan miring.</p>
 
 <details>
-<summary><h3>A. Arti inversi</h3></summary>
+<summary><h3>A. Proyeksi ruas garis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Titik di dalam dan di luar</h3></summary>
+<summary><h3>B. Panjang bayangan miring</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sifat jarak terbalik</h3></summary>
+<summary><h3>C. Contoh papan miring</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Bayangan garis dan lingkaran</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menggambar hasil inversi</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 12: Proyeksi orthogonal</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari proyeksi titik pada garis sampai memakai pada jarak, dengan penekanan pada proyeksi pada bidang.</p>
-
-<details>
-<summary><h3>A. Proyeksi titik pada garis</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Proyeksi pada bidang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Panjang proyeksi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Menggambar proyeksi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memakai pada jarak</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Proyeksi titik pada garis pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan jangka</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Proyeksi dan bayangan</h2></summary>
+<summary><h2>Bab 12: Menggambar tampak atas dan samping</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bayangan oleh cahaya sampai memeriksa hasil, dengan penekanan pada panjang bayangan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih arah pandang sampai menuliskan langkah bukti, dengan penekanan pada menggambar tampak atas.</p>
 
 <details>
-<summary><h3>A. Bayangan oleh cahaya</h3></summary>
+<summary><h3>A. Memilih arah pandang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Panjang bayangan</h3></summary>
+<summary><h3>B. Menggambar tampak atas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kesebangunan segitiga bayangan</h3></summary>
+<summary><h3>C. Menggambar tampak samping</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menaksir tinggi benda</h3></summary>
+<summary><h3>D. Memeriksa kesesuaian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 14: Perspektif dan gambar ruang</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik hilang sampai memeriksa kewajaran gambar, dengan penekanan pada garis mendatar.</p>
-
-<details>
-<summary><h3>A. Titik hilang</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Garis mendatar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menggambar kubus perspektif</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Kesan kedalaman</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Memeriksa kewajaran gambar</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Titik hilang pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Titik hilang</h3></summary>
+<summary><h3>E. Menuliskan langkah bukti</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Transformasi pada pola dan seni</h2></summary>
+<summary><h2>Bab 13: Proyeksi isometri sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari motif berulang sampai menyusun motif sendiri, dengan penekanan pada pencerminan pada batik.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut tiga puluh derajat sampai latihan konstruksi gambar, dengan penekanan pada sumbu tiga arah.</p>
 
 <details>
-<summary><h3>A. Motif berulang</h3></summary>
+<summary><h3>A. Sudut tiga puluh derajat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pencerminan pada batik</h3></summary>
+<summary><h3>B. Sumbu tiga arah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Rotasi pada ornamen</h3></summary>
+<summary><h3>C. Menggambar balok</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dilatasi pada logo</h3></summary>
+<summary><h3>D. Memeriksa panjang rusuk</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menyusun motif sendiri</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Motif berulang pada soal sehari-hari</h3></summary>
+<summary><h3>E. Latihan konstruksi gambar</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 16: Invarian transformasi</h2></summary>
+<summary><h2>Bab 14: Skala gambar proyeksi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari panjang yang tetap sampai menentukan invarian, dengan penekanan pada sudut yang tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih skala gambar sampai memeriksa hasil dengan jangka, dengan penekanan pada menghitung ukuran di kertas.</p>
 
 <details>
-<summary><h3>A. Panjang yang tetap</h3></summary>
+<summary><h3>A. Memilih skala gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sudut yang tetap</h3></summary>
+<summary><h3>B. Menghitung ukuran di kertas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas yang berubah</h3></summary>
+<summary><h3>C. Contoh benda kecil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Orientasi</h3></summary>
+<summary><h3>D. Memeriksa ketepatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menentukan invarian</h3></summary>
-
-</details>
-
-</details>
-
-<details>
-<summary><h2>Bab 17: Masalah transformasi</h2></summary>
-
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari transformasi dari dua bangun sampai menjelaskan langkah, dengan penekanan pada menentukan pusat rotasi.</p>
-
-<details>
-<summary><h3>A. Mencari transformasi dari dua bangun</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menentukan pusat rotasi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>C. Menentukan sumbu refleksi</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>D. Memeriksa dengan titik uji</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>E. Menjelaskan langkah</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>F. penerapan Mencari transformasi dari dua bangun pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan jangka</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Penerapan transformasi</h2></summary>
+<summary><h2>Bab 15: Inversi sebagai alat bukti</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari animasi sederhana sampai menulis kesimpulan, dengan penekanan pada desain pola lantai.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah soal sulit menjadi sederhana sampai menuliskan langkah bukti, dengan penekanan pada contoh dua lingkaran bersinggungan.</p>
 
 <details>
-<summary><h3>A. Animasi sederhana</h3></summary>
+<summary><h3>A. Mengubah soal sulit menjadi sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Desain pola lantai</h3></summary>
+<summary><h3>B. Contoh dua lingkaran bersinggungan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Peta dan navigasi</h3></summary>
+<summary><h3>C. Membuktikan kesejajaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Pencerminan pada cermin</h3></summary>
+<summary><h3>D. Memeriksa langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis kesimpulan</h3></summary>
+<summary><h3>E. Menuliskan langkah bukti</h3></summary>
+
+</details>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Animasi sederhana pada soal sehari-hari</h3></summary>
+<summary><h2>Bab 16: Penerapan proyeksi pada peta</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memproyeksikan bola ke bidang sampai latihan konstruksi gambar, dengan penekanan pada distorsi di tepi peta.</p>
+
+<details>
+<summary><h3>A. Memproyeksikan bola ke bidang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Animasi sederhana</h3></summary>
+<summary><h3>B. Distorsi di tepi peta</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh peta dunia</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memilih proyeksi sesuai keperluan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan konstruksi gambar</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Kajian kasus gambar teknik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca gambar tampak sampai memeriksa hasil dengan jangka, dengan penekanan pada menentukan ukuran sebenarnya.</p>
+
+<details>
+<summary><h3>A. Membaca gambar tampak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menentukan ukuran sebenarnya</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh mur dan baut</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa toleransi</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa hasil dengan jangka</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Proyek mini tampak tiga arah</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih benda sekitar sampai menuliskan langkah bukti, dengan penekanan pada mengukur bagian benda.</p>
+
+<details>
+<summary><h3>A. Memilih benda sekitar</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Mengukur bagian benda</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menggambar tiga tampak</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa kesesuaian</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Menuliskan langkah bukti</h3></summary>
 
 </details>
 

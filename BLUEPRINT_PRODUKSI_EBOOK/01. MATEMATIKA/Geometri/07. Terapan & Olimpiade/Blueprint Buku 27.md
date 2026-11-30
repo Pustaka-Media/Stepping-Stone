@@ -3,656 +3,576 @@
 <h2>Daftar Bab Buku 27</h2>
 
 <details>
-<summary><h2>Bab 1: Geometri pada bangunan</h2></summary>
+<summary><h2>Bab 1: Geometri pada denah rumah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk atap sampai memeriksa kemiringan, dengan penekanan pada rangka segitiga yang kaku.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menggambar denah sederhana sampai latihan mengukur di rumah, dengan penekanan pada ukuran ruang.</p>
 
 <details>
-<summary><h3>A. Bentuk atap</h3></summary>
+<summary><h3>A. Menggambar denah sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Rangka segitiga yang kaku</h3></summary>
+<summary><h3>B. Ukuran ruang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sudut pada rangka</h3></summary>
+<summary><h3>C. Skala denah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung bahan</h3></summary>
+<summary><h3>D. Contoh rumah sendiri</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa kemiringan</h3></summary>
+<summary><h3>E. Latihan mengukur di rumah</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Bentuk atap pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Geometri pada kemasan</h2></summary>
+<summary><h2>Bab 2: Sudut pada perabot dan tangga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jaring-jaring kemasan sampai membandingkan dua kemasan, dengan penekanan pada efisiensi bahan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut meja dan kursi sampai memeriksa hasil dengan alat ukur, dengan penekanan pada kemiringan tangga.</p>
 
 <details>
-<summary><h3>A. Jaring-jaring kemasan</h3></summary>
+<summary><h3>A. Sudut meja dan kursi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Efisiensi bahan</h3></summary>
+<summary><h3>B. Kemiringan tangga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Volume isi</h3></summary>
+<summary><h3>C. Sudut aman pemakaian</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Bentuk yang mudah disusun</h3></summary>
+<summary><h3>D. Contoh tangga rumah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dua kemasan</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
 
 </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Geometri pada transportasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari jarak tempuh sampai memeriksa kewajaran, dengan penekanan pada radius putar.</p>
-
-<details>
-<summary><h3>A. Jarak tempuh</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Radius putar</h3></summary>
+<summary><h2>Bab 3: Kesebangunan pada bayangan</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bayangan tiang sampai menaksir kebutuhan bahan, dengan penekanan pada perbandingan tinggi dan bayangan.</p>
 
 <details>
-<summary><h3>C. Kemiringan jalan</h3></summary>
+<summary><h3>A. Bayangan tiang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menaksir bahan bakar</h3></summary>
+<summary><h3>B. Perbandingan tinggi dan bayangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa kewajaran</h3></summary>
+<summary><h3>C. Contoh tongkat dan pohon</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Jarak tempuh pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Jarak tempuh</h3></summary>
+<summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Geometri pada alam</h2></summary>
+<summary><h2>Bab 4: Mengukur tinggi pohon tanpa memanjat</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari pola sarang lebah sampai menjelaskan manfaat bentuk, dengan penekanan pada susunan daun.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih waktu pengukuran sampai latihan mengukur di rumah, dengan penekanan pada mengukur panjang bayangan.</p>
 
 <details>
-<summary><h3>A. Pola sarang lebah</h3></summary>
+<summary><h3>A. Memilih waktu pengukuran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Susunan daun</h3></summary>
+<summary><h3>B. Mengukur panjang bayangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Bentuk kristal</h3></summary>
+<summary><h3>C. Menghitung dengan perbandingan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Simetri pada makhluk hidup</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjelaskan manfaat bentuk</h3></summary>
+<summary><h3>E. Latihan mengukur di rumah</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Geometri pada peta dan navigasi</h2></summary>
+<summary><h2>Bab 5: Jarak aman tangga dan atap</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari skala peta sampai memeriksa hasil, dengan penekanan pada jarak lurus dan jarak jalan.</p>
-
-<details>
-<summary><h3>A. Skala peta</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari kemiringan aman tangga sampai memeriksa hasil dengan alat ukur, dengan penekanan pada panjang tangga.</p>
 
 <details>
-<summary><h3>B. Jarak lurus dan jarak jalan</h3></summary>
+<summary><h3>A. Kemiringan aman tangga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Arah mata angin</h3></summary>
+<summary><h3>B. Panjang tangga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung waktu tempuh</h3></summary>
+<summary><h3>C. Jarak ke dinding</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>D. Contoh tangga darurat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Skala peta pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Soal olimpiade sudut</h2></summary>
+<summary><h2>Bab 6: Pola lantai dan pemasangan keramik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mencari sudut tersembunyi sampai memeriksa jawaban, dengan penekanan pada memakai garis bantu.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menghitung luas lantai sampai menaksir kebutuhan bahan, dengan penekanan pada menghitung kebutuhan keramik.</p>
 
 <details>
-<summary><h3>A. Mencari sudut tersembunyi</h3></summary>
+<summary><h3>A. Menghitung luas lantai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memakai garis bantu</h3></summary>
+<summary><h3>B. Menghitung kebutuhan keramik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sudut pada segi banyak</h3></summary>
+<summary><h3>C. Pola pemasangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyusun langkah</h3></summary>
+<summary><h3>D. Menaksir sisa bahan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa jawaban</h3></summary>
+<summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Soal olimpiade luas</h2></summary>
+<summary><h2>Bab 7: Kemasan dan efisiensi bahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari luas bangun tak beraturan sampai memeriksa hasil, dengan penekanan pada memecah dan menggeser bagian.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk kemasan umum sampai latihan mengukur di rumah, dengan penekanan pada luas bahan kemasan.</p>
 
 <details>
-<summary><h3>A. Luas bangun tak beraturan</h3></summary>
+<summary><h3>A. Bentuk kemasan umum</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memecah dan menggeser bagian</h3></summary>
+<summary><h3>B. Luas bahan kemasan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Luas dengan perbandingan</h3></summary>
+<summary><h3>C. Membandingkan dua bentuk</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai kesebangunan</h3></summary>
+<summary><h3>D. Menilai efisiensi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Latihan mengukur di rumah</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Luas bangun tak beraturan pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Luas bangun tak beraturan</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Soal olimpiade kesebangunan</h2></summary>
+<summary><h2>Bab 8: Geometri pada roda dan rantai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari perbandingan sisi sampai memeriksa kewajaran, dengan penekanan pada mencari panjang yang hilang.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jari-jari roda sampai memeriksa hasil dengan alat ukur, dengan penekanan pada keliling roda.</p>
 
 <details>
-<summary><h3>A. Perbandingan sisi</h3></summary>
+<summary><h3>A. Jari-jari roda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mencari panjang yang hilang</h3></summary>
+<summary><h3>B. Keliling roda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Garis sejajar dalam segitiga</h3></summary>
+<summary><h3>C. Panjang rantai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyusun perbandingan</h3></summary>
+<summary><h3>D. Contoh sepeda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa kewajaran</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Perbandingan sisi pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Soal olimpiade lingkaran</h2></summary>
+<summary><h2>Bab 9: Sudut kemiringan jalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sudut pada lingkaran sampai memeriksa hasil, dengan penekanan pada tali busur dan busur.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur kemiringan sampai menaksir kebutuhan bahan, dengan penekanan pada menghitung sudut.</p>
 
 <details>
-<summary><h3>A. Sudut pada lingkaran</h3></summary>
+<summary><h3>A. Mengukur kemiringan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Tali busur dan busur</h3></summary>
+<summary><h3>B. Menghitung sudut</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Garis singgung</h3></summary>
+<summary><h3>C. Menilai kelayakan kendaraan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai teorema</h3></summary>
+<summary><h3>D. Contoh jalan menanjak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
 
 </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Soal olimpiade bangun ruang</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari irisan pada kubus sampai memeriksa hasil, dengan penekanan pada jarak pada ruang.</p>
-
-<details>
-<summary><h3>A. Irisan pada kubus</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Jarak pada ruang</h3></summary>
+<summary><h2>Bab 10: Geometri pada layang-layang</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari diagonal layang-layang sampai latihan mengukur di rumah, dengan penekanan pada luas layang-layang.</p>
 
 <details>
-<summary><h3>C. Volume gabungan</h3></summary>
+<summary><h3>A. Diagonal layang-layang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menggambar bantuan</h3></summary>
+<summary><h3>B. Luas layang-layang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>C. Keseimbangan bentuk</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Irisan pada kubus pada soal sehari-hari</h3></summary>
+<summary><h3>D. Contoh membuat layang-layang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Irisan pada kubus</h3></summary>
+<summary><h3>E. Latihan mengukur di rumah</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Strategi mengerjakan soal geometri</h2></summary>
+<summary><h2>Bab 11: Pola jahitan dan potongan kain</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menggambar dengan tepat sampai memeriksa satuan dan kewajaran, dengan penekanan pada menandai yang diketahui.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memotong pola sesuai ukuran sampai memeriksa hasil dengan alat ukur, dengan penekanan pada sudut potongan.</p>
 
 <details>
-<summary><h3>A. Menggambar dengan tepat</h3></summary>
+<summary><h3>A. Memotong pola sesuai ukuran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Menandai yang diketahui</h3></summary>
+<summary><h3>B. Sudut potongan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Mencari bangun bantu</h3></summary>
+<summary><h3>C. Luas kain terpakai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memilih teorema</h3></summary>
+<summary><h3>D. Contoh seragam</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa satuan dan kewajaran</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Pembuktian dalam geometri</h2></summary>
+<summary><h2>Bab 12: Geometri pada lapangan olahraga</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bukti dua kolom sampai memeriksa celah bukti, dengan penekanan pada bukti dengan kontradiksi.</p>
-
-<details>
-<summary><h3>A. Bukti dua kolom</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari ukuran lapangan sampai menaksir kebutuhan bahan, dengan penekanan pada garis dan lingkaran tengah.</p>
 
 <details>
-<summary><h3>B. Bukti dengan kontradiksi</h3></summary>
+<summary><h3>A. Ukuran lapangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Memakai kongruen</h3></summary>
+<summary><h3>B. Garis dan lingkaran tengah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menulis alasan tiap langkah</h3></summary>
+<summary><h3>C. Luas daerah permainan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa celah bukti</h3></summary>
+<summary><h3>D. Contoh lapangan futsal</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Bukti dua kolom pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Geometri pada desain</h2></summary>
+<summary><h2>Bab 13: Tata letak taman dan kolam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari proporsi dan rasio sampai menilai hasil desain, dengan penekanan pada pola pengubinan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan posisi kolam sampai latihan mengukur di rumah, dengan penekanan pada jarak antar tanaman.</p>
 
 <details>
-<summary><h3>A. Proporsi dan rasio</h3></summary>
+<summary><h3>A. Menentukan posisi kolam</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Pola pengubinan</h3></summary>
+<summary><h3>B. Jarak antar tanaman</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Desain logo dengan transformasi</h3></summary>
+<summary><h3>C. Luas taman</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Luas bahan cetak</h3></summary>
+<summary><h3>D. Contoh taman sekolah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai hasil desain</h3></summary>
+<summary><h3>E. Latihan mengukur di rumah</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Geometri pada pengukuran lapangan</h2></summary>
+<summary><h2>Bab 14: Refleksi pada cermin spion</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur dengan pita sampai memeriksa ketelitian, dengan penekanan pada mengukur sudut dengan alat.</p>
-
-<details>
-<summary><h3>A. Mengukur dengan pita</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Mengukur sudut dengan alat</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari sudut pandang cermin sampai memeriksa hasil dengan alat ukur, dengan penekanan pada bayangan benda di belakang.</p>
 
 <details>
-<summary><h3>C. Memakai patok dan tali</h3></summary>
+<summary><h3>A. Sudut pandang cermin</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung luas tanah</h3></summary>
+<summary><h3>B. Bayangan benda di belakang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa ketelitian</h3></summary>
+<summary><h3>C. Cermin cembung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengukur dengan pita pada soal sehari-hari</h3></summary>
+<summary><h3>D. Contoh spion motor</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengukur dengan pita</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Geometri pada konstruksi</h2></summary>
+<summary><h2>Bab 15: Geometri pada papan rambu lalu lintas</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menentukan siku bangunan sampai menaksir biaya, dengan penekanan pada mengukur kemiringan atap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk rambu sampai menaksir kebutuhan bahan, dengan penekanan pada ukuran sisi.</p>
 
 <details>
-<summary><h3>A. Menentukan siku bangunan</h3></summary>
+<summary><h3>A. Bentuk rambu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Mengukur kemiringan atap</h3></summary>
+<summary><h3>B. Ukuran sisi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung kebutuhan genteng</h3></summary>
+<summary><h3>C. Sudut pandang pengemudi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa kesejajaran</h3></summary>
+<summary><h3>D. Contoh rambu sekolah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menaksir biaya</h3></summary>
+<summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Menentukan siku bangunan pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Geometri pada teknologi</h2></summary>
+<summary><h2>Bab 16: Kajian kasus renovasi kamar</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari layar dan resolusi sampai menjelaskan perhitungan, dengan penekanan pada sudut pandang kamera.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur kamar sampai latihan mengukur di rumah, dengan penekanan pada menghitung kebutuhan bahan.</p>
 
 <details>
-<summary><h3>A. Layar dan resolusi</h3></summary>
+<summary><h3>A. Mengukur kamar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sudut pandang kamera</h3></summary>
+<summary><h3>B. Menghitung kebutuhan bahan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jangkauan sinyal</h3></summary>
+<summary><h3>C. Menaksir biaya</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Peta digital</h3></summary>
+<summary><h3>D. Memeriksa hasil rencana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menjelaskan perhitungan</h3></summary>
+<summary><h3>E. Latihan mengukur di rumah</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Proyek pengukuran</h2></summary>
+<summary><h2>Bab 17: Perhitungan kebutuhan bahan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menyusun rencana sampai menulis laporan, dengan penekanan pada mengumpulkan data.</p>
-
-<details>
-<summary><h3>A. Menyusun rencana</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menaksir bahan dari luas sampai memeriksa hasil dengan alat ukur, dengan penekanan pada menambah cadangan.</p>
 
 <details>
-<summary><h3>B. Mengumpulkan data</h3></summary>
+<summary><h3>A. Menaksir bahan dari luas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menghitung dan menyajikan</h3></summary>
+<summary><h3>B. Menambah cadangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memeriksa ketelitian</h3></summary>
+<summary><h3>C. Contoh kebutuhan cat dan keramik</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis laporan</h3></summary>
+<summary><h3>D. Memeriksa hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Menyusun rencana pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa hasil dengan alat ukur</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun soal geometri sendiri</h2></summary>
+<summary><h2>Bab 18: Proyek mini desain taman sekolah</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari mengubah soal yang ada sampai menilai kualitas soal, dengan penekanan pada menyusun soal bertingkat.</p>
-
-<details>
-<summary><h3>A. Mengubah soal yang ada</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Menyusun soal bertingkat</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mengukur lahan sampai menaksir kebutuhan bahan, dengan penekanan pada menyusun tata letak.</p>
 
 <details>
-<summary><h3>C. Memastikan jawaban tunggal</h3></summary>
+<summary><h3>A. Mengukur lahan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menukar dengan teman</h3></summary>
+<summary><h3>B. Menyusun tata letak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai kualitas soal</h3></summary>
+<summary><h3>C. Menghitung bahan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Mengubah soal yang ada pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memamerkan desain</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Mengubah soal yang ada</h3></summary>
+<summary><h3>E. Menaksir kebutuhan bahan</h3></summary>
 
 </details>
 

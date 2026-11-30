@@ -3,656 +3,576 @@
 <h2>Daftar Bab Buku 24</h2>
 
 <details>
-<summary><h2>Bab 1: Mengapa geometri berkembang</h2></summary>
+<summary><h2>Bab 1: Pola berulang dan keserupaan diri</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari aksioma kesejajaran Euclid sampai membandingkan dua geometri, dengan penekanan pada usaha membuktikan postulat.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bagian mirip dengan keseluruhan sampai latihan menggambar dua tingkat, dengan penekanan pada contoh pohon dan pakis.</p>
 
 <details>
-<summary><h3>A. Aksioma kesejajaran Euclid</h3></summary>
+<summary><h3>A. Bagian mirip dengan keseluruhan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Usaha membuktikan postulat</h3></summary>
+<summary><h3>B. Contoh pohon dan pakis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Lahirnya geometri lain</h3></summary>
+<summary><h3>C. Skala pembesaran</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Model sebagai pembuktian konsistensi</h3></summary>
+<summary><h3>D. Memeriksa pola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dua geometri</h3></summary>
+<summary><h3>E. Latihan menggambar dua tingkat</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Aksioma kesejajaran Euclid pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 2: Geometri bola</h2></summary>
+<summary><h2>Bab 2: Kurva Koch dan panjangnya</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari garis besar sebagai garis lurus sampai penerapan pada navigasi, dengan penekanan pada segitiga pada bola.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membangun kurva bersegmen sampai memeriksa pola dengan kertas, dengan penekanan pada panjang makin besar.</p>
 
 <details>
-<summary><h3>A. Garis besar sebagai garis lurus</h3></summary>
+<summary><h3>A. Membangun kurva bersegmen</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Segitiga pada bola</h3></summary>
+<summary><h3>B. Panjang makin besar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Jumlah sudut lebih dari 180</h3></summary>
+<summary><h3>C. Keliling tak berhingga</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Jarak terpendek pada bola</h3></summary>
+<summary><h3>D. Contoh gambar tiga langkah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Penerapan pada navigasi</h3></summary>
+<summary><h3>E. Memeriksa pola dengan kertas</h3></summary>
 
 </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 3: Geometri hiperbolik</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari model cakram sampai membandingkan dengan Euclid, dengan penekanan pada garis melalui dua titik.</p>
-
-<details>
-<summary><h3>A. Model cakram</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Garis melalui dua titik</h3></summary>
+<summary><h2>Bab 3: Segitiga Sierpinski</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari membuang segitiga tengah sampai menuliskan ciri bentuk, dengan penekanan pada jumlah lubang bertambah.</p>
 
 <details>
-<summary><h3>C. Segitiga dengan sudut kecil</h3></summary>
+<summary><h3>A. Membuang segitiga tengah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Banyak garis sejajar</h3></summary>
+<summary><h3>B. Jumlah lubang bertambah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Membandingkan dengan Euclid</h3></summary>
+<summary><h3>C. Luas menyusut</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Model cakram pada soal sehari-hari</h3></summary>
+<summary><h3>D. Contoh gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Model cakram</h3></summary>
+<summary><h3>E. Menuliskan ciri bentuk</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 4: Geometri eliptik</h2></summary>
+<summary><h2>Bab 4: Karpet dan spons Menger</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari permukaan tertutup sampai memeriksa konsistensi, dengan penekanan pada garis bertemu kembali.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pengulangan pada persegi sampai latihan menggambar dua tingkat, dengan penekanan pada lubang berulang.</p>
 
 <details>
-<summary><h3>A. Permukaan tertutup</h3></summary>
+<summary><h3>A. Pengulangan pada persegi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Garis bertemu kembali</h3></summary>
+<summary><h3>B. Lubang berulang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Sifat sudut</h3></summary>
+<summary><h3>C. Volume menyusut</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Penerapan pada globe</h3></summary>
+<summary><h3>D. Contoh model kertas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa konsistensi</h3></summary>
+<summary><h3>E. Latihan menggambar dua tingkat</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 5: Konsep geometri projektif</h2></summary>
+<summary><h2>Bab 5: Dimensi fraktal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik di tak hingga sampai contoh pada gambar, dengan penekanan pada garis di tak hingga.</p>
-
-<details>
-<summary><h3>A. Titik di tak hingga</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dimensi bukan bilangan bulat sampai memeriksa pola dengan kertas, dengan penekanan pada rumus dimensi.</p>
 
 <details>
-<summary><h3>B. Garis di tak hingga</h3></summary>
+<summary><h3>A. Dimensi bukan bilangan bulat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pengertian insidensi</h3></summary>
+<summary><h3>B. Rumus dimensi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Mengapa perspektif butuh ini</h3></summary>
+<summary><h3>C. Contoh kurva Koch</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Contoh pada gambar</h3></summary>
+<summary><h3>D. Contoh segitiga Sierpinski</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Titik di tak hingga pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa pola dengan kertas</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 6: Teorema dasar projektif</h2></summary>
+<summary><h2>Bab 6: Iterasi fungsi sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari teorema Desargues sampai memeriksa pada gambar, dengan penekanan pada teorema Pappus.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menerapkan fungsi berulang sampai menuliskan ciri bentuk, dengan penekanan pada titik tetap.</p>
 
 <details>
-<summary><h3>A. Teorema Desargues</h3></summary>
+<summary><h3>A. Menerapkan fungsi berulang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Teorema Pappus</h3></summary>
+<summary><h3>B. Titik tetap</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Dualitas titik dan garis</h3></summary>
+<summary><h3>C. Pola konvergen</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memakai dualitas</h3></summary>
+<summary><h3>D. Contoh peta lipat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa pada gambar</h3></summary>
+<summary><h3>E. Menuliskan ciri bentuk</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 7: Koordinat homogen</h2></summary>
+<summary><h2>Bab 7: Himpunan Mandelbrot pengenalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari menulis titik dengan tiga angka sampai menafsirkan hasil, dengan penekanan pada titik di tak hingga.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bilangan kompleks sederhana sampai latihan menggambar dua tingkat, dengan penekanan pada pengulangan rumus.</p>
 
 <details>
-<summary><h3>A. Menulis titik dengan tiga angka</h3></summary>
+<summary><h3>A. Bilangan kompleks sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Titik di tak hingga</h3></summary>
+<summary><h3>B. Pengulangan rumus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Transformasi projektif</h3></summary>
+<summary><h3>C. Batas berpola</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung bayangan</h3></summary>
+<summary><h3>D. Contoh gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menafsirkan hasil</h3></summary>
+<summary><h3>E. Latihan menggambar dua tingkat</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Menulis titik dengan tiga angka pada soal sehari-hari</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Menulis titik dengan tiga angka</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 8: Pengenalan fraktal</h2></summary>
+<summary><h2>Bab 8: Fraktal pada alam</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari sifat serupa diri sampai menggambar iterasi sederhana, dengan penekanan pada segitiga Sierpinski.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk awan dan gunung sampai memeriksa pola dengan kertas, dengan penekanan pada pola daun dan pakis.</p>
 
 <details>
-<summary><h3>A. Sifat serupa diri</h3></summary>
+<summary><h3>A. Bentuk awan dan gunung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Segitiga Sierpinski</h3></summary>
+<summary><h3>B. Pola daun dan pakis</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Kurva Koch</h3></summary>
+<summary><h3>C. Garis pantai dan sungai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Dimensi bukan bilangan bulat</h3></summary>
+<summary><h3>D. Memeriksa contoh</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menggambar iterasi sederhana</h3></summary>
+<summary><h3>E. Memeriksa pola dengan kertas</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Sifat serupa diri pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 9: Pengenalan topologi</h2></summary>
+<summary><h2>Bab 9: Cabang sungai dan pantai</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari bentuk yang boleh berubah sampai mengklasifikasi bentuk sederhana, dengan penekanan pada sifat yang tetap.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari pola bercabang sampai menuliskan ciri bentuk, dengan penekanan pada perbandingan panjang cabang.</p>
 
 <details>
-<summary><h3>A. Bentuk yang boleh berubah</h3></summary>
+<summary><h3>A. Pola bercabang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Sifat yang tetap</h3></summary>
+<summary><h3>B. Perbandingan panjang cabang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Permukaan dan lubang</h3></summary>
+<summary><h3>C. Contoh delta sungai</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Orientasi permukaan</h3></summary>
+<summary><h3>D. Menilai kemiripan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Mengklasifikasi bentuk sederhana</h3></summary>
+<summary><h3>E. Menuliskan ciri bentuk</h3></summary>
 
 </details>
-
-</details>
-
-<details>
-<summary><h2>Bab 10: Graf dan jaringan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan sisi sampai memeriksa keterhubungan, dengan penekanan pada jalur dan siklus.</p>
-
-<details>
-<summary><h3>A. Titik dan sisi</h3></summary>
-
 </details>
 
 <details>
-<summary><h3>B. Jalur dan siklus</h3></summary>
+<summary><h2>Bab 10: Pengertian ruang topologi</h2></summary>
 
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari himpunan dengan kedekatan sampai latihan menggambar dua tingkat, dengan penekanan pada contoh ruang sederhana.</p>
 
 <details>
-<summary><h3>C. Jembatan Königsberg</h3></summary>
+<summary><h3>A. Himpunan dengan kedekatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Graf pada peta jalan</h3></summary>
+<summary><h3>B. Contoh ruang sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa keterhubungan</h3></summary>
+<summary><h3>C. Perbandingan dengan jarak</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Titik dan sisi pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memperkenalkan istilah</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Titik dan sisi</h3></summary>
+<summary><h3>E. Latihan menggambar dua tingkat</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 11: Transformasi lanjut</h2></summary>
+<summary><h2>Bab 11: Himpunan terbuka dan tertutup</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari transformasi affine sampai memeriksa invarian, dengan penekanan pada matriks dan determinan.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari definisi himpunan terbuka sampai memeriksa pola dengan kertas, dengan penekanan pada definisi himpunan tertutup.</p>
 
 <details>
-<summary><h3>A. Transformasi affine</h3></summary>
+<summary><h3>A. Definisi himpunan terbuka</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Matriks dan determinan</h3></summary>
+<summary><h3>B. Definisi himpunan tertutup</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pengaruh pada luas</h3></summary>
+<summary><h3>C. Contoh pada garis bilangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Komposisi transformasi</h3></summary>
+<summary><h3>D. Memeriksa sifat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa invarian</h3></summary>
+<summary><h3>E. Memeriksa pola dengan kertas</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 12: Geometri komputasi dasar</h2></summary>
+<summary><h2>Bab 12: Kekontinuan secara topologi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari titik dan vektor dalam program sampai memeriksa dengan gambar, dengan penekanan pada perkalian silang untuk orientasi.</p>
-
-<details>
-<summary><h3>A. Titik dan vektor dalam program</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari peta yang menjaga kedekatan sampai menuliskan ciri bentuk, dengan penekanan pada contoh fungsi kontinu.</p>
 
 <details>
-<summary><h3>B. Perkalian silang untuk orientasi</h3></summary>
+<summary><h3>A. Peta yang menjaga kedekatan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Menentukan sisi suatu titik</h3></summary>
+<summary><h3>B. Contoh fungsi kontinu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung luas poligon</h3></summary>
+<summary><h3>C. Contoh fungsi terputus</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa dengan gambar</h3></summary>
+<summary><h3>D. Memeriksa gambar</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Titik dan vektor dalam program pada soal sehari-hari</h3></summary>
+<summary><h3>E. Menuliskan ciri bentuk</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 13: Convex hull sederhana</h2></summary>
+<summary><h2>Bab 13: Homeomorfisme sederhana</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari arti selubung cembung sampai memeriksa hasil, dengan penekanan pada memilih titik terluar.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari dua bentuk setara secara topologi sampai latihan menggambar dua tingkat, dengan penekanan pada cangkir dan donat.</p>
 
 <details>
-<summary><h3>A. Arti selubung cembung</h3></summary>
+<summary><h3>A. Dua bentuk setara secara topologi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Memilih titik terluar</h3></summary>
+<summary><h3>B. Cangkir dan donat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Algoritma sederhana</h3></summary>
+<summary><h3>C. Contoh lingkaran dan persegi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menghitung keliling selubung</h3></summary>
+<summary><h3>D. Memeriksa sifat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>E. Latihan menggambar dua tingkat</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 14: Triangulasi</h2></summary>
+<summary><h2>Bab 14: Permukaan dan genus</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memecah poligon menjadi segitiga sampai memeriksa hasil, dengan penekanan pada jumlah segitiga.</p>
-
-<details>
-<summary><h3>A. Memecah poligon menjadi segitiga</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Jumlah segitiga</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari jumlah lubang pada permukaan sampai memeriksa pola dengan kertas, dengan penekanan pada genus bola nol.</p>
 
 <details>
-<summary><h3>C. Menghitung luas lewat triangulasi</h3></summary>
+<summary><h3>A. Jumlah lubang pada permukaan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Memilih diagonal</h3></summary>
+<summary><h3>B. Genus bola nol</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil</h3></summary>
+<summary><h3>C. Genus donat satu</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memecah poligon menjadi segitiga pada soal sehari-hari</h3></summary>
+<summary><h3>D. Contoh benda</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memecah poligon menjadi segitiga</h3></summary>
+<summary><h3>E. Memeriksa pola dengan kertas</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 15: Kurva dan parametrisasi</h2></summary>
+<summary><h2>Bab 15: Pita Mobius dan orientasi</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari kurva sebagai lintasan titik sampai menghitung panjang sederhana, dengan penekanan pada persamaan parametrik garis.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memutar setengah lalu menyambung sampai menuliskan ciri bentuk, dengan penekanan pada hanya satu sisi.</p>
 
 <details>
-<summary><h3>A. Kurva sebagai lintasan titik</h3></summary>
+<summary><h3>A. Memutar setengah lalu menyambung</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Persamaan parametrik garis</h3></summary>
+<summary><h3>B. Hanya satu sisi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Lingkaran parametrik</h3></summary>
+<summary><h3>C. Hanya satu tepi</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menggambar kurva</h3></summary>
+<summary><h3>D. Contoh percobaan kertas</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menghitung panjang sederhana</h3></summary>
+<summary><h3>E. Menuliskan ciri bentuk</h3></summary>
 
 </details>
 
-<details>
-<summary><h3>F. penerapan Kurva sebagai lintasan titik pada soal sehari-hari</h3></summary>
-
-</details>
-
 </details>
 
 <details>
-<summary><h2>Bab 16: Geometri pada grafika komputer</h2></summary>
+<summary><h2>Bab 16: Teorema empat warna pengenalan</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari koordinat layar sampai memeriksa hasil render, dengan penekanan pada transformasi objek.</p>
+<p><strong>Catatan:</strong> Bab ini bergerak dari mewarnai peta sampai latihan menggambar dua tingkat, dengan penekanan pada empat warna cukup.</p>
 
 <details>
-<summary><h3>A. Koordinat layar</h3></summary>
+<summary><h3>A. Mewarnai peta</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>B. Transformasi objek</h3></summary>
+<summary><h3>B. Empat warna cukup</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Pencahayaan sederhana</h3></summary>
+<summary><h3>C. Contoh peta sederhana</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Proyeksi kamera</h3></summary>
+<summary><h3>D. Memeriksa pewarnaan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Memeriksa hasil render</h3></summary>
+<summary><h3>E. Latihan menggambar dua tingkat</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 17: Masalah geometri modern</h2></summary>
+<summary><h2>Bab 17: Kajian kasus pola batik fraktal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih model geometri sampai menulis kesimpulan, dengan penekanan pada menghitung jarak pada permukaan.</p>
-
-<details>
-<summary><h3>A. Memilih model geometri</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari menemukan pola berulang sampai memeriksa pola dengan kertas, dengan penekanan pada menentukan langkah pengulangan.</p>
 
 <details>
-<summary><h3>B. Menghitung jarak pada permukaan</h3></summary>
+<summary><h3>A. Menemukan pola berulang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>C. Membandingkan hasil dua model</h3></summary>
+<summary><h3>B. Menentukan langkah pengulangan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menjelaskan asumsi</h3></summary>
+<summary><h3>C. Menggambar dua tingkat</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menulis kesimpulan</h3></summary>
+<summary><h3>D. Menilai hasil</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memilih model geometri pada soal sehari-hari</h3></summary>
+<summary><h3>E. Memeriksa pola dengan kertas</h3></summary>
 
 </details>
 
 </details>
 
 <details>
-<summary><h2>Bab 18: Menyusun proyek geometri</h2></summary>
+<summary><h2>Bab 18: Proyek mini pohon fraktal</h2></summary>
 
-<p><strong>Catatan:</strong> Bab ini bergerak dari memilih topik sampai menilai kekurangan proyek, dengan penekanan pada mengumpulkan gambar dan data.</p>
-
-<details>
-<summary><h3>A. Memilih topik</h3></summary>
-
-</details>
-
-<details>
-<summary><h3>B. Mengumpulkan gambar dan data</h3></summary>
-
-</details>
+<p><strong>Catatan:</strong> Bab ini bergerak dari memilih sudut cabang sampai menuliskan ciri bentuk, dengan penekanan pada menentukan kedalaman.</p>
 
 <details>
-<summary><h3>C. Menghitung dengan alat bantu</h3></summary>
+<summary><h3>A. Memilih sudut cabang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>D. Menyajikan hasil</h3></summary>
+<summary><h3>B. Menentukan kedalaman</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>E. Menilai kekurangan proyek</h3></summary>
+<summary><h3>C. Menggambar cabang berulang</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>F. penerapan Memilih topik pada soal sehari-hari</h3></summary>
+<summary><h3>D. Memeriksa kemiripan</h3></summary>
 
 </details>
 
 <details>
-<summary><h3>G. pemeriksaan hasil pekerjaan tentang Memilih topik</h3></summary>
+<summary><h3>E. Menuliskan ciri bentuk</h3></summary>
 
 </details>
 
