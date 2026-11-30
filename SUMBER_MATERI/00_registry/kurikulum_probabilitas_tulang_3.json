@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Probabilitas",
+ "rumpun": {
+  "03. Variabel Acak Kontinu dan Bersama": {
+   "buku": [
+    "Variabel Acak Kontinu: Densitas, Distribusi, dan Sifatnya",
+    "Dua Variabel Acak Kontinu: Bersama, Bersyarat, dan Multivariat",
+    "Statistik Urutan: Min, Maks, dan Sebarannya",
+    "Transformasi Variabel Acak Kontinu",
+    "Fungsi Pembangkit Momennya: MGF dan Aplikasinya"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan variabel acak kontinu",
+      [
+       "nilai pada selang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun densitas",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "fungsi densitas peluang",
+      [
+       "syarat tak negatif dan luas satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "peluang sebagai luas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas"
+      ]
+     ],
+     [
+      "fungsi distribusi kumulatif kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "hubungan densitas dan kumulatif",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "nilai harapan kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas"
+      ]
+     ],
+     [
+      "varian kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "sebaran seragam kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "sebaran eksponensial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas"
+      ]
+     ],
+     [
+      "sifat tanpa ingatan eksponensial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "sebaran normal sebagai pengantar",
+      [
+       "bentuk lonceng",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "kesalahan umum variabel kontinu",
+      [
+       "peluang satu titik dianggap positif",
+       "densitas dianggap peluang langsung",
+       "salah menghitung luas",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan densitas sederhana",
+      [
+       "soal seragam",
+       "soal eksponensial",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun densitas",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "latihan harapan dan varian",
+      [
+       "soal seragam",
+       "soal eksponensial",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "soal cerita lama layanan",
+      [
+       "membaca data",
+       "menyusun densitas",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang di selang",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "tabel densitas dan momen",
+      [
+       "kolom sebaran",
+       "kolom harapan dan varian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa luas satu"
+      ]
+     ],
+     [
+      "kajian kasus masa pakai komponen",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan dua peubah kontinu",
+      [
+       "pasangan nilai di bidang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun densitas bersama",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "densitas bersama",
+      [
+       "luas total satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "densitas marjinal",
+      [
+       "mengintegralkan satu peubah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "peubah saling bebas",
+      [
+       "hasil kali densitas marjinal",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun densitas bersama",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "densitas bersyarat",
+      [
+       "rumus pembagian",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "harapan bersyarat kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas bersama"
+      ]
+     ],
+     [
+      "harapan dan varian bersama",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas bersama",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "kovariansi dan korrelasi teori",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "daerah integrasi bersama",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas bersama"
+      ]
+     ],
+     [
+      "pengantar normal bivariat",
+      [
+       "bentuk densitas",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun densitas bersama",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "normal multivariat dan matriks kovariansi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "kesalahan umum dua peubah kontinu",
+      [
+       "salah batas integrasi",
+       "lupa memeriksa luas satu",
+       "menganggap bebas tanpa uji",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan densitas bersama",
+      [
+       "soal persegi",
+       "soal segitiga",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun densitas bersama",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "latihan bersyarat kontinu",
+      [
+       "soal bersyarat sederhana",
+       "soal harapan bersyarat",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "soal cerita dua komponen seri",
+      [
+       "membaca data",
+       "menyusun densitas",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang bersama",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun densitas bersama",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "tabel marjinal dan bersyarat",
+      [
+       "kolom peubah",
+       "kolom densitas marjinal",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa marjinal"
+      ]
+     ],
+     [
+      "kajian kasus ketahanan dua bagian alat",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan statistik urutan",
+      [
+       "data terurut dari contoh acak",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun sebaran urutan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "sebaran nilai minimum",
+      [
+       "pendekatan lewat kumulatif",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "sebaran nilai maksimum",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun sebaran urutan"
+      ]
+     ],
+     [
+      "sebaran urutan ke-k",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun sebaran urutan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "densitas statistik urutan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "harapan statistik urutan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun sebaran urutan"
+      ]
+     ],
+     [
+      "statistik urutan pada sebaran seragam",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun sebaran urutan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "statistik urutan pada sebaran eksponensial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "rentang contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun sebaran urutan"
+      ]
+     ],
+     [
+      "median contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun sebaran urutan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "urutan bersama dua statistik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "kesalahan umum statistik urutan",
+      [
+       "tertukar min dan maks",
+       "salah pangkat kumulatif",
+       "lupa mengalikan banyak susunan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan minimum dan maksimum",
+      [
+       "soal seragam",
+       "soal eksponensial",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun sebaran urutan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "latihan urutan ke-k",
+      [
+       "soal urutan kedua dari tiga",
+       "soal urutan ketiga dari lima",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "soal cerita umur komponen terpendek",
+      [
+       "membaca data",
+       "menyusun sebaran",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir umur terpendek",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun sebaran urutan",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "tabel sebaran urutan",
+      [
+       "kolom urutan",
+       "kolom bentuk sebaran",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa kumulatif"
+      ]
+     ],
+     [
+      "kajian kasus waktu tunggu terakhir layanan",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan transformasi peubah",
+      [
+       "peubah baru dari peubah lama",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memetakan peubah",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "metode fungsi kumulatif",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "metode substitusi densitas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memetakan peubah"
+      ]
+     ],
+     [
+      "transformasi naik dan turun",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memetakan peubah",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "transformasi dua peubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "Jacobian determinan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memetakan peubah"
+      ]
+     ],
+     [
+      "transformasi linear",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memetakan peubah",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "transformasi ke bentuk normal baku",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "transformasi hasil jumlah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memetakan peubah"
+      ]
+     ],
+     [
+      "transformasi hasil kali dan nisbah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memetakan peubah",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "tabel transformasi umum",
+      [
+       "kolom transformasi",
+       "kolom densitas hasil",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "kesalahan umum transformasi",
+      [
+       "lupa Jacobian",
+       "salah memilih cabang invers",
+       "salah batas daerah",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan satu peubah",
+      [
+       "soal kuadrat",
+       "soal akar",
+       "soal campuran",
+       "pembahasan",
+       "latihan memetakan peubah",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "latihan dua peubah",
+      [
+       "soal linear",
+       "soal nisbah",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "soal cerita skala pengukuran alat",
+      [
+       "membaca data",
+       "mentransformasi",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir densitas hasil",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memetakan peubah",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "transformasi dan simulasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa Jacobian"
+      ]
+     ],
+     [
+      "kajian kasus konversi satuan pengukuran",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan fungsi pembangkit momen",
+      [
+       "harapan eksponen peubah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun fungsi pembangkit",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "menghitung fungsi pembangkit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "memperoleh momen dari fungsi pembangkit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pembangkit"
+      ]
+     ],
+     [
+      "fungsi pembangkit sebaran diskrit klasik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pembangkit",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "fungsi pembangkit sebaran kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "sifat linier fungsi pembangkit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pembangkit"
+      ]
+     ],
+     [
+      "fungsi pembangkit jumlah peubah bebas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pembangkit",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "keunikan fungsi pembangkit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "kesinambungan fungsi pembangkit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pembangkit"
+      ]
+     ],
+     [
+      "fungsi pembangkit dan pengenalan sebaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pembangkit",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "tabel fungsi pembangkit",
+      [
+       "kolom sebaran",
+       "kolom fungsi pembangkit",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "kesalahan umum fungsi pembangkit",
+      [
+       "salah menurunkan di nol",
+       "lupa daerah keberlakuan",
+       "salah memakai sifat jumlah",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan fungsi pembangkit diskrit",
+      [
+       "soal Bernoulli",
+       "soal Poisson",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun fungsi pembangkit",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "latihan fungsi pembangkit kontinu",
+      [
+       "soal eksponensial",
+       "soal normal",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "soal cerita jumlah klaim",
+      [
+       "membaca data",
+       "menyusun fungsi pembangkit",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir sebaran jumlah",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun fungsi pembangkit",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "fungsi pembangkit dan teorema batas",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa turunan di nol"
+      ]
+     ],
+     [
+      "kajian kasus jumlah kerusakan harian",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "variabel acak kontinu — densitas, fungsi distribusi kumulatif, harapan, dan varian — pada satu peubah. Dua peubah dan multivariat menjadi milik Buku 13, transformasi menjadi milik Buku 15, statistik urutan menjadi milik Buku 14, kalkulus penyusun densitas menjadi milik cabang Calculus.",
+    "dua peubah kontinu — densitas bersama, marjinal, bersyarat, harapan bersyarat kontinu, korelasi teori, serta pengantar normal multivariat. Statistik urutan menjadi milik Buku 14, transformasi menjadi milik Buku 15, inferensi multivariat lanjut menjadi milik cabang Statistika.",
+    "statistik urutan — sebaran minimum, maksimum, dan urutan. Teori distribusi umum menjadi milik Buku 12–13, transformasi min-maks menjadi milik Buku 15, kuantil pada data serta pemakaiannya menjadi milik cabang Statistika.",
+    "transformasi variabel acak kontinu satu dan dua peubah beserta Jacobian-nya. Distribusi dasar menjadi milik Buku 12–13, fungsi pembangkit momen menjadi milik Buku 16, teori matriks sebagai struktur menjadi milik cabang Aljabar.",
+    "fungsi pembangkit momen — sifat, keunikan, kesinambungan, dan penghitungan jumlah peubah. Transformasi sebaran menjadi milik Buku 15, teorema batas yang dibangunnya menjadi milik rumpun 04, pemakaian pada random walk menjadi milik Buku 25."
+   ]
+  }
+ }
+}

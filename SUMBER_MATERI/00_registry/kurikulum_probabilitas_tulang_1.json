@@ -1,0 +1,1156 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Probabilitas",
+ "rumpun": {
+  "01. Fondasi dan Penghitungan Peluang": {
+   "buku": [
+    "Pengantar Probabilitas: Ruang Sampel, Peristiwa, dan Aksioma",
+    "Kombinatorika untuk Peluang: Permutasi dan Kombinasi",
+    "Prinsip Inklusi-Eksklusi dan Peluang Kombinatorial",
+    "Peluang Bersyarat dan Ketergantungan Peristiwa",
+    "Teorema Bayes dan Penalaran Sebab-Mundur",
+    "Paradoks dan Salah-Tafsir Peluang"
+   ],
+   "tulang": [
+    [
+     [
+      "percobaan acak dan ruang sampel",
+      [
+       "daftar semua hasil",
+       "contoh satu dadu",
+       "contoh dua koin",
+       "memeriksa hasil",
+       "latihan menyusun ruang sampel",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "peristiwa sebagai himpunan hasil",
+      [
+       "gabungan peristiwa",
+       "irisan peristiwa",
+       "komplemen peristiwa",
+       "memeriksa hasil",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "aksioma Kolmogorov",
+      [
+       "tiga aksioma",
+       "akibat langsung",
+       "contoh pemeriksaan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "sifat dasar peluang",
+      [
+       "peluang komplemen",
+       "peluang gabungan dua peristiwa",
+       "monotonisitas",
+       "memeriksa hasil",
+       "latihan menyusun ruang sampel",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "peluang kejadian saling lepas",
+      [
+       "aturan penjumlahan",
+       "contoh kartu",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "ruang sampel berhingga dan tak berhingga",
+      [
+       "contoh berhingga",
+       "contoh tak berhingga terhitung",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "peluang klasik",
+      [
+       "asumsi hasil sama mungkin",
+       "contoh pelemparan",
+       "batas keberlakuan",
+       "memeriksa hasil",
+       "latihan menyusun ruang sampel",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "tafsiran frekuentis",
+      [
+       "nisbah kemunculan dalam banyak ulangan",
+       "contoh data kecil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "tafsiran subjektif",
+      [
+       "derajat keyakinan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "peluang kejadian mustahil dan pasti",
+      [
+       "nilai nol dan satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun ruang sampel",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "membandingkan ketiga tafsiran",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "kesalahan umum dasar peluang",
+      [
+       "menjumlah peluang peristiwa tak lepas",
+       "menyamakan peluang nol dengan mustahil",
+       "salah membaca ruang sampel",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan ruang sampel",
+      [
+       "soal koin",
+       "soal dadu bersisi enam",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun ruang sampel",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "latihan aksioma dan sifat",
+      [
+       "soal komplemen",
+       "soal gabungan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "soal cerita undian berhadiah",
+      [
+       "membaca aturan undian",
+       "menyusun ruang sampel",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang dari data kecil",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun ruang sampel",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "tabel peristiwa dan peluang",
+      [
+       "kolom peristiwa",
+       "kolom peluang",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa aksioma"
+      ]
+     ],
+     [
+      "kajian kasus peluang pada kartu bridge",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "aturan perkalian pencacahan",
+      [
+       "tahap berurutan",
+       "contoh pilihan pakaian",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung susunan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi seluruh objek",
+      [
+       "contoh susunan huruf",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "permutasi sebagian objek",
+      [
+       "contoh pemilihan ketua dan wakil",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung susunan"
+      ]
+     ],
+     [
+      "permutasi dengan objek kembar",
+      [
+       "contoh kata berulang",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung susunan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "kombinasi tanpa pengulangan",
+      [
+       "contoh pemilihan tim",
+       "beda dengan permutasi",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "kombinasi dengan pengulangan",
+      [
+       "contoh pembagian permen",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung susunan"
+      ]
+     ],
+     [
+      "penempatan objek ke kotak",
+      [
+       "contoh surat ke amplop",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung susunan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "pemilihan dengan syarat",
+      [
+       "contoh tim berisi minimal satu perempuan",
+       "contoh memilih dengan batas jumlah",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "menghitung besar ruang sampel",
+      [
+       "contoh pengambilan dua bola",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung susunan"
+      ]
+     ],
+     [
+      "peluang dengan pencacahan",
+      [
+       "contoh kartu satu warna",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung susunan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "membandingkan permutasi dan kombinasi",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "kesalahan umum pencacahan",
+      [
+       "memakai permutasi saat urutan tak penting",
+       "lupa membagi objek kembar",
+       "salah menghitung tahap",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan permutasi",
+      [
+       "soal susunan duduk",
+       "soal nomor kendaraan",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung susunan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "latihan kombinasi",
+      [
+       "soal pemilihan panitia",
+       "soal pembagian kartu",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "soal cerita pembagian hadiah",
+      [
+       "membaca aturan",
+       "mencacah",
+       "menghitung peluang",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak susunan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung susunan",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "tabel jenis pencacahan",
+      [
+       "kolom jenis",
+       "kolom rumus",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa urutan penting"
+      ]
+     ],
+     [
+      "kajian kasus peluang pada pengambilan bola",
+      [
+       "membaca data",
+       "mencacah",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan inklusi-eksklusi",
+      [
+       "menghindari penghitungan ganda",
+       "contoh dua himpunan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun gabungan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "gabungan dua peristiwa",
+      [
+       "rumus dasar",
+       "contoh kartu",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "gabungan tiga peristiwa",
+      [
+       "tiga suku irisan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "gabungan banyak peristiwa",
+      [
+       "pola tanda berganti",
+       "contoh empat himpunan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun gabungan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "peluang komplemen gabungan",
+      [
+       "menghitung yang tidak terjadi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "peluang \"paling sedikit satu\"",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gabungan"
+      ]
+     ],
+     [
+      "peristiwa majemuk dengan syarat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gabungan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "penempatan tanpa titik tetap",
+      [
+       "contoh surat salah amplop",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "peluang pada pengambilan berurutan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gabungan"
+      ]
+     ],
+     [
+      "membandingkan cara langsung dan komplemen",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gabungan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "tabel irisan peristiwa",
+      [
+       "kolom irisan",
+       "kolom besar himpunan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "kesalahan umum inklusi-eksklusi",
+      [
+       "lupa mengurangi irisan",
+       "salah tanda suku",
+       "mengabaikan irisan rangkap tiga",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan dua peristiwa",
+      [
+       "soal dadu",
+       "soal kartu",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun gabungan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "latihan tiga peristiwa",
+      [
+       "soal kuesioner",
+       "soal pendaftaran",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "soal cerita survei minat siswa",
+      [
+       "membaca data survei",
+       "menyusun himpunan",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir besar irisan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun gabungan",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "inklusi-eksklusi dan tabel kontingensi",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa irisan"
+      ]
+     ],
+     [
+      "kajian kasus peluang minimal satu kerusakan",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan peluang bersyarat",
+      [
+       "peluang dengan informasi tambahan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung bersyarat",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "definisi peluang bersyarat",
+      [
+       "rumus nisbah",
+       "contoh dua dadu",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "aturan perkalian",
+      [
+       "peluang irisan dari bersyarat",
+       "contoh pengambilan tanpa pengembalian",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "peristiwa saling bebas",
+      [
+       "definisi",
+       "uji dengan rumus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan menghitung bersyarat",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "membedakan lepas dan bebas",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "ketergantungan positif dan negatif",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung bersyarat"
+      ]
+     ],
+     [
+      "hukum peluang total",
+      [
+       "memilah menurut kasus",
+       "contoh dua pabrik",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung bersyarat",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "pohon peluang",
+      [
+       "menggambar cabang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "pengambilan tanpa pengembalian",
+      [
+       "contoh dua bola",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung bersyarat"
+      ]
+     ],
+     [
+      "pengambilan dengan pengembalian",
+      [
+       "contoh dua bola",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung bersyarat",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "tabel kontingensi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "kesalahan umum peluang bersyarat",
+      [
+       "tertukar arah syarat",
+       "mengalikan peristiwa tak bebas seolah bebas",
+       "salah membaca total",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan bersyarat dasar",
+      [
+       "soal kartu",
+       "soal bola berwarna",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung bersyarat",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "latihan hukum total",
+      [
+       "soal dua jalur produksi",
+       "soal dua kotak",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "soal cerita uji mutu dua mesin",
+      [
+       "membaca data mesin",
+       "menghitung bersyarat",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir dampak informasi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung bersyarat",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "tabel bersyarat lengkap",
+      [
+       "kolom peristiwa",
+       "kolom peluang bersyarat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ketergantungan"
+      ]
+     ],
+     [
+      "kajian kasus peluang lolos seleksi bertahap",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan penalaran sebab-mundur",
+      [
+       "dari akibat menuju sebab",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "rumus Bayes dua hipotesis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "rumus Bayes banyak hipotesis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior"
+      ]
+     ],
+     [
+      "prior dan posterior",
+      [
+       "arti keduanya",
+       "contoh pembaruan keyakinan",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "menyusun tabel Bayes",
+      [
+       "kolom hipotesis",
+       "kolom peluang dan hasil kali",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "pohon peluang terbalik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior"
+      ]
+     ],
+     [
+      "Bayes pada uji penyakit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "pengaruh peluang dasar",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "Bayes berulang",
+      [
+       "dua kali pembaruan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "Bayes untuk pemilihan sumber",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "menaksir dampak hasil uji",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "kesalahan umum Bayes",
+      [
+       "membalik syarat tanpa menimbang prior",
+       "lupa menjumlah penyebut",
+       "salah menulis peluang dasar",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan dua hipotesis",
+      [
+       "soal dua kotak",
+       "soal dua mesin",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "latihan uji diagnostik",
+      [
+       "soal penyakit langka",
+       "soal penyakit umum",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "soal cerita hasil uji saring",
+      [
+       "membaca data uji",
+       "menghitung posterior",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir keyakinan akhir",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "Bayes dan keputusan lanjutan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "kajian kasus penelusuran sumber cacat produk",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan paradoks peluang",
+      [
+       "hasil berlawanan intuisi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menelusuri penalaran",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "paradoks Monty Hall",
+      [
+       "tiga pintu dan pembawa acara",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "penjelasan Monty Hall dengan Bayes",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menelusuri penalaran"
+      ]
+     ],
+     [
+      "paradoks dua anak",
+      [
+       "informasi yang berbeda menghasilkan jawaban berbeda",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menelusuri penalaran",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "paradoks Linda",
+      [
+       "penalaran gabungan lawan dasar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "paradoks hari ulang tahun",
+      [
+       "peluang kesamaan tanggal",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "paradoks titik acak pada lingkaran",
+      [
+       "contoh Bertrand",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menelusuri penalaran",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "kesalahan penjudi",
+      [
+       "anggapan hasil menyeimbangkan diri",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "kesalahan penyebut peluang dasar",
+      [
+       "contoh uji penyakit",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menelusuri penalaran"
+      ]
+     ],
+     [
+      "salah tafsir peluang kecil",
+      [
+       "contoh kejadian langka",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menelusuri penalaran",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "perbedaan peluang dan kebenaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "kesalahan umum penalaran peluang",
+      [
+       "mengabaikan informasi yang diperoleh",
+       "menyamakan peluang nol dengan kemustahilan",
+       "salah membayangkan ruang sampel",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan Monty Hall",
+      [
+       "soal tiga pintu",
+       "soal empat pintu",
+       "soal campuran",
+       "pembahasan",
+       "latihan menelusuri penalaran",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "latihan hari ulang tahun",
+      [
+       "soal dua puluh orang",
+       "soal tiga puluh orang",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "soal cerita hasil tes positif",
+      [
+       "membaca data",
+       "menelusuri penalaran",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang yang menipu intuisi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menelusuri penalaran",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "paradoks dan pengajaran peluang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa asumsi tersembunyi"
+      ]
+     ],
+     [
+      "kajian kasus salah tafsir berita peluang",
+      [
+       "membaca berita",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "konsep dasar peluang — ruang dan titik sampel, peristiwa, aksioma Kolmogorov, peluang dasar — tanpa penghitungan kombinatorial. Penghitungan menjadi milik Buku 02–03, peluang bersyarat dan Bayes menjadi milik Buku 04–05, variabel acak menjadi milik rumpun 02 dan 03.",
+    "penghitungan permutasi dan kombinasi untuk menentukan besar ruang sampel. Prinsip inklusi-eksklusi menjadi milik Buku 03, peluang bersyarat menjadi milik Buku 04, kombinatorika murni berupa identitas dan rekurensi menjadi milik cabang Matematika Diskrit.",
+    "prinsip inklusi-eksklusi, peluang komplementer, dan penghitungan peristiwa majemuk. Rumus umum serta pembuktian prinsipnya menjadi milik cabang Matematika Diskrit Buku 09, dasar kombinatorial menjadi milik Buku 02, peluang bersyarat menjadi milik Buku 04, paradoks penalaran menjadi milik Buku 06.",
+    "probabilitas bersyarat, aturan perkalian, ketergantungan, dan hukum peluang total pada peristiwa. Teorema Bayes beserta penalarannya menjadi milik Buku 05, bersyarat pada tingkat variabel acak menjadi milik Buku 09 dan Buku 13, inferensi data menjadi milik cabang Statistika.",
+    "teorema Bayes, peluang dasar, dan penalaran sebab-mundur. Peluang bersyarat dasar menjadi milik Buku 04, paradoks dan salah-tafsir menjadi milik Buku 06, keputusan statistik berbasis data menjadi milik cabang Statistika.",
+    "paradoks dan salah-tafsir peluang (Monty Hall, dua anak, Linda) sebagai kajian konsep. Teori peluang formal menjadi milik Buku 01–05, penalaran frekuensial-empiris pada data menjadi milik cabang Statistika."
+   ]
+  }
+ }
+}

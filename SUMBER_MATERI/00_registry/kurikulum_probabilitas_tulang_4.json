@@ -1,0 +1,1156 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Probabilitas",
+ "rumpun": {
+  "04. Ketidaksetaraan, Teorema Batas, dan Peluang Klasik": {
+   "buku": [
+    "Ketidaksetaraan Peluang: Markov, Chebyshev, dan Jensen",
+    "Mode Konvergensi dan Teorema Penghubung",
+    "Hukum Bilangan Besar: Lemah dan Kuat",
+    "Teorema Batas Pusat: Aproksimasi Normal dan De Moivre-Laplace",
+    "Teorema Batas Poisson dan Konvolusi Hasil Jumlah",
+    "Peluang Geometris dan Eksperimen Tak Hingga"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan membatasi peluang",
+      [
+       "nilai tepat sulit dicari",
+       "batas sudah memadai",
+       "contoh kasus",
+       "memeriksa hasil",
+       "latihan memasang batas",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "ketidaksetaraan Markov",
+      [
+       "syarat peubah tak negatif",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "contoh penerapan Markov",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang batas"
+      ]
+     ],
+     [
+      "ketidaksetaraan Chebyshev",
+      [
+       "simpangan dari rata-rata",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memasang batas",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "contoh penerapan Chebyshev",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "membandingkan Markov dan Chebyshev",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang batas"
+      ]
+     ],
+     [
+      "ketidaksetaraan Jensen",
+      [
+       "fungsi cembung dan harapan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memasang batas",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "Jensen pada varian",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "ketidaksetaraan Cauchy-Schwarz sederhana",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang batas"
+      ]
+     ],
+     [
+      "batas untuk jumlah peubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang batas",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "tabel ketidaksetaraan",
+      [
+       "kolom ketidaksetaraan",
+       "kolom syarat dan bentuk batas",
+       "contoh pengisian",
+       "memeriksa ketatnya batas",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "kesalahan umum ketidaksetaraan",
+      [
+       "memakai Markov untuk peubah bertanda",
+       "salah menafsirkan batas sebagai nilai tepat",
+       "lupa syarat",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan Markov",
+      [
+       "soal permintaan",
+       "soal biaya",
+       "soal campuran",
+       "pembahasan",
+       "latihan memasang batas",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "latihan Chebyshev",
+      [
+       "soal simpangan",
+       "soal banyak pengamatan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "soal cerita jaminan mutu produk",
+      [
+       "membaca data",
+       "memasang batas",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir ketatnya batas",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang batas",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "ketidaksetaraan dan rancangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketatnya"
+      ]
+     ],
+     [
+      "kajian kasus batas penyimpangan pengukuran",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan barisan peubah acak",
+      [
+       "sebaran berubah dengan indeks",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa jenis konvergensi",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "konvergensi dalam sebaran",
+      [
+       "fungsi kumulatif menuju",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "konvergensi dalam peluang",
+      [
+       "selisih menuju nol",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "konvergensi hampir pasti",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa jenis konvergensi",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "konvergensi dalam rata-rata",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "hubungan antar mode",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa jenis konvergensi"
+      ]
+     ],
+     [
+      "teorema penghubung dengan fungsi pembangkit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa jenis konvergensi",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "teorema kontinuitas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "teorema pemetaan kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa jenis konvergensi"
+      ]
+     ],
+     [
+      "contoh penerapan pada sebaran khusus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa jenis konvergensi",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "tabel mode konvergensi",
+      [
+       "kolom mode",
+       "kolom syarat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "kesalahan umum mode konvergensi",
+      [
+       "menganggap semua mode setara",
+       "salah memeriksa titik diskontinu",
+       "lupa syarat barisan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan konvergensi sebaran",
+      [
+       "soal barisan sederhana",
+       "soal barisan menuju tetapan",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa jenis konvergensi",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "latihan konvergensi peluang",
+      [
+       "soal Chebyshev",
+       "soal barisan rata-rata",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "soal cerita hampiran sebaran",
+      [
+       "membaca data",
+       "memeriksa mode",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kedekatan sebaran",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa jenis konvergensi",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "konvergensi dan pemakaian hampiran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa barisan sebaran"
+      ]
+     ],
+     [
+      "kajian kasus barisan sebaran diskret menuju kontinu",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan hukum bilangan besar",
+      [
+       "rata-rata menuju harapan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa rata-rata contoh",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "hukum lemah",
+      [
+       "pernyataan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "hukum kuat",
+      [
+       "pernyataan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "perbedaan lemah dan kuat",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa rata-rata contoh",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "bukti hukum lemah lewat Chebyshev",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "syarat varian berhingga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa rata-rata contoh"
+      ]
+     ],
+     [
+      "hukum besar tanpa varian berhingga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa rata-rata contoh",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "kekonvergenan rata-rata contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "pengaruh banyak pengamatan pada ketelitian",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa rata-rata contoh"
+      ]
+     ],
+     [
+      "tafsiran hukum besar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa rata-rata contoh",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "tabel perbandingan dua hukum",
+      [
+       "kolom hukum",
+       "kolom syarat dan kesimpulan",
+       "contoh pengisian",
+       "memeriksa kekuatan kesimpulan",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "kesalahan umum hukum besar",
+      [
+       "menganggap menjamin hasil pasti",
+       "salah memakai untuk peubah bergantung kuat",
+       "lupa syarat",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan rata-rata contoh",
+      [
+       "soal koin",
+       "soal pengukuran",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa rata-rata contoh",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "latihan banyak ulangan",
+      [
+       "soal ketelitian",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "soal cerita penaksiran panen",
+      [
+       "membaca data",
+       "menerapkan hukum",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak ulangan yang perlu",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa rata-rata contoh",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "hukum besar dan simulasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa banyak ulangan"
+      ]
+     ],
+     [
+      "kajian kasus pengukuran berulang alat",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan teorema batas pusat",
+      [
+       "jumlah menuju bentuk lonceng",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membakukan jumlah",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "pernyataan teorema batas pusat",
+      [
+       "syarat dan bentuk",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "membakukan rata-rata contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membakukan jumlah"
+      ]
+     ],
+     [
+      "menghitung peluang dengan hampiran normal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membakukan jumlah",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "de Moivre-Laplace",
+      [
+       "hampiran binomial dengan normal",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "koreksi kesinambungan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membakukan jumlah"
+      ]
+     ],
+     [
+      "ketepatan hampiran",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membakukan jumlah",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "pengaruh ukuran contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "hampiran untuk sebaran Poisson",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membakukan jumlah"
+      ]
+     ],
+     [
+      "jumlah peubah tak sejenis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membakukan jumlah",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "tabel nilai normal baku",
+      [
+       "kolom nilai z",
+       "kolom luas",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "kesalahan umum teorema batas pusat",
+      [
+       "lupa membagi simpangan baku",
+       "lupa koreksi kesinambungan",
+       "memakai hampiran untuk contoh sangat kecil",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan rata-rata contoh",
+      [
+       "soal koin",
+       "soal pengukuran",
+       "soal campuran",
+       "pembahasan",
+       "latihan membakukan jumlah",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "latihan binomial dengan normal",
+      [
+       "soal tanpa koreksi",
+       "soal dengan koreksi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "soal cerita beban listrik harian",
+      [
+       "membaca data",
+       "menghampiri",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang melebihi batas",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membakukan jumlah",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "teorema batas pusat dan rancangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan hampiran"
+      ]
+     ],
+     [
+      "kajian kasus antrean muatan gudang",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan teorema batas Poisson",
+      [
+       "kejadian jarang banyak percobaan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun konvolusi",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "pernyataan teorema batas Poisson",
+      [
+       "syarat dan bentuk",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "ketepatan hampiran Poisson",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun konvolusi"
+      ]
+     ],
+     [
+      "gagasan konvolusi",
+      [
+       "sebaran jumlah peubah bebas",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun konvolusi",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "konvolusi dua sebaran diskrit",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "konvolusi sebaran binomial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun konvolusi"
+      ]
+     ],
+     [
+      "konvolusi sebaran Poisson",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun konvolusi",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "konvolusi sebaran kontinu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "jumlah peubah seragam",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun konvolusi"
+      ]
+     ],
+     [
+      "jumlah peubah eksponensial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun konvolusi",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "tabel hasil konvolusi",
+      [
+       "kolom sebaran asal",
+       "kolom sebaran jumlah",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "kesalahan umum konvolusi",
+      [
+       "salah batas integrasi",
+       "lupa syarat bebas",
+       "salah memasang parameter hasil",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan batas Poisson",
+      [
+       "soal kecelakaan",
+       "soal salah cetak",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun konvolusi",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "latihan konvolusi",
+      [
+       "soal dua Poisson",
+       "soal dua seragam",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "soal cerita jumlah klaim kecil",
+      [
+       "membaca data",
+       "menghampiri",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir parameter hasil jumlah",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun konvolusi",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "konvolusi dan fungsi pembangkit",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa parameter hasil"
+      ]
+     ],
+     [
+      "kajian kasus jumlah kerusakan dua lini",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan peluang geometris",
+      [
+       "hasil berupa titik di daerah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung luas",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "peluang sebagai nisbah luas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "peluang pada ruas garis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung luas"
+      ]
+     ],
+     [
+      "paradoks Bertrand",
+      [
+       "tiga cara memilih tali",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung luas",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "ketergantungan pada cara memilih",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "eksperimen berulang tak berhingga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung luas"
+      ]
+     ],
+     [
+      "peluang menunggu dalam selang",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung luas",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "pertemuan dua orang acak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "peluang pada daerah berbentuk khusus",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung luas"
+      ]
+     ],
+     [
+      "himpunan berukuran nol",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung luas",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "tabel daerah dan peluang",
+      [
+       "kolom peristiwa",
+       "kolom daerah",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "kesalahan umum peluang geometris",
+      [
+       "salah menetapkan ruang sampel",
+       "mengabaikan ukuran daerah",
+       "salah menafsirkan paradoks",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan peluang pada ruas",
+      [
+       "soal dua titik",
+       "soal tiga titik",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung luas",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "latihan peluang pada bidang",
+      [
+       "soal persegi",
+       "soal lingkaran",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "soal cerita waktu tunggu bus",
+      [
+       "membaca aturan",
+       "menyusun daerah",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang bertemu",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung luas",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "geometris dan simulasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ruang sampel"
+      ]
+     ],
+     [
+      "kajian kasus jarak dua titik acak",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "ketidaksetaraan Markov, Chebyshev, dan Jensen beserta kegunaan membatasi sebaran. Mode konvergensi serta hukum bilangan besar menjadi milik Buku 18–19, teorema batas pusat dan Poisson menjadi milik Buku 20–21, ketidaksetaraan untuk data menjadi milik cabang Statistika.",
+    "mode konvergensi (distribusi, probabilitas, hampir pasti) dan teorema penghubung berbasis fungsi pembangkit. Hukum bilangan besar menjadi milik Buku 19, teorema batas pusat menjadi milik Buku 20, fungsi pembangkit sebagai alatnya menjadi milik Buku 16.",
+    "hukum bilangan besar lemah dan kuat beserta konsekuensinya. Mode konvergensi menjadi milik Buku 18, teorema batas pusat menjadi milik Buku 20, penerapan pendugaan simulasi menjadi milik cabang Statistika Buku 36.",
+    "teorema batas pusat, aproksimasi normal, dan de Moivre-Laplace. Ketidaksetaraan penyertainya menjadi milik Buku 17, hukum bilangan besar menjadi milik Buku 19, batas Poisson menjadi milik Buku 21, pemakaian aproksimasi pada inferensi menjadi milik cabang Statistika Buku 06.",
+    "teorema batas Poisson, konvolusi, dan sebaran hasil jumlah peubah. Aproksimasi normal menjadi milik Buku 20, transformasi serta fungsi pembangkit menjadi milik rumpun 03, pemakaian batas Poisson pada data menjadi milik cabang Statistika.",
+    "peluang pada ruang tak hingga, pendekatan berulang, dan paradoks geometris seperti Bertrand. Penghitungan kombinatorial menjadi milik Buku 02–03, teorema batas menjadi milik Buku 18–21, paradoks penalaran menjadi milik Buku 06."
+   ]
+  }
+ }
+}

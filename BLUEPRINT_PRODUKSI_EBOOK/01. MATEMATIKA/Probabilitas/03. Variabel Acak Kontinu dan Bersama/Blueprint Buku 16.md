@@ -1,6 +1,611 @@
-<details>
-<summary><h1>Fungsi Pembangkit Momennya: MGF dan Aplikasinya</h1></summary>
+<h1>Fungsi Pembangkit Momennya: MGF dan Aplikasinya</h1>
 
-**Catatan:** Batas: fungsi pembangkit momen — sifat, keunikan, kesinambungan, dan penghitungan jumlah peubah. Transformasi sebaran menjadi milik Buku 15, teorema batas yang dibangunnya menjadi milik rumpun 04, pemakaian pada random walk menjadi milik Buku 25.
+<h2>Daftar Bab Buku 16</h2>
+
+<p><strong>Batas Cakupan:</strong> fungsi pembangkit momen — sifat, keunikan, kesinambungan, dan penghitungan jumlah peubah. Transformasi sebaran menjadi milik Buku 15, teorema batas yang dibangunnya menjadi milik rumpun 04, pemakaian pada random walk menjadi milik Buku 25.</p>
+
+<details>
+<summary><h2>Bab 1: Gagasan fungsi pembangkit momen</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari harapan eksponen peubah sampai memeriksa turunan di nol, dengan penekanan pada contoh kasus.</p>
+
+<details>
+<summary><h3>A. Harapan eksponen peubah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Menghitung fungsi pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa turunan di nol, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Memperoleh momen dari fungsi pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun fungsi pembangkit, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Fungsi pembangkit sebaran diskrit klasik</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa turunan di nol, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Fungsi pembangkit sebaran kontinu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa turunan di nol, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Sifat linier fungsi pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun fungsi pembangkit, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Fungsi pembangkit jumlah peubah bebas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa turunan di nol, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Keunikan fungsi pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa turunan di nol, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Kesinambungan fungsi pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai latihan menyusun fungsi pembangkit, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Fungsi pembangkit dan pengenalan sebaran</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh kasus sampai memeriksa turunan di nol, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh kasus</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Tabel fungsi pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari kolom sebaran sampai memeriksa turunan di nol, dengan penekanan pada kolom fungsi pembangkit.</p>
+
+<details>
+<summary><h3>A. Kolom sebaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Kolom fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Contoh pengisian</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Kesalahan umum fungsi pembangkit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari salah menurunkan di nol sampai mencatat hasil, dengan penekanan pada lupa daerah keberlakuan.</p>
+
+<details>
+<summary><h3>A. Salah menurunkan di nol</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Lupa daerah keberlakuan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Salah memakai sifat jumlah</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Cara memperbaiki</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Latihan fungsi pembangkit diskrit</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal Bernoulli sampai memeriksa turunan di nol, dengan penekanan pada soal Poisson.</p>
+
+<details>
+<summary><h3>A. Soal Bernoulli</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Soal Poisson</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal campuran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Pembahasan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Latihan fungsi pembangkit kontinu</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari soal eksponensial sampai memeriksa turunan di nol, dengan penekanan pada soal normal.</p>
+
+<details>
+<summary><h3>A. Soal eksponensial</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Soal normal</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Soal campuran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Pembahasan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Soal cerita jumlah klaim</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menyusun fungsi pembangkit.</p>
+
+<details>
+<summary><h3>A. Membaca data</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menghitung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Menaksir sebaran jumlah</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa turunan di nol, dengan penekanan pada memeriksa kewajaran.</p>
+
+<details>
+<summary><h3>A. Contoh pembanding</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa kewajaran</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Latihan menyusun fungsi pembangkit</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>F. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Fungsi pembangkit dan teorema batas</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari contoh pembanding sampai memeriksa turunan di nol, dengan penekanan pada memeriksa hasil.</p>
+
+<details>
+<summary><h3>A. Contoh pembanding</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Memeriksa hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Mencatat hasil</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Memeriksa turunan di nol</h3></summary>
+
+</details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Kajian kasus jumlah kerusakan harian</h2></summary>
+
+<p><strong>Catatan:</strong> Bab ini bergerak dari membaca data sampai mencatat hasil, dengan penekanan pada menghitung.</p>
+
+<details>
+<summary><h3>A. Membaca data</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>B. Menghitung</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>C. Menyimpulkan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>D. Menyusun laporan</h3></summary>
+
+</details>
+
+<details>
+<summary><h3>E. Mencatat hasil</h3></summary>
+
+</details>
 
 </details>
