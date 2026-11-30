@@ -1,0 +1,776 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Statistika",
+ "rumpun": {
+  "03. Pendugaan Parameter": {
+   "buku": [
+    "Pendugaan Titik: Metode Momen dan Maksimum Likelihood",
+    "Sifat dan Kualitas Penduga",
+    "Selang Kepercayaan: Konsep, Konstruksi, dan Interpretasi",
+    "Selang Kepercayaan untuk Proporsi, Selisih, dan Varians"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan pendugaan titik",
+      [
+       "satu angka mewakili parameter",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun penduga",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "penduga rerata",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "penduga proporsi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun penduga"
+      ]
+     ],
+     [
+      "penduga varians",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun penduga",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "metode momen",
+      [
+       "menyamakan momen contoh dan momen populasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "metode momen untuk dua parameter",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun penduga"
+      ]
+     ],
+     [
+      "gagasan fungsi kemungkinan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun penduga",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "maksimum likelihood satu parameter",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "maksimum likelihood dua parameter",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun penduga"
+      ]
+     ],
+     [
+      "membandingkan momen dan likelihood",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun penduga",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "tabel penduga per parameter",
+      [
+       "kolom parameter",
+       "kolom penduga",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "kesalahan umum pendugaan titik",
+      [
+       "menukar pembagi n dan n kurang satu",
+       "lupa syarat parameter",
+       "salah menurunkan log kemungkinan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan metode momen",
+      [
+       "soal satu parameter",
+       "soal dua parameter",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun penduga",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "latihan maksimum likelihood",
+      [
+       "soal sederhana",
+       "soal dua parameter",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "soal cerita menduga laju kedatangan",
+      [
+       "membaca data",
+       "menyusun kemungkinan",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kewajaran penduga",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun penduga",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "pendugaan dan ukuran contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa nilainya"
+      ]
+     ],
+     [
+      "kajian kasus menduga rata-rata konsumsi air",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan penduga yang baik",
+      [
+       "dekat ke nilai sebenarnya",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa sifat",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "ketidakberpihakan",
+      [
+       "harapan penduga sama parameter",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "keberpihakan penduga varians",
+      [
+       "pembagi n dan n kurang satu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "efisiensi penduga",
+      [
+       "varian lebih kecil",
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa sifat",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "galat rata-rata kuadrat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "konsistensi penduga",
+      [
+       "menuju parameter saat contoh membesar",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "kecukupan penduga",
+      [
+       "memuat seluruh keterangan parameter",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa sifat",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "penduga terbaik tak berbias",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "ketidakkekaran penduga",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat"
+      ]
+     ],
+     [
+      "membandingkan beberapa penduga",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "tabel sifat penduga",
+      [
+       "kolom sifat",
+       "kolom arti",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "kesalahan umum penilaian penduga",
+      [
+       "menganggap tak berbias selalu terbaik",
+       "mencampur efisiensi dan konsistensi",
+       "salah menghitung harapan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan ketidakberpihakan",
+      [
+       "soal rata-rata",
+       "soal proporsi",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa sifat",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "latihan efisiensi dan galat",
+      [
+       "soal dua penduga",
+       "soal galat kuadrat",
+       "soal campuran",
+       "pembahasan",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "soal cerita memilih alat ukur",
+      [
+       "membaca data",
+       "membandingkan penduga",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kerugian penduga",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa sifat",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "sifat penduga dan rancangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "membandingkan dua penduga"
+      ]
+     ],
+     [
+      "kajian kasus memilih penduga cacat produk",
+      [
+       "membaca data",
+       "membandingkan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan selang kepercayaan",
+      [
+       "rentang nilai yang masuk akal",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun selang",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "tafsiran taraf kepercayaan",
+      [
+       "arti jangka panjang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "salah tafsir selang",
+      [
+       "peluang parameter berada di selang tertentu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "selang kepercayaan rata-rata dengan varian diketahui",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun selang",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "selang kepercayaan rata-rata dengan varian tak diketahui",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "pengaruh taraf kepercayaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun selang"
+      ]
+     ],
+     [
+      "pengaruh ukuran contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun selang",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "menentukan ukuran contoh yang perlu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "selang kepercayaan satu sisi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun selang"
+      ]
+     ],
+     [
+      "hubungan selang dan uji hipotesis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun selang",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "tabel langkah penyusunan selang",
+      [
+       "kolom langkah",
+       "kolom hasil antara",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "kesalahan umum selang",
+      [
+       "menyebut peluang parameter di dalam selang",
+       "lupa membagi dua taraf",
+       "salah memilih sebaran",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan selang rata-rata",
+      [
+       "soal varian diketahui",
+       "soal varian tak diketahui",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun selang",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "latihan ukuran contoh",
+      [
+       "soal satu sisi",
+       "soal dua sisi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "soal cerita selang berat produk",
+      [
+       "membaca data",
+       "menyusun selang",
+       "menafsirkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir lebar selang",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun selang",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "selang dan keputusan mutu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa taraf"
+      ]
+     ],
+     [
+      "kajian kasus selang konsumsi listrik rumah",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "selang kepercayaan proporsi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "selang proporsi dengan koreksi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "menentukan ukuran contoh untuk proporsi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang"
+      ]
+     ],
+     [
+      "selang selisih dua rerata contoh besar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "selang selisih dua rerata contoh kecil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "selang selisih berpasangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang"
+      ]
+     ],
+     [
+      "selang beda dua proporsi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "selang varians dan simpangan baku",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "selang nisbah dua varians",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang"
+      ]
+     ],
+     [
+      "memilih rumus yang tepat",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "tabel rumus selang",
+      [
+       "kolom parameter",
+       "kolom rumus dan syarat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "kesalahan umum selang khusus",
+      [
+       "salah derajat kebebasan gabungan",
+       "lupa syarat contoh besar",
+       "tertukar berpasangan dan bebas",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan proporsi",
+      [
+       "soal satu proporsi",
+       "soal beda dua proporsi",
+       "soal campuran",
+       "pembahasan",
+       "latihan memilih rumus selang",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "latihan selisih rerata",
+      [
+       "soal contoh besar",
+       "soal contoh kecil",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "soal cerita perbandingan dua kelas",
+      [
+       "membaca data",
+       "menyusun selang",
+       "menafsirkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir selisih nyata",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih rumus selang",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "selang dan keputusan anggaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa syarat"
+      ]
+     ],
+     [
+      "kajian kasus selang beda dua mesin",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "pendugaan titik dengan metode momen dan maksimum likelihood untuk rerata, proporsi, dan varians. Kualitas serta sifat penduga menjadi milik Buku 11, selang kepercayaan menjadi milik Buku 12–13.",
+    "sifat penduga — ketidakberpihakan, efisiensi, konsistensi, keberpihakan, dan galat rata-rata kuadrat. Metode pendugaan dasar menjadi milik Buku 10, keputusan berbasis pendugaan menjadi milik rumpun 04.",
+    "konsep selang kepercayaan, konstruksinya, dan interpretasi yang benar beserta salah-tafsirnya. Varian khusus proporsi, selisih, dan varians menjadi milik Buku 13, pendugaan titik menjadi milik Buku 10, dasar distribusinya menjadi milik Buku 05–09.",
+    "selang kepercayaan untuk proporsi, selisih dua rerata, beda dua proporsi, dan varians. Konsep umum serta interpretasi menjadi milik Buku 12, pengujian hipotesis yang berpasangan menjadi milik rumpun 04."
+   ]
+  }
+ }
+}

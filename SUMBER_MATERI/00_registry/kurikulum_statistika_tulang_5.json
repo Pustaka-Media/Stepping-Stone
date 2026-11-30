@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Statistika",
+ "rumpun": {
+  "05. Regresi dan Korelasi": {
+   "buku": [
+    "Regresi Linier Sederhana: Model dan Metode Kuadrat Terkecil",
+    "Inferensi dan Diagnostik Model Regresi",
+    "Regresi Linier Berganda dan Pemilihan Model",
+    "Korelasi: Pearson, Spearman, dan Batas Interpretasinya",
+    "Regresi Polinomial, Transformasi, dan Model Nonlinier"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan regresi linier",
+      [
+       "menerangkan peubah dengan peubah lain",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memasang garis",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "diagram sebar dan arah hubungan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "bentuk model regresi",
+      [
+       "intersep dan kemiringan",
+       "suku sisaan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "garis kuadrat terkecil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang garis",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "menghitung kemiringan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "menghitung intersep",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang garis"
+      ]
+     ],
+     [
+      "menafsirkan kemiringan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang garis",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "menafsirkan intersep dan batasnya",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "meramal dengan model",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang garis"
+      ]
+     ],
+     [
+      "sisaan dan maknanya",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang garis",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "tabel hitung regresi",
+      [
+       "kolom pengamatan",
+       "kolom hasil kali dan kuadrat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "kesalahan umum regresi sederhana",
+      [
+       "menafsirkan intersep di luar jangkauan",
+       "menukar peubah penjelas dan respon",
+       "memakai model untuk meramal jauh",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan menghitung garis",
+      [
+       "soal data kecil",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan memasang garis",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "latihan menafsirkan koefisien",
+      [
+       "soal kemiringan",
+       "soal intersep",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "soal cerita hubungan pupuk dan hasil",
+      [
+       "membaca data",
+       "memasang garis",
+       "menafsirkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir nilai ramalan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memasang garis",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "regresi dan kebijakan sederhana",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "kajian kasus hubungan suhu dan pemakaian listrik",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan inferensi regresi",
+      [
+       "koefisien ditaksir dari contoh",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menguji koefisien",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "galat baku kemiringan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "uji t kemiringan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji koefisien"
+      ]
+     ],
+     [
+      "selang kepercayaan kemiringan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji koefisien",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "uji F keseluruhan model",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "koefisien determinasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji koefisien"
+      ]
+     ],
+     [
+      "tafsiran koefisien determinasi yang tepat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji koefisien",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "analisis sisaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "memeriksa asumsi kenormalan sisaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji koefisien"
+      ]
+     ],
+     [
+      "memeriksa kesamaan ragam sisaan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji koefisien",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "ramalan dan selangnya",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "kesalahan umum diagnostik",
+      [
+       "melaporkan R-kuadrat tanpa memeriksa sisaan",
+       "mengabaikan pencilan berpengaruh",
+       "menafsirkan selang ramalan sebagai selang rata-rata",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan uji kemiringan",
+      [
+       "soal contoh kecil",
+       "soal contoh besar",
+       "soal campuran",
+       "pembahasan",
+       "latihan menguji koefisien",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "latihan memeriksa sisaan",
+      [
+       "soal pola sisaan",
+       "soal pencilan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "soal cerita memeriksa kelayakan model",
+      [
+       "membaca data",
+       "mendiagnosis",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir ketepatan ramalan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menguji koefisien",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "tabel diagnostik model",
+      [
+       "kolom pemeriksaan",
+       "kolom tanda masalah",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "kajian kasus model hasil produksi",
+      [
+       "membaca data",
+       "mendiagnosis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan regresi berganda",
+      [
+       "beberapa peubah penjelas sekaligus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun model berganda",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "bentuk model dan notasi matriks ringkas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "pendugaan koefisien",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model berganda"
+      ]
+     ],
+     [
+      "tafsiran koefisien parsial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model berganda",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "uji t parsial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "uji F simultan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model berganda"
+      ]
+     ],
+     [
+      "koefisien determinasi berganda",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model berganda",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "koefisien determinasi terkoreksi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "masalah kolinearitas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model berganda"
+      ]
+     ],
+     [
+      "pemilihan peubah bertahap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model berganda",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "regresi tanpa intersep",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "kesalahan umum regresi berganda",
+      [
+       "menafsirkan koefisien parsial seperti hubungan sederhana",
+       "menambah peubah demi R-kuadrat",
+       "mengabaikan kolinearitas",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan dua peubah penjelas",
+      [
+       "soal data kecil",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun model berganda",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "latihan uji parsial dan simultan",
+      [
+       "soal uji t",
+       "soal uji F",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "soal cerita model nilai ujian",
+      [
+       "membaca data",
+       "menyusun model",
+       "menafsirkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir sumbangan peubah",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model berganda",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "tabel ringkasan model",
+      [
+       "kolom peubah",
+       "kolom koefisien",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa koefisien parsial"
+      ]
+     ],
+     [
+      "kajian kasus model penjualan tiga peubah",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan korelasi",
+      [
+       "kekuatan hubungan dua peubah",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghitung korelasi",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "korelasi Pearson",
+      [
+       "rumus dan syarat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "menghitung korelasi Pearson",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung korelasi"
+      ]
+     ],
+     [
+      "tafsiran tanda dan besarnya",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung korelasi",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "hubungan korelasi dan regresi",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "korelasi peringkat Spearman",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung korelasi"
+      ]
+     ],
+     [
+      "menghitung korelasi Spearman",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung korelasi",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "korelasi pada data berperingkat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "uji keberartian korelasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung korelasi"
+      ]
+     ],
+     [
+      "korelasi bukan sebab akibat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung korelasi",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "tabel pilihan ukuran korelasi",
+      [
+       "kolom jenis data",
+       "kolom ukuran yang cocok",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "kesalahan umum korelasi",
+      [
+       "menyimpulkan sebab dari korelasi",
+       "menyamakan r dan R-kuadrat",
+       "menganggap korelasi nol berarti tanpa hubungan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan Pearson",
+      [
+       "soal data kecil",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghitung korelasi",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "latihan Spearman",
+      [
+       "soal peringkat",
+       "soal ada peringkat kembar",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "soal cerita hubungan jam belajar dan nilai",
+      [
+       "membaca data",
+       "menghitung korelasi",
+       "menafsirkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kekuatan hubungan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghitung korelasi",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "korelasi dan pernyataan sebab",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sebaran titik"
+      ]
+     ],
+     [
+      "kajian kasus korelasi iklan dan penjualan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan regresi tak lurus",
+      [
+       "pola melengkung pada data",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan mencocokkan lengkung",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "regresi polinomial derajat dua",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "regresi polinomial derajat lebih tinggi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencocokkan lengkung"
+      ]
+     ],
+     [
+      "memilih derajat polinom",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencocokkan lengkung",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "bahaya polinom berderajat tinggi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "transformasi logaritma",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencocokkan lengkung"
+      ]
+     ],
+     [
+      "transformasi kebalikan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencocokkan lengkung",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "transformasi akar",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "menaksir parameter model eksponensial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencocokkan lengkung"
+      ]
+     ],
+     [
+      "kurva tumbuh dan batas jenuh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencocokkan lengkung",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "membandingkan beberapa bentuk model",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "kesalahan umum model nonlinier",
+      [
+       "memilih bentuk demi R-kuadrat",
+       "lupa mengembalikan transformasi tafsiran",
+       "mengabaikan jangkauan data",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan polinomial",
+      [
+       "soal derajat dua",
+       "soal derajat tiga",
+       "soal campuran",
+       "pembahasan",
+       "latihan mencocokkan lengkung",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "latihan transformasi",
+      [
+       "soal logaritma",
+       "soal kebalikan",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "soal cerita pertumbuhan hasil panen",
+      [
+       "membaca data",
+       "memilih bentuk",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir nilai jenuh",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan mencocokkan lengkung",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "model nonlinier dan ramalan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sisaan"
+      ]
+     ],
+     [
+      "kajian kasus kurva serapan pupuk",
+      [
+       "membaca data",
+       "mencocokkan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "model regresi linier satu peubah, pendugaan kuadrat terkecil, dan interpretasi koefisien. Diagnostik serta inferensinya menjadi milik Buku 20, korelasi menjadi milik Buku 22, teori matriks sebagai alat menjadi milik cabang Aljabar.",
+    "uji t dan F parameter, R-kuadrat, analisis sisaan, pemeriksaan asumsi, dan prediksi. Pendugaan kuadrat terkecil dasar menjadi milik Buku 19, regresi berganda serta pemilihan model menjadi milik Buku 21.",
+    "regresi dua peubah ke atas — pendugaan bentuk matriks secara ringkas, uji parsial dan simultan, pemilihan variabel, serta regresi tanpa intersep. Regresi satu peubah menjadi milik Buku 19–20; teori model linier formal di luar tingkat buku ini.",
+    "korelasi Pearson dan Spearman beserta batas interpretasinya — korelasi bukan kausalitas, r bukan R-kuadrat, korelasi nol bukan tanpa hubungan. Model regresi linier menjadi milik Buku 19–21, korelasi berganda dirujuk ke Buku 21.",
+    "regresi polinomial, transformasi variabel, dan kurva tumbuh nonlinier untuk data tunggal. Regresi linier baku menjadi milik Buku 19–21, optimasi serta pemodelan deterministik menjadi milik cabang Matematika Terapan."
+   ]
+  }
+ }
+}

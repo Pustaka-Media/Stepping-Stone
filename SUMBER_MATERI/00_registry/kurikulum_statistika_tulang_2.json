@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Statistika",
+ "rumpun": {
+  "02. Distribusi dan Sebaran Sampel": {
+   "buku": [
+    "Sebaran Sampel dan Distribusi Penarikan Contoh",
+    "Aproksimasi Distribusi: Pemakaian Teorema Batas",
+    "Distribusi Diskrit sebagai Alat Inferensi",
+    "Distribusi Kontinu sebagai Alat Inferensi",
+    "Distribusi Uji: t, Khi-Kuadrat, dan F"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan sebaran sampel",
+      [
+       "statistik berubah antar contoh",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menurunkan sebaran contoh",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "statistik sebagai peubah acak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "sebaran rata-rata contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menurunkan sebaran contoh"
+      ]
+     ],
+     [
+      "harapan dan varian rata-rata contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menurunkan sebaran contoh",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "galat baku",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "sebaran proporsi contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menurunkan sebaran contoh"
+      ]
+     ],
+     [
+      "sebaran varians contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menurunkan sebaran contoh",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "pengaruh ukuran contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "penarikan dengan dan tanpa pengembalian",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menurunkan sebaran contoh"
+      ]
+     ],
+     [
+      "sebaran statistik lain",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menurunkan sebaran contoh",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "tabel sebaran statistik",
+      [
+       "kolom statistik",
+       "kolom harapan dan galat baku",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "kesalahan umum sebaran sampel",
+      [
+       "mencampur simpangan baku data dan galat baku",
+       "lupa membagi akar ukuran contoh",
+       "mengabaikan koreksi populasi hingga",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan rata-rata contoh",
+      [
+       "soal contoh kecil",
+       "soal contoh besar",
+       "soal campuran",
+       "pembahasan",
+       "latihan menurunkan sebaran contoh",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "latihan proporsi contoh",
+      [
+       "soal sederhana",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "soal cerita rata-rata berat kemasan",
+      [
+       "membaca data",
+       "menurunkan sebaran",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir ketelitian penarikan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menurunkan sebaran contoh",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "sebaran sampel dan rancangan survei",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa galat baku"
+      ]
+     ],
+     [
+      "kajian kasus pengendalian mutu contoh barang",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan aproksimasi distribusi",
+      [
+       "bentuk rumit didekati bentuk baku",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menghampiri sebaran",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "teorema batas pusat sebagai alat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "menghampiri sebaran rata-rata contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghampiri sebaran"
+      ]
+     ],
+     [
+      "menghampiri sebaran jumlah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghampiri sebaran",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "menghampiri binomial dengan normal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "koreksi kesinambungan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghampiri sebaran"
+      ]
+     ],
+     [
+      "menghampiri Poisson dengan normal",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghampiri sebaran",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "syarat kecukupan aproksimasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "memeriksa ketepatan aproksimasi",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghampiri sebaran"
+      ]
+     ],
+     [
+      "memilih aproksimasi",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghampiri sebaran",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "tabel syarat aproksimasi",
+      [
+       "kolom sebaran asal",
+       "kolom syarat pemakaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "kesalahan umum aproksimasi",
+      [
+       "memakai hampiran normal untuk contoh sangat kecil",
+       "lupa koreksi kesinambungan",
+       "salah membakukan",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan binomial ke normal",
+      [
+       "soal tanpa koreksi",
+       "soal dengan koreksi",
+       "soal campuran",
+       "pembahasan",
+       "latihan menghampiri sebaran",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "latihan rata-rata dan jumlah",
+      [
+       "soal rata-rata",
+       "soal jumlah",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "soal cerita peluang total belanja",
+      [
+       "membaca data",
+       "menghampiri",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir galat hampiran",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menghampiri sebaran",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "aproksimasi dan rancangan contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ketepatan"
+      ]
+     ],
+     [
+      "kajian kasus peluang antrean melebihi kapasitas",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan sebaran diskrit sebagai alat",
+      [
+       "model data cacah dan kejadian langka",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memilih sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran binomial untuk cacah keberhasilan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran geometrik untuk waktu tunggu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih sebaran"
+      ]
+     ],
+     [
+      "sebaran Poisson untuk kejadian langka",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran hipergeometrik untuk populasi kecil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran negatif binomial untuk menunggu beberapa keberhasilan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih sebaran"
+      ]
+     ],
+     [
+      "menaksir peluang dan harapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "menaksir varian dan simpangan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "memilih sebaran untuk data nyata",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih sebaran"
+      ]
+     ],
+     [
+      "uji kesesuaian cepat dengan sebaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "tabel sebaran dan pemakaian",
+      [
+       "kolom sebaran",
+       "kolom pemakaian pada data",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "kesalahan umum sebaran diskrit",
+      [
+       "memakai binomial saat pengambilan tanpa pengembalian",
+       "salah memasang laju Poisson",
+       "lupa satuan waktu",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan binomial dan geometrik",
+      [
+       "soal cacat",
+       "soal menunggu",
+       "soal campuran",
+       "pembahasan",
+       "latihan memilih sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "latihan Poisson dan hipergeometrik",
+      [
+       "soal kedatangan",
+       "soal uji petik",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "soal cerita cacat produk per shift",
+      [
+       "membaca data",
+       "memilih sebaran",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang kejadian langka",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memilih sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran diskrit dan keputusan mutu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "kajian kasus cacah klaim harian",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan sebaran kontinu sebagai alat",
+      [
+       "model data ukur",
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "latihan memakai tabel sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran normal dan baku",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "menghitung peluang normal",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "latihan memakai tabel sebaran"
+      ]
+     ],
+     [
+      "sebaran eksponensial untuk waktu tunggu",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "latihan memakai tabel sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran gamma untuk jumlah waktu",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran beta untuk proporsi",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "latihan memakai tabel sebaran"
+      ]
+     ],
+     [
+      "sebaran seragam sebagai pembanding",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "latihan memakai tabel sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "memeriksa kesesuaian sebaran pada data",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "transformasi menuju bentuk normal",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "latihan memakai tabel sebaran"
+      ]
+     ],
+     [
+      "memilih sebaran kontinu",
+      [
+       "contoh dua lengkung",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "latihan memakai tabel sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "tabel sebaran kontinu",
+      [
+       "kolom sebaran",
+       "kolom parameter dan pemakaian",
+       "contoh pengisian",
+       "memeriksa luas daerah",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "kesalahan umum sebaran kontinu",
+      [
+       "memakai normal untuk data sangat menceng",
+       "salah satuan parameter laju",
+       "salah membaca tabel",
+       "cara memperbaiki",
+       "mencatat nilai tabel"
+      ]
+     ],
+     [
+      "latihan normal",
+      [
+       "soal peluang",
+       "soal nilai batas",
+       "soal campuran",
+       "pembahasan",
+       "latihan memakai tabel sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "latihan eksponensial dan gamma",
+      [
+       "soal waktu tunggu",
+       "soal jumlah waktu",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "soal cerita masa pakai lampu",
+      [
+       "membaca data",
+       "memilih sebaran",
+       "menghitung",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel"
+      ]
+     ],
+     [
+      "menaksir peluang melewati batas",
+      [
+       "contoh dua lengkung",
+       "memeriksa kewajaran",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "latihan memakai tabel sebaran",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "sebaran kontinu dan batas mutu",
+      [
+       "contoh data ukur",
+       "memeriksa luas daerah",
+       "menyimpulkan bentuk sebaran",
+       "mencatat nilai tabel",
+       "memeriksa parameternya"
+      ]
+     ],
+     [
+      "kajian kasus ketepatan pengisian botol",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan bentuk sebaran",
+       "menyusun laporan",
+       "mencatat nilai tabel"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan sebaran uji",
+      [
+       "sebaran yang lahir dari contoh",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membaca tabel",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "asal sebaran t",
+      [
+       "nisbah normal dan akar khi-kuadrat",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "sifat sebaran t",
+      [
+       "ekor lebih tebal",
+       "menuju normal",
+       "contoh kasus",
+       "memeriksa hasil",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "derajat kebebasan sebaran t",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membaca tabel",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "asal sebaran khi-kuadrat",
+      [
+       "jumlah kuadrat normal baku",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "sifat sebaran khi-kuadrat",
+      [
+       "kemencengan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "asal sebaran F",
+      [
+       "nisbah dua khi-kuadrat terbagi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan membaca tabel",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "sifat sebaran F",
+      [
+       "dua derajat kebebasan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "hubungan t dan F",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membaca tabel"
+      ]
+     ],
+     [
+      "membaca tabel sebaran uji",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membaca tabel",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "tabel sebaran uji",
+      [
+       "kolom sebaran",
+       "kolom parameter",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "kesalahan umum sebaran uji",
+      [
+       "salah menghitung derajat kebebasan",
+       "memakai tabel dua sisi untuk satu sisi",
+       "tertukar t dan F",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan sebaran t",
+      [
+       "soal satu sisi",
+       "soal dua sisi",
+       "soal campuran",
+       "pembahasan",
+       "latihan membaca tabel",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "latihan khi-kuadrat dan F",
+      [
+       "soal khi-kuadrat",
+       "soal F",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "soal cerita memilih sebaran uji",
+      [
+       "membaca data",
+       "memilih sebaran",
+       "membaca tabel",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir nilai kritis",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan membaca tabel",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "sebaran uji dan ukuran contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa derajat kebebasan"
+      ]
+     ],
+     [
+      "kajian kasus pembacaan tabel untuk dua kasus",
+      [
+       "membaca data",
+       "memilih sebaran",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "konsep distribusi penarikan contoh, statistik uji sebagai variabel yang lahir dari sampel, dan simpangan baku pendugaan. Teori probabilitas penyusunnya menjadi milik cabang Probabilitas, teorema batas serta aproksimasi distribusi menjadi milik Buku 06.",
+    "teorema nilai rata-rata besar-kecilan dan teorema batas pusat sebagai alat, termasuk aproksimasi normal untuk dekat-binomial dan dekat-Poisson. Bukti formal teorema menjadi milik cabang Probabilitas, pemakaiannya pada pendugaan dan pengujian menjadi milik rumpun 03 dan 04.",
+    "distribusi diskrit — binomial, Poisson, geometrik, hipergeometrik, dan negatif binomial — sebagai alat perhitungan harapan, varian, dan peluang sebaran. Teori kelima distribusi tersebut beserta pembangkitnya menjadi milik cabang Probabilitas Buku 10–11, distribusi uji t-khi-F menjadi milik Buku 09.",
+    "distribusi kontinu — normal, eksponensial, gamma, dan beta — beserta sifat serta pemakaiannya pada data. Kalkulus penyusun densitas menjadi milik cabang Calculus, teori densitas umum menjadi milik cabang Probabilitas, distribusi uji sampel menjadi milik Buku 09.",
+    "distribusi t, khi-kuadrat, dan F — asal-usul ringkas dari penarikan sampel, sifat, dan tabelnya. Derivasi penuh berbasis teori peluang menjadi milik cabang Probabilitas, pengujian yang memakainya menjadi milik rumpun 04."
+   ]
+  }
+ }
+}

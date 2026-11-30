@@ -1,0 +1,966 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Statistika",
+ "rumpun": {
+  "07. Data Kategorik, Nonparametrik, dan Bayes": {
+   "buku": [
+    "Tabel Kontingensi dan Uji Khi-Kuadrat",
+    "Regresi Logistik dan Model Linier Terumumkan",
+    "Metode Nonparametrik",
+    "Resampling: Bootstrap dan Permutasi",
+    "Inferensi Bayes: Pengantar"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan tabel kontingensi",
+      [
+       "dua peubah kategorik disilang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun tabel kontingensi",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "frekuensi teramati dan harapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "uji kebebasan dua peubah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel kontingensi"
+      ]
+     ],
+     [
+      "derajat kebebasan tabel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel kontingensi",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "menghitung statistik khi-kuadrat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "uji ketepatan sebaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel kontingensi"
+      ]
+     ],
+     [
+      "uji keseragaman beberapa kelompok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel kontingensi",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "ukuran asosiasi pada tabel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "tafsiran sisaan sel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel kontingensi"
+      ]
+     ],
+     [
+      "syarat kecukupan frekuensi harapan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel kontingensi",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "tabel harapan dan sisaan",
+      [
+       "kolom sel",
+       "kolom teramati dan harapan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "kesalahan umum khi-kuadrat",
+      [
+       "memakai uji untuk data berpasangan",
+       "mengabaikan sel berharapan kecil",
+       "menyimpulkan sebab dari asosiasi",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan kebebasan",
+      [
+       "soal tabel dua kali dua",
+       "soal tabel dua kali tiga",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun tabel kontingensi",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "latihan ketepatan",
+      [
+       "soal sebaran",
+       "soal keseragaman",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "soal cerita hubungan jenis kelamin dan pilihan jurusan",
+      [
+       "membaca data",
+       "menguji",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir asosiasi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun tabel kontingensi",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "asosiasi dan kebijakan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa frekuensi harapan"
+      ]
+     ],
+     [
+      "kajian kasus tabel silang kepuasan layanan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan regresi untuk respon biner",
+      [
+       "hasil dua kategori",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun model peluang",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "hubungan peluang dan logaritma odds",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "bentuk model logistik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model peluang"
+      ]
+     ],
+     [
+      "pendugaan koefisien logistik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model peluang",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "tafsiran rasio odds",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "uji keberartian koefisien",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model peluang"
+      ]
+     ],
+     [
+      "menilai kelayakan model logistik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model peluang",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "ramalan peluang dengan model",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "regresi Poisson untuk data cacah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model peluang"
+      ]
+     ],
+     [
+      "model log-linear untuk tabel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model peluang",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "gagasan model linier terumumkan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "kesalahan umum regresi logistik",
+      [
+       "menafsirkan koefisien sebagai perubahan peluang",
+       "mengabaikan kolinearitas",
+       "memakai R-kuadrat biasa",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan odds dan logit",
+      [
+       "soal dua kategori",
+       "soal satu peubah penjelas",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun model peluang",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "latihan tafsiran rasio odds",
+      [
+       "soal sederhana",
+       "soal dua peubah",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "soal cerita model kelulusan siswa",
+      [
+       "membaca data",
+       "menyusun model",
+       "menafsirkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir peluang kejadian",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun model peluang",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "tabel koefisien dan rasio odds",
+      [
+       "kolom peubah",
+       "kolom koefisien",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa kelayakan"
+      ]
+     ],
+     [
+      "kajian kasus model kejadian gagal mesin",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan metode nonparametrik",
+      [
+       "tak bergantung bentuk sebaran",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeringkat data",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "uji tanda",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "uji peringkat bertanda Wilcoxon",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeringkat data"
+      ]
+     ],
+     [
+      "uji Mann-Whitney",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeringkat data",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "uji Kruskal-Wallis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "uji kesesuaian khi-kuadrat pada data peringkat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeringkat data"
+      ]
+     ],
+     [
+      "korelasi peringkat sebagai alat",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeringkat data",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "kapan memilih nonparametrik",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "membandingkan daya dengan uji parametrik",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeringkat data"
+      ]
+     ],
+     [
+      "tafsiran hasil nonparametrik",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeringkat data",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "tabel pilihan uji nonparametrik",
+      [
+       "kolom keadaan data",
+       "kolom uji yang dipakai",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "kesalahan umum nonparametrik",
+      [
+       "memakai uji peringkat untuk data berpasangan salah susun",
+       "mengabaikan peringkat kembar",
+       "menyimpulkan median dari rata-rata",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan dua kelompok",
+      [
+       "soal Wilcoxon",
+       "soal Mann-Whitney",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeringkat data",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "latihan banyak kelompok",
+      [
+       "soal Kruskal-Wallis",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "soal cerita perbandingan dua obat",
+      [
+       "membaca data",
+       "memilih uji",
+       "menghitung",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kekuatan bukti",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeringkat data",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "nonparametrik dan data kecil",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa statistik uji"
+      ]
+     ],
+     [
+      "kajian kasus uji skor kepuasan tiga layanan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan resampling",
+      [
+       "memakai data sendiri berulang kali",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menarik ulang contoh",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "bootstrap untuk rata-rata",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "bootstrap untuk statistik lain",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menarik ulang contoh"
+      ]
+     ],
+     [
+      "sebaran bootstrap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menarik ulang contoh",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "galat baku bootstrap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "selang kepercayaan bootstrap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menarik ulang contoh"
+      ]
+     ],
+     [
+      "uji permutasi dua kelompok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menarik ulang contoh",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "uji permutasi untuk korelasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "jumlah ulangan yang memadai",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menarik ulang contoh"
+      ]
+     ],
+     [
+      "tafsiran hasil resampling",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menarik ulang contoh",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "tabel prosedur resampling",
+      [
+       "kolom prosedur",
+       "kolom langkah singkat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "kesalahan umum resampling",
+      [
+       "menarik contoh dengan cara keliru",
+       "ulangan terlalu sedikit",
+       "memakai bootstrap saat data sangat sedikit",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan bootstrap rata-rata",
+      [
+       "soal data kecil",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menarik ulang contoh",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "latihan uji permutasi",
+      [
+       "soal dua kelompok",
+       "soal korelasi",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "soal cerita selang upah harian",
+      [
+       "membaca data",
+       "membootstrap",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir galat baku",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menarik ulang contoh",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "resampling dan data terbatas",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa sebaran hasil"
+      ]
+     ],
+     [
+      "kajian kasus uji beda dua kelompok kecil",
+      [
+       "membaca data",
+       "menguji",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan inferensi Bayes",
+      [
+       "keyakinan diperbarui dengan data",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "prior dan pemilihannya",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "fungsi kemungkinan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior"
+      ]
+     ],
+     [
+      "posterior",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "prior sekawan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "posterior beta-binomial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior"
+      ]
+     ],
+     [
+      "posterior normal dengan ragam diketahui",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "ringkasan posterior",
+      [
+       "rata-rata dan selang",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "selang kredibel dan bedanya dengan selang kepercayaan",
+      [
+       "contoh pembanding",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior"
+      ]
+     ],
+     [
+      "prediksi Bayes",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "tafsiran hasil Bayes",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "kesalahan umum inferensi Bayes",
+      [
+       "memilih prior demi hasil yang diinginkan",
+       "mencampur selang kredibel dan kepercayaan",
+       "lupa menormalkan posterior",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan posterior proporsi",
+      [
+       "soal prior sederhana",
+       "soal data sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "latihan posterior rata-rata",
+      [
+       "soal ragam diketahui",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "soal cerita pembaruan keyakinan mutu",
+      [
+       "membaca data",
+       "menghitung posterior",
+       "menafsirkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir pengaruh prior",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun prior",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "Bayes dan keputusan bertahap",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa posterior"
+      ]
+     ],
+     [
+      "kajian kasus pembaruan peluang cacat lini",
+      [
+       "membaca data",
+       "menghitung",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "tabel kontingensi dan uji khi-kuadrat untuk kebebasan, ketepatan, serta asosiasi. Regresi respon biner menjadi milik Buku 29, dasar probabilitas tabelnya menjadi milik cabang Probabilitas, data kuantitatif-terus menjadi milik rumpun 05.",
+    "regresi logistik, model log-linear, regresi Poisson, dan pengantar model linier terumumkan. Regresi kuadrat terkecil menjadi milik rumpun 05, teori maksimum likelihood menjadi milik Buku 10, pembelajaran mesin berat menjadi milik cabang Ilmu Komputer.",
+    "metode nonparametrik — uji tanda, Wilcoxon, Mann-Whitney, Kruskal-Wallis — untuk data berperingkat atau berukuran kecil. Asumsi parametrik yang dilonggarkan menjadi milik rumpun 04, teknik pengambilan ulang sampel menjadi milik Buku 31.",
+    "bootstrap dan uji permutasi — ide, prosedur, serta perkiraan galatnya. Teori peluang ulangnya menjadi milik cabang Probabilitas, pemakaian uji parametrik menjadi milik rumpun 04, komputasi perulangannya menjadi milik Buku 36.",
+    "inferensi Bayes tingkat pengantar — prior, fungsi kemungkinan, dan posterior pada kasus sederhana. Teori Bayes serta probabilitas bersyarat sebagai teori menjadi milik cabang Probabilitas, keputusan bayes-rugi tingkat lanjut tidak dibahas di sini."
+   ]
+  }
+ }
+}

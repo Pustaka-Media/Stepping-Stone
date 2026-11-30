@@ -1,0 +1,776 @@
+{
+ "schema_version": 1,
+ "maksud": "tulang bab/subbab khusus per buku",
+ "bidang": "01. MATEMATIKA",
+ "cabang": "Statistika",
+ "rumpun": {
+  "08. Survei, Deret Waktu, Multivariat, dan Komputasi": {
+   "buku": [
+    "Teknik Penarikan Contoh dan Survei",
+    "Analisis Deret Waktu dan Peramalan",
+    "Statistika Multivariat: Pengantar",
+    "Komputasi Statistika: Simulasi, Peragaan, dan Perangkat Bantu"
+   ],
+   "tulang": [
+    [
+     [
+      "gagasan penarikan contoh",
+      [
+       "mengambil sebagian untuk mewakili populasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menyusun kerangka contoh",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "kerangka contoh",
+      [
+       "daftar satuan populasi",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "penarikan acak sederhana",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kerangka contoh"
+      ]
+     ],
+     [
+      "penarikan sistematis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kerangka contoh",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "penarikan berlapis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "penarikan berkelompok",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kerangka contoh"
+      ]
+     ],
+     [
+      "penduga rasio dan regresi pada survei",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kerangka contoh",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "galat penarikan dan galat bukan penarikan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "penanganan nonrespons",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kerangka contoh"
+      ]
+     ],
+     [
+      "menentukan besar contoh survei",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kerangka contoh",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "tabel teknik penarikan",
+      [
+       "kolom teknik",
+       "kolom keadaan pemakaian",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "kesalahan umum survei",
+      [
+       "kerangka contoh tak lengkap",
+       "pertanyaan menggiring",
+       "mengabaikan nonrespons",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan acak sederhana",
+      [
+       "soal populasi kecil",
+       "soal populasi sedang",
+       "soal campuran",
+       "pembahasan",
+       "latihan menyusun kerangka contoh",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "latihan berlapis dan berkelompok",
+      [
+       "soal berlapis",
+       "soal berkelompok",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "soal cerita survei kepuasan warga",
+      [
+       "membaca rancangan",
+       "menghitung penduga",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir galat survei",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menyusun kerangka contoh",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "survei dan mutu kesimpulan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa galat"
+      ]
+     ],
+     [
+      "kajian kasus survei pasar produk",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan deret waktu",
+      [
+       "data berurutan menurut waktu",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan memeriksa pola deret",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "menggambar dan membaca deret",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "pola tren",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pola deret"
+      ]
+     ],
+     [
+      "pola musiman",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pola deret",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "pola siklik dan tak beraturan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "perataan bergerak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pola deret"
+      ]
+     ],
+     [
+      "penghalusan eksponensial",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pola deret",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "mengurai deret",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "model autoregresif sederhana",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pola deret"
+      ]
+     ],
+     [
+      "model rata-rata bergerak",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pola deret",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "pengantar ARIMA",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "kesalahan umum peramalan",
+      [
+       "memakai ramalan jauh di luar jangkauan",
+       "mengabaikan musim",
+       "mengukur ketepatan dengan data latih saja",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan perataan bergerak",
+      [
+       "soal tiga periode",
+       "soal lima periode",
+       "soal campuran",
+       "pembahasan",
+       "latihan memeriksa pola deret",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "latihan penghalusan",
+      [
+       "soal satu parameter",
+       "soal pembanding",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "soal cerita ramalan penjualan bulanan",
+      [
+       "membaca data",
+       "memilih model",
+       "meramal",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir ketepatan ramalan",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan memeriksa pola deret",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "tabel ketepatan ramalan",
+      [
+       "kolom metode",
+       "kolom ukuran galat",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa ramalan"
+      ]
+     ],
+     [
+      "kajian kasus peramalan permintaan listrik",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan data multivariat",
+      [
+       "banyak peubah diukur sekaligus",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menata matriks data",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "matriks data dan matriks ragam",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "membakukan peubah sebelum analisis",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menata matriks data"
+      ]
+     ],
+     [
+      "jarak antarpengamatan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menata matriks data",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "gagasan komponen utama",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "menghitung komponen utama",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menata matriks data"
+      ]
+     ],
+     [
+      "menafsirkan komponen",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menata matriks data",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "gagasan analisis faktor",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "analisis klaster",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menata matriks data"
+      ]
+     ],
+     [
+      "analisis diskriminan",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menata matriks data",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "tabel ringkasan metode multivariat",
+      [
+       "kolom metode",
+       "kolom tujuan",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "kesalahan umum multivariat",
+      [
+       "mereduksi dimensi tanpa membakukan",
+       "menganggap klaster selalu bermakna",
+       "melupakan korelasi antarpeubah",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan jarak dan pembakuan",
+      [
+       "soal dua peubah",
+       "soal tiga peubah",
+       "soal campuran",
+       "pembahasan",
+       "latihan menata matriks data",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "latihan komponen utama",
+      [
+       "soal dua komponen",
+       "soal penafsiran",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "soal cerita pengelompokan sekolah",
+      [
+       "membaca data",
+       "mengelompokkan",
+       "menafsirkan",
+       "menyimpulkan",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir banyak komponen",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menata matriks data",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "multivariat dan penyederhanaan data",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa struktur"
+      ]
+     ],
+     [
+      "kajian kasus pemetaan mutu layanan",
+      [
+       "membaca data",
+       "menganalisis",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ],
+    [
+     [
+      "gagasan komputasi statistika",
+      [
+       "perhitungan berulang untuk menjawab pertanyaan",
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "latihan menjalankan simulasi",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "simulasi untuk memeriksa sebaran sampel",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "simulasi untuk memeriksa pengaruh ukuran contoh",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menjalankan simulasi"
+      ]
+     ],
+     [
+      "simulasi daya uji",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menjalankan simulasi",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "simulasi untuk memeriksa kesahihan model",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "peragaan teorema batas melalui simulasi",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menjalankan simulasi"
+      ]
+     ],
+     [
+      "peragaan kekeliruan penalaran",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menjalankan simulasi",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "perangkat bantu hitung statistika",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "menata data agar siap diolah",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menjalankan simulasi"
+      ]
+     ],
+     [
+      "memeriksa hasil perangkat bantu",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menjalankan simulasi",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "tabel pekerjaan dan alat bantu",
+      [
+       "kolom pekerjaan",
+       "kolom alat yang sesuai",
+       "contoh pengisian",
+       "memeriksa hasil",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "kesalahan umum komputasi statistika",
+      [
+       "memakai keluaran tanpa memeriksa asumsi",
+       "salah menata data",
+       "menganggap banyak ulangan menyembuhkan data buruk",
+       "cara memperbaiki",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "latihan simulasi sebaran",
+      [
+       "soal rata-rata",
+       "soal proporsi",
+       "soal campuran",
+       "pembahasan",
+       "latihan menjalankan simulasi",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "latihan simulasi daya",
+      [
+       "soal ukuran contoh kecil",
+       "soal ukuran contoh besar",
+       "soal campuran",
+       "pembahasan",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "soal cerita memeriksa hasil hitung",
+      [
+       "membaca keluaran",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "memeriksa",
+       "mencatat hasil"
+      ]
+     ],
+     [
+      "menaksir kebutuhan ulangan simulasi",
+      [
+       "contoh pembanding",
+       "memeriksa kewajaran",
+       "menyimpulkan",
+       "mencatat hasil",
+       "latihan menjalankan simulasi",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "komputasi dan pengajaran statistika",
+      [
+       "contoh kasus",
+       "memeriksa hasil",
+       "menyimpulkan",
+       "mencatat hasil",
+       "memeriksa hasil ulangan"
+      ]
+     ],
+     [
+      "kajian kasus simulasi program bantuan sosial",
+      [
+       "membaca data",
+       "mensimulasikan",
+       "menyimpulkan",
+       "menyusun laporan",
+       "mencatat hasil"
+      ]
+     ]
+    ]
+   ],
+   "batas": [
+    "desain penarikan contoh dan survei — acak sederhana, stratifikasi, klaster, sistematis — beserta estimasi rasio-regresi dan penanganan nonrespons. Teori distribusi penarikan menjadi milik Buku 05–06, peramalan waktu menjadi milik Buku 34.",
+    "analisis deret waktu — tren, musim, model AR-MA-ARIMA — dan peramalan. Teori proses stokastik menjadi milik cabang Probabilitas, valuasi serta instrumen keuangan menjadi milik cabang Matematika Keuangan, regresi berbasis waktu dasar dirujuk ke rumpun 05.",
+    "pengantar multivariat — analisis komponen utama, analisis faktor, klaster, dan diskriminan. Aljabar matriks-eigen sebagai teori menjadi milik cabang Aljabar, pembelajaran mesin dan visualisasi berbasis pemrograman menjadi milik cabang Ilmu Komputer, regresi baku menjadi milik rumpun 05.",
+    "simulasi Monte Carlo, peragaan statistika, dan perangkat bantu hitung setingkat S1. Pemrograman, basis data, dan algoritma menjadi milik cabang Ilmu Komputer, simulasi Monte Carlo untuk model terapan beserta pembangkitan acaknya menjadi milik cabang Matematika Terapan Buku 34, proses stokastik menjadi milik cabang Probabilitas, statistika industri lanjut dirujuk ke Buku 27."
+   ]
+  }
+ }
+}
