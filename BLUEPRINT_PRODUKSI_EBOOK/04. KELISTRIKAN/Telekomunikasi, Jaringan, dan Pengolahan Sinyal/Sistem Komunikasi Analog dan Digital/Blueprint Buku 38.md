@@ -1,6 +1,4065 @@
-<details>
-<summary><h1>Spektrum Tersebar: DSSS, FHSS, dan Processing Gain</h1></summary>
+<h1>Spektrum Tersebar: DSSS, FHSS, dan Processing Gain</h1>
 
-**Batas Cakupan:** DSSS (Direct Sequence Spread Spectrum); FHSS (Frequency Hopping Spread Spectrum); processing gain; aplikasi di GPS; CDMA; dan militer. TIDAK membahas ultra-wideband (belum dialokasikan — kandidat buku baru).
+<h2>Daftar Bab Buku 38</h2>
+
+<p><strong>Batas Cakupan:</strong> DSSS (Direct Sequence Spread Spectrum); FHSS (Frequency Hopping Spread Spectrum); processing gain; aplikasi di GPS; CDMA; dan militer. TIDAK membahas ultra-wideband (belum dialokasikan — kandidat buku baru)</p>
+
+<details>
+<summary><h2>Bab 1: Peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini; Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini; Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian peta dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok hubungan dasar peta pada subbab ini</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung peta pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok kegagalan model peta pada subbab ini</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait peta dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang peta dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai peta dan kedudukan bahasan buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai peta dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok kedudukan bahasan buku ini pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 2: Pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian DSSS (Direct Sequence Spread Spectrum) dan kedudukannya dalam bab ini; Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah; Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum); Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian DSSS (Direct Sequence Spread Spectrum) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian DSSS (Direct Sequence Spread Spectrum) dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum). Ruang subbab berikutnya ("Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Pengertian DSSS (Direct Sequence Spread Spectrum) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok kegagalan model DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum) dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum) dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 3: Model teoretis untuk aplikasi di GPS</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui mekanisme aplikasi di GPS langkah demi langkah; Batas keabsahan dan kegagalan model aplikasi di GPS; Pertanyaan terbuka terkait aplikasi di GPS; Sejarah singkat pemahaman tentang aplikasi di GPS. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan model teoretis untuk aplikasi di GPS sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme aplikasi di GPS langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi di GPS langkah demi langkah dalam model teoretis untuk aplikasi di GPS</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini model teoretis untuk aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Batas keabsahan dan kegagalan model aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam model teoretis untuk aplikasi di GPS</li>
+    <li>Pokok kegagalan model aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi di GPS. Ruang subbab sebelumnya ("Mekanisme aplikasi di GPS langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pertanyaan terbuka terkait aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi di GPS dalam model teoretis untuk aplikasi di GPS</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini model teoretis untuk aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di GPS") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Sejarah singkat pemahaman tentang aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi di GPS dalam model teoretis untuk aplikasi di GPS</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi di GPS. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di GPS") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di GPS dalam model teoretis untuk aplikasi di GPS</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di GPS. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di GPS") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di GPS dalam model teoretis untuk aplikasi di GPS</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini model teoretis untuk aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 4: Salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian FHSS (Frequency Hopping Spread Spectrum) dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum); Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata; Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian FHSS (Frequency Hopping Spread Spectrum) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian FHSS (Frequency Hopping Spread Spectrum) dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Pokok hubungan dasar FHSS (Frequency Hopping Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Pengertian FHSS (Frequency Hopping Spread Spectrum) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum) dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Teknik pengukuran yang terkait dengan FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan FHSS (Frequency Hopping Spread Spectrum) dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 5: Aplikasi di GPS</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui mekanisme aplikasi di GPS langkah demi langkah; Penerapan aplikasi di GPS pada kasus nyata; Batas keabsahan dan kegagalan model aplikasi di GPS; Pertanyaan terbuka terkait aplikasi di GPS. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan aplikasi di GPS sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme aplikasi di GPS langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi di GPS langkah demi langkah dalam aplikasi di GPS</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di GPS. Ruang subbab berikutnya ("Penerapan aplikasi di GPS pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan aplikasi di GPS pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi di GPS pada kasus nyata dalam aplikasi di GPS</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi di GPS. Ruang subbab sebelumnya ("Mekanisme aplikasi di GPS langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam aplikasi di GPS</li>
+    <li>Pokok kegagalan model aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi di GPS. Ruang subbab sebelumnya ("Penerapan aplikasi di GPS pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi di GPS dalam aplikasi di GPS</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi di GPS. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di GPS") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sintesis sementara mengenai aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di GPS dalam aplikasi di GPS</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; dimensi hitung terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi di GPS. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 6: Contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini merupakan satu rangkaian bahasan dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah; Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum); Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum); Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah dalam contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum) dalam contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum) dalam contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam DSSS (Direct Sequence Spread Spectrum) dalam contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; dimensi hitung terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 7: Besaran dan hubungan kunci pada aplikasi di GPS</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui bukti, data, dan contoh pendukung aplikasi di GPS; Salah tafsir yang lazim mengenai aplikasi di GPS; Pertanyaan terbuka terkait aplikasi di GPS; Teknik pengukuran yang terkait dengan aplikasi di GPS. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada aplikasi di GPS sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Bukti, data, dan contoh pendukung aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam besaran dan hubungan kunci pada aplikasi di GPS</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Salah tafsir yang lazim mengenai aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai aplikasi di GPS dalam besaran dan hubungan kunci pada aplikasi di GPS</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada aplikasi di GPS. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di GPS") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Pertanyaan terbuka terkait aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi di GPS dalam besaran dan hubungan kunci pada aplikasi di GPS</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di GPS") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan aplikasi di GPS dalam besaran dan hubungan kunci pada aplikasi di GPS</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di GPS") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di GPS dalam besaran dan hubungan kunci pada aplikasi di GPS</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 8: Pertanyaan terbuka seputar aplikasi di GPS</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi di GPS; Mekanisme aplikasi di GPS langkah demi langkah; Bukti, data, dan contoh pendukung aplikasi di GPS; Batas keabsahan dan kegagalan model aplikasi di GPS. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar aplikasi di GPS sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar aplikasi di GPS</li>
+    <li>Pokok hubungan dasar aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi di GPS. Ruang subbab berikutnya ("Mekanisme aplikasi di GPS langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme aplikasi di GPS langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme aplikasi di GPS langkah demi langkah dalam pertanyaan terbuka seputar aplikasi di GPS</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi di GPS. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di GPS") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam pertanyaan terbuka seputar aplikasi di GPS</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi di GPS. Ruang subbab sebelumnya ("Mekanisme aplikasi di GPS langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam pertanyaan terbuka seputar aplikasi di GPS</li>
+    <li>Pokok kegagalan model aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pertanyaan terbuka seputar aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di GPS") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait aplikasi di GPS dalam pertanyaan terbuka seputar aplikasi di GPS</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pertanyaan terbuka seputar aplikasi di GPS dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di GPS") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam aplikasi di GPS dalam pertanyaan terbuka seputar aplikasi di GPS</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar aplikasi di GPS. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di GPS") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di GPS dalam pertanyaan terbuka seputar aplikasi di GPS</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar aplikasi di GPS. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 9: Parameter penentu dan sensitivitasnya pada dan militer</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian dan militer dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar dan militer; Mekanisme dan militer langkah demi langkah; Penerapan dan militer pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada dan militer sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian dan militer dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian dalam parameter penentu dan sensitivitasnya pada dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada dan militer. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam parameter penentu dan sensitivitasnya pada dan militer</li>
+    <li>Pokok hubungan dasar pada subbab ini</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini parameter penentu dan sensitivitasnya pada dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian dan militer dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme dan militer langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mekanisme dan militer langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme dalam parameter penentu dan sensitivitasnya pada dan militer</li>
+    <li>Pokok militer langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada dan militer. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dan militer") dan subbab berikutnya ("Penerapan dan militer pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penerapan dan militer pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan dalam parameter penentu dan sensitivitasnya pada dan militer</li>
+    <li>Pokok militer pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini parameter penentu dan sensitivitasnya pada dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme dan militer langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait dalam parameter penentu dan sensitivitasnya pada dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini parameter penentu dan sensitivitasnya pada dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan dan militer pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan dalam parameter penentu dan sensitivitasnya pada dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada dan militer. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait dan militer") dan subbab berikutnya ("Sintesis sementara mengenai dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai dalam parameter penentu dan sensitivitasnya pada dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini parameter penentu dan sensitivitasnya pada dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 10: Mekanisme di balik DSSS (Direct Sequence Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian DSSS (Direct Sequence Spread Spectrum) dan kedudukannya dalam bab ini; Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum); Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata; Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan mekanisme di balik DSSS (Direct Sequence Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian DSSS (Direct Sequence Spread Spectrum) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian DSSS (Direct Sequence Spread Spectrum) dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini mekanisme di balik DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Pengertian DSSS (Direct Sequence Spread Spectrum) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok kegagalan model DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum) dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini mekanisme di balik DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum) dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 11: Studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah; Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum); Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum); Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata. Ruang subbab sebelumnya ("Mekanisme DSSS (Direct Sequence Spread Spectrum) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</li>
+    <li>Pokok kegagalan model DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum) dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum) dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum) dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum) dalam studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini studi kasus: DSSS (Direct Sequence Spread Spectrum) pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 12: Pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum); Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah; Bukti, data, dan contoh pendukung FHSS (Frequency Hopping Spread Spectrum); Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Pokok hubungan dasar FHSS (Frequency Hopping Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum)") dan subbab berikutnya ("Bukti, data, dan contoh pendukung FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung FHSS (Frequency Hopping Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah") dan subbab berikutnya ("Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung FHSS (Frequency Hopping Spread Spectrum)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum) dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sejarah singkat pemahaman tentang FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang FHSS (Frequency Hopping Spread Spectrum) dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)") dan subbab berikutnya ("Sintesis sementara mengenai FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai FHSS (Frequency Hopping Spread Spectrum) dalam pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pertanyaan terbuka seputar FHSS (Frequency Hopping Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 13: Parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian FHSS (Frequency Hopping Spread Spectrum) dan kedudukannya dalam bab ini; Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah; Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata; Batas keabsahan dan kegagalan model FHSS (Frequency Hopping Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian FHSS (Frequency Hopping Spread Spectrum) dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian FHSS (Frequency Hopping Spread Spectrum) dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum). Ruang subbab berikutnya ("Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; dimensi hitung terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Pengertian FHSS (Frequency Hopping Spread Spectrum) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Batas keabsahan dan kegagalan model FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Pokok kegagalan model FHSS (Frequency Hopping Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Penerapan FHSS (Frequency Hopping Spread Spectrum) pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam FHSS (Frequency Hopping Spread Spectrum) dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 14: Studi kasus: CDMA pada sistem nyata</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui penerapan CDMA pada kasus nyata; Pertanyaan terbuka terkait CDMA; Sejarah singkat pemahaman tentang CDMA; Teknik pengukuran yang terkait dengan CDMA. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: CDMA pada sistem nyata sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Penerapan CDMA pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan CDMA pada kasus nyata dalam studi kasus: CDMA pada sistem nyata</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: CDMA pada sistem nyata. Ruang subbab berikutnya ("Pertanyaan terbuka terkait CDMA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Pertanyaan terbuka terkait CDMA</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait CDMA dalam studi kasus: CDMA pada sistem nyata</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: CDMA pada sistem nyata. Ruang subbab sebelumnya ("Penerapan CDMA pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang CDMA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Sejarah singkat pemahaman tentang CDMA</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang CDMA dalam studi kasus: CDMA pada sistem nyata</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: CDMA pada sistem nyata. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait CDMA") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan CDMA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Teknik pengukuran yang terkait dengan CDMA</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok teknik pengukuran yang terkait dengan CDMA dalam studi kasus: CDMA pada sistem nyata</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini studi kasus: CDMA pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang CDMA") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam CDMA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam CDMA</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam CDMA dalam studi kasus: CDMA pada sistem nyata</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: CDMA pada sistem nyata. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan CDMA") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 15: Besaran dan hubungan kunci pada dan militer</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui bukti, data, dan contoh pendukung dan militer; Penerapan dan militer pada kasus nyata; Salah tafsir yang lazim mengenai dan militer; Pertanyaan terbuka terkait dan militer. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan besaran dan hubungan kunci pada dan militer sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Bukti, data, dan contoh pendukung dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam besaran dan hubungan kunci pada dan militer</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada dan militer. Ruang subbab berikutnya ("Penerapan dan militer pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Penerapan dan militer pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan dalam besaran dan hubungan kunci pada dan militer</li>
+    <li>Pokok militer pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada dan militer. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dan militer") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Salah tafsir yang lazim mengenai dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai dalam besaran dan hubungan kunci pada dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada dan militer. Ruang subbab sebelumnya ("Penerapan dan militer pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait dalam besaran dan hubungan kunci pada dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini besaran dan hubungan kunci pada dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai dan militer") dan subbab berikutnya ("Sintesis sementara mengenai dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sintesis sementara mengenai dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai dalam besaran dan hubungan kunci pada dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada dan militer. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 16: Contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum); Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah; Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum); Pertanyaan terbuka terkait FHSS (Frequency Hopping Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Pokok hubungan dasar FHSS (Frequency Hopping Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar FHSS (Frequency Hopping Spread Spectrum)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum) dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme FHSS (Frequency Hopping Spread Spectrum) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Pertanyaan terbuka terkait FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pertanyaan terbuka terkait FHSS (Frequency Hopping Spread Spectrum) dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai FHSS (Frequency Hopping Spread Spectrum)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Perbandingan dengan pendekatan lain dalam FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam FHSS (Frequency Hopping Spread Spectrum) dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait FHSS (Frequency Hopping Spread Spectrum)") dan subbab berikutnya ("Sintesis sementara mengenai FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai FHSS (Frequency Hopping Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai FHSS (Frequency Hopping Spread Spectrum) dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum)</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan FHSS (Frequency Hopping Spread Spectrum). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam FHSS (Frequency Hopping Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 17: Perbandingan pendekatan dalam memahami dan militer</h2></summary>
+
+<p><em>Konteks bab:</em> Bab ini berada dalam buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian dan militer dan kedudukannya dalam bab ini; Besaran penentu dan hubungan dasar dan militer; Mekanisme dan militer langkah demi langkah; Bukti, data, dan contoh pendukung dan militer. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan perbandingan pendekatan dalam memahami dan militer sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian dan militer dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian dalam perbandingan pendekatan dalam memahami dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Besaran penentu dan hubungan dasar dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam perbandingan pendekatan dalam memahami dan militer</li>
+    <li>Pokok hubungan dasar pada subbab ini</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: pengertian dan kedudukan pokok ini dalam babnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami dan militer. Ruang subbab sebelumnya ("Pengertian dan militer dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme dan militer langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Mekanisme dan militer langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme dalam perbandingan pendekatan dalam memahami dan militer</li>
+    <li>Pokok militer langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami dan militer. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar dan militer") dan subbab berikutnya ("Bukti, data, dan contoh pendukung dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Bukti, data, dan contoh pendukung dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam perbandingan pendekatan dalam memahami dan militer</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme dan militer langkah demi langkah") dan subbab berikutnya ("Penerapan dan militer pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Penerapan dan militer pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan dalam perbandingan pendekatan dalam memahami dan militer</li>
+    <li>Pokok militer pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung dan militer") dan subbab berikutnya ("Salah tafsir yang lazim mengenai dan militer") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Salah tafsir yang lazim mengenai dan militer</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai dalam perbandingan pendekatan dalam memahami dan militer</li>
+    <li>Pokok militer pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini perbandingan pendekatan dalam memahami dan militer dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan dan militer pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 18: Studi kasus: aplikasi di GPS pada sistem nyata</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui besaran penentu dan hubungan dasar aplikasi di GPS; Bukti, data, dan contoh pendukung aplikasi di GPS; Penerapan aplikasi di GPS pada kasus nyata; Salah tafsir yang lazim mengenai aplikasi di GPS. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan studi kasus: aplikasi di GPS pada sistem nyata sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam studi kasus: aplikasi di GPS pada sistem nyata</li>
+    <li>Pokok hubungan dasar aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: besaran penentu hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini studi kasus: aplikasi di GPS pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam studi kasus: aplikasi di GPS pada sistem nyata</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung aplikasi di GPS pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi di GPS pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di GPS") dan subbab berikutnya ("Penerapan aplikasi di GPS pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan aplikasi di GPS pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan aplikasi di GPS pada kasus nyata dalam studi kasus: aplikasi di GPS pada sistem nyata</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini studi kasus: aplikasi di GPS pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di GPS") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai aplikasi di GPS dalam studi kasus: aplikasi di GPS pada sistem nyata</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini studi kasus: aplikasi di GPS pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi di GPS pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang aplikasi di GPS dalam studi kasus: aplikasi di GPS pada sistem nyata</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi di GPS pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di GPS") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sintesis sementara mengenai aplikasi di GPS</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai aplikasi di GPS dalam studi kasus: aplikasi di GPS pada sistem nyata</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: aplikasi di GPS pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di GPS") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 19: Pendalaman: DSSS (Direct Sequence Spread Spectrum)</h2></summary>
+
+<p><em>Konteks bab:</em> Di dalam susunan buku, bab ini termasuk kelompok bahasan buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui besaran penentu dan hubungan dasar DSSS (Direct Sequence Spread Spectrum); Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum); Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata; Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum). Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan pendalaman: DSSS (Direct Sequence Spread Spectrum) sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Besaran penentu dan hubungan dasar DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok besaran penentu dalam pendalaman: DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok hubungan dasar DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: BER memburuk saat derau mendekati sinyal; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini pendalaman: DSSS (Direct Sequence Spread Spectrum) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam pendalaman: DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung DSSS (Direct Sequence Spread Spectrum) pada subbab ini</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; dimensi hitung terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata dalam pendalaman: DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: indeks modulasi mengatur bandwidth FM; kerangka kerja terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: cara memeriksa kebenaran hasil pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum) dalam pendalaman: DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Penerapan DSSS (Direct Sequence Spread Spectrum) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Sejarah singkat pemahaman tentang DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang DSSS (Direct Sequence Spread Spectrum) dalam pendalaman: DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; dimensi hitung terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Perbandingan dengan pendekatan lain dalam DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok perbandingan dengan pendekatan lain dalam DSSS (Direct Sequence Spread Spectrum) dalam pendalaman: DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang DSSS (Direct Sequence Spread Spectrum)") dan subbab berikutnya ("Sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum)</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai DSSS (Direct Sequence Spread Spectrum) dalam pendalaman: DSSS (Direct Sequence Spread Spectrum)</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); dimensi hitung terkait: ASK, FSK, PSK, QAM adalah modulasi digital dasar</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: DSSS (Direct Sequence Spread Spectrum). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam DSSS (Direct Sequence Spread Spectrum)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+</details>
+
+<details>
+<summary><h2>Bab 20: Sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</h2></summary>
+
+<p><em>Konteks bab:</em> Ruang lingkup bab ini adalah bagian dari buku "Spektrum Tersebar: DSSS, FHSS, dan Processing Gain" (Bidang Kelistrikan, cabang Telekomunikasi, Jaringan, dan Pengolahan Sinyal, kelompok Sistem Komunikasi Analog dan Digital). Isi bab bergerak melalui pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini; Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah; Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini; Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata. Uraian lengkapnya mengikuti Batas Cakupan buku yang tertulis pada awal berkas, dengan sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain sebagai benang merah bahasannya.</p>
+
+  <details>
+  <summary><h3>A. Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok pengertian sintesis dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Pokok kedudukannya dalam bab ini pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: BER memburuk saat derau mendekati sinyal</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab berikutnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>B. Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok mekanisme sintesis dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok pertanyaan terbuka buku ini langkah demi langkah pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; dimensi hitung terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: bagian pembentuknya beserta hubungan antarunsur</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>C. Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok bukti dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok data pada subbab ini</li>
+    <li>Pokok dan contoh pendukung sintesis pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: kapasitas Shannon C = B log2(1 + SNR)</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>D. Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok penerapan sintesis dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok pertanyaan terbuka buku ini pada kasus nyata pada subbab ini</li>
+    <li>Kerangka: baud menghitung simbol; bit rate menghitung bit; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: butir yang diteruskan dari pokok ini ke subbab berikutnya</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>E. Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok batas keabsahan dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok kegagalan model sintesis pada subbab ini</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: PSK lebih kebal derau daripada ASK; kerangka kerja terkait: indeks modulasi mengatur bandwidth FM</li>
+    <li>Fokus bahasan: penerapannya pada contoh dalam bab yang sama</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan sintesis dan pertanyaan terbuka buku ini pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>F. Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sejarah singkat pemahaman tentang sintesis dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: kapasitas Shannon C = B log2(1 + SNR); kerangka kerja terkait: baud menghitung simbol; bit rate menghitung bit</li>
+    <li>Fokus bahasan: batas penggunaannya di luar konteks bab ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Di sini sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
+
+  <details>
+  <summary><h3>G. Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini</h3></summary>
+
+  <p><strong>Brief:</strong></p>
+
+  <h4>Tujuan</h4>
+  <p></p>
+
+  <h4>Poin bahasan</h4>
+  <ul>
+    <li>Pokok sintesis sementara mengenai sintesis dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain</li>
+    <li>Pokok pertanyaan terbuka buku ini pada subbab ini</li>
+    <li>Kerangka: ASK, FSK, PSK, QAM adalah modulasi digital dasar; kerangka kerja terkait: PSK lebih kebal derau daripada ASK</li>
+    <li>Fokus bahasan: kesalahan tafsir yang paling sering muncul pada pokok ini</li>
+  </ul>
+
+  <h4>Definisi &amp; notasi</h4>
+  <p></p>
+
+  <h4>Rumus &amp; prosedur</h4>
+  <p></p>
+
+  <h4>Contoh &amp; latihan</h4>
+  <p></p>
+
+  <h4>Batas Cakupan</h4>
+  <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: spektrum Tersebar: DSSS, FHSS, dan Processing Gain. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
+
+  <h4>Keterkaitan</h4>
+  <p></p>
+
+  </details>
 
 </details>
