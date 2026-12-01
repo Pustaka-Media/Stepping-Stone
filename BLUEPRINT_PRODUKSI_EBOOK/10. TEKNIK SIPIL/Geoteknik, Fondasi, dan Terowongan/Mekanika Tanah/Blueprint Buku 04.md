@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai peta dan kedudukan bahasan buku ini sebagai bagian utuh dari kompresibilitas Tanah: Konsolidasi hingga Oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada peta dan kedudukan bahasan buku ini dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -27,19 +27,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Mekanika Tanah — tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kompresibilitas Tanah: Konsolidasi hingga Oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan peta dan kedudukan bahasan buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan uji triaksial memberi parameter kohesi dan sudut geser. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi kompresibilitas Tanah: Konsolidasi hingga Oedometri diambil kasus yang memuat peta dan kedudukan bahasan buku ini, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -49,7 +49,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian kompresibilitas Tanah: Konsolidasi hingga Oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada peta dan kedudukan bahasan buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -61,19 +61,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud peta dan kedudukan bahasan buku ini dalam buku ini mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan peta dan kedudukan bahasan buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan Proctor 1933 meletakkan dasar pemadatan tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi kompresibilitas Tanah: Konsolidasi hingga Oedometri diambil kasus yang memuat peta dan kedudukan bahasan buku ini, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ruang subbab sebelumnya ("Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian peta dan kedudukan bahasan buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan kompresibilitas Tanah: Konsolidasi hingga Oedometri dengan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam kompresibilitas Tanah: Konsolidasi hingga Oedometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -83,7 +86,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai peta dan kedudukan bahasan buku ini sebagai bagian utuh dari kompresibilitas Tanah: Konsolidasi hingga Oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada peta dan kedudukan bahasan buku ini dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -94,19 +97,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud peta dan kedudukan bahasan buku ini dalam buku ini mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dan kedudukan bahasan buku ini dari awal sampai akhir: rumusan soal, penerapan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -116,7 +122,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian kompresibilitas Tanah: Konsolidasi hingga Oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada peta dan kedudukan bahasan buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -127,19 +133,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Mekanika Tanah — Proctor 1933 meletakkan dasar pemadatan tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kompresibilitas Tanah: Konsolidasi hingga Oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: Proctor 1933 meletakkan dasar pemadatan tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dan kedudukan bahasan buku ini dari awal sampai akhir: rumusan soal, penerapan pakem Proctor 1933 meletakkan dasar pemadatan tanah pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada peta dan kedudukan bahasan buku ini karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -149,7 +158,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian kompresibilitas Tanah: Konsolidasi hingga Oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada peta dan kedudukan bahasan buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -160,19 +169,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Mekanika Tanah — pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kompresibilitas Tanah: Konsolidasi hingga Oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada peta dan kedudukan bahasan buku ini dinyatakan mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh peta dan kedudukan bahasan buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks kompresibilitas Tanah: Konsolidasi hingga Oedometri dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada peta dan kedudukan bahasan buku ini telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: kompresibilitas Tanah: Konsolidasi hingga Oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan peta dan kedudukan bahasan buku ini pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -182,7 +191,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai peta dan kedudukan bahasan buku ini sebagai bagian utuh dari kompresibilitas Tanah: Konsolidasi hingga Oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada peta dan kedudukan bahasan buku ini dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -193,19 +202,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Mekanika Tanah — butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam kompresibilitas Tanah: Konsolidasi hingga Oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada peta dan kedudukan bahasan buku ini dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh peta dan kedudukan bahasan buku ini yang dibangun di atas pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas, dengan angka dan keadaan yang dekat ke persoalan nyata pada kompresibilitas Tanah: Konsolidasi hingga Oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan kompresibilitas Tanah: Konsolidasi hingga Oedometri dengan pakem butir lempung halus kurang dari 0,002 milimeter; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -215,7 +224,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai peta dan kedudukan bahasan buku ini sebagai bagian utuh dari kompresibilitas Tanah: Konsolidasi hingga Oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada peta dan kedudukan bahasan buku ini dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -226,19 +235,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud peta dan kedudukan bahasan buku ini dalam buku ini mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan peta dan kedudukan bahasan buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan pemadatan menaikkan kuat geser, menurunkan permeabilitas. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh peta dan kedudukan bahasan buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks kompresibilitas Tanah: Konsolidasi hingga Oedometri dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada peta dan kedudukan bahasan buku ini telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, penguasaan peta dan kedudukan bahasan buku ini menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada kompresibilitas Tanah: Konsolidasi hingga Oedometri. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan kompresibilitas Tanah: Konsolidasi hingga Oedometri dengan pakem uji triaksial memberi parameter kohesi dan sudut geser; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -255,7 +264,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara tepat dalam rangkaian Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -267,19 +276,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini sebagaimana dirumuskan pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -289,7 +298,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah yang dapat dipertanggungjawabkan di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setiap klaim tentang mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -301,19 +310,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah, dibaca persis dalam pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah bertumpu pada pakem kelompok ini: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap pengertian dan kedudukan pokok ini dalam babnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah yang dibangun di atas pakem Proctor 1933 meletakkan dasar pemadatan tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -323,7 +335,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dapat dipertanggungjawabkan di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setiap klaim tentang bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -335,19 +347,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, dibaca persis dalam pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan uji triaksial memberi parameter kohesi dan sudut geser. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem butir lempung halus kurang dari 0,002 milimeter pada bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -357,7 +369,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata sebagai bagian utuh dari Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -369,19 +381,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata dipahami mengikuti pakem kelompok Mekanika Tanah — uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan butir lempung halus kurang dari 0,002 milimeter. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata yang dibangun di atas pakem butir lempung halus kurang dari 0,002 milimeter, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji triaksial memberi parameter kohesi dan sudut geser, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -391,7 +406,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai bagian utuh dari Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -403,19 +418,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dipahami mengikuti pakem kelompok Mekanika Tanah — tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diringkas oleh pakem kelompok berikut: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -425,7 +443,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dapat dipertanggungjawabkan di dalam Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setiap klaim tentang perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -437,19 +455,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dalam buku ini mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem Proctor 1933 meletakkan dasar pemadatan tanah pada perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Batas keabsahan uraian tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -466,7 +484,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah secara tepat dalam rangkaian Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -476,19 +494,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah dalam buku ini mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah diringkas oleh pakem kelompok berikut: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah meletakkan bekal bagi seluruh rangkaian Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -498,7 +519,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr sebagai bagian utuh dari Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -510,19 +531,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr dipahami mengikuti pakem kelompok Mekanika Tanah — butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr diringkas oleh pakem kelompok berikut: butir lempung halus kurang dari 0,002 milimeter. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem Proctor 1933 meletakkan dasar pemadatan tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah") dan subbab berikutnya ("Penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -532,7 +553,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata dengan kata-kata sendiri serta menerapkannya pada rangkaian Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -542,19 +563,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata, dibaca persis dalam pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata diringkas oleh pakem kelompok berikut: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr diambil kasus yang memuat penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata, lalu penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -564,7 +588,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr dengan kata-kata sendiri serta menerapkannya pada rangkaian Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -574,19 +598,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr diambil kasus yang memuat pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr, lalu pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr dikerjakan mengikuti pakem Proctor 1933 meletakkan dasar pemadatan tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan indeks Cc hingga Cv hingga Cr pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -596,7 +620,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr sebagai bagian utuh dari Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -606,19 +630,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Sintesis sementara mengenai indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -628,7 +652,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr secara tepat dalam rangkaian Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai indeks Cc hingga Cv hingga Cr dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -638,19 +662,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis sementara mengenai indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan USCS dan AASHTO adalah dua sistem klasifikasi tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh sintesis sementara mengenai indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Batas keabsahan uraian tentang indeks Cc hingga Cv hingga Cr. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -667,7 +691,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai besaran penentu dan hubungan dasar konsolidasi (oedometri sebagai bagian utuh dari Studi kasus: konsolidasi (oedometri pada sistem nyata, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada besaran penentu dan hubungan dasar konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -678,19 +702,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti besaran penentu dan hubungan dasar konsolidasi (oedometri sebagaimana dirumuskan pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Studi kasus: konsolidasi (oedometri pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur besaran penentu dan hubungan dasar konsolidasi (oedometri diringkas oleh pakem kelompok berikut: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Studi kasus: konsolidasi (oedometri pada sistem nyata diambil kasus yang memuat besaran penentu dan hubungan dasar konsolidasi (oedometri, lalu besaran penentu dan hubungan dasar konsolidasi (oedometri dikerjakan mengikuti pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: konsolidasi (oedometri pada sistem nyata. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar konsolidasi (oedometri meletakkan bekal bagi seluruh rangkaian Studi kasus: konsolidasi (oedometri pada sistem nyata. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada besaran penentu dan hubungan dasar konsolidasi (oedometri karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -700,7 +727,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung konsolidasi (oedometri sebagai bagian utuh dari Studi kasus: konsolidasi (oedometri pada sistem nyata, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -712,19 +739,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah bukti, data, dan contoh pendukung konsolidasi (oedometri, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: konsolidasi (oedometri pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada bukti, data, dan contoh pendukung konsolidasi (oedometri bertumpu pada pakem kelompok ini: butir lempung halus kurang dari 0,002 milimeter. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap pengertian dan kedudukan pokok ini dalam babnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung konsolidasi (oedometri yang dibangun di atas pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Studi kasus: konsolidasi (oedometri pada sistem nyata. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: konsolidasi (oedometri pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konsolidasi (oedometri") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -734,7 +761,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai salah tafsir yang lazim mengenai konsolidasi (oedometri sebagai bagian utuh dari Studi kasus: konsolidasi (oedometri pada sistem nyata, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada salah tafsir yang lazim mengenai konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -744,19 +771,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai konsolidasi (oedometri dipahami mengikuti pakem kelompok Mekanika Tanah — tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: konsolidasi (oedometri pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada salah tafsir yang lazim mengenai konsolidasi (oedometri dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai konsolidasi (oedometri yang dibangun di atas pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas, dengan angka dan keadaan yang dekat ke persoalan nyata pada Studi kasus: konsolidasi (oedometri pada sistem nyata. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: konsolidasi (oedometri pada sistem nyata. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -766,7 +793,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai sejarah singkat pemahaman tentang konsolidasi (oedometri sebagai bagian utuh dari Studi kasus: konsolidasi (oedometri pada sistem nyata, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sejarah singkat pemahaman tentang konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -776,19 +803,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud sejarah singkat pemahaman tentang konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan sejarah singkat pemahaman tentang konsolidasi (oedometri sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan USCS dan AASHTO adalah dua sistem klasifikasi tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sejarah singkat pemahaman tentang konsolidasi (oedometri dari awal sampai akhir: rumusan soal, penerapan pakem butir lempung halus kurang dari 0,002 milimeter pada sejarah singkat pemahaman tentang konsolidasi (oedometri, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: konsolidasi (oedometri pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai konsolidasi (oedometri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -798,7 +825,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian teknik pengukuran yang terkait dengan konsolidasi (oedometri yang dapat dipertanggungjawabkan di dalam Studi kasus: konsolidasi (oedometri pada sistem nyata. Setiap klaim tentang teknik pengukuran yang terkait dengan konsolidasi (oedometri harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada teknik pengukuran yang terkait dengan konsolidasi (oedometri diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -808,19 +835,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: teknik pengukuran yang terkait dengan konsolidasi (oedometri dipahami mengikuti pakem kelompok Mekanika Tanah — pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: konsolidasi (oedometri pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada teknik pengukuran yang terkait dengan konsolidasi (oedometri bertumpu pada pakem kelompok ini: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknik pengukuran yang terkait dengan konsolidasi (oedometri dari awal sampai akhir: rumusan soal, penerapan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas pada teknik pengukuran yang terkait dengan konsolidasi (oedometri, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: konsolidasi (oedometri pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan konsolidasi (oedometri menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Studi kasus: konsolidasi (oedometri pada sistem nyata. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Studi kasus: konsolidasi (oedometri pada sistem nyata dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada teknik pengukuran yang terkait dengan konsolidasi (oedometri ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -837,7 +867,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini yang dapat dipertanggungjawabkan di dalam Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Setiap klaim tentang pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -848,19 +878,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Perbandingan pendekatan dalam memahami konsolidasi (oedometri diambil kasus yang memuat pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini, lalu pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami konsolidasi (oedometri dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -870,7 +900,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar konsolidasi (oedometri secara tepat dalam rangkaian Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -881,19 +911,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud besaran penentu dan hubungan dasar konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada besaran penentu dan hubungan dasar konsolidasi (oedometri dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Perbandingan pendekatan dalam memahami konsolidasi (oedometri diambil kasus yang memuat besaran penentu dan hubungan dasar konsolidasi (oedometri, lalu besaran penentu dan hubungan dasar konsolidasi (oedometri dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami konsolidasi (oedometri dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada besaran penentu dan hubungan dasar konsolidasi (oedometri, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -903,7 +936,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian bukti, data, dan contoh pendukung konsolidasi (oedometri yang dapat dipertanggungjawabkan di dalam Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Setiap klaim tentang bukti, data, dan contoh pendukung konsolidasi (oedometri harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada bukti, data, dan contoh pendukung konsolidasi (oedometri diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -915,19 +948,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud bukti, data, dan contoh pendukung konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada bukti, data, dan contoh pendukung konsolidasi (oedometri bertumpu pada pakem kelompok ini: butir lempung halus kurang dari 0,002 milimeter. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Perbandingan pendekatan dalam memahami konsolidasi (oedometri diambil kasus yang memuat bukti, data, dan contoh pendukung konsolidasi (oedometri, lalu bukti, data, dan contoh pendukung konsolidasi (oedometri dikerjakan mengikuti pakem butir lempung halus kurang dari 0,002 milimeter sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konsolidasi (oedometri") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami konsolidasi (oedometri dengan pakem butir lempung halus kurang dari 0,002 milimeter; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -937,7 +970,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas keabsahan dan kegagalan model konsolidasi (oedometri secara tepat dalam rangkaian Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada batas keabsahan dan kegagalan model konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -948,19 +981,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas keabsahan dan kegagalan model konsolidasi (oedometri, dibaca persis dalam pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada batas keabsahan dan kegagalan model konsolidasi (oedometri bertumpu pada pakem kelompok ini: uji triaksial memberi parameter kohesi dan sudut geser. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh batas keabsahan dan kegagalan model konsolidasi (oedometri secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami konsolidasi (oedometri dengan bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada batas keabsahan dan kegagalan model konsolidasi (oedometri telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami konsolidasi (oedometri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") dan subbab berikutnya ("Pertanyaan terbuka terkait konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami konsolidasi (oedometri dengan pakem uji triaksial memberi parameter kohesi dan sudut geser; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada batas keabsahan dan kegagalan model konsolidasi (oedometri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji triaksial memberi parameter kohesi dan sudut geser, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -970,7 +1006,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian pertanyaan terbuka terkait konsolidasi (oedometri yang dapat dipertanggungjawabkan di dalam Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Setiap klaim tentang pertanyaan terbuka terkait konsolidasi (oedometri harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada pertanyaan terbuka terkait konsolidasi (oedometri diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -980,19 +1016,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait konsolidasi (oedometri sebagaimana dirumuskan pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Perbandingan pendekatan dalam memahami konsolidasi (oedometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada pertanyaan terbuka terkait konsolidasi (oedometri dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait konsolidasi (oedometri yang dibangun di atas pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1002,7 +1038,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai teknik pengukuran yang terkait dengan konsolidasi (oedometri sebagai bagian utuh dari Perbandingan pendekatan dalam memahami konsolidasi (oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada teknik pengukuran yang terkait dengan konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1012,19 +1048,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti teknik pengukuran yang terkait dengan konsolidasi (oedometri sebagaimana dirumuskan pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Perbandingan pendekatan dalam memahami konsolidasi (oedometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan konsolidasi (oedometri sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan pemadatan menaikkan kuat geser, menurunkan permeabilitas. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan konsolidasi (oedometri secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami konsolidasi (oedometri dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan konsolidasi (oedometri telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami konsolidasi (oedometri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan konsolidasi (oedometri menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Perbandingan pendekatan dalam memahami konsolidasi (oedometri. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada teknik pengukuran yang terkait dengan konsolidasi (oedometri ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -1041,7 +1080,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mekanisme konsolidasi (oedometri langkah demi langkah secara tepat dalam rangkaian Besaran dan hubungan kunci pada konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada mekanisme konsolidasi (oedometri langkah demi langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1051,19 +1090,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud mekanisme konsolidasi (oedometri langkah demi langkah dalam buku ini mengikuti pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan mekanisme konsolidasi (oedometri langkah demi langkah sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan butir lempung halus kurang dari 0,002 milimeter. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh mekanisme konsolidasi (oedometri langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Besaran dan hubungan kunci pada konsolidasi (oedometri dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme konsolidasi (oedometri langkah demi langkah telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme konsolidasi (oedometri langkah demi langkah meletakkan bekal bagi seluruh rangkaian Besaran dan hubungan kunci pada konsolidasi (oedometri. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Besaran dan hubungan kunci pada konsolidasi (oedometri dengan pakem uji triaksial memberi parameter kohesi dan sudut geser; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme konsolidasi (oedometri langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Besaran dan hubungan kunci pada konsolidasi (oedometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji triaksial memberi parameter kohesi dan sudut geser, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -1073,7 +1115,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung konsolidasi (oedometri sebagai bagian utuh dari Besaran dan hubungan kunci pada konsolidasi (oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1085,19 +1127,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah bukti, data, dan contoh pendukung konsolidasi (oedometri, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada bukti, data, dan contoh pendukung konsolidasi (oedometri bertumpu pada pakem kelompok ini: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung konsolidasi (oedometri yang dibangun di atas pakem butir lempung halus kurang dari 0,002 milimeter, dengan angka dan keadaan yang dekat ke persoalan nyata pada Besaran dan hubungan kunci pada konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada konsolidasi (oedometri. Ruang subbab sebelumnya ("Mekanisme konsolidasi (oedometri langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konsolidasi (oedometri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1107,7 +1149,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas keabsahan dan kegagalan model konsolidasi (oedometri secara tepat dalam rangkaian Besaran dan hubungan kunci pada konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada batas keabsahan dan kegagalan model konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1118,19 +1160,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud batas keabsahan dan kegagalan model konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan batas keabsahan dan kegagalan model konsolidasi (oedometri sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan uji triaksial memberi parameter kohesi dan sudut geser. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh batas keabsahan dan kegagalan model konsolidasi (oedometri yang dibangun di atas pakem uji triaksial memberi parameter kohesi dan sudut geser, dengan angka dan keadaan yang dekat ke persoalan nyata pada Besaran dan hubungan kunci pada konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada konsolidasi (oedometri. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") dan subbab berikutnya ("Pertanyaan terbuka terkait konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Besaran dan hubungan kunci pada konsolidasi (oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem uji triaksial memberi parameter kohesi dan sudut geser sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada batas keabsahan dan kegagalan model konsolidasi (oedometri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Besaran dan hubungan kunci pada konsolidasi (oedometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -1140,7 +1185,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertanyaan terbuka terkait konsolidasi (oedometri secara tepat dalam rangkaian Besaran dan hubungan kunci pada konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pertanyaan terbuka terkait konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1150,19 +1195,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait konsolidasi (oedometri sebagaimana dirumuskan pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Besaran dan hubungan kunci pada konsolidasi (oedometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pertanyaan terbuka terkait konsolidasi (oedometri diringkas oleh pakem kelompok berikut: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait konsolidasi (oedometri yang dibangun di atas pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dengan angka dan keadaan yang dekat ke persoalan nyata pada Besaran dan hubungan kunci pada konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada konsolidasi (oedometri. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1172,7 +1217,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian teknik pengukuran yang terkait dengan konsolidasi (oedometri yang dapat dipertanggungjawabkan di dalam Besaran dan hubungan kunci pada konsolidasi (oedometri. Setiap klaim tentang teknik pengukuran yang terkait dengan konsolidasi (oedometri harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada teknik pengukuran yang terkait dengan konsolidasi (oedometri diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1182,19 +1227,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: teknik pengukuran yang terkait dengan konsolidasi (oedometri dipahami mengikuti pakem kelompok Mekanika Tanah — Proctor 1933 meletakkan dasar pemadatan tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada teknik pengukuran yang terkait dengan konsolidasi (oedometri bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap pengertian dan kedudukan pokok ini dalam babnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus teknik pengukuran yang terkait dengan konsolidasi (oedometri dari awal sampai akhir: rumusan soal, penerapan pakem Proctor 1933 meletakkan dasar pemadatan tanah pada teknik pengukuran yang terkait dengan konsolidasi (oedometri, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konsolidasi (oedometri") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Besaran dan hubungan kunci pada konsolidasi (oedometri dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada teknik pengukuran yang terkait dengan konsolidasi (oedometri ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -1204,7 +1252,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai perbandingan dengan pendekatan lain dalam konsolidasi (oedometri sebagai bagian utuh dari Besaran dan hubungan kunci pada konsolidasi (oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada perbandingan dengan pendekatan lain dalam konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1214,19 +1262,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah perbandingan dengan pendekatan lain dalam konsolidasi (oedometri, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Besaran dan hubungan kunci pada konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur perbandingan dengan pendekatan lain dalam konsolidasi (oedometri diringkas oleh pakem kelompok berikut: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh perbandingan dengan pendekatan lain dalam konsolidasi (oedometri yang dibangun di atas pakem butir lempung halus kurang dari 0,002 milimeter, dengan angka dan keadaan yang dekat ke persoalan nyata pada Besaran dan hubungan kunci pada konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam konsolidasi (oedometri menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Besaran dan hubungan kunci pada konsolidasi (oedometri. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Besaran dan hubungan kunci pada konsolidasi (oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -1243,7 +1291,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara tepat dalam rangkaian Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1255,19 +1303,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini sebagaimana dirumuskan pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1277,7 +1325,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1289,19 +1337,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dipahami mengikuti pakem kelompok Mekanika Tanah — pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diringkas oleh pakem kelompok berikut: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dengan angka dan keadaan yang dekat ke persoalan nyata pada Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -1311,7 +1362,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah sebagai bagian utuh dari Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1323,19 +1374,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah, dibaca persis dalam pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah bertumpu pada pakem kelompok ini: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap cara memeriksa kebenaran hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diambil kasus yang memuat mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah, lalu mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem uji triaksial memberi parameter kohesi dan sudut geser sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -1345,7 +1399,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai bagian utuh dari Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1357,19 +1411,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagaimana dirumuskan pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dinyatakan mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem uji triaksial memberi parameter kohesi dan sudut geser, dengan angka dan keadaan yang dekat ke persoalan nyata pada Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1379,7 +1433,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1391,19 +1445,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dinyatakan mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem Proctor 1933 meletakkan dasar pemadatan tanah pada sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Model teoretis untuk aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -1420,7 +1474,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan mekanisme konsolidasi (oedometri langkah demi langkah secara tepat dalam rangkaian Pendalaman: konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada mekanisme konsolidasi (oedometri langkah demi langkah dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1430,19 +1484,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud mekanisme konsolidasi (oedometri langkah demi langkah dalam buku ini mengikuti pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan mekanisme konsolidasi (oedometri langkah demi langkah sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh mekanisme konsolidasi (oedometri langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Pendalaman: konsolidasi (oedometri dengan bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme konsolidasi (oedometri langkah demi langkah telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konsolidasi (oedometri. Ruang subbab berikutnya ("Penerapan konsolidasi (oedometri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme konsolidasi (oedometri langkah demi langkah meletakkan bekal bagi seluruh rangkaian Pendalaman: konsolidasi (oedometri. Ke depan, hasilnya diteruskan ke "Penerapan konsolidasi (oedometri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Pendalaman: konsolidasi (oedometri dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme konsolidasi (oedometri langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Pendalaman: konsolidasi (oedometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -1452,7 +1509,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan penerapan konsolidasi (oedometri pada kasus nyata secara tepat dalam rangkaian Pendalaman: konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada penerapan konsolidasi (oedometri pada kasus nyata dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1462,19 +1519,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah penerapan konsolidasi (oedometri pada kasus nyata, dibaca persis dalam pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pendalaman: konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan penerapan konsolidasi (oedometri pada kasus nyata sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan Proctor 1933 meletakkan dasar pemadatan tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh penerapan konsolidasi (oedometri pada kasus nyata yang dibangun di atas pakem Proctor 1933 meletakkan dasar pemadatan tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Pendalaman: konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konsolidasi (oedometri. Ruang subbab sebelumnya ("Mekanisme konsolidasi (oedometri langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme konsolidasi (oedometri langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, penerapan konsolidasi (oedometri pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada penerapan konsolidasi (oedometri pada kasus nyata karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -1484,7 +1544,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan batas keabsahan dan kegagalan model konsolidasi (oedometri secara tepat dalam rangkaian Pendalaman: konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada batas keabsahan dan kegagalan model konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1495,19 +1555,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud batas keabsahan dan kegagalan model konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan batas keabsahan dan kegagalan model konsolidasi (oedometri sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan butir lempung halus kurang dari 0,002 milimeter. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh batas keabsahan dan kegagalan model konsolidasi (oedometri yang dibangun di atas pakem butir lempung halus kurang dari 0,002 milimeter, dengan angka dan keadaan yang dekat ke persoalan nyata pada Pendalaman: konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konsolidasi (oedometri. Ruang subbab sebelumnya ("Penerapan konsolidasi (oedometri pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan konsolidasi (oedometri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Pendalaman: konsolidasi (oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada batas keabsahan dan kegagalan model konsolidasi (oedometri rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Pendalaman: konsolidasi (oedometri. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Proctor 1933 meletakkan dasar pemadatan tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -1517,7 +1580,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertanyaan terbuka terkait konsolidasi (oedometri secara tepat dalam rangkaian Pendalaman: konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pertanyaan terbuka terkait konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1527,19 +1590,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait konsolidasi (oedometri sebagaimana dirumuskan pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Pendalaman: konsolidasi (oedometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pertanyaan terbuka terkait konsolidasi (oedometri diringkas oleh pakem kelompok berikut: Proctor 1933 meletakkan dasar pemadatan tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait konsolidasi (oedometri yang dibangun di atas pakem butir lempung halus kurang dari 0,002 milimeter, dengan angka dan keadaan yang dekat ke persoalan nyata pada Pendalaman: konsolidasi (oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1549,7 +1612,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang konsolidasi (oedometri dengan kata-kata sendiri serta menerapkannya pada rangkaian Pendalaman: konsolidasi (oedometri. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang konsolidasi (oedometri tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1559,19 +1622,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah singkat pemahaman tentang konsolidasi (oedometri, dibaca persis dalam pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pendalaman: konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan sejarah singkat pemahaman tentang konsolidasi (oedometri sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan Proctor 1933 meletakkan dasar pemadatan tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang konsolidasi (oedometri secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Pendalaman: konsolidasi (oedometri dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang konsolidasi (oedometri telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait konsolidasi (oedometri") dan subbab berikutnya ("Sintesis sementara mengenai konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Pendalaman: konsolidasi (oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -1581,7 +1644,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai konsolidasi (oedometri secara tepat dalam rangkaian Pendalaman: konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1591,19 +1654,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis sementara mengenai konsolidasi (oedometri dipahami mengikuti pakem kelompok Mekanika Tanah — butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Pendalaman: konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada sintesis sementara mengenai konsolidasi (oedometri dinyatakan mengikuti pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Pendalaman: konsolidasi (oedometri diambil kasus yang memuat sintesis sementara mengenai konsolidasi (oedometri, lalu sintesis sementara mengenai konsolidasi (oedometri dikerjakan mengikuti pakem butir lempung halus kurang dari 0,002 milimeter sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: konsolidasi (oedometri. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai konsolidasi (oedometri menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Pendalaman: konsolidasi (oedometri. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Pendalaman: konsolidasi (oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -1620,7 +1683,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1631,19 +1694,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Mekanika Tanah — tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr diambil kasus yang memuat pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini, lalu pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -1653,7 +1716,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr sebagai bagian utuh dari Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1665,19 +1728,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr dipahami mengikuti pakem kelompok Mekanika Tanah — pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr diringkas oleh pakem kelompok berikut: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem uji triaksial memberi parameter kohesi dan sudut geser, dengan angka dan keadaan yang dekat ke persoalan nyata pada Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1687,7 +1750,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr yang dapat dipertanggungjawabkan di dalam Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Setiap klaim tentang batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1698,19 +1761,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr dalam buku ini mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr diringkas oleh pakem kelompok berikut: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr diambil kasus yang memuat batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr, lalu batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -1720,7 +1786,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dengan kata-kata sendiri serta menerapkannya pada rangkaian Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1730,19 +1796,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dalam buku ini mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dinyatakan mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem uji triaksial memberi parameter kohesi dan sudut geser, dengan angka dan keadaan yang dekat ke persoalan nyata pada Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1752,7 +1818,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr sebagai bagian utuh dari Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1762,19 +1828,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap pengertian dan kedudukan pokok ini dalam babnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, penguasaan sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Contoh penerapan gagasan indeks Cc hingga Cv hingga Cr. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1791,7 +1857,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini yang dapat dipertanggungjawabkan di dalam Model teoretis untuk konsolidasi (oedometri. Setiap klaim tentang pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1802,19 +1868,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: Proctor 1933 meletakkan dasar pemadatan tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk konsolidasi (oedometri diambil kasus yang memuat pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini, lalu pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini dikerjakan mengikuti pakem Proctor 1933 meletakkan dasar pemadatan tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk konsolidasi (oedometri. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Model teoretis untuk konsolidasi (oedometri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Model teoretis untuk konsolidasi (oedometri dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1824,7 +1890,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar konsolidasi (oedometri secara tepat dalam rangkaian Model teoretis untuk konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1835,19 +1901,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud besaran penentu dan hubungan dasar konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada besaran penentu dan hubungan dasar konsolidasi (oedometri dinyatakan mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk konsolidasi (oedometri diambil kasus yang memuat besaran penentu dan hubungan dasar konsolidasi (oedometri, lalu besaran penentu dan hubungan dasar konsolidasi (oedometri dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk konsolidasi (oedometri. Ruang subbab sebelumnya ("Pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Model teoretis untuk konsolidasi (oedometri dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada besaran penentu dan hubungan dasar konsolidasi (oedometri, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -1857,7 +1926,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian bukti, data, dan contoh pendukung konsolidasi (oedometri yang dapat dipertanggungjawabkan di dalam Model teoretis untuk konsolidasi (oedometri. Setiap klaim tentang bukti, data, dan contoh pendukung konsolidasi (oedometri harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada bukti, data, dan contoh pendukung konsolidasi (oedometri diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1869,19 +1938,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud bukti, data, dan contoh pendukung konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada bukti, data, dan contoh pendukung konsolidasi (oedometri bertumpu pada pakem kelompok ini: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk konsolidasi (oedometri diambil kasus yang memuat bukti, data, dan contoh pendukung konsolidasi (oedometri, lalu bukti, data, dan contoh pendukung konsolidasi (oedometri dikerjakan mengikuti pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk konsolidasi (oedometri. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konsolidasi (oedometri") dan subbab berikutnya ("Penerapan konsolidasi (oedometri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan konsolidasi (oedometri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Model teoretis untuk konsolidasi (oedometri dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1891,7 +1960,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan penerapan konsolidasi (oedometri pada kasus nyata dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk konsolidasi (oedometri. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok penerapan konsolidasi (oedometri pada kasus nyata tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1901,19 +1970,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud penerapan konsolidasi (oedometri pada kasus nyata dalam buku ini mengikuti pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan penerapan konsolidasi (oedometri pada kasus nyata sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk konsolidasi (oedometri diambil kasus yang memuat penerapan konsolidasi (oedometri pada kasus nyata, lalu penerapan konsolidasi (oedometri pada kasus nyata dikerjakan mengikuti pakem uji triaksial memberi parameter kohesi dan sudut geser sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung konsolidasi (oedometri") dan subbab berikutnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, penerapan konsolidasi (oedometri pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada penerapan konsolidasi (oedometri pada kasus nyata, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -1923,7 +1995,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai batas keabsahan dan kegagalan model konsolidasi (oedometri sebagai bagian utuh dari Model teoretis untuk konsolidasi (oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada batas keabsahan dan kegagalan model konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1934,19 +2006,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas keabsahan dan kegagalan model konsolidasi (oedometri, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada batas keabsahan dan kegagalan model konsolidasi (oedometri bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap pengertian dan kedudukan pokok ini dalam babnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus batas keabsahan dan kegagalan model konsolidasi (oedometri dari awal sampai akhir: rumusan soal, penerapan pakem Proctor 1933 meletakkan dasar pemadatan tanah pada batas keabsahan dan kegagalan model konsolidasi (oedometri, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk konsolidasi (oedometri. Ruang subbab sebelumnya ("Penerapan konsolidasi (oedometri pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan konsolidasi (oedometri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada batas keabsahan dan kegagalan model konsolidasi (oedometri ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -1956,7 +2031,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai salah tafsir yang lazim mengenai konsolidasi (oedometri sebagai bagian utuh dari Model teoretis untuk konsolidasi (oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada salah tafsir yang lazim mengenai konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1966,19 +2041,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud salah tafsir yang lazim mengenai konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada salah tafsir yang lazim mengenai konsolidasi (oedometri bertumpu pada pakem kelompok ini: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh salah tafsir yang lazim mengenai konsolidasi (oedometri secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Model teoretis untuk konsolidasi (oedometri dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada salah tafsir yang lazim mengenai konsolidasi (oedometri telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, penguasaan salah tafsir yang lazim mengenai konsolidasi (oedometri menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Model teoretis untuk konsolidasi (oedometri. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -1995,7 +2070,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2006,19 +2081,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Mekanika Tanah — Proctor 1933 meletakkan dasar pemadatan tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk indeks Cc hingga Cv hingga Cr diambil kasus yang memuat pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini, lalu pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dikerjakan mengikuti pakem Proctor 1933 meletakkan dasar pemadatan tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk indeks Cc hingga Cv hingga Cr. Ruang subbab berikutnya ("Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr. Ke depan, hasilnya diteruskan ke "Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -2028,7 +2103,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2038,19 +2113,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah, dibaca persis dalam pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah bertumpu pada pakem kelompok ini: butir lempung halus kurang dari 0,002 milimeter. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Model teoretis untuk indeks Cc hingga Cv hingga Cr dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem uji triaksial memberi parameter kohesi dan sudut geser sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Model teoretis untuk indeks Cc hingga Cv hingga Cr. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem butir lempung halus kurang dari 0,002 milimeter, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -2060,7 +2138,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr secara tepat dalam rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2072,19 +2150,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr sebagaimana dirumuskan pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Model teoretis untuk indeks Cc hingga Cv hingga Cr umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: uji triaksial memberi parameter kohesi dan sudut geser. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dengan angka dan keadaan yang dekat ke persoalan nyata pada Model teoretis untuk indeks Cc hingga Cv hingga Cr. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Model teoretis untuk indeks Cc hingga Cv hingga Cr dengan pakem uji triaksial memberi parameter kohesi dan sudut geser; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2094,7 +2172,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2104,19 +2182,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: uji triaksial memberi parameter kohesi dan sudut geser. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk indeks Cc hingga Cv hingga Cr diambil kasus yang memuat pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr, lalu pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr dikerjakan mengikuti pakem uji triaksial memberi parameter kohesi dan sudut geser sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -2126,7 +2204,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr sebagai bagian utuh dari Model teoretis untuk indeks Cc hingga Cv hingga Cr, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2136,19 +2214,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Model teoretis untuk indeks Cc hingga Cv hingga Cr dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -2158,7 +2236,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr yang dapat dipertanggungjawabkan di dalam Model teoretis untuk indeks Cc hingga Cv hingga Cr. Setiap klaim tentang perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2168,19 +2246,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr sebagaimana dirumuskan pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Model teoretis untuk indeks Cc hingga Cv hingga Cr umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr diringkas oleh pakem kelompok berikut: butir lempung halus kurang dari 0,002 milimeter. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dengan angka dan keadaan yang dekat ke persoalan nyata pada Model teoretis untuk indeks Cc hingga Cv hingga Cr. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk indeks Cc hingga Cv hingga Cr dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Sintesis sementara mengenai indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -2190,7 +2268,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr dengan kata-kata sendiri serta menerapkannya pada rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sintesis sementara mengenai indeks Cc hingga Cv hingga Cr tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2200,19 +2278,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis sementara mengenai indeks Cc hingga Cv hingga Cr dipahami mengikuti pakem kelompok Mekanika Tanah — pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Model teoretis untuk indeks Cc hingga Cv hingga Cr. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis sementara mengenai indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap cara memeriksa kebenaran hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Model teoretis untuk indeks Cc hingga Cv hingga Cr diambil kasus yang memuat sintesis sementara mengenai indeks Cc hingga Cv hingga Cr, lalu sintesis sementara mengenai indeks Cc hingga Cv hingga Cr dikerjakan mengikuti pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk indeks Cc hingga Cv hingga Cr. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Model teoretis untuk indeks Cc hingga Cv hingga Cr. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Model teoretis untuk indeks Cc hingga Cv hingga Cr di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -2229,7 +2307,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2241,19 +2319,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata dipahami mengikuti pakem kelompok Mekanika Tanah — butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata bertumpu pada pakem kelompok ini: butir lempung halus kurang dari 0,002 milimeter. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap butir yang diteruskan dari pokok ini ke subbab berikutnya. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata meletakkan bekal bagi seluruh rangkaian Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -2263,7 +2344,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2275,19 +2356,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dipahami mengikuti pakem kelompok Mekanika Tanah — pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diringkas oleh pakem kelompok berikut: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -2297,7 +2381,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2309,19 +2393,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dalam buku ini mengikuti pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia bertumpu pada pakem kelompok ini: uji triaksial memberi parameter kohesi dan sudut geser. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap penerapannya pada contoh dalam bab yang sama. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -2331,7 +2415,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan kata-kata sendiri serta menerapkannya pada rangkaian Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2343,19 +2427,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, dibaca persis dalam pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diambil kasus yang memuat pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, lalu pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dikerjakan mengikuti pakem Proctor 1933 meletakkan dasar pemadatan tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -2365,7 +2449,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dapat dipertanggungjawabkan di dalam Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setiap klaim tentang sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2377,19 +2461,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dalam buku ini mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dinyatakan mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -2399,7 +2483,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2411,19 +2495,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dalam buku ini mengikuti pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dengan angka dan keadaan yang dekat ke persoalan nyata pada Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan pakem butir lempung halus kurang dari 0,002 milimeter; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Perbandingan pendekatan dalam memahami aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem butir lempung halus kurang dari 0,002 milimeter, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -2440,7 +2527,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2451,19 +2538,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dipahami mengikuti pakem kelompok Mekanika Tanah — USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini bertumpu pada pakem kelompok ini: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata diambil kasus yang memuat pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini, lalu pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini dikerjakan mengikuti pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -2473,7 +2560,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr secara tepat dalam rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2484,19 +2571,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr dinyatakan mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata diambil kasus yang memuat besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr, lalu besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr dikerjakan mengikuti pakem Proctor 1933 meletakkan dasar pemadatan tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian indeks Cc hingga Cv hingga Cr dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -2506,7 +2596,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr sebagai bagian utuh dari Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2516,19 +2606,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dalam buku ini mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dari awal sampai akhir: rumusan soal, penerapan pakem Proctor 1933 meletakkan dasar pemadatan tanah pada salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -2538,7 +2628,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr secara tepat dalam rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2548,19 +2638,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr dipahami mengikuti pakem kelompok Mekanika Tanah — tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr dinyatakan mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr dari awal sampai akhir: rumusan soal, penerapan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH pada sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Sintesis sementara mengenai indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -2570,7 +2660,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr secara tepat dalam rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai indeks Cc hingga Cv hingga Cr dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2580,19 +2670,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis sementara mengenai indeks Cc hingga Cv hingga Cr sebagaimana dirumuskan pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan Proctor 1933 meletakkan dasar pemadatan tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh sintesis sementara mengenai indeks Cc hingga Cv hingga Cr secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sintesis sementara mengenai indeks Cc hingga Cv hingga Cr telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai indeks Cc hingga Cv hingga Cr menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Studi kasus: indeks Cc hingga Cv hingga Cr pada sistem nyata di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -2609,7 +2699,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2620,19 +2710,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr bertumpu pada pakem kelompok ini: uji triaksial memberi parameter kohesi dan sudut geser. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap batas penggunaannya di luar konteks bab ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr meletakkan bekal bagi seluruh rangkaian Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -2642,7 +2735,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2652,19 +2745,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah, dibaca persis dalam pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah bertumpu pada pakem kelompok ini: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap cara memeriksa kebenaran hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem uji triaksial memberi parameter kohesi dan sudut geser sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -2674,7 +2770,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr yang dapat dipertanggungjawabkan di dalam Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Setiap klaim tentang batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2685,19 +2781,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr dalam buku ini mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr diringkas oleh pakem kelompok berikut: butir lempung halus kurang dari 0,002 milimeter. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini diambil kasus yang memuat batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr, lalu batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr dikerjakan mengikuti pakem butir lempung halus kurang dari 0,002 milimeter sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme indeks Cc hingga Cv hingga Cr langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini dengan pakem butir lempung halus kurang dari 0,002 milimeter; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -2707,7 +2806,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dengan kata-kata sendiri serta menerapkannya pada rangkaian Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2717,19 +2816,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dalam buku ini mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr dinyatakan mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr yang dibangun di atas pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini dengan pakem butir lempung halus kurang dari 0,002 milimeter; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2739,7 +2838,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr secara tepat dalam rangkaian Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2749,19 +2848,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr sebagaimana dirumuskan pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan USCS dan AASHTO adalah dua sistem klasifikasi tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -2771,7 +2870,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr secara tepat dalam rangkaian Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2781,19 +2880,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr, dibaca persis dalam pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait indeks Cc hingga Cv hingga Cr" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Keterkaitan indeks Cc hingga Cv hingga Cr dengan bahasan lain di buku ini. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada teknik pengukuran yang terkait dengan indeks Cc hingga Cv hingga Cr, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -2810,7 +2912,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah dengan kata-kata sendiri serta menerapkannya pada rangkaian Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2822,19 +2924,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah sebagaimana dirumuskan pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem uji triaksial memberi parameter kohesi dan sudut geser sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah dari awal sampai akhir: rumusan soal, penerapan pakem uji triaksial memberi parameter kohesi dan sudut geser pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah meletakkan bekal bagi seluruh rangkaian Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem uji triaksial memberi parameter kohesi dan sudut geser, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -2844,7 +2949,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai bagian utuh dari Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2856,19 +2961,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, dibaca persis dalam pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dinyatakan mengikuti pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem uji triaksial memberi parameter kohesi dan sudut geser, dengan angka dan keadaan yang dekat ke persoalan nyata pada Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -2878,7 +2983,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan kata-kata sendiri serta menerapkannya pada rangkaian Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2890,19 +2995,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, dibaca persis dalam pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dinyatakan mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah pada pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -2912,7 +3017,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan kata-kata sendiri serta menerapkannya pada rangkaian Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2924,19 +3029,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan butir lempung halus kurang dari 0,002 milimeter. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -2946,7 +3051,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan kata-kata sendiri serta menerapkannya pada rangkaian Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2958,19 +3063,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dipahami mengikuti pakem kelompok Mekanika Tanah — tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dinyatakan mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, penguasaan perbandingan dengan pendekatan lain dalam aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Salah tafsir yang lazim tentang aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -2987,7 +3092,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara tepat dalam rangkaian Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2999,19 +3104,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini sebagaimana dirumuskan pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -3021,7 +3126,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3033,19 +3138,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dipahami mengikuti pakem kelompok Mekanika Tanah — uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diringkas oleh pakem kelompok berikut: uji triaksial memberi parameter kohesi dan sudut geser. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -3055,7 +3163,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan kata-kata sendiri serta menerapkannya pada rangkaian Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3067,19 +3175,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, dibaca persis dalam pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia bertumpu pada pakem kelompok ini: butir lempung halus kurang dari 0,002 milimeter. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diambil kasus yang memuat batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, lalu batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dikerjakan mengikuti pakem butir lempung halus kurang dari 0,002 milimeter sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem butir lempung halus kurang dari 0,002 milimeter, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -3089,7 +3200,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3101,19 +3212,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagaimana dirumuskan pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan uji triaksial memberi parameter kohesi dan sudut geser. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH pada salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -3123,7 +3234,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai bagian utuh dari Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3135,19 +3246,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dipahami mengikuti pakem kelompok Mekanika Tanah — uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diringkas oleh pakem kelompok berikut: uji triaksial memberi parameter kohesi dan sudut geser. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem butir lempung halus kurang dari 0,002 milimeter, dengan angka dan keadaan yang dekat ke persoalan nyata pada Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Bukti dan data mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -3164,7 +3278,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini yang dapat dipertanggungjawabkan di dalam Contoh penerapan gagasan konsolidasi (oedometri. Setiap klaim tentang pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3175,19 +3289,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini, dibaca persis dalam pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Contoh penerapan gagasan konsolidasi (oedometri diambil kasus yang memuat pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini, lalu pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini dikerjakan mengikuti pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Contoh penerapan gagasan konsolidasi (oedometri. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan konsolidasi (oedometri dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3197,7 +3311,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar konsolidasi (oedometri secara tepat dalam rangkaian Contoh penerapan gagasan konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3208,19 +3322,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud besaran penentu dan hubungan dasar konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada besaran penentu dan hubungan dasar konsolidasi (oedometri dinyatakan mengikuti pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Contoh penerapan gagasan konsolidasi (oedometri diambil kasus yang memuat besaran penentu dan hubungan dasar konsolidasi (oedometri, lalu besaran penentu dan hubungan dasar konsolidasi (oedometri dikerjakan mengikuti pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan konsolidasi (oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan konsolidasi (oedometri pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian konsolidasi (oedometri dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan konsolidasi (oedometri pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Contoh penerapan gagasan konsolidasi (oedometri dengan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada besaran penentu dan hubungan dasar konsolidasi (oedometri, kekeliruan khas pembaca adalah tertukar antara istilah yang berdekatan, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya. Kebiasaan memeriksa baris pertama ini jauh lebih menghemat waktu daripada mengulang dari awal.</p>
 
   </details>
 
@@ -3230,7 +3347,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai penerapan konsolidasi (oedometri pada kasus nyata sebagai bagian utuh dari Contoh penerapan gagasan konsolidasi (oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada penerapan konsolidasi (oedometri pada kasus nyata dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3240,19 +3357,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud penerapan konsolidasi (oedometri pada kasus nyata dalam buku ini mengikuti pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada penerapan konsolidasi (oedometri pada kasus nyata bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap cara memeriksa kebenaran hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus penerapan konsolidasi (oedometri pada kasus nyata dari awal sampai akhir: rumusan soal, penerapan pakem Proctor 1933 meletakkan dasar pemadatan tanah pada penerapan konsolidasi (oedometri pada kasus nyata, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan konsolidasi (oedometri. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar konsolidasi (oedometri") dan subbab berikutnya ("Sejarah singkat pemahaman tentang konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, penerapan konsolidasi (oedometri pada kasus nyata kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Contoh penerapan gagasan konsolidasi (oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pembaca kerap keliru pada penerapan konsolidasi (oedometri pada kasus nyata karena menerapkan prosedur di luar batas keabsahannya, atau menafsirkan hasil melebihi yang diizinkan modelnya. Subbab ini memberi contoh penyalahgunaan yang lazim beserta akibatnya pada kesimpulan, lalu menunjukkan penanda sederhana untuk mengenali kapan prosedur harus berhenti dipakai. Mengenali batas pakai sama pentingnya dengan menguasai langkah-langkahnya.</p>
 
   </details>
 
@@ -3262,7 +3382,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai sejarah singkat pemahaman tentang konsolidasi (oedometri sebagai bagian utuh dari Contoh penerapan gagasan konsolidasi (oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada sejarah singkat pemahaman tentang konsolidasi (oedometri dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3272,19 +3392,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud sejarah singkat pemahaman tentang konsolidasi (oedometri dalam buku ini mengikuti pakem kelompok Mekanika Tanah: tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan sejarah singkat pemahaman tentang konsolidasi (oedometri sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan tanah merah: LL 66 persen, PI 40,87 persen, kelas CH. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sejarah singkat pemahaman tentang konsolidasi (oedometri dari awal sampai akhir: rumusan soal, penerapan pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah pada sejarah singkat pemahaman tentang konsolidasi (oedometri, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan konsolidasi (oedometri. Ruang subbab sebelumnya ("Penerapan konsolidasi (oedometri pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan konsolidasi (oedometri pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai konsolidasi (oedometri", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Geoteknik, Fondasi, dan Terowongan, pokok ini bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah dan menjadi jembatan menuju pokok-pokok berikutnya. Membaca subbab ini dalam urutannya menjaga agar setiap istilah baru tiba ketika prasyaratnya sudah tersedia.</p>
 
   </details>
 
@@ -3294,7 +3414,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis sementara mengenai konsolidasi (oedometri secara tepat dalam rangkaian Contoh penerapan gagasan konsolidasi (oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada sintesis sementara mengenai konsolidasi (oedometri dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3304,19 +3424,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis sementara mengenai konsolidasi (oedometri, dibaca persis dalam pakem kelompok Mekanika Tanah: butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Contoh penerapan gagasan konsolidasi (oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis sementara mengenai konsolidasi (oedometri bertumpu pada pakem kelompok ini: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap bagian pembentuknya beserta hubungan antarunsur. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Contoh penerapan gagasan konsolidasi (oedometri diambil kasus yang memuat sintesis sementara mengenai konsolidasi (oedometri, lalu sintesis sementara mengenai konsolidasi (oedometri dikerjakan mengikuti pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam contoh penerapan gagasan konsolidasi (oedometri. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang konsolidasi (oedometri") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang konsolidasi (oedometri" sebagai bekal masuk; tanpa bekal itu, sintesis sementara mengenai konsolidasi (oedometri kehilangan titik berangkatnya. Ke depan, penguasaan sintesis sementara mengenai konsolidasi (oedometri menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Contoh penerapan gagasan konsolidasi (oedometri. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -3333,7 +3453,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara tepat dalam rangkaian Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3345,19 +3465,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini sebagaimana dirumuskan pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini diringkas oleh pakem kelompok berikut: Proctor 1933 meletakkan dasar pemadatan tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini meletakkan bekal bagi seluruh rangkaian Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem uji triaksial memberi parameter kohesi dan sudut geser. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -3367,7 +3487,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3379,19 +3499,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dipahami mengikuti pakem kelompok Mekanika Tanah — Proctor 1933 meletakkan dasar pemadatan tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diringkas oleh pakem kelompok berikut: Proctor 1933 meletakkan dasar pemadatan tanah. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas, dengan angka dan keadaan yang dekat ke persoalan nyata pada Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -3401,7 +3524,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah sebagai bagian utuh dari Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3413,19 +3536,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah, dibaca persis dalam pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah bertumpu pada pakem kelompok ini: Proctor 1933 meletakkan dasar pemadatan tanah. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap besaran penentu hasil pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia diambil kasus yang memuat mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah, lalu mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah dikerjakan mengikuti pakem Proctor 1933 meletakkan dasar pemadatan tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Proctor 1933 meletakkan dasar pemadatan tanah, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -3435,7 +3561,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3447,19 +3573,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagaimana dirumuskan pakem kelompok Mekanika Tanah: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan butir lempung halus kurang dari 0,002 milimeter. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas pada salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem butir lempung halus kurang dari 0,002 milimeter. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -3469,7 +3595,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3481,19 +3607,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagaimana dirumuskan pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan pemadatan menaikkan kuat geser, menurunkan permeabilitas. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas, dengan angka dan keadaan yang dekat ke persoalan nyata pada Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -3503,7 +3629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia secara tepat dalam rangkaian Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3515,19 +3641,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dalam buku ini mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan Proctor 1933 meletakkan dasar pemadatan tanah. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia yang dibangun di atas pakem Proctor 1933 meletakkan dasar pemadatan tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia" sebagai bekal masuk; tanpa bekal itu, teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia kehilangan titik berangkatnya. Ke depan, penguasaan teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia dengan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada teknik pengukuran yang terkait dengan aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam Mekanisme di balik aplikasi: penurunan bangunan, urugan), aplikasi di Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem tanah merah: LL 66 persen, PI 40,87 persen, kelas CH, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca. Daftar itu dimaksudkan sebagai daftar periksa cepat sebelum pengerjaan diserahkan atau diteruskan.</p>
 
   </details>
 
@@ -3544,7 +3673,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Tujuan subbab ini ialah membawa pembaca dari pengenalan menuju pemakaian mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah yang dapat dipertanggungjawabkan di dalam Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Setiap klaim tentang mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah harus dapat ditelusur kembali ke definisi dan pakem kelompok Mekanika Tanah, bukan ke kesan sepintas. Di titik akhir, pembaca sanggup menyatakan dengan jelas apa yang berubah apabila satu unsur pokok pada mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah diubah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3555,19 +3684,22 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah, dibaca persis dalam pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul, kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Hubungan dasar pada mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah dinyatakan mengikuti pakem kelompok Mekanika Tanah: USCS dan AASHTO adalah dua sistem klasifikasi tanah. Pemakaiannya selalu berurutan — rumuskan besaran yang dicari, ganti lambang dengan nilai beserta satuannya, dan selesaikan tanpa melompati tahap antara. Hasil antara tidak dibulatkan lebih dulu, sebab pembulatan dini adalah sumber selisih yang paling sering menyesatkan. Di ujung pengerjaan, hasil dibandingkan kembali dengan pakem Proctor 1933 meletakkan dasar pemadatan tanah sebagai pemeriksa silang.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri diambil kasus yang memuat mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah, lalu mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah dikerjakan mengikuti pakem Proctor 1933 meletakkan dasar pemadatan tanah sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut. Sesudah contoh terpandu, pembaca mengerjakan latihan berjenjang — dari penggantian nilai sederhana sampai kasus yang menuntut pemilihan langkah sendiri. Setiap latihan disertai titik periksa agar pembaca tahu di tahap mana ia boleh berhenti sejenak dan menilai pemahamannya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah meletakkan bekal bagi seluruh rangkaian Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem USCS dan AASHTO adalah dua sistem klasifikasi tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kesalahan yang paling sering berulang pada mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah ialah melompati tahap pemeriksaan kewajaran dan langsung mempercayai hasil akhir. Subbab ini menunjukkan satu pengerjaan yang tampak rapi tetapi menyembunyikan kekeliruan pada langkah pertamanya, lalu membedah mengapa kekeliruan itu lolos dari perhatian. Pembaca dilatih bertanya "apakah hasil ini masuk akal" sebelum bertanya "apakah hitungan ini selesai".</p>
 
   </details>
 
@@ -3577,7 +3709,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3589,19 +3721,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Mekanika Tanah: uji triaksial memberi parameter kohesi dan sudut geser. Unsur istilah yang menyusunnya diurai lebih dulu, sebab kekeliruan pada Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir. Bila satu istilah memiliki dua pemakaian yang beredar, subbab ini memilih satu dan menyatakan alasannya secara terbuka.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: uji triaksial memberi parameter kohesi dan sudut geser. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain: tetapkan besaran yang diketahui, pilih hubungan yang berlaku, kerjakan tahap demi tahap, lalu uji kewajaran hasilnya terhadap kesalahan tafsir yang paling sering muncul pada pokok ini. Subbab ini juga menandai titik-titik di mana prosedur baku tidak boleh dipakai karena syaratnya tidak terpenuhi, agar pembaca tidak memaksakan langkah pada keadaan yang salah.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini yang dibangun di atas pakem butir lempung halus kurang dari 0,002 milimeter, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem butir lempung halus kurang dari 0,002 milimeter sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -3611,7 +3743,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Pada akhir subbab, pembaca diharapkan menguasai salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini sebagai bagian utuh dari Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri, bukan sekadar menghafal istilahnya. Pembaca berlatih membedakan unsur yang menentukan hasil pada salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini dari unsur yang hanya pelengkap, kemudian memilih pendekatan yang tepat untuk masing-masing unsur itu. Kemampuan membedakan inilah yang dinilai sebagai ketuntasan subbab.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3622,19 +3754,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Mekanika Tanah — butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Subbab ini memperlakukan salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini sebagai tata kerja yang dapat diaudit: pakem kelompok Mekanika Tanah menegaskan pemadatan menaikkan kuat geser, menurunkan permeabilitas. Langkah-langkahnya ditulis eksplisit dari penetapan asumsi sampai penafsiran hasil, termasuk pemeriksaan satuan dan tanda pada setiap tahap. Apabila hasil menyimpang dari kewajaran, pembaca diarahkan menelusur mundur langkahnya satu per satu, bukan mengulang seluruh pengerjaan secara membabi buta.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini dari awal sampai akhir: rumusan soal, penerapan pakem butir lempung halus kurang dari 0,002 milimeter pada salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris pengerjaan diberi keterangan kaidah yang sedang dipakai. Latihan berikutnya sengaja memuat satu unsur pengecoh yang lazim, supaya pembaca berlatih menolak langkah yang tampak meyakinkan tetapi salah. Kunci pembahasan menandai baris pertama yang menyimpang, bukan hanya memberi jawaban akhir.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Subbab ini tidak berdiri sendiri: ia mengunci satu simpul pada rangkaian Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri di dalam cabang Geoteknik, Fondasi, dan Terowongan, dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas sebagai penopang teknisnya. Simpul yang longgar di sini akan terasa akibatnya pada subbab-subbab penerapan di penghujung bab.</p>
 
   </details>
 
@@ -3644,7 +3776,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil pada pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang. Ketuntasan itu menjadi bekal untuk melangkah ke subbab berikutnya tanpa mengulang dari awal.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3655,19 +3787,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Mekanika Tanah — butir lempung halus kurang dari 0,002 milimeter. Istilah penyusunnya didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: butir lempung halus kurang dari 0,002 milimeter. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Subbab ini menyajikan contoh pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini secara berdampingan dalam dua versi: pengerjaan yang benar dan pengerjaan yang memuat kekeliruan khas, keduanya mengikuti konteks Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Pembaca diminta menemukan sendiri letak penyimpangan sebelum membaca uraian perbaikannya. Latihan penutup meminta pembaca menyusun kasusnya sendiri beserta pemeriksaannya, sebagai bukti bahwa kaidah pada pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini telah menjadi miliknya.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Geoteknik, Fondasi, dan Terowongan ialah penghubung antara fondasi yang telah diletakkan dan penerapan yang akan datang, dengan bertumpu pada pakem Proctor 1933 meletakkan dasar pemadatan tanah. Karena itu pembaca yang melompat langsung ke subbab ini tanpa bekal sebelumnya akan menemukan istilah yang belum terkunci maknanya.</p>
 
   </details>
 
@@ -3677,7 +3809,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Subbab ini menuntun pembaca sampai mampu memaparkan sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini dengan kata-kata sendiri serta menerapkannya pada rangkaian Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ukuran keberhasilan yang dipakai di sini bersifat teramati: pembaca mengerjakan ulang pokok sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini tanpa membuka contoh, lalu menyebutkan syarat yang membuat pengerjaannya sah. Bila syarat itu belum dapat disebutkan, pembaca diarahkan kembali ke definisi pokoknya.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3688,19 +3820,19 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Yang dimaksud sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini dalam buku ini mengikuti pakem kelompok Mekanika Tanah: Proctor 1933 meletakkan dasar pemadatan tanah. Definisi itu sengaja diletakkan sebelum pembahasan berjalan jauh agar pembaca tidak menebak makna dari konteks semata. Istilah yang berdekatan maknanya dipilah dengan contoh pembeda, sedangkan lambang dan singkatan dibakukan penulisannya sejak kemunculan pertama. Dengan penguncian awal ini, perbedaan tafsir antar subbab dapat ditekan sejak dini.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah yang mengatur sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: pemadatan menaikkan kuat geser, menurunkan permeabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku: membaca soal sampai besaran penentunya jelas, menyusun langkah pengerjaan, dan memeriksa hasil akhir terhadap batas kewajaran. Setiap langkah diberi alasan, sehingga pembaca yang menempuh jalan berbeda tetap dapat membandingkan titik persinggungan dan titik selisihnya.</p>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Pembaca diajak mengerjakan contoh sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini yang dibangun di atas pakem Proctor 1933 meletakkan dasar pemadatan tanah, dengan angka dan keadaan yang dekat ke persoalan nyata pada Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Setelah contoh selesai, latihan diberikan dalam tiga tingkat kesulitan dan satu soal terbuka yang jawabannya tidak tunggal. Pada soal terbuka itu, yang dinilai adalah kejelasan alasan pemilihan langkah, bukan semata-mata hasil akhirnya. Dengan begitu pembaca terlatih menyatakan dasar keputusannya secara tertulis.</p>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, penguasaan sejarah singkat pemahaman tentang sintesis dan pertanyaan terbuka buku ini menjadi prasyarat sebelum pembaca memasuki pokok lanjutan pada Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri. Dalam susunan cabang Geoteknik, Fondasi, dan Terowongan, subbab ini menempati simpul yang menghubungkan Sintesis dan pertanyaan terbuka: kompresibilitas Tanah: Konsolidasi hingga Oedometri dengan pakem pemadatan menaikkan kuat geser, menurunkan permeabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
