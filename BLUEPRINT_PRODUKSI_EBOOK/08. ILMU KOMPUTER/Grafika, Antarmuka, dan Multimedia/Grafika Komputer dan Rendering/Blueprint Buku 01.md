@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -27,19 +27,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ke depan, hasilnya diteruskan ke "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -49,7 +63,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -60,19 +74,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem anggaran 16,7 milidetik per bingkai untuk 60 fps dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada peta dan kedudukan bahasan buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Phong menaungi per piksel; Gouraud per verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -82,7 +110,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -94,19 +122,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Phong menaungi per piksel; Gouraud per verteks diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -116,7 +155,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil peta dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -128,19 +167,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -150,7 +200,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -161,19 +211,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: peta dan kedudukan bahasan buku ini dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada peta dan kedudukan bahasan buku ini bertumpu pada pakem kelompok ini: Phong menaungi per piksel; Gouraud per verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal peta dan kedudukan bahasan buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing diambil kasus yang memuat peta, lalu peta dan kedudukan bahasan buku ini dikerjakan mengikuti pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data peta dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga peta dan kedudukan bahasan buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing dengan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada peta dan kedudukan bahasan buku ini, kekeliruan khas pembaca adalah tertukar antara peta dan kedudukan bahasan buku ini, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -183,7 +247,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -194,19 +258,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem Phong menaungi per piksel; Gouraud per verteks diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: grafika 2D: Koordinat, Transformasi, dan Antialiasing untuk dipakai pada bab berikutnya, "Keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -223,7 +298,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -235,19 +310,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem RT Cores Turing 2018 mempercepat ray tracing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, grafika 2D (koordinat: Cartesian, screen meletakkan bekal bagi seluruh rangkaian keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -257,7 +343,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -268,19 +354,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada grafika 2D (koordinat: Cartesian, screen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran 16,7 milidetik per bingkai untuk 60 fps); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -290,7 +390,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -301,19 +401,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem anggaran 16,7 milidetik per bingkai untuk 60 fps dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada grafika 2D (koordinat: Cartesian, screen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -323,7 +437,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -334,19 +448,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata") dan subbab berikutnya ("Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -356,7 +481,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafika 2D (koordinat: Cartesian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -367,19 +492,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar antialiasing". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan grafika 2D (koordinat: Cartesian, screen dengan bahasan lain di buku ini dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -396,7 +532,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian pertanyaan terbuka seputar antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -407,19 +543,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem Phong menaungi per piksel; Gouraud per verteks diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar antialiasing. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, antialiasing meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar antialiasing. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada antialiasing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -429,7 +579,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian pertanyaan terbuka seputar antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -441,19 +591,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar antialiasing. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar antialiasing") dan subbab berikutnya ("Penerapan antialiasing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan antialiasing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -463,7 +624,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian pertanyaan terbuka seputar antialiasing. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -473,19 +634,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar antialiasing. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung antialiasing") dan subbab berikutnya ("Batas keabsahan dan kegagalan model antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada antialiasing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar antialiasing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RT Cores Turing 2018 mempercepat ray tracing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -495,7 +670,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian pertanyaan terbuka seputar antialiasing. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam pertanyaan terbuka seputar antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -506,19 +681,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pertanyaan terbuka seputar antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar antialiasing. Ruang subbab sebelumnya ("Penerapan antialiasing pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan antialiasing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar antialiasing dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -528,7 +714,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian pertanyaan terbuka seputar antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -538,19 +724,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model antialiasing") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada antialiasing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar antialiasing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Phong menaungi per piksel; Gouraud per verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -560,7 +760,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian pertanyaan terbuka seputar antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -570,19 +770,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — antialiasing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar antialiasing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem anggaran 16,7 milidetik per bingkai untuk 60 fps sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar antialiasing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai antialiasing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar antialiasing dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada antialiasing, kekeliruan khas pembaca adalah tertukar antara antialiasing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -592,7 +806,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian pertanyaan terbuka seputar antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antialiasing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -602,19 +816,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar antialiasing. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar antialiasing untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -631,7 +856,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformasi: translate dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -643,19 +868,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Ruang subbab berikutnya ("Penerapan transformasi: translate, rotate, scale pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, transformasi: translate, rotate, scale meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Ke depan, hasilnya diteruskan ke "Penerapan transformasi: translate, rotate, scale pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -665,7 +901,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -677,19 +913,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung transformasi: translate, rotate, scale") dan subbab berikutnya ("Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada transformasi: translate, rotate, scale, kekeliruan khas pembaca adalah tertukar antara transformasi: translate dan rotate, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -699,7 +949,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -711,19 +961,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan transformasi: translate, rotate, scale pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan transformasi: translate, rotate, scale pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -733,7 +994,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformasi: translate dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -745,19 +1006,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -767,7 +1039,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformasi: translate tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -779,19 +1051,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale untuk dipakai pada bab berikutnya, "Grafika 2D (koordinat: Cartesian, screen". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada transformasi: translate, rotate, scale rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang transformasi: translate, rotate, scale. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Phong menaungi per piksel; Gouraud per verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -808,7 +1094,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian grafika 2D (koordinat: Cartesian, screen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafika 2D (koordinat: Cartesian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -820,19 +1106,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, grafika 2D (koordinat: Cartesian, screen meletakkan bekal bagi seluruh rangkaian grafika 2D (koordinat: Cartesian, screen. Ke depan, hasilnya diteruskan ke "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada grafika 2D (koordinat: Cartesian, screen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran 16,7 milidetik per bingkai untuk 60 fps); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -842,7 +1142,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -853,19 +1153,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: Phong menaungi per piksel; Gouraud per verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem Lumen Unreal Engine 5 mendekati iluminasi global sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan grafika 2D (koordinat: Cartesian, screen dengan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada grafika 2D (koordinat: Cartesian, screen, kekeliruan khas pembaca adalah tertukar antara grafika 2D (koordinat: Cartesian dan screen, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -875,7 +1189,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -886,19 +1200,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem RT Cores Turing 2018 mempercepat ray tracing pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Phong menaungi per piksel; Gouraud per verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada grafika 2D (koordinat: Cartesian, screen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam grafika 2D (koordinat: Cartesian, screen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -908,7 +1236,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -919,19 +1247,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem RT Cores Turing 2018 mempercepat ray tracing pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -941,7 +1280,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -952,19 +1291,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem Lumen Unreal Engine 5 mendekati iluminasi global sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan grafika 2D (koordinat: Cartesian, screen dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -974,7 +1324,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian grafika 2D (koordinat: Cartesian, screen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafika 2D (koordinat: Cartesian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -985,19 +1335,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal grafika 2D (koordinat: Cartesian, screen untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan grafika 2D (koordinat: Cartesian, screen dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1014,7 +1375,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1026,19 +1387,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem Lumen Unreal Engine 5 mendekati iluminasi global sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Ruang subbab berikutnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, grafika 2D (koordinat: Cartesian, screen meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Ke depan, hasilnya diteruskan ke "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1048,7 +1420,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1059,19 +1431,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada grafika 2D (koordinat: Cartesian, screen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran 16,7 milidetik per bingkai untuk 60 fps); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1081,7 +1467,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafika 2D (koordinat: Cartesian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1093,19 +1479,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem RT Cores Turing 2018 mempercepat ray tracing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1115,7 +1512,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1127,19 +1524,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem RT Cores Turing 2018 mempercepat ray tracing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1149,7 +1557,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1160,19 +1568,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: RT Cores Turing 2018 mempercepat ray tracing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada grafika 2D (koordinat: Cartesian, screen, kekeliruan khas pembaca adalah tertukar antara grafika 2D (koordinat: Cartesian dan screen, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1182,7 +1604,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1193,19 +1615,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1215,7 +1648,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafika 2D (koordinat: Cartesian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1226,19 +1659,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan salah tafsir yang lazim tentang grafika 2D (koordinat: Cartesian, screen dengan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1255,7 +1699,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafika 2D (koordinat: Cartesian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1267,19 +1711,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Ruang subbab berikutnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, grafika 2D (koordinat: Cartesian, screen meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Ke depan, hasilnya diteruskan ke "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1289,7 +1744,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafika 2D (koordinat: Cartesian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1300,19 +1755,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem RT Cores Turing 2018 mempercepat ray tracing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada grafika 2D (koordinat: Cartesian, screen rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Phong menaungi per piksel; Gouraud per verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1322,7 +1791,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1334,19 +1803,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") dan subbab berikutnya ("Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1356,7 +1836,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1367,19 +1847,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada grafika 2D (koordinat: Cartesian, screen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Phong menaungi per piksel; Gouraud per verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1389,7 +1883,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1400,19 +1894,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan grafika 2D (koordinat: Cartesian, screen pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1422,7 +1927,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafika 2D (koordinat: Cartesian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1433,19 +1938,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem anggaran 16,7 milidetik per bingkai untuk 60 fps dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1455,7 +1971,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafika 2D (koordinat: Cartesian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1466,19 +1982,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami grafika 2D (koordinat: Cartesian, screen untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada clipping)". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1495,7 +2022,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian besaran dan hubungan kunci pada clipping). Pada akhir subbab, pembaca sanggup membedakan clipping) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada clipping).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1505,19 +2032,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti clipping) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — clipping) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada clipping). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur clipping) diringkas oleh pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi clipping) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus clipping) dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada clipping), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data clipping) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang clipping) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, clipping) meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada clipping). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil clipping) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada clipping) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada clipping). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RT Cores Turing 2018 mempercepat ray tracing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1527,7 +2068,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian besaran dan hubungan kunci pada clipping). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai clipping) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1539,19 +2080,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti clipping) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — clipping) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada clipping). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur clipping) diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi clipping) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus clipping) dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada clipping), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data clipping) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang clipping) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada clipping). Ruang subbab sebelumnya ("Mekanisme clipping) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme clipping) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil clipping) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1561,7 +2113,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian besaran dan hubungan kunci pada clipping). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil clipping) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1572,19 +2124,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah clipping), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks clipping).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada clipping), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada clipping) yang memuat clipping): diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada clipping) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada clipping) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada clipping), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada clipping). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung clipping)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1594,7 +2157,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian besaran dan hubungan kunci pada clipping). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok clipping) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1604,19 +2167,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti clipping) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (clipping)) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada clipping) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur clipping) diringkas oleh pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi clipping) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus clipping) dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada clipping), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data clipping) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang clipping) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada clipping). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model clipping)") dan subbab berikutnya ("Pertanyaan terbuka terkait clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil clipping) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada clipping) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam besaran dan hubungan kunci pada clipping). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RT Cores Turing 2018 mempercepat ray tracing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1626,7 +2203,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian besaran dan hubungan kunci pada clipping). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai clipping) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1636,19 +2213,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: clipping) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada clipping) bertumpu pada pakem kelompok ini: RT Cores Turing 2018 mempercepat ray tracing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal clipping) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada clipping) diambil kasus yang memuat clipping), lalu clipping) dikerjakan mengikuti pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data clipping) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga clipping) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada clipping). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada clipping) untuk dipakai pada bab berikutnya, "Sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada clipping) dengan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1665,7 +2253,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1677,19 +2265,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (UI, game 2D, desain) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (UI, game 2D, desain) bertumpu pada pakem kelompok ini: RT Cores Turing 2018 mempercepat ray tracing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (UI, game 2D, desain) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) diambil kasus yang memuat aplikasi (UI, lalu aplikasi (UI, game 2D, desain) dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (UI dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (UI, game 2D, desain) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Ruang subbab berikutnya ("Penerapan aplikasi (UI, game 2D, desain) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (UI, game 2D, desain) meletakkan bekal bagi seluruh rangkaian sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (UI, game 2D, desain) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1699,7 +2298,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (UI dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1711,19 +2310,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (UI, game 2D, desain) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (UI; game 2D; desain) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (UI, game 2D, desain) diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (UI, game 2D, desain) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (UI dari awal sampai akhir: rumusan soal, penerapan pakem RT Cores Turing 2018 mempercepat ray tracing pada aplikasi (UI, game 2D, desain), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (UI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (UI, game 2D, desain) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi (UI, game 2D, desain) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (UI, game 2D, desain) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (UI, game 2D, desain) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (UI, game 2D, desain) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Phong menaungi per piksel; Gouraud per verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1733,7 +2346,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Pada akhir subbab, pembaca sanggup membedakan aplikasi (UI dari game 2D dan memilih pendekatan yang tepat untuk masing-masing di dalam sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1745,19 +2358,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (UI, game 2D, desain) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (UI, game 2D, desain) diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (UI, game 2D, desain) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (UI dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada aplikasi (UI, game 2D, desain), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (UI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (UI, game 2D, desain) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (UI, game 2D, desain) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (UI, game 2D, desain) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (UI, game 2D, desain) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1767,7 +2391,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (UI dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1779,19 +2403,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (UI, game 2D, desain) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Unsur istilah yang menyusunnya (aplikasi (UI; game 2D; desain)) diurai lebih dulu, sebab kekeliruan pada sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (UI, game 2D, desain) diringkas oleh pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (UI, game 2D, desain) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (UI dari awal sampai akhir: rumusan soal, penerapan pakem RT Cores Turing 2018 mempercepat ray tracing pada aplikasi (UI, game 2D, desain), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (UI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (UI, game 2D, desain) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (UI, game 2D, desain)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (UI, game 2D, desain) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (UI, game 2D, desain) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1801,7 +2439,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (UI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1813,19 +2451,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (UI, game 2D, desain) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (UI, game 2D, desain) diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (UI, game 2D, desain) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (UI dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada aplikasi (UI, game 2D, desain), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (UI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (UI, game 2D, desain) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal sejarah perkembangan pemahaman tentang aplikasi (UI, game 2D, desain) untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (UI, game 2D, desain) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1842,7 +2491,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1854,19 +2503,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Ruang subbab berikutnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, grafika 2D (koordinat: Cartesian, screen meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Ke depan, hasilnya diteruskan ke "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada grafika 2D (koordinat: Cartesian, screen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1876,7 +2539,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafika 2D (koordinat: Cartesian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1887,19 +2550,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada grafika 2D (koordinat: Cartesian, screen ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Phong menaungi per piksel; Gouraud per verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1909,7 +2586,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafika 2D (koordinat: Cartesian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1920,19 +2597,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem RT Cores Turing 2018 mempercepat ray tracing pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme grafika 2D (koordinat: Cartesian, screen langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Phong menaungi per piksel; Gouraud per verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1942,7 +2630,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1953,19 +2641,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1975,7 +2674,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1986,19 +2685,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang grafika 2D (koordinat: Cartesian, screen untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang clipping)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2015,7 +2725,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian salah tafsir yang lazim tentang clipping). Pada akhir subbab, pembaca sanggup membedakan clipping) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang clipping).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2025,19 +2735,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti clipping) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — clipping) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam salah tafsir yang lazim tentang clipping). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur clipping) diringkas oleh pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi clipping) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus clipping) dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada clipping), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data clipping) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang clipping) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Sejarah singkat pemahaman tentang clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, clipping) meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang clipping). Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Phong menaungi per piksel; Gouraud per verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil clipping) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2047,7 +2768,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian salah tafsir yang lazim tentang clipping). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok clipping) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2057,19 +2778,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah clipping), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks clipping).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada clipping), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang clipping) yang memuat clipping): diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada clipping) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada clipping) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada clipping), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait clipping)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2079,7 +2811,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian salah tafsir yang lazim tentang clipping). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai clipping) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2089,19 +2821,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah clipping), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks clipping).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada clipping), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang clipping) yang memuat clipping): diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada clipping) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada clipping) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada clipping), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam salah tafsir yang lazim tentang clipping). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang clipping)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada clipping) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (rendering tertunda memisahkan geometri dan pencahayaan (G-buffer)); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2111,7 +2857,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian salah tafsir yang lazim tentang clipping). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok clipping) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2121,19 +2867,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah clipping), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks clipping).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada clipping), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang clipping) yang memuat clipping): diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada clipping) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada clipping) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada clipping), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan clipping)") dan subbab berikutnya ("Sintesis sementara mengenai clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2143,7 +2900,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian salah tafsir yang lazim tentang clipping). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai clipping) — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2153,19 +2910,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah clipping), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks clipping).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada clipping), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang clipping) yang memuat clipping): diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada clipping) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada clipping) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada clipping), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang clipping). Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang clipping) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai antialiasing". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2182,7 +2950,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian bukti dan data mengenai antialiasing. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2193,19 +2961,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai antialiasing. Ruang subbab berikutnya ("Mekanisme antialiasing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, antialiasing meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai antialiasing. Ke depan, hasilnya diteruskan ke "Mekanisme antialiasing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem RT Cores Turing 2018 mempercepat ray tracing; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2215,7 +2994,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian bukti dan data mengenai antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2225,19 +3004,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Phong menaungi per piksel; Gouraud per verteks. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai antialiasing. Ruang subbab sebelumnya ("Pengertian antialiasing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian antialiasing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai antialiasing dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada antialiasing, kekeliruan khas pembaca adalah tertukar antara antialiasing dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2247,7 +3040,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian bukti dan data mengenai antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2257,19 +3050,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Istilah penyusunnya — antialiasing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai antialiasing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai antialiasing. Ruang subbab sebelumnya ("Mekanisme antialiasing langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme antialiasing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada antialiasing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai antialiasing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Lumen Unreal Engine 5 mendekati iluminasi global, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2279,7 +3086,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian bukti dan data mengenai antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2289,19 +3096,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai antialiasing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai antialiasing") dan subbab berikutnya ("Sejarah singkat pemahaman tentang antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai antialiasing dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2311,7 +3129,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian bukti dan data mengenai antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2321,19 +3139,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai antialiasing. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait antialiasing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2343,7 +3172,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian bukti dan data mengenai antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antialiasing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2353,19 +3182,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai antialiasing. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai antialiasing untuk dipakai pada bab berikutnya, "Bukti dan data mengenai transformasi: translate, rotate, scale". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2382,7 +3222,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformasi: translate tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2394,19 +3234,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai transformasi: translate, rotate, scale. Ruang subbab berikutnya ("Penerapan transformasi: translate, rotate, scale pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, transformasi: translate, rotate, scale meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Ke depan, hasilnya diteruskan ke "Penerapan transformasi: translate, rotate, scale pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada transformasi: translate, rotate, scale rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai transformasi: translate, rotate, scale. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem RT Cores Turing 2018 mempercepat ray tracing, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2416,7 +3270,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformasi: translate dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2428,19 +3282,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai transformasi: translate, rotate, scale yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Mekanisme transformasi: translate, rotate, scale langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme transformasi: translate, rotate, scale langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada transformasi: translate, rotate, scale ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Phong menaungi per piksel; Gouraud per verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2450,7 +3318,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2462,19 +3330,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan transformasi: translate, rotate, scale pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan transformasi: translate, rotate, scale pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada transformasi: translate, rotate, scale rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai transformasi: translate, rotate, scale. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Lumen Unreal Engine 5 mendekati iluminasi global, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2484,7 +3366,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2496,19 +3378,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai transformasi: translate, rotate, scale yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2518,7 +3411,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformasi: translate dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2530,19 +3423,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai transformasi: translate, rotate, scale. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait transformasi: translate, rotate, scale") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai transformasi: translate, rotate, scale dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada transformasi: translate, rotate, scale, kekeliruan khas pembaca adalah tertukar antara transformasi: translate dan rotate, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2552,7 +3459,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformasi: translate dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2564,19 +3471,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai transformasi: translate, rotate, scale. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai transformasi: translate, rotate, scale yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale") dan subbab berikutnya ("Sintesis sementara mengenai transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2586,7 +3504,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian bukti dan data mengenai transformasi: translate, rotate, scale. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformasi: translate tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2598,19 +3516,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai transformasi: translate, rotate, scale untuk dipakai pada bab berikutnya, "Pendalaman: transformasi: translate, rotate, scale". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai transformasi: translate, rotate, scale dengan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2627,7 +3556,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian pendalaman: transformasi: translate, rotate, scale. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformasi: translate dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2639,19 +3568,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: transformasi: translate, rotate, scale yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, transformasi: translate, rotate, scale meletakkan bekal bagi seluruh rangkaian pendalaman: transformasi: translate, rotate, scale. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2661,7 +3601,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian pendalaman: transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2673,19 +3613,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Pengertian transformasi: translate, rotate, scale dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian transformasi: translate, rotate, scale dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada transformasi: translate, rotate, scale rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: transformasi: translate, rotate, scale. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2695,7 +3649,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian pendalaman: transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2707,19 +3661,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — pipeline hibrida meraster visibilitas utama, meray efek pilihan. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada pendalaman: transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale") dan subbab berikutnya ("Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: transformasi: translate, rotate, scale dengan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2729,7 +3694,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian pendalaman: transformasi: translate, rotate, scale. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2741,19 +3706,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada pendalaman: transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung transformasi: translate, rotate, scale") dan subbab berikutnya ("Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2763,7 +3739,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian pendalaman: transformasi: translate, rotate, scale. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformasi: translate tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2775,19 +3751,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale") dan subbab berikutnya ("Pertanyaan terbuka terkait transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada transformasi: translate, rotate, scale rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: transformasi: translate, rotate, scale. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2797,7 +3787,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian pendalaman: transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2809,19 +3799,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale") dan subbab berikutnya ("Sejarah singkat pemahaman tentang transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2831,7 +3832,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian pendalaman: transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2843,19 +3844,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada pendalaman: transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem Lumen Unreal Engine 5 mendekati iluminasi global sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: transformasi: translate, rotate, scale untuk dipakai pada bab berikutnya, "Model teoretis untuk grafika 2D (koordinat: Cartesian, screen". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan pendalaman: transformasi: translate, rotate, scale dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2872,7 +3884,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafika 2D (koordinat: Cartesian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2884,19 +3896,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti grafika 2D (koordinat: Cartesian, screen sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur grafika 2D (koordinat: Cartesian, screen diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi grafika 2D (koordinat: Cartesian, screen pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus grafika 2D (koordinat: Cartesian dari awal sampai akhir: rumusan soal, penerapan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) pada grafika 2D (koordinat: Cartesian, screen, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data grafika 2D (koordinat: Cartesian yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang grafika 2D (koordinat: Cartesian, screen dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, grafika 2D (koordinat: Cartesian, screen meletakkan bekal bagi seluruh rangkaian model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil grafika 2D (koordinat: Cartesian, screen sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2906,7 +3929,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2918,19 +3941,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — grafika 2D (koordinat: Cartesian; screen — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk grafika 2D (koordinat: Cartesian, screen, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: RT Cores Turing 2018 mempercepat ray tracing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk grafika 2D (koordinat: Cartesian, screen dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian grafika 2D (koordinat: Cartesian, screen dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk grafika 2D (koordinat: Cartesian, screen dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2940,7 +3974,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok grafika 2D (koordinat: Cartesian tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2951,19 +3985,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem anggaran 16,7 milidetik per bingkai untuk 60 fps sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk grafika 2D (koordinat: Cartesian, screen dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada grafika 2D (koordinat: Cartesian, screen, kekeliruan khas pembaca adalah tertukar antara grafika 2D (koordinat: Cartesian dan screen, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2973,7 +4021,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai grafika 2D (koordinat: Cartesian — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2984,19 +4032,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3006,7 +4065,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Pada akhir subbab, pembaca sanggup membedakan grafika 2D (koordinat: Cartesian dari screen dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3017,19 +4076,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: grafika 2D (koordinat: Cartesian, screen dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — grafika 2D (koordinat: Cartesian; screen — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada grafika 2D (koordinat: Cartesian, screen bertumpu pada pakem kelompok ini: RT Cores Turing 2018 mempercepat ray tracing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal grafika 2D (koordinat: Cartesian, screen dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk grafika 2D (koordinat: Cartesian, screen diambil kasus yang memuat grafika 2D (koordinat: Cartesian, lalu grafika 2D (koordinat: Cartesian, screen dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data grafika 2D (koordinat: Cartesian dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga grafika 2D (koordinat: Cartesian, screen harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen") dan subbab berikutnya ("Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai grafika 2D (koordinat: Cartesian, screen", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk grafika 2D (koordinat: Cartesian, screen dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3039,7 +4109,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan grafika 2D (koordinat: Cartesian, screen secara tepat dalam rangkaian model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil grafika 2D (koordinat: Cartesian dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3050,19 +4120,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah grafika 2D (koordinat: Cartesian, screen, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Unsur istilah yang menyusunnya (grafika 2D (koordinat: Cartesian; screen) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk grafika 2D (koordinat: Cartesian, screen umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks grafika 2D (koordinat: Cartesian, screen.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk grafika 2D (koordinat: Cartesian, screen yang memuat grafika 2D (koordinat: Cartesian: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada grafika 2D (koordinat: Cartesian, screen baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada grafika 2D (koordinat: Cartesian diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada grafika 2D (koordinat: Cartesian, screen, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk grafika 2D (koordinat: Cartesian, screen. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam grafika 2D (koordinat: Cartesian, screen" sebagai bekal masuk; tanpa bekal itu, grafika 2D (koordinat: Cartesian, screen kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk grafika 2D (koordinat: Cartesian, screen untuk dipakai pada bab berikutnya, "Besaran dan hubungan kunci pada transformasi: translate, rotate, scale". Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3079,7 +4160,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3091,19 +4172,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang besaran dan hubungan kunci pada transformasi: translate, rotate, scale yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan transformasi: translate, rotate, scale pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, transformasi: translate, rotate, scale meletakkan bekal bagi seluruh rangkaian besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Ke depan, hasilnya diteruskan ke "Penerapan transformasi: translate, rotate, scale pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada transformasi: translate, rotate, scale ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran 16,7 milidetik per bingkai untuk 60 fps); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3113,7 +4208,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3125,19 +4220,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale") dan subbab berikutnya ("Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada transformasi: translate, rotate, scale dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada transformasi: translate, rotate, scale, kekeliruan khas pembaca adalah tertukar antara transformasi: translate dan rotate, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3147,7 +4256,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Pada akhir subbab, pembaca sanggup membedakan transformasi: translate dari rotate dan memilih pendekatan yang tepat untuk masing-masing di dalam besaran dan hubungan kunci pada transformasi: translate, rotate, scale.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3159,19 +4268,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (transformasi: translate; rotate; scale) diurai lebih dulu, sebab kekeliruan pada besaran dan hubungan kunci pada transformasi: translate, rotate, scale umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini besaran dan hubungan kunci pada transformasi: translate, rotate, scale dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan transformasi: translate, rotate, scale pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan transformasi: translate, rotate, scale pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada transformasi: translate, rotate, scale dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3181,7 +4301,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3193,19 +4313,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di besaran dan hubungan kunci pada transformasi: translate, rotate, scale, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada transformasi: translate, rotate, scale dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada transformasi: translate, rotate, scale, kekeliruan khas pembaca adalah tertukar antara transformasi: translate dan rotate, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3215,7 +4349,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil transformasi: translate dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3227,19 +4361,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi besaran dan hubungan kunci pada transformasi: translate, rotate, scale diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem RT Cores Turing 2018 mempercepat ray tracing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam besaran dan hubungan kunci pada transformasi: translate, rotate, scale. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal besaran dan hubungan kunci pada transformasi: translate, rotate, scale untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi (UI, game 2D, desain)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan besaran dan hubungan kunci pada transformasi: translate, rotate, scale dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3256,7 +4401,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3268,19 +4413,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (UI, game 2D, desain), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Unsur istilah yang menyusunnya (aplikasi (UI; game 2D; desain)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (UI, game 2D, desain) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (UI, game 2D, desain).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (UI, game 2D, desain), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (UI, game 2D, desain) yang memuat aplikasi (UI: diketahui dan ditanyakan ditulis lebih dulu, pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan diterapkan pada aplikasi (UI, game 2D, desain) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (UI diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (UI, game 2D, desain), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme aplikasi (UI, game 2D, desain) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (UI, game 2D, desain) meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi (UI, game 2D, desain) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem RT Cores Turing 2018 mempercepat ray tracing dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (UI, game 2D, desain) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Phong menaungi per piksel; Gouraud per verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3290,7 +4449,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3302,19 +4461,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (UI, game 2D, desain) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (UI; game 2D; desain) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (UI, game 2D, desain), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (UI, game 2D, desain) diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (UI, game 2D, desain) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (UI dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada aplikasi (UI, game 2D, desain), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (UI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (UI, game 2D, desain) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (UI, game 2D, desain). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (UI, game 2D, desain)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (UI, game 2D, desain) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (UI, game 2D, desain) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi (UI, game 2D, desain). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3324,7 +4497,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Pada akhir subbab, pembaca sanggup membedakan aplikasi (UI dari game 2D dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi (UI, game 2D, desain).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3336,19 +4509,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (UI, game 2D, desain), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (UI, game 2D, desain).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (UI, game 2D, desain), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (UI, game 2D, desain) yang memuat aplikasi (UI: diketahui dan ditanyakan ditulis lebih dulu, pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) diterapkan pada aplikasi (UI, game 2D, desain) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (UI diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (UI, game 2D, desain), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi (UI, game 2D, desain) langkah demi langkah") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (UI, game 2D, desain) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (UI, game 2D, desain) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3358,7 +4545,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3370,19 +4557,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (UI, game 2D, desain), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (UI; game 2D; desain) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (UI, game 2D, desain), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (UI, game 2D, desain).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (UI, game 2D, desain), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (UI, game 2D, desain) yang memuat aplikasi (UI: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada aplikasi (UI, game 2D, desain) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (UI diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (UI, game 2D, desain), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3392,7 +4590,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Pada akhir subbab, pembaca sanggup membedakan aplikasi (UI dari game 2D dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi (UI, game 2D, desain).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3404,19 +4602,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (UI, game 2D, desain) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (UI, game 2D, desain) diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (UI, game 2D, desain) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (UI dari awal sampai akhir: rumusan soal, penerapan pakem RT Cores Turing 2018 mempercepat ray tracing pada aplikasi (UI, game 2D, desain), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (UI yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (UI, game 2D, desain) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi (UI, game 2D, desain). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi (UI, game 2D, desain)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (UI, game 2D, desain) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3426,7 +4635,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (UI dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3438,19 +4647,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (UI, game 2D, desain), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (UI, game 2D, desain).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (UI, game 2D, desain), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (UI, game 2D, desain) yang memuat aplikasi (UI: diketahui dan ditanyakan ditulis lebih dulu, pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) diterapkan pada aplikasi (UI, game 2D, desain) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (UI diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (UI, game 2D, desain), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (UI, game 2D, desain). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem anggaran 16,7 milidetik per bingkai untuk 60 fps dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (UI, game 2D, desain) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3460,7 +4683,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian mekanisme di balik aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3472,19 +4695,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (UI, game 2D, desain) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (UI, game 2D, desain) bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (UI, game 2D, desain) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (UI, game 2D, desain) diambil kasus yang memuat aplikasi (UI, lalu aplikasi (UI, game 2D, desain) dikerjakan mengikuti pakem anggaran 16,7 milidetik per bingkai untuk 60 fps sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (UI dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (UI, game 2D, desain) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi (UI, game 2D, desain) untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada antialiasing". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (UI, game 2D, desain) dengan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3501,7 +4735,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3512,19 +4746,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada antialiasing. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, antialiasing meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada antialiasing dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3534,7 +4779,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3546,19 +4791,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada antialiasing. Ruang subbab sebelumnya ("Pengertian antialiasing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan antialiasing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian antialiasing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan antialiasing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada antialiasing dengan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3568,7 +4824,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antialiasing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3578,19 +4834,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada antialiasing. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung antialiasing") dan subbab berikutnya ("Pertanyaan terbuka terkait antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada antialiasing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran 16,7 milidetik per bingkai untuk 60 fps); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3600,7 +4870,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3610,19 +4880,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada antialiasing. Ruang subbab sebelumnya ("Penerapan antialiasing pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan antialiasing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3632,7 +4913,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antialiasing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3642,19 +4923,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait antialiasing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3664,7 +4956,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antialiasing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3674,19 +4966,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada antialiasing. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang antialiasing") dan subbab berikutnya ("Sintesis sementara mengenai antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada antialiasing dengan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3696,7 +4999,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3706,19 +5009,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: Lumen Unreal Engine 5 mendekati iluminasi global. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem RT Cores Turing 2018 mempercepat ray tracing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada antialiasing. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada antialiasing untuk dipakai pada bab berikutnya, "Studi kasus: transformasi: translate, rotate, scale pada sistem nyata". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada antialiasing dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3735,7 +5049,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3747,19 +5061,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Pembaca dikenalkan pada kosakata pokoknya — transformasi: translate; rotate; scale — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di studi kasus: transformasi: translate, rotate, scale pada sistem nyata, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: transformasi: translate, rotate, scale pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, transformasi: translate, rotate, scale meletakkan bekal bagi seluruh rangkaian studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3769,7 +5094,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3781,19 +5106,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: RT Cores Turing 2018 mempercepat ray tracing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: transformasi: translate, rotate, scale pada sistem nyata diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem Lumen Unreal Engine 5 mendekati iluminasi global sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Ruang subbab sebelumnya ("Pengertian transformasi: translate, rotate, scale dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme transformasi: translate, rotate, scale langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian transformasi: translate, rotate, scale dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme transformasi: translate, rotate, scale langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan studi kasus: transformasi: translate, rotate, scale pada sistem nyata dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada transformasi: translate, rotate, scale, kekeliruan khas pembaca adalah tertukar antara transformasi: translate dan rotate, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3803,7 +5142,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformasi: translate tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3815,19 +5154,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah transformasi: translate, rotate, scale, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks transformasi: translate, rotate, scale.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada transformasi: translate, rotate, scale, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang studi kasus: transformasi: translate, rotate, scale pada sistem nyata yang memuat transformasi: translate: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada transformasi: translate, rotate, scale baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada transformasi: translate diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada transformasi: translate, rotate, scale, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale") dan subbab berikutnya ("Sejarah singkat pemahaman tentang transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada transformasi: translate, rotate, scale ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3837,7 +5190,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok transformasi: translate tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3849,19 +5202,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: transformasi: translate, rotate, scale dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada transformasi: translate, rotate, scale bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal transformasi: translate, rotate, scale dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi studi kasus: transformasi: translate, rotate, scale pada sistem nyata diambil kasus yang memuat transformasi: translate, lalu transformasi: translate, rotate, scale dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data transformasi: translate dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga transformasi: translate, rotate, scale harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini studi kasus: transformasi: translate, rotate, scale pada sistem nyata dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme transformasi: translate, rotate, scale langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme transformasi: translate, rotate, scale langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan transformasi: translate, rotate, scale", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan studi kasus: transformasi: translate, rotate, scale pada sistem nyata dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3871,7 +5235,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan transformasi: translate, rotate, scale secara tepat dalam rangkaian studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai transformasi: translate — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3883,19 +5247,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti transformasi: translate, rotate, scale sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — transformasi: translate; rotate; scale — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur transformasi: translate, rotate, scale diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi transformasi: translate, rotate, scale pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus transformasi: translate dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada transformasi: translate, rotate, scale, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data transformasi: translate yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang transformasi: translate, rotate, scale dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang transformasi: translate, rotate, scale") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang transformasi: translate, rotate, scale" sebagai bekal masuk; tanpa bekal itu, transformasi: translate, rotate, scale kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal studi kasus: transformasi: translate, rotate, scale pada sistem nyata untuk dipakai pada bab berikutnya, "Model teoretis untuk antialiasing". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil transformasi: translate, rotate, scale sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada transformasi: translate, rotate, scale rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam studi kasus: transformasi: translate, rotate, scale pada sistem nyata. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer), dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3912,7 +5290,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian model teoretis untuk antialiasing. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3923,19 +5301,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Istilah penyusunnya — antialiasing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk antialiasing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk antialiasing. Ruang subbab berikutnya ("Mekanisme antialiasing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, antialiasing meletakkan bekal bagi seluruh rangkaian model teoretis untuk antialiasing. Ke depan, hasilnya diteruskan ke "Mekanisme antialiasing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk antialiasing dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3945,7 +5334,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian model teoretis untuk antialiasing. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3955,19 +5344,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian antialiasing dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan antialiasing pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian antialiasing dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan antialiasing pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada antialiasing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3977,7 +5380,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian model teoretis untuk antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3987,19 +5390,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem Phong menaungi per piksel; Gouraud per verteks diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk antialiasing. Ruang subbab sebelumnya ("Mekanisme antialiasing langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme antialiasing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada antialiasing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (RT Cores Turing 2018 mempercepat ray tracing); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4009,7 +5426,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian model teoretis untuk antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4019,19 +5436,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Phong menaungi per piksel; Gouraud per verteks. Istilah penyusunnya — antialiasing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk antialiasing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan antialiasing pada kasus nyata") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan antialiasing pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada antialiasing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pipeline hibrida meraster visibilitas utama, meray efek pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4041,7 +5472,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian model teoretis untuk antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4051,19 +5482,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk antialiasing yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk antialiasing. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai antialiasing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada antialiasing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pipeline hibrida meraster visibilitas utama, meray efek pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4073,7 +5518,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian model teoretis untuk antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antialiasing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4083,19 +5528,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: Phong menaungi per piksel; Gouraud per verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem RT Cores Turing 2018 mempercepat ray tracing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan antialiasing") dan subbab berikutnya ("Sintesis sementara mengenai antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk antialiasing dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4105,7 +5561,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian model teoretis untuk antialiasing. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok antialiasing tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4115,19 +5571,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: Phong menaungi per piksel; Gouraud per verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk antialiasing diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk antialiasing. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk antialiasing untuk dipakai pada bab berikutnya, "Keterkaitan antialiasing dengan bahasan lain di buku ini". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan model teoretis untuk antialiasing dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4144,7 +5611,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian keterkaitan antialiasing dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil antialiasing dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4155,19 +5622,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah antialiasing, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan antialiasing dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks antialiasing.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada antialiasing, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan antialiasing dengan bahasan lain di buku ini yang memuat antialiasing: diketahui dan ditanyakan ditulis lebih dulu, pakem Phong menaungi per piksel; Gouraud per verteks diterapkan pada antialiasing baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada antialiasing diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada antialiasing, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Ruang subbab berikutnya ("Mekanisme antialiasing langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, antialiasing meletakkan bekal bagi seluruh rangkaian keterkaitan antialiasing dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Mekanisme antialiasing langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada antialiasing ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Lumen Unreal Engine 5 mendekati iluminasi global); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4177,7 +5658,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian keterkaitan antialiasing dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan antialiasing dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4187,19 +5668,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan antialiasing dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Lumen Unreal Engine 5 mendekati iluminasi global. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem RT Cores Turing 2018 mempercepat ray tracing pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar antialiasing") dan subbab berikutnya ("Bukti, data, dan contoh pendukung antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada antialiasing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Lumen Unreal Engine 5 mendekati iluminasi global, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4209,7 +5704,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian keterkaitan antialiasing dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4221,19 +5716,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: antialiasing dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (antialiasing) diurai lebih dulu, sebab kekeliruan pada keterkaitan antialiasing dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada antialiasing bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal antialiasing dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan antialiasing dengan bahasan lain di buku ini diambil kasus yang memuat antialiasing, lalu antialiasing dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data antialiasing dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga antialiasing harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Mekanisme antialiasing langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme antialiasing langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan keterkaitan antialiasing dengan bahasan lain di buku ini dengan pakem Lumen Unreal Engine 5 mendekati iluminasi global; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4243,7 +5749,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian keterkaitan antialiasing dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan antialiasing dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4253,19 +5759,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — antialiasing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem Phong menaungi per piksel; Gouraud per verteks pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan antialiasing dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung antialiasing") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada antialiasing rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4275,7 +5795,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian keterkaitan antialiasing dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan antialiasing dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan antialiasing dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4285,19 +5805,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Pembaca dikenalkan pada kosakata pokoknya — antialiasing — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan antialiasing dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai antialiasing") dan subbab berikutnya ("Sintesis sementara mengenai antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai antialiasing", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4307,7 +5838,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan antialiasing secara tepat dalam rangkaian keterkaitan antialiasing dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai antialiasing — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4317,19 +5848,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti antialiasing sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Istilah penyusunnya — antialiasing — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan antialiasing dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur antialiasing diringkas oleh pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi antialiasing pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus antialiasing dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada antialiasing, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data antialiasing yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang antialiasing dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan antialiasing dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam antialiasing") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam antialiasing" sebagai bekal masuk; tanpa bekal itu, antialiasing kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan antialiasing dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Contoh penerapan gagasan clipping)". Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil antialiasing sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4346,7 +5888,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian contoh penerapan gagasan clipping). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok clipping) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4357,19 +5899,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti clipping) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (clipping)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan clipping) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur clipping) diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi clipping) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus clipping) dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada clipping), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data clipping) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang clipping) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan clipping). Ruang subbab berikutnya ("Mekanisme clipping) langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, clipping) meletakkan bekal bagi seluruh rangkaian contoh penerapan gagasan clipping). Ke depan, hasilnya diteruskan ke "Mekanisme clipping) langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Phong menaungi per piksel; Gouraud per verteks; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil clipping) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4379,7 +5932,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian contoh penerapan gagasan clipping). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil clipping) dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4389,19 +5942,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: clipping) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — clipping) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan clipping). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada clipping) bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal clipping) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan clipping) diambil kasus yang memuat clipping), lalu clipping) dikerjakan mengikuti pakem RT Cores Turing 2018 mempercepat ray tracing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data clipping) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga clipping) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian clipping) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian clipping) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan clipping) dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada clipping), kekeliruan khas pembaca adalah tertukar antara clipping) dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4411,7 +5978,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian contoh penerapan gagasan clipping). Pada akhir subbab, pembaca sanggup membedakan clipping) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan clipping).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4423,19 +5990,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti clipping) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Unsur istilah yang menyusunnya (clipping)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan clipping) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur clipping) diringkas oleh pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi clipping) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus clipping) dari awal sampai akhir: rumusan soal, penerapan pakem Lumen Unreal Engine 5 mendekati iluminasi global pada clipping), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data clipping) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang clipping) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme clipping) langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme clipping) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil clipping) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4445,7 +6023,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian contoh penerapan gagasan clipping). Pada akhir subbab, pembaca sanggup membedakan clipping) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan clipping).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4456,19 +6034,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: clipping) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Unsur istilah yang menyusunnya (clipping)) diurai lebih dulu, sebab kekeliruan pada contoh penerapan gagasan clipping) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada clipping) bertumpu pada pakem kelompok ini: Phong menaungi per piksel; Gouraud per verteks. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal clipping) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan clipping) diambil kasus yang memuat clipping), lalu clipping) dikerjakan mengikuti pakem RT Cores Turing 2018 mempercepat ray tracing sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data clipping) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga clipping) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan clipping). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung clipping)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan clipping) dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4478,7 +6067,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian contoh penerapan gagasan clipping). Pada akhir subbab, pembaca sanggup membedakan clipping) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan clipping).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4488,19 +6077,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah clipping), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks clipping).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada clipping), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang contoh penerapan gagasan clipping) yang memuat clipping): diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada clipping) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada clipping) diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada clipping), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam contoh penerapan gagasan clipping). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model clipping)") dan subbab berikutnya ("Pertanyaan terbuka terkait clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada clipping) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Phong menaungi per piksel; Gouraud per verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4510,7 +6113,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian contoh penerapan gagasan clipping). Pada akhir subbab, pembaca sanggup membedakan clipping) dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam contoh penerapan gagasan clipping).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4520,19 +6123,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti clipping) sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — clipping) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di contoh penerapan gagasan clipping), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur clipping) diringkas oleh pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi clipping) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus clipping) dari awal sampai akhir: rumusan soal, penerapan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan pada clipping), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data clipping) yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang clipping) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai clipping)") dan subbab berikutnya ("Sintesis sementara mengenai clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai clipping)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem anggaran 16,7 milidetik per bingkai untuk 60 fps; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil clipping) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4542,7 +6156,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan clipping) secara tepat dalam rangkaian contoh penerapan gagasan clipping). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok clipping) tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4552,19 +6166,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: clipping) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — RT Cores Turing 2018 mempercepat ray tracing. Istilah penyusunnya — clipping) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam contoh penerapan gagasan clipping). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada clipping) bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal clipping) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi contoh penerapan gagasan clipping) diambil kasus yang memuat clipping), lalu clipping) dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data clipping) dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga clipping) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini contoh penerapan gagasan clipping) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait clipping)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait clipping)" sebagai bekal masuk; tanpa bekal itu, clipping) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal contoh penerapan gagasan clipping) untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi (UI, game 2D, desain)". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan contoh penerapan gagasan clipping) dengan pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4581,7 +6206,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4593,19 +6218,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (UI, game 2D, desain), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran 16,7 milidetik per bingkai untuk 60 fps. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (UI, game 2D, desain).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (UI, game 2D, desain), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi (UI, game 2D, desain) yang memuat aplikasi (UI: diketahui dan ditanyakan ditulis lebih dulu, pakem Phong menaungi per piksel; Gouraud per verteks diterapkan pada aplikasi (UI, game 2D, desain) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (UI diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (UI, game 2D, desain), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi (UI, game 2D, desain). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (UI, game 2D, desain) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi (UI, game 2D, desain). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Lumen Unreal Engine 5 mendekati iluminasi global dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (UI, game 2D, desain) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran 16,7 milidetik per bingkai untuk 60 fps); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4615,7 +6254,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4627,19 +6266,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (UI, game 2D, desain), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: anggaran 16,7 milidetik per bingkai untuk 60 fps. Istilah penyusunnya — aplikasi (UI; game 2D; desain) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi (UI, game 2D, desain). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: RT Cores Turing 2018 mempercepat ray tracing. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (UI, game 2D, desain).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (UI, game 2D, desain), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi (UI, game 2D, desain) yang memuat aplikasi (UI: diketahui dan ditanyakan ditulis lebih dulu, pakem Phong menaungi per piksel; Gouraud per verteks diterapkan pada aplikasi (UI, game 2D, desain) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (UI diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (UI, game 2D, desain), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi (UI, game 2D, desain) langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi (UI, game 2D, desain) langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4649,7 +6299,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (UI, game 2D, desain). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (UI — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4661,19 +6311,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (UI, game 2D, desain), dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Pembaca dikenalkan pada kosakata pokoknya — aplikasi (UI; game 2D; desain) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi (UI, game 2D, desain), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (UI, game 2D, desain).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (UI, game 2D, desain), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi (UI, game 2D, desain) yang memuat aplikasi (UI: diketahui dan ditanyakan ditulis lebih dulu, pakem RT Cores Turing 2018 mempercepat ray tracing diterapkan pada aplikasi (UI, game 2D, desain) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (UI diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (UI, game 2D, desain), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (UI, game 2D, desain). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi (UI, game 2D, desain)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem anggaran 16,7 milidetik per bingkai untuk 60 fps dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (UI, game 2D, desain) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (pipeline hibrida meraster visibilitas utama, meray efek pilihan); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4683,7 +6347,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (UI, game 2D, desain). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (UI tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4695,19 +6359,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (UI, game 2D, desain) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (UI; game 2D; desain) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi (UI, game 2D, desain), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (UI, game 2D, desain) bertumpu pada pakem kelompok ini: anggaran 16,7 milidetik per bingkai untuk 60 fps. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (UI, game 2D, desain) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (UI, game 2D, desain) diambil kasus yang memuat aplikasi (UI, lalu aplikasi (UI, game 2D, desain) dikerjakan mengikuti pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (UI dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (UI, game 2D, desain) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi (UI, game 2D, desain) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (UI, game 2D, desain)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (UI, game 2D, desain) dengan pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer); menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4717,7 +6392,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (UI, game 2D, desain) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (UI, game 2D, desain). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (UI dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4729,19 +6404,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (UI, game 2D, desain) dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (UI; game 2D; desain) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi (UI, game 2D, desain), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (UI, game 2D, desain) bertumpu pada pakem kelompok ini: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (UI, game 2D, desain) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (UI, game 2D, desain) diambil kasus yang memuat aplikasi (UI, lalu aplikasi (UI, game 2D, desain) dikerjakan mengikuti pakem Phong menaungi per piksel; Gouraud per verteks sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (UI dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (UI, game 2D, desain) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (UI, game 2D, desain). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (UI, game 2D, desain)" sebagai bekal masuk; tanpa bekal itu, aplikasi (UI, game 2D, desain) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi (UI, game 2D, desain) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing". Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (UI, game 2D, desain) dengan pakem RT Cores Turing 2018 mempercepat ray tracing; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (UI, game 2D, desain), kekeliruan khas pembaca adalah tertukar antara aplikasi (UI dan game 2D, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4758,7 +6447,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4769,19 +6458,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok Grafika Komputer dan Rendering: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem anggaran 16,7 milidetik per bingkai untuk 60 fps pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Grafika, Antarmuka, dan Multimedia ditopang oleh pakem Lumen Unreal Engine 5 mendekati iluminasi global; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem Phong menaungi per piksel; Gouraud per verteks, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4791,7 +6494,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil sintesis dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4803,19 +6506,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: sintesis dan pertanyaan terbuka buku ini dipahami mengikuti pakem kelompok Grafika Komputer dan Rendering — pipeline hibrida meraster visibilitas utama, meray efek pilihan. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada sintesis dan pertanyaan terbuka buku ini bertumpu pada pakem kelompok ini: RT Cores Turing 2018 mempercepat ray tracing. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal sintesis dan pertanyaan terbuka buku ini dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing diambil kasus yang memuat sintesis, lalu sintesis dan pertanyaan terbuka buku ini dikerjakan mengikuti pakem anggaran 16,7 milidetik per bingkai untuk 60 fps sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data sintesis dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga sintesis dan pertanyaan terbuka buku ini harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme sintesis dan pertanyaan terbuka buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Grafika, Antarmuka, dan Multimedia, subbab ini menempati simpul yang menghubungkan sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing dengan pakem Phong menaungi per piksel; Gouraud per verteks; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4825,7 +6539,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4837,19 +6551,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Unsur istilah yang menyusunnya (sintesis; pertanyaan terbuka buku ini) diurai lebih dulu, sebab kekeliruan pada sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: pipeline hibrida meraster visibilitas utama, meray efek pilihan. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem rendering tertunda memisahkan geometri dan pencahayaan (G-buffer) diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4859,7 +6584,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4870,19 +6595,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: RT Cores Turing 2018 mempercepat ray tracing. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: rendering tertunda memisahkan geometri dan pencahayaan (G-buffer). Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem Lumen Unreal Engine 5 mendekati iluminasi global diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem Phong menaungi per piksel; Gouraud per verteks dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4892,7 +6628,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4903,19 +6639,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok Grafika Komputer dan Rendering: Lumen Unreal Engine 5 mendekati iluminasi global. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: Phong menaungi per piksel; Gouraud per verteks. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran 16,7 milidetik per bingkai untuk 60 fps diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: grafika 2D: Koordinat, Transformasi, dan Antialiasing. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok Grafika Komputer dan Rendering. Pada peta cabang Grafika, Antarmuka, dan Multimedia, pokok ini bertumpu pada pakem pipeline hibrida meraster visibilitas utama, meray efek pilihan dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada sintesis dan pertanyaan terbuka buku ini ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (Phong menaungi per piksel; Gouraud per verteks); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 

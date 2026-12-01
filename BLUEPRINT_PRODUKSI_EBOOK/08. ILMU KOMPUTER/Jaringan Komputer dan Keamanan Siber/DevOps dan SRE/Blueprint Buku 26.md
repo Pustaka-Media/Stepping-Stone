@@ -15,7 +15,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: docker: Container dan Image. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai peta — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -26,19 +26,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: docker: Container dan Image umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: docker: Container dan Image. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, peta dan kedudukan bahasan buku ini meletakkan bekal bagi seluruh rangkaian peta dan kedudukan bahasan: docker: Container dan Image. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada peta dan kedudukan bahasan buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam peta dan kedudukan bahasan: docker: Container dan Image. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anggaran galat mengatur kecepatan rilis fitur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -48,7 +62,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: docker: Container dan Image. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: docker: Container dan Image.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -60,19 +74,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok DevOps dan SRE: anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — peta; kedudukan bahasan buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di peta dan kedudukan bahasan: docker: Container dan Image, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: docker: Container dan Image yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: docker: Container dan Image. Ruang subbab sebelumnya ("Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah") dan subbab berikutnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme peta dan kedudukan bahasan buku ini langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -82,7 +107,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: docker: Container dan Image. Pada akhir subbab, pembaca sanggup membedakan peta dari kedudukan bahasan buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam peta dan kedudukan bahasan: docker: Container dan Image.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -93,19 +118,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: docker: Container dan Image. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: docker: Container dan Image yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: docker: Container dan Image. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -115,7 +151,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: docker: Container dan Image. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -126,19 +162,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah peta dan kedudukan bahasan buku ini, dibaca persis dalam pakem kelompok DevOps dan SRE: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Unsur istilah yang menyusunnya (peta; kedudukan bahasan buku ini) diurai lebih dulu, sebab kekeliruan pada peta dan kedudukan bahasan: docker: Container dan Image umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks peta dan kedudukan bahasan buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada peta dan kedudukan bahasan buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang peta dan kedudukan bahasan: docker: Container dan Image yang memuat peta: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada peta dan kedudukan bahasan buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada peta diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada peta dan kedudukan bahasan buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam peta dan kedudukan bahasan: docker: Container dan Image. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini") dan subbab berikutnya ("Sintesis sementara mengenai peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai peta dan kedudukan bahasan buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem GitOps Argo CD memangkas MTTR sampai 64 persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -148,7 +195,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan peta dan kedudukan bahasan buku ini secara tepat dalam rangkaian peta dan kedudukan bahasan: docker: Container dan Image. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok peta tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -159,19 +206,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti peta dan kedudukan bahasan buku ini sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Istilah penyusunnya — peta; kedudukan bahasan buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam peta dan kedudukan bahasan: docker: Container dan Image. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur peta dan kedudukan bahasan buku ini diringkas oleh pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi peta dan kedudukan bahasan buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus peta dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada peta dan kedudukan bahasan buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data peta yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang peta dan kedudukan bahasan buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam peta dan kedudukan bahasan: docker: Container dan Image. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam peta dan kedudukan bahasan buku ini" sebagai bekal masuk; tanpa bekal itu, peta dan kedudukan bahasan buku ini kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal peta dan kedudukan bahasan: docker: Container dan Image untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi (konsistensi environment, microservices)". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem SLO ditulis sebagai kode Terraform; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil peta dan kedudukan bahasan buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -188,7 +246,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (konsistensi environment, microservices). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (konsistensi environment tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -200,19 +258,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi (konsistensi environment; microservices)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi (konsistensi environment, microservices) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (konsistensi environment, microservices) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi (konsistensi environment, microservices). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (konsistensi environment, microservices) dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (konsistensi environment, microservices), kekeliruan khas pembaca adalah tertukar antara aplikasi (konsistensi environment dan microservices), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -222,7 +294,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -233,19 +305,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (konsistensi environment, microservices) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (konsistensi environment; microservices) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi (konsistensi environment, microservices), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (konsistensi environment, microservices) diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (konsistensi environment, microservices) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (konsistensi environment dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi (konsistensi environment, microservices), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (konsistensi environment yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (konsistensi environment, microservices) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (konsistensi environment, microservices) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (konsistensi environment, microservices) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai aplikasi (konsistensi environment, microservices). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -255,7 +341,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (konsistensi environment, microservices). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (konsistensi environment dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -267,19 +353,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (konsistensi environment, microservices) dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -289,7 +386,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -300,19 +397,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: SLO ditulis sebagai kode Terraform. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem anggaran galat mengatur kecepatan rilis fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi (konsistensi environment, microservices)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (konsistensi environment, microservices) dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (konsistensi environment, microservices), kekeliruan khas pembaca adalah tertukar antara aplikasi (konsistensi environment dan microservices), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -322,7 +433,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian bukti dan data mengenai aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -333,19 +444,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem anggaran galat mengatur kecepatan rilis fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi (konsistensi environment, microservices) untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi di industri Indonesia". Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi (konsistensi environment, microservices) dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -362,7 +484,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian mekanisme di balik aplikasi di industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -374,19 +496,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem GitOps Argo CD memangkas MTTR sampai 64 persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi di industri Indonesia. Ruang subbab berikutnya ("Penerapan aplikasi di industri Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi di industri Indonesia. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri Indonesia pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi di industri Indonesia dengan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -396,7 +529,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian mekanisme di balik aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam mekanisme di balik aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -406,19 +539,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri Indonesia") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi di industri Indonesia dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi di industri Indonesia, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -428,7 +575,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian mekanisme di balik aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -439,19 +586,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Penerapan aplikasi di industri Indonesia pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri Indonesia pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem SLO ditulis sebagai kode Terraform; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -461,7 +619,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian mekanisme di balik aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -471,19 +629,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GitOps Argo CD memangkas MTTR sampai 64 persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -493,7 +665,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian mekanisme di balik aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -503,19 +675,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -525,7 +708,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian mekanisme di balik aplikasi di industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -535,19 +718,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem SLO ditulis sebagai kode Terraform pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi di industri Indonesia untuk dipakai pada bab berikutnya, "Teknik analisis terkait aplikasi di industri Indonesia". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi di industri Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam mekanisme di balik aplikasi di industri Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GitOps Argo CD memangkas MTTR sampai 64 persen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -564,7 +761,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -575,19 +772,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia meletakkan bekal bagi seluruh rangkaian teknik analisis terkait aplikasi di industri Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi di industri Indonesia dengan pakem anggaran galat mengatur kecepatan rilis fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -597,7 +805,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam teknik analisis terkait aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -608,19 +816,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi di industri Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem GitOps Argo CD memangkas MTTR sampai 64 persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OpenTelemetry adalah tulang punggung observabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -630,7 +852,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -640,19 +862,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem OpenTelemetry adalah tulang punggung observabilitas diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam teknik analisis terkait aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GitOps Argo CD memangkas MTTR sampai 64 persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -662,7 +898,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -673,19 +909,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme aplikasi di industri Indonesia langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -695,7 +942,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -705,19 +952,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang teknik analisis terkait aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GitOps Argo CD memangkas MTTR sampai 64 persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -727,7 +988,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -737,19 +998,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di teknik analisis terkait aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi teknik analisis terkait aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini teknik analisis terkait aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan teknik analisis terkait aplikasi di industri Indonesia dengan pakem anggaran galat mengatur kecepatan rilis fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -759,7 +1031,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian teknik analisis terkait aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -769,19 +1041,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada teknik analisis terkait aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam teknik analisis terkait aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal teknik analisis terkait aplikasi di industri Indonesia untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami compose". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -798,7 +1081,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian perbandingan pendekatan dalam memahami compose. Pada akhir subbab, pembaca sanggup membedakan compose dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami compose.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -809,19 +1092,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: compose dipahami mengikuti pakem kelompok DevOps dan SRE — SLO ditulis sebagai kode Terraform. Istilah penyusunnya — compose — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami compose. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada compose bertumpu pada pakem kelompok ini: OpenTelemetry adalah tulang punggung observabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal compose dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami compose diambil kasus yang memuat compose, lalu compose dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data compose dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga compose harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami compose. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, compose meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami compose. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami compose dengan pakem anggaran galat mengatur kecepatan rilis fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -831,7 +1125,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian perbandingan pendekatan dalam memahami compose. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai compose — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -842,19 +1136,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah compose, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (compose) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami compose umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks compose.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada compose, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami compose yang memuat compose: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada compose baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada compose diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada compose, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami compose. Ruang subbab sebelumnya ("Pengertian compose dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme compose langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian compose dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme compose langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada compose ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebijakan sebagai kode (OPA) menjadi gerbang pipeline); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -864,7 +1172,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian perbandingan pendekatan dalam memahami compose. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok compose tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -874,19 +1182,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah compose, dibaca persis dalam pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks compose.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada compose, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami compose yang memuat compose: diketahui dan ditanyakan ditulis lebih dulu, pakem OpenTelemetry adalah tulang punggung observabilitas diterapkan pada compose baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada compose diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada compose, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami compose dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar compose") dan subbab berikutnya ("Bukti, data, dan contoh pendukung compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem runbook dikirim bersama kode aplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada compose ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran galat mengatur kecepatan rilis fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -896,7 +1218,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian perbandingan pendekatan dalam memahami compose. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil compose dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -908,19 +1230,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti compose sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur compose diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi compose pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus compose dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada compose, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data compose yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang compose dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami compose. Ruang subbab sebelumnya ("Mekanisme compose langkah demi langkah") dan subbab berikutnya ("Penerapan compose pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme compose langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan compose pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil compose sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -930,7 +1263,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian perbandingan pendekatan dalam memahami compose. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai compose — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -940,19 +1273,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah compose, dibaca persis dalam pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Istilah penyusunnya — compose — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam perbandingan pendekatan dalam memahami compose. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks compose.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada compose, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami compose yang memuat compose: diketahui dan ditanyakan ditulis lebih dulu, pakem OpenTelemetry adalah tulang punggung observabilitas diterapkan pada compose baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada compose diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada compose, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami compose. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung compose") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada compose ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (runbook dikirim bersama kode aplikasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -962,7 +1309,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian perbandingan pendekatan dalam memahami compose. Pada akhir subbab, pembaca sanggup membedakan compose dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami compose.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -972,19 +1319,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah compose, dibaca persis dalam pakem kelompok DevOps dan SRE: anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks compose.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada compose, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami compose yang memuat compose: diketahui dan ditanyakan ditulis lebih dulu, pakem runbook dikirim bersama kode aplikasi diterapkan pada compose baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada compose diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada compose, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami compose dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan compose pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan compose pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami compose untuk dipakai pada bab berikutnya, "Parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices)". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada compose ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GitOps Argo CD memangkas MTTR sampai 64 persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1001,7 +1362,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Pada akhir subbab, pembaca sanggup membedakan aplikasi (konsistensi environment dari microservices) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1013,19 +1374,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (konsistensi environment; microservices) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem anggaran galat mengatur kecepatan rilis fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (konsistensi environment, microservices) meletakkan bekal bagi seluruh rangkaian parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (konsistensi environment, microservices), kekeliruan khas pembaca adalah tertukar antara aplikasi (konsistensi environment dan microservices), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1035,7 +1410,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Pada akhir subbab, pembaca sanggup membedakan aplikasi (konsistensi environment dari microservices) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1046,19 +1421,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (konsistensi environment, microservices) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (konsistensi environment, microservices) diringkas oleh pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (konsistensi environment, microservices) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (konsistensi environment dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada aplikasi (konsistensi environment, microservices), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (konsistensi environment yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (konsistensi environment, microservices) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (konsistensi environment, microservices) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (konsistensi environment, microservices) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OpenTelemetry adalah tulang punggung observabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1068,7 +1457,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1079,19 +1468,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (konsistensi environment, microservices), dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi (konsistensi environment; microservices)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (konsistensi environment, microservices).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (konsistensi environment, microservices), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) yang memuat aplikasi (konsistensi environment: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada aplikasi (konsistensi environment, microservices) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (konsistensi environment diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (konsistensi environment, microservices), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (konsistensi environment, microservices) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebijakan sebagai kode (OPA) menjadi gerbang pipeline); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1101,7 +1504,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Pada akhir subbab, pembaca sanggup membedakan aplikasi (konsistensi environment dari microservices) dan memilih pendekatan yang tepat untuk masing-masing di dalam parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1112,19 +1515,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (konsistensi environment, microservices) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi (konsistensi environment; microservices)) diurai lebih dulu, sebab kekeliruan pada parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (konsistensi environment, microservices) diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (konsistensi environment, microservices) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (konsistensi environment dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada aplikasi (konsistensi environment, microservices), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (konsistensi environment yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (konsistensi environment, microservices) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (konsistensi environment, microservices) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1134,7 +1548,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (konsistensi environment dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1145,19 +1559,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (konsistensi environment, microservices), dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (konsistensi environment; microservices) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (konsistensi environment, microservices).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (konsistensi environment, microservices), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) yang memuat aplikasi (konsistensi environment: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi (konsistensi environment, microservices) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (konsistensi environment diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (konsistensi environment, microservices), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal parameter penentu dan sensitivitasnya pada aplikasi (konsistensi environment, microservices) untuk dipakai pada bab berikutnya, "Aplikasi (konsistensi environment, microservices)". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (konsistensi environment, microservices) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GitOps Argo CD memangkas MTTR sampai 64 persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1174,7 +1602,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1186,19 +1614,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (konsistensi environment, microservices) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi (konsistensi environment; microservices)) diurai lebih dulu, sebab kekeliruan pada aplikasi (konsistensi environment, microservices) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (konsistensi environment, microservices) diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (konsistensi environment, microservices) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (konsistensi environment dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada aplikasi (konsistensi environment, microservices), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (konsistensi environment yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (konsistensi environment, microservices) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (konsistensi environment, microservices) meletakkan bekal bagi seluruh rangkaian aplikasi (konsistensi environment, microservices). Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (konsistensi environment, microservices) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1208,7 +1647,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian aplikasi (konsistensi environment, microservices). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (konsistensi environment dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1219,19 +1658,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: OpenTelemetry adalah tulang punggung observabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem GitOps Argo CD memangkas MTTR sampai 64 persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Pengertian aplikasi (konsistensi environment, microservices) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (konsistensi environment, microservices) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan aplikasi (konsistensi environment, microservices) dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (konsistensi environment, microservices), kekeliruan khas pembaca adalah tertukar antara aplikasi (konsistensi environment dan microservices), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1241,7 +1694,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian aplikasi (konsistensi environment, microservices). Pada akhir subbab, pembaca sanggup membedakan aplikasi (konsistensi environment dari microservices) dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi (konsistensi environment, microservices).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1252,19 +1705,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (konsistensi environment, microservices) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (konsistensi environment; microservices) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (konsistensi environment, microservices), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (konsistensi environment, microservices) diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (konsistensi environment, microservices) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (konsistensi environment dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi (konsistensi environment, microservices), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (konsistensi environment yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (konsistensi environment, microservices) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (konsistensi environment, microservices) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi (konsistensi environment, microservices) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi (konsistensi environment, microservices). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SLO ditulis sebagai kode Terraform, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1274,7 +1741,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian aplikasi (konsistensi environment, microservices). Pada akhir subbab, pembaca sanggup membedakan aplikasi (konsistensi environment dari microservices) dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi (konsistensi environment, microservices).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1285,19 +1752,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (konsistensi environment, microservices), dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (konsistensi environment, microservices).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (konsistensi environment, microservices), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi (konsistensi environment, microservices) yang memuat aplikasi (konsistensi environment: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada aplikasi (konsistensi environment, microservices) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (konsistensi environment diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (konsistensi environment, microservices), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1307,7 +1785,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian aplikasi (konsistensi environment, microservices). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (konsistensi environment dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1318,19 +1796,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (konsistensi environment, microservices), dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (konsistensi environment; microservices) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi (konsistensi environment, microservices), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (konsistensi environment, microservices).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (konsistensi environment, microservices), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi (konsistensi environment, microservices) yang memuat aplikasi (konsistensi environment: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi (konsistensi environment, microservices) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (konsistensi environment diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (konsistensi environment, microservices), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi (konsistensi environment, microservices) untuk dipakai pada bab berikutnya, "Docker (image, container, Dockerfile, registry: Docker Hub, ECR". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1347,7 +1836,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pada akhir subbab, pembaca sanggup membedakan docker (image dari container dan memilih pendekatan yang tepat untuk masing-masing di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1359,19 +1848,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab berikutnya ("Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, docker (image, container, Dockerfile, registry: Docker Hub, ECR meletakkan bekal bagi seluruh rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ke depan, hasilnya diteruskan ke "Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1381,7 +1881,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pada akhir subbab, pembaca sanggup membedakan docker (image dari container dan memilih pendekatan yang tepat untuk masing-masing di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1393,19 +1893,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem SLO ditulis sebagai kode Terraform pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada docker (image, container, Dockerfile, registry: Docker Hub, ECR rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1415,7 +1929,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pada akhir subbab, pembaca sanggup membedakan docker (image dari container dan memilih pendekatan yang tepat untuk masing-masing di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1427,19 +1941,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata") dan subbab berikutnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1449,7 +1974,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1461,19 +1986,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, kekeliruan khas pembaca adalah tertukar antara docker (image dan container, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -1483,7 +2022,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1495,19 +2034,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: anggaran galat mengatur kecepatan rilis fitur. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -1517,7 +2067,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1529,19 +2079,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Sintesis sementara mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1551,7 +2112,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1563,19 +2124,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal docker (image, container, Dockerfile, registry: Docker Hub, ECR untuk dipakai pada bab berikutnya, "Batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem runbook dikirim bersama kode aplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1592,7 +2164,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1604,19 +2176,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab berikutnya ("Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, docker (image, container, Dockerfile, registry: Docker Hub, ECR meletakkan bekal bagi seluruh rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ke depan, hasilnya diteruskan ke "Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1626,7 +2209,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pada akhir subbab, pembaca sanggup membedakan docker (image dari container dan memilih pendekatan yang tepat untuk masing-masing di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1638,19 +2221,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Pengertian docker (image, container, Dockerfile, registry: Docker Hub, ECR dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian docker (image, container, Dockerfile, registry: Docker Hub, ECR dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OpenTelemetry adalah tulang punggung observabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1660,7 +2257,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1672,19 +2269,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: OpenTelemetry adalah tulang punggung observabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem runbook dikirim bersama kode aplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah") dan subbab berikutnya ("Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1694,7 +2302,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1706,19 +2314,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1728,7 +2347,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1740,19 +2359,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (runbook dikirim bersama kode aplikasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1762,7 +2395,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1774,19 +2407,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — SLO ditulis sebagai kode Terraform. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: OpenTelemetry adalah tulang punggung observabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -1796,7 +2440,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1808,19 +2452,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal batas keabsahan uraian tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR untuk dipakai pada bab berikutnya, "Aplikasi di industri Indonesia". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1837,7 +2492,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1848,19 +2503,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia meletakkan bekal bagi seluruh rangkaian aplikasi di industri Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem GitOps Argo CD memangkas MTTR sampai 64 persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1870,7 +2536,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian aplikasi di industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1881,19 +2547,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi di industri Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi di industri Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam aplikasi di industri Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SLO ditulis sebagai kode Terraform, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -1903,7 +2583,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1913,19 +2593,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem GitOps Argo CD memangkas MTTR sampai 64 persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OpenTelemetry adalah tulang punggung observabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -1935,7 +2629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1945,19 +2639,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Mekanisme aplikasi di industri Indonesia langkah demi langkah") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -1967,7 +2672,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -1977,19 +2682,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: OpenTelemetry adalah tulang punggung observabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem GitOps Argo CD memangkas MTTR sampai 64 persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal aplikasi di industri Indonesia untuk dipakai pada bab berikutnya, "Model teoretis untuk compose". Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan aplikasi di industri Indonesia dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi di industri Indonesia, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2006,7 +2725,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian model teoretis untuk compose. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok compose tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2017,19 +2736,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: compose dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada compose bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal compose dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk compose diambil kasus yang memuat compose, lalu compose dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data compose dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga compose harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk compose dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, compose meletakkan bekal bagi seluruh rangkaian model teoretis untuk compose. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk compose dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2039,7 +2769,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian model teoretis untuk compose. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok compose tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2051,19 +2781,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: compose dipahami mengikuti pakem kelompok DevOps dan SRE — anggaran galat mengatur kecepatan rilis fitur. Istilah penyusunnya — compose — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk compose. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada compose bertumpu pada pakem kelompok ini: SLO ditulis sebagai kode Terraform. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal compose dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk compose diambil kasus yang memuat compose, lalu compose dikerjakan mengikuti pakem GitOps Argo CD memangkas MTTR sampai 64 persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data compose dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga compose harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk compose. Ruang subbab sebelumnya ("Pengertian compose dan kedudukannya dalam bab ini") dan subbab berikutnya ("Salah tafsir yang lazim mengenai compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian compose dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk compose dengan pakem runbook dikirim bersama kode aplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2073,7 +2814,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian model teoretis untuk compose. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok compose tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2083,19 +2824,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: compose dipahami mengikuti pakem kelompok DevOps dan SRE — anggaran galat mengatur kecepatan rilis fitur. Unsur istilah yang menyusunnya (compose) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk compose umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada compose bertumpu pada pakem kelompok ini: SLO ditulis sebagai kode Terraform. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal compose dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk compose diambil kasus yang memuat compose, lalu compose dikerjakan mengikuti pakem runbook dikirim bersama kode aplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data compose dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga compose harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk compose. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung compose") dan subbab berikutnya ("Pertanyaan terbuka terkait compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk compose dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada compose, kekeliruan khas pembaca adalah tertukar antara compose dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2105,7 +2860,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian model teoretis untuk compose. Pada akhir subbab, pembaca sanggup membedakan compose dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk compose.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2115,19 +2870,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti compose sebagaimana dirumuskan pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Istilah penyusunnya — compose — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk compose. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur compose diringkas oleh pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi compose pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus compose dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada compose, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data compose yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang compose dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk compose. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai compose") dan subbab berikutnya ("Sejarah singkat pemahaman tentang compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil compose sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2137,7 +2903,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian model teoretis untuk compose. Pada akhir subbab, pembaca sanggup membedakan compose dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk compose.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2147,19 +2913,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: compose dipahami mengikuti pakem kelompok DevOps dan SRE — anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada compose bertumpu pada pakem kelompok ini: runbook dikirim bersama kode aplikasi. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal compose dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk compose diambil kasus yang memuat compose, lalu compose dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data compose dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga compose harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk compose. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait compose") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk compose dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2169,7 +2946,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian model teoretis untuk compose. Pada akhir subbab, pembaca sanggup membedakan compose dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk compose.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2179,19 +2956,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah compose, dibaca persis dalam pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks compose.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada compose, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk compose yang memuat compose: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada compose baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada compose diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada compose, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk compose. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk compose untuk dipakai pada bab berikutnya, "Salah tafsir yang lazim tentang aplikasi di industri Indonesia". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2208,7 +2996,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam salah tafsir yang lazim tentang aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2219,19 +3007,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi di industri Indonesia. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia meletakkan bekal bagi seluruh rangkaian salah tafsir yang lazim tentang aplikasi di industri Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2241,7 +3040,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2252,19 +3051,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada salah tafsir yang lazim tentang aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam salah tafsir yang lazim tentang aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OpenTelemetry adalah tulang punggung observabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2274,7 +3087,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2286,19 +3099,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2308,7 +3132,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2318,19 +3142,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem SLO ditulis sebagai kode Terraform pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2340,7 +3175,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian salah tafsir yang lazim tentang aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2350,19 +3185,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di salah tafsir yang lazim tentang aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang salah tafsir yang lazim tentang aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini salah tafsir yang lazim tentang aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal salah tafsir yang lazim tentang aplikasi di industri Indonesia untuk dipakai pada bab berikutnya, "Pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2379,7 +3225,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2391,19 +3237,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem runbook dikirim bersama kode aplikasi pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab berikutnya ("Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, docker (image, container, Dockerfile, registry: Docker Hub, ECR meletakkan bekal bagi seluruh rangkaian pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ke depan, hasilnya diteruskan ke "Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada docker (image, container, Dockerfile, registry: Docker Hub, ECR rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2413,7 +3273,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2425,19 +3285,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OpenTelemetry adalah tulang punggung observabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2447,7 +3321,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2459,19 +3333,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2481,7 +3366,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2493,19 +3378,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — anggaran galat mengatur kecepatan rilis fitur. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: OpenTelemetry adalah tulang punggung observabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem runbook dikirim bersama kode aplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, kekeliruan khas pembaca adalah tertukar antara docker (image dan container, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2515,7 +3414,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2527,19 +3426,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem OpenTelemetry adalah tulang punggung observabilitas dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (runbook dikirim bersama kode aplikasi); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2549,7 +3462,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2561,19 +3474,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pertanyaan terbuka seputar docker (image, container, Dockerfile, registry: Docker Hub, ECR untuk dipakai pada bab berikutnya, "Compose". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem runbook dikirim bersama kode aplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2590,7 +3514,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian compose. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai compose — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2601,19 +3525,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti compose sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (compose) diurai lebih dulu, sebab kekeliruan pada compose umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur compose diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi compose pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus compose dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada compose, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data compose yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang compose dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam compose. Ruang subbab berikutnya ("Mekanisme compose langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, compose meletakkan bekal bagi seluruh rangkaian compose. Ke depan, hasilnya diteruskan ke "Mekanisme compose langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem SLO ditulis sebagai kode Terraform; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil compose sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada compose rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam compose. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GitOps Argo CD memangkas MTTR sampai 64 persen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2623,7 +3561,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian compose. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil compose dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2633,19 +3571,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti compose sebagaimana dirumuskan pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Unsur istilah yang menyusunnya (compose) diurai lebih dulu, sebab kekeliruan pada compose umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur compose diringkas oleh pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi compose pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus compose dari awal sampai akhir: rumusan soal, penerapan pakem runbook dikirim bersama kode aplikasi pada compose, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data compose yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang compose dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam compose. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar compose") dan subbab berikutnya ("Bukti, data, dan contoh pendukung compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil compose sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada compose rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam compose. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OpenTelemetry adalah tulang punggung observabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2655,7 +3607,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian compose. Pada akhir subbab, pembaca sanggup membedakan compose dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam compose.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2667,19 +3619,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti compose sebagaimana dirumuskan pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Istilah penyusunnya — compose — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam compose. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur compose diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi compose pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus compose dari awal sampai akhir: rumusan soal, penerapan pakem runbook dikirim bersama kode aplikasi pada compose, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data compose yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang compose dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini compose dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme compose langkah demi langkah") dan subbab berikutnya ("Penerapan compose pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme compose langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan compose pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil compose sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2689,7 +3652,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian compose. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil compose dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2699,19 +3662,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti compose sebagaimana dirumuskan pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Istilah penyusunnya — compose — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam compose. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur compose diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi compose pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus compose dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada compose, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data compose yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang compose dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini compose dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung compose") dan subbab berikutnya ("Salah tafsir yang lazim mengenai compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil compose sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada compose rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam compose. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem GitOps Argo CD memangkas MTTR sampai 64 persen, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -2721,7 +3698,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian compose. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil compose dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2731,19 +3708,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah compose, dibaca persis dalam pakem kelompok DevOps dan SRE: anggaran galat mengatur kecepatan rilis fitur. Istilah penyusunnya — compose — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam compose. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks compose.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada compose, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang compose yang memuat compose: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada compose baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada compose diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada compose, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam compose. Ruang subbab sebelumnya ("Penerapan compose pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan compose pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem GitOps Argo CD memangkas MTTR sampai 64 persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada compose ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (SLO ditulis sebagai kode Terraform); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2753,7 +3744,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian compose. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai compose — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2763,19 +3754,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti compose sebagaimana dirumuskan pakem kelompok DevOps dan SRE: anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur compose diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi compose pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus compose dari awal sampai akhir: rumusan soal, penerapan pakem SLO ditulis sebagai kode Terraform pada compose, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data compose yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang compose dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini compose dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai compose") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan compose", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil compose sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -2785,7 +3787,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan compose secara tepat dalam rangkaian compose. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok compose tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2795,19 +3797,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: compose dipahami mengikuti pakem kelompok DevOps dan SRE — SLO ditulis sebagai kode Terraform. Pembaca dikenalkan pada kosakata pokoknya — compose — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di compose, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada compose bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal compose dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi compose diambil kasus yang memuat compose, lalu compose dikerjakan mengikuti pakem runbook dikirim bersama kode aplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data compose dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga compose harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam compose. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang compose") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang compose" sebagai bekal masuk; tanpa bekal itu, compose kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal compose untuk dipakai pada bab berikutnya, "Mekanisme di balik aplikasi (konsistensi environment, microservices)". Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan compose dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada compose, kekeliruan khas pembaca adalah tertukar antara compose dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2824,7 +3840,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian mekanisme di balik aplikasi (konsistensi environment, microservices). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (konsistensi environment dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2836,19 +3852,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (konsistensi environment, microservices), dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (konsistensi environment; microservices) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (konsistensi environment, microservices), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (konsistensi environment, microservices).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (konsistensi environment, microservices), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (konsistensi environment, microservices) yang memuat aplikasi (konsistensi environment: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada aplikasi (konsistensi environment, microservices) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (konsistensi environment diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (konsistensi environment, microservices), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (konsistensi environment, microservices). Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi (konsistensi environment, microservices) meletakkan bekal bagi seluruh rangkaian mekanisme di balik aplikasi (konsistensi environment, microservices). Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -2858,7 +3885,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian mekanisme di balik aplikasi (konsistensi environment, microservices). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi (konsistensi environment tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2870,19 +3897,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (konsistensi environment, microservices), dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (konsistensi environment, microservices).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (konsistensi environment, microservices), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (konsistensi environment, microservices) yang memuat aplikasi (konsistensi environment: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada aplikasi (konsistensi environment, microservices) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (konsistensi environment diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (konsistensi environment, microservices), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam mekanisme di balik aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Pengertian aplikasi (konsistensi environment, microservices) dan kedudukannya dalam bab ini") dan subbab berikutnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi (konsistensi environment, microservices) dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (konsistensi environment, microservices) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebijakan sebagai kode (OPA) menjadi gerbang pipeline); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2892,7 +3933,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian mekanisme di balik aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2903,19 +3944,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi (konsistensi environment; microservices)) diurai lebih dulu, sebab kekeliruan pada mekanisme di balik aplikasi (konsistensi environment, microservices) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (konsistensi environment, microservices) dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi (konsistensi environment, microservices), kekeliruan khas pembaca adalah tertukar antara aplikasi (konsistensi environment dan microservices), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -2925,7 +3980,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian mekanisme di balik aplikasi (konsistensi environment, microservices). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi (konsistensi environment dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2936,19 +3991,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi (konsistensi environment, microservices), dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi (konsistensi environment, microservices).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi (konsistensi environment, microservices), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang mekanisme di balik aplikasi (konsistensi environment, microservices) yang memuat aplikasi (konsistensi environment: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada aplikasi (konsistensi environment, microservices) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi (konsistensi environment diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi (konsistensi environment, microservices), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi (konsistensi environment, microservices) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi (konsistensi environment, microservices) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (GitOps Argo CD memangkas MTTR sampai 64 persen); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -2958,7 +4027,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian mekanisme di balik aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -2969,19 +4038,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi (konsistensi environment, microservices) dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi (konsistensi environment; microservices) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam mekanisme di balik aplikasi (konsistensi environment, microservices). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi (konsistensi environment, microservices) bertumpu pada pakem kelompok ini: SLO ditulis sebagai kode Terraform. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi (konsistensi environment, microservices) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi mekanisme di balik aplikasi (konsistensi environment, microservices) diambil kasus yang memuat aplikasi (konsistensi environment, lalu aplikasi (konsistensi environment, microservices) dikerjakan mengikuti pakem GitOps Argo CD memangkas MTTR sampai 64 persen sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi (konsistensi environment dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi (konsistensi environment, microservices) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam mekanisme di balik aplikasi (konsistensi environment, microservices). Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi (konsistensi environment, microservices)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan mekanisme di balik aplikasi (konsistensi environment, microservices) dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -2991,7 +4071,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi (konsistensi environment, microservices) secara tepat dalam rangkaian mekanisme di balik aplikasi (konsistensi environment, microservices). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi (konsistensi environment — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3002,19 +4082,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi (konsistensi environment, microservices) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi (konsistensi environment; microservices) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di mekanisme di balik aplikasi (konsistensi environment, microservices), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi (konsistensi environment, microservices) diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi (konsistensi environment, microservices) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi (konsistensi environment dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada aplikasi (konsistensi environment, microservices), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi (konsistensi environment yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi (konsistensi environment, microservices) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini mekanisme di balik aplikasi (konsistensi environment, microservices) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi (konsistensi environment, microservices)" sebagai bekal masuk; tanpa bekal itu, aplikasi (konsistensi environment, microservices) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal mekanisme di balik aplikasi (konsistensi environment, microservices) untuk dipakai pada bab berikutnya, "Perbandingan pendekatan dalam memahami aplikasi di industri Indonesia". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem SLO ditulis sebagai kode Terraform; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi (konsistensi environment, microservices) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3031,7 +4122,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam perbandingan pendekatan dalam memahami aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3042,19 +4133,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia meletakkan bekal bagi seluruh rangkaian perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi di industri Indonesia dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi di industri Indonesia, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3064,7 +4169,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3076,19 +4181,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini perbandingan pendekatan dalam memahami aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3098,7 +4214,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3108,19 +4224,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi perbandingan pendekatan dalam memahami aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem anggaran galat mengatur kecepatan rilis fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung aplikasi di industri Indonesia") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan perbandingan pendekatan dalam memahami aplikasi di industri Indonesia dengan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi di industri Indonesia, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3130,7 +4260,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3140,19 +4270,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di perbandingan pendekatan dalam memahami aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3162,7 +4303,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3172,19 +4313,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada perbandingan pendekatan dalam memahami aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang perbandingan pendekatan dalam memahami aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam perbandingan pendekatan dalam memahami aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal perbandingan pendekatan dalam memahami aplikasi di industri Indonesia untuk dipakai pada bab berikutnya, "Keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini". Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3201,7 +4353,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3213,19 +4365,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, docker (image, container, Dockerfile, registry: Docker Hub, ECR meletakkan bekal bagi seluruh rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3235,7 +4398,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3247,19 +4410,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — GitOps Argo CD memangkas MTTR sampai 64 persen. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem anggaran galat mengatur kecepatan rilis fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pengertian docker (image, container, Dockerfile, registry: Docker Hub, ECR dan kedudukannya dalam bab ini") dan subbab berikutnya ("Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian docker (image, container, Dockerfile, registry: Docker Hub, ECR dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, kekeliruan khas pembaca adalah tertukar antara docker (image dan container, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3269,7 +4446,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3281,19 +4458,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3303,7 +4491,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3315,19 +4503,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem runbook dikirim bersama kode aplikasi diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebijakan sebagai kode (OPA) menjadi gerbang pipeline); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3337,7 +4539,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3349,19 +4551,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3371,7 +4584,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Pada akhir subbab, pembaca sanggup membedakan docker (image dari container dan memilih pendekatan yang tepat untuk masing-masing di dalam keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3383,19 +4596,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Sintesis sementara mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3405,7 +4629,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3417,19 +4641,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Perbandingan dengan pendekatan lain dalam docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal keterkaitan docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan bahasan lain di buku ini untuk dipakai pada bab berikutnya, "Pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem runbook dikirim bersama kode aplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3446,7 +4681,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3458,19 +4693,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem runbook dikirim bersama kode aplikasi diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, docker (image, container, Dockerfile, registry: Docker Hub, ECR meletakkan bekal bagi seluruh rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ke depan, hasilnya diteruskan ke "Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (anggaran galat mengatur kecepatan rilis fitur); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3480,7 +4729,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3492,19 +4741,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem runbook dikirim bersama kode aplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada docker (image, container, Dockerfile, registry: Docker Hub, ECR rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem anggaran galat mengatur kecepatan rilis fitur, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3514,7 +4777,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3526,19 +4789,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem runbook dikirim bersama kode aplikasi diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme docker (image, container, Dockerfile, registry: Docker Hub, ECR langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OpenTelemetry adalah tulang punggung observabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3548,7 +4825,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3560,19 +4837,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah docker (image, container, Dockerfile, registry: Docker Hub, ECR, dibaca persis dalam pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR yang memuat docker (image: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada docker (image diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan docker (image, container, Dockerfile, registry: Docker Hub, ECR pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem runbook dikirim bersama kode aplikasi dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada docker (image, container, Dockerfile, registry: Docker Hub, ECR ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebijakan sebagai kode (OPA) menjadi gerbang pipeline); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3582,7 +4873,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3594,19 +4885,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — OpenTelemetry adalah tulang punggung observabilitas. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem anggaran galat mengatur kecepatan rilis fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem runbook dikirim bersama kode aplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3616,7 +4918,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3628,19 +4930,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — GitOps Argo CD memangkas MTTR sampai 64 persen. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Sintesis sementara mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem runbook dikirim bersama kode aplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, kekeliruan khas pembaca adalah tertukar antara docker (image dan container, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3650,7 +4966,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pada akhir subbab, pembaca sanggup membedakan docker (image dari container dan memilih pendekatan yang tepat untuk masing-masing di dalam pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3662,19 +4978,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR untuk dipakai pada bab berikutnya, "Bukti dan data mengenai aplikasi di industri Indonesia". Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan pendalaman: docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem GitOps Argo CD memangkas MTTR sampai 64 persen; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3691,7 +5018,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3702,19 +5029,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi di industri Indonesia. Ruang subbab berikutnya ("Penerapan aplikasi di industri Indonesia pada kasus nyata") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai aplikasi di industri Indonesia. Ke depan, hasilnya diteruskan ke "Penerapan aplikasi di industri Indonesia pada kasus nyata", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -3724,7 +5062,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3734,19 +5072,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi di industri Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai aplikasi di industri Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3756,7 +5108,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3767,19 +5119,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Penerapan aplikasi di industri Indonesia pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan aplikasi di industri Indonesia pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi di industri Indonesia dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3789,7 +5152,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3799,19 +5162,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: SLO ditulis sebagai kode Terraform. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi di industri Indonesia dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -3821,7 +5195,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3831,19 +5205,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: SLO ditulis sebagai kode Terraform. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait aplikasi di industri Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai aplikasi di industri Indonesia dengan pakem anggaran galat mengatur kecepatan rilis fitur; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi di industri Indonesia, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -3853,7 +5241,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian bukti dan data mengenai aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3863,19 +5251,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai aplikasi di industri Indonesia untuk dipakai pada bab berikutnya, "Model teoretis untuk aplikasi di industri Indonesia". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem SLO ditulis sebagai kode Terraform; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3892,7 +5291,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3903,19 +5302,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, aplikasi di industri Indonesia meletakkan bekal bagi seluruh rangkaian model teoretis untuk aplikasi di industri Indonesia. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem SLO ditulis sebagai kode Terraform; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -3925,7 +5335,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3936,19 +5346,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem SLO ditulis sebagai kode Terraform diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini") dan subbab berikutnya ("Mekanisme aplikasi di industri Indonesia langkah demi langkah") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian aplikasi di industri Indonesia dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Mekanisme aplikasi di industri Indonesia langkah demi langkah", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada aplikasi di industri Indonesia ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (kebijakan sebagai kode (OPA) menjadi gerbang pipeline); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -3958,7 +5382,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -3968,19 +5392,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar aplikasi di industri Indonesia") dan subbab berikutnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada aplikasi di industri Indonesia rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk aplikasi di industri Indonesia. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SLO ditulis sebagai kode Terraform, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -3990,7 +5428,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok aplikasi di industri Indonesia tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4001,19 +5439,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Pembaca dikenalkan pada kosakata pokoknya — aplikasi di industri Indonesia — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk aplikasi di industri Indonesia, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Mekanisme aplikasi di industri Indonesia langkah demi langkah") dan subbab berikutnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Mekanisme aplikasi di industri Indonesia langkah demi langkah" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4023,7 +5472,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia. Pada akhir subbab, pembaca sanggup membedakan aplikasi di industri Indonesia dari pokok tetangga dalam bab yang sama dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk aplikasi di industri Indonesia.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4033,19 +5482,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: aplikasi di industri Indonesia dipahami mengikuti pakem kelompok DevOps dan SRE — runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada aplikasi di industri Indonesia bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal aplikasi di industri Indonesia dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk aplikasi di industri Indonesia diambil kasus yang memuat aplikasi di industri Indonesia, lalu aplikasi di industri Indonesia dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data aplikasi di industri Indonesia dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga aplikasi di industri Indonesia harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk aplikasi di industri Indonesia. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model aplikasi di industri Indonesia") dan subbab berikutnya ("Sejarah singkat pemahaman tentang aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk aplikasi di industri Indonesia dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada aplikasi di industri Indonesia, kekeliruan khas pembaca adalah tertukar antara aplikasi di industri Indonesia dan pokok tetangga dalam bab yang sama, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4055,7 +5518,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai aplikasi di industri Indonesia — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4065,19 +5528,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah aplikasi di industri Indonesia, dibaca persis dalam pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — aplikasi di industri Indonesia — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk aplikasi di industri Indonesia. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks aplikasi di industri Indonesia.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada aplikasi di industri Indonesia, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk aplikasi di industri Indonesia yang memuat aplikasi di industri Indonesia: diketahui dan ditanyakan ditulis lebih dulu, pakem anggaran galat mengatur kecepatan rilis fitur diterapkan pada aplikasi di industri Indonesia baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada aplikasi di industri Indonesia diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada aplikasi di industri Indonesia, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai aplikasi di industri Indonesia") dan subbab berikutnya ("Sintesis sementara mengenai aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai aplikasi di industri Indonesia", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem GitOps Argo CD memangkas MTTR sampai 64 persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4087,7 +5561,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan aplikasi di industri Indonesia secara tepat dalam rangkaian model teoretis untuk aplikasi di industri Indonesia. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil aplikasi di industri Indonesia dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4097,19 +5571,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti aplikasi di industri Indonesia sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (aplikasi di industri Indonesia) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk aplikasi di industri Indonesia umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur aplikasi di industri Indonesia diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi aplikasi di industri Indonesia pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus aplikasi di industri Indonesia dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada aplikasi di industri Indonesia, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data aplikasi di industri Indonesia yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang aplikasi di industri Indonesia dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk aplikasi di industri Indonesia dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang aplikasi di industri Indonesia") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang aplikasi di industri Indonesia" sebagai bekal masuk; tanpa bekal itu, aplikasi di industri Indonesia kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk aplikasi di industri Indonesia untuk dipakai pada bab berikutnya, "Model teoretis untuk networking, volume)". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil aplikasi di industri Indonesia sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4126,7 +5611,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian model teoretis untuk networking, volume). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai networking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4138,19 +5623,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti networking, volume) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Unsur istilah yang menyusunnya (networking; volume)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk networking, volume) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur networking, volume) diringkas oleh pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi networking, volume) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus networking dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada networking, volume), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data networking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang networking, volume) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk networking, volume). Ruang subbab berikutnya ("Bukti, data, dan contoh pendukung networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, networking, volume) meletakkan bekal bagi seluruh rangkaian model teoretis untuk networking, volume). Ke depan, hasilnya diteruskan ke "Bukti, data, dan contoh pendukung networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil networking, volume) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada networking, volume) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk networking, volume). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem runbook dikirim bersama kode aplikasi, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4160,7 +5659,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian model teoretis untuk networking, volume). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai networking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4172,19 +5671,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti networking, volume) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Unsur istilah yang menyusunnya (networking; volume)) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk networking, volume) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur networking, volume) diringkas oleh pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi networking, volume) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus networking dari awal sampai akhir: rumusan soal, penerapan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline pada networking, volume), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data networking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang networking, volume) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk networking, volume) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar networking, volume)") dan subbab berikutnya ("Batas keabsahan dan kegagalan model networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem GitOps Argo CD memangkas MTTR sampai 64 persen; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil networking, volume) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4194,7 +5704,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian model teoretis untuk networking, volume). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil networking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4206,19 +5716,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti networking, volume) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Pembaca dikenalkan pada kosakata pokoknya — networking; volume) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk networking, volume), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur networking, volume) diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi networking, volume) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus networking dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada networking, volume), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data networking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang networking, volume) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk networking, volume). Ruang subbab sebelumnya ("Bukti, data, dan contoh pendukung networking, volume)") dan subbab berikutnya ("Sejarah singkat pemahaman tentang networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Bukti, data, dan contoh pendukung networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil networking, volume) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4228,7 +5749,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian model teoretis untuk networking, volume). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil networking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4239,19 +5760,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: networking, volume) dipahami mengikuti pakem kelompok DevOps dan SRE — GitOps Argo CD memangkas MTTR sampai 64 persen. Pembaca dikenalkan pada kosakata pokoknya — networking; volume) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk networking, volume), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada networking, volume) bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal networking, volume) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk networking, volume) diambil kasus yang memuat networking, lalu networking, volume) dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data networking dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga networking, volume) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk networking, volume) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model networking, volume)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk networking, volume) dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4261,7 +5793,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian model teoretis untuk networking, volume). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok networking tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4272,19 +5804,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah networking, volume), dibaca persis dalam pakem kelompok DevOps dan SRE: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Istilah penyusunnya — networking; volume) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk networking, volume). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks networking, volume).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada networking, volume), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang model teoretis untuk networking, volume) yang memuat networking: diketahui dan ditanyakan ditulis lebih dulu, pakem runbook dikirim bersama kode aplikasi diterapkan pada networking, volume) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada networking diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada networking, volume), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk networking, volume) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang networking, volume)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem GitOps Argo CD memangkas MTTR sampai 64 persen dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Kekeliruan yang paling sering muncul pada networking, volume) ialah melompat ke hitungan sebelum memeriksa syarat kaidah yang dipakai (OpenTelemetry adalah tulang punggung observabilitas); hasilnya tampak rapi padahal tidak berlaku. Subbab ini menandai titik periksa syarat itu secara eksplisit dan menampilkan satu pengerjaan keliru yang lalu diperbaiki baris demi baris.</p>
 
   </details>
 
@@ -4294,7 +5840,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian model teoretis untuk networking, volume). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok networking tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4305,19 +5851,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: networking, volume) dipahami mengikuti pakem kelompok DevOps dan SRE — anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — networking; volume) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk networking, volume), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada networking, volume) bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal networking, volume) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk networking, volume) diambil kasus yang memuat networking, lalu networking, volume) dikerjakan mengikuti pakem OpenTelemetry adalah tulang punggung observabilitas sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data networking dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga networking, volume) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini model teoretis untuk networking, volume) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk networking, volume) untuk dipakai pada bab berikutnya, "Model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR". Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk networking, volume) dengan pakem runbook dikirim bersama kode aplikasi; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4334,7 +5891,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok docker (image tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4346,19 +5903,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Istilah penyusunnya — docker (image; container; dockerfile — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: OpenTelemetry adalah tulang punggung observabilitas. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem runbook dikirim bersama kode aplikasi sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab berikutnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, docker (image, container, Dockerfile, registry: Docker Hub, ECR meletakkan bekal bagi seluruh rangkaian model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ke depan, hasilnya diteruskan ke "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem SLO ditulis sebagai kode Terraform; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4368,7 +5936,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4380,19 +5948,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: SLO ditulis sebagai kode Terraform. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Pengertian docker (image, container, Dockerfile, registry: Docker Hub, ECR dan kedudukannya dalam bab ini") dan subbab berikutnya ("Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian docker (image, container, Dockerfile, registry: Docker Hub, ECR dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada docker (image, container, Dockerfile, registry: Docker Hub, ECR rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem SLO ditulis sebagai kode Terraform, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4402,7 +5984,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil docker (image dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4414,19 +5996,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — GitOps Argo CD memangkas MTTR sampai 64 persen. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: anggaran galat mengatur kecepatan rilis fitur. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Salah tafsir yang lazim mengenai docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
 
   </details>
 
@@ -4436,7 +6029,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai docker (image — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4448,19 +6041,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagaimana dirumuskan pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Unsur istilah yang menyusunnya (docker (image; container; dockerfile) diurai lebih dulu, sebab kekeliruan pada model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur docker (image, container, Dockerfile, registry: Docker Hub, ECR diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi docker (image, container, Dockerfile, registry: Docker Hub, ECR pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus docker (image dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data docker (image yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan docker (image, container, Dockerfile, registry: Docker Hub, ECR", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil docker (image, container, Dockerfile, registry: Docker Hub, ECR sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4470,7 +6074,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan docker (image, container, Dockerfile, registry: Docker Hub, ECR secara tepat dalam rangkaian model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Pada akhir subbab, pembaca sanggup membedakan docker (image dari container dan memilih pendekatan yang tepat untuk masing-masing di dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4482,19 +6086,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: docker (image, container, Dockerfile, registry: Docker Hub, ECR dipahami mengikuti pakem kelompok DevOps dan SRE — anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — docker (image; container; dockerfile — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada docker (image, container, Dockerfile, registry: Docker Hub, ECR bertumpu pada pakem kelompok ini: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR diambil kasus yang memuat docker (image, lalu docker (image, container, Dockerfile, registry: Docker Hub, ECR dikerjakan mengikuti pakem SLO ditulis sebagai kode Terraform sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data docker (image dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga docker (image, container, Dockerfile, registry: Docker Hub, ECR harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR. Ruang subbab sebelumnya ("Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Sejarah singkat pemahaman tentang docker (image, container, Dockerfile, registry: Docker Hub, ECR" sebagai bekal masuk; tanpa bekal itu, docker (image, container, Dockerfile, registry: Docker Hub, ECR kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR untuk dipakai pada bab berikutnya, "Bukti dan data mengenai networking, volume)". Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan model teoretis untuk docker (image, container, Dockerfile, registry: Docker Hub, ECR dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada docker (image, container, Dockerfile, registry: Docker Hub, ECR, kekeliruan khas pembaca adalah tertukar antara docker (image dan container, serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4511,7 +6129,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian bukti dan data mengenai networking, volume). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok networking tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4522,19 +6140,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti networking, volume) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: runbook dikirim bersama kode aplikasi. Istilah penyusunnya — networking; volume) — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam bukti dan data mengenai networking, volume). Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur networking, volume) diringkas oleh pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi networking, volume) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus networking dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada networking, volume), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data networking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang networking, volume) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai networking, volume). Ruang subbab berikutnya ("Batas keabsahan dan kegagalan model networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, networking, volume) meletakkan bekal bagi seluruh rangkaian bukti dan data mengenai networking, volume). Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem SLO ditulis sebagai kode Terraform; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil networking, volume) sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada networking, volume) rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam bukti dan data mengenai networking, volume). Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem OpenTelemetry adalah tulang punggung observabilitas, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4544,7 +6176,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian bukti dan data mengenai networking, volume). Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai networking — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4556,19 +6188,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah networking, volume), dibaca persis dalam pakem kelompok DevOps dan SRE: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Pembaca dikenalkan pada kosakata pokoknya — networking; volume) — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di bukti dan data mengenai networking, volume), perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks networking, volume).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada networking, volume), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai networking, volume) yang memuat networking: diketahui dan ditanyakan ditulis lebih dulu, pakem OpenTelemetry adalah tulang punggung observabilitas diterapkan pada networking, volume) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada networking diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada networking, volume), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai networking, volume). Ruang subbab sebelumnya ("Penerapan networking, volume) pada kasus nyata") dan subbab berikutnya ("Pertanyaan terbuka terkait networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Penerapan networking, volume) pada kasus nyata" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Pertanyaan terbuka terkait networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4578,7 +6221,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian bukti dan data mengenai networking, volume). Pembaca dinyatakan tuntas bila sanggup memeriksa kewajaran hasil networking dan menunjukkan letak kekeliruan pada pengerjaan yang sengaja dibuat menyimpang.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4589,19 +6232,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah networking, volume), dibaca persis dalam pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Unsur istilah yang menyusunnya (networking; volume)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai networking, volume) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: GitOps Argo CD memangkas MTTR sampai 64 persen. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks networking, volume).</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada networking, volume), lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang bukti dan data mengenai networking, volume) yang memuat networking: diketahui dan ditanyakan ditulis lebih dulu, pakem runbook dikirim bersama kode aplikasi diterapkan pada networking, volume) baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada networking diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada networking, volume), lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam bukti dan data mengenai networking, volume). Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model networking, volume)") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem SLO ditulis sebagai kode Terraform dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4611,7 +6265,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian bukti dan data mengenai networking, volume). Keberhasilan subbab ini tampak ketika pembaca mengerjakan ulang pokok networking tanpa membuka contoh dan mampu menyebutkan syarat yang membuat pengerjaannya sah.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4622,19 +6276,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Definisi kerja yang dipakai sejak subbab ini: networking, volume) dipahami mengikuti pakem kelompok DevOps dan SRE — kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Unsur istilah yang menyusunnya (networking; volume)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai networking, volume) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Prosedur pada networking, volume) bertumpu pada pakem kelompok ini: GitOps Argo CD memangkas MTTR sampai 64 persen. Setiap pemakaiannya ditulis sebagai urutan langkah yang dapat diperiksa ulang oleh pembaca lain.</p>
+  <ul>
+    <li>Tulis ulang soal networking, volume) dengan kalimat sendiri: apa datanya, apa yang dicari.</li>
+    <li>Periksa syarat berlakunya pakem pada data tersebut dan tuliskan alasan pemilihan kaidahnya di tepi pengerjaan.</li>
+    <li>Kerjakan substitusi tahap demi tahap tanpa melompat baris, jaga konsistensi satuan dan tanda pada setiap baris.</li>
+    <li>Tutup dengan uji balik: cocokkan hasil terhadap taksiran awal dan terhadap bunyi pertanyaan semula.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Satu contoh penuh membuka subbab ini: dari situasi bukti dan data mengenai networking, volume) diambil kasus yang memuat networking, lalu networking, volume) dikerjakan mengikuti pakem anggaran galat mengatur kecepatan rilis fitur sampai diperoleh hasil yang ditafsirkan maknanya dalam situasi tersebut.</p>
+  <ul>
+    <li>Latihan meniru: selesaikan kasus sejajar dengan mengganti data networking dari contoh, tanpa mengubah urutan langkahnya.</li>
+    <li>Latihan mengubah: susun ulang kasusnya sehingga networking, volume) harus dimulai dari besaran yang berbeda, dan jelaskan penyesuaian langkahnya.</li>
+    <li>Latihan menilai: bandingkan dua pengerjaan yang sama-sama sampai ke jawaban; tentukan mana yang alasannya sah dan tulis dasar penilaiannya.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam bukti dan data mengenai networking, volume). Ruang subbab sebelumnya ("Pertanyaan terbuka terkait networking, volume)") dan subbab berikutnya ("Perbandingan dengan pendekatan lain dalam networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pertanyaan terbuka terkait networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Perbandingan dengan pendekatan lain dalam networking, volume)", yang memakai pokok ini sebagai langkah awal pengerjaannya. Dalam susunan cabang Jaringan Komputer dan Keamanan Siber, subbab ini menempati simpul yang menghubungkan bukti dan data mengenai networking, volume) dengan pakem OpenTelemetry adalah tulang punggung observabilitas; menguasainya membuat pakem-pakem tetangga dalam bab ini terbaca sebagai satu kesatuan.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Pada networking, volume), kekeliruan khas pembaca adalah tertukar antara networking dan volume), serta lalai menuliskan satuan atau tanda pada hasil antara. Karena itu subbab ini meletakkan dua pengerjaan berdampingan — yang keliru dan yang benar — dan meminta pembaca menemukan baris pertama yang menyimpang sebelum membaca perbaikannya.</p>
 
   </details>
 
@@ -4644,7 +6312,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan networking, volume) secara tepat dalam rangkaian bukti dan data mengenai networking, volume). Pada akhir subbab, pembaca sanggup membedakan networking dari volume) dan memilih pendekatan yang tepat untuk masing-masing di dalam bukti dan data mengenai networking, volume).</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4655,19 +6323,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti networking, volume) sebagaimana dirumuskan pakem kelompok DevOps dan SRE: GitOps Argo CD memangkas MTTR sampai 64 persen. Unsur istilah yang menyusunnya (networking; volume)) diurai lebih dulu, sebab kekeliruan pada bukti dan data mengenai networking, volume) umumnya berawal dari istilah yang tertukar. Setiap lambang diperkenalkan bersama nama besaran dan satuannya, lalu dipertahankan maknanya sampai bab berakhir.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur networking, volume) diringkas oleh pakem kelompok berikut: anggaran galat mengatur kecepatan rilis fitur. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi networking, volume) pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus networking dari awal sampai akhir: rumusan soal, penerapan pakem runbook dikirim bersama kode aplikasi pada networking, volume), sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data networking yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang networking, volume) dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini bukti dan data mengenai networking, volume) dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan networking, volume)") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan networking, volume)" sebagai bekal masuk; tanpa bekal itu, networking, volume) kehilangan titik berangkatnya. Sebagai subbab penutup bab, pokok ini merangkum bekal bukti dan data mengenai networking, volume) untuk dipakai pada bab berikutnya, "Sintesis dan pertanyaan terbuka: docker: Container dan Image". Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil networking, volume) sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4684,7 +6363,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: docker: Container dan Image. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4696,19 +6375,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: docker: Container dan Image, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: runbook dikirim bersama kode aplikasi. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem anggaran galat mengatur kecepatan rilis fitur pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: docker: Container dan Image. Ruang subbab berikutnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Sebagai subbab pembuka, sintesis dan pertanyaan terbuka buku ini meletakkan bekal bagi seluruh rangkaian sintesis dan pertanyaan terbuka: docker: Container dan Image. Ke depan, hasilnya diteruskan ke "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem OpenTelemetry adalah tulang punggung observabilitas; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
@@ -4718,7 +6408,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: docker: Container dan Image. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4730,19 +6420,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok DevOps dan SRE: anggaran galat mengatur kecepatan rilis fitur. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: docker: Container dan Image, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem OpenTelemetry adalah tulang punggung observabilitas pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Ruang lingkup subbab ini ialah pokok judulnya di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image. Ruang subbab sebelumnya ("Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini") dan subbab berikutnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Pengertian sintesis dan pertanyaan terbuka buku ini dan kedudukannya dalam bab ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem runbook dikirim bersama kode aplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4752,7 +6456,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: docker: Container dan Image. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4764,19 +6468,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Pengertian pokok yang dikunci di subbab ini ialah sintesis dan pertanyaan terbuka buku ini, dibaca persis dalam pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Rumus tumpuan subbab ini adalah pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Hubungan itu dipakai hanya setelah syarat pada data terpenuhi, bukan dihafal lepas dari konteks sintesis dan pertanyaan terbuka buku ini.</p>
+  <ul>
+    <li>Catat besaran yang diketahui dan yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lengkap dengan satuan dan tandanya.</li>
+    <li>Tentukan kaidah dari pakem di atas yang syaratnya cocok dengan data; bila syaratnya tidak terpenuhi, kembali ke definisi pada label sebelumnya.</li>
+    <li>Ganti nilai ke dalam rumus selangkah demi selangkah — satu baris untuk satu operasi — supaya titik kekeliruan mudah dilacak.</li>
+    <li>Periksa hasil dengan taksiran kasar dan dengan memasukkannya kembali ke hubungan awal; hasil baru diterima bila kedua pemeriksaan itu lolos.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh yang dikerjakan sampai tuntas memakai sebuah soal terstruktur tentang sintesis dan pertanyaan terbuka: docker: Container dan Image yang memuat sintesis: diketahui dan ditanyakan ditulis lebih dulu, pakem GitOps Argo CD memangkas MTTR sampai 64 persen diterapkan pada sintesis dan pertanyaan terbuka buku ini baris demi baris disertai alasan tiap langkah, dan hasil akhirnya ditafsirkan kembali ke bunyi soal — tidak berhenti pada angka.</p>
+  <ul>
+    <li>Soal tiruan: kerjakan kembali contoh dengan data pada sintesis diganti; selesaikan sebelum membuka pembahasan.</li>
+    <li>Soal ubahan: tukar besaran yang ditanyakan pada sintesis dan pertanyaan terbuka buku ini, lalu tunjukkan langkah mana yang berubah karenanya.</li>
+    <li>Soal penalaran: periksa pengerjaan teman yang disediakan di subbab ini, temukan baris pertamanya yang keliru, dan perbaiki dengan alasan tertulis.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Subbab ini hanya membahas pokok pada judulnya dalam sintesis dan pertanyaan terbuka: docker: Container dan Image. Ruang subbab sebelumnya ("Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Besaran penentu dan hubungan dasar sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Pada peta cabang Jaringan Komputer dan Keamanan Siber, pokok ini bertumpu pada pakem anggaran galat mengatur kecepatan rilis fitur dan menjadi prasyarat membaca pakem lain dalam bab yang sama.</p>
 
   </details>
 
@@ -4786,7 +6501,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: docker: Container dan Image. Pada akhir subbab, pembaca sanggup membedakan sintesis dari pertanyaan terbuka buku ini dan memilih pendekatan yang tepat untuk masing-masing di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4797,19 +6512,33 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok DevOps dan SRE: OpenTelemetry adalah tulang punggung observabilitas. Istilah penyusunnya — sintesis; pertanyaan terbuka buku ini — didefinisikan satu per satu sebelum dipakai, dan istilah yang mirip tetapi berlainan makna ditegaskan batasnya terhadap pokok tetangga di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image. Notasi serta singkatan ditulis lengkap saat pertama kali muncul (nama besaran, simbol, dan satuannya bila ada), kemudian dipakai secara konsisten sampai akhir bab; lambang yang sama tidak dibiarkan bergeser arti antar subbab.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: kebijakan sebagai kode (OPA) menjadi gerbang pipeline. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem SLO ditulis sebagai kode Terraform pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: docker: Container dan Image dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini") dan subbab berikutnya ("Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Batas keabsahan dan kegagalan model sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Ke depan, hasilnya diteruskan ke "Sintesis sementara mengenai sintesis dan pertanyaan terbuka buku ini", yang memakai pokok ini sebagai langkah awal pengerjaannya. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem anggaran galat mengatur kecepatan rilis fitur; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
+
+  <h4>Kesalahan umum</h4>
+  <p>Notasi pada sintesis dan pertanyaan terbuka buku ini rawan disalahbaca ketika lambang yang sama dipakai untuk dua makna berbeda saat konteksnya bergeser di dalam sintesis dan pertanyaan terbuka: docker: Container dan Image. Subbab ini menegaskan kembali arti tiap lambang saat pertama muncul, menekankan pakem kebijakan sebagai kode (OPA) menjadi gerbang pipeline, dan menutup dengan daftar kekeliruan tulis yang wajib dihindari pembaca.</p>
 
   </details>
 
@@ -4819,7 +6548,7 @@
   <p><strong>Brief:</strong></p>
 
   <h4>Tujuan</h4>
-  <p></p>
+  <p>Setelah menyelesaikan subbab ini, pembaca mampu menjelaskan dan menggunakan sintesis dan pertanyaan terbuka buku ini secara tepat dalam rangkaian sintesis dan pertanyaan terbuka: docker: Container dan Image. Tujuan ini terukur dari langkah tertulis yang lengkap pada soal setara mengenai sintesis — bukan dari jawaban akhir yang ditebak tanpa alasan.</p>
 
   <h4>Poin bahasan</h4>
   <ul>
@@ -4830,19 +6559,30 @@
   </ul>
 
   <h4>Definisi &amp; notasi</h4>
-  <p></p>
+  <p>Subbab ini membuka dengan menegaskan arti sintesis dan pertanyaan terbuka buku ini sebagaimana dirumuskan pakem kelompok DevOps dan SRE: SLO ditulis sebagai kode Terraform. Pembaca dikenalkan pada kosakata pokoknya — sintesis; pertanyaan terbuka buku ini — beserta notasi penulisannya sebelum masuk ke pengerjaan. Bila satu lambang muncul dalam dua konteks di sintesis dan pertanyaan terbuka: docker: Container dan Image, perbedaannya ditandai secara eksplisit agar tidak terbawa keliru ke subbab berikutnya.</p>
 
   <h4>Rumus &amp; prosedur</h4>
-  <p></p>
+  <p>Kaidah hitung yang mengatur sintesis dan pertanyaan terbuka buku ini diringkas oleh pakem kelompok berikut: OpenTelemetry adalah tulang punggung observabilitas. Subbab ini menurunkan kaidah itu dari definisi, lalu memakainya dalam prosedur baku berikut.</p>
+  <ul>
+    <li>Berangkat dari definisi sintesis dan pertanyaan terbuka buku ini pada label sebelumnya, tuliskan hubungan yang menghubungkan besaran diketahui dengan yang ditanyakan.</li>
+    <li>Susun data ke bentuk yang diminta kaidah (samakan satuan, rapikan tanda, kelompokkan suku sejenis bila ada).</li>
+    <li>Jalankan prosedur baris demi baris; di setiap pergantian baris, sebutkan kaidah yang dipakai agar pengerjaan dapat diaudit.</li>
+    <li>Nilai hasil dengan dua cara: taksiran kewajaran dan pengerjaan balik dari jawaban menuju data awal.</li>
+  </ul>
 
   <h4>Contoh &amp; latihan</h4>
-  <p></p>
+  <p>Contoh terpandu pada subbab ini menuntaskan satu kasus sintesis dari awal sampai akhir: rumusan soal, penerapan pakem GitOps Argo CD memangkas MTTR sampai 64 persen pada sintesis dan pertanyaan terbuka buku ini, sampai penafsiran hasil — setiap baris hitungan diberi keterangan kaidah yang sedang dipakai.</p>
+  <ul>
+    <li>Kerjakan soal dengan pola contoh tetapi data sintesis yang baru; kunci hanya memuat hasil akhir, jadi langkah harus ditulis lengkap.</li>
+    <li>Buat satu soal setara tentang sintesis dan pertanyaan terbuka buku ini dari konteks bab ini, tukarkan dengan pembaca lain, dan nilai pengerjaannya memakai daftar periksa subbab ini.</li>
+    <li>Tutup subbab dengan satu soal campuran yang memadukan subbab ini dengan subbab sebelumnya dalam bab yang sama.</li>
+  </ul>
 
   <h4>Batas Cakupan</h4>
   <p>Di sini sintesis dan pertanyaan terbuka: docker: Container dan Image dibatasi pada pokok judul subbab ini saja. Ruang subbab sebelumnya ("Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini") tidak dibahas ulang di sini, dan batasan umumnya mengikuti Batas Cakupan buku di awal berkas.</p>
 
   <h4>Keterkaitan</h4>
-  <p></p>
+  <p>Ke belakang, subbab ini memakai hasil "Teknik pengukuran yang terkait dengan sintesis dan pertanyaan terbuka buku ini" sebagai bekal masuk; tanpa bekal itu, sintesis dan pertanyaan terbuka buku ini kehilangan titik berangkatnya. Sebagai subbab penutup, pokok ini menjadi bekal akhir buku dan jembatan ke buku lain dalam kelompok DevOps dan SRE. Kedudukan subbab ini pada cabang Jaringan Komputer dan Keamanan Siber ditopang oleh pakem runbook dikirim bersama kode aplikasi; dari simpul itulah jalur belajar diteruskan ke pokok lain yang memakai hasil sintesis dan pertanyaan terbuka buku ini sebagai bahan mentahnya.</p>
 
   </details>
 
